@@ -1,0 +1,607 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T13",
+  "order": 13,
+  "section": "C",
+  "title": "Agriculture (IAS 41)",
+  "standards": [
+    "IAS 41",
+    "IAS 16"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C6 (P2/T1): Apply the rules for recognising, measuring and disclosing biological assets, agricultural produce and related government grants"
+  ],
+  "summary": "This topic covers IAS 41 Agriculture: biological assets, agricultural produce and harvest, and the separate treatment of bearer plants as PPE under IAS 16. Biological assets are measured at fair value less costs to sell, with gains and losses in profit or loss. Produce is measured at harvest, after which IAS 2 applies. Government grants on biological assets follow IAS 41's own rules. The 2026 papers tested this topic through classification MCQs.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Scope and key definitions",
+      "content": "**IAS 41 Agriculture** applies to **biological assets** (except bearer plants), **agricultural produce at the point of harvest**, and certain **government grants** relating to biological assets.\n\n**Key definitions**\n\n- **Agricultural activity**: management by an entity of the biological transformation and harvest of biological assets for sale, or for conversion into agricultural produce or more biological assets.\n- **Biological asset**: a living animal or plant.\n- **Agricultural produce**: the harvested product of the entity's biological assets.\n- **Harvest**: the detachment of produce from a biological asset, or the end of a biological asset's life processes.\n- **Biological transformation**: growth, degeneration, production and procreation that cause changes in a living asset.\n\n**Classic examples**\n\n| Biological asset | Agricultural produce (IAS 41 at harvest) | Product after processing (IAS 2) |\n|---|---|---|\n| Sheep | Wool | Yarn, carpets |\n| Trees in a timber plantation | Felled trees (logs) | Timber |\n| Dairy cattle | Milk | Cheese |\n| Cotton plants | Harvested cotton | Thread, cloth |\n| Tea bushes (bearer plants: IAS 16) | Picked tea leaves | Processed tea |\n| Sugarcane | Harvested cane | Sugar |\n| Mango trees (bearer plants: IAS 16) | Picked mangoes | Mango pulp |\n\n**IAS 41 does NOT cover**\n\n- **Land** related to agricultural activity: IAS 16 or IAS 40.\n- **Bearer plants**: IAS 16 (see S2). The **produce growing on** bearer plants is still within IAS 41.\n- Intangible assets related to agriculture (for example licences): IAS 38.\n- Produce **after** harvest: IAS 2 (inventory) or another relevant standard.\n\n**Why a special standard?** Living assets change in value continuously through growth and procreation. Historical cost would not show this transformation, so IAS 41 uses **fair value less costs to sell**.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Bearer plants",
+      "content": "A **bearer plant** is a **living plant** that:\n\n1. is used in the **production or supply** of agricultural produce,\n2. is expected to bear produce for **more than one period**, and\n3. has only a **remote likelihood of being sold as agricultural produce**, except for incidental scrap sales (for example selling old trees for firewood at the end of their life).\n\n**Examples:** tea bushes, grape vines, oil palms, rubber trees, mango and orange trees, and date palms.\n\n**Accounting**\n\n- Bearer plants are accounted for as **property, plant and equipment under IAS 16** (cost or revaluation model, with depreciation). They are treated like machinery, because they are used repeatedly to produce output.\n- Before maturity, they are measured at **accumulated cost** (like self-constructed PPE) and are not depreciated until they are ready to bear produce.\n\n**The produce growing on a bearer plant** (for example mangoes on the tree, tea leaves on the bush) **is a biological asset under IAS 41**, measured at fair value less costs to sell until harvest.\n\n**NOT bearer plants**\n\n- Plants grown to be harvested **as produce** (for example trees grown for timber, sugarcane, or wheat): biological assets under IAS 41.\n- Plants grown both for produce **and** to be sold as produce other than as incidental scrap (for example a tree grown for its fruit and later for its timber): IAS 41.\n- **Bearer animals** (dairy cows, sheep for wool, egg-laying hens): these are animals, not plants, so they **stay under IAS 41**.\n\n**2026 MCQs:** Spring tested bearer plants and agriculture; Autumn tested the classification of bearer plants, produce and livestock. Autumn's MCQ (viii) was among the weakest.",
+      "source_ids": [
+        "R2",
+        "R6",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Recognition and measurement of biological assets",
+      "content": "**Recognition.** A biological asset (or agricultural produce) is recognised when:\n\n1. the entity **controls** it as a result of past events (for example legal ownership, branding or marking of cattle),\n2. it is **probable** that future economic benefits will flow to the entity, and\n3. its **fair value or cost can be measured reliably**.\n\n**Measurement: fair value less costs to sell (FVLCTS)**\n\n- On **initial recognition**, and\n- at **each reporting date**.\n\n**Fair value** is the price in the principal (or most advantageous) market for the asset in its present location and condition. Fair value is reduced by the **transport costs** needed to get the asset to that market.\n\n**Costs to sell** are incremental costs directly attributable to disposal, such as commissions to brokers and dealers, levies by regulators and commodity exchanges, and transfer taxes. They exclude finance costs and income tax.\n\n**Groups of assets.** Assets can be grouped by significant attributes (for example age or quality of cattle) and valued using market prices for each group.\n\n**Exception: fair value not reliably measurable.** If, at initial recognition, there is no quoted market price and other fair value measurements are clearly unreliable, the biological asset is measured at **cost less accumulated depreciation and impairment losses**. Once fair value becomes reliably measurable, the entity switches to fair value less costs to sell. This exception applies only at initial recognition; an asset previously measured at fair value continues to be.\n\n**No depreciation** is charged on biological assets measured at fair value less costs to sell.\n\n**Costs of growing or maintaining** biological assets (feed, veterinary costs, fertiliser, labour) are generally **expensed** as incurred, since the asset is remeasured to fair value anyway.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Gains and losses",
+      "content": "All gains and losses from fair value measurement go to **profit or loss** in the period in which they arise.\n\n**Sources of gains and losses**\n\n1. **Gain or loss on initial recognition** of a biological asset or agricultural produce.\n   - A **loss** can arise when an animal is bought: it is recorded at FVLCTS, so the **costs to sell** (and any transport and purchase costs) are an immediate loss.\n   - A **gain** arises when a calf is born, or when produce is harvested from a biological asset not previously recognised.\n2. **Change in fair value less costs to sell** during the period, caused by:\n   - **price changes** (market prices go up or down), and\n   - **physical changes** (growth, ageing, procreation, degeneration).\n   IAS 41 encourages, but does not require, disclosing these two parts separately.\n\n**Journal entries**\n\n- Purchase: Dr Biological asset (at FVLCTS); Dr Loss on initial recognition (P&L); Cr Bank (price paid plus purchase costs).\n- Birth or new produce: Dr Biological asset; Cr Gain on initial recognition (P&L).\n- Year-end revaluation: Dr Biological asset; Cr Gain from change in FVLCTS (or the reverse for a loss).\n- Sale: Dr Bank; Cr Biological asset (carrying amount); any difference to P&L.\n\n**Reconciliation of carrying amount (balancing figure approach):**\n\nOpening FVLCTS + Purchases (at FVLCTS) + Births/new assets − Sales (carrying amount) − Harvested produce transferred out ± Change in FVLCTS = Closing FVLCTS\n\nThe **change in FVLCTS** is often the balancing figure in exam questions.\n\n**Presentation:** gains and losses on biological assets are usually shown in the statement of profit or loss as a separate line, for example \"Gain arising from changes in fair value less costs to sell of biological assets\".",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Agricultural produce at harvest",
+      "content": "**At the point of harvest**, agricultural produce is measured at **fair value less costs to sell**. That amount becomes its **cost** for **IAS 2 Inventories** (or another applicable standard) from then on.\n\n**Why measure at harvest?** Agricultural produce often has no separate cost (it grows naturally from the biological asset). Using fair value at harvest gives it a sensible cost for later accounting.\n\n**After harvest**\n\n- IAS 41 no longer applies.\n- The produce is **inventory** under IAS 2, measured at the **lower of cost (the FVLCTS at harvest) and net realisable value**.\n- Processing costs (for example turning milk into cheese, or picked tea into packaged tea) are added to inventory cost under IAS 2.\n\n**Autumn 2026 MCQ:** tested exactly this boundary: when produce **leaves IAS 41** and **moves to IAS 2**.\n\n**Example (dairy farm).** In June, 10,000 litres of milk are harvested. The fair value at the farm (after transport to market) is Rs. 190 a litre, and costs to sell are Rs. 4 a litre.\n\n- FVLCTS at harvest = 10,000 × (190 − 4) = **Rs. 1,860,000**.\n- Journal: Dr Inventory (milk) 1,860,000; Cr Gain on initial recognition of produce (P&L) 1,860,000.\n- If the milk is later sold for Rs. 1,950,000 net, the profit on sale = 1,950,000 − 1,860,000 = Rs. 90,000 under IAS 2 and IFRS 15.\n\n**Produce growing on bearer plants.** Mangoes on a tree are a biological asset at FVLCTS until picked. On picking, they become produce at FVLCTS, which is then the IAS 2 cost. The **tree itself** stays in PPE (IAS 16).\n\n**Do not confuse** produce with the biological asset that produces it: a cow is a biological asset; its milk is produce; cheese made from the milk is inventory.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Government grants relating to biological assets",
+      "content": "The CAF syllabus (C6) includes **government grants related to biological assets**. IAS 41 has its own rules for grants on biological assets **measured at fair value less costs to sell**:\n\n| Grant | Treatment under IAS 41 |\n|---|---|\n| **Unconditional** grant related to a biological asset at FVLCTS | Recognised in **profit or loss when it becomes receivable** |\n| **Conditional** grant (for example the entity must not engage in a specified agricultural activity, or must farm in a particular location for 5 years) | Recognised in **profit or loss only when the conditions are met** |\n\n**Grants with conditions that are met over time.** If the terms allow part of the grant to be kept as time passes, that part is recognised in profit or loss as time passes. For example, a grant for farming in a specific area for 5 years, where 20% may be kept each year, is recognised at 20% a year.\n\n**When IAS 20 applies instead**\n\n- Grants related to a biological asset measured at **cost less depreciation** (the reliability exception): **IAS 20**.\n- Grants related to **bearer plants** (which are PPE under IAS 16): **IAS 20** (deferred income or deduction from cost, see T12).\n\n**Why different from IAS 20?** Under IAS 20, an asset grant is spread over the asset's useful life to match depreciation. A biological asset at fair value is not depreciated, so there is no depreciation to match. Instead, the grant is recognised once it is unconditionally receivable.\n\n**Example.** A farm receives an unconditional grant of Rs. 800,000 linked to its mango crop (measured at FVLCTS). Journal when receivable: Dr Grant receivable 800,000; Cr Grant income (P&L) 800,000.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Disclosures and exam approach",
+      "content": "**Main disclosures**\n\n- The aggregate gain or loss arising during the period on initial recognition of biological assets and agricultural produce, and from the change in FVLCTS of biological assets.\n- A **description of each group** of biological assets (narrative or quantified), for example consumable versus bearer animals, or mature versus immature.\n- A **reconciliation** of changes in the carrying amount of biological assets between the start and end of the period, showing:\n  - gains or losses from changes in FVLCTS,\n  - increases from purchases,\n  - decreases from sales,\n  - decreases from harvest,\n  - other changes.\n- For biological assets measured at **cost** (reliability exception): a description, why fair value cannot be measured reliably, the depreciation method, useful lives and the accumulated depreciation.\n- Significant **government grants**, unfulfilled conditions and significant decreases in the expected level of grants.\n\n**Exam approach (classification MCQs)**\n\n1. Is it **living**? If not, it is produce (at harvest) or inventory or PPE.\n2. If it is a living **plant**: is it used to bear produce for more than one period and unlikely to be sold as produce? If yes, it is a **bearer plant → IAS 16**. If not, **IAS 41**.\n3. If it is a living **animal**: always **IAS 41**, even if it is a 'bearer' (dairy cow or egg-laying hen).\n4. Is it the **harvested product**? IAS 41 measurement at harvest, then **IAS 2**.\n5. Is it a **processed product**? **IAS 2**.\n6. **Land**: **IAS 16** (or IAS 40 if held to earn rentals).\n\n**Exam approach (calculations):** for a herd or plantation, prepare the reconciliation, value each group at FVLCTS at the year end, and find the change in FVLCTS as the balancing figure. Give journal entries if asked, and show which gains arise on initial recognition.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Agricultural activity",
+      "definition": "Managing the biological transformation and harvest of biological assets for sale or conversion into produce or more biological assets."
+    },
+    {
+      "term": "Biological asset",
+      "definition": "A living animal or plant."
+    },
+    {
+      "term": "Agricultural produce",
+      "definition": "The harvested product of an entity's biological assets."
+    },
+    {
+      "term": "Harvest",
+      "definition": "The detachment of produce from a biological asset, or the end of a biological asset's life processes."
+    },
+    {
+      "term": "Bearer plant",
+      "definition": "A living plant used to produce agricultural produce for more than one period, with only a remote chance of being sold as produce; accounted for under IAS 16."
+    },
+    {
+      "term": "Fair value less costs to sell",
+      "definition": "The market price of the asset in its present location and condition, less incremental costs of disposal; the IAS 41 measurement basis."
+    },
+    {
+      "term": "Costs to sell",
+      "definition": "Incremental costs directly attributable to disposal, such as commissions, levies and transfer taxes; excludes finance costs and tax."
+    },
+    {
+      "term": "Biological transformation",
+      "definition": "Growth, degeneration, production and procreation that cause qualitative or quantitative changes in a living asset."
+    },
+    {
+      "term": "Unconditional government grant (IAS 41)",
+      "definition": "A grant related to a biological asset at FVLCTS, recognised in profit or loss when it becomes receivable."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "FVLCTS",
+      "content": "**FVLCTS = (Market price in principal market − Transport costs to market) − Costs to sell**",
+      "when_to_use": "Measuring biological assets and produce."
+    },
+    {
+      "name": "Purchase of a biological asset",
+      "content": "Dr Biological asset (FVLCTS) / Dr Loss on initial recognition (P&L) / Cr Bank (price + purchase costs)",
+      "when_to_use": "Buying animals or plants."
+    },
+    {
+      "name": "Produce at harvest",
+      "content": "**IAS 2 cost = FVLCTS at the point of harvest**\n\nDr Inventory / Cr Gain on initial recognition (or Cr Biological asset for produce already recognised)",
+      "when_to_use": "Harvested produce."
+    },
+    {
+      "name": "Reconciliation of biological assets",
+      "content": "**Opening FVLCTS + Purchases (FVLCTS) + Births − Sales − Harvest ± Change in FVLCTS (balancing) = Closing FVLCTS**",
+      "when_to_use": "Herd or plantation questions."
+    },
+    {
+      "name": "Classification decision",
+      "content": "| Item | Standard |\n|---|---|\n| Living animal | IAS 41 |\n| Living plant used to bear produce (bearer plant) | IAS 16 |\n| Other living plant | IAS 41 |\n| Produce at harvest | IAS 41 → IAS 2 |\n| Processed product | IAS 2 |\n| Land | IAS 16 / IAS 40 |",
+      "when_to_use": "Classification MCQs."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Green Dairy Farms harvested 10,000 litres of milk in June 2026. The market price in the main market is Rs. 200 a litre, transport to that market costs Rs. 10 a litre, and selling commission is Rs. 4 a litre. In July the milk was sold for Rs. 1,950,000 net of commission. Measure the milk at harvest and give the journal entries.",
+      "solution_steps": [
+        "Fair value at the farm = market price 200 − transport 10 = Rs. 190 a litre (transport adjusts fair value; it is not a cost to sell).",
+        "FVLCTS = 10,000 × (190 − 4) = Rs. 1,860,000.",
+        "Journal at harvest: Dr Inventory (milk) 1,860,000; Cr Gain on initial recognition of agricultural produce (P&L) 1,860,000. From now on, IAS 2 applies, with Rs. 1,860,000 as cost.",
+        "Journal on sale in July: Dr Bank 1,950,000; Cr Revenue 1,950,000; Dr Cost of sales 1,860,000; Cr Inventory 1,860,000. Profit on sale = 90,000.",
+        "Second check: 10,000 × 200 = 2,000,000; less transport 100,000 and commission 40,000 = 1,860,000 ✓."
+      ],
+      "final_answer": "Milk is recognised at Rs. 1,860,000 at harvest (IAS 41), which becomes its IAS 2 cost; the later sale gives a further profit of Rs. 90,000.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Khan Livestock Limited (year end 31 December 2026) has a cattle herd. Costs to sell are 2% of fair value.\n- 1 January 2026: 100 cattle, fair value Rs. 150,000 each.\n- 1 July 2026: 20 cattle bought at Rs. 160,000 each (their fair value), plus transport Rs. 50,000.\n- 10 calves were born during the year, with a fair value at birth of Rs. 30,000 each.\n- 31 December 2026: fair value Rs. 170,000 per adult (120 head) and Rs. 45,000 per calf.\nNo cattle were sold. Prepare the reconciliation of the herd's carrying amount, with journal entries and the total effect on profit.",
+      "solution_steps": [
+        "Opening FVLCTS = 100 × 150,000 × 98% = 14,700,000.",
+        "Purchase: FVLCTS = 20 × 160,000 × 98% = 3,136,000. Cash paid = 3,200,000 + 50,000 = 3,250,000. Loss on initial recognition = 114,000. Journal: Dr Biological assets 3,136,000; Dr Loss (P&L) 114,000; Cr Bank 3,250,000.",
+        "Births: 10 × 30,000 × 98% = 294,000. Journal: Dr Biological assets 294,000; Cr Gain on initial recognition (P&L) 294,000.",
+        "Closing FVLCTS = (120 × 170,000 + 10 × 45,000) × 98% = 20,850,000 × 98% = 20,433,000.",
+        "Change in FVLCTS (balancing) = 20,433,000 − 14,700,000 − 3,136,000 − 294,000 = 2,303,000. Journal: Dr Biological assets 2,303,000; Cr Gain from change in FVLCTS (P&L) 2,303,000.",
+        "Total net gain in profit or loss = −114,000 + 294,000 + 2,303,000 = Rs. 2,483,000.",
+        "Second check: closing 20,433,000 = opening 14,700,000 + cash paid 3,250,000 + net gain 2,483,000 = 20,433,000 ✓."
+      ],
+      "final_answer": "Closing herd Rs. 20,433,000. Profit effect: loss on purchase (Rs. 114,000), gain on births Rs. 294,000, fair value gain Rs. 2,303,000: net Rs. 2,483,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Sindh Orchards Limited (year end 30 June 2026) owns mango trees (bearer plants, cost model) with a carrying amount of Rs. 12,000,000 at 1 July 2025 and a remaining life of 20 years. There were no mangoes on the trees at 1 July 2025.\n- In June 2026, mangoes were picked: fair value Rs. 4,500,000; costs to sell 5%. They were sold the same month for Rs. 4,400,000 net.\n- At 30 June 2026, unpicked mangoes still on the trees had a fair value of Rs. 1,000,000 (costs to sell 5%).\n- Cultivation costs (fertiliser and labour) for the year were Rs. 1,500,000.\n- An unconditional government grant of Rs. 800,000 linked to the mango crop became receivable.\nShow the journal entries, the effect on profit and the closing balances.",
+      "solution_steps": [
+        "Trees (IAS 16): depreciation = 12,000,000 ÷ 20 = 600,000. Journal: Dr Depreciation 600,000; Cr Accumulated depreciation 600,000. Closing carrying amount 11,400,000 (PPE).",
+        "Growing mangoes (IAS 41): picked mangoes at FVLCTS = 4,500,000 × 95% = 4,275,000; unpicked = 1,000,000 × 95% = 950,000. Gain from biological transformation = 4,275,000 + 950,000 = 5,225,000. Journal: Dr Biological asset (mangoes) 5,225,000; Cr Gain from change in FVLCTS 5,225,000.",
+        "Harvest: Dr Inventory 4,275,000; Cr Biological asset 4,275,000 (IAS 2 cost = 4,275,000).",
+        "Sale: Dr Bank 4,400,000; Cr Revenue 4,400,000; Dr Cost of sales 4,275,000; Cr Inventory 4,275,000. Profit on sale = 125,000.",
+        "Grant (unconditional, biological asset at FVLCTS): Dr Grant receivable 800,000; Cr Grant income 800,000. Cultivation: Dr Cultivation expense 1,500,000; Cr Bank 1,500,000.",
+        "Profit effect = 5,225,000 + 125,000 + 800,000 − 600,000 − 1,500,000 = Rs. 4,050,000.",
+        "Closing balances: PPE (mango trees) 11,400,000; biological asset (unpicked mangoes) 950,000; grant receivable 800,000.",
+        "Second check, biological asset account: 0 + 5,225,000 − 4,275,000 = 950,000 ✓. Cash and receivables view: 4,400,000 + 800,000 − 1,500,000 = 3,700,000; plus increase in biological asset 950,000, less depreciation 600,000 = 4,050,000 ✓."
+      ],
+      "final_answer": "Profit Rs. 4,050,000. Trees stay in PPE at Rs. 11,400,000 (IAS 16); unpicked mangoes are a biological asset of Rs. 950,000 (IAS 41); the grant of Rs. 800,000 goes to profit or loss when receivable.",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating bearer plants (tea bushes, fruit trees) as IAS 41 biological assets.",
+      "correct_way": "Bearer plants are PPE under IAS 16; only the produce growing on them is under IAS 41."
+    },
+    {
+      "mistake": "Treating dairy cows or egg-laying hens as bearer plants.",
+      "correct_way": "Bearer plants are plants only; animals always stay under IAS 41."
+    },
+    {
+      "mistake": "Depreciating biological assets measured at fair value less costs to sell.",
+      "correct_way": "No depreciation; remeasure to FVLCTS at each reporting date."
+    },
+    {
+      "mistake": "Taking fair value gains on biological assets to OCI.",
+      "correct_way": "All IAS 41 gains and losses go to profit or loss."
+    },
+    {
+      "mistake": "Keeping produce under IAS 41 after harvest.",
+      "correct_way": "At harvest, FVLCTS becomes the IAS 2 cost; after that IAS 2 applies."
+    },
+    {
+      "mistake": "Recording purchased animals at the price paid.",
+      "correct_way": "Record them at FVLCTS; costs to sell and transport are a loss on initial recognition."
+    },
+    {
+      "mistake": "Spreading an unconditional IAS 41 grant over several years like an IAS 20 grant.",
+      "correct_way": "Recognise it in profit or loss when it becomes receivable."
+    }
+  ],
+  "exam_tips": [
+    "For classification MCQs, ask: living or not? Plant or animal? Bearer or not? Before or after harvest?",
+    "Learn the produce-to-processed-product table; examiners often pick an item from it.",
+    "In herd questions, put the change in FVLCTS as the balancing figure in the reconciliation.",
+    "Keep costs to sell separate from transport costs: transport reduces fair value itself.",
+    "Autumn 2026 MCQ (viii) on bearer plants, produce and livestock was one of the weakest; this topic offers easy marks with careful definitions."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Bearer plants such as tea bushes are accounted for under:",
+      "options": [
+        "IAS 41",
+        "IAS 2",
+        "IAS 16",
+        "IAS 40"
+      ],
+      "answer": 2,
+      "explanation": "Bearer plants are PPE under IAS 16. IAS 41 covers other biological assets, IAS 2 covers inventory, and IAS 40 covers investment property.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Biological assets within IAS 41 are measured at:",
+      "options": [
+        "Fair value less costs to sell",
+        "Cost less depreciation, always",
+        "The lower of cost and NRV",
+        "Replacement cost"
+      ],
+      "answer": 0,
+      "explanation": "IAS 41 uses fair value less costs to sell. Cost is only an exception when fair value is unreliable, lower of cost and NRV is IAS 2, and replacement cost is not used.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Milk from a dairy farm's cows, at the point of collection, is:",
+      "options": [
+        "A biological asset",
+        "Agricultural produce",
+        "Property, plant and equipment",
+        "A bearer plant"
+      ],
+      "answer": 1,
+      "explanation": "Milk is the harvested product of the cows, so it is agricultural produce. The cows are biological assets; milk is not PPE or a plant.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Tea leaves processed into packaged tea after harvest are accounted for under:",
+      "options": [
+        "IAS 41",
+        "IAS 16",
+        "IAS 40",
+        "IAS 2"
+      ],
+      "answer": 3,
+      "explanation": "After harvest, produce and processed products are inventory under IAS 2. IAS 41 stops at harvest, and IAS 16 and IAS 40 do not apply.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A gain arising on the birth of a calf is recognised in:",
+      "options": [
+        "Profit or loss",
+        "OCI",
+        "Deferred income",
+        "Nowhere; it is not recognised"
+      ],
+      "answer": 0,
+      "explanation": "IAS 41 recognises gains on initial recognition, including births, in profit or loss. OCI, deferral and non-recognition are wrong.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Dairy cows kept to produce milk over several years are:",
+      "options": [
+        "Bearer plants under IAS 16",
+        "Inventory",
+        "Property, plant and equipment",
+        "Biological assets under IAS 41"
+      ],
+      "answer": 3,
+      "explanation": "The bearer plant rule applies only to plants. Animals, including bearer animals, stay under IAS 41.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Apples growing on apple trees (which are bearer plants) at the reporting date are:",
+      "options": [
+        "Part of the bearer plant under IAS 16",
+        "Inventory",
+        "Biological assets under IAS 41",
+        "Not recognised until harvest"
+      ],
+      "answer": 2,
+      "explanation": "Produce growing on bearer plants is a biological asset under IAS 41 at FVLCTS. It is not part of the tree, it is not yet inventory, and it is recognised before harvest.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "At initial recognition, the fair value of a biological asset cannot be measured reliably. How is it measured?",
+      "options": [
+        "At nil",
+        "At cost less accumulated depreciation and impairment, until fair value becomes reliable",
+        "It is not recognised",
+        "At net realisable value"
+      ],
+      "answer": 1,
+      "explanation": "IAS 41's reliability exception uses cost less depreciation and impairment. Nil, non-recognition and NRV are not the rule.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Harvested produce has a fair value of Rs. 800,000, and costs to sell are Rs. 40,000. What is its cost under IAS 2?",
+      "options": [
+        "Rs. 800,000",
+        "Rs. 840,000",
+        "Rs. 40,000",
+        "Rs. 760,000"
+      ],
+      "answer": 3,
+      "explanation": "IAS 2 cost = FVLCTS at harvest = 800,000 − 40,000 = Rs. 760,000. The other options ignore or add the costs, or use only the costs.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Cattle are bought for Rs. 1,000,000, which is their fair value. Costs to sell are 3%. What is recognised on initial recognition?",
+      "options": [
+        "A gain of Rs. 30,000",
+        "A loss of Rs. 30,000",
+        "No gain or loss",
+        "A loss of Rs. 1,000,000"
+      ],
+      "answer": 1,
+      "explanation": "FVLCTS = 970,000, against cash of 1,000,000, so a loss of Rs. 30,000 is recognised. There is no gain, a loss does arise, and the full price is not lost.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "An unconditional government grant related to a biological asset measured at fair value less costs to sell is:",
+      "options": [
+        "Deferred over the asset's life",
+        "Deducted from the asset's carrying amount",
+        "Recognised in profit or loss when it becomes receivable",
+        "Recognised in OCI"
+      ],
+      "answer": 2,
+      "explanation": "IAS 41 recognises unconditional grants in profit or loss when receivable. Deferral and deduction are IAS 20 methods, and OCI is not used.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A herd's opening FVLCTS is Rs. 5,000,000. Purchases at FVLCTS are Rs. 1,200,000, the carrying amount of animals sold is Rs. 800,000, and closing FVLCTS is Rs. 6,100,000. What is the gain from the change in FVLCTS?",
+      "options": [
+        "Rs. 700,000",
+        "Rs. 1,100,000",
+        "Rs. 300,000",
+        "Rs. 1,900,000"
+      ],
+      "answer": 0,
+      "explanation": "6,100,000 − 5,000,000 − 1,200,000 + 800,000 = Rs. 700,000. The other answers leave out the purchases or the sales, or treat them with the wrong sign.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Indus Agro Limited has the following items. For each, state which standard applies and give a brief reason:\n(i) tea bushes on its estate; (ii) tea leaves still on the bushes at year end; (iii) tea leaves picked during the year; (iv) packaged tea in its warehouse; (v) a herd of dairy cows; (vi) milk collected from the cows; (vii) eucalyptus trees grown to be cut and sold as logs; (viii) the land on which the estate stands.",
+      "model_answer": "(i) **IAS 16**: tea bushes are bearer plants (they produce leaves over many years and are unlikely to be sold as produce).\n(ii) **IAS 41**: produce growing on a bearer plant is a biological asset, measured at FVLCTS.\n(iii) **IAS 41 at harvest, then IAS 2**: measured at FVLCTS when picked, which becomes the inventory cost.\n(iv) **IAS 2**: a product of processing after harvest.\n(v) **IAS 41**: living animals are biological assets; the bearer plant exception does not apply to animals.\n(vi) **IAS 41 at harvest, then IAS 2**: milk is agricultural produce.\n(vii) **IAS 41**: these trees will be harvested as produce (logs), so they are not bearer plants.\n(viii) **IAS 16**: land is outside IAS 41 (IAS 40 if it were held to earn rentals).",
+      "marking_points": [
+        {
+          "point": "Tea bushes: IAS 16 bearer plants",
+          "marks": 1
+        },
+        {
+          "point": "Leaves on bushes: IAS 41",
+          "marks": 1
+        },
+        {
+          "point": "Picked leaves: IAS 41 at harvest then IAS 2",
+          "marks": 1
+        },
+        {
+          "point": "Packaged tea: IAS 2",
+          "marks": 1
+        },
+        {
+          "point": "Dairy cows: IAS 41 (animals are never bearer plants)",
+          "marks": 1
+        },
+        {
+          "point": "Milk: produce, IAS 41 then IAS 2",
+          "marks": 1
+        },
+        {
+          "point": "Timber trees: IAS 41, not bearer plants",
+          "marks": 1
+        },
+        {
+          "point": "Land: IAS 16 (or IAS 40)",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Summarise the recognition and measurement rules of IAS 41 for biological assets and agricultural produce.",
+      "model_answer": "- **Recognition**: when the entity controls the asset as a result of past events, future benefits are probable, and fair value or cost can be measured reliably.\n- **Measurement**: biological assets are measured at **fair value less costs to sell** on initial recognition and at each reporting date; no depreciation.\n- **Gains and losses** on initial recognition and from changes in FVLCTS go to **profit or loss**.\n- **Agricultural produce** is measured at FVLCTS **at the point of harvest**, which becomes its cost under IAS 2.\n- **Exception**: if fair value cannot be measured reliably at initial recognition, use cost less accumulated depreciation and impairment until it can.",
+      "marking_points": [
+        {
+          "point": "Recognition criteria",
+          "marks": 1
+        },
+        {
+          "point": "FVLCTS at initial recognition and each reporting date, no depreciation",
+          "marks": 1
+        },
+        {
+          "point": "Gains and losses to profit or loss",
+          "marks": 1
+        },
+        {
+          "point": "Produce at FVLCTS at harvest, then IAS 2 cost",
+          "marks": 1
+        },
+        {
+          "point": "Cost exception when fair value is unreliable",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "Thar Goat Farms (year end 30 June 2026); costs to sell are 5% of fair value.\n- 1 July 2025: 200 goats, fair value Rs. 40,000 each.\n- 1 January 2026: 50 goats bought at Rs. 42,000 each (their fair value).\n- 30 kids were born during the year, with a fair value at birth of Rs. 10,000 each.\n- 31 March 2026: 20 goats were sold for net proceeds of Rs. 836,000 (equal to their FVLCTS at that date).\n- 30 June 2026: 230 adult goats with a fair value of Rs. 45,000 each; 30 kids with a fair value of Rs. 15,000 each.\nPrepare the reconciliation of the carrying amount of the herd and state the total effect on profit or loss.",
+      "model_answer": "| Rs. | |\n|---|---|\n| Opening FVLCTS (200 × 40,000 × 95%) | 7,600,000 |\n| Purchases at FVLCTS (50 × 42,000 × 95%) | 1,995,000 |\n| Births (30 × 10,000 × 95%) | 285,000 |\n| Sales (carrying amount) | (836,000) |\n| Gain from change in FVLCTS (balancing figure) | 1,216,000 |\n| **Closing FVLCTS ((230 × 45,000 + 30 × 15,000) × 95%)** | **10,260,000** |\n\n**Profit or loss**\n- Loss on initial recognition of purchases: 2,100,000 − 1,995,000 = **(105,000)**\n- Gain on births **285,000**\n- Gain from change in FVLCTS **1,216,000**\n- **Net gain = Rs. 1,396,000**\n\nCheck: 10,260,000 − 7,600,000 = 2,660,000 = cash paid 2,100,000 − cash received 836,000 + net gain 1,396,000.",
+      "marking_points": [
+        {
+          "point": "Opening FVLCTS Rs. 7,600,000",
+          "marks": 1
+        },
+        {
+          "point": "Purchases at FVLCTS Rs. 1,995,000",
+          "marks": 1
+        },
+        {
+          "point": "Loss on initial recognition Rs. 105,000",
+          "marks": 1
+        },
+        {
+          "point": "Births Rs. 285,000",
+          "marks": 1
+        },
+        {
+          "point": "Sales derecognised Rs. 836,000",
+          "marks": 1
+        },
+        {
+          "point": "Closing FVLCTS Rs. 10,260,000",
+          "marks": 2
+        },
+        {
+          "point": "Change in FVLCTS Rs. 1,216,000 (balancing)",
+          "marks": 1
+        },
+        {
+          "point": "Total profit effect Rs. 1,396,000",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliation format",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between a biological asset and agricultural produce?",
+    "Are mango trees under IAS 41 or IAS 16?",
+    "Is a dairy cow a bearer plant?",
+    "When does IAS 41 stop and IAS 2 start?",
+    "Do we depreciate cattle?",
+    "Why do we record a loss when we buy animals?",
+    "Where do fair value gains on livestock go?",
+    "What if we can't find a fair value for a plant?",
+    "How are government grants for crops treated?",
+    "Are transport costs part of costs to sell?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on bearer plants and agriculture (IAS 41 and IAS 16)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on the scope of agricultural produce at harvest: IAS 41 versus IAS 2",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on classifying bearer plants, produce and livestock (one of the weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "IAS 16 is listed with IAS 41 for this topic because bearer plants are tested together with agriculture in the 2026 MCQs; the syllabus list itself names only IAS 41.",
+    "The reliability exception and the grant rules (S3, S6) are written from general knowledge of IAS 41 and were not checked against the standard's text in this session.",
+    "Fair value measurement details (principal market, transport costs) rely on IFRS 13, which is not on the CAF 1 standards list.",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

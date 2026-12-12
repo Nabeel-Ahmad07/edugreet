@@ -1,0 +1,11 @@
+# Secrets and local data
+backend/.env
+backend/*.db
+backend/.venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+backend/backups/
+
+backend/data/IQSF_KB.zip

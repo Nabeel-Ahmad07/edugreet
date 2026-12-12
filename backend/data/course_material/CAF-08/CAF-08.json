@@ -1,0 +1,342 @@
+{
+  "course_code": "CAF-08",
+  "course_name": "Audit and Assurance Essentials",
+  "education_scheme": "ICAP Education Scheme 2025 (syllabus effective from Spring 2027)",
+  "syllabus_url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+  "exam_format": {
+    "duration_minutes": 195,
+    "total_marks": 100,
+    "passing_marks": null,
+    "question_types": [
+      "Paper-based exam written in black pen; all nine questions are compulsory (Spring 2026 and Autumn 2026 papers)",
+      "Duration is 3 hours 15 minutes, which includes 15 minutes of reading time",
+      "Question 1: multiple-choice questions worth 10 marks in total (1-2 marks each), answered on the first page of the answer script",
+      "Scenario-based written questions (about 5-16 marks) asking students to identify issues and explain them using the facts given",
+      "Audit procedure questions: state specific substantive procedures or tests of controls for a scenario",
+      "Ethics questions: identify threats to fundamental principles, explain them and judge their significance",
+      "Reporting questions: decide the effect on the auditor's report (type of opinion, emphasis of matter, material uncertainty section)",
+      "Short calculation and analysis inside written questions (for example materiality, going concern ratios, analytical procedure expectations)"
+    ]
+  },
+  "syllabus_sections": [
+    {
+      "section": "A",
+      "title": "Audit Framework, Regulations and Professional Ethics",
+      "weight_percent": "15-25",
+      "learning_outcomes": [
+        "A.a.1 (P1/T1): Describe the IAASB's history, vision, mission, objectives and functions",
+        "A.a.2: Discuss the types and scope of external audit and its built-in limitations",
+        "A.a.3: Discuss true and fair view, professional scepticism, professional judgement, accountability and stewardship",
+        "A.a.4: Discuss what management, those charged with governance and external auditors are each responsible for in relation to financial statements",
+        "A.b.1 (P1/T1): Discuss the objectives, elements, phases, types and levels of assurance engagements",
+        "A.b.2 (P1/T1): Describe non-assurance engagements such as preparing accounting records and financial statements, valuation work and recruitment services",
+        "A.b.3 (P1/T1): Introduce sustainability assurance engagements, their elements and objectives",
+        "A.b.4 (P1/T1): Explain what a material misstatement is and how it affects an assurance engagement",
+        "A.b.5 (P1/T1): Apply assurance procedures and automated tools",
+        "A.b.6 (P1/T1): Identify relevant and reliable evidence to support judgements and conclusions",
+        "A.b.7 (P1/T1): Explain how evidence that contradicts other evidence affects conclusions",
+        "A.b.8 (P1/T1): Explain how connected information affects an assurance engagement",
+        "A.b.9 (P1/T1): Judge whether enough appropriate evidence has been obtained and documented",
+        "A.c.1 (P1/T1): Discuss what an engagement letter is, why it matters and what it contains",
+        "A.c.2 (P1/T1): Discuss what to consider for recurring audits",
+        "A.c.3 (P1/T1): Discuss the preconditions for an audit and what to do if they are missing",
+        "A.d.1 (P1/T1): Explain why quality control matters in an audit and what it aims to achieve",
+        "A.d.2 (P1/T1): Explain quality procedures for accepting and continuing clients and engagements, performing the engagement and monitoring",
+        "A.e.1 (P2/T2): Discuss the rules on appointing, removing, paying, qualifying and disqualifying auditors",
+        "A.e.2 (P1/T1): Discuss the objectives, rights and duties of external auditors in relation to financial statements",
+        "A.f.1 (P2/T2): Discuss the fundamental principles and the threats to independence and objectivity",
+        "A.f.2 (P2/T2): Discuss threats and the safeguards that deal with them, for compliance with the fundamental principles and independence",
+        "A.f.3 (P2/T2): Explain what to consider before accepting a client or an engagement"
+      ]
+    },
+    {
+      "section": "B",
+      "title": "Planning and Risk Assessment",
+      "weight_percent": "15-20",
+      "learning_outcomes": [
+        "B.a.1 (P1/T1): Discuss why planning matters and what goes into the overall audit strategy and the detailed audit plan",
+        "B.a.2 (P1/T1): Discuss preliminary engagement activities",
+        "B.a.3 (P1/T1): Discuss extra points to consider in a first-year (initial) audit",
+        "B.a.4 (P1/T1): Describe the interim and final audit stages and the procedures done at each",
+        "B.b.1 (P1/T1): Discuss why audit documentation matters, including custody, ownership, confidentiality and retention",
+        "B.b.2 (P1/T1): Discuss permanent and current audit files, including automated and standardised working papers",
+        "B.b.3 (P1/T1): Discuss what decides the form and content of audit documentation",
+        "B.c.1 (P2/T2): Define audit risk and its components",
+        "B.c.2: Explain audit risk in a given scenario and how the auditor should respond",
+        "B.c.3: Explain why the auditor needs to understand the entity and its environment",
+        "B.c.4: Explain what the auditor needs to understand about the entity and its environment",
+        "B.c.5: Explain how the auditor gets that understanding",
+        "B.c.6: Explain the purpose of risk assessment procedures at the planning stage",
+        "B.c.7: Discuss what must be documented about risk assessment",
+        "B.d.1 (P2/T2): Explain materiality, qualitative materiality, revising materiality and performance materiality",
+        "B.d.2 (P2/T2): Explain how materiality is calculated",
+        "B.d.3 (P2/T2): Explain how materiality is used during the audit",
+        "B.d.4 (P2/T2): Discuss how materiality is documented",
+        "B.e.1 (P2/T2): Define fraud and error and explain how they differ",
+        "B.e.2 (P2/T2): Discuss the types of fraud",
+        "B.e.3 (P2/T2): Discuss what management, those charged with governance and the external auditor are each responsible for regarding fraud",
+        "B.e.4 (P2/T2): Discuss the auditor's risk assessment procedures for fraud",
+        "B.e.5 (P2/T2): Discuss how the auditor responds to fraud risk at the financial statement level",
+        "B.e.6 (P2/T2): Identify fraud risk factors in simple scenarios"
+      ]
+    },
+    {
+      "section": "C",
+      "title": "Audit Evidence and Internal Controls",
+      "weight_percent": "30-40",
+      "learning_outcomes": [
+        "C.a.1 (P1/T1): Define audit evidence and the ways of obtaining it",
+        "C.a.2 (P1/T1): Discuss what makes audit evidence sufficient and appropriate",
+        "C.a.3 (P1/T1): Explain the types of audit procedures",
+        "C.a.4 (P1/T1): Define financial statement assertions",
+        "C.b.1 (P2/T2): Define external confirmation and explain its types, methods and importance",
+        "C.b.2 (P2/T2): Discuss how external confirmations are planned and designed",
+        "C.b.3 (P2/T2): Discuss what to do with positive and negative replies from third parties",
+        "C.b.4 (P2/T2): Discuss what to do if management refuses to let the auditor send confirmation requests",
+        "C.b.5 (P2/T2): Discuss exceptions and the procedures to perform on them",
+        "C.c.1 (P2/T2): Explain analytical procedures and their types",
+        "C.c.2 (P2/T2): Discuss what to consider when using analytical procedures as substantive procedures",
+        "C.c.3 (P2/T2): Discuss the use of analytical procedures at planning and when forming the overall conclusion",
+        "C.c.4 (P2/T2): Interpret accounting ratios in relation to audit risk",
+        "C.d.1 (P2/T1): Explain audit sampling and why it is used",
+        "C.d.2 (P2/T1): Explain 100% testing and the techniques for selecting items, and the factors behind the choice",
+        "C.d.3 (P2/T1): Discuss statistical and non-statistical sampling",
+        "C.d.4 (P2/T1): Explain sampling risk and non-sampling risk",
+        "C.d.5 (P2/T1): Explain stratification",
+        "C.d.6 (P2/T1): Discuss misstatements and deviation rates, including expected and tolerable levels",
+        "C.d.7 (P2/T1): State the audit procedures to perform on the items selected",
+        "C.d.8 (P2/T1): Discuss projecting misstatements and evaluating the results of a sample",
+        "C.e.1: Explain audit procedures for profit or loss items (sales, cost of sales, payroll, bad debts, interest, operating expenses) and statement of financial position items (cash, fixed assets, receivables, payables, inventory, long-term loans, provisions and contingencies, equity)",
+        "C.e.2: Explain audit procedures that target the relevant assertions",
+        "C.f.1 (P2/T2): Explain internal control and its components",
+        "C.f.2 (P2/T2): Discuss the objectives and limitations of accounting and internal control systems",
+        "C.f.3 (P2/T2): Discuss ways of documenting internal control",
+        "C.f.4 (P2/T2): Explain how a walkthrough test differs from a test of controls",
+        "C.f.5 (P2/T2): Discuss internal controls in a small entity",
+        "C.f.6 (P2/T2): Explain the risks, controls and tests of controls for the main transaction cycles (sales, purchases, inventory, bank and cash, payroll, revenue and capital expenditure)",
+        "C.g.1 (P2/T2): Explain computer-assisted audit techniques, test data and audit software, with their pros and cons",
+        "C.g.2 (P2/T2): Describe general IT controls and application controls",
+        "C.g.3 (P1/T1): Explain data analytics and automated tools, with their pros and cons",
+        "C.h.1 (P2/T2): Discuss the internal audit function and what it does",
+        "C.h.2 (P2/T2): Explain how external and internal audit differ",
+        "C.h.3 (P2/T2): Explain how the work of internal auditors is evaluated and how direct assistance is used",
+        "C.h.4 (P2/T2): Explain areas where an auditor's expert can be used",
+        "C.h.5 (P2/T2): Explain how to assess an auditor's expert's competence, capability and objectivity",
+        "C.h.6 (P2/T2): Explain how to judge whether the expert's work is adequate",
+        "C.h.7 (P2/T2): Explain how an auditor's expert may be referred to in the auditor's report",
+        "C.i.1 (P2/T2): Describe related parties using simple examples",
+        "C.i.2 (P2/T2): Discuss how related party transactions can lead to risks of material misstatement",
+        "C.i.3 (P2/T2): Describe procedures to identify related parties and their transactions, and to respond to the risks"
+      ]
+    },
+    {
+      "section": "D",
+      "title": "Finalization and Reporting",
+      "weight_percent": "25-30",
+      "learning_outcomes": [
+        "D.a.1 (P2/T2): Explain the requirements on subsequent events and how the auditor responds",
+        "D.a.2 (P2/T2): Describe the auditor's duties for events up to the report date, facts found after the report date but before the statements are issued, and facts found after issue",
+        "D.b.1 (P2/T2): Explain written representations",
+        "D.b.2 (P2/T2): Discuss what to do when written representations may not be reliable",
+        "D.b.3 (P2/T2): Discuss what to do when management does not give a requested representation",
+        "D.b.4 (P2/T2): Explain the effect on the auditor's report in both cases",
+        "D.c.1 (P2/T2): Discuss the going concern assumption",
+        "D.c.2 (P2/T2): Discuss what management and the auditor are each responsible for regarding going concern",
+        "D.c.3 (P2/T2): Explain signs that an entity may not be a going concern",
+        "D.c.4 (P2/T2): Discuss going concern review procedures and the extra procedures when doubts arise",
+        "D.c.5 (P2/T2): Explain the effect on the auditor's report",
+        "D.d.1 (P2/T2): Discuss identified and uncorrected misstatements",
+        "D.d.2 (P2/T2): Discuss how these misstatements are evaluated",
+        "D.d.3 (P2/T2): Discuss their effect on the financial statements and the audit opinion",
+        "D.e.1 (P2/T2): Discuss unmodified and modified opinions",
+        "D.e.2 (P2/T2): Discuss what an auditor's report contains",
+        "D.e.3 (P2/T2): Discuss additional reporting responsibilities",
+        "D.e.4 (P2/T2): Discuss the format and content of key audit matters, emphasis of matter paragraphs and other matter paragraphs",
+        "D.e.5 (P2/T2): Discuss when emphasis of matter and other matter paragraphs are needed",
+        "D.e.6 (P2/T2): Discuss how these paragraphs relate to the rest of the report",
+        "D.e.7 (P2/T2): Discuss the effect of each type of opinion in scenario questions",
+        "D.f.1 (P1/T1): Discuss what a review engagement is and its scope",
+        "D.f.2 (P1/T1): Explain how a review engagement differs from an audit",
+        "D.f.3 (P1/T1): Discuss the procedures a practitioner performs in a review engagement",
+        "D.g.1 (P1/T1): Briefly explain sustainability reporting and disclosure requirements from an assurance point of view",
+        "D.g.2 (P1/T1): Briefly explain the ethical points to consider when giving assurance on sustainability reporting"
+      ]
+    }
+  ],
+  "topics": [
+    {"topic_id": "CAF-08-T01", "order": 1, "section": "A", "title": "Objective of an audit and assurance engagements (ISA 200)", "standards": ["ISA 200"], "est_hours": 8},
+    {"topic_id": "CAF-08-T02", "order": 2, "section": "A", "title": "Agreeing the terms of audit engagements (ISA 210)", "standards": ["ISA 210"], "est_hours": 4},
+    {"topic_id": "CAF-08-T03", "order": 3, "section": "A", "title": "Quality management (ISA 220)", "standards": ["ISA 220"], "est_hours": 4},
+    {"topic_id": "CAF-08-T04", "order": 4, "section": "A", "title": "Appointment, removal and qualification of auditors (Companies Act, 2017)", "standards": ["Companies Act, 2017 sections 246-251"], "est_hours": 4},
+    {"topic_id": "CAF-08-T05", "order": 5, "section": "A", "title": "Professional ethics and independence", "standards": ["ICAP Code of Ethics for Chartered Accountants (Revised 2024) sections 100-120 and 320"], "est_hours": 8},
+    {"topic_id": "CAF-08-T06", "order": 6, "section": "B", "title": "Planning and materiality (ISA 300 and ISA 320)", "standards": ["ISA 300", "ISA 320"], "est_hours": 7},
+    {"topic_id": "CAF-08-T07", "order": 7, "section": "B", "title": "Audit documentation (ISA 230)", "standards": ["ISA 230"], "est_hours": 4},
+    {"topic_id": "CAF-08-T08", "order": 8, "section": "B", "title": "Risk assessment and audit risk (ISA 315)", "standards": ["ISA 315 (Revised 2019)"], "est_hours": 7},
+    {"topic_id": "CAF-08-T09", "order": 9, "section": "B", "title": "Fraud (ISA 240)", "standards": ["ISA 240"], "est_hours": 5},
+    {"topic_id": "CAF-08-T10", "order": 10, "section": "C", "title": "Audit evidence and substantive procedures (ISA 500 and ISA 330)", "standards": ["ISA 500", "ISA 330", "ISA 501"], "est_hours": 8},
+    {"topic_id": "CAF-08-T11", "order": 11, "section": "C", "title": "External confirmations (ISA 505)", "standards": ["ISA 505"], "est_hours": 4},
+    {"topic_id": "CAF-08-T12", "order": 12, "section": "C", "title": "Analytical procedures (ISA 520)", "standards": ["ISA 520"], "est_hours": 4},
+    {"topic_id": "CAF-08-T13", "order": 13, "section": "C", "title": "Audit sampling (ISA 530)", "standards": ["ISA 530"], "est_hours": 5},
+    {"topic_id": "CAF-08-T14", "order": 14, "section": "C", "title": "Internal control and tests of controls", "standards": ["ISA 315 (Revised 2019)", "ISA 330"], "est_hours": 7},
+    {"topic_id": "CAF-08-T15", "order": 15, "section": "C", "title": "Computer-assisted audit techniques, IT controls and data analytics", "standards": [], "est_hours": 3},
+    {"topic_id": "CAF-08-T16", "order": 16, "section": "C", "title": "Using the work of others (ISA 610 and ISA 620)", "standards": ["ISA 610 (Revised 2013)", "ISA 620"], "est_hours": 3},
+    {"topic_id": "CAF-08-T17", "order": 17, "section": "C", "title": "Related parties", "standards": ["ISA 550"], "est_hours": 3},
+    {"topic_id": "CAF-08-T18", "order": 18, "section": "D", "title": "Completion: subsequent events, going concern and written representations", "standards": ["ISA 560", "ISA 570 (Revised)", "ISA 580"], "est_hours": 12},
+    {"topic_id": "CAF-08-T19", "order": 19, "section": "D", "title": "Evaluation of misstatements (ISA 450)", "standards": ["ISA 450"], "est_hours": 4},
+    {"topic_id": "CAF-08-T20", "order": 20, "section": "D", "title": "The auditor's report (ISA 700, 705 and 706)", "standards": ["ISA 700 (Revised)", "ISA 701", "ISA 705 (Revised)", "ISA 706 (Revised)"], "est_hours": 10},
+    {"topic_id": "CAF-08-T21", "order": 21, "section": "D", "title": "Review engagements (ISRE 2400)", "standards": ["ISRE 2400"], "est_hours": 3},
+    {"topic_id": "CAF-08-T22", "order": 22, "section": "D", "title": "Sustainability reporting and assurance", "standards": ["ISSA 5000"], "est_hours": 3}
+  ],
+  "past_paper_analysis": [
+    {
+      "topic_id": "CAF-08-T01",
+      "sessions_tested": ["Spring 2026 Q1(iii) (1 mark)", "Autumn 2026 Q4(b) (5 marks)"],
+      "typical_marks": "1-mark MCQ to 5 marks",
+      "how_it_is_tested": "An MCQ on which engagements meet the definition of an assurance engagement. A written part on what 'true and fair' means and why an audit gives only reasonable assurance; examiners said students wrongly treated true and fair as 'free of all errors' and left out estimates, judgement and materiality."
+    },
+    {
+      "topic_id": "CAF-08-T02",
+      "sessions_tested": ["Spring 2026 Q1(iv) (1 mark)", "Spring 2026 Q4(a) (4 marks)"],
+      "typical_marks": "1-4 marks",
+      "how_it_is_tested": "An MCQ on what an engagement letter must contain, and a written part on how the engagement letter helps reduce the expectation gap. Examiners said students described the letter instead of linking it to the expectation gap."
+    },
+    {
+      "topic_id": "CAF-08-T03",
+      "sessions_tested": [],
+      "typical_marks": "Not tested on its own in the 2026 papers",
+      "how_it_is_tested": "Not tested as a separate question in Spring 2026 or Autumn 2026. ISA 220 was referred to alongside ethics in Spring 2026 Q3."
+    },
+    {
+      "topic_id": "CAF-08-T04",
+      "sessions_tested": ["Autumn 2026 Q1(iv) (1 mark)"],
+      "typical_marks": "1-mark MCQ",
+      "how_it_is_tested": "An MCQ on the Companies Act, 2017 rules for removing and replacing auditors."
+    },
+    {
+      "topic_id": "CAF-08-T05",
+      "sessions_tested": ["Spring 2026 Q3 (9 marks)", "Autumn 2026 Q3 (11 marks)"],
+      "typical_marks": "9-11 marks",
+      "how_it_is_tested": "Scenarios asking students to identify threats to the fundamental principles, explain each one using the facts and judge how significant it is (Autumn 2026 used a case of staff uploading client data to an unapproved AI tool). Examiners said answers were generic, reused one explanation for several threats, and added safeguards when they were not asked for."
+    },
+    {
+      "topic_id": "CAF-08-T06",
+      "sessions_tested": ["Spring 2026 Q1(v) (2 marks)", "Autumn 2026 Q4(a) (4 marks)"],
+      "typical_marks": "2-4 marks",
+      "how_it_is_tested": "Setting overall and performance materiality at planning, and explaining the factors behind choosing a materiality benchmark. Examiners said students listed percentages instead of explaining the factors (users, stability of the figure, how the entity is financed)."
+    },
+    {
+      "topic_id": "CAF-08-T07",
+      "sessions_tested": [],
+      "typical_marks": "Not tested in the 2026 papers",
+      "how_it_is_tested": "Not tested as a separate question in Spring 2026 or Autumn 2026."
+    },
+    {
+      "topic_id": "CAF-08-T08",
+      "sessions_tested": ["Spring 2026 Q4(b) (5 marks)", "Autumn 2026 Q2 (10 marks)", "Autumn 2026 Q1(vi) (1 mark)"],
+      "typical_marks": "1-mark MCQ to 10 marks",
+      "how_it_is_tested": "Identifying business risks and the risks of material misstatement they create from a scenario (inventory, supplier rebates, loan covenant breach, cash flow), understanding the entity, and how audit risk components affect sample sizes. Examiners said students mixed up business risks and risks of material misstatement."
+    },
+    {
+      "topic_id": "CAF-08-T09",
+      "sessions_tested": ["Spring 2026 Q2 (9 marks)", "Autumn 2026 Q8(b) (5 marks)"],
+      "typical_marks": "5-9 marks",
+      "how_it_is_tested": "Identifying fraud risk factors in a scenario and explaining why the facts create them, and responding to fraud risk raised by a whistle-blower (experienced staff, unpredictable procedures, journal entry testing, management override)."
+    },
+    {
+      "topic_id": "CAF-08-T10",
+      "sessions_tested": ["Spring 2026 Q1(ii) (1 mark)", "Spring 2026 Q5(a)(ii) (3 marks)", "Spring 2026 Q5(b)(i) (4 marks)", "Spring 2026 Q6 (10 marks)", "Autumn 2026 Q6(b) (8 marks)"],
+      "typical_marks": "3-10 marks",
+      "how_it_is_tested": "Stating specific procedures for a scenario: inventory count evidence and count differences, abnormal production costs in cost of goods sold, and tests of details and cut-off for subscription revenue. Examiners said students gave general procedures that were not tied to the scenario."
+    },
+    {
+      "topic_id": "CAF-08-T11",
+      "sessions_tested": ["Autumn 2026 Q9 (14 marks)"],
+      "typical_marks": "14 marks",
+      "how_it_is_tested": "Evaluating the replies to receivable confirmations from four customers and recommending procedures for each exception (possible set-off, overstated revenue, cut-off and transfer of control, a small but suspicious difference)."
+    },
+    {
+      "topic_id": "CAF-08-T12",
+      "sessions_tested": ["Autumn 2026 Q6(a) (7 marks)"],
+      "typical_marks": "7 marks",
+      "how_it_is_tested": "Evaluating a substantive analytical procedure on subscription revenue: reliability of the source of the expectation, how precise the expectation is, setting the acceptable difference in advance, and deferred revenue. Only 4% of students passed this question."
+    },
+    {
+      "topic_id": "CAF-08-T13",
+      "sessions_tested": ["Spring 2026 Q5(b)(ii) (4 marks)", "Autumn 2026 Q1(ii) (2 marks)"],
+      "typical_marks": "2-4 marks",
+      "how_it_is_tested": "Whether a misstatement found in a sample should be projected to the population or treated as an anomaly, and how cancelled items, missing evidence and replacement items are handled in a test of controls."
+    },
+    {
+      "topic_id": "CAF-08-T14",
+      "sessions_tested": ["Spring 2026 Q5(a)(i) (6 marks)", "Autumn 2026 Q1(i) (2 marks)"],
+      "typical_marks": "2-6 marks",
+      "how_it_is_tested": "Identifying weaknesses in inventory count controls and explaining their effect on the reliability of the count, and an MCQ on supplier master-data controls, payment redirection fraud and segregation of duties."
+    },
+    {
+      "topic_id": "CAF-08-T15",
+      "sessions_tested": [],
+      "typical_marks": "Not tested in the 2026 papers",
+      "how_it_is_tested": "Not tested as a separate question in Spring 2026 or Autumn 2026."
+    },
+    {
+      "topic_id": "CAF-08-T16",
+      "sessions_tested": ["Spring 2026 Q1(vii) (2 marks)"],
+      "typical_marks": "2-mark MCQ",
+      "how_it_is_tested": "An MCQ on assessing the competence and objectivity of internal auditors before relying on their work."
+    },
+    {
+      "topic_id": "CAF-08-T17",
+      "sessions_tested": ["Spring 2026 Q7 (10 marks)"],
+      "typical_marks": "10 marks",
+      "how_it_is_tested": "A related party transfer of a development project: spotting the audit issues (an unusual transaction outside the normal course of business) and stating substantive procedures such as checking transfer of control, the carrying amount, the consideration and the valuation report."
+    },
+    {
+      "topic_id": "CAF-08-T18",
+      "sessions_tested": ["Spring 2026 Q1(vi) (2 marks)", "Spring 2026 Q9 (16 marks)", "Autumn 2026 Q1(vii) (1 mark)", "Autumn 2026 Q7(a) (9 marks)", "Autumn 2026 Q8(a) (6 marks)"],
+      "typical_marks": "1-2 mark MCQs to 16 marks",
+      "how_it_is_tested": "Going concern analysis using profitability, liquidity and gearing indicators plus going concern procedures; deciding whether a subsequent event is adjusting (an insurance claim rejected after year end because of a condition at year end); and management refusing to give a written representation. Examiners said students did not reach a clear conclusion."
+    },
+    {
+      "topic_id": "CAF-08-T19",
+      "sessions_tested": ["Autumn 2026 Q1(iii) (2 marks)"],
+      "typical_marks": "2-mark MCQ",
+      "how_it_is_tested": "An MCQ on comparing uncorrected misstatements with materiality, both one by one and in total."
+    },
+    {
+      "topic_id": "CAF-08-T20",
+      "sessions_tested": ["Spring 2026 Q8 (10 marks)", "Autumn 2026 Q5 (6 marks)", "Autumn 2026 Q7(b) (5 marks)"],
+      "typical_marks": "5-10 marks",
+      "how_it_is_tested": "Deciding the effect on the auditor's report from a scenario: a change from the cost to the revaluation model, lost records (scope limitation), wrongly capitalised development costs, and an insurance claim matter. Examiners said students wrongly called a limitation pervasive and gave several possible opinions instead of one."
+    },
+    {
+      "topic_id": "CAF-08-T21",
+      "sessions_tested": ["Autumn 2026 Q1(v) (1 mark)"],
+      "typical_marks": "1-mark MCQ",
+      "how_it_is_tested": "An MCQ on inquiries about related party and unusual transactions, which the extracted paper linked to ISRE 2400."
+    },
+    {
+      "topic_id": "CAF-08-T22",
+      "sessions_tested": ["Spring 2026 Q1(i) (1 mark)"],
+      "typical_marks": "1-mark MCQ",
+      "how_it_is_tested": "An MCQ on whether criteria are suitable in a sustainability assurance engagement, and the presumption that they are suitable."
+    }
+  ],
+  "unverified": [
+    "Passing marks: not stated in the syllabus. The CAF General Examination Guidance and Specific Guidance PDFs are behind the ICAP student login and could not be read.",
+    "Exam format (195 minutes including 15 minutes reading time, 100 marks, nine compulsory questions, Q1 as MCQs) is taken from the Spring 2026 and Autumn 2026 papers. It is not confirmed for Spring 2027.",
+    "The syllabus URL in the brief opens an older document labelled Autumn 2025, which names the paper 'Audit and Assurance' and gives section C 45-55% and section D 10-15%. This file uses the Education Scheme 2025 syllabus for Spring 2027, where C is 30-40% and D is 25-30%.",
+    "est_hours per topic are my own split of the official section teaching hours (A: 25-30, B: 20-25, C: 35-40, D: 30-35, total 110-130). ICAP does not give hours per topic.",
+    "Title changed from the brief: 'Quality management (ISQM 1 and ISA 220)' became 'Quality management (ISA 220)', because ISQM 1 is not in the CAF 8 syllabus reference list; the syllabus covers quality through ISA 220.",
+    "ISA 550 Related Parties is not in the syllabus reference list as extracted, even though related parties are learning outcomes C.i.1-3. ISA 550 is listed for topic T17 because it is the standard on this subject; please confirm.",
+    "ISSA 5000 is not in the syllabus reference list as extracted, but sustainability assurance is in outcomes A.b.3 and D.g.1-2 and was tested in Spring 2026 Q1(i). Please confirm.",
+    "Topic T22 (sustainability) covers outcomes from both section A (A.b.3) and section D (D.g); it has been placed in section D.",
+    "Topic T15 has no ISA listed because the syllabus names no standard for CAATs, IT controls and data analytics.",
+    "The proficiency and testing levels for outcomes A.a.2-A.a.4, B.c.2-B.c.7 and C.e.1-C.e.2 were missing from the extracted syllabus text and are left out.",
+    "Autumn 2026 Q1(v) was described in the extracted paper as citing ISRE 2400 for related-party inquiries; it is mapped to T21, but it may belong to T17.",
+    "Topics added from the syllabus that were not in the brief's list: T02 terms of engagement (A.c), T04 appointment and removal of auditors (A.e), T11 external confirmations (C.b), T12 analytical procedures (C.c), T15 CAATs and IT controls (C.g), T16 using the work of others (C.h), T17 related parties (C.i), T19 evaluation of misstatements (D.d), T21 review engagements (D.f), T22 sustainability (A.b.3, D.g).",
+    "ISA 701 (key audit matters) is added to topic T20 because the syllabus lists it and outcome D.e.4 covers key audit matters.",
+    "CAF 8 Study Text, MCQ practice book, Model Exam Paper and CAF Examinable Editions document are behind the ICAP student login and were not read.",
+    "Past paper and examiner comment details were read through an automated text extract of the PDFs.",
+    "Only two Scheme 2025 sessions (Spring 2026, Autumn 2026) are published, so the past paper analysis covers two papers only."
+  ]
+}

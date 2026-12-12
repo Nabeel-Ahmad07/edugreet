@@ -1,0 +1,551 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T19",
+  "order": 19,
+  "section": "D",
+  "title": "Evaluation of misstatements (ISA 450)",
+  "standards": [
+    "ISA 450"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "D.d.1 (P2/T2): Discuss identified and uncorrected misstatements",
+    "D.d.2 (P2/T2): Discuss how these misstatements are evaluated",
+    "D.d.3 (P2/T2): Discuss their effect on the financial statements and the audit opinion"
+  ],
+  "summary": "This topic covers ISA 450: types of misstatement (factual, judgemental and projected), the clearly trivial threshold and accumulation, revising the audit plan when misstatements approach materiality, communicating misstatements and requesting their correction, evaluating uncorrected misstatements individually and in aggregate (including qualitative factors, prior-period effects and offsetting), communication with TCWG, written representations, documentation, and the effect on the opinion. Autumn 2026 tested aggregation against materiality.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Misstatements: definitions and accumulation",
+      "content": "A **misstatement** is a difference between the amount, classification, presentation or disclosure of a reported item and what the applicable financial reporting framework requires. Misstatements can arise from **error or fraud** (D.d.1).\n\n**Three types of misstatement**\n\n| Type | Meaning | Example |\n|---|---|---|\n| **Factual** | Misstatements about which there is **no doubt** | A supplier invoice recorded twice; depreciation calculated with the wrong rate; inventory counted but not recorded |\n| **Judgemental** | Differences arising from management's **judgements** about estimates that the auditor considers **unreasonable**, or the selection or application of accounting policies the auditor considers **inappropriate** | The allowance for doubtful debts is Rs. 3m lower than the auditor's reasonable range; the warranty provision uses unrealistic assumptions |\n| **Projected** | The auditor's **best estimate** of misstatements in a population, by projecting misstatements found in a **sample** (T13) | A 2% error rate in a sample of sales invoices, projected to the whole population |\n\n**Accumulation**\n\n- The auditor **accumulates** all misstatements identified during the audit, **other than** those that are **clearly trivial**.\n- **Clearly trivial** means of a wholly different (smaller) order of magnitude than materiality, and inconsequential whether taken individually or in aggregate, judged by size, nature or circumstances. A typical threshold is set at planning (T06).\n- If there is any **doubt** about whether an item is clearly trivial, it is **not** clearly trivial.\n\n**Why separate the types?** It helps management and TCWG understand the nature of the misstatements, and helps the auditor decide what action to request. Factual items can simply be corrected, judgemental items need discussion, and projected items need investigation of the population.\n\n**Misstatements in disclosures** (including qualitative disclosures, such as missing related-party information) are also misstatements and are accumulated.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Considering identified misstatements as the audit progresses",
+      "content": "**Revising the audit strategy and plan**\n\nThe auditor determines whether the overall audit strategy and audit plan need to be **revised** if:\n\n1. the **nature** of identified misstatements and the **circumstances** in which they occurred indicate that **other misstatements may exist** which, together with those already found, could be **material**. For example, a misstatement caused by a **breakdown in internal control**, or by inappropriate assumptions or methods applied widely, suggests a wider problem; or\n2. the **aggregate** of misstatements accumulated during the audit **approaches materiality**. Then there may be more than an acceptably low risk that possible **undetected** misstatements, added to those found, exceed materiality.\n\n**Example:** misstatements found so far total Rs. 2.6m, and overall materiality is Rs. 3m. Undetected misstatements could easily push the total above Rs. 3m. The auditor should consider **extending** procedures or **lowering performance materiality**, and ask management to investigate.\n\n**Management examining a class of transactions**\n\nIf, at the auditor's request, management has examined a class of transactions, account balance or disclosure and **corrected** the misstatements found, the auditor performs **additional procedures** to determine whether misstatements **remain**.\n\n**Linking to sampling and risk**\n\n- A **projected** misstatement that is close to **tolerable misstatement** means the auditor should consider a larger sample or alternative procedures (T13).\n- **Systematic** errors (for example a wrong price list) usually call for management to investigate the whole population.\n- Misstatements involving **fraud** call for reassessing the risk of fraud (T09) and the reliability of evidence, even if they are small.\n\n**Documentation:** keep a **schedule of misstatements** from the start of the audit, updated as findings arise, showing each item's type, amount, and effect on the statement of financial position and profit or loss.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Communication and correction of misstatements",
+      "content": "**Communication with management**\n\nThe auditor **communicates on a timely basis** all misstatements accumulated during the audit to the **appropriate level of management**, unless prohibited by law or regulation, and **requests management to correct** them (D.d.2).\n\n**Why ask management to correct all misstatements (even immaterial ones)?**\n\n- Management is responsible for the FS and should want them to be accurate.\n- It reduces the risk that the **aggregate** of uncorrected misstatements, including undetected ones, becomes material.\n- It reduces the risk of misstatements **carrying forward** into future periods.\n\n**By type**\n\n| Type | Request |\n|---|---|\n| Factual | **Correct** the item |\n| Judgemental | **Reconsider** the estimate or policy, and support it |\n| Projected | **Examine** the class of transactions or balance to identify and correct the actual misstatements |\n\n**If management refuses to correct some or all of the misstatements**\n\n- The auditor obtains an **understanding of management's reasons** for not making the corrections.\n- The auditor takes that understanding into account when evaluating whether the **FS as a whole** are free from material misstatement, and considers the qualitative aspects of the entity's accounting practices, including signs of possible **bias** in management's judgements.\n\n**Example:** management refuses to correct a Rs. 1.5m receivables overstatement, saying \"it's below materiality\". The auditor should ask why, consider whether other judgements show a **pattern** of bias (all errors increase profit), and evaluate it with the other uncorrected misstatements.\n\n**Communication with TCWG** (S5) is also required for uncorrected misstatements.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Evaluating the effect of uncorrected misstatements",
+      "content": "**Step 1: reassess materiality.** Before evaluating uncorrected misstatements, the auditor reassesses materiality (ISA 320) to confirm that it is still appropriate in the light of the entity's **actual** financial results. It is **never** increased just to avoid a modified opinion.\n\n**Step 2: evaluate individually and in aggregate.** The auditor determines whether uncorrected misstatements are **material**, individually or in aggregate, considering (D.d.2–D.d.3):\n\n- the **size and nature** of the misstatements, both in relation to **particular** classes of transactions, balances or disclosures and to the **FS as a whole**, and the particular **circumstances** of their occurrence, and\n- the effect of uncorrected misstatements related to **prior periods** on the current period's classes, balances and disclosures, and on the FS as a whole.\n\n**Qualitative factors.** A misstatement **below** materiality may still be **material** because it:\n\n- affects compliance with **loan covenants** or regulatory requirements,\n- **turns a profit into a loss**, or affects trends or **ratios** important to users,\n- increases **management compensation** (bonuses),\n- relates to **related parties** or **fraud**, or\n- affects the **segment** information or a key **disclosure**.\n\n**Offsetting.** It is generally **not appropriate to offset** an individually **material** misstatement against another misstatement (for example a material overstatement of revenue against an overstatement of expenses), because the FS would still be materially misstated in specific items. **Classification** misstatements may be judged immaterial when they do not affect key ratios or trends.\n\n**Autumn 2026 Q1(iii) (2 marks):** an MCQ on evaluating uncorrected misstatements against materiality and their **aggregation**.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Communication with TCWG, written representations and documentation",
+      "content": "**Communication with those charged with governance**\n\nThe auditor communicates with TCWG:\n\n- the **uncorrected misstatements** and their **effect**, individually or in aggregate, on the opinion,\n- **material** uncorrected misstatements **individually** identified, with a request that they be **corrected**, and\n- the effect of uncorrected misstatements related to **prior periods**.\n\n**Purpose:** TCWG oversee financial reporting, so they should know which misstatements management has refused to correct, and the possible consequences for the auditor's report. This gives them a chance to require management to make the corrections.\n\n**Written representations**\n\nThe auditor requests a written representation from management (and TCWG where appropriate) that they believe the effects of uncorrected misstatements are **immaterial**, individually and in aggregate, to the FS as a whole. A **summary** of the uncorrected misstatements is **included in, or attached to**, the representation letter.\n\nManagement may add that it does **not agree** that certain items are misstatements, and give its reasons. This does **not** change the auditor's own evaluation.\n\n**Documentation**\n\nThe auditor documents:\n\n1. the amount below which misstatements are regarded as **clearly trivial**,\n2. **all misstatements accumulated** during the audit, and whether they have been **corrected**, and\n3. the auditor's **conclusion** on whether uncorrected misstatements are **material**, individually or in aggregate, and the **basis** for that conclusion.\n\n**A typical schedule of uncorrected misstatements** shows, for each item: a description, the type (factual, judgemental or projected), the effect on profit or loss, and the effect on the SOFP (assets, liabilities, equity), with totals compared with materiality.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Effect on the auditor's opinion",
+      "content": "After the evaluation, the auditor decides the **form of opinion** (D.d.3; see T20 for ISA 705).\n\n| Conclusion | Opinion |\n|---|---|\n| Uncorrected misstatements **not material**, individually or in aggregate | **Unmodified** |\n| Uncorrected misstatements **material** but **not pervasive** | **Qualified** (\"except for\") |\n| Uncorrected misstatements **material and pervasive** | **Adverse** |\n\n**Pervasive** effects are those that, in the auditor's judgement:\n\n- are **not confined** to specific elements, accounts or items of the FS,\n- if confined, represent (or could represent) a **substantial proportion** of the FS, or\n- in relation to **disclosures**, are **fundamental** to users' understanding of the FS.\n\n**Worked illustration**\n\nMateriality: Rs. 5m. Uncorrected misstatements:\n\n- inventory overstated by Rs. 3.0m (factual),\n- doubtful debt allowance understated by Rs. 1.5m (judgemental),\n- projected sales cut-off error, overstated by Rs. 1.2m.\n\nTotal effect on profit = 3.0 + 1.5 + 1.2 = **Rs. 5.7m overstatement**, which is **above** materiality. If management will not correct them, the FS are materially misstated. The effect is confined to inventory, receivables and revenue and is not a substantial proportion of the FS, so the opinion is likely to be **qualified**.\n\nIf management corrects the inventory error only, the remaining Rs. 2.7m is **below** Rs. 5m. Then check the **qualitative** factors (for example a covenant or bonus threshold) before concluding that the opinion can be unmodified.\n\n**Remember:** undetected misstatements may also exist, so an aggregate close to materiality needs care, even if it is technically below it.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Misstatement",
+      "definition": "A difference between a reported item and what the applicable framework requires, in amount, classification, presentation or disclosure."
+    },
+    {
+      "term": "Factual misstatement",
+      "definition": "A misstatement about which there is no doubt."
+    },
+    {
+      "term": "Judgemental misstatement",
+      "definition": "A difference arising from an estimate the auditor considers unreasonable, or a policy considered inappropriate."
+    },
+    {
+      "term": "Projected misstatement",
+      "definition": "The auditor's best estimate of misstatement in a population, projected from a sample."
+    },
+    {
+      "term": "Clearly trivial",
+      "definition": "Misstatements of a much smaller order than materiality, inconsequential individually and in aggregate; not accumulated."
+    },
+    {
+      "term": "Uncorrected misstatements",
+      "definition": "Misstatements accumulated by the auditor that management has not corrected."
+    },
+    {
+      "term": "Aggregation",
+      "definition": "Adding misstatements together to judge their combined effect on the FS."
+    },
+    {
+      "term": "Pervasive",
+      "definition": "Effects not confined to specific items, or a substantial proportion of the FS, or fundamental to users' understanding."
+    },
+    {
+      "term": "Schedule of uncorrected misstatements",
+      "definition": "A summary of uncorrected misstatements and their effects, attached to the representation letter and evaluated against materiality."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Types of misstatement",
+      "content": "**Factual** (no doubt) • **Judgemental** (unreasonable estimates or inappropriate policies) • **Projected** (from samples)",
+      "when_to_use": "Classifying misstatements."
+    },
+    {
+      "name": "Evaluation steps",
+      "content": "1. Reassess materiality on actual results\n2. Total uncorrected misstatements (current + prior-period effects)\n3. Compare individually and in aggregate with materiality\n4. Consider qualitative factors\n5. Do not offset material items\n6. Communicate with TCWG; obtain written representations\n7. Decide the opinion",
+      "when_to_use": "Completion-stage evaluation."
+    },
+    {
+      "name": "Opinion decision",
+      "content": "Not material → unmodified\n\nMaterial, not pervasive → qualified\n\nMaterial and pervasive → adverse",
+      "when_to_use": "Linking evaluation to the report."
+    },
+    {
+      "name": "Schedule layout",
+      "content": "| Item | Type | P&L effect Dr/(Cr) | SOFP effect Dr/(Cr) |\n|---|---|---|---|\n| … | Factual / Judgemental / Projected | X | X |\n| **Total** | | X | X |\n| Materiality | | X | |",
+      "when_to_use": "Presenting uncorrected misstatements."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "During the audit of Kamran Foods Limited, these misstatements were found: (a) a Rs. 450,000 supplier invoice posted twice; (b) the warranty provision is Rs. 2m lower than the auditor's independent estimate, because management used an unrealistically low claims rate; (c) testing a sample of sales invoices found a 1.5% overstatement, which projects to Rs. 1.8m for the population; (d) a Rs. 3,000 rounding difference in petty cash (materiality Rs. 6m; clearly trivial threshold Rs. 300,000). Classify each, and state what the auditor should do.",
+      "solution_steps": [
+        "(a) Factual: there is no doubt. Accumulate it, and request correction.",
+        "(b) Judgemental: an unreasonable estimate. Accumulate the difference from the auditor's estimate (or from the nearest point of the auditor's range), and ask management to reconsider and support the assumptions.",
+        "(c) Projected: a best estimate from a sample. Accumulate it, and ask management to examine the sales population to identify and correct the actual errors.",
+        "(d) Clearly trivial (well below Rs. 300,000 and inconsequential): not accumulated.",
+        "Overall: record (a) to (c) on the schedule of misstatements, communicate them to appropriate management, and evaluate the uncorrected total (Rs. 4.25m) against materiality of Rs. 6m, considering qualitative factors."
+      ],
+      "final_answer": "(a) Factual; (b) judgemental; (c) projected; (d) clearly trivial and not accumulated. Request correction or investigation of (a) to (c), and evaluate the uncorrected total (Rs. 4.25m) against materiality of Rs. 6m.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Uncorrected misstatements at Pak Plastics Limited (materiality Rs. 8m; profit before tax Rs. 160m):\n- inventory overstated by Rs. 4m (factual),\n- accrued expenses understated by Rs. 2.5m (factual),\n- allowance for doubtful debts understated by Rs. 2m (judgemental),\n- revenue cut-off: projected overstatement of Rs. 1m.\nManagement refuses all corrections, saying each item is below materiality. Evaluate the uncorrected misstatements and state the action.",
+      "solution_steps": [
+        "Each item is below the Rs. 8m materiality individually.",
+        "Aggregate effect on profit = 4 + 2.5 + 2 + 1 = Rs. 9.5m overstatement, which exceeds materiality of Rs. 8m.",
+        "All four items overstate profit, a pattern that may indicate management bias.",
+        "Before concluding, reassess materiality on the actual results (5% of 160m = Rs. 8m, so it is still appropriate). Consider any prior-period uncorrected misstatements.",
+        "Action: obtain management's reasons for refusing; communicate the uncorrected misstatements and their effect to TCWG, requesting correction; obtain written representations with the schedule attached.",
+        "Opinion: if they remain uncorrected, the FS are materially misstated. The effect is confined to specific items (inventory, accruals, receivables, revenue) and is not a substantial proportion of the FS, so the opinion is qualified ('except for').",
+        "Second check: 4.0 + 2.5 = 6.5; 6.5 + 2.0 = 8.5; 8.5 + 1.0 = 9.5 > 8.0 ✓."
+      ],
+      "final_answer": "Individually immaterial, but in aggregate Rs. 9.5m exceeds materiality of Rs. 8m, and the items show a profit-increasing bias. Communicate with TCWG; if uncorrected, issue a qualified opinion.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Uncorrected misstatements at Crown Logistics Limited (materiality Rs. 10m; profit before tax Rs. 12m; a loan covenant requires PBT of at least Rs. 8m):\n- revenue overstated by Rs. 6m (factual),\n- expenses overstated by Rs. 5m (a duplicate expense accrual, factual),\n- a lease liability of Rs. 4m classified as non-current instead of current,\n- the opening balance effect of last year's uncorrected Rs. 3m inventory overstatement, which reduced this year's profit when it reversed.\nManagement says that 'revenue and expenses offset, so the net effect is only Rs. 1m'. Evaluate.",
+      "solution_steps": [
+        "Offsetting: the revenue overstatement (Rs. 6m) and the expense overstatement (Rs. 5m) are separate errors. Netting them hides misstatements in specific line items. Although the net profit effect is Rs. 1m, revenue (a key figure) is overstated by Rs. 6m. Evaluate each individually; it is generally inappropriate to offset.",
+        "Profit effect of current-year items: −6m (revenue) + 5m (expenses) = −1m, so profit is overstated by Rs. 1m.",
+        "Prior-period effect: last year's Rs. 3m inventory overstatement reversed this year, reducing this year's profit by Rs. 3m. Correcting it (through opening retained earnings) would increase this year's profit by Rs. 3m. Consider the prior-period effects as ISA 450 requires.",
+        "Qualitative factor: PBT of Rs. 12m is close to the Rs. 8m covenant, so any misstatement affecting whether PBT is above Rs. 8m is material by nature. Here the net effect does not push PBT below Rs. 8m, but users rely on revenue and covenant compliance.",
+        "Classification: the Rs. 4m lease liability misclassified as non-current affects the current ratio and liquidity disclosures. Evaluate its effect on covenants and ratios; it may be material by nature even with no profit effect.",
+        "Action: reject the offsetting argument; request correction of all items; communicate with TCWG; obtain written representations with the schedule attached.",
+        "Opinion: if the revenue misstatement (material to revenue, and affecting key users' measures) or the classification error is judged material and remains uncorrected, issue a qualified opinion (not pervasive). Otherwise, document why the items are immaterial."
+      ],
+      "final_answer": "Do not offset the Rs. 6m revenue and Rs. 5m expense errors. Consider the prior-period reversal, the covenant sensitivity and the classification error's effect on ratios. Request corrections and communicate with TCWG; a qualified opinion is likely if material items remain.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Evaluating misstatements only individually.",
+      "correct_way": "Aggregate all uncorrected misstatements, including the effects of prior periods."
+    },
+    {
+      "mistake": "Increasing materiality at the end of the audit to avoid modifying the opinion.",
+      "correct_way": "Reassess it on actual results only; never raise it simply to absorb errors."
+    },
+    {
+      "mistake": "Offsetting material overstatements of income and expenses.",
+      "correct_way": "Evaluate each individually; offsetting material items is generally inappropriate."
+    },
+    {
+      "mistake": "Ignoring qualitative factors (covenants, bonuses, profit or loss, related parties).",
+      "correct_way": "Small misstatements can be material by nature."
+    },
+    {
+      "mistake": "Treating projected misstatements as not real.",
+      "correct_way": "Include them in the evaluation, and ask management to examine the population."
+    },
+    {
+      "mistake": "Forgetting the written representation on uncorrected misstatements.",
+      "correct_way": "Obtain one with the schedule attached."
+    }
+  ],
+  "exam_tips": [
+    "Present a clear schedule with types and totals, compared with materiality.",
+    "Always mention communication with management and TCWG and the written representation.",
+    "Check the direction of errors: all profit-increasing errors may indicate bias.",
+    "Autumn 2026 Q1(iii) tested aggregation; remember to add the items up before concluding."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is a factual misstatement?",
+      "options": [
+        "A difference in a provision estimate",
+        "A supplier invoice recorded twice",
+        "An error projected from a sample",
+        "A preference about disclosure wording"
+      ],
+      "answer": 1,
+      "explanation": "A duplicate invoice is beyond doubt. Estimate differences are judgemental, projections are projected, and wording preferences may not be misstatements.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The auditor accumulates all identified misstatements EXCEPT those that are:",
+      "options": [
+        "Large",
+        "Judgemental",
+        "Projected",
+        "Clearly trivial"
+      ],
+      "answer": 3,
+      "explanation": "Only clearly trivial items are excluded. Large, judgemental and projected misstatements are all accumulated.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which ISA deals with evaluating misstatements identified during the audit?",
+      "options": [
+        "ISA 450",
+        "ISA 505",
+        "ISA 330",
+        "ISA 501"
+      ],
+      "answer": 0,
+      "explanation": "ISA 450 covers the evaluation of misstatements. The others cover confirmations, responses and specific items.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The auditor should ask management to:",
+      "options": [
+        "Ignore the misstatements",
+        "Hide the misstatements",
+        "Correct all misstatements accumulated during the audit",
+        "Correct only the material ones"
+      ],
+      "answer": 2,
+      "explanation": "ISA 450 requires a request to correct all accumulated misstatements, not just material ones.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A judgemental misstatement arises from:",
+      "options": [
+        "A duplicate payment",
+        "An arithmetic error",
+        "A difference from an estimate of management's that the auditor considers unreasonable",
+        "An error projected from a sample"
+      ],
+      "answer": 2,
+      "explanation": "Judgemental misstatements relate to unreasonable estimates or inappropriate policies. Duplicates and arithmetic errors are factual; projections are projected.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Accumulated uncorrected misstatements total Rs. 2.8m, and materiality is Rs. 3m. The auditor should:",
+      "options": [
+        "Consider additional procedures, because the aggregate approaches materiality and undetected misstatements may exist",
+        "Issue an unmodified opinion without further consideration",
+        "Issue an adverse opinion",
+        "Issue a disclaimer"
+      ],
+      "answer": 0,
+      "explanation": "An aggregate close to materiality requires considering the risk of undetected misstatements, and possibly more work. It does not automatically lead to modification.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The written representation on uncorrected misstatements states that:",
+      "options": [
+        "No representation is needed",
+        "The auditor provides it",
+        "The bank provides it",
+        "Management believes the effects are immaterial, with a summary attached"
+      ],
+      "answer": 3,
+      "explanation": "ISA 450 requires management's representation with the summary. It is not optional and not given by the auditor or bank.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A misstatement below materiality turns a reported profit into a loss. It:",
+      "options": [
+        "Can be ignored",
+        "May be material by nature",
+        "Is always immaterial",
+        "Needs correcting only if management wants"
+      ],
+      "answer": 1,
+      "explanation": "Turning a profit into a loss is a qualitative factor that can make it material. Ignoring it, or leaving it to management, is wrong.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A projected misstatement of Rs. 1.2m arises from sampling. The auditor should:",
+      "options": [
+        "Ask management to examine the population and correct errors, and include the projection in the evaluation",
+        "Ignore it because it is not factual",
+        "Treat it as factual",
+        "Exclude it from the schedule"
+      ],
+      "answer": 0,
+      "explanation": "Projected misstatements are evaluated, and management should examine the population. They are not ignored or treated as factual.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Uncorrected misstatements are material but not pervasive. The opinion is:",
+      "options": [
+        "Unmodified",
+        "Adverse",
+        "A disclaimer",
+        "Qualified"
+      ],
+      "answer": 3,
+      "explanation": "Material but not pervasive misstatements lead to a qualified ('except for') opinion. Adverse is for pervasive misstatements, and a disclaimer is for evidence limitations.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Revenue is overstated by Rs. 4m (material) and expenses are overstated by Rs. 3.5m. Management says the net Rs. 0.5m is immaterial. The auditor should:",
+      "options": [
+        "Accept that the net effect is immaterial",
+        "Accept offsetting in all cases",
+        "Evaluate each misstatement individually, because offsetting material misstatements is generally inappropriate",
+        "Give an adverse opinion automatically"
+      ],
+      "answer": 2,
+      "explanation": "ISA 450 warns against offsetting individually material misstatements. Acceptance hides line-item errors, and an adverse opinion is not automatic.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Before evaluating uncorrected misstatements, the auditor should:",
+      "options": [
+        "Increase materiality to absorb them",
+        "Reassess materiality based on the entity's actual results",
+        "Ignore materiality",
+        "Use last year's materiality"
+      ],
+      "answer": 1,
+      "explanation": "Materiality is reassessed on actual results. It is never raised merely to absorb errors, and last year's figure may be inappropriate.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the types of misstatement, and the auditor's responsibilities for communicating and requesting correction of misstatements under ISA 450.",
+      "model_answer": "**Types**\n1. **Factual:** misstatements about which there is no doubt (for example a duplicate invoice).\n2. **Judgemental:** differences from estimates the auditor considers unreasonable, or policies considered inappropriate.\n3. **Projected:** the auditor's best estimate of misstatement in a population, from a sample.\n\n**Responsibilities**\n4. **Accumulate** all misstatements other than those that are clearly trivial.\n5. **Communicate** them on a timely basis to the appropriate level of management, and **request correction** of all of them (for projected misstatements, ask management to examine the population).\n6. If management refuses, **understand its reasons**, consider possible **bias**, communicate the uncorrected misstatements to **TCWG**, and obtain **written representations** that their effects are immaterial, with a summary attached.",
+      "marking_points": [
+        {
+          "point": "Factual",
+          "marks": 1
+        },
+        {
+          "point": "Judgemental",
+          "marks": 1
+        },
+        {
+          "point": "Projected",
+          "marks": 1
+        },
+        {
+          "point": "Accumulate except clearly trivial",
+          "marks": 1
+        },
+        {
+          "point": "Communicate and request correction",
+          "marks": 1
+        },
+        {
+          "point": "Reasons, bias, TCWG and representations",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Uncorrected misstatements at Shan Steel Limited (materiality Rs. 12m; profit before tax Rs. 240m): receivables overstated Rs. 5m (factual); provision for legal claims understated Rs. 4m (judgemental); depreciation understated Rs. 2m (factual); projected purchases cut-off error understating payables Rs. 2.5m. The directors receive a bonus if PBT exceeds Rs. 230m. Management refuses to correct any item.\nEvaluate the misstatements and their effect on the opinion.",
+      "model_answer": "1. **Materiality reassessed:** 5% × 240m = Rs. 12m, so it is still appropriate.\n2. **Individually:** each item is below Rs. 12m.\n3. **Aggregate profit effect:** 5 + 4 + 2 + 2.5 = **Rs. 13.5m** overstatement of profit, which is **above materiality**.\n4. **Qualitative:** adjusted PBT would be 240 − 13.5 = **Rs. 226.5m**, **below the Rs. 230m bonus threshold**, so the misstatements affect directors' remuneration and are material by nature.\n5. **Bias:** all items overstate profit, which suggests possible management bias; reassess the fraud risk.\n6. **Actions:** obtain management's reasons; communicate the uncorrected misstatements to **TCWG** and request correction; obtain **written representations** with the schedule attached.\n7. **Pervasiveness:** the effects are confined to receivables, provisions, PPE and payables, and are not a substantial proportion of the FS, so they are **not pervasive**.\n8. **Opinion:** if uncorrected, a **qualified** ('except for') opinion, with a basis paragraph describing the misstatements and quantifying their effects.",
+      "marking_points": [
+        {
+          "point": "Materiality reassessed",
+          "marks": 1
+        },
+        {
+          "point": "Individual comparison",
+          "marks": 1
+        },
+        {
+          "point": "Aggregate Rs. 13.5m above materiality",
+          "marks": 1
+        },
+        {
+          "point": "Bonus threshold qualitative point",
+          "marks": 1
+        },
+        {
+          "point": "Bias and fraud risk",
+          "marks": 1
+        },
+        {
+          "point": "Communication, TCWG and representations",
+          "marks": 1
+        },
+        {
+          "point": "Not pervasive, with reason",
+          "marks": 1
+        },
+        {
+          "point": "Qualified opinion with basis paragraph",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the factors the auditor considers when deciding whether uncorrected misstatements are material, including qualitative factors and offsetting.",
+      "model_answer": "1. **Size** of the misstatements, individually and in aggregate, compared with overall materiality (reassessed on actual results) and with specific materiality for particular items.\n2. **Nature and circumstances:** misstatements involving **fraud**, **related parties** or illegal acts may be material whatever their size.\n3. **Effect on key measures:** misstatements that change a **profit into a loss**, affect **trends or ratios**, **loan covenants** or regulatory requirements, or management **bonuses**, may be material by nature.\n4. **Prior periods:** the effect of uncorrected misstatements from prior periods on the current period must be included.\n5. **Offsetting:** it is generally inappropriate to offset an individually **material** misstatement against others, because specific line items would remain materially misstated; **classification** errors are judged by their effect on key ratios and disclosures.\n6. **Undetected misstatements:** if the aggregate approaches materiality, the risk that undetected misstatements push it over materiality must be considered.",
+      "marking_points": [
+        {
+          "point": "Size, individually and in aggregate",
+          "marks": 1
+        },
+        {
+          "point": "Nature: fraud, related parties",
+          "marks": 1
+        },
+        {
+          "point": "Key measures: profit or loss, covenants, bonuses",
+          "marks": 1
+        },
+        {
+          "point": "Prior-period effects",
+          "marks": 1
+        },
+        {
+          "point": "Offsetting and classification",
+          "marks": 1
+        },
+        {
+          "point": "Undetected misstatements",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between factual, judgemental and projected misstatements?",
+    "Do I accumulate very small errors?",
+    "Should management correct immaterial misstatements too?",
+    "How do I evaluate uncorrected misstatements?",
+    "Can a small misstatement be material?",
+    "Can errors in revenue and expenses cancel each other out?",
+    "What do we tell the audit committee about uncorrected misstatements?",
+    "What written representation is needed for uncorrected misstatements?",
+    "Can I increase materiality at the end of the audit?",
+    "When does an uncorrected misstatement lead to a qualified opinion?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iii)",
+      "marks": 2,
+      "what_was_tested": "MCQ on evaluating uncorrected misstatements against materiality, including aggregation (ISA 450, ISA 320)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The clearly trivial threshold of about 5% of materiality is a common practice, not an ISA 450 requirement.",
+    "The treatment of a prior-period inventory error in E3 assumes it is corrected through opening retained earnings (IAS 8); the exact effect on current profit depends on whether comparatives are restated.",
+    "Lease liability classification (E3) relies on IFRS 16 and IAS 1, outside CAF 8; only the audit evaluation is examinable here.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

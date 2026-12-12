@@ -1,0 +1,605 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T14",
+  "order": 14,
+  "section": "C",
+  "title": "Internal control and tests of controls",
+  "standards": [
+    "ISA 315 (Revised 2019)",
+    "ISA 330"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C.f.1 (P2/T2): Explain internal control and its components",
+    "C.f.2 (P2/T2): Discuss the objectives and limitations of accounting and internal control systems",
+    "C.f.3 (P2/T2): Discuss ways of documenting internal control",
+    "C.f.4 (P2/T2): Explain how a walkthrough test differs from a test of controls",
+    "C.f.5 (P2/T2): Discuss internal controls in a small entity",
+    "C.f.6 (P2/T2): Explain the risks, controls and tests of controls for the main transaction cycles (sales, purchases, inventory, bank and cash, payroll, revenue and capital expenditure)"
+  ],
+  "summary": "This topic covers internal control: its five components, objectives and inherent limitations, types of control activities including segregation of duties, ways of documenting systems (narratives, flowcharts, ICQs), walkthroughs versus tests of controls, controls in small entities, and the risks, controls and tests for the main transaction cycles. Spring 2026 tested inventory count weaknesses and their effect, and Autumn 2026 tested supplier master-data controls.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Internal control and its components",
+      "content": "**Internal control** is the system designed, implemented and maintained by **those charged with governance, management and other personnel** to provide **reasonable assurance** about achieving the entity's objectives regarding:\n\n- the **reliability of financial reporting**,\n- the **effectiveness and efficiency of operations**, and\n- **compliance** with applicable laws and regulations.\n\n**The five components (ISA 315 (Revised 2019))**\n\n| Component | Meaning | Examples |\n|---|---|---|\n| **Control environment** | The \"tone at the top\": governance and management's attitude, awareness and actions on internal control | Integrity and ethical values; board oversight; organisational structure; commitment to competence; HR policies |\n| **Entity's risk assessment process** | How the entity identifies, assesses and responds to business risks relevant to financial reporting | A risk register; reviewing new laws and new products |\n| **Process to monitor the system of internal control** | Ongoing evaluation of whether controls work, and remedying deficiencies | Internal audit; management reviews; following up auditors' recommendations |\n| **Information system and communication** | The processes, IT and records that initiate, record, process and report transactions; communicating roles and responsibilities | The ERP system; the chart of accounts; the month-end close; policy manuals |\n| **Control activities** | Policies and procedures that help ensure management's directives are carried out | Authorisation, reconciliations, verifications, physical controls, segregation of duties, IT controls |\n\nThe **control environment, risk assessment and monitoring** are mainly **indirect** controls (they affect the whole entity). The **information system and control activities** are mainly **direct** controls that prevent, or detect and correct, misstatements in transactions.\n\n**Why the auditor cares:** the understanding of internal control helps identify **risks** (T08) and decide whether to **rely** on controls, which affects the amount of substantive testing.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Objectives and limitations of internal control",
+      "content": "**Objectives of an accounting and internal control system (C.f.2)**\n\n- Transactions are **executed** in line with management's general or specific **authorisation**.\n- All transactions are **promptly recorded** in the correct amount, in the appropriate accounts and in the **correct period**, so that the FS can be prepared in line with the framework.\n- **Access to assets** and records is permitted only with management's authorisation (safeguarding assets).\n- Recorded assets are **compared with the existing assets** at reasonable intervals, and differences are investigated (for example inventory counts and bank reconciliations).\n- **Errors and fraud** are prevented, or detected and corrected, on a timely basis.\n\n**Inherent limitations: why internal control gives only reasonable assurance**\n\n| Limitation | Example |\n|---|---|\n| **Human error** and mistakes of judgement | A clerk misreads an invoice; a manager approves an incorrect report |\n| **Collusion** between two or more people | A storekeeper and a driver steal goods together, defeating segregation of duties |\n| **Management override** | The CFO posts journal entries outside the normal process |\n| **Cost versus benefit** | Controls costing more than the risk they address are not introduced |\n| Controls designed for **routine** transactions | Unusual or one-off transactions may bypass controls |\n| **Changes** in conditions | Controls become outdated when the business or systems change |\n\n**Effect on the audit:** even when controls are effective, the auditor still performs **substantive procedures** for every material balance (ISA 330), because controls can fail for these reasons.\n\n**Exam tip:** when a scenario describes a weakness, explain its **consequence** (what could go wrong in the FS or to assets), not just the weakness itself.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Control activities, including segregation of duties",
+      "content": "**Main types of control activities**\n\n| Type | Examples |\n|---|---|\n| **Authorisation and approvals** | Purchase orders approved by a manager within limits; credit limits approved before sales; payroll changes approved by HR |\n| **Reconciliations** | Bank reconciliations reviewed monthly; receivables and payables control accounts reconciled to ledgers; supplier statement reconciliations |\n| **Verifications** | Matching invoices to purchase orders and goods received notes (three-way match); checking price lists |\n| **Physical or logical controls** | Locked stores; restricted access to cash; passwords and user rights in IT systems; regular inventory counts |\n| **Segregation of duties** | Separating authorisation, recording and custody |\n| **Performance reviews** | Comparing actual results with budgets; investigating variances |\n\n**Segregation of duties.** The basic principle: no single person should be able to **authorise** a transaction, **record** it, **have custody** of the related asset, **and** reconcile it. Otherwise one person can commit and hide an error or fraud.\n\n**Example (purchases):**\n\n- the purchasing officer raises and approves purchase orders (authorisation),\n- the stores department receives the goods and prepares goods received notes (custody),\n- accounts payable records the invoices (recording),\n- the treasury makes the payments, and\n- a separate person reconciles supplier statements.\n\n**Preventive versus detective controls**\n\n- **Preventive:** stop errors or fraud from happening (authorisation, passwords, credit checks).\n- **Detective:** find errors after they happen (reconciliations, exception reports, inventory counts).\n\n**IT controls** (T15): general IT controls (access, change management, backups) and application controls (input checks, edit checks, automated matching) support these activities in computerised systems.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Documenting internal control systems",
+      "content": "The auditor documents its understanding of internal control (C.f.3) using one or more methods.\n\n| Method | Description | Advantages | Disadvantages |\n|---|---|---|---|\n| **Narrative notes** | A written description of the system | Simple to prepare; good for **small, simple** systems; flexible | Long and hard to follow for complex systems; weaknesses are hard to spot; hard to update |\n| **Flowcharts** | Diagrams showing the flow of documents and processing, with symbols | A clear **visual overview**; easy to see **segregation** and missing controls; easy to update | Time-consuming to prepare; need skill; may miss detail on controls |\n| **Internal control questionnaires (ICQs)** | Questions about whether specific controls **exist** (for example \"Are all purchase orders authorised before being sent?\"). A \"no\" answer shows a possible weakness | Comprehensive; easy to use; standardised | May be answered mechanically; may not fit the client; staff may give expected answers |\n| **Internal control evaluation questionnaires (ICEQs)** | Questions focused on **key control objectives** (for example \"Can goods be paid for that have not been received?\") | Focus on what could go wrong; efficient | Need more judgement to answer |\n| **Checklists** | Lists of controls to tick off | Quick and standardised | Mechanical; may miss specific risks |\n\n**In practice,** many firms combine methods: a flowchart for the main cycles, supported by short narratives and ICQs.\n\n**Updating:** system documentation is kept in the **permanent file** (T07) and is updated each year for changes, confirmed by a **walkthrough** (S5).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Walkthrough tests and tests of controls",
+      "content": "**Walkthrough test (C.f.4)**\n\nA **walkthrough** traces **one or a few** transactions through the accounting system from **start to finish** (for example from customer order to dispatch, invoice, ledger posting and cash receipt), observing the controls applied along the way.\n\n**Purpose:**\n\n- to **confirm the auditor's understanding** of the system as documented, and\n- to evaluate the **design** of controls and determine whether they have been **implemented** (put in place).\n\nA walkthrough does **not** show that controls operated **effectively throughout the period**.\n\n**Tests of controls**\n\n**Tests of controls** are procedures designed to evaluate the **operating effectiveness** of controls in preventing, or detecting and correcting, material misstatements at the assertion level, **throughout the period of reliance**.\n\n**When tests of controls are required**\n\n- When the auditor's risk assessment **expects controls to operate effectively** (the auditor plans to **rely** on them to reduce substantive testing), or\n- when **substantive procedures alone cannot** provide sufficient evidence (for example highly automated processing).\n\n**Methods (inquiry alone is not enough)**\n\n- **Inquiry combined with:** **inspection** of documents for evidence of the control (signatures, approval stamps, system logs), **observation** of the control being performed, and **re-performance** (for example re-doing a bank reconciliation or a credit check).\n\n**Walkthrough versus test of controls**\n\n| | Walkthrough | Test of controls |\n|---|---|---|\n| Number of items | One or a few | A sample over the period |\n| Purpose | Confirm understanding; design and implementation | Operating effectiveness |\n| Required? | Normally, as part of understanding | Only if relying on controls, or if substantive procedures alone are insufficient |\n\n**Results:** if **deviations** are found, the auditor considers their cause, whether the control can still be relied on, and whether substantive testing must increase. Significant deficiencies are communicated to TCWG.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Internal controls in small entities",
+      "content": "**Characteristics of small entities (C.f.5)**\n\n- **Owner-manager** dominance: the owner is involved in most transactions.\n- **Few staff**, so **limited segregation of duties**.\n- Informal controls; fewer written policies; simple systems (often off-the-shelf accounting software).\n- Less formal risk assessment and monitoring.\n\n**Strengths**\n\n- **Owner involvement** (for example the owner approving all purchases and signing all cheques) can be a strong **control** over employees.\n- Simple operations are easier to understand and supervise.\n\n**Weaknesses**\n\n- **Lack of segregation of duties:** one clerk may handle cash, record receipts and reconcile the bank.\n- **Management override:** the owner can bypass any control.\n- Little documentation, so control operation is hard to evidence.\n\n**Audit approach**\n\n- The auditor usually adopts a **substantive approach** (testing balances and transactions directly), because controls are informal and cannot easily be tested.\n- The auditor still needs to **understand** the controls (including the owner's oversight) to identify risks, and should consider **management override** and **completeness** risks (for example unrecorded cash sales).\n- Simple documentation (narrative notes) is often enough.\n\n**Practical recommendations for small entities**\n\n- The owner reviews and signs **bank reconciliations**, and reviews bank statements directly.\n- The owner approves **payroll** changes and new suppliers.\n- **Rotate** duties where possible, and require **mandatory leave**.\n- Use accounting software with **user access** controls and audit trails.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Sales and purchases cycles: risks, controls and tests",
+      "content": "**Sales cycle**\n\n| Risk (what could go wrong) | Control | Test of control |\n|---|---|---|\n| Goods sold to customers who cannot pay | **Credit checks** and credit limits approved before acceptance | Inspect a sample of new customer files for approved credit checks; try to enter an order above the limit (test data) |\n| Goods dispatched but not invoiced (completeness) | **Pre-numbered dispatch notes** matched to invoices; sequence checks | Inspect sequence-check reports; trace a sample of dispatch notes to invoices |\n| Wrong prices on invoices | **Authorised price list** in the system; access restricted | Inspect price-change logs for authorisation; re-perform price checks |\n| Receipts misappropriated | **Segregation** between cash receipt and ledger recording; daily banking | Observe the receipts process; inspect deposit slips against cash records |\n| Unauthorised credit notes | Credit notes **approved** by a manager | Inspect a sample of credit notes for approval |\n\n**Purchases cycle**\n\n| Risk | Control | Test of control |\n|---|---|---|\n| Unauthorised purchases | **Purchase orders approved** within authority limits | Inspect a sample of POs for approval by an authorised person |\n| Paying for goods not received | **Three-way match** (PO, GRN, invoice) before payment | Inspect paid invoices for evidence of matching; re-perform |\n| Fictitious suppliers or redirected payments | **Supplier master-file changes** approved and **independently verified** (call-back to a known number); reports of changes reviewed | Inspect change logs and evidence of call-back verification |\n| Liabilities not recorded (completeness) | Unmatched GRN report reviewed at month end; **supplier statement reconciliations** | Inspect reviewed reports and reconciliations |\n| Duplicate payments | System duplicate-invoice check | Test data; inspect the exception report |\n\n**Autumn 2026 Q1(i):** an MCQ on **supplier master-data controls**, **payment redirection fraud** and **segregation of duties**. Changes to supplier bank details requested by e-mail must be **verified independently** before payment.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Inventory, cash, payroll and capital expenditure cycles",
+      "content": "| Cycle | Key risk | Key controls | Example test of control |\n|---|---|---|---|\n| **Inventory** | Theft; inaccurate records; obsolete stock | Restricted stores access; **regular counts** compared with records, with differences investigated; **count instructions** (teams, tags, cut-off); review of slow-moving reports | Observe the count; inspect count instructions and investigation of differences |\n| **Bank and cash** | Theft; unrecorded receipts or payments | **Monthly bank reconciliations** reviewed by an independent person; two signatories; daily banking; petty cash counts | Re-perform a reconciliation; inspect evidence of review; observe a petty cash count |\n| **Payroll** | Ghost employees; unauthorised pay rates | HR authorises new joiners, leavers and rate changes; payroll prepared and approved by different people; exception reports | Inspect personnel forms for approval; compare the payroll list with HR records; re-perform calculations for a sample |\n| **Revenue and capital expenditure** | Capital items expensed, or revenue items capitalised; unauthorised asset purchases | Capex **budgets** and board approval; a policy on the capital/revenue distinction; fixed asset register reconciled to the ledger; periodic physical verification | Inspect board minutes for approval of major purchases; inspect coding of a sample of invoices; inspect register reconciliations |\n\n**Inventory count weaknesses (Spring 2026 Q5(a)(i), 6 marks)**\n\nExaminers wanted students not only to **spot** weaknesses, but to **explain their effect on the reliability of the count**. Example:\n\n- **Weakness:** counters' scanners update the stock system **instantly** during the count.\n- **Effect:** there is no separate count record to compare with the system, so the **audit trail** is weakened, differences may be **overwritten**, and **recurring discrepancies may be hidden**. The count no longer provides an independent check of the records.\n\nOther typical weaknesses: counters who also maintain the stock records (no independence); no control over **movements** during the count (cut-off); no **recounts** of high-value items; damaged items not identified.\n\nStudents lost marks for discussing staff competence or issues not in the facts.",
+      "source_ids": [
+        "R1",
+        "R6"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Internal control",
+      "definition": "The system designed by TCWG, management and staff to provide reasonable assurance about reliable reporting, efficient operations and compliance."
+    },
+    {
+      "term": "Control environment",
+      "definition": "The governance and management attitudes, awareness and actions that set the tone for internal control."
+    },
+    {
+      "term": "Control activities",
+      "definition": "Policies and procedures such as authorisation, reconciliation, verification, physical controls and segregation of duties."
+    },
+    {
+      "term": "Segregation of duties",
+      "definition": "Separating authorisation, recording, custody and reconciliation so that one person cannot commit and conceal errors or fraud."
+    },
+    {
+      "term": "Walkthrough",
+      "definition": "Tracing one or a few transactions through the system to confirm understanding and the implementation of controls."
+    },
+    {
+      "term": "Test of controls",
+      "definition": "A procedure to evaluate whether a control operated effectively throughout the period."
+    },
+    {
+      "term": "Internal control questionnaire (ICQ)",
+      "definition": "A list of questions to establish whether specific controls exist."
+    },
+    {
+      "term": "Three-way match",
+      "definition": "Matching the purchase order, goods received note and supplier invoice before payment."
+    },
+    {
+      "term": "Management override",
+      "definition": "Management's ability to bypass controls, an inherent limitation of internal control."
+    },
+    {
+      "term": "Deficiency in internal control",
+      "definition": "A control that is missing, or is designed, implemented or operated so that it cannot prevent or detect misstatements on a timely basis."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Five components",
+      "content": "Control **E**nvironment • **R**isk assessment process • **M**onitoring • **I**nformation system and communication • Control **A**ctivities",
+      "when_to_use": "Defining or discussing internal control."
+    },
+    {
+      "name": "Limitations",
+      "content": "Human error • Collusion • Management override • Cost vs benefit • Non-routine transactions • Changed conditions",
+      "when_to_use": "Explaining why controls give only reasonable assurance."
+    },
+    {
+      "name": "Weakness answer structure",
+      "content": "**Weakness** (from the facts) → **Consequence** (what could go wrong in the FS or to assets) → **Recommendation** (a practical control) → **Test of control** (if asked)",
+      "when_to_use": "Control weakness scenarios."
+    },
+    {
+      "name": "Test of control methods",
+      "content": "Inquiry **plus** inspection, observation or re-performance (inquiry alone is never sufficient)",
+      "when_to_use": "Designing tests of controls."
+    },
+    {
+      "name": "Walkthrough vs test of controls",
+      "content": "Walkthrough: 1–few items, understanding, design and implementation\n\nTest of controls: a sample over the period, operating effectiveness",
+      "when_to_use": "Comparison questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "At Noor Textiles (Private) Limited, the payroll clerk adds new employees to the payroll system, prepares the monthly payroll, and distributes salary cash to workers. No one compares the payroll list with HR records. Identify the weakness, its consequence and a recommendation, with a test of control.",
+      "solution_steps": [
+        "Weakness: no segregation of duties. One person can add employees, calculate pay and distribute cash, and no independent comparison with HR records is made.",
+        "Consequence: the clerk could create ghost employees and keep their pay, or inflate pay rates. Payroll expense would be overstated (occurrence), and cash misappropriated.",
+        "Recommendation: only HR should add or remove employees, with documented approval. A different person should prepare the payroll, a manager should review and approve it against an HR-approved list, and pay should be made by bank transfer rather than cash.",
+        "Test of control: inspect a sample of new joiner forms for HR approval; compare the payroll listing with HR records for a sample of months and check for evidence of the manager's review."
+      ],
+      "final_answer": "The weakness is a lack of segregation in payroll (risk of ghost employees). HR should authorise changes and a manager should review the payroll against HR records, with bank payments. Test by inspecting approvals and review evidence.",
+      "section_id": "S8"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "At Indus Traders Limited, accounts payable staff change supplier bank details in the system when they receive an e-mail request, with no further checks. Last month, Rs. 4 million was paid to a fraudster after a fake e-mail 'from a supplier'. The same clerk can create new suppliers and process payments. Identify the weaknesses, explain their consequences, and recommend controls and tests of controls.",
+      "solution_steps": [
+        "Weakness 1: changes to supplier bank details are made on the basis of e-mails without independent verification. Consequence: payment redirection fraud, with cash paid to fraudsters while the real supplier remains unpaid (liabilities understated).",
+        "Weakness 2: no segregation. The same clerk can create suppliers and process payments, so fictitious suppliers could be set up and paid.",
+        "Weakness 3: no review of master-file changes, so fraudulent changes go undetected.",
+        "Recommendations: verify every bank detail change by phoning the supplier on a number already held (not the one in the e-mail); require a second person to approve master-file changes; restrict system access so that master-file maintenance and payment processing are done by different people; produce a monthly change report reviewed by the finance manager.",
+        "Tests of controls: inspect a sample of bank detail changes for evidence of call-back verification and second approval; review user access rights for incompatible duties; inspect monthly change reports for evidence of review."
+      ],
+      "final_answer": "Unverified e-mail changes and the lack of segregation allow payment redirection and fictitious suppliers. Recommend call-back verification, dual approval, separated access and reviewed change reports; test by inspecting changes, access rights and review evidence.",
+      "section_id": "S7"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Spring Foods Limited counted inventory at its main warehouse on 30 June 2026. The auditor observed:\n- Counters used hand-held scanners that updated the stock system immediately; no separate count sheets were kept.\n- Two counters were storekeepers responsible for the stock records of the areas they counted.\n- Dispatches continued during the count, and goods loaded on trucks were not separated.\n- High-value items were not recounted.\n- Damaged goods were counted with good stock, with no marking.\nIdentify the weaknesses and explain their effect on the reliability of the count.",
+      "solution_steps": [
+        "Instant system updates: there is no independent count record to compare with the pre-count system balance, so the audit trail is weakened. Differences are overwritten rather than investigated, recurring discrepancies are hidden, and the count no longer tests the system's accuracy. Effect: existence and accuracy cannot be reliably confirmed.",
+        "Storekeepers counting their own areas: no independence. They could conceal shortages (including theft) by matching counts to records. Effect: count results may be biased, and existence may be overstated.",
+        "Dispatches during the count with no separation: goods may be counted and also dispatched (double-counted, then invoiced), or missed. Effect: cut-off errors, so inventory and revenue could be misstated.",
+        "No recounts of high-value items: errors in the most material items are not detected. Effect: a higher risk of material misstatement in existence and quantity.",
+        "Damaged goods not identified: goods with NRV below cost are counted as good stock. Effect: inventory valuation is overstated.",
+        "Auditor's response: perform more extensive test counts (both directions) and recounts of high-value items; obtain dispatch records to adjust cut-off; identify and assess damaged items; consider a recount after the year end with roll-back; report the weaknesses to management and TCWG."
+      ],
+      "final_answer": "The count is unreliable: instant updates destroy the audit trail, counters are not independent, cut-off is uncontrolled, high-value items are not recounted, and damaged goods are not identified. These affect existence, cut-off and valuation, and require extended procedures and reporting.",
+      "section_id": "S8"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Listing weaknesses without explaining their consequences.",
+      "correct_way": "For each weakness, state what could go wrong in the FS or to assets."
+    },
+    {
+      "mistake": "Treating a walkthrough as evidence that controls worked all year.",
+      "correct_way": "A walkthrough confirms understanding and implementation; tests of controls show operating effectiveness."
+    },
+    {
+      "mistake": "Using inquiry alone as a test of controls.",
+      "correct_way": "Combine inquiry with inspection, observation or re-performance."
+    },
+    {
+      "mistake": "Recommending impractical controls for small entities.",
+      "correct_way": "Suggest owner oversight and simple segregation instead."
+    },
+    {
+      "mistake": "Discussing issues not in the scenario (for example staff competence) in count weakness questions.",
+      "correct_way": "Stick to the facts given and explain their effect on count reliability."
+    },
+    {
+      "mistake": "Ignoring management override when controls look strong.",
+      "correct_way": "Remember that management can bypass controls, so substantive work is still needed."
+    }
+  ],
+  "exam_tips": [
+    "Use a three- or four-column format: weakness, consequence, recommendation, test of control.",
+    "Learn one key risk, control and test for each major cycle (sales, purchases, inventory, cash, payroll, capex).",
+    "For supplier master-data questions, always mention independent call-back verification.",
+    "Spring 2026 Q5(a)(i): marks were given for the effect on count reliability, not just for naming weaknesses."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which component of internal control includes management's integrity and 'tone at the top'?",
+      "options": [
+        "Control activities",
+        "Control environment",
+        "Monitoring",
+        "Information system"
+      ],
+      "answer": 1,
+      "explanation": "The control environment covers governance, ethics and tone at the top. The others are separate components.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which of the following is an inherent limitation of internal control?",
+      "options": [
+        "Segregation of duties",
+        "Authorisation",
+        "Reconciliation",
+        "Collusion and management override"
+      ],
+      "answer": 3,
+      "explanation": "Collusion and override can defeat controls. The other options are controls, not limitations.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Segregation of duties means:",
+      "options": [
+        "Different people authorise, record and have custody of assets",
+        "One person performs all tasks",
+        "The auditor performs the controls",
+        "Management reviews the financial statements"
+      ],
+      "answer": 0,
+      "explanation": "Segregation separates incompatible duties. One person doing everything is the opposite, and the other options are unrelated.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The main purpose of a walkthrough is to:",
+      "options": [
+        "Test the operating effectiveness of controls throughout the year",
+        "Count inventory",
+        "Confirm the auditor's understanding of the system and that controls are implemented",
+        "Recalculate depreciation"
+      ],
+      "answer": 2,
+      "explanation": "A walkthrough confirms understanding and implementation, not effectiveness over the period. Counting and recalculation are different procedures.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which is a test of control over the authorisation of purchase orders?",
+      "options": [
+        "Recalculating supplier invoices",
+        "Confirming payables balances",
+        "Inspecting a sample of purchase orders for evidence of approval by an authorised manager",
+        "Performing an analytical review of purchases"
+      ],
+      "answer": 2,
+      "explanation": "Inspecting for approval tests the control. Recalculation, confirmation and analytics are substantive procedures.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Supplier bank details are changed on the basis of e-mails, without verification. The main risk is:",
+      "options": [
+        "Payment redirection fraud",
+        "Inventory obsolescence",
+        "Revenue cut-off errors",
+        "Depreciation errors"
+      ],
+      "answer": 0,
+      "explanation": "Unverified bank detail changes allow payments to be redirected to fraudsters. The other risks are unrelated.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "An internal control questionnaire (ICQ) mainly contains:",
+      "options": [
+        "Questions about whether the figures are correct",
+        "Information about audit fees",
+        "Staff names",
+        "Questions designed to establish whether controls exist, such as 'Are purchase orders authorised?'"
+      ],
+      "answer": 3,
+      "explanation": "ICQs ask whether specific controls exist. They do not test figures, fees or staff lists.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A typical internal control weakness in small entities is:",
+      "options": [
+        "Owner involvement",
+        "A lack of segregation of duties",
+        "Having no records at all",
+        "Having no bank account"
+      ],
+      "answer": 1,
+      "explanation": "Few staff limits segregation. Owner involvement is often a strength, and small entities still have records and bank accounts.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Is inquiry alone sufficient as a test of controls?",
+      "options": [
+        "No; it must be combined with inspection, observation or re-performance",
+        "Yes",
+        "Yes, and it is the best evidence",
+        "Inquiry is not allowed at all"
+      ],
+      "answer": 0,
+      "explanation": "Inquiry alone is insufficient but can be combined with other methods. It is not the best evidence, and it is not banned.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "At an inventory count, scanners update the stock system immediately as items are counted. What is the main effect on the count's reliability?",
+      "options": [
+        "There is no issue",
+        "It increases reliability",
+        "It affects only payroll",
+        "It weakens the audit trail: differences may be overwritten and recurring discrepancies hidden"
+      ],
+      "answer": 3,
+      "explanation": "Without a separate count record, differences cannot be identified and investigated (Spring 2026 examiners' point). It does not increase reliability.",
+      "section_id": "S8"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A deviation is found while testing a control. The auditor should:",
+      "options": [
+        "Ignore it",
+        "Replace the item",
+        "Evaluate its cause; consider increasing substantive procedures and reporting the deficiency",
+        "Stop the audit"
+      ],
+      "answer": 2,
+      "explanation": "Deviations must be evaluated, and they may reduce reliance on the control. Ignoring or replacing the item would bias the results, and stopping is excessive.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Controls were tested at the interim audit. What is needed for the period to the year end?",
+      "options": [
+        "Nothing",
+        "Evidence about significant changes and the operation of controls in the remaining period (roll-forward)",
+        "Redoing the full year's testing",
+        "Relying on management's assurance"
+      ],
+      "answer": 1,
+      "explanation": "Roll-forward procedures cover the remaining period. Doing nothing or relying on management is inadequate; redoing the whole year is unnecessary.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "During the inventory count at Pak Beverages Limited, the auditor notes: (i) count teams record their counts directly into the stock system, which overwrites the book quantities; (ii) the warehouse manager, who maintains the stock records, supervises the count and decides which differences to investigate; (iii) goods received on the count day were stacked with counted stock and not separately recorded.\nExplain the effect of each weakness on the reliability of the count.",
+      "model_answer": "**(i) Counts overwrite book quantities**\n- There is no record of the original book quantities to compare with the count, so **differences cannot be identified or investigated**.\n- The **audit trail is lost**: recurring discrepancies (for example from theft or recording errors) are **hidden** rather than reported, and the count no longer tests the accuracy of the records.\n\n**(ii) The warehouse manager supervises and decides on investigations**\n- The person responsible for the records is **not independent**, and could hide shortages (including theft) by not investigating differences.\n- Count results may be **biased**, and **existence** may be overstated.\n\n**(iii) Goods received on the count day not separated**\n- The goods may be **counted** but also recorded later as receipts (**double counting**), or excluded from records, causing **cut-off** errors.\n- Inventory and payables may be **misstated** at the year end.",
+      "marking_points": [
+        {
+          "point": "(i) Differences cannot be identified",
+          "marks": 1
+        },
+        {
+          "point": "(i) Audit trail lost; discrepancies hidden",
+          "marks": 1
+        },
+        {
+          "point": "(ii) Lack of independence",
+          "marks": 1
+        },
+        {
+          "point": "(ii) Bias; existence risk",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Double counting or omission",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Cut-off effect on inventory and payables",
+          "marks": 1
+        }
+      ],
+      "section_id": "S8"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the five components of internal control, with an example of each.",
+      "model_answer": "1. **Control environment:** governance and management's attitude and actions on control, for example an active audit committee and a code of conduct.\n2. **Entity's risk assessment process:** how the entity identifies and responds to business risks, for example a risk register reviewed by the board.\n3. **Process to monitor internal control:** evaluating whether controls work and fixing deficiencies, for example an internal audit function.\n4. **Information system and communication:** the processes and IT that record and report transactions and communicate responsibilities, for example the ERP system and the accounting manual.\n5. **Control activities:** specific procedures such as authorisation, reconciliations, physical controls and segregation of duties, for example a monthly bank reconciliation reviewed by the finance manager.\n6. Together they provide **reasonable assurance** about reliable reporting, efficient operations and compliance; their inherent limitations mean they cannot give absolute assurance.",
+      "marking_points": [
+        {
+          "point": "Control environment with example",
+          "marks": 1
+        },
+        {
+          "point": "Risk assessment process with example",
+          "marks": 1
+        },
+        {
+          "point": "Monitoring with example",
+          "marks": 1
+        },
+        {
+          "point": "Information system and communication with example",
+          "marks": 1
+        },
+        {
+          "point": "Control activities with example",
+          "marks": 1
+        },
+        {
+          "point": "Reasonable assurance and limitations",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "Describe the purchases system of Hassan Engineering Limited, from these notes: any staff member can e-mail a supplier to order goods; goods are received by whichever employee is available, with no goods received notes; the accountant enters invoices and pays them by online transfer without matching them to orders; the accountant also adds new suppliers to the system; supplier statements are not reconciled.\nIdentify five weaknesses, explain their consequences, and recommend controls with a test of control for each.",
+      "model_answer": "1. **No authorised purchase orders.** *Consequence:* unauthorised or unnecessary purchases, including personal items, overstating expenses. *Control:* pre-numbered POs approved within authority limits. *Test:* inspect a sample of POs for approval.\n2. **No goods received notes.** *Consequence:* the company may pay for goods not received; there is no evidence for cut-off. *Control:* stores staff record receipts on pre-numbered GRNs after checking quantity and quality. *Test:* trace a sample of invoices to signed GRNs.\n3. **No matching before payment.** *Consequence:* overpayments, duplicate payments, or payment for goods not ordered or received. *Control:* a three-way match (PO, GRN, invoice), checked by a person other than the payer. *Test:* inspect paid invoices for evidence of matching, and re-perform.\n4. **The accountant adds suppliers and makes payments.** *Consequence:* fictitious suppliers could be created and paid (misappropriation). *Control:* master-file changes approved by a manager and verified independently; separate the duties. *Test:* inspect user access rights and change approvals.\n5. **No supplier statement reconciliations.** *Consequence:* unrecorded liabilities and errors go undetected (completeness of payables). *Control:* monthly reconciliations reviewed by the finance manager. *Test:* inspect reconciliations for evidence of preparation and review.",
+      "marking_points": [
+        {
+          "point": "Weakness 1 with consequence",
+          "marks": 1
+        },
+        {
+          "point": "Control and test for weakness 1",
+          "marks": 1
+        },
+        {
+          "point": "Weakness 2 with consequence",
+          "marks": 1
+        },
+        {
+          "point": "Control and test for weakness 2",
+          "marks": 1
+        },
+        {
+          "point": "Weakness 3 with consequence",
+          "marks": 1
+        },
+        {
+          "point": "Control and test for weakness 3",
+          "marks": 1
+        },
+        {
+          "point": "Weakness 4 with consequence",
+          "marks": 1
+        },
+        {
+          "point": "Control and test for weakness 4",
+          "marks": 1
+        },
+        {
+          "point": "Weakness 5 with consequence",
+          "marks": 1
+        },
+        {
+          "point": "Control and test for weakness 5",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "What are the five components of internal control?",
+    "Why can't internal control give absolute assurance?",
+    "What's the difference between a walkthrough and a test of controls?",
+    "Which is better: flowcharts or narrative notes?",
+    "Can I use inquiry alone to test a control?",
+    "How do I answer 'identify weaknesses and recommend controls' questions?",
+    "What controls should a small company have?",
+    "How do we stop supplier payment fraud through fake e-mails?",
+    "What's a three-way match?",
+    "Why is updating the system live during a stock count a problem?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(a)(i)",
+      "marks": 6,
+      "what_was_tested": "Weaknesses in inventory count controls and their effect on count reliability (for example instant system updates weakening the audit trail)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": 2,
+      "what_was_tested": "MCQ on procurement and supplier master-data controls, payment redirection fraud and segregation of duties",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The five components follow ISA 315 (Revised 2019) terminology; older study material may use the earlier names (for example 'monitoring of controls').",
+    "Communication of deficiencies to management and TCWG is governed by ISA 265, which is not on the CAF 8 syllabus list; it is mentioned only in passing.",
+    "The cycle tables are CAF-level examples, not exhaustive lists.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

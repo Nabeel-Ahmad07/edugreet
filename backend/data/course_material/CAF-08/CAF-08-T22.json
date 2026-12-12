@@ -1,0 +1,536 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T22",
+  "order": 22,
+  "section": "D",
+  "title": "Sustainability reporting and assurance",
+  "standards": [
+    "ISSA 5000"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "A.b.3 (P1/T1): Explain the brief introduction, elements and objectives of sustainability assurance engagements",
+    "D.g.1 (P1/T1): Briefly explain the requirements of sustainability reporting and disclosures in assurance",
+    "D.g.2 (P1/T1): Briefly explain ethical considerations for assurance of sustainability reporting and disclosure"
+  ],
+  "summary": "This topic covers sustainability reporting (IFRS S1 and S2, and their phased adoption in Pakistan by the SECP), the elements and objectives of sustainability assurance engagements, ISSA 5000 (framework-neutral, profession-agnostic, limited and reasonable assurance), preconditions and the suitability of criteria, key procedures and challenges (emissions, estimates, value chain data, experts), ethical threats including greenwashing, and the assurance report. Spring 2026 tested the presumption of suitable criteria in an MCQ.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Sustainability reporting and why it matters",
+      "content": "**Sustainability reporting** is the disclosure of information about an entity's **environmental, social and governance (ESG)** matters: for example greenhouse gas emissions, energy and water use, employee health and safety, diversity, community impact, and governance of climate risks (D.g.1).\n\n**Why users want it:** investors, lenders, regulators and customers use it to assess risks and opportunities (such as climate risk, supply chain risk and regulatory change) that may affect the entity's **cash flows, access to finance and cost of capital**.\n\n**IFRS Sustainability Disclosure Standards** (issued by the **ISSB**):\n\n| Standard | Content |\n|---|---|\n| **IFRS S1** | General requirements for disclosing **sustainability-related financial information** (risks and opportunities) |\n| **IFRS S2** | **Climate-related** disclosures (including emissions, and physical and transition risks) |\n\nBoth are structured around four pillars: **governance, strategy, risk management, and metrics and targets**.\n\n**Pakistan:** on **31 December 2024**, the **SECP** issued an order making IFRS S1 and IFRS S2 applicable to **listed companies** and SECP-licensed non-listed **public interest companies**, in **phases** based on criteria such as total assets, turnover and employees. The first phase starts with periods beginning on or after **1 July 2025**, and the last phase with periods beginning on or after **1 July 2027**.\n\n**Why assurance matters:** sustainability information involves **estimates**, **non-financial** data, **forward-looking** statements and data from the **value chain**. The risk of **greenwashing** (making an entity look more sustainable than it is) means users value independent assurance.",
+      "source_ids": [
+        "R3",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Sustainability assurance engagements: elements and objectives",
+      "content": "A **sustainability assurance engagement** is an assurance engagement in which a practitioner expresses a conclusion on **sustainability information** to increase the confidence of intended users (A.b.3).\n\n**The five elements** (as for any assurance engagement, T01):\n\n| Element | In a sustainability engagement |\n|---|---|\n| **Three-party relationship** | The practitioner; the **responsible party** (management, which prepares the information); the **intended users** (investors, lenders, regulators) |\n| **Subject matter / sustainability information** | For example GHG emissions, energy use, workforce data, or a full IFRS S1/S2 report |\n| **Suitable criteria** | The reporting framework (for example IFRS S1 and S2, the GHG Protocol, or the entity's own published criteria) |\n| **Sufficient appropriate evidence** | Obtained by inquiry, analytics, inspection, recalculation, site visits and so on |\n| **Written assurance report** | Containing the practitioner's conclusion |\n\n**Objectives of the practitioner**\n\n- obtain **limited or reasonable assurance** about whether the sustainability information is free from material misstatement, whether due to fraud or error,\n- **express a conclusion** in a written report, and\n- **communicate** as required by the standard.\n\n**Levels of assurance**\n\n| | Limited assurance | Reasonable assurance |\n|---|---|---|\n| Work | Less extensive | More extensive |\n| Conclusion | **Negative** form (\"nothing has come to our attention…\") | **Positive** form (\"the information is prepared, in all material respects, in accordance with…\") |\n\nMost current sustainability engagements are **limited assurance**, but regulators in some jurisdictions are moving towards reasonable assurance.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "ISSA 5000 and the suitability of criteria",
+      "content": "**ISSA 5000**, *General Requirements for Sustainability Assurance Engagements*, was issued by the **IAASB** in **November 2024**. Its main features:\n\n- **Framework-neutral:** it applies whatever reporting framework is used (IFRS S1/S2, GRI, the GHG Protocol, or entity-developed criteria).\n- **Profession-agnostic:** it can be used by **professional accountants** and by other assurance practitioners (for example environmental specialists), as long as they meet ethics and quality management requirements **at least as demanding** as the IESBA Code and ISQM 1.\n- Covers **limited and reasonable** assurance, and **all sustainability topics**.\n\n**Effective date:** under the IAASB's own standard, periods beginning on or after **15 December 2026**. **ICAP** has adopted ISSA 5000 in Pakistan for sustainability information for periods beginning on or after **1 July 2026**.\n\n**Preconditions for acceptance** include:\n\n- the roles and responsibilities of the parties are suitable,\n- the **scope** is appropriate (not selectively excluding information to mislead),\n- the **criteria are suitable** and will be **available** to intended users,\n- the practitioner expects to obtain the evidence needed, and\n- there is a **rational purpose**.\n\n**Suitable criteria** have characteristics such as **relevance, completeness, reliability, neutrality and understandability**.\n\n**Presumption of suitability:** criteria **set by law or regulation**, or issued by **authorised or recognised bodies** following a **transparent due process** (for example IFRS S1 and S2 as adopted by the SECP), are **presumed to be suitable**, unless there are indications to the contrary. **Entity-developed criteria** must be **evaluated** by the practitioner.\n\n**Spring 2026 Q1(i) (1 mark):** an MCQ on the suitability of criteria and this presumption.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Performing the engagement: key challenges and procedures",
+      "content": "**Planning and risk**\n\n- Understand the entity, its **reporting process** and **controls** over sustainability information (often less mature than financial reporting controls).\n- Consider **materiality**: both **quantitative** thresholds (for example a percentage of total emissions) and **qualitative** factors (users' interest, regulatory sensitivity). Some frameworks require **double materiality** (impact on the entity and the entity's impact on people and the environment).\n- Identify **risks of material misstatement**, including the risk of **greenwashing** or management bias.\n\n**Typical procedures**\n\n| Area | Procedure |\n|---|---|\n| **GHG emissions** | Recalculate emissions from **fuel and electricity invoices** using published **emission factors**; check the factors are current and appropriate |\n| **Energy and water** | Agree meter readings and utility bills; analytics against production volumes |\n| **Workforce data** | Agree headcount and safety incidents to **HR and payroll records** and incident logs |\n| **Targets and plans** | Inquire into the basis for **forward-looking** statements; check consistency with board-approved plans |\n| **Value chain data** | Evaluate the reliability of data from **suppliers** and other third parties |\n| **Narrative disclosures** | Read for **consistency** with the evidence and the financial statements |\n\n**Other considerations**\n\n- **Using experts:** for example environmental engineers or climate scientists. The practitioner evaluates their competence, capabilities and objectivity.\n- **Estimates and uncertainty:** emissions often depend on estimates; evaluate methods and assumptions.\n- **Other information:** read other information published with the sustainability report for material inconsistencies.\n- **Written representations** from management.\n- **Consistency with the FS**: for example, climate risk affecting impairment in the FS.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Ethical considerations in sustainability assurance",
+      "content": "The syllabus requires students to explain **ethical considerations** for sustainability assurance (D.g.2).\n\n**The ethics framework**\n\n- The **fundamental principles** apply as in any assurance work: **integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour**.\n- **IESBA** has issued the **International Ethics Standards for Sustainability Assurance (IESSA)**, including independence standards, designed to apply to **all** sustainability assurance practitioners, whether or not they are accountants.\n\n**Key ethical risks**\n\n| Threat | Sustainability example |\n|---|---|\n| **Self-review** | The firm helped **design the emissions calculation system** or prepare the sustainability report, then assures it |\n| **Self-interest** | Fees from sustainability consulting are large; or the firm benefits if the client meets a \"green\" target |\n| **Advocacy** | The firm **promotes** the client's green credentials or green bond to investors |\n| **Familiarity** | Long association with the same sustainability team |\n| **Intimidation** | Management pressures the practitioner to accept optimistic claims (**greenwashing**) |\n\n**Professional competence:** sustainability topics need **specialised knowledge** (climate science, emissions measurement). A practitioner who lacks it must use **experts** or decline the engagement. Accepting work beyond one's competence breaches **professional competence and due care**.\n\n**Integrity and greenwashing:** the practitioner must not be associated with information that is **materially false or misleading**, or that **omits** information so as to mislead.\n\n**Safeguards:** separate teams for consulting and assurance, independent quality reviews, refusing non-assurance services that create self-review threats, and rotation of key personnel.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "The sustainability assurance report",
+      "content": "The assurance report communicates the practitioner's conclusion **clearly** to intended users.\n\n**Main elements**\n\n- A **title** showing it is an **independent** assurance report, and an addressee.\n- **Identification of the sustainability information** assured (and any information **not** covered).\n- The **criteria** used (for example IFRS S2) and where they are available.\n- **Responsibilities** of management (preparing the information and its internal controls) and of the practitioner.\n- The **standard** applied (ISSA 5000), and compliance with **ethics** and **quality management** requirements.\n- A summary of the **work performed** (more detailed in a **limited assurance** report, because users need to understand its limited nature).\n- **Inherent limitations**, for example measurement uncertainty in emissions, and estimates and forward-looking information.\n- The **conclusion**, signature, date and location.\n\n**Forms of conclusion**\n\n| Level | Unmodified conclusion |\n|---|---|\n| Reasonable | \"In our opinion, the sustainability information is prepared, in all material respects, in accordance with [criteria]\" |\n| Limited | \"Based on the procedures performed and evidence obtained, **nothing has come to our attention** that causes us to believe the sustainability information is not prepared, in all material respects, in accordance with [criteria]\" |\n\n**Modified conclusions** follow the same logic as audit reports: **qualified** (material, not pervasive), **adverse** (material misstatement, pervasive) or **disclaimer** (unable to obtain evidence, pervasive).\n\n**Emphasis of Matter** and **Other Matter** paragraphs can be included, for example to highlight significant **measurement uncertainty**.",
+      "source_ids": [
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Sustainability information",
+      "definition": "Information about environmental, social and governance matters, such as emissions, workforce data and governance of climate risks."
+    },
+    {
+      "term": "IFRS S1",
+      "definition": "The ISSB's general requirements for disclosing sustainability-related financial information."
+    },
+    {
+      "term": "IFRS S2",
+      "definition": "The ISSB's climate-related disclosure standard."
+    },
+    {
+      "term": "ISSA 5000",
+      "definition": "The IAASB's general requirements for sustainability assurance engagements (issued November 2024)."
+    },
+    {
+      "term": "Suitable criteria",
+      "definition": "Benchmarks used to measure or evaluate sustainability information; relevant, complete, reliable, neutral and understandable."
+    },
+    {
+      "term": "Presumption of suitability",
+      "definition": "Criteria set by law or regulation, or by recognised bodies through due process, are presumed suitable unless there are indications to the contrary."
+    },
+    {
+      "term": "Greenwashing",
+      "definition": "Presenting an entity as more environmentally friendly or sustainable than it really is."
+    },
+    {
+      "term": "Double materiality",
+      "definition": "Considering both financial effects on the entity and the entity's impacts on people and the environment."
+    },
+    {
+      "term": "Limited assurance",
+      "definition": "A lower level of assurance, with a conclusion in negative form."
+    },
+    {
+      "term": "IESSA",
+      "definition": "The IESBA's International Ethics Standards for Sustainability Assurance, including independence standards."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Five elements of a sustainability assurance engagement",
+      "content": "Three-party relationship • Sustainability information • Suitable criteria • Sufficient appropriate evidence • Written report",
+      "when_to_use": "A.b.3 questions."
+    },
+    {
+      "name": "Suitable criteria",
+      "content": "**R**elevance • **C**ompleteness • **R**eliability • **N**eutrality • **U**nderstandability\n\nLaw, regulation or recognised due-process frameworks → presumed suitable\n\nEntity-developed → practitioner evaluates",
+      "when_to_use": "Acceptance questions."
+    },
+    {
+      "name": "Conclusions",
+      "content": "**Reasonable**: positive ('is prepared, in all material respects…')\n\n**Limited**: negative ('nothing has come to our attention…')",
+      "when_to_use": "Report questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Green Valley Cement Limited asks your firm for limited assurance on its \"carbon neutral\" claim. The claim is measured using criteria the company developed itself, which are not published. Spot the issue, explain why, and state the action.",
+      "solution_steps": [
+        "Issue: the criteria are entity-developed and not available to intended users.",
+        "Why: criteria must be suitable and available to users; otherwise users cannot understand how the claim was measured, and the information could be misleading (a greenwashing risk). Entity-developed criteria are not presumed suitable; the practitioner must evaluate them.",
+        "Action: evaluate the criteria for relevance, completeness, reliability, neutrality and understandability; ask the company to publish them (for example in the sustainability report). If they are not suitable or not made available, the preconditions are not met, and the engagement should not be accepted as an assurance engagement."
+      ],
+      "final_answer": "Unpublished, entity-developed criteria fail the preconditions: evaluate their suitability and require them to be made available, or decline the engagement.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Your firm designed and implemented Sadiq Textiles Limited's GHG emissions calculation system last year. The client now asks your firm to provide assurance on the emissions figures it produces. Spot the ethical issue, explain why, and state the action.",
+      "solution_steps": [
+        "Issue: a self-review threat to objectivity and independence.",
+        "Why: the assurance team would be evaluating figures produced by a system the firm designed, and may be reluctant to find errors in its own work. Users may perceive a lack of independence.",
+        "Action: evaluate the significance of the threat (the materiality of the emissions figures, and whether the client made management decisions). Consider safeguards such as different teams and an independent quality review. If the threat cannot be reduced to an acceptable level (as is likely where the firm designed a system that generates the subject matter), decline the assurance engagement."
+      ],
+      "final_answer": "A self-review threat: apply strong safeguards if possible, but declining the assurance engagement is likely where the firm designed the system producing the information.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "During limited assurance on Indus Foods Limited's IFRS S2 report: (a) Scope 2 emissions were calculated with an electricity emission factor from five years ago; (b) the report claims a \"50% emissions cut by 2030\", but there is no board-approved plan; (c) diesel invoices for generators at two factories are missing. Spot the issues, explain why, and state the action.",
+      "solution_steps": [
+        "(a) Issue: an outdated emission factor. Why: emissions may be misstated, because the grid's emission factor changes over time. Action: recalculate using the current published factor; if there is a material difference and management will not correct it, it is a misstatement.",
+        "(b) Issue: an unsupported forward-looking claim. Why: there is a risk of greenwashing; the target lacks a reasonable basis. Action: inquire about the basis and evidence of board approval; ask management to remove or qualify the claim; consider integrity; if it remains, it is a misstatement of narrative information.",
+        "(c) Issue: missing evidence for Scope 1 fuel emissions. Why: the practitioner cannot verify generator emissions. Action: perform alternative procedures (bank payments, supplier statements, fuel logs, analytics against running hours).",
+        "Effect on the report: if misstatements are material and uncorrected, a qualified conclusion (or adverse if pervasive); if evidence cannot be obtained for material items, a qualified conclusion or disclaimer."
+      ],
+      "final_answer": "(a) Recalculate with the current factor; (b) challenge the unsupported target (greenwashing risk); (c) perform alternative procedures. Modify the conclusion if material issues remain.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Assuming entity-developed criteria are automatically suitable.",
+      "correct_way": "Only law, regulation or recognised due-process frameworks are presumed suitable; others must be evaluated."
+    },
+    {
+      "mistake": "Writing a positive opinion for a limited assurance engagement.",
+      "correct_way": "Limited assurance uses negative-form wording."
+    },
+    {
+      "mistake": "Thinking only accountants can use ISSA 5000.",
+      "correct_way": "It is profession-agnostic, if ethics and quality requirements are at least as demanding."
+    },
+    {
+      "mistake": "Ignoring competence in sustainability engagements.",
+      "correct_way": "Specialised knowledge is needed; use experts or decline."
+    },
+    {
+      "mistake": "Overlooking self-review threats from sustainability consulting.",
+      "correct_way": "Designing systems or preparing the report creates self-review threats."
+    }
+  ],
+  "exam_tips": [
+    "Learn the five elements and apply them to sustainability information.",
+    "Know the presumption of suitability: Spring 2026 tested it in an MCQ.",
+    "For ethics questions, link each threat to the sustainability facts.",
+    "Use negative-form wording for limited assurance conclusions."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "IFRS S2 deals with:",
+      "options": [
+        "General sustainability disclosures",
+        "Climate-related disclosures",
+        "Revenue recognition",
+        "Auditing standards"
+      ],
+      "answer": 1,
+      "explanation": "IFRS S2 covers climate-related disclosures; IFRS S1 covers general requirements.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "ISSA 5000 was issued by:",
+      "options": [
+        "The ISSB",
+        "The SECP",
+        "The IESBA",
+        "The IAASB"
+      ],
+      "answer": 3,
+      "explanation": "The IAASB issued ISSA 5000. The ISSB issues reporting standards; IESBA issues ethics standards.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A limited assurance conclusion is expressed:",
+      "options": [
+        "In negative form",
+        "In positive form",
+        "As an absolute guarantee",
+        "As no conclusion"
+      ],
+      "answer": 0,
+      "explanation": "Limited assurance uses 'nothing has come to our attention' wording.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Presenting an entity as more environmentally friendly than it is, is called:",
+      "options": [
+        "Window dressing",
+        "Teeming and lading",
+        "Greenwashing",
+        "Lapping"
+      ],
+      "answer": 2,
+      "explanation": "Greenwashing is the sustainability term; the others relate to financial manipulation.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which criteria are presumed suitable under ISSA 5000?",
+      "options": [
+        "Any criteria chosen by management",
+        "Unpublished internal criteria",
+        "Criteria set by law or recognised bodies through a transparent due process",
+        "Criteria chosen by the practitioner"
+      ],
+      "answer": 2,
+      "explanation": "The presumption covers law, regulation and recognised due-process frameworks; entity-developed criteria must be evaluated.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "ISSA 5000 can be used by:",
+      "options": [
+        "Professional accountants and other practitioners meeting equivalent ethics and quality requirements",
+        "Only chartered accountants",
+        "Only government auditors",
+        "Only environmental engineers"
+      ],
+      "answer": 0,
+      "explanation": "ISSA 5000 is profession-agnostic.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A firm prepared a client's sustainability report and now provides assurance on it. The main threat is:",
+      "options": [
+        "Advocacy",
+        "Intimidation",
+        "Familiarity",
+        "Self-review"
+      ],
+      "answer": 3,
+      "explanation": "Assuring its own work creates a self-review threat.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which is NOT one of the five elements of a sustainability assurance engagement?",
+      "options": [
+        "Three-party relationship",
+        "A guarantee of future performance",
+        "Suitable criteria",
+        "A written report"
+      ],
+      "answer": 1,
+      "explanation": "Assurance never guarantees future performance; the others are elements.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "In Pakistan, IFRS S1 and S2 were made applicable by an order of:",
+      "options": [
+        "The SECP",
+        "The State Bank of Pakistan",
+        "The FBR",
+        "The Auditor General"
+      ],
+      "answer": 0,
+      "explanation": "The SECP issued the order on 31 December 2024 under the Companies Act, 2017.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Scope 2 emissions are calculated using an outdated emission factor. The practitioner should:",
+      "options": [
+        "Accept management's figure",
+        "Issue a disclaimer immediately",
+        "Ignore it under limited assurance",
+        "Recalculate using the current factor and evaluate any difference"
+      ],
+      "answer": 3,
+      "explanation": "Recalculating with the current factor tests accuracy; limited assurance does not mean ignoring known issues.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A precondition for accepting a sustainability assurance engagement is that:",
+      "options": [
+        "The fee is above a minimum",
+        "The entity is listed",
+        "The criteria are suitable and available to intended users",
+        "The practitioner has prepared the information"
+      ],
+      "answer": 2,
+      "explanation": "Suitable and available criteria are a precondition; preparing the information would create a self-review threat.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A practitioner lacks knowledge of emissions measurement. The practitioner should:",
+      "options": [
+        "Accept and learn on the job",
+        "Use an expert with appropriate competence, or decline",
+        "Rely entirely on management's figures",
+        "Issue an unmodified conclusion"
+      ],
+      "answer": 1,
+      "explanation": "Professional competence and due care require using an expert or declining the engagement.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the five elements of a sustainability assurance engagement, with an example for each.",
+      "model_answer": "1. **Three-party relationship:** the practitioner, the responsible party (management of a cement company) and intended users (investors and lenders).\n2. **Sustainability information:** for example the company's Scope 1 and 2 GHG emissions.\n3. **Suitable criteria:** for example IFRS S2 as adopted by the SECP, or the GHG Protocol.\n4. **Sufficient appropriate evidence:** for example fuel invoices, meter readings and recalculations using emission factors.\n5. **Written assurance report:** containing the conclusion (negative form for limited assurance).",
+      "marking_points": [
+        {
+          "point": "Three-party relationship",
+          "marks": 1
+        },
+        {
+          "point": "Subject matter",
+          "marks": 1
+        },
+        {
+          "point": "Criteria",
+          "marks": 1
+        },
+        {
+          "point": "Evidence",
+          "marks": 1
+        },
+        {
+          "point": "Report",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain four ethical threats that may arise in a sustainability assurance engagement, with an example of each, and two safeguards.",
+      "model_answer": "1. **Self-review:** the firm designed the client's emissions system or prepared the sustainability report.\n2. **Self-interest:** significant consulting fees from the client's sustainability programme.\n3. **Advocacy:** the firm promotes the client's green bond or green credentials to investors.\n4. **Intimidation:** management pressures the practitioner to accept optimistic, greenwashed claims.\n5. **Safeguard:** separate teams for consulting and assurance, with an independent quality review.\n6. **Safeguard:** declining non-assurance services that create self-review threats, or declining the assurance engagement if threats cannot be reduced.",
+      "marking_points": [
+        {
+          "point": "Self-review",
+          "marks": 1
+        },
+        {
+          "point": "Self-interest",
+          "marks": 1
+        },
+        {
+          "point": "Advocacy",
+          "marks": 1
+        },
+        {
+          "point": "Intimidation",
+          "marks": 1
+        },
+        {
+          "point": "Safeguard 1",
+          "marks": 1
+        },
+        {
+          "point": "Safeguard 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Explain the preconditions for a sustainability assurance engagement under ISSA 5000, including the suitability of criteria.",
+      "model_answer": "1. **Appropriate roles and responsibilities** of the parties, with management acknowledging its responsibility for the information.\n2. **Appropriate scope:** the information covered is not selected to mislead users.\n3. **Suitable criteria**, with the characteristics of relevance, completeness, reliability, neutrality and understandability, and **available** to intended users.\n4. **Presumption:** criteria set by law or regulation, or by recognised bodies through transparent due process, are presumed suitable unless there are indications otherwise; entity-developed criteria must be evaluated.\n5. **Evidence and rational purpose:** the practitioner expects to obtain sufficient appropriate evidence, and the engagement has a rational purpose.",
+      "marking_points": [
+        {
+          "point": "Roles and responsibilities",
+          "marks": 1
+        },
+        {
+          "point": "Appropriate scope",
+          "marks": 1
+        },
+        {
+          "point": "Suitable and available criteria",
+          "marks": 1
+        },
+        {
+          "point": "Presumption of suitability",
+          "marks": 1
+        },
+        {
+          "point": "Evidence and rational purpose",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "What is sustainability reporting?",
+    "What's the difference between IFRS S1 and IFRS S2?",
+    "What is ISSA 5000?",
+    "When are criteria presumed suitable?",
+    "What's the difference between limited and reasonable assurance in sustainability?",
+    "What is greenwashing and why does it matter to the auditor?",
+    "What ethical threats arise in sustainability assurance?",
+    "Can non-accountants perform sustainability assurance?",
+    "When did SECP make IFRS S1 and S2 applicable in Pakistan?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ on whether criteria are suitable in a sustainability assurance engagement, and the presumption of suitability",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "Understanding International Standard on Sustainability Assurance 5000 (ISSA 5000), including jurisdictional adoption",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/focus-areas/understanding-international-standard-sustainability-assurance-5000",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "Jurisdictional profile: Pakistan (use of IFRS Sustainability Disclosure Standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/pakistan-ifrs-profile.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The wording of the presumption of suitable criteria and the list of characteristics are summarised from ISSA 5000 and ISAE 3000 practice; check the exact ISSA 5000 text.",
+    "The phase dates for IFRS S1/S2 in Pakistan are taken from the IFRS Foundation jurisdictional profile; the timing of any mandatory assurance requirement was not checked.",
+    "Whether ICAP has adopted IESBA's IESSA, and from when, was not checked.",
+    "Spring 2026 Q1(i) details come from my summary of the paper; the exact options were not checked.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

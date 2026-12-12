@@ -1,0 +1,599 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T06",
+  "order": 6,
+  "section": "B",
+  "title": "Planning and materiality (ISA 300 and ISA 320)",
+  "standards": [
+    "ISA 300",
+    "ISA 320"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B.a.1 (P1/T1): Discuss why planning matters and what goes into the overall audit strategy and the detailed audit plan",
+    "B.a.2 (P1/T1): Discuss preliminary engagement activities",
+    "B.a.3 (P1/T1): Discuss extra points to consider in a first-year (initial) audit",
+    "B.a.4 (P1/T1): Describe the interim and final audit stages and the procedures done at each",
+    "B.d.1–B.d.4 (P2/T2): Explain materiality, qualitative materiality, revision and performance materiality; how it is calculated, applied and documented"
+  ],
+  "summary": "This topic covers audit planning under ISA 300 (preliminary engagement activities, the overall audit strategy, the audit plan, initial audits, and interim and final audits) and materiality under ISA 320 (choosing a benchmark, overall and performance materiality, specific materiality, the clearly trivial threshold, qualitative materiality, revision during the audit, and documentation). Autumn 2026 tested the factors behind benchmark selection, and many students could not explain them.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why audit planning matters (ISA 300)",
+      "content": "**ISA 300 Planning an Audit of Financial Statements** requires the auditor to plan the audit so that it is performed in an **effective** manner.\n\n**Planning** involves establishing the **overall audit strategy** and developing an **audit plan**. It is not a single phase at the start: it is a **continuous** process that continues until the audit is complete.\n\n**Benefits of adequate planning**\n\n- Helps the auditor give **appropriate attention to important areas** of the audit.\n- Helps **identify and resolve potential problems** on a timely basis.\n- Helps **organise and manage** the engagement so that it is efficient and effective.\n- Helps select team members with appropriate **capabilities and competence**, and assign work properly.\n- Facilitates the **direction and supervision** of the team and the **review** of their work.\n- Helps **coordinate** work done by other auditors and experts.\n\n**Who is involved:** the **engagement partner** and other key team members take part in planning, drawing on their experience and insight.\n\n**Nature and extent of planning** vary with the size and complexity of the entity, the team's previous experience with it, and changes in circumstances during the audit. A small owner-managed company needs a simpler plan than a listed group.\n\n**Link to other topics**\n\n- Risk assessment (ISA 315, T08) drives the plan.\n- Materiality (ISA 320, S6–S8) sets the thresholds.\n- Fraud risk (ISA 240, T09) is considered at planning.\n- Documentation (ISA 230, T07) records the strategy, the plan and significant changes.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Preliminary engagement activities and the overall audit strategy",
+      "content": "**Preliminary engagement activities** are performed at the **start** of each audit:\n\n1. Performing procedures on the **continuance** of the client relationship and the specific engagement (ISA 220, T03).\n2. Evaluating compliance with **relevant ethical requirements, including independence** (T05).\n3. Establishing an understanding of the **terms of the engagement** (ISA 210, T02).\n\n**Purpose:** to make sure the auditor has the independence and ability to perform the engagement, that there are no issues with management's integrity that would affect the auditor's willingness to continue, and that there is no misunderstanding about the terms.\n\n**The overall audit strategy** sets the **scope, timing and direction** of the audit and guides the development of the detailed audit plan. In establishing it, the auditor:\n\n| Area | Examples |\n|---|---|\n| **Scope** (characteristics of the engagement) | Financial reporting framework; industry-specific reporting; locations and components; use of internal audit or experts |\n| **Reporting objectives, timing and communications** | Reporting deadlines; meetings with management and TCWG; key dates for interim and final work, and for inventory counts |\n| **Significant factors and preliminary engagement activities** | Materiality; areas of higher risk; results of previous audits; significant changes in the business, framework or laws |\n| **Nature, timing and extent of resources** | Team members with suitable experience for high-risk areas; time budgets; experts; supervision and review arrangements |\n\nThe strategy is usually a short document (a \"planning memorandum\"), approved by the engagement partner.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "The audit plan and changes during the audit",
+      "content": "**The audit plan** is more detailed than the overall strategy. It includes a description of:\n\n1. the nature, timing and extent of planned **risk assessment procedures** (ISA 315),\n2. the nature, timing and extent of planned **further audit procedures at the assertion level** (tests of controls and substantive procedures, ISA 330), and\n3. **other planned audit procedures** needed to comply with the ISAs (for example procedures on related parties, subsequent events and going concern).\n\nIn practice, the audit plan takes the form of **audit programmes** for each area (for example \"Receivables: send confirmations to a sample of customers selected by monetary unit sampling…\").\n\n**Strategy versus plan**\n\n| Overall audit strategy | Audit plan |\n|---|---|\n| Broad: scope, timing, direction | Detailed: specific procedures |\n| Prepared first | Developed from the strategy |\n| Resources and key dates | Who does what, and how |\n\n**Changes to planning decisions**\n\nThe strategy and plan are **updated and changed** as necessary during the audit, for example when:\n\n- unexpected events occur (an acquisition, a fire, a fraud),\n- conditions change (a going concern problem emerges), or\n- audit evidence differs from expectations (controls are found not to be working).\n\nThe auditor modifies the strategy and plan, and the planned procedures, and **documents** the significant changes and the reasons.\n\n**Direction, supervision and review**\n\nThe auditor plans the nature, timing and extent of direction and supervision of team members and the review of their work. This depends on the size and complexity of the entity, the area of the audit, the assessed risks, and the capabilities of the team members.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Initial audit engagements",
+      "content": "In a **first-year (initial) audit**, the auditor has no previous experience with the entity, so extra planning activities are needed.\n\n**Additional matters to consider**\n\n1. **Communication with the predecessor auditor**, unless prohibited by law or regulation. With the client's permission, the auditor may also **review the predecessor's working papers**.\n2. **Opening balances**: the auditor must obtain sufficient appropriate evidence that the opening balances do not contain misstatements that materially affect the current period, and that accounting policies have been applied consistently. Procedures may include reviewing the predecessor's working papers, and testing items that affect the current year (for example after-date receipts on opening receivables).\n3. **Major issues discussed with management** in connection with the initial selection as auditor (for example the application of accounting principles), and how they affect the strategy.\n4. Audit procedures needed to obtain **sufficient appropriate evidence on opening balances**.\n5. **Other procedures** required by the firm's quality management system for initial engagements (for example involving another partner to review the strategy before significant procedures start).\n\n**Why initial audits are higher risk**\n\n- Lack of knowledge of the entity, its systems and its people.\n- Possible errors in **opening balances** carried forward.\n- Reasons for the **change of auditor** may signal problems (for example disagreements or fee disputes).\n- A **tight timetable** in the first year.\n\n**Effect on the audit:** more time on **understanding the entity** (ISA 315), more work on **opening balances**, and possibly lower materiality or more senior staff on high-risk areas. If sufficient evidence on opening balances cannot be obtained, the opinion may need to be modified.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Interim and final audits",
+      "content": "Larger audits are often split into an **interim audit** (during the year) and a **final audit** (after the year end).\n\n**Interim audit: typical procedures**\n\n- Update the **understanding of the entity** and its internal control (risk assessment procedures).\n- Document and **walk through** systems.\n- **Tests of controls** on the main transaction cycles (sales, purchases, payroll).\n- **Substantive procedures** on transactions to date (for example testing additions to PPE for the first nine months).\n- Identify **issues early** (for example a new accounting standard or a control weakness) and report them to management.\n- Plan the year-end work, such as attending the **inventory count**.\n\n**Final audit: typical procedures**\n\n- **Substantive procedures on year-end balances**: receivables confirmations, inventory valuation and cut-off, bank confirmations, payables, provisions.\n- **Roll-forward** procedures to cover the period between the interim and the year end (for example inquiry about changes in controls, and testing controls or transactions for the remaining months).\n- **Analytical procedures** near the end of the audit, to form an overall conclusion (ISA 520, T12).\n- **Subsequent events** review, **going concern** assessment and **written representations** (T18).\n- Evaluate **misstatements** (ISA 450, T19).\n- Review the financial statements and disclosures, and form the **opinion** (T20).\n\n**Advantages of an interim audit:** it spreads the workload, allows earlier identification of problems, and helps meet tight reporting deadlines.\n\n**Disadvantage:** the auditor must do extra work to cover the period from the interim date to the year end.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Materiality and choosing a benchmark (ISA 320)",
+      "content": "**Materiality:** misstatements, including omissions, are material if, individually or in aggregate, they could reasonably be expected to **influence the economic decisions of users** taken on the basis of the financial statements. Materiality is a matter of **professional judgement**, affected by both the **size** and the **nature** of a misstatement.\n\n**Overall materiality** (for the financial statements as a whole) is set at the planning stage, usually as a **percentage of a benchmark**.\n\n**Common benchmarks used in practice**\n\n| Benchmark | Typical use |\n|---|---|\n| Profit before tax from continuing operations | Profit-oriented entities with stable profits (ISA 320 gives 5% as an example for a manufacturer) |\n| Revenue | Loss-making or break-even entities; entities where revenue is a key measure |\n| Total expenses | Not-for-profit entities (ISA 320 gives 1% as an example) |\n| Total assets or net assets | Asset-based entities (investment or property companies) |\n| Equity | Entities where users focus on net worth |\n\n**Factors in choosing the benchmark (Autumn 2026 Q4(a), 4 marks)**\n\n1. The elements of the financial statements (assets, liabilities, revenue, expenses).\n2. Items on which **users' attention** tends to focus (for example profit for shareholders, assets for lenders).\n3. The **nature of the entity**, its life cycle stage and industry.\n4. The entity's **ownership structure and financing** (for example a company financed mainly by debt, where lenders focus on assets and covenants).\n5. The **relative volatility** of the benchmark (a stable figure is preferred; adjust for unusual items).\n\n**Examiners' comments:** students listed materiality steps or benchmark percentages instead of explaining the **factors** that govern the choice. Explain why the benchmark suits the users and the entity.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Performance materiality, qualitative materiality and revision",
+      "content": "**Performance materiality:** an amount set **below** overall materiality to reduce to an appropriately low level the probability that the total of uncorrected and undetected misstatements exceeds materiality. In practice it is often **50–75%** of overall materiality: lower when risk is higher or more misstatements were found in earlier years.\n\n**Why needed?** If each area were tested only up to overall materiality, several small undetected misstatements could add up to a material total. Performance materiality builds in a margin.\n\n**Specific materiality:** a **lower** materiality level for particular items where smaller misstatements could influence users, for example **directors' remuneration**, **related party transactions**, or key disclosures in a regulated industry.\n\n**Clearly trivial threshold:** an amount (often around 5% of materiality) below which misstatements are not accumulated, because they are inconsequential individually and in aggregate.\n\n**Qualitative materiality:** a misstatement below the numerical threshold may still be material because of its **nature or circumstances**, for example if it:\n\n- turns a **profit into a loss** or affects a trend,\n- causes a breach of a **loan covenant** or regulatory requirement,\n- involves **fraud** or illegal acts,\n- relates to **directors or related parties**, or\n- increases management's **bonus**.\n\n**Revision of materiality.** The auditor revises materiality if it becomes aware of information during the audit that would have caused a **different amount** initially, for example **actual results differ significantly** from forecasts, or there is a major disposal. If a **lower** materiality is appropriate, the auditor reconsiders performance materiality and whether the nature, timing and extent of further procedures are still appropriate.\n\n**Spring 2026 Q1(v) (2 marks)** tested setting overall and performance materiality at planning.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Applying and documenting materiality",
+      "content": "**How materiality is used throughout the audit**\n\n| Stage | Use |\n|---|---|\n| **Planning** | Identifying significant classes of transactions and balances; assessing risks; deciding the nature, timing and extent of procedures |\n| **Sampling** | Tolerable misstatement for samples is based on performance materiality (ISA 530, T13) |\n| **Performing procedures** | Items above performance materiality are often tested individually (100%) |\n| **Evaluation** | Comparing uncorrected misstatements with materiality, both individually and in aggregate (ISA 450, T19) |\n| **Reporting** | Deciding whether to modify the opinion (ISA 705, T20) |\n\n**Materiality is not a fixed formula.** Calculations give a starting point, but professional judgement adjusts it for the entity's circumstances and users.\n\n**Documentation requirements (ISA 320)**\n\nThe auditor documents:\n\n1. **Overall materiality** for the financial statements as a whole.\n2. Any **specific materiality** levels for particular items.\n3. **Performance materiality**.\n4. Any **revision** of these amounts during the audit.\n\nThe documentation should also record the **benchmark** chosen, the **percentage** applied, and the **reasons** (the factors in S6), so that a reviewer can follow the judgement.\n\n**Communication.** The auditor may discuss the approach to materiality with TCWG, but **does not** disclose specific thresholds to management in a way that would let them hide misstatements just below them.\n\n**Exam calculation tip:** show the benchmark, the percentage and the reason for each, then performance materiality with a reason for the percentage chosen (for example \"70%, because last year there were few misstatements and controls are reliable\").",
+      "source_ids": [
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Overall audit strategy",
+      "definition": "The broad scope, timing and direction of the audit, guiding the detailed plan."
+    },
+    {
+      "term": "Audit plan",
+      "definition": "The detailed description of planned risk assessment procedures, further audit procedures and other procedures."
+    },
+    {
+      "term": "Preliminary engagement activities",
+      "definition": "Continuance procedures, an ethics and independence evaluation, and agreeing the terms, at the start of each audit."
+    },
+    {
+      "term": "Initial audit engagement",
+      "definition": "An audit in which the prior period was not audited, or was audited by a predecessor auditor."
+    },
+    {
+      "term": "Interim audit",
+      "definition": "Audit work performed during the year, mainly on systems, controls and transactions to date."
+    },
+    {
+      "term": "Materiality",
+      "definition": "The level at which misstatements, individually or in aggregate, could reasonably influence users' economic decisions."
+    },
+    {
+      "term": "Performance materiality",
+      "definition": "An amount below overall materiality, set to reduce the risk that uncorrected and undetected misstatements together exceed materiality."
+    },
+    {
+      "term": "Specific materiality",
+      "definition": "A lower materiality for particular items where smaller misstatements could influence users, such as directors' remuneration."
+    },
+    {
+      "term": "Clearly trivial",
+      "definition": "A threshold below which misstatements are not accumulated because they are inconsequential."
+    },
+    {
+      "term": "Qualitative materiality",
+      "definition": "Materiality due to the nature or circumstances of a misstatement rather than its size."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Overall materiality",
+      "content": "**Materiality = Benchmark × %**\n\nTypical ranges used in practice: PBT 5–10%; revenue 0.5–1%; total expenses 0.5–1%; total assets 1–2%; equity 1–5%",
+      "when_to_use": "Planning materiality calculations (follow any percentages the question gives)."
+    },
+    {
+      "name": "Performance materiality",
+      "content": "**Performance materiality = Overall materiality × (50%–75%)**\n\nLower % when risk is higher or many misstatements were found before",
+      "when_to_use": "Setting testing thresholds."
+    },
+    {
+      "name": "Clearly trivial threshold",
+      "content": "**Clearly trivial ≈ 5% of overall materiality** (firm methodology varies)",
+      "when_to_use": "Accumulating misstatements."
+    },
+    {
+      "name": "Benchmark selection factors",
+      "content": "Elements of the FS • Users' focus • Nature, life cycle and industry • Ownership and financing • Volatility of the benchmark",
+      "when_to_use": "Explaining the choice of benchmark."
+    },
+    {
+      "name": "Strategy contents",
+      "content": "Scope • Reporting objectives, timing and communications • Significant factors (materiality, risks, changes) • Resources",
+      "when_to_use": "Audit strategy questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Draft figures for Pak Cables Limited (a manufacturer with stable profits, owned by many shareholders) are: revenue Rs. 900 million, profit before tax Rs. 60 million, total assets Rs. 500 million. Controls have been reliable, with few misstatements in previous audits. Choose a benchmark, calculate overall materiality, performance materiality and a clearly trivial threshold, and explain your choices.",
+      "solution_steps": [
+        "Benchmark: profit before tax, because the company is profit-oriented with stable profits, and shareholders focus mainly on profit.",
+        "Overall materiality = 5% × 60,000,000 = Rs. 3,000,000 (5% is used because the company is stable and not high risk).",
+        "Performance materiality = 70% × 3,000,000 = Rs. 2,100,000. A relatively high percentage is justified by reliable controls and few past misstatements.",
+        "Clearly trivial = 5% × 3,000,000 = Rs. 150,000. Misstatements below this are not accumulated.",
+        "Check against other benchmarks for reasonableness: 3,000,000 is 0.33% of revenue and 0.6% of total assets, both within typical ranges.",
+        "Action: document the benchmark, percentages and reasons. Consider specific lower materiality for directors' remuneration and related-party disclosures."
+      ],
+      "final_answer": "Overall materiality Rs. 3,000,000 (5% of PBT); performance materiality Rs. 2,100,000; clearly trivial Rs. 150,000; all documented with reasons.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "You are planning two audits:\n(a) Shifa Welfare Hospital Trust (a not-for-profit organisation): total expenses Rs. 250 million; no profit objective; donors focus on how funds are spent.\n(b) Zeeshan Motors Limited: revenue Rs. 2,000 million; profit before tax has swung between a Rs. 50 million profit and a Rs. 40 million loss over three years; the company is financed mainly by bank loans with covenants based on net assets.\nIdentify a suitable benchmark for each, explain why, and state the materiality.",
+      "solution_steps": [
+        "(a) Issue: profit is not a meaningful measure for an NPO. Benchmark: total expenses, because donors and users focus on how funds are used. Materiality = 1% × 250,000,000 = Rs. 2,500,000 (ISA 320 gives 1% of expenses as an example for NPOs).",
+        "(b) Issue: PBT is volatile and near zero, so it is not a stable benchmark. Users (the banks) focus on net assets and covenants. Benchmark: revenue (stable) or total/net assets (linked to the financing). For example 0.5% × 2,000,000,000 = Rs. 10,000,000, cross-checked against net assets.",
+        "Why: the benchmark should reflect users' focus, the nature of the entity, its financing structure and the volatility of the figure.",
+        "Action: also apply qualitative materiality for (b). Any misstatement that could cause a covenant breach is material even if it is below Rs. 10,000,000, so consider a lower specific materiality for covenant-related balances. Document the reasons for both choices."
+      ],
+      "final_answer": "(a) Total expenses, 1% = Rs. 2,500,000. (b) Revenue or net assets (for example 0.5% of revenue = Rs. 10,000,000), with extra care for covenant-sensitive items because of qualitative materiality.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "At planning, materiality for Indus Glass Limited was set at Rs. 2,500,000 (5% of forecast PBT of Rs. 50 million), with performance materiality at Rs. 1,750,000. During the final audit you find:\n- a necessary inventory write-down of Rs. 20 million, which reduces PBT to Rs. 30 million, and\n- misstatements identified so far totalling Rs. 1,200,000.\nThe company's bonus scheme pays directors if PBT exceeds Rs. 29 million. Identify the issues, explain their implications, and state the actions.",
+      "solution_steps": [
+        "Issue 1: actual results differ significantly from the forecast, so materiality must be revised. Revised materiality = 5% × 30,000,000 = Rs. 1,500,000; revised performance materiality = 70% × 1,500,000 = Rs. 1,050,000.",
+        "Implication: work already done using the old performance materiality (Rs. 1,750,000) may be insufficient. Items between Rs. 1,050,000 and Rs. 1,750,000 may not have been tested, and sample sizes were too small.",
+        "Issue 2: the misstatements found (Rs. 1,200,000) already exceed the revised performance materiality and are close to the revised materiality of Rs. 1,500,000. The risk that total misstatements (including undetected ones) exceed materiality is high.",
+        "Issue 3: qualitative materiality. PBT of Rs. 30 million is only Rs. 1 million above the bonus threshold of Rs. 29 million. Misstatements of Rs. 1 million or more could affect directors' bonuses, so they are material by nature. There is also a fraud risk (management bias towards higher profit).",
+        "Action 1: document the revised materiality and performance materiality, and the reasons.",
+        "Action 2: extend procedures (larger samples, test items above the new threshold), focusing on areas open to management bias (estimates, cut-off, provisions).",
+        "Action 3: ask management to correct all identified misstatements. Communicate the bonus-related risk to TCWG, and consider the effect on the opinion if the misstatements are not corrected (ISA 450 and ISA 705)."
+      ],
+      "final_answer": "Materiality must be revised to Rs. 1,500,000 (performance materiality Rs. 1,050,000). The work must be extended, and misstatements near the bonus threshold are qualitatively material. Request corrections and communicate with TCWG.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Listing benchmark percentages when asked for factors affecting the choice of benchmark.",
+      "correct_way": "Explain users' focus, the nature of the entity, financing, volatility and the elements of the FS."
+    },
+    {
+      "mistake": "Using PBT as a benchmark for loss-making, volatile or not-for-profit entities.",
+      "correct_way": "Choose a stable benchmark that matches users' focus (revenue, expenses or assets)."
+    },
+    {
+      "mistake": "Setting performance materiality equal to overall materiality.",
+      "correct_way": "Set it below overall materiality to allow for aggregation and undetected misstatements."
+    },
+    {
+      "mistake": "Ignoring qualitative factors (covenants, bonuses, related parties).",
+      "correct_way": "Small misstatements can be material by nature."
+    },
+    {
+      "mistake": "Not revising materiality when actual results differ significantly from forecasts.",
+      "correct_way": "Revise it, reconsider performance materiality, and extend procedures where needed."
+    },
+    {
+      "mistake": "Confusing the overall audit strategy with the detailed audit plan.",
+      "correct_way": "The strategy sets scope, timing and direction; the plan lists specific procedures."
+    }
+  ],
+  "exam_tips": [
+    "For any materiality calculation, show: benchmark (with reason), %, overall materiality, performance materiality (with reason), clearly trivial.",
+    "Autumn 2026 Q4 had a 19% pass rate because students did not explain the factors; learn the five factors.",
+    "Use scenario facts (bonus schemes, covenants, losses) to discuss qualitative materiality.",
+    "Remember that planning is continuous; changes must be documented with reasons.",
+    "For initial audits, always mention the predecessor auditor and opening balances."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which ISA deals with planning an audit of financial statements?",
+      "options": [
+        "ISA 320",
+        "ISA 300",
+        "ISA 315",
+        "ISA 530"
+      ],
+      "answer": 1,
+      "explanation": "ISA 300 covers planning. ISA 320 is materiality, ISA 315 is risk assessment, and ISA 530 is sampling.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The overall audit strategy sets:",
+      "options": [
+        "The detailed procedures for each balance",
+        "The audit fee only",
+        "The client's budget",
+        "The scope, timing and direction of the audit"
+      ],
+      "answer": 3,
+      "explanation": "The strategy sets scope, timing and direction. Detailed procedures belong in the audit plan; fees and budgets are not its purpose.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Performance materiality is normally set:",
+      "options": [
+        "Below overall materiality",
+        "Above overall materiality",
+        "Equal to the clearly trivial threshold",
+        "At zero"
+      ],
+      "answer": 0,
+      "explanation": "It is set below overall materiality to allow for aggregation risk. It is never above materiality, and it is not the trivial threshold or zero.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A common benchmark for materiality in a profit-oriented company with stable profits is:",
+      "options": [
+        "The number of employees",
+        "The share price",
+        "Profit before tax from continuing operations",
+        "Dividends paid"
+      ],
+      "answer": 2,
+      "explanation": "PBT from continuing operations is a common benchmark. Employees, share price and dividends are not typical benchmarks.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Forecast profit before tax is Rs. 80 million. Using 5% of PBT, what is overall materiality?",
+      "options": [
+        "Rs. 8,000,000",
+        "Rs. 800,000",
+        "Rs. 4,000,000",
+        "Rs. 400,000"
+      ],
+      "answer": 2,
+      "explanation": "5% × 80,000,000 = Rs. 4,000,000. The other answers use 10%, 1% or 0.5%.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Which of the following is a preliminary engagement activity?",
+      "options": [
+        "Evaluating compliance with ethical requirements, including independence",
+        "Sending receivables confirmations",
+        "Attending the inventory count",
+        "Issuing the auditor's report"
+      ],
+      "answer": 0,
+      "explanation": "Ethics and independence evaluation is a preliminary activity. Confirmations, counts and reporting happen later.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Materiality must be revised during the audit when:",
+      "options": [
+        "The audit team is busy",
+        "The client asks for it",
+        "The audit fee changes",
+        "The auditor becomes aware of information that would have led to a different amount initially, such as significantly different actual results"
+      ],
+      "answer": 3,
+      "explanation": "ISA 320 requires revision when new information would have changed the original amount. Workload, client requests and fees are not reasons.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of qualitative materiality?",
+      "options": [
+        "A large, routine sale correctly recorded",
+        "A small misstatement that turns a profit into a loss or causes a covenant breach",
+        "A rounding difference",
+        "A misstatement below the clearly trivial threshold"
+      ],
+      "answer": 1,
+      "explanation": "A small misstatement can be material because of its effect (a profit to a loss, or a covenant breach). The other items are not material by nature.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "For a company with volatile profits that swing between small profits and losses, the most appropriate benchmark is likely to be:",
+      "options": [
+        "Revenue or total assets",
+        "Profit before tax",
+        "The net loss for the year",
+        "The number of shareholders"
+      ],
+      "answer": 0,
+      "explanation": "A stable benchmark such as revenue or assets is preferred. Volatile PBT or a loss gives an unstable materiality, and shareholder numbers are irrelevant.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Overall materiality is Rs. 5,000,000. The entity has a high risk of misstatement and many misstatements were found last year. Which performance materiality is most appropriate?",
+      "options": [
+        "Rs. 5,000,000",
+        "Rs. 4,500,000",
+        "Rs. 250,000",
+        "Rs. 3,000,000"
+      ],
+      "answer": 3,
+      "explanation": "Higher risk calls for the lower end of the range: about 60%, or Rs. 3,000,000. Rs. 5m and Rs. 4.5m give too little margin, and Rs. 250,000 is the clearly trivial level.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Which additional matter does the auditor consider in an initial audit engagement?",
+      "options": [
+        "Skipping planning because there is no history",
+        "Not needing to understand the entity",
+        "Communication with the predecessor auditor and evidence on opening balances",
+        "Relying on last year's opinion without any work"
+      ],
+      "answer": 2,
+      "explanation": "Initial audits need contact with the predecessor and evidence on opening balances. The other options would weaken the audit.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which procedures are usually performed at the final audit rather than the interim audit?",
+      "options": [
+        "Documenting systems only",
+        "Substantive testing of year-end balances, the subsequent events review and forming the opinion",
+        "Agreeing the engagement letter",
+        "Setting the audit fee"
+      ],
+      "answer": 1,
+      "explanation": "Year-end balance testing, subsequent events and the opinion are final-audit work. Systems documentation is mainly interim, and the letter and fees are pre-engagement.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Explain the factors an auditor considers when selecting a benchmark for determining materiality.",
+      "model_answer": "1. **Elements of the financial statements and users' focus:** choose the item users concentrate on, for example profit for shareholders of a profit-oriented company, or assets and equity for lenders and investors in asset-based entities.\n2. **Nature of the entity, life cycle and industry:** a start-up or loss-making company may suit revenue; a not-for-profit organisation suits total expenses; an investment company suits net assets.\n3. **Ownership structure and financing:** a company financed mainly by debt may need a benchmark linked to assets or equity, because lenders and covenants focus on them.\n4. **Volatility of the benchmark:** a stable benchmark is preferred. Volatile profits should be normalised or replaced, for example by revenue, and unusual items should be adjusted for.",
+      "marking_points": [
+        {
+          "point": "Elements and users' focus",
+          "marks": 1
+        },
+        {
+          "point": "Nature of entity, life cycle and industry",
+          "marks": 1
+        },
+        {
+          "point": "Ownership and financing structure",
+          "marks": 1
+        },
+        {
+          "point": "Volatility of the benchmark",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the benefits of audit planning and describe the main contents of the overall audit strategy.",
+      "model_answer": "**Benefits**\n1. Ensures appropriate attention is given to **important areas** and risks.\n2. Identifies and resolves **potential problems** early.\n3. Helps **organise and manage** the audit efficiently, with properly selected and supervised staff.\n\n**Contents of the overall audit strategy**\n4. **Scope**: framework, industry reporting, locations, use of experts or internal audit.\n5. **Reporting objectives, timing and communications**: deadlines, key dates (interim, count, final), meetings with management and TCWG.\n6. **Significant factors and resources**: materiality, high-risk areas, significant changes, and the team, time and experts needed.",
+      "marking_points": [
+        {
+          "point": "Attention to important areas",
+          "marks": 1
+        },
+        {
+          "point": "Early identification of problems",
+          "marks": 1
+        },
+        {
+          "point": "Efficient organisation, staffing and supervision",
+          "marks": 1
+        },
+        {
+          "point": "Scope",
+          "marks": 1
+        },
+        {
+          "point": "Timing and communications",
+          "marks": 1
+        },
+        {
+          "point": "Significant factors and resources",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "At planning, the materiality for Zafar Cables Limited was based on forecast profit before tax of Rs. 120 million. During the final audit, actual profit before tax is found to be Rs. 72 million, because sales fell. The company's bank loan covenant requires profit before tax of at least Rs. 70 million.\n(a) Calculate the planning and revised overall materiality, performance materiality (75% at planning) and clearly trivial threshold (5%). (4 marks)\n(b) Explain the implications for the audit and the actions the auditor should take. (6 marks)",
+      "model_answer": "**(a)**\n- Planning: materiality = 5% × 120,000,000 = **Rs. 6,000,000**; performance materiality = 75% × 6,000,000 = **Rs. 4,500,000**; clearly trivial = 5% × 6,000,000 = Rs. 300,000.\n- Revised: materiality = 5% × 72,000,000 = **Rs. 3,600,000**. Because of the higher risk (falling sales and a covenant close to breach), use a lower performance materiality, for example 60%: **Rs. 2,160,000**. Clearly trivial = 5% × 3,600,000 = **Rs. 180,000**.\n\n**(b)**\n1. Actual results differ significantly, so materiality **must be revised** and the revision **documented**.\n2. Work done at the old thresholds may be **insufficient**: items between the new and old performance materiality may not have been tested, and sample sizes were based on higher tolerable misstatement. **Extend procedures**.\n3. **Qualitative materiality:** PBT is only Rs. 2 million above the covenant level. Any misstatement of about **Rs. 2 million** or more could cause a **breach**, so it is material by nature even though below Rs. 3.6 million.\n4. **Fraud risk:** management has an incentive to overstate profit to avoid a breach. Focus on **revenue cut-off, estimates and provisions**, and apply professional scepticism.\n5. **Going concern:** a covenant breach could make the loan repayable on demand, so consider the going concern assumption and disclosures (T18).\n6. **Communicate** with TCWG about the revised materiality, the risks and any uncorrected misstatements, and request their correction.",
+      "marking_points": [
+        {
+          "point": "Planning materiality and performance materiality",
+          "marks": 1
+        },
+        {
+          "point": "Planning clearly trivial",
+          "marks": 1
+        },
+        {
+          "point": "Revised materiality Rs. 3,600,000",
+          "marks": 1
+        },
+        {
+          "point": "Revised performance materiality and clearly trivial with reason",
+          "marks": 1
+        },
+        {
+          "point": "Revision required and documented",
+          "marks": 1
+        },
+        {
+          "point": "Extend procedures for items and samples",
+          "marks": 1
+        },
+        {
+          "point": "Qualitative materiality: covenant",
+          "marks": 1
+        },
+        {
+          "point": "Fraud risk and management bias",
+          "marks": 1
+        },
+        {
+          "point": "Going concern implications",
+          "marks": 1
+        },
+        {
+          "point": "Communication with TCWG and correction of misstatements",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between the audit strategy and the audit plan?",
+    "Why do we need performance materiality if we already have materiality?",
+    "Which benchmark should I use for a loss-making company?",
+    "What percentage do I use for materiality in the exam?",
+    "Can a small misstatement be material?",
+    "When should materiality be revised?",
+    "What extra work is needed in a first-year audit?",
+    "What's done at the interim audit vs the final audit?",
+    "What are preliminary engagement activities?",
+    "What is 'clearly trivial'?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(v)",
+      "marks": 2,
+      "what_was_tested": "MCQ on setting overall and performance materiality at the planning stage",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(a)",
+      "marks": 4,
+      "what_was_tested": "Factors governing the selection of a materiality benchmark (users, stability, financing structure); 19% pass for the whole question",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Percentages for benchmarks, performance materiality and clearly trivial thresholds (other than ISA 320's examples of 5% of PBT for a manufacturer and 1% of expenses for an NPO) are common practice and firm methodology, not ISA requirements. Students should follow any percentages a question gives.",
+    "Opening balances in initial audits (S4) are governed by ISA 510, which is not on the CAF 8 syllabus list; they are covered only as ISA 300 requires.",
+    "The 75% performance materiality used at planning in W3 is taken as given in the question.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

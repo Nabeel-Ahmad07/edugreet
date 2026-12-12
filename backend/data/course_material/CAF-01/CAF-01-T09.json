@@ -1,0 +1,593 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T09",
+  "order": 9,
+  "section": "C",
+  "title": "Borrowing costs (IAS 23)",
+  "standards": [
+    "IAS 23"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C2 (P2/T1): Apply the rules for recognising, measuring and disclosing borrowing costs"
+  ],
+  "summary": "This topic covers IAS 23, which requires borrowing costs that are directly attributable to a qualifying asset to be capitalised. It explains specific and general borrowings, the capitalisation rate, the deduction of temporary investment income, and the effect of grants. It also covers when capitalisation starts, is suspended and stops. Borrowing costs were tested in both 2026 papers, and most marks were lost on dates and funding details.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Core principle and qualifying assets",
+      "content": "**Core principle of IAS 23.** Borrowing costs that are **directly attributable** to the acquisition, construction or production of a **qualifying asset** are **capitalised** as part of that asset's cost. All other borrowing costs are **expensed** as they are incurred.\n\nCapitalisation is **required**, not optional, when the conditions are met.\n\n**Qualifying asset:** an asset that necessarily takes a **substantial period of time** to get ready for its intended use or sale. Examples:\n\n- a factory, hotel, power plant or office building under construction,\n- a large ship or aircraft built to order,\n- investment property under construction (measured at cost), and\n- inventories that take a long time to produce, such as maturing whisky (rare at CAF level).\n\n**Not qualifying assets**\n\n- Assets that are **ready for use or sale when bought**, such as a machine bought off the shelf.\n- **Inventories** made in large quantities on a repetitive basis over a short period.\n- Financial assets.\n- Assets measured at **fair value** (for example biological assets): capitalisation is optional for these, and CAF questions rarely use it.\n\n**Why capitalise?** The cost of financing a long construction is part of what it costs to get the asset ready, in the same way as materials and labour. Capitalising it also improves comparability between an entity that builds an asset with borrowed money and one that buys a finished asset (whose price includes the seller's financing costs).\n\n**Effect:** profit is higher during construction (interest is not expensed), and the asset's depreciation is higher later.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "What counts as borrowing costs",
+      "content": "**Borrowing costs** are interest and other costs an entity incurs in connection with borrowing funds. They include:\n\n- **interest expense** calculated using the effective interest method (on bank loans, overdrafts, running finance, debentures and term finance certificates),\n- **finance charges** on lease liabilities, and\n- **exchange differences** on foreign currency borrowings, to the extent they are regarded as an adjustment to interest costs.\n\n**Not borrowing costs**\n\n- The cost of **equity** (dividends on ordinary shares).\n- **Imputed** interest on the entity's own funds.\n\n**Two types of borrowings**\n\n| Type | Meaning | What to capitalise |\n|---|---|---|\n| **Specific** | Borrowed specifically to obtain the qualifying asset | Actual borrowing costs in the capitalisation period, **less** investment income on any temporary investment of those funds |\n| **General** | Borrowed generally (for example running finance or term loans used for many purposes) and used to fund the asset | Expenditure on the asset (not covered by specific funds) × **capitalisation rate** |\n\n**Running finance and overdrafts** are general borrowings if used to fund the asset. In Spring 2026 a question required students to work out how the running finance was used and to see that a grant had reduced it.\n\n**Journal entry.** Interest is often first recorded as a finance cost. The amount to be capitalised is then moved: Dr Capital work-in-progress (asset); Cr Finance costs (profit or loss).\n\n**Disclosure:** the amount of borrowing costs capitalised in the period, and the capitalisation rate used for general borrowings.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "When capitalisation starts, is suspended and stops",
+      "content": "**Commencement.** Capitalisation starts on the date when **all three** conditions are first met:\n\n1. **expenditure** on the asset is being incurred,\n2. **borrowing costs** are being incurred, and\n3. **activities** needed to prepare the asset for its intended use or sale are in progress. These include technical and administrative work before construction, such as obtaining permits, but **not** simply holding land with no development.\n\nInterest on a loan taken **before** construction starts is **expensed** until all three conditions are met.\n\n**Suspension.** Capitalisation is **suspended** during **extended periods** in which the entity **suspends active development** (for example a long stoppage because of a dispute, a lack of funds or a strike). Interest for those periods is expensed.\n\nCapitalisation is **not** suspended for:\n\n- periods when substantial technical and administrative work is still being done, or\n- **temporary delays** that are a **necessary part** of getting the asset ready (for example concrete curing, or expected seasonal delays such as high water levels for a bridge).\n\n**Cessation.** Capitalisation **stops** when **substantially all** the activities needed to prepare the asset for its intended use or sale are **complete**. It does not wait for first use or for minor work.\n\n- If only **minor modifications** or **decoration** to a client's or the user's specification remain, the asset is substantially complete. (Autumn 2026 examiners criticised students who kept capitalising until decorative work finished.)\n- If an asset is completed **in parts** and each part can be used while others continue (for example an office park), capitalisation stops for each part when it is complete.\n\n**Autumn 2026:** students also used the wrong capitalisation period for the specific loan; it should run from commencement, not from the date the loan was drawn.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Specific borrowings",
+      "content": "For funds borrowed **specifically** for the qualifying asset:\n\n**Capitalised amount = Actual borrowing costs during the capitalisation period − Investment income from temporary investment of those borrowings**\n\n**Temporary investment income.** Loans are often drawn in full at the start, but money is spent gradually. Funds not yet spent may be placed in deposits. The interest earned on those deposits during the capitalisation period **reduces** the amount capitalised. It is not shown separately as income.\n\n**Steps**\n\n1. Identify the capitalisation period (commencement to cessation, less any suspension).\n2. Interest on the specific loan for those months: Loan × rate × months ÷ 12.\n3. Less income on unspent specific funds that were temporarily invested in those months.\n4. Interest outside the capitalisation period goes to profit or loss; so does investment income earned outside it.\n\n**Example.** A Rs. 50,000,000 loan at 12% is drawn on 1 January to build a warehouse, and construction runs all year. Unspent funds earn Rs. 600,000. Capitalised = 6,000,000 − 600,000 = Rs. 5,400,000.\n\n**After the asset is complete.** If part of a specific loan is still outstanding after the asset is ready, it becomes part of **general borrowings** for any other qualifying asset.\n\n**Spring 2026 examiners' comments:** students ignored Rs. 140 million of short-term investments made from borrowed funds, and missed that a government grant had reduced the running finance used. 31% passed, and 28% scored zero, so careful reading of the funding facts is essential.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "General borrowings and the capitalisation rate",
+      "content": "When the asset is funded (wholly or partly) from **general borrowings**:\n\n**Capitalised amount = Weighted average expenditure funded by general borrowings × Capitalisation rate**\n\n**Capitalisation rate** = Total borrowing costs on general borrowings for the period ÷ Weighted average general borrowings outstanding in the period.\n\n- **Exclude** specific borrowings from this pool while their asset is still under construction.\n- **Include** running finance and overdrafts used to fund the asset.\n\n**Weighted average expenditure.** Each payment on the asset is weighted by the months it was outstanding within the capitalisation period:\n\nExpenditure × months from the payment date (or commencement, if later) to cessation ÷ 12\n\nExclude the part of the expenditure funded by **specific** borrowings, by **grants** (see S6) or by the entity's own equity, if the question says so.\n\n**Limit.** The amount capitalised from general borrowings in a period **must not exceed** the total borrowing costs actually incurred on general borrowings in that period.\n\n**Example.** General borrowings: Rs. 40m at 10% and Rs. 60m at 12.5%, both outstanding all year.\n- Rate = (4.0m + 7.5m) ÷ 100m = **11.5%**.\n- Payments on the asset: Rs. 12m on 1 Jan, Rs. 8m on 1 Apr, Rs. 20m on 1 Oct (year end 31 Dec).\n- Weighted expenditure = 12m + 8m × 9/12 + 20m × 3/12 = 23m.\n- Capitalised = 23m × 11.5% = **Rs. 2,645,000**, which is within the limit of Rs. 11.5m.\n\n**Tip:** set out a table: date, amount paid, funded by (specific, grant or general), months, weighted amount.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Expenditure, grants and progress payments",
+      "content": "**Expenditure on a qualifying asset** includes only payments that have resulted in:\n\n- **payments of cash**,\n- **transfers of other assets**, or\n- the **assumption of interest-bearing liabilities**.\n\n**It is reduced by:**\n\n- **progress payments received** from a customer, and\n- **government grants** received in connection with the asset (IAS 20, see T12).\n\n**Why grants reduce expenditure.** A grant used to fund construction means the entity does not need to borrow that part, so no borrowing cost can relate to it. In Spring 2026, the question tested the effect of a government grant on borrowing costs. Examiners noted that the grant reduced the running finance balance, which many students missed.\n\n**Order of funding (when a question does not say otherwise)**\n\n1. Use **specific** borrowings first (including unspent amounts held in temporary investments).\n2. Then use **grants** and other non-borrowed funds identified in the question.\n3. The **remainder** is funded from **general** borrowings.\n\n**The carrying amount of the asset.** The average carrying amount, including borrowing costs previously capitalised, is normally a reasonable approximation of the expenditure to which the capitalisation rate is applied. At CAF level, use the actual payment dates given.\n\n**Impairment check.** If the carrying amount (including capitalised interest) exceeds the asset's recoverable amount, it is written down under IAS 36 (see T10). Capitalisation does not allow an asset to be carried above recoverable amount.\n\n**Cash flow statement link (T06).** Interest capitalised is still a cash payment, and it is part of total interest paid.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Exam method for borrowing cost questions",
+      "content": "Borrowing cost questions in 2026 were worth 7 to 8 marks. The Spring question had a 31% pass rate; the Autumn question had 61%. Most lost marks came from misreading dates and funding.\n\n**Step-by-step method**\n\n1. **Draw a timeline** for the year: loan drawdown dates, commencement, any suspension, substantial completion, payment dates and year end.\n2. **Find the capitalisation period**: start = the latest of first expenditure, borrowing and activity; end = substantial completion; remove extended suspensions.\n3. **Specific loan**: interest for capitalisation months, minus investment income in those months.\n4. **Funding table**: for each payment, show how much came from specific funds, grants and general funds.\n5. **Capitalisation rate** from the general borrowings pool (exclude specific loans).\n6. **General capitalisation**: weighted general expenditure × rate; check against the limit.\n7. **Total capitalised** = specific + general. State the amount **expensed** too, if asked.\n8. **Journal entry**: Dr CWIP; Cr Finance cost (or Cr Interest payable).\n\n**Watch for these traps**\n\n- Interest before construction starts: expense it.\n- An extended stoppage for a dispute, strike or lack of funds: suspend.\n- A planned delay that is part of construction: do **not** suspend.\n- Decoration or minor finishing left: capitalisation has **stopped**.\n- Unspent loan funds invested: deduct the income.\n- A grant or customer advance: reduce the expenditure.\n- A specific loan still outstanding after completion: it joins the general pool.\n\n**Presentation:** use a short table and label each figure (months, rate, amount). Clear workings earn method marks even if one figure is wrong.",
+      "source_ids": [
+        "R6",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Borrowing costs",
+      "definition": "Interest and other costs an entity incurs in connection with borrowing funds."
+    },
+    {
+      "term": "Qualifying asset",
+      "definition": "An asset that necessarily takes a substantial period of time to get ready for its intended use or sale."
+    },
+    {
+      "term": "Specific borrowings",
+      "definition": "Funds borrowed specifically to obtain a particular qualifying asset."
+    },
+    {
+      "term": "General borrowings",
+      "definition": "Funds borrowed generally and used, among other things, to fund a qualifying asset."
+    },
+    {
+      "term": "Capitalisation rate",
+      "definition": "The weighted average cost of general borrowings, applied to expenditure funded from them."
+    },
+    {
+      "term": "Commencement date",
+      "definition": "The date when expenditure, borrowing costs and preparation activities are all first in progress."
+    },
+    {
+      "term": "Suspension",
+      "definition": "Stopping capitalisation during extended periods when active development of the asset is halted."
+    },
+    {
+      "term": "Cessation",
+      "definition": "Ending capitalisation when substantially all activities to prepare the asset are complete."
+    },
+    {
+      "term": "Temporary investment income",
+      "definition": "Income earned by investing unspent specific borrowings; it reduces the borrowing costs capitalised."
+    },
+    {
+      "term": "Substantially complete",
+      "definition": "The point at which only minor work, such as decoration or small modifications, remains."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Specific borrowings",
+      "content": "**Capitalised = Loan × rate × capitalisation months ÷ 12 − Investment income on idle specific funds (same months)**",
+      "when_to_use": "Loans taken specifically for the asset."
+    },
+    {
+      "name": "Capitalisation rate",
+      "content": "**Rate = Total general borrowing costs ÷ Weighted average general borrowings**",
+      "when_to_use": "General pool (exclude specific loans)."
+    },
+    {
+      "name": "General borrowings",
+      "content": "**Capitalised = Σ (General-funded expenditure × months ÷ 12) × Capitalisation rate**\n\nLimit: cannot exceed actual general borrowing costs",
+      "when_to_use": "Assets funded from the general pool."
+    },
+    {
+      "name": "Funding table",
+      "content": "| Date | Paid | From specific | From grant | From general | Months | Weighted general |\n|---|---|---|---|---|---|---|",
+      "when_to_use": "Organising mixed funding."
+    },
+    {
+      "name": "Journal entry",
+      "content": "Dr Capital work-in-progress / Cr Finance costs (amount capitalised)\n\nInvestment income on specific funds: Dr Bank / Cr Capital work-in-progress",
+      "when_to_use": "Recording capitalisation."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Haider Logistics Limited took a Rs. 50,000,000 loan at 12% on 1 January 2026, specifically to build a warehouse. Construction ran from 1 January to 31 December 2026 with no interruptions. Unspent loan funds were placed in short-term deposits, earning Rs. 600,000 during the year. Calculate the borrowing costs to capitalise and give the journal entries.",
+      "solution_steps": [
+        "The warehouse takes a full year to build, so it is a qualifying asset. The capitalisation period is 12 months.",
+        "Interest on the specific loan = 50,000,000 × 12% = 6,000,000.",
+        "Less investment income on temporary deposits 600,000. Capitalised = Rs. 5,400,000.",
+        "Journals: Dr Capital work-in-progress 6,000,000; Cr Interest payable/Bank 6,000,000. Dr Bank 600,000; Cr Capital work-in-progress 600,000.",
+        "Second check: net debit to CWIP = 6,000,000 − 600,000 = 5,400,000 ✓. Nothing reaches profit or loss, because the whole loan and its income relate to the construction period."
+      ],
+      "final_answer": "Borrowing costs capitalised Rs. 5,400,000 (interest Rs. 6,000,000 less deposit income Rs. 600,000).",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Qasim Developers Limited (year end 31 December 2026) has no specific loans. Its general borrowings, outstanding all year, are a Rs. 40,000,000 loan at 10% and a Rs. 60,000,000 loan at 12.5%. Construction of a new office block started on 1 January 2026 and continued all year. Payments: 1 January Rs. 12,000,000; 1 April Rs. 8,000,000; 1 October Rs. 20,000,000. The interest was initially charged to finance costs. Calculate the capitalised borrowing costs and give the journal entry.",
+      "solution_steps": [
+        "Total general borrowing costs = 40,000,000 × 10% + 60,000,000 × 12.5% = 4,000,000 + 7,500,000 = 11,500,000.",
+        "Capitalisation rate = 11,500,000 ÷ 100,000,000 = 11.5%.",
+        "Weighted expenditure = 12,000,000 × 12/12 + 8,000,000 × 9/12 + 20,000,000 × 3/12 = 12,000,000 + 6,000,000 + 5,000,000 = 23,000,000.",
+        "Capitalised = 23,000,000 × 11.5% = Rs. 2,645,000, which is below the limit of 11,500,000.",
+        "Journal: Dr Capital work-in-progress 2,645,000; Cr Finance costs 2,645,000. Finance cost remaining in profit or loss = 11,500,000 − 2,645,000 = 8,855,000.",
+        "Second check, payment by payment: 12,000,000 × 11.5% = 1,380,000; 8,000,000 × 11.5% × 9/12 = 690,000; 20,000,000 × 11.5% × 3/12 = 575,000; total 2,645,000 ✓."
+      ],
+      "final_answer": "Capitalisation rate 11.5%; borrowing costs capitalised Rs. 2,645,000; Rs. 8,855,000 remains as finance cost.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Mughal Mills Limited (year end 30 June 2026) built a factory:\n- Construction started on 1 July 2025. Work stopped for October and November 2025 because of a dispute with the contractor.\n- The factory was substantially complete on 31 March 2026; only decorative painting remained and was finished in May 2026.\n- A specific loan of Rs. 30,000,000 at 12% was drawn on 1 July 2025.\n- A government grant of Rs. 10,000,000 for the construction was received on 1 July 2025.\n- Payments: 1 July 2025 Rs. 25,000,000; 1 January 2026 Rs. 35,000,000.\n- Unspent specific funds were invested at 8% until needed.\n- General borrowings have a capitalisation rate of 10%.\nCalculate the borrowing costs to capitalise, the specific loan interest expensed, and give the journal entry.",
+      "solution_steps": [
+        "Capitalisation period: 1 July 2025 to 31 March 2026, less the October–November suspension (a dispute is not a normal part of construction). Months: July–September (3) + December–March (4) = 7.",
+        "1 July payment of 25,000,000: grant 10,000,000 + specific loan 15,000,000. The unspent 15,000,000 is invested at 8% until 1 January.",
+        "Specific: interest = 30,000,000 × 12% × 7/12 = 2,100,000. Investment income in capitalisation months (July–September and December = 4 months) = 15,000,000 × 8% × 4/12 = 400,000. Net = 1,700,000.",
+        "1 January payment of 35,000,000: the remaining specific funds 15,000,000 + general 20,000,000. General capitalised = 20,000,000 × 10% × 3/12 (January–March) = 500,000.",
+        "Total capitalised = 1,700,000 + 500,000 = Rs. 2,200,000.",
+        "Specific loan interest expensed: October–November 600,000 + April–June 900,000 = Rs. 1,500,000. (Investment income in October–November, 200,000, is recognised in profit or loss.)",
+        "Journal: Dr Capital work-in-progress 2,200,000; Cr Finance costs (or Interest payable, net of the investment income set off) 2,200,000.",
+        "Second check: total specific interest for the year 30,000,000 × 12% = 3,600,000 = 2,100,000 capitalised + 1,500,000 expensed ✓."
+      ],
+      "final_answer": "Borrowing costs capitalised Rs. 2,200,000 (specific Rs. 1,700,000 + general Rs. 500,000). Specific loan interest of Rs. 1,500,000 is expensed (suspension and post-completion months).",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Capitalising interest from the date the loan was drawn instead of from commencement.",
+      "correct_way": "Start only when expenditure, borrowing and preparation activities are all in progress."
+    },
+    {
+      "mistake": "Continuing to capitalise until decorative or minor work is finished.",
+      "correct_way": "Stop when substantially all activities are complete."
+    },
+    {
+      "mistake": "Not deducting income earned on unspent specific borrowings.",
+      "correct_way": "Deduct temporary investment income for the capitalisation period."
+    },
+    {
+      "mistake": "Ignoring a government grant or customer advance that funded the asset.",
+      "correct_way": "Reduce the expenditure on which borrowing costs are calculated."
+    },
+    {
+      "mistake": "Including specific loans in the general capitalisation rate.",
+      "correct_way": "Calculate the rate from general borrowings only."
+    },
+    {
+      "mistake": "Capitalising interest during a long stoppage caused by a dispute, a strike or lack of funds.",
+      "correct_way": "Suspend capitalisation for extended stoppages; continue through necessary temporary delays."
+    },
+    {
+      "mistake": "Forgetting the limit for general borrowings.",
+      "correct_way": "Capitalised general borrowing costs cannot exceed those actually incurred."
+    }
+  ],
+  "exam_tips": [
+    "Always draw a timeline first; most errors are wrong months.",
+    "Read the funding facts twice: specific loan, grant, investments, running finance.",
+    "Show the months and the rate next to every calculation so the examiner can follow your method.",
+    "State clearly what is capitalised and what is expensed; both often carry marks.",
+    "28% of students scored zero on the Spring 2026 question. Even a partly right timeline earns marks, so always attempt it."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is a qualifying asset under IAS 23?",
+      "options": [
+        "A factory building for own use that will take two years to build",
+        "Inventory produced in large quantities over a short period",
+        "A machine that is ready for use when bought",
+        "An investment in listed shares"
+      ],
+      "answer": 0,
+      "explanation": "A building that takes a substantial time to construct qualifies. Repetitively produced inventory, ready-to-use assets and financial assets do not.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Borrowing costs directly attributable to a qualifying asset must be:",
+      "options": [
+        "Always expensed",
+        "Capitalised or expensed, at the entity's choice",
+        "Deducted from equity",
+        "Capitalised as part of the cost of the asset"
+      ],
+      "answer": 3,
+      "explanation": "IAS 23 requires capitalisation of directly attributable borrowing costs. There is no choice, and they are never deducted from equity.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Capitalisation of borrowing costs stops when:",
+      "options": [
+        "The asset is first used",
+        "Substantially all activities needed to prepare the asset are complete",
+        "The loan is repaid",
+        "The year ends"
+      ],
+      "answer": 1,
+      "explanation": "Cessation is at substantial completion. First use, loan repayment and the year end are not the test.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Income earned by temporarily investing unspent specific borrowings during the capitalisation period is:",
+      "options": [
+        "Recognised as revenue",
+        "Ignored",
+        "Deducted from the borrowing costs capitalised",
+        "Added to the cost of the asset"
+      ],
+      "answer": 2,
+      "explanation": "IAS 23 deducts such income from the borrowing costs eligible for capitalisation. It is not separate revenue, it is not ignored, and it does not increase cost.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A specific loan of Rs. 20,000,000 at 10% funds a qualifying asset for the whole year. Unspent funds earned Rs. 300,000. How much is capitalised?",
+      "options": [
+        "Rs. 2,000,000",
+        "Rs. 2,300,000",
+        "Rs. 1,700,000",
+        "Rs. 300,000"
+      ],
+      "answer": 2,
+      "explanation": "2,000,000 − 300,000 = Rs. 1,700,000. Rs. 2,000,000 ignores the income, Rs. 2,300,000 adds it, and Rs. 300,000 is the income alone.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "General borrowings are Rs. 50m at 8% and Rs. 30m at 12%, both outstanding all year. What is the capitalisation rate?",
+      "options": [
+        "10%",
+        "9.5%",
+        "20%",
+        "8%"
+      ],
+      "answer": 1,
+      "explanation": "(4.0m + 3.6m) ÷ 80m = 9.5%. 10% is the simple average of the two rates, 20% adds them, and 8% uses only one loan.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Capitalisation of borrowing costs is suspended:",
+      "options": [
+        "During extended periods when active development of the asset stops",
+        "During temporary delays that are a necessary part of construction",
+        "During normal public holidays",
+        "Never"
+      ],
+      "answer": 0,
+      "explanation": "Only extended stoppages of active development cause suspension. Necessary temporary delays and normal holidays do not, and suspension does exist.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT one of the conditions for capitalisation to start?",
+      "options": [
+        "Expenditure on the asset is being incurred",
+        "Borrowing costs are being incurred",
+        "Activities to prepare the asset are in progress",
+        "The asset has been paid for in full"
+      ],
+      "answer": 3,
+      "explanation": "The three conditions are expenditure, borrowing costs and activities in progress. Full payment is not required.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Rs. 10m was spent on a qualifying asset on 1 January and Rs. 6m on 1 July. Both are funded from general borrowings, the capitalisation rate is 10% and the year end is 31 December. How much is capitalised?",
+      "options": [
+        "Rs. 1,600,000",
+        "Rs. 1,000,000",
+        "Rs. 600,000",
+        "Rs. 1,300,000"
+      ],
+      "answer": 3,
+      "explanation": "(10m × 12/12 + 6m × 6/12) × 10% = 13m × 10% = Rs. 1,300,000. Rs. 1,600,000 ignores the timing, and the other two use only one payment.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A hotel is substantially complete on 31 March, except for decorative work finished in June. How is loan interest for April to June treated?",
+      "options": [
+        "Expensed in profit or loss",
+        "Capitalised until the decoration is complete",
+        "Capitalised until the year end",
+        "Deducted from equity"
+      ],
+      "answer": 0,
+      "explanation": "Capitalisation stops at substantial completion; decoration does not extend it. Later interest is an expense, and it never goes to equity.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Expenditure on a qualifying asset of Rs. 50m was made on 1 January. A government grant of Rs. 20m was received the same day to fund it. The rest is funded from general borrowings at 12% for the full year. How much is capitalised?",
+      "options": [
+        "Rs. 6,000,000",
+        "Rs. 3,600,000",
+        "Rs. 2,400,000",
+        "Rs. 8,400,000"
+      ],
+      "answer": 1,
+      "explanation": "The grant reduces expenditure: (50m − 20m) × 12% = Rs. 3,600,000. Rs. 6,000,000 ignores the grant, Rs. 2,400,000 uses only the grant amount, and Rs. 8,400,000 adds the two.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "General borrowing costs actually incurred in the year are Rs. 2,000,000. The calculation of weighted expenditure × rate gives Rs. 2,600,000. What is capitalised?",
+      "options": [
+        "Rs. 2,600,000",
+        "Rs. 600,000",
+        "Rs. 2,000,000",
+        "Rs. 4,600,000"
+      ],
+      "answer": 2,
+      "explanation": "Capitalisation cannot exceed the general borrowing costs actually incurred, so Rs. 2,000,000. The other answers ignore the limit or use the difference or the sum.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 7,
+      "difficulty": "medium",
+      "question": "Rehman Hotels Limited (year end 31 December 2026) took a specific loan of Rs. 24,000,000 at 12% on 1 January 2026 to build a hotel. Construction started on 1 February 2026, when the full loan was spent on the first payment. The hotel was substantially complete on 31 October 2026, except for decorative work requested by the interior designer, which finished on 20 December 2026. The hotel opened on 1 January 2027.\nCalculate the borrowing costs to capitalise and to expense, explaining the dates you have used, and give the journal entry.",
+      "model_answer": "**Commencement: 1 February 2026.** This is when expenditure, borrowing costs and construction activity are all in progress. January interest is expensed, because no activity had started.\n\n**Cessation: 31 October 2026.** By then, substantially all activities were complete. The remaining decorative work is minor and does not extend capitalisation, and the opening date in 2027 is irrelevant.\n\n- Capitalised: 24,000,000 × 12% × 9/12 (February–October) = **Rs. 2,160,000**.\n- Expensed: January 240,000 + November–December 480,000 = **Rs. 720,000** (total interest 2,880,000).\n\n**Journal:** Dr Capital work-in-progress (hotel) 2,160,000; Dr Finance costs 720,000; Cr Interest payable/Bank 2,880,000.",
+      "marking_points": [
+        {
+          "point": "Commencement 1 February with reason",
+          "marks": 1
+        },
+        {
+          "point": "Cessation 31 October with reason",
+          "marks": 1
+        },
+        {
+          "point": "Decorative work does not extend capitalisation",
+          "marks": 1
+        },
+        {
+          "point": "Capitalised Rs. 2,160,000 (9 months)",
+          "marks": 2
+        },
+        {
+          "point": "Expensed Rs. 720,000",
+          "marks": 1
+        },
+        {
+          "point": "Journal entry",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain when capitalisation of borrowing costs starts, when it is suspended and when it stops, under IAS 23.",
+      "model_answer": "- **Starts** when all three conditions are first met: expenditure on the asset is being incurred, borrowing costs are being incurred, and activities to prepare the asset are in progress.\n- **Suspended** during extended periods in which active development is suspended (for example a dispute or a strike).\n- **Not suspended** for periods of substantial technical or administrative work, or for temporary delays that are a necessary part of preparing the asset.\n- **Stops** when substantially all activities needed to prepare the asset for its intended use or sale are complete; minor work such as decoration does not extend it.\n- If parts are completed separately and each can be used independently, capitalisation stops for each part on its completion.",
+      "marking_points": [
+        {
+          "point": "Three commencement conditions",
+          "marks": 1
+        },
+        {
+          "point": "Suspension during extended stoppages",
+          "marks": 1
+        },
+        {
+          "point": "No suspension for necessary temporary delays or ongoing technical work",
+          "marks": 1
+        },
+        {
+          "point": "Cessation at substantial completion",
+          "marks": 1
+        },
+        {
+          "point": "Completion in parts",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "Faisal Steel Limited (year end 30 June 2026) built a rolling plant from 1 July 2025 to 30 June 2026, with no interruptions. Payments were Rs. 40,000,000 on 1 July 2025 and Rs. 60,000,000 on 1 January 2026.\nFunding:\n- A specific loan of Rs. 50,000,000 at 11%, drawn on 1 July 2025. The unspent Rs. 10,000,000 was invested at 7% until 31 December 2025.\n- A government grant of Rs. 20,000,000, received on 1 January 2026 and used for the plant.\n- General borrowings, outstanding all year: a term finance of Rs. 80,000,000 at 12% and running finance averaging Rs. 40,000,000 at 15%.\nCalculate the borrowing costs to capitalise.",
+      "model_answer": "**Specific loan:** interest 50,000,000 × 11% = 5,500,000, less investment income 10,000,000 × 7% × 6/12 = 350,000, gives **5,150,000**.\n\n**Funding of the 1 January payment (60,000,000):** remaining specific funds 10,000,000 + grant 20,000,000 + general borrowings **30,000,000**. The grant reduces the expenditure on which borrowing costs are charged.\n\n**Capitalisation rate:** (80,000,000 × 12% + 40,000,000 × 15%) ÷ 120,000,000 = (9,600,000 + 6,000,000) ÷ 120,000,000 = **13%**. Running finance is included because it is a general borrowing used to fund the asset.\n\n**General:** 30,000,000 × 13% × 6/12 = **1,950,000** (within the limit of 15,600,000).\n\n**Total capitalised = 5,150,000 + 1,950,000 = Rs. 7,100,000.**\n\n**Journal:** Dr Capital work-in-progress 7,100,000; Cr Finance costs 7,100,000.",
+      "marking_points": [
+        {
+          "point": "Specific interest Rs. 5,500,000",
+          "marks": 1
+        },
+        {
+          "point": "Investment income Rs. 350,000 deducted",
+          "marks": 1
+        },
+        {
+          "point": "Grant reduces expenditure",
+          "marks": 1
+        },
+        {
+          "point": "General-funded portion Rs. 30,000,000",
+          "marks": 1
+        },
+        {
+          "point": "Capitalisation rate 13%",
+          "marks": 2
+        },
+        {
+          "point": "Running finance included in the general pool",
+          "marks": 1
+        },
+        {
+          "point": "General capitalised Rs. 1,950,000",
+          "marks": 1
+        },
+        {
+          "point": "Total Rs. 7,100,000",
+          "marks": 1
+        },
+        {
+          "point": "Journal entry",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What exactly is a qualifying asset?",
+    "Do I start capitalising when the loan is taken or when construction starts?",
+    "Construction stopped for 2 months. Do I still capitalise?",
+    "Decoration is still going on. Can I keep capitalising?",
+    "What do I do with interest earned on unused loan money?",
+    "How do I work out the capitalisation rate?",
+    "Does a government grant affect borrowing costs?",
+    "Is running finance a general borrowing?",
+    "Is capitalising borrowing costs optional?",
+    "What's the journal entry for capitalised interest?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Specific and general borrowings, capitalisation rate, interest income on temporary investments, suspension, effect of a government grant (31% pass; 28% scored zero)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2",
+      "marks": 7,
+      "what_was_tested": "Capitalisation of borrowing costs with specific and general borrowings and suspension and cessation periods (61% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The rule that specific borrowings still outstanding after their asset is complete join the general pool comes from the 2017 Annual Improvements to IAS 23; it was not checked against the current text in this session.",
+    "The funding order in S6 (specific first, then grants, then general) is a common exam convention, not an IAS 23 rule. Students should follow any order given in a question.",
+    "Reducing expenditure by government grants follows the IAS 23 wording on 'grants received in connection with the asset' as generally applied; the exact text was not checked.",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

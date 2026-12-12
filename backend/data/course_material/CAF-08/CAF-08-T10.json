@@ -1,0 +1,624 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T10",
+  "order": 10,
+  "section": "C",
+  "title": "Audit evidence and substantive procedures (ISA 500 and ISA 330)",
+  "standards": [
+    "ISA 500",
+    "ISA 330",
+    "ISA 501"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "C.a.1–C.a.4 (P1/T1): Define audit evidence and ways of obtaining it; sufficient and appropriate evidence; types of audit procedures; financial statement assertions",
+    "C.e.1: Explain audit procedures for profit or loss items (sales, cost of sales, payroll, bad debts, interest, operating expenses) and statement of financial position items (cash, fixed assets, receivables, payables, inventory, long-term loans, provisions and contingencies, equity)",
+    "C.e.2: Explain audit procedures that target the relevant assertions"
+  ],
+  "summary": "This topic covers audit evidence under ISA 500 (sufficiency, relevance and reliability, types of procedures), financial statement assertions, responses to assessed risks under ISA 330, inventory count attendance, litigation and segment information under ISA 501, and specific substantive procedures for the main income statement and balance sheet items. It ends with a method for writing specific procedures, the main weakness examiners found in 2026.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Audit evidence: sufficient and appropriate",
+      "content": "**Audit evidence** is the information the auditor uses to reach the conclusions on which the opinion is based. It includes information in the accounting records and information from other sources (for example external confirmations, minutes and industry data).\n\n**ISA 500 objective:** design and perform procedures to obtain **sufficient appropriate** audit evidence to draw reasonable conclusions on which to base the opinion.\n\n**Sufficiency** is the **quantity** of evidence. More is needed when the risk of material misstatement is **higher**; less is needed when the evidence is of **higher quality**.\n\n**Appropriateness** is the **quality** of evidence: its **relevance** and **reliability**.\n\n- **Relevance:** the evidence must relate to the **assertion** being tested. Inspecting a machine proves it **exists**, but not that the company **owns** it.\n- **Reliability** (general guide):\n\n| More reliable | Less reliable |\n|---|---|\n| From **independent external** sources (confirmations) | Generated internally |\n| Internally generated when **controls are effective** | When controls are weak |\n| Obtained **directly by the auditor** (observation, recalculation) | Obtained indirectly or by inference (inquiry) |\n| **Documentary** (paper or electronic) | Oral |\n| **Original** documents | Photocopies, faxes, scans |\n\n**Information produced by the entity (IPE)**, such as an aged receivables listing, must be evaluated for **completeness and accuracy** before it is used.\n\n**Inconsistent evidence, or doubts about reliability,** require the auditor to modify or add procedures and to consider the effect on other evidence.\n\n**Spring 2026 Q1(ii):** an MCQ on evidence for the **valuation** of capitalised development costs, for example reviewing budgets and forecasts that show future economic benefits, and the technical feasibility of the project.",
+      "source_ids": [
+        "R2",
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Types of audit procedures",
+      "content": "**Audit procedures used to obtain evidence (C.a.1, C.a.3)**\n\n| Procedure | Meaning | Example |\n|---|---|---|\n| **Inspection** | Examining records, documents or tangible assets | Inspecting a sales invoice; inspecting a vehicle and its registration |\n| **Observation** | Watching a process or procedure being performed | Observing the inventory count |\n| **External confirmation** | A direct written response to the auditor from a third party | Bank and receivables confirmations (T11) |\n| **Recalculation** | Checking the mathematical accuracy of documents or records | Recalculating depreciation or interest |\n| **Re-performance** | Independently executing a procedure or control | Re-performing the bank reconciliation |\n| **Analytical procedures** | Evaluating financial information through plausible relationships | Comparing gross margin with last year (T12) |\n| **Inquiry** | Seeking information from knowledgeable people | Asking the credit controller about overdue debts |\n\n**Inquiry alone is not sufficient** for most assertions. It must be corroborated.\n\n**How procedures are used**\n\n1. **Risk assessment procedures** (ISA 315, T08): to understand the entity and identify risks.\n2. **Further audit procedures** (ISA 330):\n   - **Tests of controls**: whether controls operated effectively throughout the period (T14).\n   - **Substantive procedures**: to detect material misstatements at the assertion level:\n     - **tests of details** (of transactions, balances and disclosures), and\n     - **substantive analytical procedures** (T12).\n\n**Directional testing**\n\n- To test for **overstatement** (existence, occurrence): start from the **ledger or financial statements** and vouch **back** to supporting documents or the asset.\n- To test for **understatement** (completeness): start from **source documents** (dispatch notes, goods received notes, after-date payments) and trace **forward** to the ledger.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Financial statement assertions",
+      "content": "**Assertions** are representations by management, explicit or implicit, about the recognition, measurement, presentation and disclosure of items in the financial statements. The auditor uses them to consider the different types of potential misstatement.\n\n**Assertions about classes of transactions and events (for the period)**\n\n| Assertion | Meaning |\n|---|---|\n| **Occurrence** | Transactions recorded actually happened and relate to the entity |\n| **Completeness** | All transactions that should be recorded have been recorded |\n| **Accuracy** | Amounts and data have been recorded appropriately |\n| **Cut-off** | Transactions are recorded in the correct period |\n| **Classification** | Transactions are recorded in the proper accounts |\n| **Presentation** | Transactions are appropriately aggregated, described and disclosed |\n\n**Assertions about account balances (at the period end)**\n\n| Assertion | Meaning |\n|---|---|\n| **Existence** | Assets, liabilities and equity interests exist |\n| **Rights and obligations** | The entity holds or controls the rights to assets; liabilities are its obligations |\n| **Completeness** | All assets, liabilities and equity interests that should be recorded have been recorded |\n| **Accuracy, valuation and allocation** | Recorded at appropriate amounts, with any valuation adjustments |\n| **Classification** | Recorded in the proper accounts |\n| **Presentation** | Appropriately aggregated, described and disclosed |\n\n**Typical high-risk assertions**\n\n- **Assets and income:** existence or occurrence, and valuation (risk of **overstatement**).\n- **Liabilities and expenses:** completeness (risk of **understatement**).\n\n**Exam tip:** always name the **assertion** your procedure tests. For example: \"Select a sample of PPE from the asset register and physically inspect it, to test **existence**.\"",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Responding to assessed risks (ISA 330)",
+      "content": "**ISA 330** requires the auditor to design and implement **responses** to the assessed risks of material misstatement.\n\n**Nature, timing and extent of further procedures**\n\n| Element | Higher risk means… |\n|---|---|\n| **Nature** (type of procedure) | More **reliable** procedures: external confirmations, physical inspection and tests of details rather than inquiry |\n| **Timing** | Procedures at or near the **period end**, not at an interim date; unannounced procedures |\n| **Extent** | **Larger** samples; more items tested; lower thresholds |\n\n**Key requirements**\n\n- **Substantive procedures** must be performed for each **material** class of transactions, account balance and disclosure, **whatever** the assessed risk, because risk assessment is judgemental and controls have inherent limitations.\n- For **significant risks**, the auditor performs substantive procedures **specifically responsive** to the risk. If the approach is only substantive, these must include **tests of details**.\n- **Financial statement closing process:** agree or reconcile the FS with the underlying records, and examine material journal entries and adjustments.\n- **Interim testing:** if substantive procedures are performed at an interim date, procedures (or tests of controls plus substantive procedures) must cover the **remaining period** to the year end.\n- **Adequacy of presentation and disclosure:** evaluate whether the overall presentation of the FS is in accordance with the framework.\n\n**Evaluating sufficiency:** at the end, the auditor concludes whether **sufficient appropriate evidence** has been obtained. If not, more evidence is sought; otherwise, the opinion is modified (T20).\n\n**Autumn 2026 Q6(b) (8 marks):** substantive procedures for **subscription revenue**. Examiners wanted **specific** procedures: sourcing monthly billing data, testing its **completeness and accuracy**, building a monthly expectation, testing **cut-off**, and **recalculating deferred revenue**. Generic answers (\"send confirmations\", \"obtain representations\") scored poorly.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Inventory: attendance at the count and other procedures (ISA 501)",
+      "content": "**ISA 501** requires the auditor, when inventory is **material**, to attend the physical **inventory count** (unless impracticable) to obtain evidence of **existence and condition**.\n\n**At the count, the auditor:**\n\n1. **Evaluates** management's **instructions** and procedures for recording and controlling the count (count teams, tags, cut-off, damaged and slow-moving items, third-party goods).\n2. **Observes** the counting procedures being followed.\n3. **Inspects** the inventory: looks for damaged, obsolete or slow-moving items (**valuation**).\n4. Performs **test counts** in **both directions**:\n   - from the **count sheets to the physical inventory** (existence), and\n   - from the **physical inventory to the count sheets** (completeness).\n5. Records **cut-off** details: the last goods received and dispatched notes.\n6. Obtains copies of count records for **later** tracing to the final inventory listing.\n\n**After the count:** trace test counts to the final listing; follow up cut-off; test **valuation** (cost to purchase invoices; NRV to after-date selling prices).\n\n**Spring 2026 Q5 (17 marks across parts)**\n\n- **(a)(ii) Documentary evidence for inventory at regional warehouses:** examiners said students confused **documents** with **procedures**. Expected documents: **count instructions** sent to sites, **final count summaries** from the portal, and **reconciliations** of count results to system records.\n- **(b)(i) Investigating count differences:** procedures should be **targeted**: trace differences to **dispatch, receiving and production records**; for **shortages**, consider theft, recording errors or cut-off problems; for **excesses**, check for **duplicate counts**, **unit-of-measure errors** or **unrecorded receipts**.\n\n**Inventory held by third parties:** request **confirmation** from the custodian of quantities and condition, and/or perform **inspection** or other procedures (for example attending the third party's count), depending on materiality and the reliability of the third party.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Substantive procedures: statement of profit or loss items",
+      "content": "**Revenue (occurrence, completeness, cut-off, accuracy)**\n\n- Vouch a sample of sales from the ledger to orders, **dispatch notes** and invoices (**occurrence**).\n- Trace a sample of dispatch notes to invoices and the ledger (**completeness**).\n- **Cut-off**: select dispatch notes just **before and after** the year end, and check that sales are recorded in the correct period; review **credit notes** issued after the year end.\n- **Analytical procedures**: monthly sales and margins compared with the prior year and budget.\n\n**Cost of sales and production costs (Spring 2026 Q6, 10 marks)**\n\n- Check that **overheads** are **absorbed at normal capacity**. Unabsorbed overheads from low production or idle capacity must be **expensed**, not added to inventory.\n- **Abnormal wastage**, rework and idle time are **expensed**, not included in inventory cost.\n- Compare **actual output with normal capacity**; **recalculate overhead absorption rates**; review cost records for unusual items.\n- Examiners said students gave routine inventory procedures instead of procedures aimed at **production inefficiencies**.\n\n**Payroll (occurrence, accuracy)**\n\n- Proof in total (employees × average pay) to identify unusual movements.\n- Agree a sample of payroll entries to **personnel records**, contracts and attendance records.\n- Recalculate gross pay and deductions; agree net pay to **bank** transfers; check for **ghost employees**.\n\n**Bad debts and expected credit losses**\n\n- Review the **aged receivables** analysis and **after-date receipts**; discuss doubtful balances with the credit controller; recalculate the allowance.\n\n**Interest expense**\n\n- Recalculate it using loan agreements (rate × principal × time), and compare it with bank statements and confirmations.\n\n**Operating expenses**\n\n- Analytical review against the prior year and budget; vouch large or unusual items to invoices; check **cut-off** (accruals and prepayments).",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Substantive procedures: statement of financial position items",
+      "content": "| Balance | Key procedures |\n|---|---|\n| **Cash and bank** | Obtain **bank confirmations** for all accounts (balances, loans, charges); re-perform the **bank reconciliation**; trace outstanding items to after-date statements; count **cash in hand** |\n| **PPE** | **Existence**: select assets from the register and **inspect** them. **Completeness**: select assets seen and trace to the register. **Rights**: inspect title deeds and registration documents. **Valuation**: recalculate depreciation; review useful lives; consider impairment. **Additions**: vouch to invoices and check they are capital in nature. **Disposals**: vouch proceeds and recalculate the gain or loss |\n| **Intangible assets** | Check the capitalisation criteria (for development costs, the technical feasibility and future benefit evidence); recalculate amortisation |\n| **Trade receivables** | **External confirmations** (T11); after-date cash receipts; review the aged listing; cut-off testing |\n| **Trade payables** | Supplier statement reconciliations; **search for unrecorded liabilities** (after-date payments and invoices, unmatched goods received notes); cut-off testing |\n| **Long-term loans** | **Bank confirmation**; inspect the loan agreement (terms, covenants, security); recalculate interest; check the current/non-current split; check covenant compliance |\n| **Provisions and contingencies** | Review management's estimate and its basis; after-date events; board minutes; **legal expenses**; **litigation**: inquire of management and in-house counsel, and communicate with the **entity's external legal counsel** (ISA 501) |\n| **Equity** | Agree share capital to the register and statutory filings; vouch new issues to cash received and board minutes; agree dividends to minutes |\n\n**Segment information (ISA 501):** understand the methods management uses to determine segment information; perform analytical procedures and tests on the allocation of revenue and costs; evaluate consistency with the framework.\n\n**Remember the direction of risk:** assets are tested mainly for **existence and valuation**; liabilities mainly for **completeness**.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Writing good audit procedures in the exam",
+      "content": "Examiners repeatedly said that procedures were **too general**. A good procedure has **three parts**:\n\n1. An **action verb**: inspect, recalculate, agree, trace, vouch, obtain, observe, compare, discuss, confirm.\n2. The **source document or evidence**: invoice, goods received note, title deed, contract, bank statement, board minutes.\n3. The **purpose or assertion**: \"to confirm existence\", \"to test completeness\", \"to ensure correct cut-off\".\n\n**Weak:** \"Check inventory.\"\n**Strong:** \"Select a sample of items from the final inventory listing, and agree their cost to recent purchase invoices, to test **valuation** at cost.\"\n\n**Make procedures specific to the scenario's risk**\n\n- If the risk is abnormal production costs, test **overhead absorption and capacity**, not just count procedures (Spring 2026 Q6).\n- If the risk is subscription revenue, test **billing data completeness**, a **monthly expectation**, **cut-off** and the **deferred revenue** recalculation (Autumn 2026 Q6).\n- If the risk is a related-party transfer, test **transfer of control**, the **carrying amount** and the **consideration** (Spring 2026 Q7, T17).\n\n**Count the marks.** Usually **1 mark per well-described procedure**. For 8 marks, give at least 8 distinct procedures, each linked to the facts.\n\n**Do not:**\n\n- give procedures the question says are already done or not required (Autumn 2026 Q5 and Q7),\n- list documents when procedures are asked for, or procedures when documents are asked for (Spring 2026 Q5(a)(ii)), or\n- rely only on management representations or inquiry.\n\n**Useful template:** *\"Obtain [document] and agree/compare [item] to [evidence], to confirm [assertion]; investigate any differences.\"*",
+      "source_ids": [
+        "R6",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Audit evidence",
+      "definition": "Information used by the auditor to reach the conclusions on which the opinion is based."
+    },
+    {
+      "term": "Sufficiency",
+      "definition": "The quantity of audit evidence; it depends on the assessed risk and the quality of the evidence."
+    },
+    {
+      "term": "Appropriateness",
+      "definition": "The quality of audit evidence: its relevance and reliability."
+    },
+    {
+      "term": "Assertions",
+      "definition": "Management's representations about the recognition, measurement, presentation and disclosure of items in the FS."
+    },
+    {
+      "term": "Tests of details",
+      "definition": "Substantive procedures examining individual transactions, balances or disclosures."
+    },
+    {
+      "term": "Substantive analytical procedures",
+      "definition": "Analytical procedures used as substantive evidence to detect material misstatement."
+    },
+    {
+      "term": "Re-performance",
+      "definition": "The auditor's independent execution of procedures or controls originally performed by the entity."
+    },
+    {
+      "term": "Cut-off",
+      "definition": "Recording transactions in the correct accounting period."
+    },
+    {
+      "term": "Search for unrecorded liabilities",
+      "definition": "Procedures such as reviewing after-date payments and invoices to test the completeness of liabilities."
+    },
+    {
+      "term": "Test counts",
+      "definition": "The auditor's counts at the inventory count, from records to the floor and from the floor to records."
+    },
+    {
+      "term": "Information produced by the entity",
+      "definition": "Client-generated reports used as evidence; their completeness and accuracy must be tested."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Reliability hierarchy",
+      "content": "External > internal • Direct by auditor > indirect • Documentary > oral • Original > copy • Effective controls > weak controls",
+      "when_to_use": "Judging evidence quality."
+    },
+    {
+      "name": "Directional testing",
+      "content": "**Overstatement** (existence/occurrence): ledger → source document or asset\n\n**Understatement** (completeness): source document → ledger",
+      "when_to_use": "Choosing the direction of a test."
+    },
+    {
+      "name": "Procedure-writing formula",
+      "content": "**Action verb + document or evidence + assertion or purpose** (+ investigate differences)",
+      "when_to_use": "Every 'state procedures' requirement."
+    },
+    {
+      "name": "Assertions summary",
+      "content": "Transactions: Occurrence, Completeness, Accuracy, Cut-off, Classification, Presentation\n\nBalances: Existence, Rights and obligations, Completeness, Accuracy, valuation and allocation, Classification, Presentation",
+      "when_to_use": "Linking procedures to assertions."
+    },
+    {
+      "name": "ISA 330 response to higher risk",
+      "content": "Nature: more reliable • Timing: nearer the year end • Extent: larger samples • Significant risks: include tests of details",
+      "when_to_use": "Designing further procedures."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "For Saeed Motors Limited, state the main assertion tested by each procedure:\n(a) selecting vehicles from the asset register and physically inspecting them;\n(b) reviewing payments made after the year end for invoices relating to the year;\n(c) inspecting vehicle registration documents in the company's name;\n(d) selecting dispatch notes from the last five days before and after the year end and checking the period in which the sales were recorded;\n(e) agreeing the cost of inventory items to purchase invoices.",
+      "solution_steps": [
+        "(a) Existence of PPE: testing from the register to the asset detects overstatement.",
+        "(b) Completeness of payables: after-date payments may reveal liabilities not recorded at the year end.",
+        "(c) Rights and obligations: the registration shows ownership.",
+        "(d) Cut-off of revenue: sales recorded in the correct period.",
+        "(e) Valuation (accuracy, valuation and allocation) of inventory at cost.",
+        "Action: in the working papers, record each procedure together with the assertion it addresses, so the reviewer can see coverage of the risks."
+      ],
+      "final_answer": "(a) Existence; (b) completeness; (c) rights and obligations; (d) cut-off; (e) valuation.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Faisal Foods Limited's production fell to 60% of normal capacity this year because of power outages. Management has added all fixed factory overheads to the cost of inventory. A machine fault also caused unusual wastage of raw materials worth Rs. 8 million, which was included in work-in-progress. Identify the issues, explain why they matter, and state the audit procedures.",
+      "solution_steps": [
+        "Issue 1: fixed overheads should be absorbed on the basis of normal capacity. At 60% output, the unabsorbed part (about 40% of fixed overheads) must be expensed. Adding all overheads overstates inventory and understates cost of sales.",
+        "Issue 2: abnormal wastage (Rs. 8 million) must be expensed, not included in inventory cost, so WIP is overstated.",
+        "Why: inventory valuation and profit are misstated. If material, the opinion could be modified.",
+        "Procedure 1: obtain production reports, and compare actual output with normal capacity (from prior years and machine specifications), to assess whether production was abnormally low.",
+        "Procedure 2: recalculate the overhead absorption rate using normal capacity, and quantify the unabsorbed overhead that should be expensed.",
+        "Procedure 3: review cost records, maintenance logs and wastage reports for the machine fault, and agree the Rs. 8 million wastage to material records; confirm that it has been removed from WIP.",
+        "Procedure 4: review the inventory costing for other idle time, rework or abnormal costs, and discuss with production management.",
+        "Action: propose adjustments to inventory and cost of sales, and evaluate them under ISA 450."
+      ],
+      "final_answer": "Unabsorbed fixed overheads from low production, and the Rs. 8 million abnormal wastage, must be expensed. Recalculate absorption at normal capacity, verify the wastage, and propose adjustments to inventory and cost of sales.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "StreamPK Limited sells annual subscriptions to an online streaming service; customers pay in advance and are billed monthly by the system. Revenue for the year ended 30 June 2026 is Rs. 1,200 million, and deferred revenue is Rs. 180 million. A marketing report suggests subscribers grew steadily during the year. Design substantive procedures (tests of details and cut-off) for subscription revenue and deferred revenue.",
+      "solution_steps": [
+        "Procedure 1 (completeness and accuracy of data): obtain the monthly billing reports from the subscription system, reconcile the total billings to the general ledger, and test the IT controls over billing data (or use data analytics on the full population), so that the data used is reliable.",
+        "Procedure 2 (occurrence): select a sample of revenue entries and agree them to subscriber records, payment gateway or bank receipts, and the subscription terms, to confirm the subscriptions are real.",
+        "Procedure 3 (completeness): select a sample of active subscribers from the system or the payment gateway and trace them to recorded revenue.",
+        "Procedure 4 (accuracy): recalculate the monthly revenue for a sample of subscribers (annual fee ÷ 12 × months of service), checking the price list and any discounts.",
+        "Procedure 5 (cut-off and deferral): for subscriptions paid in advance, recalculate the deferred revenue at 30 June 2026 (unexpired months × monthly fee), for a sample and in total, and agree it to the ledger.",
+        "Procedure 6 (cut-off): review subscriptions sold in June and July 2026, and check that revenue is recognised over the service period, not on receipt of cash.",
+        "Procedure 7: review cancellations and refunds after the year end for revenue that should be reversed.",
+        "Procedure 8 (analytical): build a monthly expectation from subscriber numbers × price, using independent system data (not the marketing report alone), and investigate differences above a pre-set threshold."
+      ],
+      "final_answer": "Test the billing data first, then vouch and trace samples, recalculate monthly revenue and year-end deferred revenue, test cut-off and refunds, and use an independent monthly expectation with a pre-set threshold.",
+      "section_id": "S8"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Writing vague procedures such as 'check inventory' or 'verify sales'.",
+      "correct_way": "Use an action verb, name the document, and state the assertion."
+    },
+    {
+      "mistake": "Testing completeness from the ledger, or existence from source documents.",
+      "correct_way": "Existence: ledger → asset. Completeness: source → ledger."
+    },
+    {
+      "mistake": "Giving routine inventory procedures for a risk about abnormal production costs.",
+      "correct_way": "Test the overhead absorption rate, normal capacity, wastage and idle time."
+    },
+    {
+      "mistake": "Listing procedures when documents are asked for (or the reverse).",
+      "correct_way": "Read the requirement: 'documents' means a list of evidence; 'procedures' means actions."
+    },
+    {
+      "mistake": "Relying on inquiry or written representations alone.",
+      "correct_way": "Corroborate with documentary or external evidence."
+    },
+    {
+      "mistake": "Not testing the completeness and accuracy of client-generated reports before using them.",
+      "correct_way": "Test the information produced by the entity (or its IT controls) first."
+    }
+  ],
+  "exam_tips": [
+    "For each 1 mark, write one specific procedure linked to the scenario's risk.",
+    "Learn the reliability hierarchy; it is a frequent MCQ.",
+    "Remember the ISA 501 trio: inventory count attendance, litigation (legal counsel), segment information.",
+    "Assets → existence and valuation; liabilities → completeness. This shapes your procedures.",
+    "Autumn 2026 Q6 had a 4% pass rate; practise revenue procedures that use system data and expectations."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is generally the MOST reliable audit evidence?",
+      "options": [
+        "An oral representation from the CFO",
+        "A bank confirmation received directly by the auditor",
+        "A photocopy of a supplier invoice",
+        "An internal memo from the sales department"
+      ],
+      "answer": 1,
+      "explanation": "External evidence received directly by the auditor is the most reliable. Oral, copied and internal evidence are weaker.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which procedure tests the EXISTENCE of PPE?",
+      "options": [
+        "Tracing goods received notes to the ledger",
+        "Reviewing after-date invoices",
+        "An analytical review of repairs expense",
+        "Selecting assets from the register and physically inspecting them"
+      ],
+      "answer": 3,
+      "explanation": "Testing from the register to the physical asset tests existence. The other procedures relate to completeness or are not tests of PPE existence.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Recalculation means:",
+      "options": [
+        "Checking the mathematical accuracy of documents or records",
+        "Watching a process being performed",
+        "Asking knowledgeable people questions",
+        "Sending letters to third parties"
+      ],
+      "answer": 0,
+      "explanation": "Recalculation checks arithmetic. The others describe observation, inquiry and confirmation.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Substantive procedures consist of:",
+      "options": [
+        "Walkthroughs",
+        "Tests of controls",
+        "Tests of details and substantive analytical procedures",
+        "Inquiries only"
+      ],
+      "answer": 2,
+      "explanation": "Substantive procedures are tests of details and substantive analytics. Walkthroughs and tests of controls deal with controls, and inquiry alone is not enough.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which procedure tests the COMPLETENESS of trade payables?",
+      "options": [
+        "Selecting balances from the payables ledger and vouching them to invoices",
+        "Confirming only the large balances",
+        "Searching for unrecorded liabilities by reviewing after-date payments and invoices",
+        "Recalculating depreciation"
+      ],
+      "answer": 2,
+      "explanation": "Completeness is tested from outside the ledger, for example after-date payments and invoices. Vouching from the ledger tests existence, confirming only large balances misses small or nil balances, and depreciation is unrelated.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Attending the inventory count mainly provides evidence of:",
+      "options": [
+        "Existence (and condition) of inventory",
+        "Rights to the inventory only",
+        "Valuation at NRV only",
+        "Presentation"
+      ],
+      "answer": 0,
+      "explanation": "ISA 501 attendance gives evidence of existence and condition. Rights, NRV and presentation need other procedures.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The sufficiency of audit evidence relates to its:",
+      "options": [
+        "Quality",
+        "Relevance",
+        "Reliability",
+        "Quantity"
+      ],
+      "answer": 3,
+      "explanation": "Sufficiency is quantity. Quality (appropriateness) is made up of relevance and reliability.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which procedure tests the CUT-OFF of sales?",
+      "options": [
+        "Confirming receivables",
+        "Selecting dispatch notes just before and after the year end and checking the period in which the sales were recorded",
+        "Inspecting PPE",
+        "Reviewing board minutes"
+      ],
+      "answer": 1,
+      "explanation": "Testing dispatch notes around the year end checks cut-off. The others test other assertions or areas.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "For a significant risk, ISA 330 requires:",
+      "options": [
+        "Substantive procedures specifically responsive to the risk, including tests of details if only a substantive approach is used",
+        "Analytical procedures only",
+        "No further procedures",
+        "Inquiry only"
+      ],
+      "answer": 0,
+      "explanation": "Significant risks need specifically responsive procedures, including tests of details where no controls are relied on. Analytics, inquiry or nothing are insufficient.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Production was abnormally low and a machine fault caused unusual wastage. What should the auditor check about inventory cost?",
+      "options": [
+        "That all overheads and wastage are included in inventory",
+        "That the wastage is capitalised as PPE",
+        "Nothing, because cost is a management matter",
+        "That overheads are absorbed at normal capacity and abnormal costs (unabsorbed overheads, wastage) are expensed"
+      ],
+      "answer": 3,
+      "explanation": "Inventory cost includes overheads at normal capacity only; abnormal costs are expensed. Including everything overstates inventory; capitalising wastage as PPE is wrong; and valuation is an audit matter.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Which procedures are appropriate for litigation and claims?",
+      "options": [
+        "Relying only on management's word",
+        "Writing to the client's customers",
+        "Inquiring of management and in-house legal counsel, reviewing minutes and legal expenses, and communicating with external legal counsel",
+        "Ignoring claims that are not recorded"
+      ],
+      "answer": 2,
+      "explanation": "ISA 501 requires these procedures, including communication with external legal counsel where needed. Relying on management, writing to customers or ignoring unrecorded claims is inadequate.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A material amount of inventory is held by an independent third-party warehouse. The auditor should:",
+      "options": [
+        "Rely on the client's records",
+        "Request confirmation from the third party, and/or perform inspection or other procedures",
+        "Ignore it, because it is not on the client's premises",
+        "Ask management only"
+      ],
+      "answer": 1,
+      "explanation": "ISA 501 requires confirmation from the custodian and/or inspection or other procedures. Client records or management's word alone are insufficient, and the inventory cannot be ignored.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "During the year-end inventory count at a client's regional warehouse, the auditor's test counts reveal both shortages and excesses compared with the system records. Describe the procedures the auditor should perform to investigate these differences.",
+      "model_answer": "1. **Trace differences to movement records:** check dispatch notes, goods received notes and production records around the count date, to see whether the differences are due to timing (**cut-off**) or unrecorded movements.\n2. **Shortages:** investigate possible **theft** (review access controls and security reports), **recording errors** (goods dispatched but not recorded) or **cut-off** problems; recount the items with a supervisor.\n3. **Excesses:** check for **duplicate counting** or tags, **unit-of-measure errors** (cartons recorded as units) and **unrecorded receipts** (goods received but no GRN recorded).\n4. **Evaluate and extend:** obtain explanations from the warehouse manager, corroborate them, check whether the system records were corrected, and extend test counts if the differences suggest wider problems. Consider the implications for controls and for the valuation of the final inventory.",
+      "marking_points": [
+        {
+          "point": "Trace to dispatch, receiving and production records (cut-off)",
+          "marks": 1
+        },
+        {
+          "point": "Shortages: theft, recording errors, recount",
+          "marks": 1
+        },
+        {
+          "point": "Excesses: duplicates, unit errors, unrecorded receipts",
+          "marks": 1
+        },
+        {
+          "point": "Corroborate explanations, extend counts, consider control implications",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Describe substantive procedures for property, plant and equipment, linking each to an assertion.",
+      "model_answer": "1. **Existence:** select a sample of assets from the fixed asset register and physically inspect them.\n2. **Completeness:** select a sample of assets observed on site and trace them to the register.\n3. **Rights and obligations:** inspect title deeds, vehicle registration documents and purchase invoices in the company's name.\n4. **Accuracy, valuation and allocation:** recalculate depreciation, review the reasonableness of useful lives and residual values, and consider impairment indicators.\n5. **Occurrence and accuracy of additions:** vouch additions to invoices and board approvals, and check they are capital rather than revenue expenditure.\n6. **Disposals:** vouch sale proceeds to bank statements and agreements, check removal from the register, and recalculate the gain or loss.",
+      "marking_points": [
+        {
+          "point": "Existence: register to asset",
+          "marks": 1
+        },
+        {
+          "point": "Completeness: asset to register",
+          "marks": 1
+        },
+        {
+          "point": "Rights: title documents",
+          "marks": 1
+        },
+        {
+          "point": "Valuation: depreciation, lives and impairment",
+          "marks": 1
+        },
+        {
+          "point": "Additions vouched and capital in nature",
+          "marks": 1
+        },
+        {
+          "point": "Disposals: proceeds and gain or loss",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Wise Learning (Private) Limited sells one-year online course subscriptions, paid in advance. Revenue is Rs. 600 million, and deferred revenue at the year end is Rs. 90 million. The billing system is new this year. Describe substantive procedures (tests of details and cut-off) on subscription revenue and deferred revenue.",
+      "model_answer": "1. **Data reliability:** reconcile the billing system reports to the general ledger and bank receipts, and test the completeness and accuracy of the data (with IT specialists, since the system is new).\n2. **Occurrence:** vouch a sample of recorded subscriptions to student registration records, payment confirmations and terms.\n3. **Completeness:** trace a sample of registrations or payment gateway receipts to recorded revenue or deferred revenue.\n4. **Accuracy:** recompute revenue for a sample (fee ÷ 12 × months elapsed), checking prices and discounts against the approved price list.\n5. **Deferred revenue:** recalculate the unexpired portion at the year end for a sample and in total, and agree it to the ledger.\n6. **Cut-off:** for subscriptions starting just before and after the year end, check that revenue is recognised from the start of the access period, not on cash receipt.\n7. **Refunds and cancellations:** review those after the year end, and check that any related revenue has been reversed or provided for.\n8. **Analytical support:** develop a monthly expectation from active subscribers × fee, using independent system data, and investigate differences above a pre-set threshold.",
+      "marking_points": [
+        {
+          "point": "Test data reliability and reconcile to ledger",
+          "marks": 1
+        },
+        {
+          "point": "Occurrence vouching",
+          "marks": 1
+        },
+        {
+          "point": "Completeness tracing",
+          "marks": 1
+        },
+        {
+          "point": "Accuracy recalculation",
+          "marks": 1
+        },
+        {
+          "point": "Deferred revenue recalculation",
+          "marks": 1
+        },
+        {
+          "point": "Cut-off around the year end",
+          "marks": 1
+        },
+        {
+          "point": "After-date refunds and cancellations",
+          "marks": 1
+        },
+        {
+          "point": "Monthly expectation with threshold",
+          "marks": 1
+        }
+      ],
+      "section_id": "S8"
+    }
+  ],
+  "student_questions": [
+    "What does 'sufficient appropriate audit evidence' actually mean?",
+    "Which type of evidence is the most reliable?",
+    "What are the assertions? I always mix them up.",
+    "How do I know which direction to test in?",
+    "What's the difference between tests of controls and substantive procedures?",
+    "What should I do at the inventory count?",
+    "How do I test the completeness of payables?",
+    "How do I audit cost of sales when production was low?",
+    "How do I write audit procedures that get full marks?",
+    "What procedures do we do for litigation?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on audit evidence for the valuation of capitalised development costs",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(a)(ii)",
+      "marks": 3,
+      "what_was_tested": "Documentary evidence for inventory held at regional warehouses (ISA 501, ISA 500)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(b)(i)",
+      "marks": 4,
+      "what_was_tested": "Procedures to investigate inventory count differences",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6",
+      "marks": 10,
+      "what_was_tested": "Key audit issues in cost of goods sold (overheads, wastage) and audit procedures for them",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(b)",
+      "marks": 8,
+      "what_was_tested": "Substantive procedures for subscription revenue, including tests of details and cut-off (4% pass for the whole question)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Testing levels for outcomes C.e.1–C.e.2 were not shown in the extracted syllabus.",
+    "The assertion lists follow ISA 315 (Revised 2019) as generally applied; the exact wording was not checked against the text in this session.",
+    "The accounting points used in audit examples (overhead absorption at normal capacity under IAS 2, subscription revenue over time under IFRS 15) come from standards outside the CAF 8 list; only their audit implications are covered.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

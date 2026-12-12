@@ -1,0 +1,534 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T15",
+  "order": 15,
+  "section": "C",
+  "title": "Computer-assisted audit techniques, IT controls and data analytics",
+  "standards": [],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "C.g.1 (P2/T2): Explain computer-assisted audit techniques, test data and audit software, with their pros and cons",
+    "C.g.2 (P2/T2): Describe general IT controls and application controls",
+    "C.g.3 (P1/T1): Explain data analytics and automated tools, with their pros and cons"
+  ],
+  "summary": "This topic covers IT in the audit: risks from IT, general IT controls (access, change management, development, operations), application controls (input, processing, output, master data), computer-assisted audit techniques (audit software and test data), data analytics and automated tools, and how to plan their use, including testing the reliability of data and handling new ERP implementations. It was not tested separately in 2026.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "IT in the audit: why it matters",
+      "content": "Most entities now process transactions through **IT systems**: ERP packages, accounting software and online sales platforms. ISA 315 (Revised 2019) requires the auditor to understand the **IT environment** and the risks arising from the use of IT.\n\n**Benefits of IT for the entity**\n\n- Consistent processing of large volumes of transactions.\n- Timely, accurate information and automated calculations.\n- Automated controls that are hard to bypass when properly designed.\n\n**Risks arising from IT**\n\n- **Unauthorised access** to data, leading to destruction of data, improper changes, or recording of fictitious transactions.\n- **Unauthorised changes** to programs or master data (for example price lists or supplier bank details).\n- Systems processing **inaccurate data**, or processing data inaccurately, which affects all transactions (**systematic errors**).\n- **Loss of data**, or inability to access data (no backups).\n- **Lack of a visible audit trail** (transactions with no paper documents).\n- **Inappropriate manual intervention** and override of automated controls.\n- Over-reliance on system output without checking it.\n\n**Why the auditor cares**\n\n- IT risks can create risks of material misstatement at the **financial statement level** (for example poor access controls affect all data) or the **assertion level**.\n- If the auditor wants to rely on **automated controls** or **system-generated reports**, the **general IT controls** that support them must be effective.\n- Some risks cannot be addressed by substantive procedures alone where processing is highly automated, so **tests of controls** are needed.\n\n**IT specialists** may be used on the audit team for complex systems (see T16 on experts and ISA 220 on resources).",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "General IT controls",
+      "content": "**General IT controls (GITCs)** are controls over the IT environment that support the **continued proper operation** of the IT systems and the effectiveness of application controls. They apply to **all** applications. (C.g.2)\n\n**Main categories**\n\n| Category | Purpose | Examples |\n|---|---|---|\n| **Access management** | Only authorised users can access systems and data, with rights suited to their roles | Unique user IDs and strong passwords; role-based access; prompt removal of leavers; periodic review of user rights; restricted administrator (\"super-user\") access; physical security of server rooms |\n| **Program change management** | Changes to programs and configurations are authorised, tested and approved before going live | Change request forms; testing in a separate environment; approval by users and IT management; segregation between developers and those who move changes into live systems |\n| **Program development and acquisition** | New systems are properly designed, tested and implemented | Project approval; user acceptance testing; parallel running; controlled **data migration** with reconciliations |\n| **IT operations** | Systems run as intended, and data is protected | Scheduled **backups** stored off-site or in the cloud; **disaster recovery** plans; monitoring of job failures; antivirus and firewalls |\n\n**Why GITCs matter to the auditor**\n\nIf GITCs are **weak**, the auditor **cannot rely** on **automated application controls** or on the integrity of **system reports**, because programs or data could have been changed. Example: if several staff share an administrator password, any of them could change the price list or post entries without trace.\n\n**Response to weak GITCs:** extend substantive procedures, test reports directly for completeness and accuracy, and report the deficiencies to management and TCWG.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Application controls",
+      "content": "**Application controls** are controls within a specific application (for example sales, payroll or purchases) that ensure the **completeness, accuracy and validity** of transactions. They can be **automated** or **manual**.\n\n**Input controls**\n\n- **Validation (edit) checks:** format, range and limit checks (for example hours worked cannot exceed 80 a week); **check digits** on account numbers; **existence checks** (the customer code must exist in the master file).\n- **Authorisation:** transactions are approved before input, or approved in the system workflow.\n- **Batch and control totals:** the total of documents input is compared with a manually prepared total.\n- **Sequence checks:** missing or duplicate document numbers are reported.\n- **Duplicate checks:** the same supplier invoice number cannot be entered twice.\n\n**Processing controls**\n\n- Automated calculations (prices × quantities, tax, depreciation) using **authorised master data**.\n- **Run-to-run totals** that reconcile data between processing stages.\n- **Exception reports** of unusual items (for example credit limits exceeded) reviewed by managers.\n- **Automated matching** (for example the three-way match of PO, GRN and invoice).\n\n**Output controls**\n\n- Reports distributed only to **authorised** users.\n- Output reviewed and **reconciled** to input or control totals.\n- Error and exception reports followed up and cleared.\n\n**Master file controls**\n\n- Changes to standing data (prices, pay rates, supplier bank details) **authorised** and **independently verified**, and change reports reviewed.\n\n**Testing application controls:** the auditor can use **test data** (S4) to check that an automated control rejects invalid input. Because automated controls operate consistently, testing **one instance** may be enough, **provided** GITCs (especially change management) were effective throughout the period.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Computer-assisted audit techniques: audit software and test data",
+      "content": "**Computer-assisted audit techniques (CAATs)** are methods of using computers to perform audit procedures (C.g.1).\n\n**1. Audit software (audit interrogation software)**\n\nPrograms used by the **auditor** to **examine the client's data files**. Uses include:\n\n- **extracting samples** (random or monetary unit sampling) from whole populations,\n- **recalculating** totals, depreciation, interest, ageing and allowances,\n- **identifying exceptions**: invoices without dispatch notes, credit balances in receivables, items above limits, gaps and duplicates in sequences,\n- **comparing files**: payroll against HR records (ghost employees), and supplier bank accounts against employee bank accounts,\n- **stratifying** and analysing populations, and\n- **journal entry testing**: extracting entries with fraud characteristics.\n\n**2. Test data**\n\n**Dummy transactions** prepared by the auditor and processed by the **client's system**, to check whether the **application controls** work as described. Examples:\n\n- entering an order above a customer's credit limit, to check it is rejected,\n- entering hours above the allowed limit in payroll, and\n- entering a duplicate invoice number.\n\n| | Advantages | Disadvantages |\n|---|---|---|\n| **Audit software** | Tests **whole populations**; fast and accurate; independent of client staff; repeatable each year | Set-up **cost** and time; needs IT skills; file **compatibility** problems; needs complete and accurate data |\n| **Test data** | Directly tests **automated controls**; good evidence where there is no paper trail | **Risk of corrupting live data** if dummy transactions are not removed; tests only at a point in time; needs careful planning with the client |\n\n**Live versus dead test data:** processing dummy data in the **live** system risks contaminating records, while a **separate test environment** must be confirmed to use the same programs as live.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Data analytics and automated tools",
+      "content": "**Data analytics** (C.g.3) is the science and art of discovering and analysing **patterns**, identifying **anomalies** and extracting useful information from data, through analysis, modelling and visualisation, for the purpose of planning or performing the audit.\n\n**Examples of audit data analytics**\n\n| Area | Analytic |\n|---|---|\n| Revenue | Match **every** invoice to a dispatch note and a cash receipt; flag unmatched items and receipts after long delays |\n| Purchases and payments | Identify **duplicate payments**, payments to suppliers not in the approved list, and bank account matches with employees |\n| Journals | Flag entries posted at **unusual times**, by **unusual users**, with **round amounts**, or to rarely used accounts, especially near the year end |\n| Payroll | Detect employees with the same bank account or CNIC, or paid after their leaving date |\n| Inventory | Analyse slow-moving lines (no sales for 12 months) for NRV risk |\n| Planning | Visualise monthly trends and ratios to find risk areas |\n\n**Advantages**\n\n- **Whole-population testing** instead of samples, which reduces sampling risk.\n- Better **risk identification** and focus on true exceptions.\n- **Efficiency** on repeat audits.\n- Insights that can be shared with management (although the auditor must keep its independence).\n\n**Disadvantages and challenges**\n\n- Need for **reliable data**: the auditor must test the **completeness and accuracy** of extracted data, and the related GITCs.\n- **Large numbers of exceptions** (\"false positives\") that must still be investigated.\n- **Skills** and cost; software and training needed.\n- **Confidentiality and data protection** risks when client data is transferred or stored (see T05: using unapproved AI tools is a breach).\n- **Over-reliance** on outputs without professional judgement.\n\n**Evidence status:** analytics can be **risk assessment procedures**, **tests of controls** or **substantive procedures**, depending on their design and precision.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Planning and using IT techniques in practice",
+      "content": "**When CAATs and analytics are worthwhile**\n\n- **Large volumes** of transactions.\n- Little or no **paper audit trail**.\n- Data in accessible, **compatible** formats.\n- Recurring audits, where set-up costs can be spread over several years.\n- High-risk areas where **whole-population** testing adds value (fraud, revenue).\n\n**Planning steps**\n\n1. **Understand** the client's systems and data (tables, fields, reports).\n2. Agree **data requests** with the client: periods, fields, formats and timing.\n3. **Test the completeness and accuracy** of the data: reconcile record counts and totals to the general ledger and reports, and consider GITCs over data extraction.\n4. **Design** the procedures and the **thresholds** for exceptions.\n5. **Run** the analysis, **investigate** exceptions with evidence, and **document** the scripts, data sources, results and conclusions (ISA 230).\n\n**Practical problems**\n\n- **Compatibility** between client systems and audit tools.\n- **Client cooperation**: IT staff time, data access permissions.\n- **New systems**: a new ERP in the year means old and new data, migration risks, and possibly no comparatives.\n- **Security**: encrypted transfer and secure storage, with access restricted to the audit team.\n\n**New ERP implementation (an audit risk example)**\n\n- **Risks:** incomplete or inaccurate **data migration**; untested new controls; staff unfamiliar with the system; reports not yet reliable.\n- **Responses:** reconcile migrated balances (old system closing = new system opening), test migration controls, use **IT specialists**, increase substantive testing of the post-migration period, and treat system reports with caution until they are tested.\n\n**Link to quality management (T03):** the engagement partner must make sure the team has the necessary **technological resources** and IT expertise.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "General IT controls",
+      "definition": "Controls over the IT environment (access, program change, development, operations) that support all applications."
+    },
+    {
+      "term": "Application controls",
+      "definition": "Controls within an application over input, processing and output that ensure completeness, accuracy and validity."
+    },
+    {
+      "term": "CAATs",
+      "definition": "Computer-assisted audit techniques: using computers to perform audit procedures."
+    },
+    {
+      "term": "Audit software",
+      "definition": "Programs used by the auditor to interrogate client data files: extract, recalculate, compare and identify exceptions."
+    },
+    {
+      "term": "Test data",
+      "definition": "Dummy transactions processed by the client's system to test whether its controls work."
+    },
+    {
+      "term": "Data analytics",
+      "definition": "Analysing whole populations of data to find patterns and anomalies for audit planning or testing."
+    },
+    {
+      "term": "Access controls",
+      "definition": "Controls restricting system and data access to authorised users with appropriate rights."
+    },
+    {
+      "term": "Program change controls",
+      "definition": "Controls ensuring that program changes are authorised, tested and approved before implementation."
+    },
+    {
+      "term": "Validation (edit) check",
+      "definition": "An input control that tests data for format, range, existence or reasonableness."
+    },
+    {
+      "term": "Data migration",
+      "definition": "Transferring data from an old system to a new one; a risk area needing reconciliation and control."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "GITC categories",
+      "content": "Access management • Program change management • Program development and acquisition • IT operations (backups, recovery)",
+      "when_to_use": "Classifying general IT controls."
+    },
+    {
+      "name": "Application control stages",
+      "content": "**Input** (validation, authorisation, batch totals, sequence and duplicate checks) → **Processing** (automated calculations, run-to-run totals, exception reports) → **Output** (restricted distribution, reconciliation, review)",
+      "when_to_use": "Classifying application controls."
+    },
+    {
+      "name": "CAAT comparison",
+      "content": "Audit software = auditor's program on client's data\n\nTest data = auditor's data on client's program",
+      "when_to_use": "Distinguishing the two CAATs."
+    },
+    {
+      "name": "Using data analytics",
+      "content": "1. Understand the data\n2. Request the data\n3. **Test completeness and accuracy** (reconcile to the GL)\n4. Design tests and thresholds\n5. Run, investigate exceptions, document",
+      "when_to_use": "Planning analytics procedures."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each control at Lucky Retail Limited as a general IT control or an application control: (a) staff cannot enter a sales invoice for a customer code that does not exist; (b) access to the server room requires a key card; (c) all program changes are tested by users before going live; (d) the system rejects payroll entries of more than 80 hours a week; (e) nightly backups are stored in the cloud; (f) the system produces a report of invoice numbers that are missing from the sequence.",
+      "solution_steps": [
+        "(a) Application control: an existence check at input in the sales application.",
+        "(b) General IT control: physical access security (access management).",
+        "(c) General IT control: program change management.",
+        "(d) Application control: a range or limit check at input in payroll.",
+        "(e) General IT control: IT operations (backup and recovery).",
+        "(f) Application control: a sequence check (completeness of processing).",
+        "Audit relevance: the auditor can rely on (a), (d) and (f) only if the GITCs, such as (b) and (c), are effective, because otherwise the programs or data could have been changed."
+      ],
+      "final_answer": "General IT controls: (b), (c), (e). Application controls: (a), (d), (f). Reliance on application controls depends on effective general controls.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Describe how audit software could be used in the audit of the trade receivables and sales of Star Distributors Limited, which issues about 200,000 invoices a year through its ERP system.",
+      "solution_steps": [
+        "Recalculate the aged receivables listing from invoice and receipt data, to test the ageing used for the expected credit loss allowance (valuation).",
+        "Extract a monetary unit sample of customer balances for external confirmation (existence).",
+        "Identify credit balances, balances over credit limits and customers with no activity in 12 months, for follow-up.",
+        "Match every invoice to a dispatch note, and flag invoices with no dispatch record (occurrence) and dispatch notes with no invoice (completeness).",
+        "Identify sales recorded in the last week of the year with dispatch dates after the year end (cut-off).",
+        "Check the invoice number sequence for gaps and duplicates.",
+        "Before relying on the results: reconcile the extracted data to the general ledger totals (completeness and accuracy), and keep the data secure."
+      ],
+      "final_answer": "Use audit software to recalculate ageing, select confirmation samples, flag credit and over-limit balances, match invoices to dispatches, test cut-off and sequences, after reconciling the data to the general ledger.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Crescent Chemicals Limited implemented a new cloud ERP on 1 January 2026 (year end 30 June 2026). The auditor finds that: four finance staff share one administrator password; there is no record of which program changes were made after go-live; opening balances were migrated by typing them from the old system; and management wants the auditor to rely on system-generated aged receivables and inventory reports. Identify the issues, explain their audit implications, and state the auditor's responses.",
+      "solution_steps": [
+        "Issue 1: shared administrator password, a weak access GITC. Any of the four could change data or configurations without traceability. Implication: the integrity of all data and reports is doubtful, which is an FS-level risk and a fraud opportunity.",
+        "Issue 2: no record of program changes, a weak change management GITC. Implication: automated controls and calculations (ageing, inventory costing) may have been changed during the year, so they cannot be relied on.",
+        "Issue 3: manual data migration. Implication: opening balances (completeness and accuracy) may be wrong, with errors carried forward.",
+        "Issue 4: reliance on system reports. Implication: with weak GITCs, the reports cannot be accepted without testing.",
+        "Response 1: do not rely on automated controls. Adopt a substantive approach with larger samples, especially for the post-go-live period.",
+        "Response 2: reconcile the old system's closing balances to the new system's opening balances, and vouch a sample of migrated balances to source records.",
+        "Response 3: test the completeness and accuracy of the aged receivables and inventory reports independently, by recalculating them with audit software from transaction data reconciled to the GL.",
+        "Response 4: involve IT specialists; perform journal entry testing focused on administrator accounts; report the GITC deficiencies to management and TCWG with recommendations (unique IDs, change logs)."
+      ],
+      "final_answer": "Weak access and change controls, plus manual migration, make system data and reports unreliable. The auditor should adopt a substantive approach, reconcile migrated balances, test reports independently, use IT specialists, test journals, and report the deficiencies.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Confusing general IT controls with application controls.",
+      "correct_way": "General controls cover the whole IT environment; application controls work within specific processes."
+    },
+    {
+      "mistake": "Confusing audit software with test data.",
+      "correct_way": "Audit software runs the auditor's program on client data; test data runs dummy data through the client's program."
+    },
+    {
+      "mistake": "Relying on system reports without testing the data's completeness and accuracy.",
+      "correct_way": "Reconcile the data to the GL and consider the GITCs first."
+    },
+    {
+      "mistake": "Relying on automated controls when GITCs are weak.",
+      "correct_way": "Weak access or change controls prevent reliance; increase substantive work."
+    },
+    {
+      "mistake": "Ignoring the risk of test data corrupting live files.",
+      "correct_way": "Plan test data carefully and make sure dummy transactions are reversed or isolated."
+    },
+    {
+      "mistake": "Listing only advantages of CAATs or analytics.",
+      "correct_way": "Balance them with costs, skills, data quality and confidentiality risks."
+    }
+  ],
+  "exam_tips": [
+    "Learn two or three examples of each GITC category and each application control stage.",
+    "In scenarios with a new system, always mention data migration and GITCs.",
+    "State that data must be tested for completeness and accuracy before analytics are relied on.",
+    "This topic was not examined separately in 2026, so expect MCQs or a short written part."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is a general IT control?",
+      "options": [
+        "A check digit on customer account numbers",
+        "Restricting system access through unique passwords and user rights",
+        "A range check on hours worked",
+        "Batch totals"
+      ],
+      "answer": 1,
+      "explanation": "Access restriction is a general control over the whole IT environment. Check digits, range checks and batch totals are application controls.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which of the following is an application control?",
+      "options": [
+        "A backup policy",
+        "An IT strategy document",
+        "A disaster recovery plan",
+        "A validation check that rejects invalid dates"
+      ],
+      "answer": 3,
+      "explanation": "Input validation is an application control. Backups, strategy and disaster recovery are general controls or governance.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Test data is:",
+      "options": [
+        "The auditor's dummy transactions processed by the client's system to test its controls",
+        "The client's live data analysed by audit software",
+        "Confirmation letters",
+        "Inventory count records"
+      ],
+      "answer": 0,
+      "explanation": "Test data puts dummy transactions through the client's programs. Analysing live data is audit software; letters and counts are not CAATs.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Audit software is used to:",
+      "options": [
+        "Process the auditor's dummy data",
+        "Write programs for the client",
+        "Interrogate client data files, for example to extract samples, recalculate and identify exceptions",
+        "Replace the audit team"
+      ],
+      "answer": 2,
+      "explanation": "Audit software interrogates client data. Dummy data is test data; writing client programs would threaten independence; it does not replace auditors.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A disadvantage of using CAATs is:",
+      "options": [
+        "Speed",
+        "Testing whole populations",
+        "Set-up cost, the need for IT expertise and compatibility problems",
+        "Fewer calculation errors"
+      ],
+      "answer": 2,
+      "explanation": "Cost, skills and compatibility are drawbacks. Speed, full coverage and accuracy are advantages.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A risk of using test data in the client's live system is that:",
+      "options": [
+        "Dummy transactions may corrupt live files if they are not removed",
+        "There is no risk",
+        "It is too cheap",
+        "It gives too much evidence"
+      ],
+      "answer": 0,
+      "explanation": "Dummy data could remain in live records. The other options are not real risks.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Program change controls are designed to ensure that:",
+      "options": [
+        "Data is backed up",
+        "Inputs are valid",
+        "Users have passwords",
+        "Changes to programs are authorised, tested and approved before implementation"
+      ],
+      "answer": 3,
+      "explanation": "Change controls cover authorisation and testing of program changes. Backups, input validation and passwords are other controls.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of audit data analytics?",
+      "options": [
+        "Attending the inventory count",
+        "Matching all invoices to dispatch records to identify unmatched items",
+        "Sending a bank confirmation",
+        "Inquiring of the CFO"
+      ],
+      "answer": 1,
+      "explanation": "Whole-population matching is data analytics. The others are traditional procedures.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Before relying on client data extracted for analytics, the auditor should:",
+      "options": [
+        "Test the completeness and accuracy of the data and its source",
+        "Do nothing",
+        "Rely on management's assurance",
+        "Assume the data is correct"
+      ],
+      "answer": 0,
+      "explanation": "Data reliability must be tested (for example by reconciling to the GL). Assuming, or relying on management, is insufficient.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "General IT controls are ineffective because administrators share passwords. What is the effect on the audit?",
+      "options": [
+        "The auditor can rely more on automated controls",
+        "There is no effect",
+        "Only payroll is affected",
+        "The auditor cannot rely on automated application controls and should increase substantive testing"
+      ],
+      "answer": 3,
+      "explanation": "Weak GITCs undermine automated controls and data integrity, so more substantive work is needed. The effect is not limited to one area.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A risk of over-reliance on data analytics is that:",
+      "options": [
+        "There is none",
+        "It always gives lower assurance",
+        "Outputs may be misinterpreted, exceptions still need follow-up, and data quality may be poor",
+        "It is cheaper"
+      ],
+      "answer": 2,
+      "explanation": "Analytics need judgement, follow-up and reliable data. They do not always give lower assurance, and cost is not the risk.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Journal entry testing with data analytics normally focuses on:",
+      "options": [
+        "A random selection of all entries only",
+        "Entries with fraud characteristics: unusual users or times, round amounts, year-end entries, rarely used accounts",
+        "Only sales entries",
+        "Only payroll entries"
+      ],
+      "answer": 1,
+      "explanation": "Fraud-focused criteria target management override. Random-only selection, or a single area, misses the purpose.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Distinguish between general IT controls and application controls, giving two examples of each.",
+      "model_answer": "**General IT controls** relate to the **overall IT environment** and support the proper operation of **all** applications.\n1. **Access controls:** unique user IDs, strong passwords and role-based access rights, with prompt removal of leavers.\n2. **Program change controls:** changes authorised, tested and approved before going live; developers separated from those who implement changes. (Backups and disaster recovery are also acceptable.)\n\n**Application controls** operate **within specific applications** to ensure the completeness, accuracy and validity of transactions.\n3. **Input validation:** existence checks on customer codes, or range checks on hours worked.\n4. **Processing and output controls:** automated three-way matching, sequence checks, and exception reports reviewed by managers.\n\n**Relationship:**\n5. Application controls can be relied on only if **general controls are effective**, because otherwise programs or data could have been changed.\n6. Weak general controls lead the auditor to **increase substantive procedures**.",
+      "marking_points": [
+        {
+          "point": "General controls defined",
+          "marks": 1
+        },
+        {
+          "point": "Two general control examples",
+          "marks": 1
+        },
+        {
+          "point": "Application controls defined",
+          "marks": 1
+        },
+        {
+          "point": "Two application control examples",
+          "marks": 1
+        },
+        {
+          "point": "Dependence of application controls on GITCs",
+          "marks": 1
+        },
+        {
+          "point": "Effect of weak GITCs on the audit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain audit software and test data, and discuss the advantages and disadvantages of using CAATs.",
+      "model_answer": "**Audit software:** programs used by the auditor to interrogate the client's data files, for example to extract samples, recalculate balances, and identify exceptions or duplicates.\n\n**Test data:** dummy transactions prepared by the auditor and processed through the client's system, to test whether application controls (for example credit limit checks) work.\n\n**Advantages**\n1. Whole populations can be tested, which reduces sampling risk.\n2. Fast and accurate calculations; tests can be repeated each year at low extra cost.\n3. Provides evidence where there is no paper audit trail.\n\n**Disadvantages**\n4. Set-up costs and the need for IT expertise; compatibility problems with client systems.\n5. Test data risks corrupting live files, and tests controls only at a point in time.\n6. Results depend on the completeness and accuracy of the client's data, which must be verified.",
+      "marking_points": [
+        {
+          "point": "Audit software explained",
+          "marks": 1
+        },
+        {
+          "point": "Test data explained",
+          "marks": 1
+        },
+        {
+          "point": "Advantage: whole populations",
+          "marks": 1
+        },
+        {
+          "point": "Advantage: speed, accuracy, no paper trail",
+          "marks": 1
+        },
+        {
+          "point": "Disadvantage: cost, skills, compatibility",
+          "marks": 1
+        },
+        {
+          "point": "Disadvantage: live data risk and data reliability",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Galaxy Pharma Limited replaced its accounting system with a new ERP halfway through the year. The audit manager plans to use data analytics on the new system's data for revenue and journals. You learn that opening balances were transferred manually, user access rights have not been reviewed since go-live, and the client's IT manager has resigned. Discuss the audit risks and explain how the auditor should plan the use of data analytics.",
+      "model_answer": "**Audit risks**\n1. **Data migration:** manual transfer may have caused **incomplete or inaccurate** opening balances (completeness and accuracy), carried into the new system.\n2. **Access controls:** unreviewed access rights may allow **inappropriate access** and unauthorised changes, an FS-level risk and a fraud opportunity.\n3. **Loss of the IT manager:** weaker **IT operations and change management**, and less knowledge available to the auditor; changes may not be controlled.\n4. **Two systems in one year:** transactions are split across systems; there is a risk of **duplication or omission** at the changeover, and cut-off problems.\n\n**Planning the use of data analytics**\n5. **Understand and request data** from both systems for the full year, with the field definitions, and agree formats and timing with the client.\n6. **Test completeness and accuracy:** reconcile record counts and totals to the GL for each system; reconcile old closing balances to new opening balances.\n7. **Design tests:** revenue: match invoices to dispatches and receipts across the whole population, and test the changeover cut-off; journals: flag entries by administrators, entries at unusual times, round amounts and year-end entries.\n8. **Resources and security:** involve **IT specialists**; investigate exceptions with evidence; protect the confidentiality of the data; document scripts and results. Report the GITC deficiencies to TCWG.",
+      "marking_points": [
+        {
+          "point": "Data migration risk",
+          "marks": 1
+        },
+        {
+          "point": "Access control risk",
+          "marks": 1
+        },
+        {
+          "point": "IT manager loss: operations and change risk",
+          "marks": 1
+        },
+        {
+          "point": "Changeover cut-off and duplication risk",
+          "marks": 1
+        },
+        {
+          "point": "Data request and understanding",
+          "marks": 1
+        },
+        {
+          "point": "Completeness and accuracy reconciliation",
+          "marks": 1
+        },
+        {
+          "point": "Specific analytics for revenue and journals",
+          "marks": 1
+        },
+        {
+          "point": "Specialists, security, documentation and reporting",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between general IT controls and application controls?",
+    "What are CAATs?",
+    "Audit software vs test data: which is which?",
+    "What can data analytics do in an audit?",
+    "Why do weak IT controls mean more substantive testing?",
+    "What could go wrong when a client changes to a new ERP?",
+    "Can I trust reports printed from the client's system?",
+    "What are the disadvantages of using CAATs?",
+    "Is it OK to upload client data to an online tool for analysis?",
+    "How do auditors test journal entries using software?"
+  ],
+  "past_paper_refs": [],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "This topic was not tested as a separate question in the Spring 2026 or Autumn 2026 papers, so past_paper_refs is empty.",
+    "The CAF 8 syllabus names no specific standard for this topic; the content draws on ISA 315 (Revised 2019) IT requirements and general audit practice.",
+    "The definition of data analytics in S5 is a paraphrase of a commonly used IAASB working description; it was not checked against a specific pronouncement.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

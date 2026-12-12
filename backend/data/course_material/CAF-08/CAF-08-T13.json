@@ -1,0 +1,588 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T13",
+  "order": 13,
+  "section": "C",
+  "title": "Audit sampling (ISA 530)",
+  "standards": [
+    "ISA 530"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "C.d.1 (P2/T1): Explain audit sampling and why it is used",
+    "C.d.2 (P2/T1): Explain 100% testing and the techniques for selecting items, and the factors behind the choice",
+    "C.d.3 (P2/T1): Discuss statistical and non-statistical sampling",
+    "C.d.4 (P2/T1): Explain sampling risk and non-sampling risk",
+    "C.d.5 (P2/T1): Explain stratification",
+    "C.d.6 (P2/T1): Discuss misstatements and deviation rates, including expected and tolerable levels",
+    "C.d.7 (P2/T1): State the audit procedures to perform on the items selected",
+    "C.d.8 (P2/T1): Discuss projecting misstatements and evaluating the results of a sample"
+  ],
+  "summary": "This topic covers ISA 530 audit sampling: the alternatives (100% testing and selecting specific items), statistical and non-statistical sampling, selection methods (random, systematic, monetary unit, haphazard), sampling and non-sampling risk, factors affecting sample size, stratification, dealing with voided items, missing evidence and anomalies, and projecting and evaluating misstatements. Spring 2026 tested projection and anomalies; Autumn 2026 tested replacement and deviations.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Audit sampling and its alternatives",
+      "content": "**Audit sampling** is the application of audit procedures to **less than 100%** of items within a population of audit relevance, such that **all sampling units have a chance of selection**. This gives the auditor a reasonable basis on which to draw conclusions about the **entire population**.\n\n**Purpose:** to obtain sufficient appropriate evidence efficiently, when testing every item would be too costly or slow, and to **draw conclusions** about the whole population from a sample.\n\n**Key terms**\n\n- **Population:** the entire set of data from which a sample is selected (for example all sales invoices for the year).\n- **Sampling unit:** an individual item in the population (an invoice, or a rupee for monetary unit sampling).\n\n**Alternatives to sampling (C.d.2)**\n\nThe auditor chooses how to select items for testing. Not all selection is sampling.\n\n| Method | When appropriate | Sampling? |\n|---|---|---|\n| **100% examination** | Small populations of large-value items; significant risks where other means do not give sufficient evidence; repetitive calculations that CAATs can test fully | No |\n| **Selecting specific items** | **High-value** or **key** items, items above a threshold, unusual or suspicious items, items with a history of error | No (results **cannot** be projected to the rest) |\n| **Audit sampling** | Large populations where a conclusion on the whole is needed | Yes |\n\n**Combination:** often the auditor tests all **key items** (100% of items above a threshold) and **samples** the remainder.\n\n**Data analytics** make 100% testing more practical. The auditor can run tests on **whole populations** (for example matching all invoices to dispatch notes), although exceptions still need follow-up.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Statistical and non-statistical sampling; selection methods",
+      "content": "**Statistical sampling** has **both** of these characteristics:\n\n1. **random selection** of sample items, and\n2. the use of **probability theory** to evaluate the results, including measuring **sampling risk**.\n\nSampling without both characteristics is **non-statistical sampling**. Both are acceptable under ISA 530, provided the sample is designed to be **representative**.\n\n**Selection methods**\n\n| Method | How it works | Type |\n|---|---|---|\n| **Random selection** | Random number generators or tables; every item has an equal chance | Statistical or non-statistical |\n| **Systematic selection** | Interval = population size ÷ sample size; a random starting point, then every *n*th item | Statistical (if random start) or non-statistical |\n| **Monetary unit sampling (MUS)** | Each **rupee** is a sampling unit; items are selected at a monetary interval, so **larger items are more likely to be selected** | Statistical |\n| **Haphazard selection** | The auditor picks items without following a structured technique, but **avoids conscious bias** (for example not always the first or last items on a page) | Non-statistical; not suitable for statistical sampling |\n| **Block selection** | A block of contiguous items (for example all June payments) | Rarely appropriate, because it is not representative |\n\n**Systematic example:** 6,000 invoices and a sample of 60 give an interval of 100. Choose a random start between 1 and 100 (say 37), then select items 37, 137, 237, and so on.\n\n**MUS example:** receivables of Rs. 30 million and a sample of 60 give an interval of Rs. 500,000. Every 500,000th rupee is selected, so any balance over Rs. 500,000 is certain to be chosen.\n\n**Watch for patterns** in systematic selection (for example, if every 100th invoice is always on a Monday), which can make the sample unrepresentative.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Sampling risk and non-sampling risk",
+      "content": "**Sampling risk** is the risk that the auditor's conclusion based on a **sample** may be different from the conclusion if the **entire population** were tested.\n\n**Two types of sampling risk**\n\n| | Tests of controls | Tests of details |\n|---|---|---|\n| **Concluding that things are better than they are** (affects **effectiveness**, and is more serious, because it can lead to a wrong opinion) | Controls are judged **more effective** than they really are | **No material misstatement** is concluded when one exists |\n| **Concluding that things are worse than they are** (affects **efficiency**, leading to extra work) | Controls are judged **less effective** than they are | A material misstatement is concluded when none exists |\n\n**Reducing sampling risk:** increase the **sample size**; use **statistical** methods to measure it; **stratify** the population.\n\n**Non-sampling risk** is the risk that the auditor reaches an **erroneous conclusion for any reason not related to sampling**. Examples:\n\n- using **inappropriate procedures** (for example testing existence when completeness was the risk),\n- **misinterpreting** evidence,\n- **failing to recognise** a misstatement or deviation, and\n- testing the wrong population (for example selecting from the ledger to test completeness).\n\n**Reducing non-sampling risk:** proper **planning**, appropriate **procedures**, **supervision and review**, and training of staff, as quality management requires (T03).\n\n**Link to audit risk:** detection risk includes both sampling and non-sampling risk. In the Autumn 2026 MCQ (T08), higher inherent and control risk led to lower acceptable detection risk, and therefore **larger samples**.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Designing the sample: factors affecting sample size",
+      "content": "When designing a sample, the auditor considers the **purpose** of the procedure and the characteristics of the **population**, and decides the sample size needed to reduce sampling risk to an acceptably low level.\n\n**Factors affecting sample size: tests of controls**\n\n| Factor | Effect on sample size |\n|---|---|\n| More **reliance** on controls in the risk assessment | **Increase** |\n| Higher **tolerable rate of deviation** | **Decrease** |\n| Higher **expected rate of deviation** | **Increase** |\n| Higher **desired level of assurance** that the tolerable rate is not exceeded | **Increase** |\n| Number of sampling units (for large populations) | Negligible effect |\n\n**Factors affecting sample size: tests of details**\n\n| Factor | Effect on sample size |\n|---|---|\n| Higher **assessed risk of material misstatement** | **Increase** |\n| More **other substantive procedures** on the same assertion | **Decrease** |\n| Higher **desired assurance** that tolerable misstatement is not exceeded | **Increase** |\n| Higher **tolerable misstatement** | **Decrease** |\n| Higher **expected misstatement** | **Increase** |\n| **Stratification** of the population | Usually **decrease** (more efficient) |\n| Number of sampling units (for large populations) | Negligible effect |\n\n**Definitions**\n\n- **Tolerable misstatement:** a monetary amount set by the auditor that the auditor seeks assurance is not exceeded by the actual misstatement in the population. It is usually based on **performance materiality** (T06).\n- **Tolerable rate of deviation:** the rate of deviation from controls that the auditor will accept while still relying on the control.\n- **Expected misstatement / deviation:** the auditor's estimate based on previous audits, changes in the system and the results of other procedures. If a high error rate is expected, sampling may not be efficient, and 100% testing or a substantive approach may be better.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Stratification",
+      "content": "**Stratification** is the process of dividing a population into **sub-populations** (strata), each of which is a group of sampling units with **similar characteristics**, often **monetary value**.\n\n**Why stratify?**\n\n- It improves **audit efficiency**, because **variability** within each stratum is reduced, so smaller total samples are needed for the same assurance.\n- It lets the auditor **focus** on the items most likely to contain **material misstatement** (for example large balances, or overdue items).\n\n**Common bases for strata**\n\n- **Value**: for example receivables over Rs. 1 million, Rs. 100,000 to 1 million, and under Rs. 100,000.\n- **Nature or risk**: for example related parties, overdue balances and credit balances.\n- **Location**: branches with different controls.\n\n**Example (trade receivables of Rs. 50 million)**\n\n| Stratum | Value | Approach |\n|---|---|---|\n| Balances over Rs. 1 million (key items) | Rs. 10 million | Test **100%** |\n| Overdue over 90 days | Rs. 6 million | Larger sample (higher risk) |\n| Remaining balances | Rs. 34 million | Random or MUS sample |\n\n**Evaluating stratified results**\n\n- Misstatements in **100%-tested** strata are **actual** misstatements. They are **not projected**, but added to the total.\n- Misstatements in sampled strata are **projected separately** for each stratum, then the projections are **combined**.\n- The conclusion applies only to the population from which the sample was drawn.\n\n**MUS as automatic stratification:** monetary unit sampling naturally gives larger items a higher chance of selection, which has a similar effect to stratifying by value.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Performing procedures on the sample and dealing with problems",
+      "content": "**The auditor performs the planned procedures on each item selected (C.d.7).** For example, for a sample of sales invoices: agree to the order, dispatch note and price list; recalculate; check the posting to the ledger and the correct period.\n\n**Problems that arise**\n\n| Situation | Treatment |\n|---|---|\n| The procedure is **not applicable** to the item (for example a **cancelled or voided** cheque selected in a test of the authorisation of payments, properly voided) | **Replace** it with another item (a replacement), and document the reason |\n| The auditor is **unable to apply** the procedure (for example the supporting document is **missing**) | Treat the item as a **deviation** (test of controls) or a **misstatement** (test of details), unless an alternative procedure gives evidence |\n| The item is **misstated or a deviation is found** | Investigate its **nature and cause**, and evaluate its possible effect on the purpose of the procedure and on other areas of the audit |\n\n**Do not replace items just because they are difficult** or because a deviation was found. That would bias the sample.\n\n**Autumn 2026 Q1(ii) (2 marks):** an MCQ on a test of controls involving **cancelled items**, **missing evidence**, sample replacement and deviations. The key rules are in the table above.\n\n**Investigating the nature and cause of misstatements**\n\n- Is it an **error** or **fraud**?\n- Is it **systematic** (for example a wrong price list affecting all sales in a month), affecting other items in the same way?\n- Does it reveal a **control weakness** (which may affect the control risk assessment)?\n\n**Anomalies.** In **extremely rare** circumstances, a misstatement or deviation may be an **anomaly**: it is demonstrably **not representative** of the population. The auditor must obtain a **high degree of certainty** that this is so, by performing **additional procedures**. Only then can it be excluded from projection.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Projecting misstatements and evaluating results",
+      "content": "**Tests of details: projecting misstatement (C.d.8)**\n\nThe auditor **projects** misstatements found in the sample to the population, because the sample represents the population.\n\n**Ratio method:** projected misstatement = (misstatement in sample ÷ value of sample) × value of the population (or stratum).\n\n**Example:** a stratum of Rs. 40 million is sampled with items worth Rs. 2 million, and the sample contains misstatements of Rs. 40,000. The rate is 2%, so the projected misstatement = 2% × 40,000,000 = **Rs. 800,000**. If key items tested 100% contained Rs. 200,000 of actual misstatement, the total = **Rs. 1,000,000**.\n\n**Evaluation**\n\n- Compare the projected misstatement (plus any actual misstatements from 100%-tested items) with **tolerable misstatement**.\n- If it **exceeds** tolerable misstatement, the sample does not provide a reasonable basis for conclusions. If it is **close** to it, consider sampling risk: the true misstatement could be higher.\n- **Actions:** ask management to **investigate and correct** the misstatements; **extend** testing (a larger sample); perform **alternative** procedures; or modify the opinion if the issues remain (ISA 450, ISA 705).\n\n**Tests of controls: evaluating results**\n\n- The **sample deviation rate** is the projected rate for the population.\n- If the deviation rate (with an allowance for sampling risk) is **higher than the tolerable rate**, the auditor cannot rely on the control. **Increase substantive procedures** and reassess control risk.\n- **Any** deviation may matter, for example one that involves fraud.\n\n**Spring 2026 Q5(b)(ii) (4 marks):** a pricing error found in a sample. Students knew it should be **projected**, but did not explain how to **corroborate management's explanation** that it was one-off, or how to establish whether it was truly an **anomaly**.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Audit sampling",
+      "definition": "Applying procedures to less than 100% of a population, such that all sampling units have a chance of selection."
+    },
+    {
+      "term": "Population",
+      "definition": "The entire set of data from which a sample is selected."
+    },
+    {
+      "term": "Sampling risk",
+      "definition": "The risk that a conclusion from a sample differs from the conclusion that testing the whole population would give."
+    },
+    {
+      "term": "Non-sampling risk",
+      "definition": "The risk of a wrong conclusion for reasons unrelated to sampling, such as wrong procedures or misread evidence."
+    },
+    {
+      "term": "Statistical sampling",
+      "definition": "Sampling with random selection and the use of probability theory to evaluate results."
+    },
+    {
+      "term": "Stratification",
+      "definition": "Dividing a population into sub-populations of similar items to improve efficiency."
+    },
+    {
+      "term": "Tolerable misstatement",
+      "definition": "The monetary amount the auditor seeks assurance is not exceeded by the actual misstatement in a population."
+    },
+    {
+      "term": "Tolerable rate of deviation",
+      "definition": "The rate of control deviations the auditor accepts while still relying on the control."
+    },
+    {
+      "term": "Anomaly",
+      "definition": "A misstatement or deviation demonstrably not representative of the population."
+    },
+    {
+      "term": "Monetary unit sampling",
+      "definition": "A statistical method in which each rupee is a sampling unit, so larger items are more likely to be selected."
+    },
+    {
+      "term": "Projected misstatement",
+      "definition": "The estimate of misstatement in the population, based on the misstatement found in the sample."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Systematic sampling interval",
+      "content": "**Interval = Number of items in population ÷ Sample size** (random start within the first interval)",
+      "when_to_use": "Systematic selection."
+    },
+    {
+      "name": "MUS interval",
+      "content": "**Interval = Population value ÷ Sample size**; every item ≥ interval is certain to be selected",
+      "when_to_use": "Monetary unit sampling."
+    },
+    {
+      "name": "Projected misstatement (ratio method)",
+      "content": "**Projected misstatement = (Sample misstatement ÷ Sample value) × Population (stratum) value**\n\n+ Actual misstatements in 100%-tested items\n\nCompare with tolerable misstatement",
+      "when_to_use": "Evaluating tests of details."
+    },
+    {
+      "name": "Sample size directions",
+      "content": "Up: higher risk, higher expected error, more assurance needed, more reliance on controls\n\nDown: higher tolerable misstatement or deviation, more other substantive work, stratification",
+      "when_to_use": "Explaining sample size factors."
+    },
+    {
+      "name": "Problem items",
+      "content": "Not applicable (voided) → replace\n\nCannot apply (missing document) → deviation or misstatement\n\nAnomaly → only with a high degree of certainty from extra procedures",
+      "when_to_use": "Dealing with sample exceptions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "The auditor of Pak Foods Limited wants to select 60 sales invoices from 6,000 invoices numbered 1 to 6,000 for the year, using systematic selection. Separately, for receivables of Rs. 30 million, a monetary unit sample of 60 is planned. Explain how each sample would be selected, and one risk of systematic selection.",
+      "solution_steps": [
+        "Systematic: interval = 6,000 ÷ 60 = 100. Choose a random start between 1 and 100 (for example 37), then select invoices 37, 137, 237 … up to 5,937.",
+        "MUS: interval = 30,000,000 ÷ 60 = Rs. 500,000. Select every 500,000th rupee in the cumulative listing of balances (from a random start), so the balances containing those rupees are chosen. Balances of Rs. 500,000 or more are certain to be selected.",
+        "Risk of systematic selection: if the population has a pattern that matches the interval (for example invoice numbering by branch, or a weekly cycle), the sample may be unrepresentative. Check the population for patterns, or use random selection.",
+        "Documentation: record the population, interval, starting point and items selected (ISA 230)."
+      ],
+      "final_answer": "Systematic: an interval of 100 with a random start. MUS: an interval of Rs. 500,000 (larger balances more likely). Watch for patterns in systematic samples.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Receivables of Zaitoon Oil Limited total Rs. 50 million. All balances over Rs. 1 million (total Rs. 10 million) were tested 100%, and Rs. 200,000 of misstatement was found. A sample of the remaining Rs. 40 million, with a sample value of Rs. 2 million, found misstatements of Rs. 40,000. Tolerable misstatement is Rs. 1,500,000. Calculate the projected misstatement and evaluate the results.",
+      "solution_steps": [
+        "Key items: an actual misstatement of Rs. 200,000, not projected, because 100% of that stratum was tested.",
+        "Sampled stratum: misstatement rate = 40,000 ÷ 2,000,000 = 2%. Projected = 2% × 40,000,000 = Rs. 800,000.",
+        "Total (actual + projected) = 200,000 + 800,000 = Rs. 1,000,000.",
+        "Evaluation: Rs. 1,000,000 is below the tolerable misstatement of Rs. 1,500,000, but uses two-thirds of it. Sampling risk means the true figure could be higher.",
+        "Action: investigate the nature and cause of the misstatements (systematic or random); ask management to correct the Rs. 200,000 actual misstatement and to investigate the rest; consider extending the sample if the misstatements look systematic. Accumulate the results for ISA 450 evaluation.",
+        "Second check: if 2% of the whole Rs. 50 million had been projected, the result would be Rs. 1,000,000. This coincides here, but strata must be evaluated separately in general ✓."
+      ],
+      "final_answer": "Projected misstatement Rs. 800,000 plus actual Rs. 200,000 = Rs. 1,000,000, below the Rs. 1,500,000 tolerable misstatement but significant. Investigate the cause, request corrections, and consider extending testing.",
+      "section_id": "S7"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "In a test of details on sales prices at Mehran Glass Limited, the auditor finds that one invoice in a sample of 50 was billed at Rs. 2,000 per unit instead of the approved Rs. 2,500, an undercharge of Rs. 300,000. Management says: 'This was a one-off error on 14 March when the price list was being updated, so don't project it.' In a separate test of controls on payment authorisation, two of the 40 payments selected were properly voided cheques, and the supporting approval for one other payment cannot be found. Identify the issues and state the auditor's actions.",
+      "solution_steps": [
+        "Pricing error: an undercharge reduces revenue and receivables (understatement) and may show a control weakness over price-list updates.",
+        "Management's claim of an anomaly cannot be accepted without corroboration. The auditor needs a high degree of certainty that the error is not representative.",
+        "Procedures to test the claim: inspect the system change log for the price-list update date and time; extract all invoices issued on 14 March (and around it) and check their prices, using data analytics on the full population if possible; check whether the price list was corrected and when; review other products updated at the same time.",
+        "If the error is confirmed as limited to 14 March and corrected, treat it as an anomaly (document the evidence) and correct the actual error. If other invoices are affected, or certainty cannot be obtained, project the misstatement to the population.",
+        "Voided cheques: if properly voided, the procedure is not applicable, so replace them with other items and document the reason.",
+        "Missing approval: the auditor is unable to apply the procedure, so treat it as a deviation (not a replacement). Evaluate the deviation rate (1 ÷ 40 = 2.5%) against the tolerable rate. If it is too high, reduce reliance on the control and increase substantive testing of payments.",
+        "Communicate the price-update weakness and the authorisation deviation to management (T14)."
+      ],
+      "final_answer": "The pricing error must be investigated through change logs and full testing of 14 March invoices before it can be treated as an anomaly; otherwise project it. Replace properly voided cheques, but treat the missing approval as a deviation and reassess reliance on the control.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Replacing an item because its supporting document is missing.",
+      "correct_way": "Treat it as a deviation or misstatement; only items to which the procedure does not apply (such as properly voided documents) are replaced."
+    },
+    {
+      "mistake": "Accepting management's claim that an error is an anomaly.",
+      "correct_way": "Obtain a high degree of certainty through additional procedures; otherwise project it."
+    },
+    {
+      "mistake": "Projecting misstatements found in 100%-tested items.",
+      "correct_way": "Add them as actual misstatements; project only sample results."
+    },
+    {
+      "mistake": "Confusing sampling risk with non-sampling risk.",
+      "correct_way": "Sampling risk comes from testing a sample; non-sampling risk comes from errors in procedures or judgement."
+    },
+    {
+      "mistake": "Saying a higher tolerable misstatement increases sample size.",
+      "correct_way": "A higher tolerable misstatement reduces the sample size."
+    },
+    {
+      "mistake": "Calling the selection of the largest items 'sampling'.",
+      "correct_way": "Selecting specific items is not sampling, and its results cannot be projected."
+    }
+  ],
+  "exam_tips": [
+    "Learn the sample size factor tables; they are common MCQs.",
+    "For anomaly questions, describe the specific extra procedures (logs, full-population checks) needed to prove it.",
+    "Show the projection formula with figures, then compare the result with tolerable misstatement.",
+    "Spring 2026 Q5(b)(ii): marks were lost for not explaining how to corroborate management's explanation."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Audit sampling is best defined as:",
+      "options": [
+        "Testing every item in a population",
+        "Applying procedures to less than 100% of a population, such that all sampling units have a chance of selection",
+        "Testing only the largest items",
+        "Testing items the client suggests"
+      ],
+      "answer": 1,
+      "explanation": "This is ISA 530's definition. Testing everything is 100% examination; testing the largest items is specific selection; client-chosen items are biased.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Sampling risk is the risk that:",
+      "options": [
+        "The auditor uses the wrong procedure",
+        "The auditor misinterprets evidence",
+        "The client commits fraud",
+        "The conclusion from a sample differs from the conclusion that testing the entire population would give"
+      ],
+      "answer": 3,
+      "explanation": "That is sampling risk. Wrong procedures and misinterpretation are non-sampling risks, and fraud is part of inherent risk.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Haphazard selection means:",
+      "options": [
+        "Selecting items without a structured technique, but without conscious bias",
+        "Selecting every nth item",
+        "Using computer-generated random numbers",
+        "Selecting the highest values"
+      ],
+      "answer": 0,
+      "explanation": "Haphazard selection avoids bias without structure. The other options are systematic, random and specific selection.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Stratification means:",
+      "options": [
+        "Testing every item",
+        "Choosing items by colour",
+        "Dividing a population into sub-populations with similar characteristics",
+        "Avoiding sampling"
+      ],
+      "answer": 2,
+      "explanation": "Stratification divides the population into similar groups. The other options are wrong or irrelevant.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "If tolerable misstatement increases, the sample size for a test of details will:",
+      "options": [
+        "Increase",
+        "Stay the same",
+        "Decrease",
+        "Double"
+      ],
+      "answer": 2,
+      "explanation": "More tolerance of misstatement means less precision is needed, so a smaller sample.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "In a test of controls, a properly voided cheque is selected. The auditor should:",
+      "options": [
+        "Replace it with another item",
+        "Treat it as a deviation",
+        "Ignore it and reduce the sample size",
+        "Stop the test"
+      ],
+      "answer": 0,
+      "explanation": "The procedure is not applicable to a properly voided item, so it is replaced. It is not a deviation, and the sample should not shrink.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The supporting document for a selected item cannot be found. The auditor should:",
+      "options": [
+        "Replace the item",
+        "Ignore it",
+        "Ask the client to recreate the document",
+        "Treat it as a deviation (test of controls) or a misstatement (test of details)"
+      ],
+      "answer": 3,
+      "explanation": "Inability to apply the procedure means the item counts as a deviation or misstatement. Replacing, ignoring or recreating would bias the result.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An anomaly is:",
+      "options": [
+        "Any small misstatement",
+        "A misstatement or deviation demonstrably not representative of the population",
+        "A misstatement that management agrees with",
+        "A misstatement below the trivial threshold"
+      ],
+      "answer": 1,
+      "explanation": "An anomaly must be demonstrably unrepresentative. Size, management agreement or triviality do not make an anomaly.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A stratum of Rs. 40 million is sampled with items worth Rs. 2 million, and misstatements of Rs. 40,000 are found. What is the projected misstatement?",
+      "options": [
+        "Rs. 800,000",
+        "Rs. 40,000",
+        "Rs. 1,000,000",
+        "Rs. 2,000,000"
+      ],
+      "answer": 0,
+      "explanation": "40,000 ÷ 2,000,000 = 2%; 2% × 40,000,000 = Rs. 800,000. Rs. 40,000 is not projected, and the other options use the wrong population or rate.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Management claims a misstatement found in a sample is a one-off error. The auditor should:",
+      "options": [
+        "Accept the claim",
+        "Exclude the error from projection automatically",
+        "Project it without considering the claim",
+        "Perform additional procedures to obtain a high degree of certainty that it is not representative; otherwise project it"
+      ],
+      "answer": 3,
+      "explanation": "ISA 530 requires a high degree of certainty from extra procedures. Accepting or excluding automatically is wrong, and the claim should be investigated before projecting.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Under monetary unit sampling with a population of Rs. 30m and a sample of 60, items are selected:",
+      "options": [
+        "Every 60th item",
+        "The 60 largest items",
+        "At every Rs. 500,000 interval, so larger items are more likely to be selected",
+        "By choosing random customers' names"
+      ],
+      "answer": 2,
+      "explanation": "The interval is 30m ÷ 60 = Rs. 500,000, and larger balances contain more rupees, so they are more likely to be selected. The other options describe other methods.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "In a test of controls, if the expected rate of deviation is higher, the sample size will:",
+      "options": [
+        "Decrease",
+        "Increase",
+        "Have no effect",
+        "Fall to zero"
+      ],
+      "answer": 1,
+      "explanation": "A higher expected deviation rate needs a larger sample to conclude that the tolerable rate is not exceeded.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "While testing the pricing of sales invoices at Karachi Tiles Limited, the auditor finds one invoice priced at an old rate. Management says the error happened only on the day the new price list was loaded, and asks the auditor not to project it. Explain how the auditor should decide whether to project the misstatement.",
+      "model_answer": "1. ISA 530 allows a misstatement to be excluded from projection only if it is an **anomaly**, demonstrably **not representative** of the population, and only in **extremely rare** circumstances.\n2. The auditor must obtain a **high degree of certainty** by performing **additional procedures**, not just accepting management's explanation. Examples: inspect the **system change log** to confirm when the new price list was loaded; extract and check **all invoices issued that day** and the days around it (using data analytics where possible).\n3. The auditor should **corroborate** that the price list was corrected promptly, and that no other products or periods were affected.\n4. If the evidence confirms that the error is isolated, document it as an anomaly (and correct the actual error). If other invoices are affected, or certainty cannot be obtained, **project** the misstatement to the population and evaluate it against tolerable misstatement.",
+      "marking_points": [
+        {
+          "point": "Anomaly definition and rarity",
+          "marks": 1
+        },
+        {
+          "point": "High degree of certainty required, not management's word",
+          "marks": 1
+        },
+        {
+          "point": "Specific corroborating procedures (logs, all invoices that day)",
+          "marks": 1
+        },
+        {
+          "point": "Decision: document the anomaly or project",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain sampling risk and non-sampling risk, and describe four factors that increase the sample size in a test of details.",
+      "model_answer": "**Sampling risk:** the risk that the conclusion based on a sample differs from the conclusion if the whole population were tested. In tests of details, the serious form is concluding that no material misstatement exists when it does (affecting effectiveness).\n\n**Non-sampling risk:** the risk of a wrong conclusion for reasons unrelated to sampling, for example inappropriate procedures, misinterpreting evidence, or failing to recognise a misstatement. It is reduced by planning, supervision and review.\n\n**Factors that increase the sample size**\n1. A higher **assessed risk of material misstatement**.\n2. A higher **expected misstatement** in the population.\n3. A higher **desired level of assurance** (fewer other procedures on the same assertion).\n4. A lower **tolerable misstatement**.",
+      "marking_points": [
+        {
+          "point": "Sampling risk explained",
+          "marks": 1
+        },
+        {
+          "point": "Non-sampling risk explained",
+          "marks": 1
+        },
+        {
+          "point": "Higher assessed ROMM",
+          "marks": 1
+        },
+        {
+          "point": "Higher expected misstatement",
+          "marks": 1
+        },
+        {
+          "point": "Higher desired assurance / less other evidence",
+          "marks": 1
+        },
+        {
+          "point": "Lower tolerable misstatement",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "At Faisal Fertilizers Limited, receivables total Rs. 45 million. Key items over Rs. 2 million (total Rs. 15 million) were confirmed 100%, and misstatements of Rs. 250,000 were found. A sample of Rs. 3 million from the remaining Rs. 30 million revealed misstatements of Rs. 180,000, mainly from wrong discounts given by one sales officer. Tolerable misstatement is Rs. 1,800,000.\n(a) Calculate the total projected misstatement. (3 marks)\n(b) Evaluate the results and recommend actions. (5 marks)",
+      "model_answer": "**(a)**\n- Key items: actual misstatement **Rs. 250,000** (not projected).\n- Sampled stratum: rate = 180,000 ÷ 3,000,000 = 6%; projected = 6% × 30,000,000 = **Rs. 1,800,000**.\n- Total = 250,000 + 1,800,000 = **Rs. 2,050,000**.\n\n**(b)**\n1. The total of **Rs. 2,050,000 exceeds tolerable misstatement** of Rs. 1,800,000, so the sample does **not** give a reasonable basis to conclude that receivables are fairly stated.\n2. **Nature and cause:** the misstatements are concentrated in **one sales officer's** discounts, which suggests a **systematic** problem (possibly unauthorised discounts or fraud) and a **control weakness** over discount approval.\n3. **Actions:** extend testing to **all** balances handled by that officer (consider treating them as a separate stratum), and ask management to investigate and **correct** the misstatements.\n4. Reassess **control risk** and the **fraud risk**; review discount authorisation for the whole year.\n5. If, after correction and extended work, the remaining misstatements are still material, consider the effect on the **opinion** (ISA 450 and ISA 705), and communicate the weakness to **TCWG**.",
+      "marking_points": [
+        {
+          "point": "Key items actual misstatement not projected",
+          "marks": 1
+        },
+        {
+          "point": "Projection 6% × Rs. 30m = Rs. 1.8m",
+          "marks": 1
+        },
+        {
+          "point": "Total Rs. 2,050,000",
+          "marks": 1
+        },
+        {
+          "point": "Exceeds tolerable misstatement; no reasonable basis",
+          "marks": 1
+        },
+        {
+          "point": "Systematic cause and control weakness",
+          "marks": 1
+        },
+        {
+          "point": "Extend testing for the officer's balances; request correction",
+          "marks": 1
+        },
+        {
+          "point": "Reassess control and fraud risk",
+          "marks": 1
+        },
+        {
+          "point": "Opinion implications and TCWG communication",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between sampling and just picking the big items?",
+    "Statistical vs non-statistical sampling: which is better?",
+    "How do I calculate the interval for systematic sampling?",
+    "What is monetary unit sampling?",
+    "What is sampling risk vs non-sampling risk?",
+    "Which factors increase the sample size?",
+    "A selected cheque was cancelled. Do I replace it?",
+    "The document is missing. Can I pick another item?",
+    "How do I project a misstatement from my sample?",
+    "When can I treat an error as an anomaly?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(b)(ii)",
+      "marks": 4,
+      "what_was_tested": "Whether to project a pricing misstatement found in sampled items, and how to corroborate management's claim that it was anomalous",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ii)",
+      "marks": 2,
+      "what_was_tested": "MCQ on tests of controls: treatment of cancelled items, missing evidence, sample replacement and deviations",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The sample size factor tables (S4) follow ISA 530 Appendices 2 and 3 as generally applied; they were not checked against the text in this session.",
+    "The ratio method is one of several projection methods; ISA 530 does not prescribe a single method.",
+    "The testing level for C.d outcomes is T1 according to the extracted syllabus, so questions may be mainly MCQs and short written parts.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

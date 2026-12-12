@@ -1,0 +1,560 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T12",
+  "order": 12,
+  "section": "C",
+  "title": "Analytical procedures (ISA 520)",
+  "standards": [
+    "ISA 520"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "C.c.1 (P2/T2): Explain analytical procedures and their types",
+    "C.c.2 (P2/T2): Discuss what to consider when using analytical procedures as substantive procedures",
+    "C.c.3 (P2/T2): Discuss the use of analytical procedures at planning and when forming the overall conclusion",
+    "C.c.4 (P2/T2): Interpret accounting ratios in relation to audit risk"
+  ],
+  "summary": "This topic covers ISA 520 analytical procedures: their types, their required use at planning and at the overall review, and their optional use as substantive procedures. It explains the four factors for substantive analytics (suitability, reliability of data, precision and a threshold set in advance), the steps to perform one, how to investigate and corroborate differences, and how to interpret ratio movements as audit risks. The Autumn 2026 analytics question had a 4% pass rate.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What analytical procedures are",
+      "content": "**Analytical procedures** are evaluations of financial information through analysis of **plausible relationships** among both financial and non-financial data. They also include investigating **fluctuations or relationships** that are inconsistent with other relevant information, or that differ significantly from expected values.\n\n**Types of analytical procedures**\n\n| Type | Example |\n|---|---|\n| **Trend analysis** | Comparing monthly sales with the same months last year |\n| **Ratio analysis** | Gross margin, receivables days, inventory turnover, compared with the prior year, budget or industry |\n| **Reasonableness tests** | Building an expectation from non-financial or operating data: interest = loan × rate; payroll = employees × average salary; rental income = units let × rent |\n| **Regression analysis** | Statistical models relating a balance to several drivers (rare at CAF level) |\n\n**Comparisons can be made with:**\n\n- the entity's **prior periods**,\n- **budgets** and forecasts,\n- **industry** data and competitors,\n- **expectations** developed by the auditor, and\n- **non-financial** information (for example production volumes, number of employees, floor space, units sold).\n\n**When analytical procedures are used**\n\n| Stage | Purpose | Required? |\n|---|---|---|\n| **Planning** (risk assessment) | Identify unusual changes and risk areas | **Yes** (ISA 315) |\n| **During fieldwork** (substantive) | Obtain evidence about assertions | **Optional** (ISA 520) |\n| **Near the end** (overall review) | Form an overall conclusion on whether the FS are consistent with the auditor's understanding | **Yes** (ISA 520) |\n\n**Strengths:** quick, cost-effective, and able to cover whole populations and highlight unexpected patterns.\n\n**Limitations:** they depend on the **reliability of data** and the **precision of expectations**, and they give weaker evidence for high-risk assertions than tests of details.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Analytical procedures at the planning stage",
+      "content": "At planning, analytical procedures are a required **risk assessment procedure** (ISA 315, T08). They help the auditor:\n\n- **understand** the entity and its environment, and changes since the last audit,\n- identify **unusual transactions or events**, and amounts, ratios and trends that may indicate matters with **audit implications**, and\n- identify **risks of material misstatement**, including **fraud** risks (especially in revenue).\n\n**Typical planning analytics**\n\n- Compare **draft** or management accounts with the **prior year** and **budget**.\n- Calculate key **ratios**: margins, receivables days, payables days, inventory days, current ratio and gearing.\n- Look at **monthly trends**, especially around the **year end**: a spike in sales in the last weeks may indicate cut-off manipulation.\n\n**Characteristics at this stage**\n\n- They often use **aggregated** data (annual or quarterly).\n- The aim is to **flag** risks, not to obtain substantive evidence.\n- Unexpected results lead to **inquiries** and to planned **further procedures**.\n\n**Example:** last year, receivables days were 42; this year's draft shows 70 days, while sales are flat. The auditor identifies a risk that receivables are **overstated** (recoverability or fictitious sales), and plans larger confirmation samples, after-date receipts testing and a review of the allowance.\n\n**Linking to risk**\n\n- **Unexpected** results (for example a margin increase when the industry is declining) point to **higher** risk.\n- **Expected** results do **not** prove the figures are right. Management may have manipulated them to meet expectations, so professional **scepticism** still applies.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Substantive analytical procedures: suitability, data and precision",
+      "content": "**Substantive analytical procedures (SAPs)** are analytical procedures used as **substantive evidence** about assertions. When designing them, the auditor considers four factors (C.c.2).\n\n**1. Suitability for the assertions**\n\nSAPs work best for **large volumes of transactions** that tend to be **predictable over time**, for example payroll, rent, interest, depreciation and subscription revenue. They are less suitable for **significant risks**, **unusual** transactions or **fraud** risks, where tests of details are needed.\n\n**2. Reliability of the data** used to build the expectation\n\n- **Source**: is the data from independent sources outside the entity (more reliable), or from the entity?\n- **Comparability**: for example, broad industry data may not match a specialised company.\n- **Nature and relevance**: for example, whether budgets were set as genuine expectations or as stretch targets.\n- **Controls** over the preparation of the data. Test them, or test the data itself.\n\n**3. Precision of the expectation**\n\nThe expectation must be precise enough to detect a misstatement that, individually or with others, could be material. Precision improves when the auditor:\n\n- **disaggregates** data (monthly rather than annual; by product, location or customer group),\n- uses **more predictable** relationships, and\n- considers **all relevant factors** (price changes, volume growth, seasonality).\n\n**4. The acceptable difference (threshold)**\n\nThe auditor determines the amount of difference from the expectation that is acceptable **without further investigation**, and sets it **in advance**. It depends on materiality, the desired level of assurance and the possibility of misstatements adding up. It must be **below** performance materiality.\n\n**Autumn 2026 Q6(a) (7 marks, 4% pass):** students accepted a **marketing promotional report** as the source without questioning its reliability; simply adjusted to 11 months, ignoring gradual subscriber growth; and did not set the acceptable difference **in advance**.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Steps in performing a substantive analytical procedure",
+      "content": "**Step 1: develop an independent expectation** of the recorded amount or ratio, using reliable data and the factors that drive it.\n\n**Step 2: set the threshold** (acceptable difference) **before** comparing.\n\n**Step 3: compare** the expectation with the recorded amount, and calculate the difference.\n\n**Step 4: if the difference is within the threshold,** accept the recorded amount as reasonable for the assertion tested, subject to professional scepticism.\n\n**Step 5: if the difference exceeds the threshold, investigate** (S5).\n\n**Step 6: conclude** and **document**: the expectation and how it was developed, the data used and its reliability, the threshold, the results, the investigation of differences and the conclusion.\n\n**Worked illustration: interest expense**\n\n- Loans: Rs. 50 million at 12% for the whole year, plus a new Rs. 20 million loan at 11% drawn on 1 July (year end 31 December).\n- Expectation = 50,000,000 × 12% + 20,000,000 × 11% × 6/12 = 6,000,000 + 1,100,000 = **Rs. 7,100,000**.\n- Threshold (set in advance): Rs. 300,000.\n- Recorded: Rs. 7,250,000. Difference **Rs. 150,000**, within the threshold.\n- **Conclusion:** interest expense is reasonable (accuracy and completeness), and no further work is needed.\n\n**Data reliability check:** the loan amounts and rates came from **bank confirmations** and **loan agreements** (external and documentary), so the expectation is reliable.\n\n**Why the order matters:** setting the threshold **after** seeing the difference allows bias. An auditor could set a threshold just large enough to avoid more work.\n\n**Precision tip:** a monthly expectation catches problems (for example a missing month of interest, or a December spike) that an annual comparison might hide.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Investigating significant differences",
+      "content": "If analytical procedures identify fluctuations or relationships that are **inconsistent** with other information, or **differ significantly** from expected values, the auditor investigates by:\n\n1. **Inquiring of management** and obtaining **appropriate audit evidence** relevant to management's responses (**corroboration**). An explanation is only evidence when it is supported.\n2. Performing **other audit procedures** as necessary in the circumstances, for example when management cannot give an explanation, or the explanation is not adequate.\n\n**Corroborating an explanation**\n\n| Management's explanation | Corroborating evidence |\n|---|---|\n| \"Sales rose because of a new contract with Hospital X\" | Inspect the contract, orders, delivery notes and receipts from Hospital X |\n| \"The margin fell because of higher raw material prices\" | Inspect supplier invoices and price lists; compare with market prices |\n| \"Payroll rose because of a 15% pay increase\" | Inspect board approval and payroll records; recalculate the effect |\n\n**Warning signs in results**\n\n- A recorded amount that is **very close** to an expectation built on **unreliable** or **inflated** data. In Autumn 2026, revenue near an expectation based on an overstated marketing report **signalled possible overstatement**, not comfort.\n- Differences explained only by **inquiry**, with no documents.\n- Explanations that change, or that differ between staff.\n\n**If the difference remains unexplained:** treat it as a possible **misstatement**, perform **tests of details** on the balance, reconsider the **risk assessment** (including fraud), and evaluate the misstatement under ISA 450.\n\n**Professional scepticism:** do not adjust the expectation to fit the recorded figure. That turns the analytical procedure into a confirmation of management's number.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Analytical procedures for the overall conclusion",
+      "content": "**Near the end of the audit**, the auditor must design and perform analytical procedures that help form an **overall conclusion** as to whether the financial statements are **consistent with the auditor's understanding of the entity** (C.c.3).\n\n**Purpose**\n\n- To corroborate conclusions formed during the audit on individual components.\n- To identify a previously **unrecognised risk of material misstatement**, for example a relationship that does not make sense after all adjustments.\n- To evaluate whether the financial statements as a whole \"**make sense**\" and tell a consistent story.\n\n**Typical procedures**\n\n- Read the **final** financial statements and compare them with the prior year, budgets and the auditor's expectations.\n- Recalculate **key ratios** after audit adjustments, and compare them with the planning analytics.\n- Check that explanations obtained during the audit are reflected in the numbers (for example a new product line shows up in revenue, inventory and receivables).\n- Check consistency between the FS and other information (the directors' report, KPIs).\n\n**If a previously unrecognised risk is identified,** the auditor revises the risk assessment and modifies the planned procedures, performing further procedures as needed (for example if gross margin is still unusually high after adjustments, extend testing of inventory valuation and cut-off).\n\n**Difference from substantive analytics**\n\n| | Substantive AP | Overall review AP |\n|---|---|---|\n| Timing | During fieldwork | Near the end |\n| Required? | Optional | Mandatory |\n| Purpose | Evidence for specific assertions | Overall consistency check |\n| Precision | High (disaggregated) | Broad |\n\n**Link to going concern (T18):** overall analytics may reveal deteriorating **liquidity** or **gearing** that needs going concern consideration.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Interpreting ratios in relation to audit risk",
+      "content": "The syllabus (C.c.4) requires students to **interpret accounting ratios together with audit risk**. Each unusual movement should be linked to a **possible misstatement**.\n\n| Ratio movement | Possible risk of misstatement |\n|---|---|\n| **Gross margin up**, against industry decline or price cuts | Inventory overstated (closing inventory too high, so COS too low); revenue cut-off errors; unrecorded purchases |\n| **Gross margin down** sharply | Inventory written down or obsolete; incomplete revenue; misallocated costs |\n| **Receivables days up** | Recoverability problems (allowance too low; **valuation**); fictitious sales (**occurrence**) |\n| **Inventory days up** | Slow-moving or obsolete stock, so NRV is below cost (**valuation**); count errors (**existence**) |\n| **Payables days down** with no change in terms | Unrecorded liabilities (**completeness**); early payment to window-dress |\n| **Current ratio** close to a covenant level | Window dressing; misclassification of loans; **going concern** |\n| **Gearing up**, **interest cover down** | **Going concern**; covenant breach and loan **classification** |\n| **Operating expenses down** while activity grows | Unrecorded accruals (**completeness**); expenses capitalised wrongly |\n\n**Going concern indicators (Spring 2026 Q9(a), 8 marks):** students compared balances year on year without analysing **profitability, liquidity and gearing** together, and often did not **conclude** on whether significant doubt existed. Calculate the ratios, interpret each, and give a conclusion (T18).\n\n**Answer pattern:** *\"Gross margin increased from 22% to 30%, although the industry margin fell. This may indicate that closing inventory is overstated or that sales near the year end were recorded early, so there is a risk of overstated profit (inventory valuation and existence; revenue cut-off).\"*",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Analytical procedures",
+      "definition": "Evaluating financial information through analysis of plausible relationships among financial and non-financial data."
+    },
+    {
+      "term": "Substantive analytical procedure",
+      "definition": "An analytical procedure used to obtain substantive evidence about an assertion."
+    },
+    {
+      "term": "Expectation",
+      "definition": "The auditor's independent estimate of a recorded amount or ratio, developed from reliable data."
+    },
+    {
+      "term": "Threshold (acceptable difference)",
+      "definition": "The difference from the expectation that is acceptable without further investigation, set in advance."
+    },
+    {
+      "term": "Disaggregation",
+      "definition": "Breaking data into smaller parts (months, products, locations) to make an expectation more precise."
+    },
+    {
+      "term": "Reasonableness test",
+      "definition": "An analytical procedure that builds an expectation from operating data, such as loan × interest rate."
+    },
+    {
+      "term": "Trend analysis",
+      "definition": "Comparing amounts over several periods to identify unusual changes."
+    },
+    {
+      "term": "Corroboration",
+      "definition": "Obtaining evidence that supports management's explanation of a difference."
+    },
+    {
+      "term": "Overall review",
+      "definition": "Analytical procedures near the end of the audit to judge whether the FS are consistent with the auditor's understanding."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Substantive AP steps",
+      "content": "1. Develop an independent expectation (reliable, disaggregated data)\n2. **Set the threshold in advance** (below performance materiality)\n3. Compare and calculate the difference\n4. Within threshold → accept\n5. Above threshold → inquire **and corroborate**; otherwise perform other procedures\n6. Conclude and document",
+      "when_to_use": "Designing or evaluating an SAP."
+    },
+    {
+      "name": "Reasonableness test examples",
+      "content": "Interest = Σ (loan × rate × months ÷ 12)\n\nPayroll = average employees × average pay × months\n\nSubscription revenue = Σ monthly subscribers × monthly price\n\nDepreciation = cost × rate (by asset class)",
+      "when_to_use": "Building expectations."
+    },
+    {
+      "name": "Four factors for SAPs",
+      "content": "Suitability (predictable, large volumes) • Reliability of data (source, comparability, controls) • Precision (disaggregation) • Acceptable difference (set in advance)",
+      "when_to_use": "Evaluating whether an SAP is appropriate."
+    },
+    {
+      "name": "Ratio → risk pattern",
+      "content": "**Movement** (with figures) → **possible cause** → **balance and assertion at risk**",
+      "when_to_use": "Interpreting ratios for audit risk."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Usman Textiles Limited (year end 31 December 2026) had a Rs. 50 million bank loan at 12% all year. On 1 July 2026 it took a further Rs. 20 million loan at 11%. Recorded interest expense is Rs. 7,250,000. The auditor sets a threshold of Rs. 300,000 before performing the procedure. Perform a substantive analytical procedure on interest expense, and conclude.",
+      "solution_steps": [
+        "Expectation = 50,000,000 × 12% + 20,000,000 × 11% × 6/12 = 6,000,000 + 1,100,000 = Rs. 7,100,000.",
+        "Data reliability: agree the loan amounts, rates and drawdown dates to bank confirmations and loan agreements (external, documentary evidence).",
+        "Difference = 7,250,000 − 7,100,000 = Rs. 150,000, which is within the Rs. 300,000 threshold set in advance.",
+        "Conclusion: interest expense appears reasonable for accuracy and completeness, so no further investigation is required.",
+        "Second check: monthly, 500,000 × 12 = 6,000,000 for the old loan and 183,333 × 6 = 1,100,000 for the new loan, giving 7,100,000 ✓.",
+        "Documentation: the expectation, data sources, threshold, difference and conclusion."
+      ],
+      "final_answer": "Expected interest Rs. 7,100,000 against recorded Rs. 7,250,000. The Rs. 150,000 difference is within the Rs. 300,000 threshold, so interest expense is reasonable.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "An audit senior proposes this substantive analytical procedure for revenue at Bright Telecom Limited: 'Annual revenue should equal the number of subscribers in the marketing department's promotional brochure (99,000) × Rs. 1,000 a month × 12 = Rs. 1,188 million. Recorded revenue is Rs. 1,180 million, only 0.7% lower, so revenue is fine.' Subscribers grew gradually during the year from 80,000. Evaluate the senior's procedure.",
+      "solution_steps": [
+        "Issue 1: data reliability. A promotional brochure prepared by marketing is not a reliable source: it may be biased upwards, it is not controlled by finance, and it is not independently verified. Billing-system data, with tested controls, should be used.",
+        "Issue 2: precision. Applying the year-end (or brochure) subscriber number to all 12 months ignores the gradual growth from 80,000, so the expectation is overstated. Monthly data should be used.",
+        "Issue 3: no threshold was set in advance. Without a predetermined acceptable difference, the conclusion is subjective.",
+        "Issue 4: interpretation. Recorded revenue being close to an overstated expectation is a warning sign of possible revenue overstatement, not evidence that revenue is right.",
+        "Issue 5: other factors ignored: discounts, churn (cancellations), price changes and deferred revenue for prepaid plans.",
+        "Action: rebuild the expectation from monthly billing data, test the completeness and accuracy of that data, set a threshold before comparing, investigate any difference with corroboration, and combine with tests of details, since revenue is a presumed fraud risk."
+      ],
+      "final_answer": "The procedure is unreliable (marketing source), imprecise (ignores gradual growth), has no threshold set in advance, and misreads closeness to an inflated expectation as comfort. Rebuild it monthly from tested billing data.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "For Bright Telecom Limited (year end 30 June 2026), verified billing data shows 80,000 subscribers at 1 July 2025, with a net increase of 2,000 subscribers at the end of each month. The monthly price is Rs. 1,000, unchanged all year. Recorded revenue is Rs. 1,180 million. Performance materiality is Rs. 40 million, and a threshold of Rs. 30 million was set in advance. Build the expectation, evaluate the result, and state the action.",
+      "solution_steps": [
+        "Monthly subscribers: month 1 = 80,000, month 2 = 82,000, … month 12 = 102,000.",
+        "Total subscriber-months = 12 × 80,000 + 2,000 × (0 + 1 + … + 11) = 960,000 + 2,000 × 66 = 1,092,000.",
+        "Expected revenue = 1,092,000 × Rs. 1,000 = Rs. 1,092 million.",
+        "Difference = 1,180 − 1,092 = Rs. 88 million, which exceeds the Rs. 30 million threshold (and the Rs. 40 million performance materiality).",
+        "Interpretation: revenue may be overstated by about Rs. 88 million. Notably, recorded revenue is close to the brochure-based figure of 99,000 × 12 × 1,000 = Rs. 1,188 million, which suggests revenue may have been built on inflated assumptions.",
+        "Action 1: ask management for an explanation and corroborate it (for example price changes, other revenue streams), with documents.",
+        "Action 2: perform tests of details: vouch revenue to individual subscriber billing and receipts; test cut-off; recalculate deferred revenue for prepaid plans; test journal entries posted to revenue.",
+        "Action 3: if unexplained, treat it as a misstatement, reassess the fraud risk, and communicate with TCWG.",
+        "Second check: average subscribers = (80,000 + 102,000) ÷ 2 = 91,000; × 12 × 1,000 = 1,092 million ✓."
+      ],
+      "final_answer": "Expected revenue is Rs. 1,092 million against recorded Rs. 1,180 million. The Rs. 88 million difference exceeds the threshold and suggests overstatement; it must be investigated with corroboration and tests of details.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using unreliable sources (marketing reports, management targets) to build expectations.",
+      "correct_way": "Use independent or tested data, such as billing systems with tested controls, external data and contracts."
+    },
+    {
+      "mistake": "Using annual figures when growth or seasonality exists.",
+      "correct_way": "Disaggregate monthly or by product to make the expectation precise."
+    },
+    {
+      "mistake": "Setting the acceptable difference after seeing the result.",
+      "correct_way": "Set the threshold in advance, below performance materiality."
+    },
+    {
+      "mistake": "Accepting management's explanation without corroboration.",
+      "correct_way": "Obtain documentary evidence supporting the explanation."
+    },
+    {
+      "mistake": "Treating a recorded amount close to an inflated expectation as comfort.",
+      "correct_way": "It may signal that the figure was built on the same inflated assumptions."
+    },
+    {
+      "mistake": "Using SAPs alone for significant or fraud risks.",
+      "correct_way": "Combine them with tests of details for significant risks."
+    }
+  ],
+  "exam_tips": [
+    "Learn the four SAP factors (suitability, reliability, precision, threshold); they structure any 'evaluate this procedure' answer.",
+    "Show expectations as a calculation; the examiner looks for a precise, disaggregated model.",
+    "Always say 'set in advance' when mentioning the threshold.",
+    "Autumn 2026 Q6(a) had a 4% pass rate. Questioning the source of data was the key missed point.",
+    "For ratio questions, link every movement to a balance, an assertion and a direction of misstatement."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "At which stages are analytical procedures REQUIRED by the ISAs?",
+      "options": [
+        "At planning only",
+        "At planning (risk assessment) and near the end of the audit (overall conclusion)",
+        "Never; they are always optional",
+        "Only as substantive procedures"
+      ],
+      "answer": 1,
+      "explanation": "ISA 315 requires them for risk assessment and ISA 520 for the overall conclusion. Substantive use is optional.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which of the following is an analytical procedure?",
+      "options": [
+        "Attending the physical inventory count",
+        "Sending a bank confirmation",
+        "Inspecting a title deed",
+        "Comparing the gross margin with the prior year and the industry average"
+      ],
+      "answer": 3,
+      "explanation": "Comparing margins is analytical. The others are observation, confirmation and inspection.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Substantive analytical procedures are most suitable for:",
+      "options": [
+        "Large volumes of transactions that are predictable over time",
+        "A single large unusual transaction",
+        "Areas with suspected fraud",
+        "Litigation and claims"
+      ],
+      "answer": 0,
+      "explanation": "SAPs suit predictable, high-volume populations. Unusual, fraud-related or legal matters need tests of details.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The acceptable difference (threshold) for a substantive analytical procedure should be set:",
+      "options": [
+        "After seeing the difference",
+        "Never",
+        "Before performing the procedure",
+        "By management"
+      ],
+      "answer": 2,
+      "explanation": "It must be set in advance to avoid bias. Setting it afterwards, never, or by management undermines the procedure.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A Rs. 40m loan at 10% is outstanding all year, and a Rs. 12m loan at 12% is drawn on 1 April (year end 31 December). What is the expected interest expense?",
+      "options": [
+        "Rs. 5,440,000",
+        "Rs. 4,000,000",
+        "Rs. 5,080,000",
+        "Rs. 1,080,000"
+      ],
+      "answer": 2,
+      "explanation": "4,000,000 + 12,000,000 × 12% × 9/12 (1,080,000) = Rs. 5,080,000. Rs. 5,440,000 charges a full year on the new loan; the others leave out one loan.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Which factor affects the reliability of data used in a substantive analytical procedure?",
+      "options": [
+        "The source of the data and the controls over its preparation",
+        "The colour of the report",
+        "The length of the report",
+        "Whether the CFO personally prepared it"
+      ],
+      "answer": 0,
+      "explanation": "Reliability depends on the source (independence) and controls. Appearance, length and personal preparation are irrelevant, or even reduce reliability.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The precision of an auditor's expectation improves by:",
+      "options": [
+        "Using annual totals only",
+        "Using management's sales targets",
+        "Using a higher threshold",
+        "Disaggregating data (by month, product or location)"
+      ],
+      "answer": 3,
+      "explanation": "Disaggregation increases precision. Annual totals and targets reduce it, and a higher threshold reduces sensitivity.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A difference exceeds the threshold, and management provides an explanation. The auditor should:",
+      "options": [
+        "Accept the explanation",
+        "Corroborate the explanation with other evidence, and perform other procedures if it cannot be corroborated",
+        "Ignore the difference",
+        "Raise the threshold"
+      ],
+      "answer": 1,
+      "explanation": "Explanations must be corroborated. Accepting without evidence, ignoring the difference or raising the threshold is inappropriate.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The purpose of analytical procedures near the end of the audit is to:",
+      "options": [
+        "Form an overall conclusion on whether the FS are consistent with the auditor's understanding of the entity",
+        "Replace all substantive tests",
+        "Set materiality",
+        "Plan the audit"
+      ],
+      "answer": 0,
+      "explanation": "Final analytics support the overall conclusion. They do not replace tests, set materiality or plan the audit.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Recorded revenue is very close to an expectation based on a marketing brochure that overstates subscriber numbers. This indicates:",
+      "options": [
+        "Revenue is accurate",
+        "No issue",
+        "Less testing is needed",
+        "Possible overstatement of revenue: the expectation's source is unreliable"
+      ],
+      "answer": 3,
+      "explanation": "Agreement with an inflated expectation suggests revenue may also be inflated. It gives no comfort, and testing should increase, not decrease.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Receivables days rose from 45 to 75 while sales were flat. The main risk is:",
+      "options": [
+        "Payables understated",
+        "Inventory obsolete",
+        "Receivables recoverability (valuation), or fictitious sales (occurrence)",
+        "No risk"
+      ],
+      "answer": 2,
+      "explanation": "Longer collection with flat sales points to recoverability problems or fictitious sales. The other options are unrelated.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Gross margin rose although the industry declined and the client cut its prices. This may indicate:",
+      "options": [
+        "Good performance, so no risk",
+        "Overstated inventory (understated cost of sales), or revenue cut-off errors",
+        "Lower audit risk",
+        "Nothing to consider"
+      ],
+      "answer": 1,
+      "explanation": "An unexpected margin rise suggests profit overstatement through inventory or cut-off. It should increase, not reduce, audit attention.",
+      "section_id": "S7"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 7,
+      "difficulty": "medium",
+      "question": "The audit senior of LearnPK Limited proposes this substantive analytical procedure for subscription revenue for the year ended 30 June 2026: 'The marketing department's promotional report says there were 50,000 subscribers. Annual revenue should be 50,000 × Rs. 2,000 × 11 months (one month free) = Rs. 1,100 million. Recorded revenue is Rs. 1,090 million, so revenue is fairly stated.' Subscriptions are prepaid annually, and subscriber numbers grew gradually during the year. Evaluate the proposed procedure.",
+      "model_answer": "1. **Unreliable source:** a promotional marketing report is not independent or controlled, and may overstate subscribers. The expectation should use **billing-system data** with tested controls.\n2. **Imprecise expectation:** applying one subscriber figure to the whole year ignores **gradual growth**, so the expectation is overstated. A **monthly** model is needed.\n3. **Over-simplified adjustment:** deducting one free month for everyone ignores **when** each subscriber joined and the actual promotion terms.\n4. **No threshold set in advance:** the acceptable difference must be set **before** comparing, below performance materiality.\n5. **Misleading conclusion:** recorded revenue close to an **overstated** expectation **signals possible overstatement**, not comfort.\n6. **Prepaid service ignored:** annual prepayments mean revenue is earned over time. **Deferred revenue** at the year end must be considered, and the expectation should reflect only the service delivered in the year.\n7. **Conclusion:** the procedure gives no reliable evidence. Rebuild it with reliable monthly data and a predetermined threshold, corroborate any differences, and combine it with tests of details (revenue is a presumed fraud risk).",
+      "marking_points": [
+        {
+          "point": "Marketing report unreliable",
+          "marks": 1
+        },
+        {
+          "point": "Gradual growth ignored; needs monthly model",
+          "marks": 1
+        },
+        {
+          "point": "Free-month adjustment over-simplified",
+          "marks": 1
+        },
+        {
+          "point": "Threshold not set in advance",
+          "marks": 1
+        },
+        {
+          "point": "Closeness to an inflated expectation signals overstatement",
+          "marks": 1
+        },
+        {
+          "point": "Prepaid service and deferred revenue ignored",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion and recommended approach",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the factors an auditor considers when deciding whether to use analytical procedures as substantive procedures.",
+      "model_answer": "1. **Suitability:** whether the assertion and population suit analytics; large volumes of **predictable** transactions do, while significant or unusual risks need tests of details.\n2. **Reliability of data:** the **source** (external or independent sources are more reliable), its **comparability**, its **relevance**, and the **controls** over its preparation.\n3. **Precision of the expectation:** whether it is precise enough to detect a material misstatement; **disaggregation** improves it.\n4. **Acceptable difference:** the threshold that can be accepted without further investigation, set **in advance** and below performance materiality.\n5. **Other evidence:** the assessed risk and the other procedures planned for the same assertion (higher risk needs more persuasive evidence).",
+      "marking_points": [
+        {
+          "point": "Suitability",
+          "marks": 1
+        },
+        {
+          "point": "Reliability of data",
+          "marks": 1
+        },
+        {
+          "point": "Precision and disaggregation",
+          "marks": 1
+        },
+        {
+          "point": "Threshold set in advance",
+          "marks": 1
+        },
+        {
+          "point": "Risk and other procedures",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Extracts for Indus Home Appliances Limited (year end 30 June): revenue Rs. 2,400m (2025: Rs. 2,380m); gross margin 31% (2025: 24%); receivables days 78 (2025: 46); inventory days 95 (2025: 60); payables days 30 (2025: 55); current ratio 1.21 (loan covenant minimum: 1.2). The industry reports falling demand and price competition.\nInterpret these ratios and explain the audit risks they indicate.",
+      "model_answer": "1. **Gross margin up from 24% to 31%** despite falling demand and price competition. This is unexpected, and suggests **overstated closing inventory** (understated cost of sales), **unrecorded purchases**, or revenue **cut-off** errors. Risk: profit overstated (inventory valuation and existence; completeness of purchases).\n2. **Receivables days up from 46 to 78** with flat revenue: slower collection, so **recoverability** risk (allowance understated; valuation), or **fictitious or early-recognised sales** (occurrence and cut-off).\n3. **Inventory days up from 60 to 95:** stock building up in a falling market, so **slow-moving or obsolete** inventory with NRV below cost (valuation), and possible count errors (existence).\n4. **Payables days down from 55 to 30** without a change in terms: possible **unrecorded liabilities** (completeness), or payments made just before the year end to **window-dress**.\n5. **Current ratio 1.21, just above the 1.2 covenant:** strong **pressure** to manipulate (window dressing; misclassifying liabilities); a breach would affect **loan classification** and **going concern**.\n6. **Overall:** the pattern (high margin, high inventory and receivables, low payables, a ratio just above the covenant) points to a **significant risk of profit and asset overstatement**, possibly through management bias or fraud. **Response:** increase scepticism; extend inventory valuation and count procedures, receivables confirmations and after-date receipts, and the search for unrecorded liabilities; test cut-off and journal entries; review the covenant calculation and going concern.",
+      "marking_points": [
+        {
+          "point": "Gross margin: risk of inventory or cut-off overstatement",
+          "marks": 2
+        },
+        {
+          "point": "Receivables days: recoverability or fictitious sales",
+          "marks": 1
+        },
+        {
+          "point": "Inventory days: obsolescence and NRV",
+          "marks": 1
+        },
+        {
+          "point": "Payables days: unrecorded liabilities or window dressing",
+          "marks": 1
+        },
+        {
+          "point": "Current ratio and covenant: pressure, classification, going concern",
+          "marks": 1
+        },
+        {
+          "point": "Overall conclusion: significant risk of overstatement",
+          "marks": 1
+        },
+        {
+          "point": "Responses linked to the risks",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "When do we have to do analytical procedures?",
+    "What's the difference between planning analytics and substantive analytics?",
+    "How do I build an expectation?",
+    "Why must the threshold be set in advance?",
+    "Can I use the client's budget or marketing report as my expectation?",
+    "What do I do if the difference is bigger than the threshold?",
+    "Is management's explanation enough evidence?",
+    "Gross margin went up a lot. What audit risk does that suggest?",
+    "Can analytical procedures replace tests of details?",
+    "What is disaggregation?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(a)",
+      "marks": 7,
+      "what_was_tested": "Evaluating a substantive analytical procedure on subscription revenue: reliability of the marketing report, precision (gradual growth), a threshold set in advance, overstatement signal, deferred revenue (4% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The rule of thumb that thresholds should be below performance materiality is common practice; ISA 520 requires only that the acceptable difference be determined and consider materiality and desired assurance.",
+    "Spring 2026 Q9(a) (going concern ratios) is listed under topic CAF-08-T18, although it also involves ratio interpretation.",
+    "The subscriber growth pattern in E3 is assumed for illustration and is not taken from the Autumn 2026 paper.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

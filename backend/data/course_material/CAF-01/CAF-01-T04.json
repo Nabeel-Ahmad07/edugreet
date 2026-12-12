@@ -1,0 +1,621 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T04",
+  "order": 4,
+  "section": "B",
+  "title": "Statement of changes in equity",
+  "standards": [
+    "IAS 1",
+    "IAS 8"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B1 (P2/T2): Prepare the statement of changes in equity"
+  ],
+  "summary": "This topic covers how to prepare the statement of changes in equity, which reconciles each component of equity (share capital, share premium, revaluation surplus and retained earnings) from the start to the end of the year. It explains share issues and rights issues with transaction costs, bonus issues, the timing of dividends, revaluation surplus transfers, and how prior period errors are restated. In Spring 2026, a 15-mark SOCE question with comparatives had a pass rate of only 22%.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Purpose and contents of the statement of changes in equity",
+      "content": "The **statement of changes in equity (SOCE)** explains how each part of equity moved from the start to the end of the period. It links the statement of profit or loss and OCI with the equity section of the statement of financial position.\n\n**IAS 1 requires the SOCE to show:**\n\n1. **Total comprehensive income** for the period (profit plus other comprehensive income).\n2. For each component of equity, the **effects of retrospective application or restatement** under IAS 8 (changes in accounting policy and correction of prior period errors).\n3. For each component of equity, a **reconciliation** of the opening and closing amounts, showing separately:\n   - profit or loss,\n   - other comprehensive income, and\n   - **transactions with owners in their capacity as owners**: share issues, dividends and other distributions.\n\nDividends recognised as distributions, and the related **dividend per share**, are shown either in the SOCE or in the notes.\n\n**Owners versus non-owners.** Changes from transactions with owners (shares issued, dividends paid) are kept separate from performance (profit and OCI). This is why a dividend never appears in profit or loss: it is a distribution of profit, not a cost of earning it.\n\n**Components of equity in CAF questions**\n\n- Share capital\n- Share premium\n- Revaluation surplus\n- Retained earnings (unappropriated profit)\n- Sometimes a general reserve or other capital reserve\n\nThe Spring 2026 paper had a full 15-mark SOCE question with comparatives, including dividends, a rights issue, a change in depreciation method and prior period inventory errors. Only 22% of students passed it.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Format of the SOCE (with comparatives)",
+      "content": "The SOCE is a **table**: the columns are the components of equity, and the rows are the movements. When comparatives are required, show **two years** in one continuous table.\n\n| | Share capital | Share premium | Revaluation surplus | Retained earnings | Total |\n|---|---|---|---|---|---|\n| Balance at 1 Jan 2025 as previously reported | X | X | X | X | X |\n| Correction of prior period error / change in policy | | | | (X) | (X) |\n| **Restated balance at 1 Jan 2025** | X | X | X | X | X |\n| Profit for 2025 (restated if needed) | | | | X | X |\n| Other comprehensive income | | | X | | X |\n| Dividends | | | | (X) | (X) |\n| Issue of shares | X | X | | | X |\n| Transfer of excess depreciation | | | (X) | X | – |\n| **Balance at 31 Dec 2025** | X | X | X | X | X |\n| (2026 movements in the same order) | | | | | |\n| **Balance at 31 Dec 2026** | X | X | X | X | X |\n\n**Presentation points that earn marks**\n\n- A proper heading: entity name, \"Statement of changes in equity for the year ended …\", and the currency or rounding.\n- Restatements shown on a separate line, **before** the restated opening balance.\n- Transfers between reserves shown with no effect on the total.\n- Bonus issues shown as a movement between columns (for example share premium → share capital), also with no effect on the total.\n- Totals that cross-check: total column = sum of the component columns.\n\n**Tip:** work out each column's closing balance in a working, and check it against the SOFP figure if one is given.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Share issues, rights issues and transaction costs",
+      "content": "**Issue at a premium.** When shares are issued above their face (par) value:\n\n- **share capital** is credited with the number of shares × par value, and\n- **share premium** is credited with the excess received over par.\n\n**Rights issue.** Existing shareholders are offered new shares in proportion to their holding (for example 1 for 4), usually at a price **below** market value.\n\n- Number of new shares = existing shares × ratio.\n- Cash received = new shares × **issue price** (not market price).\n- Share capital = new shares × par value. Share premium = new shares × (issue price − par value).\n\n**Transaction costs of issuing shares** (legal fees, underwriting commission, printing) are **deducted from equity**, normally from share premium, not expensed in profit or loss (IAS 32).\n\n**Journal entries**\n\n- Issue: Dr Bank; Cr Share capital (par); Cr Share premium (excess).\n- Costs: Dr Share premium; Cr Bank.\n\n**Order of events matters.** When rights, bonus issues and dividends happen in the same year, follow the dates. A dividend declared **after** a rights issue is paid on the larger number of shares.\n\n**Examiners' warning (Spring 2026):** students used the market price instead of the issue price for the rights issue, and did not deduct the transaction costs from share premium. Both were easy marks lost.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Bonus issues",
+      "content": "A **bonus issue** (also called a capitalisation or scrip issue) gives existing shareholders **free** extra shares in proportion to their holdings (for example 1 for 5).\n\n**Effects**\n\n- No cash is received.\n- A reserve is converted into share capital: Dr Reserve (share premium, or retained earnings); Cr Share capital (number of bonus shares × par value).\n- **Total equity does not change.** Only the split between components changes.\n- The number of shares increases, which affects later dividends per share and earnings per share.\n\n**Which reserve?** The question will usually say. If it says \"use share premium as far as possible\", use share premium first and the remainder from retained earnings. Share premium can be used for bonus issues even though it cannot be used to pay cash dividends.\n\n**Example.** A company has 10,000,000 shares of Rs. 10. It makes a 1-for-5 bonus issue: 2,000,000 new shares × Rs. 10 = Rs. 20,000,000. Share premium is Rs. 15,000,000, so the entry is: Dr Share premium 15,000,000; Dr Retained earnings 5,000,000; Cr Share capital 20,000,000.\n\n**In the SOCE:** show the bonus issue on one line, with a decrease in the reserve column(s), an equal increase in share capital, and **zero** in the total column.\n\n**Bonus versus rights**\n\n| | Bonus | Rights |\n|---|---|---|\n| Cash received | No | Yes, at the issue price |\n| Total equity | Unchanged | Increases |\n| Price | Free | Usually below market |",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Dividends",
+      "content": "A dividend is a **distribution to owners**. It goes in the SOCE (retained earnings column) **when it becomes a liability**, that is when it is declared and approved, and **never** in profit or loss.\n\n**Timing rules**\n\n| Dividend | Treatment in the year |\n|---|---|\n| **Final dividend for the previous year**, approved during this year | Deducted in **this** year's SOCE |\n| **Interim dividend** declared (and paid) during this year | Deducted in this year's SOCE |\n| **Final dividend for this year**, declared **after** the reporting date | **Not** recognised. Disclosed in the notes (a non-adjusting event) |\n\n**Working out the amount**\n\n- Dividend = rate per share × **number of shares entitled** on the record date.\n- If a rights or bonus issue came first, include the new shares.\n- If the dividend is a percentage, apply it to the **par value**: for example, 15% on Rs. 10 shares = Rs. 1.50 per share.\n\n**Bonus dividend.** A dividend \"paid\" in shares is a bonus issue. Show it as a transfer to share capital, not a cash dividend.\n\n**Journal entry (cash dividend):** Dr Retained earnings; Cr Dividend payable. Then on payment: Dr Dividend payable; Cr Bank.\n\nIn Autumn 2026, an MCQ tested the treatment of an **interim dividend declared before the reporting date**. Because it was declared before year end, it is recognised and deducted in that year's SOCE.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Revaluation surplus and reserve transfers",
+      "content": "**Revaluation surplus** arises when property, plant and equipment is carried under the IAS 16 revaluation model (see T08).\n\n**Movements in the SOCE**\n\n1. **Revaluation gain**: shown as **other comprehensive income** in the revaluation surplus column. A gain that reverses an earlier loss charged to profit or loss goes to profit instead.\n2. **Revaluation loss** on an asset with a surplus: reduces the surplus (through OCI) as far as that asset's surplus allows.\n3. **Transfer of excess depreciation (optional):** each year, the entity may move from revaluation surplus to retained earnings the difference between:\n   - depreciation based on the **revalued** amount, and\n   - depreciation that would have been charged on **historical cost**.\n\n   This is a **transfer within equity**, not OCI and not profit.\n4. **On disposal:** any remaining surplus for that asset may be transferred to retained earnings. It is **not** recycled through profit or loss.\n\n**Journal entry for the transfer:** Dr Revaluation surplus; Cr Retained earnings.\n\n**Example.** A building was revalued to Rs. 30,000,000 with 20 years of life remaining, so depreciation is Rs. 1,500,000 a year. Depreciation on historical cost would have been Rs. 1,100,000. Annual transfer = Rs. 400,000.\n\n**Other reserves.** A **general reserve** is an appropriation of retained earnings: Dr Retained earnings; Cr General reserve. It is also a transfer within equity with no effect on the total.\n\n**Key idea:** transfers between components never change total equity; only profit, OCI and transactions with owners do.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Prior period errors and policy changes in the SOCE",
+      "content": "IAS 8 (see T05) requires **material prior period errors** and most **changes in accounting policy** to be dealt with **retrospectively**. The SOCE is where this shows.\n\n**How to show a prior period error**\n\n1. Find which year the error happened in, and its effect on that year's profit.\n2. Adjust the **opening retained earnings of the earliest period presented** for the cumulative effect on all years before it.\n3. **Restate the comparative year's profit** if the error affected that year.\n4. Show the adjustment on its own line: \"Correction of prior period error\", then \"Restated balance\".\n\n**Inventory errors reverse themselves.** Closing inventory overstated in 2024 overstates 2024 profit, but it also becomes 2025 opening inventory, which **understates** 2025 profit by the same amount.\n\n- In a SOCE with comparatives for 2025 and 2026: reduce **opening 2025** retained earnings and **increase restated 2025 profit**. Retained earnings at the end of 2025 end up unchanged.\n- If the error was in 2025 closing inventory instead: no opening adjustment, but **2025 profit is restated downwards**, and 2026 profit is correct once the 2026 opening inventory is restated.\n\n**Change in accounting estimate (for example the depreciation method or useful life):** this is **prospective**. It affects only the current and future years' profit. There is **no** restatement of opening balances.\n\n**Spring 2026 examiners' comments:** students did not restate opening balances for prior period errors, treated a change in depreciation method as an error, recalculated earlier years' depreciation without need, and put inventory errors in the wrong years.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Statement of changes in equity",
+      "definition": "A statement reconciling the opening and closing balance of each component of equity for the period."
+    },
+    {
+      "term": "Total comprehensive income",
+      "definition": "Profit or loss plus other comprehensive income for the period."
+    },
+    {
+      "term": "Transactions with owners",
+      "definition": "Changes in equity from share issues, dividends and other distributions to owners in their capacity as owners."
+    },
+    {
+      "term": "Share premium",
+      "definition": "The amount received for shares above their par value; a capital reserve that cannot be used for cash dividends."
+    },
+    {
+      "term": "Rights issue",
+      "definition": "An offer of new shares to existing shareholders in proportion to their holdings, usually below market price."
+    },
+    {
+      "term": "Bonus issue",
+      "definition": "Free shares issued to existing shareholders by converting a reserve into share capital; total equity is unchanged."
+    },
+    {
+      "term": "Interim dividend",
+      "definition": "A dividend declared and paid during the financial year, before the final results are known."
+    },
+    {
+      "term": "Final dividend",
+      "definition": "A dividend for a financial year declared after the year's results are known; recognised when approved."
+    },
+    {
+      "term": "Excess depreciation transfer",
+      "definition": "An optional yearly transfer from revaluation surplus to retained earnings equal to depreciation on the revalued amount less depreciation on cost."
+    },
+    {
+      "term": "Retrospective restatement",
+      "definition": "Correcting the amounts of earlier periods as if a prior period error had never happened."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Share issue entries",
+      "content": "Dr Bank (shares × issue price)\n\nCr Share capital (shares × par)\n\nCr Share premium (shares × (issue price − par))\n\nCosts: Dr Share premium / Cr Bank",
+      "when_to_use": "Any issue of shares, including rights issues."
+    },
+    {
+      "name": "Rights issue numbers",
+      "content": "**New shares = Existing shares × ratio**\n\n**Cash = New shares × issue price** (never market price)",
+      "when_to_use": "Rights issues."
+    },
+    {
+      "name": "Bonus issue entry",
+      "content": "Dr Share premium and/or Retained earnings / Cr Share capital (bonus shares × par)\n\nTotal equity: no change",
+      "when_to_use": "Bonus or capitalisation issues."
+    },
+    {
+      "name": "Dividend amount",
+      "content": "**Dividend = Rate per share × shares entitled at the record date**\n\nPercentage dividend: rate × par value per share",
+      "when_to_use": "Interim and final dividends."
+    },
+    {
+      "name": "Excess depreciation transfer",
+      "content": "**Transfer = Depreciation on revalued amount − Depreciation on historical cost**\n\nDr Revaluation surplus / Cr Retained earnings",
+      "when_to_use": "Each year after a revaluation (if the entity makes the transfer)."
+    },
+    {
+      "name": "Closing retained earnings",
+      "content": "**Closing RE = Opening RE (restated) + Profit − Dividends recognised + Transfers in − Bonus issue from RE − Transfers to reserves**",
+      "when_to_use": "Checking the retained earnings column."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Rehan Limited issued 2,000,000 ordinary shares with a par value of Rs. 10 each, at Rs. 25 per share, for cash. Legal and underwriting costs of the issue were Rs. 600,000. Give the journal entries and the increase in each component of equity.",
+      "solution_steps": [
+        "Cash received = 2,000,000 × 25 = Rs. 50,000,000.",
+        "Share capital = 2,000,000 × 10 = Rs. 20,000,000. Share premium = 2,000,000 × (25 − 10) = Rs. 30,000,000.",
+        "Journal 1: Dr Bank 50,000,000; Cr Share capital 20,000,000; Cr Share premium 30,000,000.",
+        "Journal 2 (costs deducted from equity): Dr Share premium 600,000; Cr Bank 600,000.",
+        "Net share premium increase = 30,000,000 − 600,000 = Rs. 29,400,000. Total equity increase = 20,000,000 + 29,400,000 = Rs. 49,400,000.",
+        "Second check: net cash = 50,000,000 − 600,000 = 49,400,000 = increase in equity ✓."
+      ],
+      "final_answer": "Share capital +Rs. 20,000,000; share premium +Rs. 29,400,000; total equity +Rs. 49,400,000. The issue costs are not charged to profit or loss.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Taj Textiles Limited (year end 30 June 2026) had, at 1 July 2025: 10,000,000 ordinary shares of Rs. 10 (share capital Rs. 100,000,000), share premium Rs. 15,000,000 and retained earnings Rs. 80,000,000. During the year:\n- 1 Sep 2025: final dividend for FY2025 of Rs. 2 per share was approved and paid.\n- 1 Jan 2026: 1-for-5 bonus issue, using share premium as far as possible and the balance from retained earnings.\n- 1 Apr 2026: 1-for-4 rights issue at Rs. 18 per share (market price Rs. 30). Issue costs were Rs. 900,000.\n- 30 Jun 2026: interim dividend of Re. 1 per share was declared and paid.\n- 20 Aug 2026: final dividend for FY2026 of Rs. 2.50 per share was declared.\nProfit for the year was Rs. 45,000,000. Calculate the closing balance of each component of equity, with journal entries.",
+      "solution_steps": [
+        "Final FY2025 dividend: 10,000,000 × 2 = 20,000,000. Dr Retained earnings 20,000,000; Cr Bank 20,000,000.",
+        "Bonus: 10,000,000 ÷ 5 = 2,000,000 shares × 10 = 20,000,000. Dr Share premium 15,000,000; Dr Retained earnings 5,000,000; Cr Share capital 20,000,000. Shares now 12,000,000.",
+        "Rights: 12,000,000 ÷ 4 = 3,000,000 shares × 18 = 54,000,000. Dr Bank 54,000,000; Cr Share capital 30,000,000; Cr Share premium 24,000,000. Costs: Dr Share premium 900,000; Cr Bank 900,000. Shares now 15,000,000.",
+        "Interim dividend: 15,000,000 × 1 = 15,000,000. Dr Retained earnings 15,000,000; Cr Bank 15,000,000.",
+        "Final FY2026 dividend (declared after year end): not recognised; disclose 15,000,000 × 2.50 = Rs. 37,500,000 in the notes.",
+        "Closing: share capital = 100,000,000 + 20,000,000 + 30,000,000 = 150,000,000. Share premium = 15,000,000 − 15,000,000 + 24,000,000 − 900,000 = 23,100,000. Retained earnings = 80,000,000 − 20,000,000 − 5,000,000 + 45,000,000 − 15,000,000 = 85,000,000. Total = 258,100,000.",
+        "Second check: opening total 195,000,000 + net rights proceeds 53,100,000 + profit 45,000,000 − cash dividends 35,000,000 = 258,100,000 ✓ (the bonus issue does not change the total)."
+      ],
+      "final_answer": "Share capital Rs. 150,000,000; share premium Rs. 23,100,000; retained earnings Rs. 85,000,000; total equity Rs. 258,100,000. The FY2026 final dividend of Rs. 37,500,000 is disclosed only.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Noor Foods Limited prepares a SOCE for the year ended 31 December 2026 with comparatives (Rs. '000). At 1 January 2025, as previously reported: share capital 50,000; share premium 10,000; revaluation surplus 8,000; retained earnings 30,000.\nIn 2026 it was found that closing inventory at 31 December 2024 had been overstated by 2,000 (material). Profit for 2025 was reported as 12,000. Ignore tax.\n2025: dividends paid 5,000; transfer of excess depreciation 400.\n2026: profit 15,000; revaluation gain (OCI) 3,000; 1,000,000 shares of Rs. 10 issued at Rs. 16; dividends paid 6,000; transfer of excess depreciation 400.\nPrepare the SOCE for 2025 and 2026, and give the journal entries for the 2026 movements.",
+      "solution_steps": [
+        "Error: 2024 closing inventory overstated by 2,000, so 2024 profit (and opening 2025 retained earnings) is overstated by 2,000. The same overstated figure was 2025 opening inventory, so 2025 profit was understated by 2,000. Restated 2025 profit = 12,000 + 2,000 = 14,000.",
+        "1 Jan 2025: SC 50,000; SP 10,000; RS 8,000; RE 30,000; total 98,000. Correction (2,000) in RE. Restated: RE 28,000; total 96,000.",
+        "2025 movements: profit 14,000 (RE); dividends (5,000) (RE); transfer: RS (400), RE +400.",
+        "31 Dec 2025: SC 50,000; SP 10,000; RS 7,600; RE 28,000 + 14,000 − 5,000 + 400 = 37,400; total 105,000.",
+        "2026 movements: share issue SC +10,000 (1,000,000 × 10), SP +6,000 (1,000,000 × 6); profit 15,000; OCI 3,000 (RS); dividends (6,000); transfer RS (400), RE +400.",
+        "31 Dec 2026: SC 60,000; SP 16,000; RS 7,600 + 3,000 − 400 = 10,200; RE 37,400 + 15,000 − 6,000 + 400 = 46,800; total 133,000.",
+        "2026 journals: Dr Bank 16,000; Cr SC 10,000; Cr SP 6,000. Dr PPE 3,000; Cr Revaluation surplus (OCI) 3,000. Dr RE 6,000; Cr Bank 6,000. Dr RS 400; Cr RE 400.",
+        "Second check: totals 96,000 + 14,000 − 5,000 = 105,000 ✓; 105,000 + 15,000 + 3,000 + 16,000 − 6,000 = 133,000 ✓; columns 60,000 + 16,000 + 10,200 + 46,800 = 133,000 ✓. Also, retained earnings at 31 Dec 2025 as originally reported would be 30,000 + 12,000 − 5,000 + 400 = 37,400, the same as restated, which confirms the error reversed within 2025 ✓."
+      ],
+      "final_answer": "Restated opening 2025 total equity Rs. 96,000,000; 31 Dec 2025 total Rs. 105,000,000; 31 Dec 2026 total Rs. 133,000,000 (SC 60,000; SP 16,000; RS 10,200; RE 46,800, in Rs. '000).",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using the market price instead of the issue price for a rights issue.",
+      "correct_way": "Cash and share premium are based on the issue price the shareholders actually pay."
+    },
+    {
+      "mistake": "Charging share issue costs to profit or loss.",
+      "correct_way": "Deduct them from equity, normally from share premium."
+    },
+    {
+      "mistake": "Not restating opening retained earnings for a prior period error.",
+      "correct_way": "Show a separate 'correction of prior period error' line before the restated opening balance of the earliest period."
+    },
+    {
+      "mistake": "Treating a change in depreciation method as an error or a policy change and restating earlier years.",
+      "correct_way": "It is a change in accounting estimate, applied prospectively. There is no restatement."
+    },
+    {
+      "mistake": "Deducting a final dividend declared after the reporting date.",
+      "correct_way": "Disclose it in the notes. Only dividends approved by the reporting date are recognised."
+    },
+    {
+      "mistake": "Calculating a dividend on the old number of shares after a rights or bonus issue.",
+      "correct_way": "Use the shares entitled at the dividend date, including new shares issued before it."
+    },
+    {
+      "mistake": "Showing a bonus issue as increasing total equity, or showing transfers as OCI.",
+      "correct_way": "Bonus issues and reserve transfers move amounts between columns; the total is unchanged."
+    }
+  ],
+  "exam_tips": [
+    "Set up the SOCE columns first, then work through the events in date order. Dates decide the number of shares for dividends.",
+    "Keep a running 'number of shares' working beside the SOCE.",
+    "Every transfer line (bonus issue, excess depreciation, general reserve) should total zero across the row; use this as a check.",
+    "For an inventory error, think about two years: overstated closing inventory in one year means overstated opening inventory in the next.",
+    "Read the dividend dates carefully: declared before or after the reporting date?",
+    "The SOCE question had a 22% pass rate in Spring 2026. Practising a full two-year SOCE with errors and rights issues is high value."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is NOT shown in the statement of changes in equity?",
+      "options": [
+        "Dividends paid",
+        "Issue of shares",
+        "Total comprehensive income",
+        "Cost of sales"
+      ],
+      "answer": 3,
+      "explanation": "Cost of sales is an expense in profit or loss, and only the resulting profit reaches the SOCE. Dividends, share issues and total comprehensive income are all SOCE items.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Transaction costs of issuing new ordinary shares are:",
+      "options": [
+        "Expensed in profit or loss",
+        "Deducted from equity (usually share premium)",
+        "Added to share capital",
+        "Capitalised as an intangible asset"
+      ],
+      "answer": 1,
+      "explanation": "Costs of an equity transaction are deducted from equity. They are not an expense, do not increase share capital, and are not an asset.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "What is the effect of a bonus issue on total equity?",
+      "options": [
+        "No change",
+        "Increase",
+        "Decrease",
+        "Increase by the market value of the shares"
+      ],
+      "answer": 0,
+      "explanation": "A bonus issue only moves amounts from reserves to share capital. No cash is received, so total equity does not change.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A final dividend for the year is declared after the reporting date but before the financial statements are approved. It is:",
+      "options": [
+        "Recognised as a liability at year end",
+        "Charged to profit or loss",
+        "Disclosed in the notes, not recognised",
+        "Deducted from share capital"
+      ],
+      "answer": 2,
+      "explanation": "No obligation existed at the reporting date, so it is not a liability. It is disclosed in the notes. Dividends never go to profit or loss or reduce share capital.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A company with 8,000,000 shares of Rs. 10 makes a 1-for-5 rights issue at Rs. 15 per share when the market price is Rs. 24. What is the increase in share premium (ignore costs)?",
+      "options": [
+        "Rs. 8,000,000",
+        "Rs. 22,400,000",
+        "Rs. 16,000,000",
+        "Rs. 24,000,000"
+      ],
+      "answer": 0,
+      "explanation": "New shares = 1,600,000. Premium = 1,600,000 × (15 − 10) = Rs. 8,000,000. Rs. 22,400,000 uses the market price, Rs. 16,000,000 is the share capital increase, and Rs. 24,000,000 is the total cash.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "An interim dividend of Rs. 1.50 per share on 6,000,000 shares is declared and paid before the year end. How is it presented?",
+      "options": [
+        "As an expense of Rs. 9,000,000 in profit or loss",
+        "As a liability only",
+        "As a deduction of Rs. 9,000,000 from retained earnings in the SOCE",
+        "Disclosed in the notes only"
+      ],
+      "answer": 2,
+      "explanation": "A dividend declared in the year is a distribution to owners, deducted from retained earnings in the SOCE. It is never an expense, it has already been paid so no liability remains, and it is more than a disclosure because it was declared during the year.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "After a revaluation, annual depreciation is Rs. 600,000. Depreciation based on historical cost would be Rs. 450,000. What is the annual transfer from revaluation surplus to retained earnings?",
+      "options": [
+        "Rs. 600,000",
+        "Rs. 150,000",
+        "Rs. 450,000",
+        "Nil, because transfers are not allowed"
+      ],
+      "answer": 1,
+      "explanation": "The transfer is the excess depreciation: 600,000 − 450,000 = Rs. 150,000. The other figures are total depreciation, cost-based depreciation, and a wrong statement (the transfer is optional but allowed).",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A material prior period error is corrected in the SOCE by:",
+      "options": [
+        "Including the correction in the current year's profit",
+        "Giving a note only",
+        "Changing share capital",
+        "Adjusting the opening retained earnings of the earliest period presented"
+      ],
+      "answer": 3,
+      "explanation": "IAS 8 requires retrospective restatement, so opening equity of the earliest period presented is adjusted. It is not taken through current profit, a note alone is not enough, and share capital is not affected.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A company with 12,000,000 shares of Rs. 10 and share premium of Rs. 20,000,000 makes a 1-for-4 bonus issue, using share premium as far as possible. How much is taken from retained earnings?",
+      "options": [
+        "Rs. 10,000,000",
+        "Rs. 30,000,000",
+        "Rs. 20,000,000",
+        "Nil"
+      ],
+      "answer": 0,
+      "explanation": "Bonus shares = 3,000,000 × 10 = 30,000,000. Share premium covers 20,000,000, so Rs. 10,000,000 comes from retained earnings. Rs. 30,000,000 ignores share premium, Rs. 20,000,000 is the share premium part, and nil assumes share premium covers it all.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Opening retained earnings were Rs. 40m and profit was Rs. 12m. During the year: the previous year's final dividend of Rs. 5m was approved and paid; an interim dividend of Rs. 3m was paid; a bonus issue of Rs. 4m was made from retained earnings; and Rs. 1m of excess depreciation was transferred in. A final dividend of Rs. 6m was declared after the year end. What are closing retained earnings?",
+      "options": [
+        "Rs. 35m",
+        "Rs. 45m",
+        "Rs. 41m",
+        "Rs. 47m"
+      ],
+      "answer": 2,
+      "explanation": "40 + 12 − 5 − 3 − 4 + 1 = Rs. 41m. Rs. 35m wrongly deducts the after-year-end dividend. Rs. 45m ignores the bonus issue. Rs. 47m ignores the bonus and the interim dividend while adding the transfer.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A company issues 2,000,000 shares of Rs. 10 at Rs. 14 each, and pays issue costs of Rs. 500,000. What is the net increase in share premium?",
+      "options": [
+        "Rs. 8,000,000",
+        "Rs. 28,000,000",
+        "Rs. 8,500,000",
+        "Rs. 7,500,000"
+      ],
+      "answer": 3,
+      "explanation": "Gross premium = 2,000,000 × 4 = 8,000,000, less costs of 500,000 = Rs. 7,500,000. Rs. 8,000,000 ignores the costs, Rs. 28,000,000 is the total cash, and Rs. 8,500,000 adds the costs instead of deducting them.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "In 2026 a company finds that its closing inventory at 31 December 2025 was overstated by Rs. 900,000 (material). How is this shown in the 2026 SOCE with 2025 comparatives?",
+      "options": [
+        "Opening retained earnings at 1 January 2025 are reduced by Rs. 900,000",
+        "The 2025 profit is restated downwards by Rs. 900,000",
+        "The 2026 profit is reduced by Rs. 900,000",
+        "No adjustment is needed because inventory errors reverse"
+      ],
+      "answer": 1,
+      "explanation": "The error is in the 2025 closing inventory, so 2025 profit was overstated and is restated. Opening 2025 balances are unaffected because the error arose during 2025. The 2026 profit is correct once its opening inventory is restated. The error has not yet reversed in the restated comparatives, so an adjustment is needed.",
+      "section_id": "S7"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Explain how each of the following is presented in the SOCE of Iqbal Limited for the year ended 31 December 2026, with amounts. The company had 5,000,000 ordinary shares of Rs. 10 at 1 January 2026.\n(a) A final dividend for 2025 of Rs. 3 per share was approved on 15 March 2026. (2 marks)\n(b) A final dividend for 2026 of Rs. 4 per share was declared on 20 February 2027. (1 mark)\n(c) On 1 June 2026, a 1-for-5 rights issue was made at Rs. 20 per share (market price Rs. 32). Issue costs were Rs. 400,000. (3 marks)\n(d) On 1 October 2026, a 1-for-10 bonus issue was made from share premium. (2 marks)",
+      "model_answer": "(a) The dividend was approved in 2026, so it is a 2026 distribution: 5,000,000 × 3 = **Rs. 15,000,000**, deducted from retained earnings in the 2026 SOCE.\n\n(b) It was declared after the reporting date, so there was no obligation at 31 December 2026. It is **not recognised** and is disclosed in the notes (a non-adjusting event).\n\n(c) New shares = 5,000,000 ÷ 5 = 1,000,000. Cash = 1,000,000 × 20 = 20,000,000 (issue price, not market price). Share capital +**Rs. 10,000,000**; share premium +Rs. 10,000,000 less issue costs Rs. 400,000 = **Rs. 9,600,000**.\n\n(d) Shares before the bonus = 6,000,000, so bonus shares = 600,000 × 10 = **Rs. 6,000,000**. Share premium decreases by Rs. 6,000,000 and share capital increases by Rs. 6,000,000. Total equity is unchanged.",
+      "marking_points": [
+        {
+          "point": "Dividend recognised in 2026 SOCE",
+          "marks": 1
+        },
+        {
+          "point": "Amount Rs. 15,000,000 from retained earnings",
+          "marks": 1
+        },
+        {
+          "point": "FY2026 final dividend not recognised, only disclosed",
+          "marks": 1
+        },
+        {
+          "point": "1,000,000 new shares at issue price Rs. 20",
+          "marks": 1
+        },
+        {
+          "point": "Share capital +Rs. 10,000,000",
+          "marks": 1
+        },
+        {
+          "point": "Share premium +Rs. 9,600,000 after costs",
+          "marks": 1
+        },
+        {
+          "point": "Bonus based on 6,000,000 shares: Rs. 6,000,000",
+          "marks": 1
+        },
+        {
+          "point": "Transfer from share premium to share capital; no change in total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "List the information that IAS 1 requires to be presented in the statement of changes in equity.",
+      "model_answer": "1. **Total comprehensive income** for the period.\n2. For each component of equity, the **effects of retrospective application or restatement** under IAS 8.\n3. For each component of equity, a **reconciliation** of the opening and closing carrying amounts, separately showing changes from **profit or loss**,\n4. **other comprehensive income**, and\n5. **transactions with owners** (share issues and dividends). Dividends recognised as distributions and the related dividend per share are shown in the SOCE or in the notes.",
+      "marking_points": [
+        {
+          "point": "Total comprehensive income",
+          "marks": 1
+        },
+        {
+          "point": "Effects of retrospective application or restatement",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliation of each component: profit or loss",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliation: other comprehensive income",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliation: transactions with owners (and dividends per share)",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 12,
+      "difficulty": "hard",
+      "question": "Prepare the SOCE of Hamza Engineering Limited for the year ended 30 June 2026 (comparatives not required), in Rs. '000. At 1 July 2025: share capital (Rs. 10 shares) 40,000; share premium 6,000; revaluation surplus 5,000; retained earnings 22,000.\n- Depreciation for FY2025 was understated by 1,500 because of a calculation error (material).\n- 1 Oct 2025: final dividend for FY2025 of Rs. 1.50 per share was paid.\n- 1 Jan 2026: 1-for-4 rights issue at Rs. 16 per share; issue costs 300.\n- 1 Mar 2026: 1-for-10 bonus issue from share premium.\n- Profit for FY2026 was 9,800, and a revaluation gain of 2,000 was recognised in OCI.\n- Excess depreciation of 250 was transferred to retained earnings.\n- 30 Jun 2026: interim dividend of Re. 1 per share was paid.",
+      "model_answer": "Shares: 4,000,000 at the start; rights 1,000,000 → 5,000,000; bonus 500,000 → 5,500,000.\n\n| Rs. '000 | SC | SP | RS | RE | Total |\n|---|---|---|---|---|---|\n| 1 Jul 2025 as reported | 40,000 | 6,000 | 5,000 | 22,000 | 73,000 |\n| Correction of error | | | | (1,500) | (1,500) |\n| Restated | 40,000 | 6,000 | 5,000 | 20,500 | 71,500 |\n| Final dividend (4,000,000 × 1.50) | | | | (6,000) | (6,000) |\n| Rights issue (1,000,000 × 16) | 10,000 | 6,000 | | | 16,000 |\n| Issue costs | | (300) | | | (300) |\n| Bonus issue (500,000 × 10) | 5,000 | (5,000) | | | – |\n| Profit | | | | 9,800 | 9,800 |\n| OCI: revaluation | | | 2,000 | | 2,000 |\n| Excess depreciation transfer | | | (250) | 250 | – |\n| Interim dividend (5,500,000 × 1) | | | | (5,500) | (5,500) |\n| **30 Jun 2026** | **55,000** | **6,700** | **6,750** | **19,050** | **87,500** |\n\nCheck: 71,500 − 6,000 + 15,700 + 9,800 + 2,000 − 5,500 = 87,500.",
+      "marking_points": [
+        {
+          "point": "Correction of error shown as an opening adjustment (1,500)",
+          "marks": 1
+        },
+        {
+          "point": "Restated opening balance 71,500",
+          "marks": 1
+        },
+        {
+          "point": "Final dividend 6,000 on 4,000,000 shares",
+          "marks": 1
+        },
+        {
+          "point": "Rights issue: SC 10,000 and SP 6,000",
+          "marks": 1
+        },
+        {
+          "point": "Issue costs deducted from SP",
+          "marks": 1
+        },
+        {
+          "point": "Bonus shares 500,000 calculated on post-rights shares",
+          "marks": 1
+        },
+        {
+          "point": "Bonus shown as SP → SC with nil total",
+          "marks": 1
+        },
+        {
+          "point": "Profit and OCI in correct columns",
+          "marks": 1
+        },
+        {
+          "point": "Excess depreciation transfer with nil total",
+          "marks": 1
+        },
+        {
+          "point": "Interim dividend 5,500 on 5,500,000 shares",
+          "marks": 1
+        },
+        {
+          "point": "Closing column balances correct",
+          "marks": 1
+        },
+        {
+          "point": "Closing total 87,500 with heading and format",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    }
+  ],
+  "student_questions": [
+    "Why don't dividends go in the profit and loss?",
+    "Rights issue: do I use the market price or the issue price?",
+    "Where do share issue costs go?",
+    "Does a bonus issue increase equity?",
+    "If the dividend is declared after the year end, do I deduct it?",
+    "How do I show a prior year error in the SOCE?",
+    "Is changing the depreciation method an error?",
+    "What's this excess depreciation transfer thing?",
+    "Do I calculate the dividend before or after the bonus shares?",
+    "How many years do I show if comparatives are required?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "SOCE with comparatives: final, interim and bonus dividends, rights issue with transaction costs, change in depreciation method and prior period inventory errors (22% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ on an interim dividend declared before the reporting date",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The rule that share issue transaction costs are deducted from equity comes from IAS 32, which is not on the CAF 1 standards list; it was tested in Spring 2026 Q9.",
+    "Rules on which reserves may be used for bonus issues and dividends under the Companies Act, 2017 were not checked in this session; S4 follows general practice and the wording of the 2026 questions.",
+    "The treatment of dividends declared after the reporting date (S5) is from IAS 10, which is not on the CAF 1 standards list but was tested in Autumn 2026 Q1(vi).",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

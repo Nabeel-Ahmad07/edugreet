@@ -1,0 +1,63 @@
+"""Tamper-evident audit log (Module 7, FE-9).
+
+Every row stores a SHA-256 hash of its own content plus the previous row's hash.
+If someone edits or deletes a row directly in the database, verify_chain() finds the break.
+"""
+import hashlib
+import json
+import threading
+
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+
+from .models import AuditLog, User, now
+
+GENESIS = "0" * 64
+_lock = threading.Lock()  # one writer at a time, so two requests can never chain onto the same row
+
+
+def _row_hash(prev_hash: str, actor_id, action, resource, outcome, detail, created_at) -> str:
+    raw = json.dumps(
+        # Timestamp without timezone suffix: SQLite returns naive datetimes, PostgreSQL aware ones.
+        [prev_hash, actor_id, action, resource, outcome, detail, created_at.strftime("%Y-%m-%dT%H:%M:%S")],
+        sort_keys=True, default=str,
+    )
+    return hashlib.sha256(raw.encode()).hexdigest()
+
+
+def audit(db: Session, user: User | None, action: str, resource: str, outcome: str = "allowed",
+          detail: dict | None = None, actor_name: str | None = None) -> None:
+    detail = detail or {}
+    resource = resource[:120]
+    with _lock:
+        _append(db, user, action, resource, outcome, detail, actor_name)
+
+
+def _append(db: Session, user: User | None, action: str, resource: str, outcome: str, detail: dict,
+            actor_name: str | None) -> None:
+    last = db.scalar(select(AuditLog).order_by(AuditLog.id.desc()).limit(1))
+    prev_hash = last.hash if last else GENESIS
+    created = now().replace(microsecond=0)
+    actor_id = user.id if user else None
+    row = AuditLog(
+        actor_id=actor_id,
+        actor_name=(actor_name or (user.username if user else "system"))[:80],
+        actor_role=user.role if user else "system",
+        action=action, resource=resource, outcome=outcome, detail=detail,
+        created_at=created, prev_hash=prev_hash,
+        hash=_row_hash(prev_hash, actor_id, action, resource, outcome, detail, created),
+    )
+    db.add(row)
+    db.commit()
+
+
+def verify_chain(db: Session) -> dict:
+    prev = GENESIS
+    rows = db.scalars(select(AuditLog).order_by(AuditLog.id)).all()
+    for r in rows:
+        created = r.created_at.replace(microsecond=0)
+        expected = _row_hash(prev, r.actor_id, r.action, r.resource, r.outcome, r.detail, created)
+        if r.prev_hash != prev or r.hash != expected:
+            return {"valid": False, "broken_at_id": r.id, "checked": len(rows)}
+        prev = r.hash
+    return {"valid": True, "broken_at_id": None, "checked": len(rows)}

@@ -1,0 +1,605 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T08",
+  "order": 8,
+  "section": "B",
+  "title": "Risk assessment and audit risk (ISA 315)",
+  "standards": [
+    "ISA 315 (Revised 2019)"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B.c.1 (P2/T2): Define audit risk and its components",
+    "B.c.2: Explain audit risk in a given scenario and how the auditor should respond",
+    "B.c.3–B.c.5: Explain why the auditor needs to understand the entity and its environment, what must be understood, and how",
+    "B.c.6: Explain the purpose of risk assessment procedures at the planning stage",
+    "B.c.7: Discuss what must be documented about risk assessment"
+  ],
+  "summary": "This topic covers the audit risk model (inherent, control and detection risk) and ISA 315 (Revised 2019): inherent risk factors, understanding the entity and its environment, risk assessment procedures and the team discussion, identifying risks at the financial statement and assertion levels, significant risks, the difference between business risks and risks of material misstatement, responses, continuous reassessment and documentation. Autumn 2026 Q2 (10 marks) showed that many students confused business risks with risks of material misstatement.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Audit risk and its components",
+      "content": "**Audit risk** is the risk that the auditor expresses an **inappropriate opinion** when the financial statements are **materially misstated**. The auditor reduces audit risk to an **acceptably low level** to obtain reasonable assurance.\n\n**Audit risk = Risk of material misstatement (ROMM) × Detection risk**, and **ROMM = Inherent risk × Control risk**.\n\n| Component | Meaning | Who controls it? |\n|---|---|---|\n| **Inherent risk** | The susceptibility of an assertion to misstatement that could be material, **before** considering controls | The entity's nature; the auditor assesses it |\n| **Control risk** | The risk that a material misstatement will **not be prevented, or detected and corrected, by the entity's internal control** | The entity; the auditor assesses it |\n| **Detection risk** | The risk that the auditor's **procedures will not detect** a material misstatement | The **auditor** (through the nature, timing and extent of procedures) |\n\n**Inverse relationship.** For a given acceptable level of audit risk, the **higher** the assessed ROMM, the **lower** the detection risk that can be accepted. So the auditor must:\n\n- do **more substantive work** (larger samples, more reliable evidence),\n- do it **closer to the year end**, and\n- use **more experienced staff**.\n\n**Autumn 2026, Q1(vi):** a 1-mark MCQ tested the components of audit risk and their effect on sample sizes. **Higher inherent or control risk means lower acceptable detection risk, so larger samples.**\n\n**Detection risk** has two parts: **sampling risk** (the sample is not representative, T13) and **non-sampling risk** (for example using an inappropriate procedure or misreading evidence).\n\n**ROMM exists independently of the audit.** The auditor cannot change it, only assess it and respond to it.",
+      "source_ids": [
+        "R2",
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "ISA 315 (Revised 2019): purpose and inherent risk factors",
+      "content": "**ISA 315 (Revised 2019) Identifying and Assessing the Risks of Material Misstatement** requires the auditor to identify and assess the risks of material misstatement, whether due to fraud or error, at the **financial statement level** and the **assertion level**, through understanding the entity and its environment, the applicable financial reporting framework and the entity's system of internal control. This provides a basis for designing and implementing responses.\n\n**Inherent risk is assessed on a spectrum** (from lower to higher), using **inherent risk factors**:\n\n| Factor | Meaning | Example |\n|---|---|---|\n| **Complexity** | Calculations or processes that are complex | Revenue from multi-element contracts; foreign currency translation |\n| **Subjectivity** | Judgement needed, with limited objective information | Provisions, impairment, fair values |\n| **Change** | Events or conditions that change the business or reporting | New systems, new products, acquisitions, new standards |\n| **Uncertainty** | Amounts that cannot be measured precisely | Litigation outcomes, long-term contracts |\n| **Susceptibility to misstatement due to management bias or other fraud risk factors** | Incentives or pressure to misstate | Bonuses linked to profit; loan covenants; listing plans |\n\n**Where the risk sits on the spectrum** depends on how **likely** a misstatement is and how **large** it could be (its magnitude).\n\n**Control risk** is assessed only if the auditor plans to **test the operating effectiveness of controls**. Otherwise, ROMM is taken as the inherent risk assessment.\n\n**Why the revision mattered:** ISA 315 (Revised 2019) gave more emphasis to IT, professional scepticism, and a more robust and scalable risk assessment.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Understanding the entity and its environment",
+      "content": "**Why the auditor must understand the entity (B.c.3)**\n\nThe understanding gives a **frame of reference** for planning the audit and exercising judgement throughout it, for example:\n\n- identifying and assessing **risks of material misstatement**,\n- setting **materiality**,\n- considering the appropriateness of **accounting policies** and disclosures,\n- identifying areas needing **special consideration** (related parties, going concern, unusual transactions),\n- developing **expectations** for analytical procedures,\n- designing and performing **further procedures**, and\n- evaluating the **sufficiency and appropriateness** of evidence.\n\n**What the auditor must understand (B.c.4)**\n\n1. **The entity and its environment**\n   - organisational **structure**, **ownership** and **governance**,\n   - **business model**, including the use of **IT**,\n   - **industry, regulatory** and other **external factors** (competition, economic conditions, laws), and\n   - **measures** used, internally and externally, to assess **financial performance** (KPIs, budgets, analysts' expectations). These can create pressure to misstate.\n2. **The applicable financial reporting framework** and the entity's **accounting policies**, including reasons for any changes, and how the inherent risk factors affect the financial statements.\n3. **The entity's system of internal control** (T14): the control environment, risk assessment process, monitoring of controls, information system and communication, and control activities.\n\n**Spring 2026 Q4(b) (5 marks)** tested understanding the entity, the risk of material misstatement, and **continuous** risk assessment. Examiners said this part was well answered.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Risk assessment procedures and the team discussion",
+      "content": "**How the auditor obtains the understanding (B.c.5).** Risk assessment procedures **must** include:\n\n| Procedure | Examples |\n|---|---|\n| **Inquiries** of management and others within the entity | The CFO about new contracts; **internal audit** about findings; **in-house legal counsel** about litigation; **sales staff** about changes in terms; TCWG about oversight |\n| **Analytical procedures** | Comparing current results with prior years, budgets and industry data to find unusual changes (for example a sharp increase in receivables days) |\n| **Observation and inspection** | Visiting premises; observing operations; reading board minutes, business plans, internal reports, contracts and manuals |\n\n**Other sources of information**\n\n- The auditor's **previous experience** with the entity and earlier audits (provided it is still relevant).\n- Information from **client acceptance and continuance** procedures.\n- Other engagements performed for the entity.\n- External information: industry reports, news, regulators' publications.\n\n**Engagement team discussion (required)**\n\nThe engagement partner and other key team members **discuss**:\n\n- the application of the framework to the entity's facts, and\n- the **susceptibility** of the financial statements to **material misstatement**, including **how and where fraud could occur**.\n\n**Purpose:** experienced members share their insight; the team understands the risks in the areas assigned to them; and professional **scepticism** is emphasised. Matters are communicated to members not present.\n\n**Purpose of risk assessment procedures at planning (B.c.6):** to obtain a sufficient basis for **identifying and assessing ROMM**. These procedures alone are **not enough** evidence for the opinion; further procedures (ISA 330) are needed.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Identifying and assessing the risks of material misstatement",
+      "content": "**Two levels of risk**\n\n| Level | Meaning | Example |\n|---|---|---|\n| **Financial statement level** | Risks that relate **pervasively** to the FS as a whole and potentially affect many assertions | Weak control environment; management integrity doubts; going concern problems; a new ERP system with poor controls |\n| **Assertion level** | Risks relating to specific **classes of transactions, account balances or disclosures** | Inventory valuation (NRV); revenue cut-off; completeness of provisions |\n\n**Assertions** (see T10) include occurrence, completeness, accuracy, cut-off, classification, existence, rights and obligations, valuation and allocation, and presentation.\n\n**Significant risks** are risks assessed as being close to the **upper end of the spectrum of inherent risk**, or that the ISAs require to be treated as significant. Examples:\n\n- **fraud risks**, including the presumed risk of fraud in **revenue recognition** and the risk of **management override** (ISA 240),\n- **significant unusual transactions** and **related party** transactions outside the normal course of business, and\n- **complex estimates** with high uncertainty.\n\nFor significant risks, the auditor must understand the related **controls**, and perform **substantive procedures specifically responsive** to the risk (tests of details, not only analytics).\n\n**Risks for which substantive procedures alone cannot provide sufficient evidence:** for example highly automated processing of routine transactions with little manual intervention. The auditor must **test controls**.\n\n**How to describe a ROMM in exam answers**\n\n> **Fact** → **Why it creates a risk** → **Which balance and assertion** → **Direction** (over- or understatement)\n\nExample: \"The company gives customers 90 days' credit for the first time to boost sales. Recoverability of receivables is uncertain, so receivables may be **overstated** (**valuation**) if the allowance for expected credit losses is too low.\"",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Business risks versus risks of material misstatement",
+      "content": "**Business risk:** a risk from significant conditions, events, circumstances, actions or inactions that could adversely affect the entity's ability to achieve its **objectives** and execute its **strategies**. Examples: new competitors, loss of a key customer, rising interest rates, regulatory change.\n\n**Risk of material misstatement:** the risk that the **financial statements** are materially misstated.\n\n**Not every business risk creates a ROMM, but many do.** The auditor is interested in business risks **because of their effect on the financial statements**.\n\n| Business risk | ROMM it may create |\n|---|---|\n| A competitor cuts prices; slow-moving stock | Inventory **valuation**: NRV may be below cost (overstatement) |\n| Loss of a major customer | **Going concern**; receivables recoverability; impairment of related assets |\n| Supplier rebates based on purchase volumes | Rebate income **recognised before it is earned**, or not deducted from inventory cost (inventory overstated, COS understated) |\n| Loan covenant close to breach | **Classification** of loans (current versus non-current); **going concern** disclosures; **management bias** to window-dress |\n| Cash flow problems | Going concern; pressure to delay recording liabilities (**completeness** of payables) |\n\n**Autumn 2026, Q2 (10 marks, 66% pass): examiners' comments**\n\n- Students **confused business risks with ROMMs**. State the business risk, then explain its **financial statement effect**.\n- They missed that part of a supplier **rebate** related to **unsold year-end inventory**, which affects **inventory and cost of sales**, and they did not question whether the **full rebate** was due under the supplier terms.\n- They missed the risk of **misclassification of borrowings after a covenant breach**, and the related **going concern** disclosure.\n- Some treated the rebate receivable as a **trade receivable**, or raised risks the scenario did **not support** (such as PPE impairment).\n\n**Rule:** only raise risks the **facts** support, and always name the **balance and assertion**.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Responding to risks and continuous risk assessment",
+      "content": "**Responses (ISA 330, see T10)**\n\n| Risk level | Response |\n|---|---|\n| **FS level** (overall responses) | Emphasise professional **scepticism**; assign **more experienced** staff or experts; more **supervision**; add **unpredictability** to procedures; change the timing (more work at the year end) |\n| **Assertion level** (further procedures) | Design **tests of controls** and/or **substantive procedures** whose **nature, timing and extent** respond to the assessed risk |\n\n**Higher assessed risk means more persuasive evidence:** larger samples, more reliable sources (external confirmations), tests closer to or at the period end, and more tests of details rather than only analytics.\n\n**Continuous risk assessment (Spring 2026 Q4(b))**\n\nRisk assessment is **not a one-time step** at planning. It is **iterative and continuous**:\n\n- If the auditor obtains evidence during the audit that is **inconsistent** with the original assessment (for example controls found not to be operating, or misstatements found that are larger than expected), the auditor **revises the risk assessment** and modifies the planned procedures.\n- New events (a fraud allegation, a major customer failing, a new acquisition) also require reassessment.\n- Changes are documented, and the strategy and plan are updated (ISA 300, T06).\n\n**Example:** planned reliance on sales controls is abandoned after tests show that credit limits are routinely overridden. Control risk is reassessed as high, and substantive testing of receivables and revenue is extended (larger confirmations sample, more cut-off testing, review of after-date receipts).\n\n**Professional scepticism** links all stages: questioning management's explanations and staying alert to contradictory evidence.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Documentation of risk assessment",
+      "content": "**Documentation requirements (B.c.7)**\n\nThe auditor documents:\n\n1. The **discussion among the engagement team** and the significant decisions reached, including how and when it took place and who took part.\n2. **Key elements of the understanding** obtained about:\n   - the entity and its environment,\n   - the applicable financial reporting framework, and\n   - each component of the system of internal control,\n   together with the **sources** of information and the **risk assessment procedures** performed.\n3. The **evaluation of the design of identified controls**, and the determination of whether they have been **implemented**.\n4. The **identified and assessed risks of material misstatement** at the financial statement level and the assertion level, including **significant risks** and risks for which substantive procedures alone cannot provide sufficient evidence, and the **rationale** for the significant judgements made.\n\n**Form:** narrative descriptions, flowcharts, questionnaires, risk registers and planning memoranda. The extent depends on the entity's size and complexity: a small entity's documentation can be simple.\n\n**Why documentation matters here:** risk assessment drives the whole audit. Without a clear record, a reviewer cannot judge whether the further procedures respond appropriately to the risks.\n\n**Linking risks to responses:** good practice is a **risk-response table**:\n\n| Risk (balance, assertion) | Inherent risk factors | Controls relied on? | Planned response | Working paper ref |\n|---|---|---|---|---|\n\nThis table shows the reviewer and inspector that every significant risk has an appropriate, documented response.\n\n**Exam tip:** where a requirement asks \"what should the auditor document?\", list the four items above, applied to the scenario.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Audit risk",
+      "definition": "The risk that the auditor expresses an inappropriate opinion when the FS are materially misstated."
+    },
+    {
+      "term": "Inherent risk",
+      "definition": "The susceptibility of an assertion to material misstatement before considering controls."
+    },
+    {
+      "term": "Control risk",
+      "definition": "The risk that a material misstatement will not be prevented, or detected and corrected, by internal control."
+    },
+    {
+      "term": "Detection risk",
+      "definition": "The risk that the auditor's procedures will not detect a material misstatement."
+    },
+    {
+      "term": "Risk of material misstatement (ROMM)",
+      "definition": "The risk that the FS are materially misstated before the audit; the combination of inherent and control risk."
+    },
+    {
+      "term": "Inherent risk factors",
+      "definition": "Complexity, subjectivity, change, uncertainty, and susceptibility to management bias or fraud."
+    },
+    {
+      "term": "Significant risk",
+      "definition": "A risk close to the upper end of the spectrum of inherent risk, or required by the ISAs to be treated as significant."
+    },
+    {
+      "term": "Business risk",
+      "definition": "A risk that could adversely affect the entity's ability to achieve its objectives and strategies."
+    },
+    {
+      "term": "Risk assessment procedures",
+      "definition": "Inquiries, analytical procedures, observation and inspection performed to identify and assess ROMM."
+    },
+    {
+      "term": "Financial statement level risk",
+      "definition": "A risk that relates pervasively to the FS as a whole and may affect many assertions."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Audit risk model",
+      "content": "**Audit risk = Inherent risk × Control risk × Detection risk**\n\n**ROMM = Inherent risk × Control risk**\n\nHigher ROMM → lower acceptable detection risk → more and better substantive work",
+      "when_to_use": "Explaining audit risk and its effect on procedures."
+    },
+    {
+      "name": "Inherent risk factors (CSCUS)",
+      "content": "**C**omplexity • **S**ubjectivity • **C**hange • **U**ncertainty • **S**usceptibility to bias or fraud",
+      "when_to_use": "Assessing inherent risk."
+    },
+    {
+      "name": "Writing a risk of material misstatement",
+      "content": "**Fact** → **Why it is a risk** → **Balance and assertion** → **Over- or understatement**",
+      "when_to_use": "Scenario risk questions."
+    },
+    {
+      "name": "Risk assessment procedures",
+      "content": "Inquiries • Analytical procedures • Observation and inspection • (plus the team discussion and previous experience)",
+      "when_to_use": "How the auditor obtains the understanding."
+    },
+    {
+      "name": "Documentation",
+      "content": "Team discussion • Key elements of the understanding (entity, framework, controls) • Evaluation of control design and implementation • Assessed risks, with the rationale",
+      "when_to_use": "Risk assessment documentation questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "For the audit of Kohinoor Paints Limited, the audit manager has assessed inherent risk for inventory as high (many product lines, slow-moving items), and control risk as high (no regular stock counts, and poor records). The audit junior suggests using the same sample size as last year, when both risks were low. Identify the issue, explain the audit risk implications, and state the action.",
+      "solution_steps": [
+        "Issue: the planned extent of testing does not reflect the higher assessed risks.",
+        "Explanation: audit risk = IR × CR × DR. With IR and CR both high, the ROMM is high. To keep audit risk acceptably low, detection risk must be reduced.",
+        "Lower detection risk means more and better substantive evidence: larger samples, procedures closer to the year end, and more reliable evidence (attending the count, test counts in both directions).",
+        "Action: increase sample sizes for inventory existence and valuation tests; attend the year-end count with experienced staff; perform detailed NRV testing on slow-moving lines (after-date sales prices); do not rely on controls, since control risk is high.",
+        "Document the revised assessment and the reasons for the larger samples."
+      ],
+      "final_answer": "High inherent and control risk require low detection risk. The junior's plan is inadequate: sample sizes and the depth of substantive procedures on inventory must increase.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Hamza Foods Limited, a biscuit manufacturer, tells you during planning: (a) a new competitor has started selling at prices 15% lower; (b) the company has launched a loyalty scheme giving retailers free goods after a set volume of purchases; (c) the board is concerned about staff turnover in its marketing department. Identify the business risk in each case and the related risk of material misstatement, if any.",
+      "solution_steps": [
+        "(a) Business risk: loss of market share and lower margins. ROMM: inventory valuation. Finished biscuits may need to be sold below cost, so NRV may be lower than cost, and inventory may be overstated. Also an impairment indicator for production assets, if the facts support it.",
+        "(b) Business risk: the scheme may reduce profitability. ROMM: revenue accuracy and the completeness of liabilities. Revenue may be overstated if the free goods obligation is not deferred (it is a separate performance obligation), and liabilities may be understated.",
+        "(c) Business risk: loss of skills and disruption to marketing. ROMM: none significant, because staff turnover in marketing does not directly affect the financial statements, unless it affects controls over financial reporting. It should not be raised as a material misstatement risk without facts linking it to the FS.",
+        "Action: plan specific responses: NRV testing on finished goods using after-date selling prices; review the loyalty scheme terms and recalculate the deferred revenue; test the completeness of the related liability."
+      ],
+      "final_answer": "(a) Pricing pressure → inventory overstatement (valuation). (b) Loyalty scheme → revenue overstatement and understated liabilities. (c) Marketing staff turnover → business risk only, with no direct ROMM.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Mehran Electronics Limited (year end 30 June 2026) imports and sells home appliances. From your planning meeting:\n- A supplier rebate of Rs. 40 million is earned if annual purchases exceed Rs. 500 million. Management has credited the full Rs. 40 million to revenue. Purchases to date are Rs. 480 million, and 30% of the goods bought in the year are still in inventory at the year end.\n- The company's Rs. 300 million long-term bank loan requires a current ratio of at least 1.2; the current draft ratio is 1.15.\n- Cash flow has been tight, and suppliers are being paid late.\nIdentify and explain the risks of material misstatement, and state how the auditor should respond.",
+      "solution_steps": [
+        "Risk 1: rebate recognition (occurrence and accuracy of income). The rebate depends on purchases exceeding Rs. 500 million, but purchases are only Rs. 480 million. If the threshold is not met, or the terms do not entitle the company to the full rebate, income and the rebate receivable are overstated. Response: inspect the supplier agreement and correspondence, confirm the purchase total and the rebate with the supplier, and check after-date purchases.",
+        "Risk 2: rebate classification and inventory valuation. A rebate is a reduction in the cost of purchases, not revenue, so crediting revenue overstates revenue and gross margin. The part relating to the 30% of goods still in inventory should reduce inventory cost, so inventory is overstated and cost of sales understated. The rebate receivable is not a trade receivable. Response: recalculate the portion relating to unsold inventory and propose adjustments.",
+        "Risk 3: covenant breach, which affects the classification of the loan. If the current ratio is below 1.2 at the year end, the loan may be repayable on demand. Unless a waiver was obtained before the year end, it must be classified as current. Response: inspect the loan agreement and any waiver, recalculate the covenant, and obtain a bank confirmation.",
+        "Risk 4: going concern (FS level). Covenant breach, tight cash and late supplier payments may indicate material uncertainty. Disclosure may be required (ISA 570). Response: obtain cash flow forecasts and evaluate management's assessment (T18).",
+        "Risk 5: management bias and window dressing. There is pressure to report a current ratio above 1.2 and higher profit (crediting the rebate early, delaying the recording of payables). The completeness and cut-off of payables are at risk. Response: search for unrecorded liabilities and test cut-off. Treat this as a significant risk and apply professional scepticism.",
+        "Overall response: assign experienced staff, increase scepticism, and communicate the significant risks to TCWG."
+      ],
+      "final_answer": "Key risks: rebate income possibly not earned and wrongly classified as revenue (with inventory overstated for unsold goods), loan misclassification after a covenant breach, going concern, and bias towards window dressing (payables completeness). Each needs specific, documented responses.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Describing business risks without explaining their effect on the financial statements.",
+      "correct_way": "For each business risk, state the balance, the assertion and the direction of misstatement."
+    },
+    {
+      "mistake": "Raising risks that the scenario does not support (for example PPE impairment with no indicators).",
+      "correct_way": "Only identify risks linked to the facts given."
+    },
+    {
+      "mistake": "Treating supplier rebates as revenue, or as trade receivables.",
+      "correct_way": "Rebates reduce the cost of purchases; the part for unsold inventory reduces inventory cost."
+    },
+    {
+      "mistake": "Missing the classification effect of a covenant breach on loans.",
+      "correct_way": "A breach at the year end without a waiver may make the loan current, with going concern implications."
+    },
+    {
+      "mistake": "Saying the auditor can reduce inherent or control risk.",
+      "correct_way": "The auditor can only control detection risk, through its procedures."
+    },
+    {
+      "mistake": "Treating risk assessment as a one-off at planning.",
+      "correct_way": "Revise the assessment when evidence contradicts it, and update the procedures."
+    }
+  ],
+  "exam_tips": [
+    "Use the four-part sentence: fact → why → balance and assertion → direction.",
+    "Look for: incentives (bonuses, covenants, listing), changes (new systems, products), complexity and estimates; these are the inherent risk factors.",
+    "Mention going concern whenever there are covenant breaches, losses or cash shortages.",
+    "Spring 2026 Q4(b) was well answered; Autumn 2026 Q2 lost marks on rebates and covenants. Practise scenarios with these features.",
+    "Higher risk → more persuasive evidence: say exactly how (larger samples, external confirmations, year-end testing)."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Audit risk is a function of:",
+      "options": [
+        "Inherent risk + control risk",
+        "Inherent risk × control risk × detection risk",
+        "Detection risk only",
+        "Materiality × business risk"
+      ],
+      "answer": 1,
+      "explanation": "Audit risk combines inherent, control and detection risk. It is not a sum, it is not detection risk alone, and it does not multiply materiality by business risk.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which component of audit risk can the auditor directly control?",
+      "options": [
+        "Inherent risk",
+        "Control risk",
+        "Business risk",
+        "Detection risk"
+      ],
+      "answer": 3,
+      "explanation": "The auditor controls detection risk through the nature, timing and extent of procedures. Inherent and control risk belong to the entity, and business risk is the entity's.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The risk of material misstatement consists of:",
+      "options": [
+        "Inherent risk and control risk",
+        "Detection risk and sampling risk",
+        "Business risk and audit risk",
+        "Control risk only"
+      ],
+      "answer": 0,
+      "explanation": "ROMM combines inherent and control risk. Detection and sampling risk are the auditor's risks, and business risk is wider.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Risk assessment procedures include:",
+      "options": [
+        "External confirmations only",
+        "Re-performance of controls only",
+        "Inquiries, analytical procedures, observation and inspection",
+        "Recalculation of depreciation only"
+      ],
+      "answer": 2,
+      "explanation": "ISA 315 requires inquiries, analytical procedures, and observation and inspection. The other options are further procedures or too narrow.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "When the assessed risk of material misstatement is high, the auditor should:",
+      "options": [
+        "Increase the acceptable detection risk",
+        "Leave detection risk unchanged",
+        "Reduce detection risk by performing more and better substantive procedures",
+        "Ignore detection risk"
+      ],
+      "answer": 2,
+      "explanation": "Higher ROMM requires lower detection risk, achieved through more extensive and persuasive procedures. Increasing or ignoring detection risk would raise audit risk.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Which of the following is an inherent risk factor under ISA 315 (Revised 2019)?",
+      "options": [
+        "Subjectivity in accounting estimates",
+        "The audit fee",
+        "The partner's years of experience",
+        "The sampling method used"
+      ],
+      "answer": 0,
+      "explanation": "Subjectivity is an inherent risk factor. Fees, partner experience and sampling methods are not.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A significant risk is best described as:",
+      "options": [
+        "Any risk below materiality",
+        "A risk that management chooses to highlight",
+        "Only the risk of employee fraud",
+        "A risk close to the upper end of the spectrum of inherent risk, or one the ISAs require to be treated as significant"
+      ],
+      "answer": 3,
+      "explanation": "Significant risks sit near the top of the inherent risk spectrum or are designated by the ISAs (for example fraud in revenue). The other options misdescribe them.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A new competitor cuts prices sharply, and the client holds large stocks of similar products. Which is the related risk of material misstatement?",
+      "options": [
+        "The competitor will win market share",
+        "Inventory may be overstated because NRV may fall below cost (valuation)",
+        "The company's share price will fall",
+        "Staff may resign"
+      ],
+      "answer": 1,
+      "explanation": "The financial statement effect is inventory valuation. The other options are business consequences without a direct FS assertion.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The required engagement team discussion at planning is mainly to:",
+      "options": [
+        "Share knowledge about how and where the FS may be susceptible to material misstatement, including fraud",
+        "Agree the audit fee",
+        "Discuss staff holidays",
+        "Plan social events"
+      ],
+      "answer": 0,
+      "explanation": "ISA 315 and ISA 240 require a discussion of susceptibility to misstatement and fraud. Fees, holidays and social events are irrelevant.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "At the year end, a company has breached a loan covenant, making the long-term loan repayable on demand. No waiver was obtained. Which is the MOST relevant risk of material misstatement?",
+      "options": [
+        "Impairment of PPE",
+        "Revenue cut-off",
+        "Payroll accuracy",
+        "Classification of the loan (it should be current), with going concern disclosure"
+      ],
+      "answer": 3,
+      "explanation": "The breach affects loan classification and may raise going concern issues. PPE impairment, cut-off and payroll are not supported by these facts.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A supplier rebate relates to goods bought in the year, part of which remain in inventory at the year end. The client credited the whole rebate to revenue. What is the main risk?",
+      "options": [
+        "No risk, because all the rebate is income",
+        "Only a presentation risk",
+        "Revenue is overstated, and the part relating to unsold goods should reduce inventory cost, so inventory is overstated and cost of sales understated",
+        "The rebate should be treated as a trade receivable"
+      ],
+      "answer": 2,
+      "explanation": "Rebates reduce the cost of purchases; the part for unsold goods reduces inventory. Crediting revenue misstates revenue, cost of sales and inventory. The rebate receivable is not a trade receivable.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "If the auditor assesses control risk as higher than expected, sample sizes for substantive tests should:",
+      "options": [
+        "Decrease",
+        "Increase",
+        "Stay the same",
+        "Fall to zero"
+      ],
+      "answer": 1,
+      "explanation": "Higher control risk raises ROMM, so detection risk must fall: larger samples. Decreasing or unchanged samples would raise audit risk.",
+      "section_id": "S1"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain why the auditor needs to understand the entity and its environment, and why risk assessment is a continuous process.",
+      "model_answer": "**Why understand the entity**\n1. It provides a frame of reference for **identifying and assessing ROMM**, at the FS and assertion levels.\n2. It helps set **materiality** and judge whether **accounting policies** and disclosures are appropriate.\n3. It helps develop **expectations** for analytical procedures, identify areas needing special attention (related parties, going concern), and design **responsive procedures**.\n\n**Continuous process**\n4. Risk assessment is **iterative**: evidence obtained during the audit may differ from what was expected (for example controls are not operating, or larger misstatements are found).\n5. The auditor must then **revise** the risk assessment and **modify** the planned procedures, documenting the changes.",
+      "marking_points": [
+        {
+          "point": "Basis for identifying and assessing ROMM",
+          "marks": 1
+        },
+        {
+          "point": "Materiality and accounting policies",
+          "marks": 1
+        },
+        {
+          "point": "Expectations, special areas and responsive procedures",
+          "marks": 1
+        },
+        {
+          "point": "Iterative: new evidence may differ from expectations",
+          "marks": 1
+        },
+        {
+          "point": "Revise the assessment and procedures, and document",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Define audit risk and explain each of its components, including how they relate to each other.",
+      "model_answer": "1. **Audit risk:** the risk that the auditor expresses an inappropriate opinion when the financial statements are materially misstated.\n2. **Inherent risk:** the susceptibility of an assertion to material misstatement, before considering controls (affected by complexity, subjectivity, change, uncertainty, and bias or fraud).\n3. **Control risk:** the risk that a material misstatement is not prevented, or detected and corrected, by the entity's internal control.\n4. **Detection risk:** the risk that the auditor's procedures fail to detect a material misstatement. It includes sampling and non-sampling risk.\n5. **Relationship:** inherent and control risk together form the ROMM, which the auditor assesses but cannot change. Detection risk is controlled by the auditor and has an **inverse** relationship with ROMM: higher ROMM requires lower detection risk, so more and better evidence.",
+      "marking_points": [
+        {
+          "point": "Audit risk defined",
+          "marks": 1
+        },
+        {
+          "point": "Inherent risk",
+          "marks": 1
+        },
+        {
+          "point": "Control risk",
+          "marks": 1
+        },
+        {
+          "point": "Detection risk",
+          "marks": 1
+        },
+        {
+          "point": "Relationship and inverse link",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "Faisal Pharma Limited (year end 31 December 2026) distributes medicines. During planning you learn:\n1. The government has capped retail prices of several medicines from 1 November 2026, below their purchase cost.\n2. The company has moved to a new cloud-based ERP system on 1 October 2026; old data was migrated manually.\n3. Directors receive a bonus of 2% of profit before tax.\n4. A major hospital customer, owing Rs. 120 million, has delayed payments for six months.\n5. The company opened five new branches during the year.\nIdentify and explain five risks of material misstatement, and state one audit response for each.",
+      "model_answer": "1. **Price cap below cost:** inventory of the capped medicines may have **NRV below cost**, so inventory is **overstated (valuation)**. *Response:* compare cost with the capped selling prices and after-date sales for the affected lines, and recalculate the NRV write-down.\n\n2. **New ERP and manual data migration:** opening balances and transactions may have been **transferred incorrectly or incompletely** (completeness and accuracy), and the controls of the new system are untested. This is an FS-level risk. *Response:* reconcile the data migrated from the old system to the new one, test general and application IT controls (using IT specialists), and perform more substantive testing for the post-migration period.\n\n3. **Profit-based bonus:** management has an **incentive to overstate profit** (bias in estimates, early revenue recognition, under-provision). This is a fraud risk factor and a **significant risk**. *Response:* apply professional scepticism; test journal entries and revenue cut-off; review estimates for bias.\n\n4. **Delayed payments by a major customer:** the Rs. 120 million receivable may not be recoverable, so receivables are **overstated (valuation)** if the allowance is insufficient. Going concern may be affected if cash flow suffers. *Response:* review after-date receipts and correspondence, assess the customer's financial position, and evaluate the expected credit loss allowance.\n\n5. **New branches:** **capitalisation** of branch set-up costs (PPE occurrence and valuation; costs wrongly capitalised as assets) and weaker **controls** in new locations (completeness of cash and inventory). *Response:* vouch PPE additions to invoices and verify their nature; consider visiting new branches or testing branch reconciliations.",
+      "marking_points": [
+        {
+          "point": "Price cap: inventory NRV risk",
+          "marks": 1
+        },
+        {
+          "point": "Price cap: response",
+          "marks": 1
+        },
+        {
+          "point": "ERP migration: completeness and accuracy risk",
+          "marks": 1
+        },
+        {
+          "point": "ERP: response",
+          "marks": 1
+        },
+        {
+          "point": "Bonus: profit overstatement/bias risk",
+          "marks": 1
+        },
+        {
+          "point": "Bonus: response",
+          "marks": 1
+        },
+        {
+          "point": "Customer: receivables valuation risk",
+          "marks": 1
+        },
+        {
+          "point": "Customer: response",
+          "marks": 1
+        },
+        {
+          "point": "Branches: capitalisation or controls risk",
+          "marks": 1
+        },
+        {
+          "point": "Branches: response",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is the audit risk model in simple words?",
+    "Which part of audit risk can the auditor control?",
+    "What's the difference between business risk and risk of material misstatement?",
+    "How do I write a risk of material misstatement in an exam answer?",
+    "What are the inherent risk factors in the revised ISA 315?",
+    "What is a significant risk?",
+    "What risk assessment procedures do auditors perform?",
+    "Why is risk assessment continuous?",
+    "If control risk is high, do I take bigger samples?",
+    "How do supplier rebates create a risk of misstatement?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(b)",
+      "marks": 5,
+      "what_was_tested": "Understanding the entity, risk of material misstatement and continuous risk assessment (well answered)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Business risks and related risks of material misstatement: inventory, supplier rebates, going concern and covenant pressure, cash flow (66% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ on audit risk components (inherent, control, detection) and their effect on sample sizes",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Inherent risk factors and the 'spectrum of inherent risk' are written from general knowledge of ISA 315 (Revised 2019); the exact definitions were not checked against the text in this session.",
+    "The proficiency and testing levels for outcomes B.c.2–B.c.7 were not shown in the extracted syllabus.",
+    "The supplier rebate and loyalty scheme accounting in E2, E3 and Q11 relies on IFRS 15 and IAS 2 principles, which belong to other papers; only the audit risk implications are covered here.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

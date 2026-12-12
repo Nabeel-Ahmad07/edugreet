@@ -1,0 +1,611 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T11",
+  "order": 11,
+  "section": "C",
+  "title": "Investment property (IAS 40)",
+  "standards": [
+    "IAS 40"
+  ],
+  "est_hours": 9,
+  "learning_outcomes": [
+    "C4 (P2/T2): Apply the rules for recognising, measuring, transferring, disposing of and disclosing investment property"
+  ],
+  "summary": "This topic covers IAS 40 Investment Property: what counts as investment property, how mixed-use buildings and ancillary services are handled, and initial measurement at cost. It compares the fair value model (gains in profit or loss, no depreciation) with the cost model, and explains transfers into and out of investment property, disposals and the required note. Transfers and mixed-use buildings were tested in both 2026 papers.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What is investment property?",
+      "content": "**Investment property** is property (land, a building, part of a building, or both) held by the owner, or by a lessee as a right-of-use asset, **to earn rentals or for capital appreciation, or both**. It is **not** held for:\n\n- use in the production or supply of goods or services, or for administrative purposes (that is **owner-occupied property**, under IAS 16), or\n- sale in the ordinary course of business (that is **inventory**, under IAS 2).\n\n**Examples of investment property**\n\n- Land held for long-term capital appreciation.\n- Land held for a **currently undetermined future use**.\n- A building owned and leased out to third parties under operating leases.\n- A vacant building held to be leased out.\n- Property being constructed or developed for future use as investment property.\n\n**NOT investment property**\n\n| Item | Correct standard |\n|---|---|\n| Head office or factory used by the entity | IAS 16 (PPE) |\n| Property leased to the entity's **employees** (even at market rent) | IAS 16 (owner-occupied) |\n| Property bought or developed **for sale** by a property developer | IAS 2 (inventory) |\n| Property being built for a customer | IFRS 15 |\n| Property held for own future use or redevelopment for own use | IAS 16 |\n\n**Why a separate standard?** Investment property produces cash flows largely **independently** of the entity's other assets. Its value matters more to users than its use in operations, so IAS 40 allows a fair value model in which gains and losses go through profit or loss.\n\n**Group point (beyond CAF):** a property leased to another company in the same group is investment property in that company's own accounts.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Mixed-use property and services",
+      "content": "**Mixed-use property.** A building may be partly rented out and partly used by the owner (for example the ground floor as the owner's showroom and the upper floors let to tenants).\n\n- If the portions **could be sold separately** (or leased out separately under a finance lease), each portion is accounted for separately: the let portion under **IAS 40**, and the owner-occupied portion under **IAS 16**.\n- If the portions **cannot** be sold separately, the property is investment property **only if** the owner-occupied part is **insignificant**. Otherwise the whole property is PPE.\n\n**Allocating cost.** When a building is split, allocate the cost (and later fair value) between the portions on a reasonable basis, such as floor area. Within the PPE portion, split **land and building**: land is not depreciated (see T08).\n\n**Ancillary services**\n\n- If the owner provides services to occupants that are **insignificant** to the arrangement as a whole (for example security and maintenance for an office block), the property is still **investment property**.\n- If the services are **significant** (for example a hotel, where the owner runs the rooms, food and housekeeping), the property is **owner-occupied** (PPE).\n\n**Judgement.** Where classification is unclear, the entity develops criteria and discloses them.\n\n**Spring 2026 examiners' comments:** in a 10-mark question with a mixed-use split and land/building apportionment, students depreciated the **land portion**, kept depreciating after a transfer to investment property, and used the wrong remaining life for a showroom taken back into own use.\n\n**Autumn 2026:** a mixed-use building appeared again, in the 15-mark PPE and investment property notes question.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Recognition and initial measurement",
+      "content": "**Recognition.** Investment property is recognised as an asset when it is **probable** that future economic benefits will flow to the entity and its **cost can be measured reliably**, the same test as for PPE.\n\n**Initial measurement: at cost**, including transaction costs:\n\n- purchase price,\n- legal fees,\n- property transfer taxes and stamp duty,\n- other directly attributable costs.\n\n**Not included in cost**\n\n- Start-up costs (unless needed to bring the property to working condition).\n- Operating losses incurred before the planned level of occupancy is reached.\n- Abnormal waste of materials or labour in construction.\n\n**Deferred payment.** If payment is deferred beyond normal credit terms, cost is the **cash-price equivalent**, and the difference is interest expense over the credit period.\n\n**Self-constructed investment property** is measured at cost (including capitalised borrowing costs, see T09) until it is complete. If the fair value model is used, it is measured at **fair value** during construction once fair value can be measured reliably.\n\n**Subsequent costs.** Day-to-day servicing is expensed. Replacing parts follows the same principle as IAS 16: capitalise the new part and derecognise the replaced part.\n\n**Example.** A building is bought for Rs. 50,000,000. Legal fees are Rs. 1,000,000 and transfer taxes Rs. 1,500,000. Initial cost = **Rs. 52,500,000**.\n\n**Journal entry:** Dr Investment property 52,500,000; Cr Bank 52,500,000.\n\nNote that even under the fair value model, the transaction costs are included at initial recognition. At the first year-end remeasurement, the change from that cost to fair value goes to profit or loss.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Subsequent measurement: fair value model and cost model",
+      "content": "After recognition, an entity chooses **one model** as its accounting policy and applies it to **all** of its investment property.\n\n**Fair value model**\n\n- Investment property is remeasured to **fair value** at each reporting date.\n- Gains or losses from changes in fair value go to **profit or loss** in the period they arise (not OCI).\n- **No depreciation** is charged.\n- Fair value reflects market conditions at the reporting date, including rental income from current leases. It is usually determined by an independent valuer.\n- If fair value of a property **cannot be measured reliably** (rare), that property is measured at cost until disposal.\n\n**Cost model**\n\n- Investment property is measured under **IAS 16's cost model**: cost less accumulated depreciation and impairment.\n- The entity must still **disclose fair value** in the notes.\n\n**Fair value model (IAS 40) vs revaluation model (IAS 16)**\n\n| | IAS 40 fair value model | IAS 16 revaluation model |\n|---|---|---|\n| Gains go to | **Profit or loss** | **OCI** (revaluation surplus) |\n| Depreciation | **None** | Yes, on the revalued amount |\n| Frequency | Every reporting date | Regularly enough |\n| Applied to | All investment property | A whole class of PPE |\n\n**Changing models.** A change from the cost model to the fair value model is a **change in accounting policy** (IAS 8, retrospective) and is allowed only if it gives more relevant information. IAS 40 says a change from fair value to cost is highly unlikely to meet that test.\n\n**Journal entry (fair value gain):** Dr Investment property; Cr Fair value gain (P&L).",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Transfers into and out of investment property",
+      "content": "A transfer is made **only when there is a change in use**, supported by evidence, such as the start or end of owner-occupation, or the start of development with a view to sale. A change in management's intentions alone is not enough.\n\n**Transfers under the fair value model**\n\n| Transfer | Accounting |\n|---|---|\n| **Owner-occupied (PPE) → investment property** | Apply **IAS 16 up to the date of change**: charge depreciation to that date. Any difference between the carrying amount and fair value at that date is treated as an **IAS 16 revaluation**: an increase goes to **OCI** (unless it reverses an earlier loss charged to P&L), and a decrease goes to **P&L** (unless there is a surplus). After the transfer: fair value model, no depreciation. |\n| **Investment property → owner-occupied (PPE)** | **Fair value at the date of change** becomes the **deemed cost** for IAS 16. Then depreciate over the **remaining useful life at that date**, excluding land. |\n| **Inventory → investment property** | Difference between fair value and the previous carrying amount goes to **profit or loss**. |\n| **Investment property → inventory** | When development **with a view to sale** begins: fair value becomes deemed cost for IAS 2. |\n\n**Under the cost model**, transfers do not change the carrying amount or cost; the asset simply moves between categories.\n\n**Steps for an OOP → IP transfer (most common)**\n\n1. Depreciate up to the transfer date.\n2. Compare the carrying amount with fair value at that date; take the difference to OCI or P&L under IAS 16.\n3. From then on, remeasure to fair value at each year end, with changes in **P&L**.\n\n**Spring 2026 examiners' comments:** students skipped depreciation up to the transfer date, put later fair value falls in the revaluation surplus, and kept depreciating after the transfer.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Disposals",
+      "content": "Investment property is **derecognised** on disposal (sale or entering into a finance lease) or when it is permanently withdrawn from use and no future benefits are expected from its disposal.\n\n**Gain or loss on disposal** = Net disposal proceeds − Carrying amount, recognised in **profit or loss** in the period of disposal.\n\n- Under the **fair value model**, the carrying amount is the **latest fair value** (from the last reporting date, unless the question says it was remeasured before the sale).\n- Under the **cost model**, it is the depreciated cost.\n\n**Net disposal proceeds** are the selling price less costs of disposal (agent's commission and legal fees).\n\n**Revaluation surplus from an earlier transfer.** If a property was transferred from PPE to investment property and a revaluation surplus was recognised in OCI on transfer, that surplus may be transferred to **retained earnings** on disposal. It is **not** recycled through profit or loss.\n\n**Compensation from third parties** for investment property that was impaired, lost or given up is recognised in profit or loss when it becomes receivable.\n\n**Journal entry**\n\n| Account | Dr | Cr |\n|---|---|---|\n| Bank (net proceeds) | X | |\n| Investment property (carrying amount) | | X |\n| Gain on disposal (P&L) | | X |\n\n**Example.** An investment property carried at fair value of Rs. 15,000,000 is sold for Rs. 16,200,000, with selling costs of Rs. 200,000. Gain = 16,000,000 − 15,000,000 = **Rs. 1,000,000** in profit or loss.\n\n**Cash flow link (T06):** the proceeds are an investing inflow; the gain is deducted in the operating reconciliation.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Disclosures and the investment property note",
+      "content": "In Autumn 2026, students who left out the investment property note lost easy marks. Learn this list.\n\n**General disclosures**\n\n- Whether the entity applies the **fair value model or the cost model**.\n- The criteria used to tell investment property from owner-occupied property when classification is difficult.\n- The extent to which fair value is based on a valuation by an **independent qualified valuer**.\n- Amounts recognised in profit or loss for:\n  - **rental income**,\n  - **direct operating expenses** for properties that generated rental income, and\n  - direct operating expenses for properties that did **not** generate rental income (vacant).\n\n**Fair value model: reconciliation of the carrying amount**\n\n| | Rs. |\n|---|---|\n| Opening balance (fair value) | X |\n| Additions: acquisitions | X |\n| Additions: subsequent expenditure | X |\n| Transfers from owner-occupied property / inventory | X |\n| Disposals | (X) |\n| Transfers to owner-occupied property / inventory | (X) |\n| Net gain/(loss) from fair value adjustments | X/(X) |\n| **Closing balance (fair value)** | **X** |\n\n**Cost model:** the IAS 16 disclosures (depreciation method, useful lives, gross amount and accumulated depreciation, and a reconciliation), **plus the fair value** of the investment property.\n\n**Exam tip:** in a combined PPE and investment property question, prepare **two separate notes**. Put the owner-occupied portion of a mixed-use building in the PPE note and the let portion in the investment property note.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Investment property",
+      "definition": "Land or buildings held to earn rentals or for capital appreciation, not for own use or for sale in the ordinary course of business."
+    },
+    {
+      "term": "Owner-occupied property",
+      "definition": "Property held for use in production, supply or administration; accounted for under IAS 16."
+    },
+    {
+      "term": "Fair value model",
+      "definition": "Measuring investment property at fair value each reporting date, with changes in profit or loss and no depreciation."
+    },
+    {
+      "term": "Cost model (IAS 40)",
+      "definition": "Measuring investment property under the IAS 16 cost model, with fair value disclosed."
+    },
+    {
+      "term": "Mixed-use property",
+      "definition": "A property partly let and partly owner-occupied; split if the portions can be sold separately."
+    },
+    {
+      "term": "Change in use",
+      "definition": "Evidence that a property's use has changed, such as starting or ending owner-occupation; needed for a transfer."
+    },
+    {
+      "term": "Deemed cost",
+      "definition": "The fair value at the date a property moves from investment property to PPE or inventory, used as its new cost."
+    },
+    {
+      "term": "Ancillary services",
+      "definition": "Services provided to occupants; if insignificant the property remains investment property, and if significant it is owner-occupied."
+    },
+    {
+      "term": "Direct operating expenses",
+      "definition": "Costs such as repairs and maintenance arising from investment property, disclosed separately for let and vacant properties."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Initial cost",
+      "content": "**Cost = Purchase price + Legal fees + Transfer taxes + Other directly attributable costs**",
+      "when_to_use": "Recognising a new investment property."
+    },
+    {
+      "name": "Fair value change (FV model)",
+      "content": "**Gain/(loss) = Closing fair value − Opening carrying amount (after additions and disposals)**\n\nDr/Cr Investment property / Cr/Dr Fair value gain or loss (P&L)",
+      "when_to_use": "Each reporting date."
+    },
+    {
+      "name": "OOP → IP transfer (FV model)",
+      "content": "1. Depreciate to the transfer date (IAS 16)\n2. **Difference = FV at transfer − Carrying amount** → OCI (increase) or P&L (decrease), as an IAS 16 revaluation\n3. Then FV changes → P&L",
+      "when_to_use": "Moving owner-occupied property to investment property."
+    },
+    {
+      "name": "IP → OOP transfer",
+      "content": "**Deemed cost = FV at the date of change in use**\n\nDepreciation = (Deemed cost − Land) ÷ Remaining useful life at that date",
+      "when_to_use": "Taking investment property back into own use."
+    },
+    {
+      "name": "Investment property reconciliation",
+      "content": "**Opening FV + Additions + Transfers in − Disposals − Transfers out ± FV changes = Closing FV**",
+      "when_to_use": "The fair value model note."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Zahid Estates Limited bought an office building on 1 January 2026 to lease to tenants. The price was Rs. 50,000,000, with legal fees of Rs. 1,000,000 and transfer taxes of Rs. 1,500,000. It uses the fair value model. Fair value at 31 December 2026 is Rs. 55,000,000. Give the journal entries and the amounts in the financial statements for 2026.",
+      "solution_steps": [
+        "Initial cost = 50,000,000 + 1,000,000 + 1,500,000 = 52,500,000. Journal: Dr Investment property 52,500,000; Cr Bank 52,500,000.",
+        "At 31 Dec 2026: gain = 55,000,000 − 52,500,000 = 2,500,000. Journal: Dr Investment property 2,500,000; Cr Fair value gain (P&L) 2,500,000.",
+        "No depreciation is charged under the fair value model.",
+        "SOFP: investment property Rs. 55,000,000. P&L: fair value gain Rs. 2,500,000.",
+        "Second check: 52,500,000 + 2,500,000 = 55,000,000 ✓."
+      ],
+      "final_answer": "Investment property Rs. 55,000,000; fair value gain Rs. 2,500,000 in profit or loss; no depreciation.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Kamal Industries Limited (year end 31 December) bought a building on 1 January 2021 for Rs. 40,000,000 (land Rs. 10,000,000; building Rs. 30,000,000 with a 30-year life, cost model) and used it as its head office. On 1 July 2026 it moved out and leased the building to tenants. It uses the fair value model for investment property. Fair value was Rs. 48,000,000 at 1 July 2026 and Rs. 46,000,000 at 31 December 2026. Give the journal entries and the effects on profit or loss and OCI for 2026.",
+      "solution_steps": [
+        "Depreciation = 30,000,000 ÷ 30 = 1,000,000 a year. For 1 Jan–30 Jun 2026: 500,000. Journal: Dr Depreciation 500,000; Cr Accumulated depreciation 500,000.",
+        "Carrying amount at 1 Jul 2026 = 40,000,000 − (5 × 1,000,000 + 500,000) = 34,500,000.",
+        "Transfer to investment property: the increase of 48,000,000 − 34,500,000 = 13,500,000 is an IAS 16 revaluation, credited to OCI. Journals: Dr Accumulated depreciation 5,500,000; Cr Building 5,500,000. Dr Investment property 48,000,000; Cr PPE (land 10,000,000 + building 24,500,000) 34,500,000; Cr Revaluation surplus (OCI) 13,500,000.",
+        "31 Dec 2026: the fall of 48,000,000 − 46,000,000 = 2,000,000 goes to profit or loss (fair value model). Journal: Dr Fair value loss (P&L) 2,000,000; Cr Investment property 2,000,000. No depreciation after transfer.",
+        "2026 totals: P&L = depreciation 500,000 + fair value loss 2,000,000 = 2,500,000 expense. OCI = +13,500,000.",
+        "Second check: 34,500,000 + 13,500,000 − 2,000,000 = 46,000,000 = closing fair value ✓."
+      ],
+      "final_answer": "2026: depreciation Rs. 500,000 and fair value loss Rs. 2,000,000 in profit or loss; revaluation surplus Rs. 13,500,000 in OCI; investment property Rs. 46,000,000 at year end.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Saba Motors Limited (year end 30 June) bought a three-floor building on 1 July 2023 for Rs. 60,000,000. Land is 20% of the value; the building has a 40-year life. The ground floor is the company's own showroom; floors 1 and 2 are leased to tenants. Each floor could be sold separately and they are equal in value. The company uses the fair value model for investment property and the cost model for PPE.\nFair value of the whole building: 30 June 2024 Rs. 66,000,000; 30 June 2025 Rs. 72,000,000; 30 June 2026 Rs. 75,000,000.\nOn 1 July 2025 the company took floor 1 back for its own use (a second showroom). The building's remaining useful life at that date was assessed at 32 years.\nCalculate the amounts for each year and the closing balances at 30 June 2026, with journal entries (Rs. '000).",
+      "solution_steps": [
+        "Initial split (Rs. '000): investment property (floors 1–2) = 60,000 × 2/3 = 40,000. PPE (ground floor) = 20,000: land 4,000, building 16,000; depreciation 16,000 ÷ 40 = 400 a year. Journal: Dr Investment property 40,000; Dr PPE land 4,000; Dr PPE building 16,000; Cr Bank 60,000.",
+        "2024: investment property fair value = 66,000 × 2/3 = 44,000, gain 4,000 to P&L (Dr IP 4,000; Cr FV gain 4,000). Ground floor depreciation 400.",
+        "2025: investment property fair value = 72,000 × 2/3 = 48,000, gain 4,000 to P&L. Ground floor depreciation 400.",
+        "1 Jul 2025, floor 1 moves from investment property to PPE: deemed cost = fair value 72,000 ÷ 3 = 24,000 (no gain, because fair value at 30 June 2025 already applies). Journal: Dr PPE (land 4,800; building 19,200) 24,000; Cr Investment property 24,000. Depreciation = 19,200 ÷ 32 = 600 a year; land is not depreciated.",
+        "2026: remaining investment property (floor 2) moves from 24,000 to 75,000 ÷ 3 = 25,000, gain 1,000 to P&L. Depreciation: ground floor 400 + floor 1 600 = 1,000.",
+        "Closing at 30 Jun 2026: investment property 25,000. PPE ground floor = 20,000 − 3 × 400 = 18,800; floor 1 = 24,000 − 600 = 23,400; total PPE 42,200.",
+        "Second check: 25,000 + 42,200 = 67,200. Original cost 60,000 + FV gains (4,000 + 4,000 + 1,000 = 9,000) − total depreciation (400 + 400 + 1,000 = 1,800) = 67,200 ✓."
+      ],
+      "final_answer": "At 30 June 2026: investment property Rs. 25,000,000; PPE Rs. 42,200,000. Fair value gains in P&L: Rs. 4,000,000 (2024), Rs. 4,000,000 (2025), Rs. 1,000,000 (2026).",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Depreciating investment property under the fair value model.",
+      "correct_way": "No depreciation under the fair value model; remeasure to fair value at each year end."
+    },
+    {
+      "mistake": "Taking fair value gains on investment property to OCI or revaluation surplus.",
+      "correct_way": "Fair value changes go to profit or loss."
+    },
+    {
+      "mistake": "Skipping depreciation up to the date of an OOP → IP transfer.",
+      "correct_way": "Depreciate under IAS 16 until the date of change in use, then revalue."
+    },
+    {
+      "mistake": "Taking the gain on an OOP → IP transfer to profit or loss.",
+      "correct_way": "Treat it as an IAS 16 revaluation: an increase goes to OCI (unless it reverses an earlier loss)."
+    },
+    {
+      "mistake": "Depreciating the land portion after an IP → OOP transfer.",
+      "correct_way": "Split deemed cost into land and building; depreciate only the building over its remaining life."
+    },
+    {
+      "mistake": "Treating the whole mixed-use building as one asset when the floors can be sold separately.",
+      "correct_way": "Split it: the let portion is IAS 40 and the own-use portion is IAS 16."
+    },
+    {
+      "mistake": "Leaving out the investment property note or the rental income disclosures.",
+      "correct_way": "Prepare the reconciliation and disclose the model, the valuer, rental income and direct expenses."
+    }
+  ],
+  "exam_tips": [
+    "Draw a timeline showing the use of each portion of the property; transfers happen only on a change in use.",
+    "Keep separate workings for the IP portion and the PPE portion of mixed-use buildings.",
+    "Remember the contrast: IAS 16 revaluation → OCI with depreciation; IAS 40 fair value → P&L without depreciation.",
+    "Spring 2026 Q2 had a 50% pass rate; most losses came from depreciation errors around transfers.",
+    "In combined questions, produce both a PPE note and an investment property note."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is investment property?",
+      "options": [
+        "A building used as the entity's head office",
+        "A building owned by the entity and leased to third parties under operating leases",
+        "Property held for sale by a property developer in its ordinary business",
+        "A building under construction for a customer"
+      ],
+      "answer": 1,
+      "explanation": "A building leased out to earn rentals is investment property. A head office is PPE, a developer's property for sale is inventory, and construction for a customer is under IFRS 15.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Under the IAS 40 fair value model, changes in fair value are recognised in:",
+      "options": [
+        "Profit or loss",
+        "Other comprehensive income",
+        "Revaluation surplus",
+        "Retained earnings directly"
+      ],
+      "answer": 0,
+      "explanation": "IAS 40 takes fair value changes to profit or loss. OCI and revaluation surplus belong to the IAS 16 revaluation model, and retained earnings are not credited directly.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Under the fair value model, investment property is:",
+      "options": [
+        "Depreciated straight line over 50 years",
+        "Depreciated for the building part only",
+        "Depreciated on the reducing balance",
+        "Not depreciated"
+      ],
+      "answer": 3,
+      "explanation": "There is no depreciation under the fair value model; fair value changes capture the change in value.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Investment property is initially measured at:",
+      "options": [
+        "Fair value",
+        "Market value at the year end",
+        "Cost, including transaction costs",
+        "Cost, excluding legal fees"
+      ],
+      "answer": 2,
+      "explanation": "Initial measurement is at cost, including transaction costs such as legal fees and transfer taxes. Fair value applies only after initial recognition.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A building is 60% let to tenants and 40% used by the owner as offices. The portions cannot be sold or leased separately. How is it classified?",
+      "options": [
+        "Entirely as investment property",
+        "Split 60% investment property and 40% PPE",
+        "Entirely as PPE, because the own-use portion is significant",
+        "As investment property if the fair value model is chosen"
+      ],
+      "answer": 2,
+      "explanation": "When portions cannot be sold separately, the property is investment property only if own use is insignificant. 40% is significant, so it is all PPE. A split is allowed only when the portions are separable, and the model chosen does not affect classification.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Under the fair value model, an owner-occupied property is transferred to investment property. How is the difference between its carrying amount and fair value at the transfer date treated?",
+      "options": [
+        "Always in profit or loss",
+        "Ignored",
+        "Credited to retained earnings",
+        "As an IAS 16 revaluation (an increase goes to OCI unless it reverses an earlier loss)"
+      ],
+      "answer": 3,
+      "explanation": "IAS 40 requires IAS 16 revaluation treatment for this transfer. It is not always profit or loss, it is not ignored, and it is not credited directly to retained earnings.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "When investment property carried at fair value is transferred to owner-occupied PPE, the deemed cost for IAS 16 is:",
+      "options": [
+        "Fair value at the date of change in use",
+        "The original cost",
+        "Last year's carrying amount less depreciation",
+        "Nil"
+      ],
+      "answer": 0,
+      "explanation": "Fair value at the date of change becomes the deemed cost. The original cost and old carrying amounts are no longer relevant, and nil has no basis.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An owner leases an office block to tenants and provides security and maintenance services that are insignificant to the arrangement. The building is:",
+      "options": [
+        "PPE",
+        "Investment property",
+        "Inventory",
+        "Partly PPE and partly investment property"
+      ],
+      "answer": 1,
+      "explanation": "Insignificant ancillary services do not change the classification, so it remains investment property. Significant services (as in a hotel) would make it owner-occupied.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "An entity changes from the cost model to the fair value model for investment property. This is:",
+      "options": [
+        "A change in accounting policy, allowed if it gives more relevant information and applied retrospectively",
+        "Never allowed",
+        "A change in accounting estimate",
+        "A prior period error"
+      ],
+      "answer": 0,
+      "explanation": "Choosing a measurement model is a policy, so changing it is a policy change under IAS 8. It is allowed, and it is not an estimate change or an error.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "At the date an office is transferred to investment property, its carrying amount is Rs. 34.5m and its fair value is Rs. 48m. There have been no earlier revaluation losses. How is the difference recognised?",
+      "options": [
+        "Rs. 13,500,000 in profit or loss",
+        "Rs. 8,000,000 in OCI",
+        "Rs. 13,500,000 in OCI",
+        "Rs. 48,000,000 in OCI"
+      ],
+      "answer": 2,
+      "explanation": "The increase of 48 − 34.5 = Rs. 13.5m is an IAS 16 revaluation credited to OCI. Profit or loss is wrong for an increase with no earlier loss, and the other amounts are incorrect.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A property developer starts leasing out a completed building that it had held as inventory (carrying amount Rs. 30m). Its fair value is Rs. 34m, and the developer uses the fair value model. How is the Rs. 4m difference treated?",
+      "options": [
+        "Rs. 4m in OCI",
+        "No gain is recognised",
+        "Rs. 4m credited to retained earnings",
+        "Rs. 4m gain in profit or loss"
+      ],
+      "answer": 3,
+      "explanation": "For an inventory to investment property transfer under the fair value model, the difference goes to profit or loss. OCI and retained earnings are wrong, and a gain is recognised.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Investment property with a fair value of Rs. 24m (land Rs. 4.8m) is taken into own use. Its remaining useful life is 32 years, from an original 40. What is the annual depreciation?",
+      "options": [
+        "Rs. 750,000",
+        "Rs. 600,000",
+        "Rs. 480,000",
+        "Rs. 505,263"
+      ],
+      "answer": 1,
+      "explanation": "(24m − 4.8m) ÷ 32 = Rs. 600,000. Rs. 750,000 depreciates the land, Rs. 480,000 uses the original 40-year life, and Rs. 505,263 uses 38 years.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 10,
+      "difficulty": "medium",
+      "question": "Shah Holdings Limited (year end 31 December 2026) uses the cost model for PPE and the fair value model for investment property.\n(a) Building A was bought on 1 January 2020 for Rs. 36,000,000 (land Rs. 6,000,000; building 30-year life) and used as offices. On 1 April 2026 the company moved out and leased it to tenants. Fair value was Rs. 40,000,000 at 1 April 2026 and Rs. 41,500,000 at 31 December 2026.\n(b) Building B was investment property with a fair value of Rs. 25,000,000 at 1 January 2026. On 1 July 2026 the company began using it as a showroom. Fair value at 1 July 2026 was Rs. 26,000,000 (land 20%), and its remaining useful life was 26 years.\nExplain the accounting for both buildings in 2026, with amounts and journal entries.",
+      "model_answer": "**(a) Building A: owner-occupied → investment property**\n- Depreciation to the transfer date: 30,000,000 ÷ 30 × 3/12 = **250,000** (Dr Depreciation; Cr Accumulated depreciation).\n- Carrying amount at 1 April 2026 = 36,000,000 − (6 × 1,000,000 + 250,000) = **29,750,000**.\n- The difference at transfer is an IAS 16 revaluation: 40,000,000 − 29,750,000 = **10,250,000 to OCI**. Journal: Dr Investment property 40,000,000; Dr Accumulated depreciation 6,250,000; Cr PPE 36,000,000; Cr Revaluation surplus 10,250,000.\n- At 31 December: gain 41,500,000 − 40,000,000 = **1,500,000 to P&L**, with no depreciation (Dr Investment property; Cr FV gain).\n\n**(b) Building B: investment property → owner-occupied**\n- Fair value gain to the date of change: 26,000,000 − 25,000,000 = **1,000,000 to P&L**.\n- Deemed cost = **26,000,000**. Journal: Dr PPE 26,000,000; Cr Investment property 26,000,000.\n- Land (20% = 5,200,000) is not depreciated. Depreciation = 20,800,000 ÷ 26 × 6/12 = **400,000** (Dr Depreciation; Cr Accumulated depreciation).",
+      "marking_points": [
+        {
+          "point": "A: depreciation to transfer date Rs. 250,000",
+          "marks": 1
+        },
+        {
+          "point": "A: carrying amount Rs. 29,750,000",
+          "marks": 1
+        },
+        {
+          "point": "A: Rs. 10,250,000 to OCI as IAS 16 revaluation",
+          "marks": 1
+        },
+        {
+          "point": "A: year-end gain Rs. 1,500,000 to P&L, no depreciation",
+          "marks": 1
+        },
+        {
+          "point": "A: journal entries",
+          "marks": 1
+        },
+        {
+          "point": "B: FV gain Rs. 1,000,000 to P&L before transfer",
+          "marks": 1
+        },
+        {
+          "point": "B: deemed cost Rs. 26,000,000",
+          "marks": 1
+        },
+        {
+          "point": "B: land excluded from depreciation",
+          "marks": 1
+        },
+        {
+          "point": "B: depreciation Rs. 400,000 for 6 months",
+          "marks": 1
+        },
+        {
+          "point": "B: journal entries",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Define investment property and give four examples of property that is NOT investment property, with the standard that applies to each.",
+      "model_answer": "**Investment property** is land or buildings (or part of a building) held to earn rentals or for capital appreciation, or both, rather than for use in production or administration, or for sale in the ordinary course of business.\n\n**Not investment property:**\n1. Owner-occupied property such as a head office or factory: **IAS 16**.\n2. Property leased to the entity's own employees: owner-occupied, **IAS 16**.\n3. Property held for sale in the ordinary course of business by a developer: **IAS 2**.\n4. Property being built for a customer under a contract: **IFRS 15**.",
+      "marking_points": [
+        {
+          "point": "Definition of investment property",
+          "marks": 1
+        },
+        {
+          "point": "Owner-occupied property: IAS 16",
+          "marks": 1
+        },
+        {
+          "point": "Property leased to employees: IAS 16",
+          "marks": 1
+        },
+        {
+          "point": "Property held for sale: IAS 2",
+          "marks": 1
+        },
+        {
+          "point": "Property built for a customer: IFRS 15",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 12,
+      "difficulty": "hard",
+      "question": "Prepare the investment property note of Pearl Developers Limited for the year ended 30 June 2026 (fair value model), in Rs. '000, with the other required disclosures. Data:\n- Fair value at 1 July 2025: 80,000.\n- 1 October 2025: a property was bought for 20,000, plus transaction costs of 800.\n- 1 March 2026: a property carried at 15,000 was sold for 16,200, with selling costs of 200.\n- 1 April 2026: an owner-occupied office (carrying amount 9,000) was transferred to investment property at its fair value of 12,000.\n- Fair value of all investment property at 30 June 2026: 103,500.\n- Rental income was 9,000. Direct operating expenses were 1,200 on let properties and 300 on vacant properties.\n- Valuations were done by an independent valuer.",
+      "model_answer": "**Note: Investment property (fair value model)**\n\n| Rs. '000 | |\n|---|---|\n| Fair value at 1 July 2025 | 80,000 |\n| Acquisitions (20,000 + 800 transaction costs) | 20,800 |\n| Transfer from owner-occupied property | 12,000 |\n| Disposals | (15,000) |\n| Net gain from fair value adjustments (balancing figure) | 5,700 |\n| **Fair value at 30 June 2026** | **103,500** |\n\n**Other amounts and disclosures**\n- Gain on disposal = (16,200 − 200) − 15,000 = **1,000** (profit or loss).\n- On transfer of the office, 12,000 − 9,000 = **3,000** was credited to OCI as an IAS 16 revaluation.\n- The **fair value model** is used; fair values were determined by an **independent qualified valuer**.\n- Amounts in profit or loss: rental income **9,000**; direct operating expenses on let properties **(1,200)**; on vacant properties **(300)**; fair value gain **5,700**; gain on disposal **1,000**.",
+      "marking_points": [
+        {
+          "point": "Opening fair value",
+          "marks": 1
+        },
+        {
+          "point": "Acquisitions including transaction costs 20,800",
+          "marks": 1
+        },
+        {
+          "point": "Disposal derecognised at carrying amount 15,000",
+          "marks": 1
+        },
+        {
+          "point": "Gain on disposal 1,000 to P&L",
+          "marks": 1
+        },
+        {
+          "point": "Transfer in at fair value 12,000",
+          "marks": 1
+        },
+        {
+          "point": "OCI 3,000 on transfer (IAS 16 revaluation)",
+          "marks": 1
+        },
+        {
+          "point": "Fair value gain 5,700 calculated",
+          "marks": 2
+        },
+        {
+          "point": "Closing fair value 103,500",
+          "marks": 1
+        },
+        {
+          "point": "Model and independent valuer disclosed",
+          "marks": 1
+        },
+        {
+          "point": "Rental income and direct expenses (let and vacant)",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliation format",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between investment property and PPE?",
+    "If we rent a building to our own staff, is it investment property?",
+    "Do we depreciate investment property?",
+    "Why do fair value gains go to P&L here but to OCI under IAS 16?",
+    "Part of the building is ours and part is rented. What do I do?",
+    "How do I account for moving our office out and renting it?",
+    "What's the deemed cost when we take a rented property back?",
+    "Do transaction costs get capitalised if we use fair value?",
+    "What goes in the investment property note?",
+    "Can we switch from the cost model to fair value?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Transfers between owner-occupied and investment property under the fair value model, mixed-use split, land/building apportionment, journal entries (50% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Investment property note under the fair value model alongside the PPE revaluation note, including a mixed-use building (45% pass; combined with IAS 16)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Investment property held by a lessee as a right-of-use asset (S1) relies on IFRS 16, which is not in the CAF 1 syllabus; it is mentioned only for completeness.",
+    "The disclosure list in S7 is a CAF-level selection of IAS 40 disclosures, not the complete list.",
+    "Fair value measurement during construction (S3) depends on whether fair value can be measured reliably; this was not explored further.",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

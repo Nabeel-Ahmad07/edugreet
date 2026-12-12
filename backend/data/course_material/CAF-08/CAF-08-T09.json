@@ -1,0 +1,587 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T09",
+  "order": 9,
+  "section": "B",
+  "title": "Fraud (ISA 240)",
+  "standards": [
+    "ISA 240"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.e.1 (P2/T2): Define fraud and error and explain how they differ",
+    "B.e.2 (P2/T2): Discuss the types of fraud",
+    "B.e.3 (P2/T2): Discuss what management, those charged with governance and the external auditor are each responsible for regarding fraud",
+    "B.e.4 (P2/T2): Discuss the auditor's risk assessment procedures for fraud",
+    "B.e.5 (P2/T2): Discuss how the auditor responds to fraud risk at the financial statement level",
+    "B.e.6 (P2/T2): Identify fraud risk factors in simple scenarios"
+  ],
+  "summary": "This topic covers ISA 240: fraud versus error, fraudulent financial reporting and misappropriation of assets, the fraud triangle and fraud risk factors (Appendix 1), the responsibilities of management, TCWG and auditors, fraud risk assessment procedures including the presumed revenue risk and management override, specific responses, circumstances indicating possible fraud (Appendix 3), and communication, including whistle-blower allegations. Both 2026 papers penalised generic answers that did not use the scenario's facts.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Fraud and error",
+      "content": "**Misstatements** in financial statements can arise from **fraud or error**. The difference is **intention**.\n\n- **Error**: an **unintentional** misstatement, for example a mistake in gathering or processing data, an incorrect estimate from oversight, or a mistake in applying an accounting policy.\n- **Fraud**: an **intentional** act by one or more individuals among management, TCWG, employees or third parties, involving **deception** to obtain an unjust or illegal advantage.\n\n**Two types of fraud relevant to the auditor**\n\n| Type | Meaning | Examples |\n|---|---|---|\n| **Fraudulent financial reporting** | Intentional misstatements or omissions designed to **deceive users** | Recording fictitious sales; manipulating estimates (provisions, impairment); hiding liabilities; improper revenue cut-off; misapplying accounting policies; omitting disclosures of related-party transactions |\n| **Misappropriation of assets** | **Theft** of the entity's assets, often by employees in small amounts, but sometimes by management in larger amounts | Embezzling receipts; stealing inventory; paying fictitious suppliers or 'ghost employees'; using company assets for personal purposes; diverting supplier payments to a fraudster's bank account |\n\n**Why fraud is harder to detect than error**\n\n- It is **deliberately concealed**: forged documents, collusion between staff or with outsiders, deliberate failure to record transactions, and false explanations to the auditor.\n- **Management fraud** is harder still, because management can **override controls** that otherwise appear to be working.\n\n**The auditor does not make legal determinations** of whether fraud has actually occurred. The auditor is concerned with fraud that causes a **material misstatement** in the financial statements.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The fraud triangle and fraud risk factors",
+      "content": "Fraud usually involves three conditions, known as the **fraud triangle**:\n\n1. **Incentive or pressure** to commit fraud.\n2. A perceived **opportunity** to commit it.\n3. **Attitude or rationalisation**: the ability to justify the act.\n\n**Fraud risk factors** are events or conditions indicating these conditions. ISA 240 Appendix 1 gives examples.\n\n**Fraudulent financial reporting**\n\n| Condition | Examples |\n|---|---|\n| **Incentive/pressure** | Profit targets or analysts' expectations; **bonuses** linked to profit; loan **covenants** close to breach; plans to list or raise finance; falling demand or intense competition; personal guarantees of directors' debts |\n| **Opportunity** | **Domination** of management by one person or a small group; weak oversight by TCWG; **complex** transactions or significant estimates; significant related-party transactions; weak IT controls, for example **one person with unrestricted ERP access** |\n| **Attitude/rationalisation** | Disregard for controls; history of breaking laws; management's **dismissive attitude to misstatements** (\"they're not material, everyone adjusts\"); strained relationship with the auditor |\n\n**Misappropriation of assets**\n\n| Condition | Examples |\n|---|---|\n| **Incentive/pressure** | Personal financial problems; dissatisfaction with pay or expected redundancy |\n| **Opportunity** | Large amounts of **cash** or easily portable, valuable inventory; weak **segregation of duties**; poor reconciliations; weak supplier master-file controls |\n| **Attitude** | Tolerance of petty theft; ignoring the need to monitor risks |\n\n**Spring 2026 examiners' comments:** students named fraud risks without explaining **why the facts** created them, for example **how exclusive ERP access enables fictitious entries**, or what the CFO's remarks about uncorrected misstatements suggested about **rationalisation**.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Responsibilities for preventing and detecting fraud",
+      "content": "**Management and those charged with governance**\n\n- Have the **primary responsibility** for the **prevention and detection** of fraud.\n- Management should set a culture of **honesty and ethical behaviour**, with strong internal controls (segregation of duties, authorisation, reconciliations, IT access controls).\n- TCWG **oversee** management, including the risk that management overrides controls or exerts inappropriate influence over financial reporting (for example by managing earnings).\n\n**The external auditor**\n\n- Is responsible for obtaining **reasonable assurance** that the financial statements **as a whole** are free from material misstatement, **whether caused by fraud or error**.\n- Must maintain **professional scepticism** throughout, recognising that fraud could exist despite past experience of management's honesty.\n- Must identify and assess **fraud risks**, design **responses**, and **communicate** findings appropriately.\n\n**Inherent limitations**\n\nBecause of the nature of fraud (concealment, collusion and forgery), there is an **unavoidable risk** that some material misstatements due to fraud will not be detected, even when the audit is properly planned and performed in line with the ISAs.\n\n- The risk of not detecting **fraud** is higher than for **error**.\n- The risk of not detecting **management fraud** is higher than for **employee fraud**.\n\nHowever, the auditor **cannot use these limitations as an excuse** for not obtaining persuasive evidence.\n\n**Documents and records:** unless there is reason to believe otherwise, the auditor may accept records and documents as **genuine**. If conditions suggest a document may not be authentic, or has been changed, the auditor must **investigate further** (for example by confirming directly with a third party, or using an expert).",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Risk assessment procedures for fraud",
+      "content": "When performing risk assessment procedures (ISA 315, T08), the auditor performs **fraud-specific** procedures.\n\n**1. Engagement team discussion.** Discuss how and where the financial statements may be susceptible to material misstatement due to fraud, including how **management** could commit and conceal fraudulent financial reporting, and how assets could be misappropriated. Set aside beliefs that management is honest.\n\n**2. Inquiries**\n\n- **Management**: its assessment of the risk of fraud; its process for identifying and responding to fraud risks; any actual, suspected or alleged fraud; and its communications with TCWG and employees on ethical behaviour.\n- **TCWG**: how they oversee management's processes; whether they know of any fraud.\n- **Internal audit**: its view of fraud risks, and any fraud it has found.\n- **Others** in the entity (for example sales staff, in-house legal counsel, the ethics officer, people handling complex or unusual transactions).\n\n**3. Analytical procedures.** Look for **unusual or unexpected relationships** that may indicate fraud, especially in **revenue** (for example sales rising sharply in the last week of the year, or margins out of line with the industry).\n\n**4. Evaluate fraud risk factors** (the fraud triangle, S2) and other information.\n\n**Two presumed or always-present risks**\n\n- **Revenue recognition**: there is a **rebuttable presumption** that there are risks of fraud in revenue recognition. The auditor evaluates which types of revenue or assertions give rise to them. If the presumption is rebutted (for example a single type of simple rental income), the reasons are documented.\n- **Management override of controls**: present in **all** entities and treated as a **significant risk**. Specific procedures are always required (S5).\n\n**Assessed fraud risks are significant risks.** The auditor must understand the related controls.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Responses to assessed fraud risks",
+      "content": "**Overall responses at the financial statement level**\n\n- **Assign and supervise staff** with the knowledge, skill and ability appropriate to the fraud risk; use **experts** (for example forensic or IT specialists) where needed.\n- **Evaluate accounting policies**: whether management's selection and application of policies, especially those involving subjective measurement and complex transactions, may indicate fraudulent financial reporting through earnings management.\n- Incorporate an element of **unpredictability** in the selection of the nature, timing and extent of procedures: for example testing accounts or items below the usual thresholds, changing the timing, using different sampling methods, or visiting locations **unannounced**.\n\n**Responses at the assertion level**\n\nChange the **nature** (more reliable, external evidence; physical observation), **timing** (at or near the year end) and **extent** (larger samples, data analytics on whole populations) of procedures. Examples: confirming the terms of sales with customers, including side agreements; inspecting inventory without warning.\n\n**Procedures always required for management override**\n\n1. **Test the appropriateness of journal entries** and other adjustments: entries made at the year end, by unusual users, to unusual accounts, with round amounts, or posted outside normal working hours.\n2. **Review accounting estimates for bias**, including a retrospective review of last year's estimates against actual outcomes.\n3. For **significant transactions outside the normal course of business** or that appear unusual, evaluate whether their **business rationale** suggests they were entered into to commit fraud or conceal misappropriation.\n\n**Autumn 2026 Q8(b) (5 marks):** a whistle-blower alleged procurement fraud. Examiners wanted **specific** responses: **experienced staff**, **unpredictability**, **journal entry testing**, and consideration of **management override**, plus targeted procurement procedures (supplier master-file review, bank details changes, related-party checks). General descriptions of fraud responsibilities did not score.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Circumstances that indicate possible fraud",
+      "content": "ISA 240 Appendix 3 gives examples of circumstances during the audit that may indicate fraud. The auditor stays alert to them and follows them up.\n\n**Discrepancies in the accounting records**\n\n- Transactions not recorded completely or promptly, or recorded incorrectly (amount, period, classification or authorisation).\n- Unsupported or **unauthorised balances or transactions**.\n- **Last-minute adjustments** that significantly affect results.\n- Evidence of employees' access to systems and records that is **inconsistent with their duties**.\n- Tips or complaints (for example from a **whistle-blower**) about alleged fraud.\n\n**Conflicting or missing evidence**\n\n- **Missing documents**, or only photocopies or altered documents available when originals are expected.\n- **Significant unexplained items** in reconciliations.\n- Unusual balance sheet changes, or changes in trends or key ratios.\n- **Inconsistent, vague or implausible** responses from management or employees.\n- Unusual discrepancies between records and **confirmation replies**.\n- Many **credit entries** to receivables, or missing inventory or physical assets of significant size.\n- Data that cannot be retrieved, or IT changes not in line with procedures.\n\n**Problematic or unusual relationships between the auditor and management**\n\n- **Denial of access** to records, facilities, certain employees, customers, vendors or others.\n- Undue **time pressure** imposed by management to resolve complex issues.\n- Complaints about the conduct of the audit, or **intimidation** of team members.\n- Unusual **delays** in providing requested information.\n- Unwillingness to allow the auditor to **meet privately with TCWG**.\n\n**Response:** evaluate the implications, perform additional procedures, reconsider the reliability of evidence and representations already obtained, and consider communication and reporting (S7).",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Communication, reporting and withdrawal",
+      "content": "**Communication with management**\n\nIf the auditor has identified fraud, or obtained information indicating that fraud may exist, the auditor communicates it **on a timely basis** to the **appropriate level of management** (one level above the people involved, where possible).\n\n**Communication with TCWG**\n\nThe auditor communicates with **TCWG** (unless all of them are involved in managing the entity) if fraud is identified or suspected involving:\n\n- **management**,\n- **employees with significant roles in internal control**, or\n- **others**, where the fraud results in a material misstatement.\n\n**Reporting to authorities**\n\nThe auditor determines whether there is a **responsibility to report** to a party outside the entity (for example a regulator, under anti-money-laundering law, or under the Companies Act). The duty of **confidentiality** may be overridden by law or regulation, and legal advice may be needed.\n\n**Whistle-blower allegations (Autumn 2026 Q8(a))**\n\n- Allegations are information indicating possible fraud and must be **evaluated and addressed**.\n- **Confidentiality** of the whistle-blower's **identity** can be protected. It is **not** a reason to **withhold the allegations** from TCWG or to avoid investigating them.\n- Examiners criticised students who discussed **audit report implications** when the requirement **excluded** them.\n\n**Effect on the audit**\n\n- **Re-evaluate** the risk assessment, the reliability of representations, and other evidence.\n- Consider whether the misstatement is **material**, and its effect on the **opinion** (T20).\n- **Written representations**: management confirms that it has disclosed all known or suspected fraud (T18).\n\n**Withdrawal.** If exceptional circumstances bring into question the auditor's ability to continue (for example management does not take appropriate action on fraud, even if not material), the auditor considers **withdrawing** where the law allows, discusses this with management and TCWG, and considers any reporting duty.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Answering fraud scenario questions",
+      "content": "Fraud questions in 2026 were worth 5 to 9 marks. The key skill is **linking facts to fraud conditions**.\n\n**Requirement: \"Identify and explain fraud risk factors\" (Spring 2026 Q2, 9 marks)**\n\nFor each fact:\n\n1. **Quote or point to the fact** in the scenario.\n2. **Classify** it: incentive or pressure, opportunity, or attitude or rationalisation; and fraudulent reporting or misappropriation.\n3. **Explain how** it could lead to fraud, and which **balance** could be misstated.\n\n> \"The finance manager alone has administrator rights in the ERP system (**fact**). This is an **opportunity**, because she could create **fictitious journal entries or suppliers** and approve them herself without detection, overstating revenue or diverting payments (**how**).\"\n\n> \"The CFO said last year's uncorrected misstatements 'don't matter because they're below materiality' (**fact**). This suggests an **attitude or rationalisation** that small manipulations are acceptable, increasing the risk of deliberate misstatement (**how**).\"\n\n**Requirement: \"Responses\" or \"procedures\"**\n\nMake them **specific to the risk**, not generic. For a procurement fraud allegation:\n\n- review changes to **supplier bank details** and new suppliers added near the allegation date,\n- match supplier addresses and bank accounts against **employee** records,\n- test payments to the allegedly fictitious suppliers back to goods received notes and **physical receipt**,\n- perform **journal entry testing** for entries by the purchasing team, and\n- assign **experienced staff**, and perform some work **unannounced**.\n\n**Common mistakes:** listing the fraud triangle without facts; giving one-line answers; discussing matters the requirement excludes (for example the audit report); generic answers such as \"send confirmations\" with no link to the risk.",
+      "source_ids": [
+        "R6",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Fraud",
+      "definition": "An intentional act involving deception to obtain an unjust or illegal advantage."
+    },
+    {
+      "term": "Error",
+      "definition": "An unintentional misstatement in the financial statements."
+    },
+    {
+      "term": "Fraudulent financial reporting",
+      "definition": "Intentional misstatements or omissions in the FS designed to deceive users."
+    },
+    {
+      "term": "Misappropriation of assets",
+      "definition": "Theft of an entity's assets, such as cash, inventory or funds via fictitious suppliers."
+    },
+    {
+      "term": "Fraud triangle",
+      "definition": "Incentive or pressure, opportunity, and attitude or rationalisation: the conditions usually present when fraud occurs."
+    },
+    {
+      "term": "Fraud risk factors",
+      "definition": "Events or conditions indicating an incentive or pressure, an opportunity, or an attitude to commit fraud."
+    },
+    {
+      "term": "Management override of controls",
+      "definition": "Management's ability to circumvent controls that otherwise appear effective; a significant risk in all audits."
+    },
+    {
+      "term": "Presumed revenue fraud risk",
+      "definition": "The rebuttable presumption in ISA 240 that there are fraud risks in revenue recognition."
+    },
+    {
+      "term": "Unpredictability",
+      "definition": "Varying the nature, timing or extent of procedures in ways the client cannot anticipate."
+    },
+    {
+      "term": "Journal entry testing",
+      "definition": "Examining journal entries and adjustments for signs of manipulation, such as year-end, unusual or round-sum entries."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Fraud triangle",
+      "content": "**Incentive/Pressure** + **Opportunity** + **Attitude/Rationalisation** → higher fraud risk",
+      "when_to_use": "Identifying fraud risk factors."
+    },
+    {
+      "name": "Explaining a fraud risk factor",
+      "content": "**Fact** → **Condition** (incentive / opportunity / attitude) → **How** fraud could occur → **Balance or assertion** affected",
+      "when_to_use": "Spring 2026-style questions."
+    },
+    {
+      "name": "Procedures always required for management override",
+      "content": "1. Test journal entries and other adjustments\n2. Review estimates for bias (including a retrospective review)\n3. Evaluate the business rationale of significant unusual transactions",
+      "when_to_use": "Any fraud response question."
+    },
+    {
+      "name": "Overall responses to fraud risk",
+      "content": "Experienced staff and experts • Evaluate accounting policies • Unpredictability",
+      "when_to_use": "Financial-statement-level fraud responses."
+    },
+    {
+      "name": "Communication ladder",
+      "content": "Appropriate level of management → TCWG (if management or key staff are involved, or the fraud is material) → Authorities (if required by law) → Consider withdrawal",
+      "when_to_use": "Reporting fraud."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "During the audit of Sunrise Garments Limited, the following are found: (a) a clerk posted a Rs. 250,000 invoice twice by mistake; (b) the sales manager recorded Rs. 30 million of sales in June for goods dispatched in July, to meet his bonus target; (c) a storekeeper took 200 shirts home and adjusted the stock records. Classify each as error, fraudulent financial reporting or misappropriation of assets, and state the audit action.",
+      "solution_steps": [
+        "(a) Error: unintentional duplication. Action: propose a correcting adjustment, and check whether the duplicate-invoice control is working.",
+        "(b) Fraudulent financial reporting: deliberate wrong cut-off to meet a bonus (incentive). Action: extend cut-off testing, consider wider manipulation, communicate with an appropriate level of management and with TCWG (a manager with a significant role is involved), and reassess the reliability of representations.",
+        "(c) Misappropriation of assets: theft concealed by falsifying records. Action: extend inventory counts and reconciliations for that store, assess materiality, and communicate to management.",
+        "In all cases, evaluate whether the misstatements are material individually or in aggregate, and the implications for the risk assessment."
+      ],
+      "final_answer": "(a) Error; (b) fraudulent financial reporting; (c) misappropriation of assets. Each needs an adjustment or follow-up procedures and the right level of communication.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Planning notes for Orbit Telecom Limited state:\n- The CEO and CFO each receive a bonus of 20% of salary if profit grows by more than 15%.\n- The CFO alone has 'super-user' access to the ERP system and can create and approve journal entries.\n- In last year's audit, the CFO said uncorrected misstatements 'don't matter, every company adjusts its numbers a bit.'\n- The company will apply for a large bank loan after the year end.\nIdentify and explain the fraud risk factors.",
+      "solution_steps": [
+        "Profit-linked bonus: an incentive or pressure. Management gains personally from higher profit, so it has a motive to overstate revenue or understate expenses (fraudulent financial reporting).",
+        "Planned bank loan: a further pressure to show strong results and a healthy financial position to the bank, for example by window dressing liabilities or overstating assets.",
+        "CFO's sole super-user access: an opportunity. The CFO can create and approve journal entries without segregation of duties, so fictitious entries (for example false revenue or capitalised expenses) could be posted and concealed. This is also a management override risk.",
+        "CFO's comment: attitude or rationalisation. A dismissive view of misstatements suggests he may justify deliberate manipulation as normal practice.",
+        "Overall: all three elements of the fraud triangle are present, so the fraud risk is high, especially in revenue and estimates.",
+        "Action: treat it as a significant risk; perform journal entry testing focused on CFO entries and the year end; test revenue cut-off; review estimates for bias; assign experienced staff; communicate the access control weakness to TCWG."
+      ],
+      "final_answer": "Incentive (bonus, bank loan), opportunity (CFO's unrestricted ERP access) and rationalisation (the CFO's attitude to misstatements) are all present: a high fraud risk needing targeted responses.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "During the audit of Delta Engineering Limited, an anonymous e-mail from an employee alleges that the procurement manager has created three fake suppliers and has been approving payments to them for a year. The employee asks that their identity be kept secret. The CEO, a close friend of the procurement manager, asks the audit team 'not to waste time on rumours' and not to mention the e-mail to the audit committee. Identify the issues and state the auditor's responsibilities and procedures.",
+      "solution_steps": [
+        "Issue 1: an allegation of possible misappropriation of assets through fictitious suppliers. This is information indicating possible fraud and must be evaluated, not ignored.",
+        "Issue 2: management (the CEO) is trying to restrict the auditor and to stop communication with TCWG. This is an intimidation threat and a possible management override or collusion risk, and it calls into question the reliability of management's representations.",
+        "Issue 3: whistle-blower confidentiality. The employee's identity can be protected, but confidentiality does not justify withholding the allegation from TCWG.",
+        "Procedures: review the supplier master file for new suppliers and changes to bank details; compare supplier bank accounts, addresses and phone numbers with employee records; vouch payments to the three suppliers to purchase orders, goods received notes and physical evidence of goods; confirm with the suppliers (check that they exist through registries); test journal entries by the procurement team; use forensic specialists if needed; perform some work unannounced.",
+        "Communication: report the allegation to the audit committee (TCWG), without naming the whistle-blower; communicate with appropriate management not involved; consider any legal duty to report to authorities.",
+        "Effect on the audit: re-evaluate the fraud risk assessment, the reliability of the CEO's representations and the related controls. If fraud is confirmed and material, consider the opinion; if management obstructs the audit, consider withdrawal where allowed. Document everything."
+      ],
+      "final_answer": "The allegation must be investigated with targeted procurement procedures, and reported to the audit committee while protecting the whistle-blower's identity. The CEO's pressure must be resisted and escalated; the auditor must reassess management's reliability and consider withdrawal if obstructed.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Naming fraud risk factors without explaining how the facts create them.",
+      "correct_way": "Link each fact to a fraud triangle condition and explain how fraud could occur."
+    },
+    {
+      "mistake": "Giving general fraud responsibilities instead of specific responses.",
+      "correct_way": "Give targeted procedures: journal entry testing, unpredictability, experienced staff, specific tests for the risk area."
+    },
+    {
+      "mistake": "Saying the auditor is responsible for detecting all fraud.",
+      "correct_way": "The auditor seeks reasonable assurance about material misstatement; management and TCWG have primary responsibility."
+    },
+    {
+      "mistake": "Withholding whistle-blower allegations from TCWG because of confidentiality.",
+      "correct_way": "Protect the identity, but communicate the allegations and investigate them."
+    },
+    {
+      "mistake": "Discussing audit report implications when the requirement excludes them.",
+      "correct_way": "Answer only what is asked."
+    },
+    {
+      "mistake": "Forgetting that management override is a risk in every audit.",
+      "correct_way": "Always plan journal entry testing, an estimates review and an evaluation of unusual transactions."
+    }
+  ],
+  "exam_tips": [
+    "Learn the three management override procedures; they earn marks in almost any fraud response question.",
+    "Use the fraud triangle as headings to organise an answer on fraud risk factors.",
+    "Always say who should be informed (management, TCWG, authorities) and why.",
+    "Spring 2026 Q2 and Autumn 2026 Q8(b): marks were lost on generic answers. Every point needs a fact from the scenario."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The main difference between fraud and error is:",
+      "options": [
+        "The size of the misstatement",
+        "Whether the act was intentional",
+        "Who discovers it",
+        "Which account is affected"
+      ],
+      "answer": 1,
+      "explanation": "Fraud is intentional; error is unintentional. Size, discoverer and account do not define the difference.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Primary responsibility for preventing and detecting fraud lies with:",
+      "options": [
+        "The external auditor",
+        "The internal auditor only",
+        "The SECP",
+        "Management and those charged with governance"
+      ],
+      "answer": 3,
+      "explanation": "Management and TCWG are primarily responsible. The external auditor seeks reasonable assurance; internal audit and regulators support but do not hold primary responsibility.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The three elements of the fraud triangle are:",
+      "options": [
+        "Incentive or pressure, opportunity, and attitude or rationalisation",
+        "Planning, testing and reporting",
+        "Inherent, control and detection risk",
+        "Integrity, objectivity and confidentiality"
+      ],
+      "answer": 0,
+      "explanation": "The fraud triangle is incentive or pressure, opportunity, and attitude or rationalisation. The others are audit stages, audit risk components and ethical principles.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which of the following is an example of misappropriation of assets?",
+      "options": [
+        "Overstating revenue",
+        "Understating provisions",
+        "An employee stealing inventory",
+        "Leaving out a related-party disclosure"
+      ],
+      "answer": 2,
+      "explanation": "Theft of inventory is misappropriation. The other options are fraudulent financial reporting.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "ISA 240 contains a rebuttable presumption that there are fraud risks in:",
+      "options": [
+        "Payroll",
+        "Property, plant and equipment",
+        "Revenue recognition",
+        "Share capital"
+      ],
+      "answer": 2,
+      "explanation": "ISA 240 presumes fraud risks in revenue recognition. The other areas have no such presumption.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "The risk of management override of controls is:",
+      "options": [
+        "Present in all entities, and specific procedures are always required",
+        "Relevant only for listed companies",
+        "Relevant only when controls are weak",
+        "Never a significant risk"
+      ],
+      "answer": 0,
+      "explanation": "ISA 240 treats management override as a significant risk in every audit. It is not limited to listed entities or weak controls.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which procedure responds specifically to the risk of management override?",
+      "options": [
+        "Sending confirmations to customers only",
+        "Counting petty cash",
+        "Agreeing share capital to the register",
+        "Testing the appropriateness of journal entries and other adjustments"
+      ],
+      "answer": 3,
+      "explanation": "Journal entry testing is one of the required override procedures. The others are routine procedures not aimed at override.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which of the following adds unpredictability to audit procedures?",
+      "options": [
+        "Performing exactly the same procedures as last year",
+        "Visiting locations unannounced or testing items below the usual thresholds",
+        "Telling the client in advance which items will be tested",
+        "Reducing sample sizes"
+      ],
+      "answer": 1,
+      "explanation": "Unannounced visits and testing below thresholds are unpredictable. Repeating last year's work or telling the client in advance is predictable, and smaller samples reduce assurance.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which of the following is an example of attitude or rationalisation?",
+      "options": [
+        "The CFO says small misstatements 'don't matter, everyone does it'",
+        "Weak segregation of duties",
+        "A profit-linked bonus scheme",
+        "A loan covenant close to breach"
+      ],
+      "answer": 0,
+      "explanation": "Dismissing misstatements as normal is rationalisation. Weak segregation is an opportunity; bonuses and covenants are incentives or pressures.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A whistle-blower alleges fraud and asks for confidentiality. The CEO asks the auditor not to tell the audit committee. The auditor should:",
+      "options": [
+        "Ignore the allegation",
+        "Tell management who the whistle-blower is",
+        "Stop the audit immediately",
+        "Investigate the allegation, protect the whistle-blower's identity, and communicate the allegation to TCWG"
+      ],
+      "answer": 3,
+      "explanation": "Confidentiality protects the identity but does not justify withholding the allegation from TCWG. Ignoring it, revealing the identity or stopping immediately are inappropriate.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "The auditor suspects fraud involving senior management. To whom should it be communicated?",
+      "options": [
+        "Only junior staff",
+        "Only the media",
+        "Those charged with governance, and authorities if required by law",
+        "No one"
+      ],
+      "answer": 2,
+      "explanation": "Fraud involving management must be communicated to TCWG, with reporting to authorities where law requires. Juniors, the media or silence are inappropriate.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "The auditor's responsibility in relation to fraud is to:",
+      "options": [
+        "Detect all fraud",
+        "Obtain reasonable assurance that the FS as a whole are free from material misstatement, whether due to fraud or error",
+        "Take no responsibility at all",
+        "Report only fraud that management has discovered"
+      ],
+      "answer": 1,
+      "explanation": "ISA 240 and ISA 200 require reasonable assurance about material misstatement from fraud or error. Detecting all fraud is impossible, and the other options understate the duty.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 9,
+      "difficulty": "medium",
+      "question": "Planning notes for Star Logistics Limited (year end 30 June 2026) show:\n1. Directors' bonuses are 5% of profit before tax; profit is expected to fall because of higher fuel prices.\n2. The company is negotiating a merger, and the valuation will be based on this year's results.\n3. The accountant alone records, approves and pays supplier invoices, and also reconciles the bank account.\n4. The managing director dominates board decisions; the audit committee meets rarely.\n5. At last year's closing meeting, the finance director said uncorrected misstatements were 'immaterial noise'.\n6. Large amounts of diesel are held at remote depots with no regular stock counts.\nIdentify and explain the fraud risk factors.",
+      "model_answer": "1. **Bonuses based on PBT, with profit expected to fall:** an **incentive or pressure** for directors to overstate profit (for example by under-providing expenses or recognising revenue early), so that bonuses are protected.\n2. **Merger valuation based on results:** a strong **pressure** to inflate results and net assets to obtain a better price. This is a fraudulent financial reporting risk.\n3. **Accountant with incompatible duties:** an **opportunity**. With no segregation of duties, the accountant could create fictitious invoices, pay them to himself, and hide it through the bank reconciliation (misappropriation of assets).\n4. **Domination by the MD and weak audit committee:** an **opportunity** for **management override**, with little oversight to challenge manipulation.\n5. **Finance director's comment:** **attitude or rationalisation**: treating misstatements as unimportant suggests a willingness to manipulate the financial statements.\n6. **Diesel at remote depots with no counts:** an **opportunity** for **theft** of a valuable, easily sold asset (misappropriation), and for inventory to be overstated.",
+      "marking_points": [
+        {
+          "point": "Bonus: incentive explained",
+          "marks": 1
+        },
+        {
+          "point": "Merger: pressure explained",
+          "marks": 1
+        },
+        {
+          "point": "Accountant's duties: opportunity explained",
+          "marks": 2
+        },
+        {
+          "point": "MD domination and weak governance: opportunity and override",
+          "marks": 2
+        },
+        {
+          "point": "FD comment: rationalisation explained",
+          "marks": 1
+        },
+        {
+          "point": "Diesel: opportunity for theft and overstatement",
+          "marks": 2
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A whistle-blower alleges that purchasing staff at a client are paying inflated prices to a supplier owned by a relative, in return for kickbacks. Describe the auditor's responses to this fraud risk. (Do not discuss audit report implications.)",
+      "model_answer": "1. **Experienced staff:** assign senior, experienced team members (and forensic specialists if needed) to the purchases area, with closer supervision.\n2. **Unpredictability:** perform some procedures unannounced, and test items and periods not normally covered.\n3. **Journal entry testing:** examine entries posted by purchasing staff, especially manual, year-end or round-sum entries to purchases and suppliers.\n4. **Targeted procedures:** compare prices paid to the named supplier with market prices and other suppliers; check the supplier's ownership against employee records for related-party links; review the authorisation of the supplier's appointment and changes to its master-file details.\n5. **Management override and communication:** consider whether management is involved, reassess the reliability of representations, and communicate the allegation to TCWG while protecting the whistle-blower's identity.",
+      "marking_points": [
+        {
+          "point": "Experienced staff and specialists",
+          "marks": 1
+        },
+        {
+          "point": "Unpredictability",
+          "marks": 1
+        },
+        {
+          "point": "Journal entry testing",
+          "marks": 1
+        },
+        {
+          "point": "Targeted price and related-party procedures",
+          "marks": 1
+        },
+        {
+          "point": "Management override and TCWG communication",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the responsibilities of management, those charged with governance and the external auditor in relation to fraud, and explain why the auditor may not detect all material fraud.",
+      "model_answer": "1. **Management** has the primary responsibility for **preventing and detecting** fraud, by creating a culture of honesty and designing internal controls (segregation of duties, authorisation, reconciliations).\n2. **TCWG** **oversee** management, including the risk of management override and earnings manipulation.\n3. **The auditor** must obtain **reasonable assurance** that the FS as a whole are free from material misstatement due to fraud or error, maintain **professional scepticism**, assess fraud risks, respond to them and communicate findings.\n4. **Limitations:** fraud is deliberately **concealed** through forgery, collusion and false explanations, so it is harder to detect than error.\n5. **Management fraud** is even harder to detect, because management can **override controls**.\n6. The auditor tests **samples** and generally accepts documents as **genuine** unless there is reason to doubt them, and has no legal powers of investigation.",
+      "marking_points": [
+        {
+          "point": "Management's primary responsibility",
+          "marks": 1
+        },
+        {
+          "point": "TCWG oversight",
+          "marks": 1
+        },
+        {
+          "point": "Auditor: reasonable assurance and scepticism",
+          "marks": 1
+        },
+        {
+          "point": "Concealment, forgery and collusion",
+          "marks": 1
+        },
+        {
+          "point": "Management override harder to detect",
+          "marks": 1
+        },
+        {
+          "point": "Sampling, documents accepted as genuine, no legal powers",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between fraud and error?",
+    "What are the two types of fraud auditors care about?",
+    "Is the auditor responsible for finding all frauds?",
+    "What is the fraud triangle? Give me exam examples.",
+    "Why is there always a fraud risk in revenue?",
+    "What procedures do we always do for management override?",
+    "How do I make audit procedures 'unpredictable'?",
+    "A whistle-blower wants to stay anonymous. Do we tell the audit committee?",
+    "Who do I report fraud to?",
+    "How do I explain a fraud risk factor for full marks?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2",
+      "marks": 9,
+      "what_was_tested": "Identifying fraud risk factors in a scenario and explaining why the facts create them, such as exclusive ERP access and the CFO's remarks on uncorrected misstatements",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8(b)",
+      "marks": 5,
+      "what_was_tested": "Responding to fraud risk from whistle-blower allegations in procurement: experienced staff, unpredictability, journal entry testing, management override (16% pass for the whole question)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The search results for this session noted that ISA 240 (Revised) has been issued by the IAASB, with a later effective date. This file follows ISA 240 as listed in the Spring 2027 CAF 8 syllabus (including Appendices 1 and 3); check ICAP's examinable editions document for which version applies.",
+    "Examples of fraud risk factors and fraud indicators are paraphrased from the general content of ISA 240 Appendices 1 and 3; the exact lists were not checked against the text in this session.",
+    "Legal duties to report suspected fraud to authorities in Pakistan (for example under anti-money-laundering law) are mentioned in general terms only.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

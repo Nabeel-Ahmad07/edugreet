@@ -1,0 +1,565 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T16",
+  "order": 16,
+  "section": "C",
+  "title": "Using the work of others (ISA 610 and ISA 620)",
+  "standards": [
+    "ISA 610 (Revised 2013)",
+    "ISA 620"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "C.h.1 (P2/T2): Discuss the internal audit function and what it does",
+    "C.h.2 (P2/T2): Explain how external and internal audit differ",
+    "C.h.3 (P2/T2): Explain how the work of internal auditors is evaluated and how direct assistance is used",
+    "C.h.4 (P2/T2): Explain areas where an auditor's expert can be used",
+    "C.h.5 (P2/T2): Explain how to assess an auditor's expert's competence, capability and objectivity",
+    "C.h.6 (P2/T2): Explain how to judge whether the expert's work is adequate",
+    "C.h.7 (P2/T2): Explain how an auditor's expert may be referred to in the auditor's report"
+  ],
+  "summary": "This topic covers using the work of others: the internal audit function and how it differs from external audit, evaluating internal audit's objectivity, competence and approach under ISA 610 (Revised 2013), limits on using its work and on direct assistance, using an auditor's expert under ISA 620 (competence, capabilities, objectivity, agreement and evaluation of findings, assumptions and data), and references in the auditor's report. The external auditor always keeps sole responsibility for the opinion.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The internal audit function",
+      "content": "An **internal audit function** is a function of an entity that performs **assurance and consulting** activities designed to evaluate and improve the effectiveness of the entity's **governance, risk management and internal control** processes. (C.h.1)\n\n**Typical functions of internal audit**\n\n- **Monitoring internal control**: reviewing controls, testing them and recommending improvements.\n- **Examining financial and operating information**: for example reviewing how information is identified, measured and reported, and testing transactions and balances.\n- **Reviewing operating activities**: economy, efficiency and effectiveness (value-for-money audits).\n- **Reviewing compliance** with laws, regulations, policies and contracts.\n- **Risk management**: helping to identify and evaluate significant risks.\n- **Governance**: assessing the governance process (ethics, accountability, communication).\n- **Special investigations**: for example suspected fraud.\n\n**Where it sits**\n\n- Internal auditors are usually **employees** of the entity (or an outsourced firm).\n- In good governance, the **head of internal audit reports to the audit committee** (functionally), with administrative reporting to senior management. In Pakistan, the listed companies' corporate governance regulations deal with the internal audit function and its reporting to the audit committee.\n\n**Value to the entity:** stronger controls, early detection of problems, improved efficiency, and support for the board's oversight.\n\n**Value to the external auditor:** the existence of internal audit is part of the **control environment** and **monitoring** component (T14). The external auditor may **use** internal audit's work or use internal auditors for **direct assistance** (S3 and S4), which can make the external audit more efficient.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "External audit versus internal audit",
+      "content": "| Feature | External audit | Internal audit |\n|---|---|---|\n| **Objective** | Express an **opinion** on whether the financial statements give a true and fair view | Improve **governance, risk management and internal control**; add value to operations |\n| **Required by** | **Law** (Companies Act, 2017) for most companies | Usually voluntary (or required by corporate governance regulations for listed companies) |\n| **Appointed by** | **Members (shareholders)**, on the board's recommendation (T04) | **Management or the board / audit committee** |\n| **Reports to** | **Members**, through the auditor's report (and to TCWG) | **Management and the audit committee** |\n| **Independence** | Must be **independent** of the entity (Code of Ethics, Companies Act) | Employees of the entity, so not fully independent, though objectivity is protected by reporting lines |\n| **Scope** | Set by **law and the ISAs**; mainly financial statements | Set by **management or the audit committee**; can cover any area (operations, compliance, IT, fraud) |\n| **Qualification** | Chartered accountant (or CMA for some companies), with a practice certificate | No legal requirement (although professional qualifications are common) |\n| **Report** | Format prescribed (ISA 700, the regulations); publicly available | Internal, flexible format; not public |\n| **Timing** | Usually annual | Continuous, throughout the year |\n| **Focus** | **Material** misstatements in the FS | Can include small or operational issues and efficiency |\n\n**Key point:** the external auditor has **sole responsibility** for the audit opinion. Using internal audit's work **does not reduce** that responsibility.\n\n**Exam tip:** in \"differences\" questions, use the headings in the table (objective, appointment, reporting, independence, scope) and give **both sides** for each.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Using the work of the internal audit function (ISA 610)",
+      "content": "**ISA 610 (Revised 2013)** deals with the external auditor's responsibilities when using the work of the internal audit function.\n\n**Step 1: can the work be used at all?** The external auditor evaluates:\n\n1. **Objectivity**: the extent to which the function's organisational status and relevant policies and procedures support its objectivity. For example: does it report to the **audit committee** rather than the CFO? Is it free to set its own scope? Are there conflicting responsibilities (for example internal auditors who also run operations)?\n2. **Competence**: the level of competence of the function, for example the **qualifications**, experience, training and resources of its staff.\n3. **Systematic and disciplined approach**: whether the function applies a structured approach, including **quality control** (documented procedures, planning, supervision, review and documentation).\n\nThe auditor **does not use** the work if the function's organisational status and policies do not adequately support objectivity, if it lacks sufficient competence, or if it does not apply a systematic and disciplined approach.\n\n**Step 2: which work, and how much?** The auditor considers the nature and scope of the work, and plans to use **less** of it where:\n\n- **more judgement** is involved (in planning and performing procedures, and evaluating evidence),\n- the assessed **risk of material misstatement is higher**, and\n- the function's objectivity or competence is weaker.\n\nThe external auditor makes **all significant judgements** (for example materiality, significant risks, and the evaluation of significant estimates and going concern).\n\n**Step 3: evaluate the work used.** The auditor reads the relevant internal audit reports and performs sufficient procedures, including **re-performance** of some of the work, to judge its adequacy for the audit.\n\n**Spring 2026 Q1(vii) (2 marks):** an MCQ on assessing the **competence and objectivity** of internal auditors before relying on their work.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Direct assistance from internal auditors",
+      "content": "**Direct assistance** means using individual internal auditors to **perform audit procedures under the direction, supervision and review of the external auditor**. (C.h.3)\n\n**When it is not allowed**\n\n- Where **law or regulation prohibits** it. Some jurisdictions prohibit direct assistance; the external auditor must check the local position.\n- Where there are **significant threats to objectivity**, or internal auditors lack **competence**.\n\n**Before using direct assistance, the external auditor:**\n\n- evaluates the **existence and significance of threats to objectivity** and the **level of competence** of the individuals,\n- obtains **written agreement** from an authorised representative of the entity that the internal auditors will follow the external auditor's instructions, and that the entity will **not intervene** in their work, and\n- obtains **written agreement** from the internal auditors that they will keep the external auditor's matters **confidential** and will inform the external auditor of any threat to their objectivity.\n\n**Restrictions on the work assigned.** Internal auditors providing direct assistance must **not** be used to:\n\n- perform procedures involving **significant judgements**,\n- perform work relating to **higher assessed risks** where more than a limited degree of judgement is needed,\n- work with which they have been **involved** (for example testing controls they designed), or\n- make decisions on the audit (for example materiality, or the evaluation of misstatements).\n\n**Supervision and review.** The external auditor **directs, supervises and reviews** their work, recognising that they are **not independent** of the entity. Supervision is more intensive than for the external auditor's own staff.\n\n**Communication with TCWG:** the external auditor communicates the nature and extent of the planned use of internal auditors (including direct assistance), so TCWG can understand the arrangement.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Using an auditor's expert (ISA 620)",
+      "content": "**An auditor's expert** is an individual or organisation with **expertise in a field other than accounting or auditing**, whose work in that field is used by the auditor to help obtain sufficient appropriate evidence. The expert may be an **internal** expert (a partner or staff member of the audit firm, for example its valuation team) or an **external** expert engaged by the firm. (C.h.4)\n\n**Areas where an auditor's expert may be used**\n\n| Area | Expert |\n|---|---|\n| Valuation of land, buildings and investment property | Property valuer |\n| Valuation of complex financial instruments, unlisted shares or intangible assets | Valuation specialist |\n| Actuarial calculations (pensions, gratuity, insurance liabilities) | Actuary |\n| Quantities or condition of inventory (for example oil, minerals, crops, livestock) | Engineer, geologist, agriculturalist |\n| Legal interpretation of contracts, laws and litigation | Lawyer |\n| Environmental liabilities and site restoration costs | Environmental engineer |\n| Complex IT systems and cybersecurity | IT specialist |\n| Tax in complex or foreign jurisdictions | Tax specialist |\n\n**Auditor's expert versus management's expert**\n\n- A **management's expert** works for the **entity** to help it **prepare** the financial statements (for example the valuer who values property for the client's revaluation). The auditor evaluates their work as **audit evidence** under ISA 500.\n- An **auditor's expert** works for the **auditor** to help **audit** the figures.\n\n**Deciding whether to use an expert** depends on the nature and significance of the matter, the risks of material misstatement, and the audit team's own knowledge and experience.\n\n**Responsibility:** the auditor has **sole responsibility** for the audit opinion. Using an expert **does not reduce** it.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Evaluating the expert and the expert's work",
+      "content": "**1. Competence, capabilities and objectivity (C.h.5)**\n\n| Factor | Evidence |\n|---|---|\n| **Competence** (nature and level of expertise) | Professional qualifications, membership of a professional body, licences, published work |\n| **Capabilities** (ability to apply the competence in the circumstances) | Experience with similar assets or industries, availability, resources, location |\n| **Objectivity** | Interests and relationships that may threaten it: a **financial interest** in the client, a business or personal relationship with the client, or other services provided to the client. For an external expert, ask about these relationships |\n\n**Information sources:** personal experience of the expert's previous work, discussions with the expert, other auditors, published papers and books, the professional body, and the audit firm's quality management policies.\n\n**2. Understanding the expert's field.** The auditor obtains enough understanding to define the nature, scope and objectives of the work and to evaluate it.\n\n**3. Agreement with the expert**, in writing where appropriate, covering:\n\n- the nature, scope and objectives of the work,\n- the respective roles and responsibilities,\n- the nature, timing and extent of communication, including the form of the report, and\n- the need to observe **confidentiality**.\n\n**4. Evaluating the adequacy of the expert's work (C.h.6).** The auditor evaluates:\n\n- the **relevance and reasonableness** of the expert's **findings or conclusions**, and their **consistency** with other audit evidence,\n- the relevance and reasonableness of the **significant assumptions and methods** used, and\n- the relevance, **completeness and accuracy** of the **source data** used by the expert (for example floor areas or tenancy details supplied by the client).\n\n**If the work is not adequate,** the auditor agrees further work with the expert, or performs additional procedures. If the matter is still unresolved, the auditor considers the effect on the opinion.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Referring to experts and internal audit in the auditor's report",
+      "content": "**Reference to an auditor's expert (C.h.7)**\n\n- In an **unmodified** opinion, the auditor **does not refer** to the work of an auditor's expert, **unless** law or regulation requires it. Such a reference could wrongly suggest that the auditor shares responsibility, or that the opinion is qualified.\n- If law or regulation requires a reference in an unmodified opinion, the auditor states that the reference **does not reduce** the auditor's responsibility for the opinion.\n- If the auditor refers to the expert's work because it is **relevant to understanding a modification** of the opinion (for example a disagreement over a property valuation), the auditor indicates that the reference **does not reduce** the auditor's responsibility.\n\n**Reference to internal audit**\n\n- The auditor's report does **not** refer to the use of internal audit's work or to direct assistance. The external auditor has **sole responsibility** for the opinion.\n\n**Documentation**\n\nFor internal audit (ISA 610), the auditor documents:\n\n- the evaluation of objectivity, competence and approach,\n- the nature and extent of the work used and the basis for that decision, and\n- the procedures performed to evaluate that work (including re-performance).\n\nFor direct assistance, the auditor also documents the written agreements, the threats evaluation, who reviewed the work, and the working papers prepared by the internal auditors.\n\nFor an expert (ISA 620), the auditor documents the evaluation of competence, capabilities and objectivity, the agreement, and the evaluation of the expert's work.\n\n**Key exam message:** whatever work of others is used, **the external auditor alone is responsible** for the audit opinion.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Internal audit function",
+      "definition": "A function that performs assurance and consulting activities to evaluate and improve governance, risk management and internal control."
+    },
+    {
+      "term": "Direct assistance",
+      "definition": "Using internal auditors to perform audit procedures under the direction, supervision and review of the external auditor."
+    },
+    {
+      "term": "Objectivity (of internal audit)",
+      "definition": "The ability to perform tasks without bias or undue influence, supported by organisational status and policies."
+    },
+    {
+      "term": "Systematic and disciplined approach",
+      "definition": "A structured way of planning, performing, supervising, reviewing and documenting work, including quality control."
+    },
+    {
+      "term": "Auditor's expert",
+      "definition": "An individual or organisation with expertise outside accounting or auditing, whose work the auditor uses to obtain evidence."
+    },
+    {
+      "term": "Management's expert",
+      "definition": "An expert whose work the entity uses to prepare its financial statements."
+    },
+    {
+      "term": "Competence",
+      "definition": "The nature and level of an expert's or internal auditor's expertise."
+    },
+    {
+      "term": "Capabilities",
+      "definition": "The ability to apply competence in the circumstances (experience, time, resources)."
+    },
+    {
+      "term": "Sole responsibility",
+      "definition": "The principle that the external auditor alone is responsible for the opinion, whatever work of others is used."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ISA 610: can internal audit work be used?",
+      "content": "1. **Objectivity** (status, reporting line, policies)\n2. **Competence**\n3. **Systematic and disciplined approach** (including quality control)\n→ If any is inadequate, do not use the work",
+      "when_to_use": "Evaluating internal audit."
+    },
+    {
+      "name": "Less use of internal audit when…",
+      "content": "More judgement needed • Higher assessed ROMM • Weaker objectivity or competence\n\nNever for significant judgements",
+      "when_to_use": "Deciding the extent of use."
+    },
+    {
+      "name": "ISA 620: evaluating an expert",
+      "content": "Competence • Capabilities • Objectivity → Agreement (scope, roles, communication, confidentiality) → Evaluate findings, assumptions and methods, and source data",
+      "when_to_use": "Using an auditor's expert."
+    },
+    {
+      "name": "Reference in the report",
+      "content": "Unmodified opinion: no reference to the expert (unless law requires; then state no reduction of responsibility)\n\nModified opinion: reference allowed if relevant, stating no reduction of responsibility\n\nInternal audit: never referred to",
+      "when_to_use": "Reporting questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A director of Rehman Industries Limited says: 'We have a strong internal audit department, so we don't need to pay for an external audit.' Explain why this view is wrong, using the differences between internal and external audit.",
+      "solution_steps": [
+        "Legal requirement: the external audit is required by the Companies Act, 2017; internal audit cannot replace it.",
+        "Objective: the external audit expresses an independent opinion on the FS for the members; internal audit helps management improve controls and operations.",
+        "Independence: external auditors are independent of the company and appointed by the members; internal auditors are employees, appointed by and reporting to management or the audit committee.",
+        "Users: the external auditor's report is addressed to the shareholders and is public; internal audit reports are internal.",
+        "However: a strong internal audit function may allow the external auditor to use some of its work (ISA 610), which can make the external audit more efficient and possibly reduce its cost, but not replace it."
+      ],
+      "final_answer": "Internal audit cannot replace the statutory external audit: they differ in legal basis, objective, independence and users. Strong internal audit can, however, make the external audit more efficient.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "At Zafar Cement Limited, the internal audit department (three staff, one of them a chartered accountant) reports to the CFO, who sets its annual plan and has excluded the treasury function from its scope. Its working papers are well documented and reviewed. The external auditor wants to use its tests of controls on purchases and its inventory count work. Evaluate whether the external auditor can use this work.",
+      "solution_steps": [
+        "Objectivity: weakened. The function reports to the CFO (not the audit committee), and the CFO sets its scope and has excluded treasury, which suggests possible undue influence.",
+        "Competence: reasonable (a CA-qualified member and experienced staff), but the function is small; consider whether it has enough resources for the areas planned.",
+        "Systematic and disciplined approach: good documentation and review indicate a structured approach with quality control.",
+        "Conclusion: because objectivity is not adequately supported, the auditor should either not use the work, or use it only to a limited extent in low-risk, low-judgement areas (for example routine purchases tests of controls), with significant re-performance.",
+        "Inventory count: inventory is often a significant risk involving judgement (condition, valuation), so the external auditor should attend and perform its own procedures rather than rely on internal audit.",
+        "Action: communicate the reporting-line weakness to the audit committee, and document the evaluation and the decisions."
+      ],
+      "final_answer": "Objectivity is weak (CFO reporting and scope limits), so internal audit work can be used at most in limited, low-risk areas with re-performance. The external auditor should do its own inventory work and report the governance weakness.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "The auditor of Lahore Properties Limited plans to use an external valuer to audit investment property valued by management at Rs. 2 billion. The proposed valuer is a qualified professional, but his firm valued the same properties for the client last year, and his brother is a non-executive director of the client. His draft report uses rental yields well below market data and relies on floor-area figures supplied by the client without checking. Identify the issues and state what the auditor should do.",
+      "solution_steps": [
+        "Issue 1: objectivity threats. His firm's previous valuation for the client creates a self-review threat (he would be assessing his own earlier work), and his brother's directorship creates a familiarity or personal relationship threat. These may be too significant for him to act as the auditor's expert.",
+        "Issue 2: assumptions. Rental yields well below market data would increase the valuation (lower yield, higher value), and they are inconsistent with other evidence, so they are not reasonable without strong justification.",
+        "Issue 3: source data. Client-supplied floor areas were not checked; their completeness and accuracy have not been tested.",
+        "Action 1: evaluate objectivity. If the threats cannot be reduced to an acceptable level, appoint a different, independent valuer.",
+        "Action 2: discuss the yields with the expert. Ask for market evidence; compare with independent market data; challenge the assumptions or ask for further work.",
+        "Action 3: test the source data: agree floor areas to title documents, building plans and lease agreements; consider a site visit.",
+        "Action 4: document the evaluation and the agreement with the expert. If the valuation remains unsupported and material, consider modifying the opinion. Remember that the auditor keeps sole responsibility and should not refer to the expert in an unmodified report."
+      ],
+      "final_answer": "The proposed valuer faces self-review and family-relationship threats, uses unreasonable yields, and relies on untested client data. The auditor should consider a different expert, challenge the assumptions, test the source data, and keep sole responsibility for the opinion.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying that using internal audit or an expert shares the auditor's responsibility.",
+      "correct_way": "The external auditor has sole responsibility for the opinion."
+    },
+    {
+      "mistake": "Using internal audit work for significant judgements or high-risk areas.",
+      "correct_way": "The external auditor must make significant judgements; use less internal audit work as risk and judgement increase."
+    },
+    {
+      "mistake": "Assessing internal audit only on qualifications.",
+      "correct_way": "Evaluate objectivity, competence and a systematic, disciplined approach."
+    },
+    {
+      "mistake": "Referring to the expert in an unmodified auditor's report.",
+      "correct_way": "Do not refer, unless law requires it (and then state there is no reduction of responsibility)."
+    },
+    {
+      "mistake": "Accepting an expert's findings without evaluating assumptions and source data.",
+      "correct_way": "Evaluate findings, assumptions and methods, and the completeness and accuracy of the data."
+    },
+    {
+      "mistake": "Confusing management's expert with the auditor's expert.",
+      "correct_way": "Management's expert helps prepare the FS; the auditor's expert helps audit them."
+    }
+  ],
+  "exam_tips": [
+    "Use the three ISA 610 tests (objectivity, competence, approach) as headings in scenario answers.",
+    "For expert questions, cover the expert (competence, capabilities, objectivity), the agreement, and the work (findings, assumptions, data).",
+    "Always end with 'the auditor retains sole responsibility'.",
+    "Spring 2026 Q1(vii) was one of the weakest MCQs; learn the objectivity indicators (reporting line, scope restrictions)."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The external auditor's report is addressed mainly to:",
+      "options": [
+        "Management only",
+        "The members (shareholders)",
+        "The internal auditors",
+        "Employees only"
+      ],
+      "answer": 1,
+      "explanation": "The external auditor reports to the members. Internal audit reports to management and the audit committee.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which ISA deals with using the work of internal auditors?",
+      "options": [
+        "ISA 620",
+        "ISA 500",
+        "ISA 580",
+        "ISA 610"
+      ],
+      "answer": 3,
+      "explanation": "ISA 610 covers internal audit. ISA 620 is experts, ISA 500 is evidence, and ISA 580 is written representations.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which of the following is an example of an auditor's expert?",
+      "options": [
+        "A property valuer engaged by the auditor to value the client's land",
+        "The client's chief accountant",
+        "The client's legal department",
+        "An audit junior"
+      ],
+      "answer": 0,
+      "explanation": "An auditor's expert has non-accounting expertise and is used by the auditor. Client staff are not the auditor's experts, and juniors are team members.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "In an unmodified opinion, a reference to the work of an auditor's expert is:",
+      "options": [
+        "Required",
+        "Always optional",
+        "Not made, unless required by law or regulation",
+        "Required, with the expert's name"
+      ],
+      "answer": 2,
+      "explanation": "ISA 620 prohibits reference in an unmodified report unless law requires it.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which factor is MOST relevant to evaluating the objectivity of an internal audit function?",
+      "options": [
+        "The size of the department",
+        "The software it uses",
+        "Whether it reports to the audit committee or the CFO, and whether its scope is restricted",
+        "The location of its office"
+      ],
+      "answer": 2,
+      "explanation": "Reporting lines and scope restrictions show organisational status. Size, software and location are not objectivity factors.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "The external auditor must NOT use internal audit's work for:",
+      "options": [
+        "Significant judgements in the audit, such as evaluating significant estimates",
+        "Routine, low-risk areas",
+        "Supplementing the auditor's own tests",
+        "Nothing; it can be used for everything"
+      ],
+      "answer": 0,
+      "explanation": "Significant judgements remain with the external auditor. Low-risk routine work can be used, subject to evaluation.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Direct assistance means:",
+      "options": [
+        "The internal auditors perform the whole audit",
+        "The internal auditors sign the auditor's report",
+        "The internal audit staff decide materiality",
+        "Internal auditors perform audit procedures under the external auditor's direction, supervision and review"
+      ],
+      "answer": 3,
+      "explanation": "Direct assistance is supervised work by internal auditors. They do not perform the whole audit, sign the report or make significant decisions.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Evaluating the adequacy of an expert's work includes:",
+      "options": [
+        "Re-performing all of the expert's work",
+        "Evaluating the relevance and reasonableness of findings, significant assumptions and methods, and source data",
+        "Ignoring the work",
+        "Asking the client whether it agrees"
+      ],
+      "answer": 1,
+      "explanation": "ISA 620 requires evaluation of findings, assumptions and methods, and data. Full re-performance is not required, and ignoring the work or asking the client is inadequate.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which of the following is a threat to an expert's objectivity?",
+      "options": [
+        "The expert's firm has a financial interest in the client",
+        "The expert is professionally qualified",
+        "The expert has relevant experience",
+        "The expert uses a standard valuation method"
+      ],
+      "answer": 0,
+      "explanation": "A financial interest threatens objectivity. Qualifications, experience and standard methods support competence.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Internal audit reports to the CFO, who restricts its scope. The external auditor had planned to use its work extensively. The auditor should:",
+      "options": [
+        "Use even more of its work",
+        "Ignore the reporting line",
+        "Use it for significant risks",
+        "Recognise that objectivity is impaired, and limit or avoid using its work"
+      ],
+      "answer": 3,
+      "explanation": "Impaired objectivity means less or no reliance. More reliance, ignoring the issue, or using it for significant risks is inappropriate.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "When an auditor uses an auditor's expert, responsibility for the audit opinion lies with:",
+      "options": [
+        "The expert alone",
+        "The auditor and the expert jointly",
+        "The auditor alone",
+        "The SECP"
+      ],
+      "answer": 2,
+      "explanation": "The auditor has sole responsibility. The expert's work is evidence, not a sharing of responsibility.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "What is the difference between a management's expert and an auditor's expert?",
+      "options": [
+        "There is no difference",
+        "A management's expert helps the entity prepare the FS; an auditor's expert helps the auditor obtain evidence",
+        "An auditor's expert prepares the FS",
+        "Only a management's expert must be competent"
+      ],
+      "answer": 1,
+      "explanation": "They serve different parties for different purposes. Both must be evaluated for competence and objectivity, and auditors' experts do not prepare FS.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain six differences between external audit and internal audit.",
+      "model_answer": "1. **Objective:** external audit gives an independent opinion on the FS; internal audit improves governance, risk management and controls.\n2. **Legal basis:** external audit is required by the Companies Act, 2017; internal audit is generally voluntary (or required by governance regulations for some entities).\n3. **Appointment:** external auditors are appointed by the members; internal auditors by management or the audit committee.\n4. **Reporting:** external auditors report to the members (a public report); internal auditors report to management and the audit committee (internal reports).\n5. **Independence:** external auditors must be independent of the entity; internal auditors are employees, so their independence is limited.\n6. **Scope:** the external audit's scope is set by law and the ISAs and focuses on material FS misstatements; internal audit's scope is set by management or the audit committee and can cover any operational area.",
+      "marking_points": [
+        {
+          "point": "Objective",
+          "marks": 1
+        },
+        {
+          "point": "Legal basis",
+          "marks": 1
+        },
+        {
+          "point": "Appointment",
+          "marks": 1
+        },
+        {
+          "point": "Reporting",
+          "marks": 1
+        },
+        {
+          "point": "Independence",
+          "marks": 1
+        },
+        {
+          "point": "Scope",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain how the external auditor evaluates whether, and to what extent, the work of the internal audit function can be used.",
+      "model_answer": "**Whether it can be used**\n1. **Objectivity:** whether its organisational status (for example reporting to the audit committee) and policies support objectivity, with no scope restrictions or conflicting duties.\n2. **Competence:** the qualifications, experience, training and resources of internal audit staff.\n3. **Systematic and disciplined approach:** structured planning, performance, supervision, review and documentation, including quality control. If any of the three is inadequate, the work is **not used**.\n\n**Extent of use**\n4. **Less** use where more **judgement** is involved, or the **assessed risk** of material misstatement is higher.\n5. **Significant judgements** (materiality, significant risks, estimates, going concern) are always made by the external auditor.\n6. The auditor **evaluates and re-performs** some of the work used, documents its conclusions, and keeps **sole responsibility** for the opinion.",
+      "marking_points": [
+        {
+          "point": "Objectivity",
+          "marks": 1
+        },
+        {
+          "point": "Competence",
+          "marks": 1
+        },
+        {
+          "point": "Systematic and disciplined approach",
+          "marks": 1
+        },
+        {
+          "point": "Less use with more judgement or risk",
+          "marks": 1
+        },
+        {
+          "point": "Significant judgements by the external auditor",
+          "marks": 1
+        },
+        {
+          "point": "Evaluate, re-perform, document; sole responsibility",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "The auditor of Indus Petroleum Limited needs to verify the quantity of crude oil held in large storage tanks (Rs. 1.5 billion). The audit team lacks the technical skills, so the auditor plans to use a petroleum engineer. Explain the auditor's responsibilities under ISA 620 when using this expert.",
+      "model_answer": "1. **Decide the need:** the quantity measurement is a significant matter needing expertise outside accounting, so using an **auditor's expert** is appropriate.\n2. **Competence:** check the engineer's qualifications, professional membership and licences.\n3. **Capabilities:** check experience with similar tanks and measurement methods, and availability at the year end.\n4. **Objectivity:** ask about any financial interest, business or personal relationship with Indus Petroleum, or other services provided to it, and evaluate the threats.\n5. **Agreement:** agree in writing the scope (tanks, date, method), the roles, the form of the report, the timing and **confidentiality**.\n6. **Evaluate the work:** consider the reasonableness of the **findings** and their consistency with other evidence (for example the inventory records); the appropriateness of the **methods and assumptions** (dip measurements, temperature and density adjustments); and the accuracy of any **source data** from the client (tank calibration charts).\n7. **If inadequate:** agree additional work with the expert, or perform other procedures; if it remains unresolved, consider the effect on the opinion.\n8. **Responsibility and reporting:** the auditor keeps **sole responsibility**; no reference to the expert in an unmodified report; document the evaluation and conclusions.",
+      "marking_points": [
+        {
+          "point": "Need for an auditor's expert",
+          "marks": 1
+        },
+        {
+          "point": "Competence",
+          "marks": 1
+        },
+        {
+          "point": "Capabilities",
+          "marks": 1
+        },
+        {
+          "point": "Objectivity threats",
+          "marks": 1
+        },
+        {
+          "point": "Written agreement and confidentiality",
+          "marks": 1
+        },
+        {
+          "point": "Evaluate findings, methods and assumptions, and data",
+          "marks": 1
+        },
+        {
+          "point": "Action if the work is inadequate",
+          "marks": 1
+        },
+        {
+          "point": "Sole responsibility, no reference, documentation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between internal and external audit?",
+    "Can the external auditor rely on internal audit's work?",
+    "What does ISA 610 say we must check before using internal audit?",
+    "What is direct assistance?",
+    "Can internal auditors do the risky parts of the audit?",
+    "When do auditors use experts?",
+    "What's the difference between management's expert and auditor's expert?",
+    "How do I evaluate an expert's work?",
+    "Do we mention the expert in the audit report?",
+    "If the expert makes a mistake, who is responsible?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vii)",
+      "marks": 2,
+      "what_was_tested": "MCQ on assessing the competence and objectivity of internal auditors before relying on their work (one of the least well answered MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Whether direct assistance by internal auditors is permitted or restricted under Pakistani law or regulation was not checked in this session.",
+    "The reference to corporate governance regulations for listed companies (S1, S2) is general; the specific regulation and its requirements on internal audit were not checked.",
+    "The evaluation factors are written from general knowledge of ISA 610 (Revised 2013) and ISA 620; the exact wording was not checked against the texts.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

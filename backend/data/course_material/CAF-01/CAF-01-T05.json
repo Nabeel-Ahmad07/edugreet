@@ -1,0 +1,603 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T05",
+  "order": 5,
+  "section": "B",
+  "title": "Accounting policies, estimates and errors (IAS 8)",
+  "standards": [
+    "IAS 8"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B2 (P2/T1): Apply the rules for choosing accounting policies, accounting for changes in estimates and correcting prior period errors"
+  ],
+  "summary": "This topic covers IAS 8: how accounting policies are selected, when they may be changed, and how to tell a change in policy from a change in estimate or a prior period error. Policy changes and material errors are applied retrospectively, restating comparatives and opening equity. Estimate changes, including changes in depreciation method, are applied prospectively. The topic ends with the disclosure lists, which were a weak area in the Autumn 2026 exam.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Accounting policies and how they are selected",
+      "content": "**Accounting policies** are the specific principles, bases, conventions, rules and practices an entity applies in preparing its financial statements. Examples: using FIFO or weighted average cost for inventory, or the cost or revaluation model for PPE.\n\n**Selecting a policy**\n\n1. If an IFRS **specifically applies** to the transaction, use the policy that IFRS requires (choosing between options if the IFRS allows a choice).\n2. If **no IFRS applies**, management uses **judgement** to develop a policy that gives **relevant** and **reliable (faithful)** information. In making that judgement it considers, **in this order**:\n   - the requirements of IFRS dealing with **similar and related issues**, then\n   - the definitions, recognition criteria and measurement concepts in the **Conceptual Framework**.\n   It **may** also consider recent pronouncements of other standard-setters with a similar framework, and accepted industry practice, as long as they do not conflict with the two sources above.\n\n**Consistency.** Policies must be applied consistently to similar transactions, other events and conditions, unless an IFRS specifically allows different policies for different categories (for example, the revaluation model can be applied class by class for PPE).\n\n**Why it matters.** Consistent policies make one year comparable with the next. This is why IAS 8 sets strict rules on when a policy can be changed and how the change must be shown.\n\n**Link to T01:** the Conceptual Framework is used here, but it does not override a Standard. It is only used when no Standard applies.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Changes in accounting policy: when are they allowed?",
+      "content": "An entity may change an accounting policy **only if** the change:\n\n1. is **required by an IFRS** (for example a new or amended Standard), or\n2. results in the financial statements giving **reliable and more relevant** information (a **voluntary** change).\n\nManagement cannot change a policy just to improve profit, to match a competitor, or because the auditor would like it.\n\n**These are NOT changes in accounting policy**\n\n- Applying a policy to transactions that **differ in substance** from those that happened before. (A new type of transaction simply gets its own policy.)\n- Applying a new policy to transactions that **did not happen before**, or were **immaterial** before.\n- The **first-time adoption of the revaluation model** under IAS 16 or IAS 38. This is a change in policy, but IAS 8 does not deal with it. It is accounted for as a **revaluation under IAS 16**, not retrospectively under IAS 8.\n\n**Common examples of policy changes (CAF level)**\n\n| Change | Type |\n|---|---|\n| Inventory cost formula changed from FIFO to weighted average | Accounting policy |\n| Investment property changed from cost model to fair value model | Accounting policy |\n| A new IFRS requires a different treatment | Accounting policy (follow that Standard's transitional rules, or IAS 8 if it has none) |\n\n**Transitional rules.** When a new Standard is applied for the first time, its own **transitional provisions** are followed. If it has none, the change is applied **retrospectively** under IAS 8.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Applying a change in policy retrospectively",
+      "content": "**Retrospective application** means applying the new policy **as if it had always been used**.\n\n**Steps**\n\n1. Work out the new policy's effect on **each prior period presented** (the comparative year).\n2. Work out the **cumulative effect** on all periods **before** the comparative year. Adjust the **opening balance of each affected component of equity** (usually retained earnings) at the start of the earliest period presented.\n3. **Restate the comparative amounts** (SOPL, SOFP and the related notes).\n4. Apply the new policy in the current year as normal.\n5. Present a **third statement of financial position** (at the start of the comparative year) if the effect on it is material.\n\n**Inventory cost formula example (idea).** Under FIFO, closing inventory at the end of 2024 was Rs. 8.0m; under weighted average it would have been Rs. 7.4m. So retained earnings at 1 January 2025 fall by Rs. 0.6m. For 2025 profit, compare both opening and closing inventory:\n\n- lower opening inventory → lower cost of sales → profit **up**,\n- lower closing inventory → higher cost of sales → profit **down**.\n\n**Impracticability.** If the effect on earlier periods cannot be determined after every reasonable effort, the entity applies the new policy from the **earliest date that is practicable**, which may be the start of the current period. It must disclose why.\n\n**Journal entry (in the year of change):** Dr Retained earnings (opening); Cr Inventory (opening), for the cumulative effect at the start of the current year. The current year is then accounted for under the new policy.\n\n**Tax** is ignored in most CAF questions. If it is given, adjust the effects net of tax.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Changes in accounting estimates",
+      "content": "**Accounting estimates** are monetary amounts in the financial statements that are subject to **measurement uncertainty**. Examples:\n\n- the useful life, residual value or **depreciation method** of PPE,\n- the allowance for doubtful debts (expected credit losses),\n- inventory write-downs to NRV,\n- provisions and warranty obligations, and\n- the fair value of an asset where there is no active market.\n\nAn estimate is revised when **new information or new developments** arise. Because it is a better view of the **future**, it is **not** the correction of an error.\n\n**Accounting treatment: PROSPECTIVE**\n\n- The effect is recognised in profit or loss in the **period of change**, and in **future periods** if they are affected too.\n- **No** restatement of comparatives and **no** change to opening retained earnings.\n\n**Depreciation after a change**\n\nNew annual depreciation = (Carrying amount at the date of change − New residual value) ÷ Remaining useful life (or apply the new method to the carrying amount)\n\n**Depreciation method.** IAS 16 treats a change in depreciation method as a **change in accounting estimate**, because it reflects a change in the expected pattern of using up the asset's benefits. In Spring 2026, examiners found that students treated it as an error or a policy change and recalculated earlier years' depreciation, which was wrong.\n\n**If in doubt.** If it is hard to tell whether a change is a policy change or an estimate change, IAS 8 treats it as a **change in estimate**.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Prior period errors",
+      "content": "**Prior period errors** are omissions or misstatements in earlier financial statements caused by failing to use, or misusing, reliable information that:\n\n- was **available** when those statements were approved, and\n- could reasonably have been obtained and taken into account.\n\nThey include mathematical mistakes, mistakes in applying policies, oversights, misreading facts, and **fraud**.\n\n**Error versus estimate.** An estimate that turns out to be different from the actual outcome is **not** an error, if it was reasonable when it was made. It is an error only if available information was ignored or misused.\n\n**Treatment of material prior period errors: RETROSPECTIVE RESTATEMENT**\n\n1. Restate the comparative amounts for the prior period(s) in which the error happened, **or**\n2. If the error happened before the earliest period presented, restate the **opening balances** of assets, liabilities and equity of the earliest period presented.\n\nThe correction is **not** included in the current year's profit.\n\n**Inventory errors affect two years**\n\n| Error | Year of error | Next year |\n|---|---|---|\n| Closing inventory **overstated** | Profit overstated | Opening inventory overstated → profit **understated** |\n| Closing inventory **understated** | Profit understated | Profit overstated |\n\nBy the end of the second year, the cumulative effect on retained earnings is **zero**.\n\n**Example of a non-inventory error.** A machine bought for Rs. 6m in 2025 was wrongly expensed. Restate 2025 by adding the asset and charging a year's depreciation. From 2026, depreciate it normally.\n\n**Spring 2026 examiners' comments:** students put inventory error effects in the wrong years and did not restate opening balances.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Telling policies, estimates and errors apart",
+      "content": "Many CAF questions give a list of changes and ask how each should be treated. Use this table.\n\n| Situation | Type | Treatment |\n|---|---|---|\n| Inventory formula changed from FIFO to weighted average | Policy | Retrospective |\n| Investment property moved from cost model to fair value model | Policy | Retrospective |\n| PPE moved from cost model to revaluation model (first time) | Policy, but under IAS 16 | Revaluation under IAS 16, not IAS 8 |\n| Useful life of machinery revised from 10 to 7 years | Estimate | Prospective |\n| Depreciation method changed from straight line to reducing balance | Estimate | Prospective |\n| Allowance for doubtful debts raised from 3% to 5% because collection has got worse | Estimate | Prospective |\n| Last year's depreciation was calculated with the wrong rate | Error | Retrospective restatement |\n| Last year's closing inventory included goods already sold | Error | Retrospective restatement |\n| A cost that should have been capitalised was expensed last year | Error | Retrospective restatement |\n| New type of transaction that did not happen before | Not a change | Develop a policy |\n\n**Three quick questions to ask**\n\n1. Is a **principle or measurement basis** changing (how something is measured or presented)? → **Policy**.\n2. Is a **judgement about the future** being updated with new information? → **Estimate**.\n3. Was available information **ignored or misused** before? → **Error**.\n\n**Why the distinction matters.** Policies and errors change the **past** (opening balances and comparatives). Estimates change only the **current and future** profit. Getting the category wrong usually costs most of the marks in that part of the question.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Disclosure requirements",
+      "content": "In Autumn 2026, an 8-mark question asked for IAS 8 **disclosures** for a change in depreciation method and a change in inventory cost formula. Examiners said most students did only calculations and wrote **thin disclosures**. Learn these lists.\n\n**Change in accounting policy (voluntary)**\n\n- The **nature** of the change.\n- The **reasons** why the new policy gives reliable and more relevant information.\n- For the current period and each prior period presented, the **amount of the adjustment for each line item affected** (and for basic and diluted EPS, if IAS 33 applies).\n- The amount of the adjustment relating to periods **before** those presented.\n- If retrospective application is impracticable, the **circumstances** and how and from when the change was applied.\n\nFor a change **required by an IFRS**, also disclose the Standard's title and any transitional provisions.\n\n**Change in accounting estimate**\n\n- The **nature** of the change.\n- The **amount** of its effect on the current period.\n- The **expected effect on future periods**, or the fact that this is **impracticable** to estimate.\n\n**Prior period error**\n\n- The **nature** of the error.\n- For each prior period presented, the **amount of the correction for each line item affected** (and EPS).\n- The amount of the correction at the **beginning of the earliest period presented**.\n- If restatement is impracticable, the circumstances and how and from when the error was corrected.\n\n**Exam tip:** present disclosures as a short **note** with a heading, for example \"Note X: Change in accounting estimate – depreciation method\", and include the actual figures from the question.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Accounting policies",
+      "definition": "The specific principles, bases, conventions, rules and practices applied in preparing financial statements."
+    },
+    {
+      "term": "Accounting estimate",
+      "definition": "A monetary amount in the financial statements that is subject to measurement uncertainty, such as useful lives or allowances."
+    },
+    {
+      "term": "Change in accounting estimate",
+      "definition": "An update to an estimate from new information or developments; applied prospectively."
+    },
+    {
+      "term": "Prior period error",
+      "definition": "An omission or misstatement in earlier financial statements from failing to use, or misusing, reliable information that was available."
+    },
+    {
+      "term": "Retrospective application",
+      "definition": "Applying a new accounting policy as if it had always been applied."
+    },
+    {
+      "term": "Retrospective restatement",
+      "definition": "Correcting the recognition, measurement and disclosure of amounts as if a prior period error had never happened."
+    },
+    {
+      "term": "Prospective application",
+      "definition": "Applying a change only to the current and future periods, with no restatement of the past."
+    },
+    {
+      "term": "Impracticable",
+      "definition": "Not possible to apply a requirement after making every reasonable effort to do so."
+    },
+    {
+      "term": "Material",
+      "definition": "Information whose omission or misstatement could reasonably be expected to influence users' decisions."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Revised depreciation after a change in estimate",
+      "content": "**New depreciation = (Carrying amount at date of change − Revised residual value) ÷ Remaining useful life**\n\nFor reducing balance: Carrying amount at date of change × new rate",
+      "when_to_use": "Changes in useful life, residual value or depreciation method."
+    },
+    {
+      "name": "Effect of an inventory difference on profit",
+      "content": "**Profit effect = (Opening inventory decrease) − (Closing inventory decrease)**\n\nLower opening inventory → profit up; lower closing inventory → profit down",
+      "when_to_use": "Retrospective policy changes and inventory errors."
+    },
+    {
+      "name": "Restated opening retained earnings",
+      "content": "**Restated opening RE (earliest period) = Reported opening RE ± Cumulative effect of the policy change or error up to that date**",
+      "when_to_use": "SOCE and comparative restatement."
+    },
+    {
+      "name": "Journal entry for a cumulative adjustment in the year of change",
+      "content": "Dr/Cr Retained earnings (opening) / Cr/Dr the affected asset or liability (opening balance)",
+      "when_to_use": "Bringing the books into line at the start of the current year."
+    },
+    {
+      "name": "Policy vs estimate vs error",
+      "content": "| Type | Treatment |\n|---|---|\n| Policy | Retrospective (restate comparatives and opening equity) |\n| Estimate | Prospective (current and future only) |\n| Material error | Retrospective restatement |",
+      "when_to_use": "Classifying any change in a question."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Ali Brothers Limited bought a machine on 1 January 2023 for Rs. 12,000,000, with an estimated useful life of 10 years and no residual value (straight line). On 1 January 2026, following new technical information, the total useful life was revised to 7 years, so 4 years remain. Calculate the depreciation for 2026 and state the treatment.",
+      "solution_steps": [
+        "Old annual depreciation = 12,000,000 ÷ 10 = 1,200,000.",
+        "Carrying amount at 1 January 2026 = 12,000,000 − (3 × 1,200,000) = 8,400,000.",
+        "This is a change in accounting estimate, applied prospectively: depreciation for 2026 = 8,400,000 ÷ 4 = Rs. 2,100,000.",
+        "Journal: Dr Depreciation expense 2,100,000; Cr Accumulated depreciation 2,100,000. There is no change to 2023–2025.",
+        "Second check: 2,100,000 × 4 remaining years = 8,400,000, which uses up the carrying amount fully by the end of 2029 (7 years in total) ✓."
+      ],
+      "final_answer": "2026 depreciation is Rs. 2,100,000 (Rs. 900,000 more than before). Prospective change in estimate; no restatement.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Bilal Industries Limited bought plant on 1 January 2024 for Rs. 20,000,000 (8-year life, nil residual value, straight line). From 1 January 2026, to reflect the actual pattern of use, it changed to the reducing balance method at 25% a year. Calculate depreciation for 2026, the effect on profit compared with the old method, the journal entry and the disclosure.",
+      "solution_steps": [
+        "Straight-line depreciation for 2024 and 2025 = 20,000,000 ÷ 8 = 2,500,000 a year.",
+        "Carrying amount at 1 January 2026 = 20,000,000 − 5,000,000 = 15,000,000.",
+        "A change in depreciation method is a change in estimate, applied prospectively. 2026 depreciation = 15,000,000 × 25% = Rs. 3,750,000.",
+        "Under the old method, 2026 would have been 2,500,000. Effect: profit is Rs. 1,250,000 lower in 2026.",
+        "Journal: Dr Depreciation expense 3,750,000; Cr Accumulated depreciation 3,750,000.",
+        "Disclosure: nature of the change (straight line to 25% reducing balance, to reflect the pattern of use); effect on 2026 (depreciation up Rs. 1,250,000); future effect (higher charges in the early years, lower later on).",
+        "Second check: the carrying amount at 31 December 2026 = 15,000,000 − 3,750,000 = 11,250,000, which equals 15,000,000 × 75% ✓."
+      ],
+      "final_answer": "2026 depreciation Rs. 3,750,000; profit Rs. 1,250,000 lower than under the old method; prospective treatment with disclosure.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Crescent Traders Limited changed its inventory cost formula from FIFO to weighted average cost in 2026, because this gives more relevant information. Inventory values:\n- 31 Dec 2024: FIFO Rs. 8,000,000; weighted average Rs. 7,400,000\n- 31 Dec 2025: FIFO Rs. 9,500,000; weighted average Rs. 8,700,000\n- 31 Dec 2026: FIFO Rs. 11,000,000; weighted average Rs. 10,200,000\nReported profit for 2025 (FIFO) was Rs. 15,000,000. Draft 2026 profit on FIFO is Rs. 18,000,000. Retained earnings at 1 January 2025, as reported, were Rs. 40,000,000. No dividends; ignore tax.\nCalculate the restated 2025 profit, the 2026 profit, retained earnings for the SOCE, and the journal entry in 2026.",
+      "solution_steps": [
+        "Cumulative effect at 1 Jan 2025 = 7,400,000 − 8,000,000 = −600,000. Restated opening RE = 40,000,000 − 600,000 = Rs. 39,400,000.",
+        "2025 profit: opening inventory 600,000 lower → profit +600,000; closing inventory 800,000 lower (9,500,000 − 8,700,000) → profit −800,000. Net −200,000. Restated 2025 profit = Rs. 14,800,000.",
+        "2026 profit: opening inventory 800,000 lower → +800,000; closing inventory 800,000 lower (11,000,000 − 10,200,000) → −800,000. Net nil. 2026 profit = Rs. 18,000,000.",
+        "RE at 31 Dec 2025 (restated) = 39,400,000 + 14,800,000 = 54,200,000. RE at 31 Dec 2026 = 54,200,000 + 18,000,000 = Rs. 72,200,000.",
+        "Journal in 2026 (cumulative effect at 1 Jan 2026): Dr Retained earnings 800,000; Cr Inventory (opening) 800,000. Closing inventory is then recorded at Rs. 10,200,000.",
+        "Second check: on FIFO, RE at 31 Dec 2026 would be 40,000,000 + 15,000,000 + 18,000,000 = 73,000,000. Less the closing difference of 800,000 = 72,200,000 ✓. Cumulative effect at 31 Dec 2025: −600,000 − 200,000 = −800,000, which equals the 2025 closing difference ✓."
+      ],
+      "final_answer": "Restated opening RE Rs. 39,400,000; restated 2025 profit Rs. 14,800,000; 2026 profit Rs. 18,000,000; RE at 31 Dec 2026 Rs. 72,200,000. Journal: Dr RE / Cr Inventory Rs. 800,000.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating a change in depreciation method or useful life as a policy change or an error and restating earlier years.",
+      "correct_way": "It is a change in accounting estimate: recalculate from the carrying amount at the date of change and apply it prospectively."
+    },
+    {
+      "mistake": "Taking a prior period error correction through the current year's profit.",
+      "correct_way": "Restate the comparatives and the opening equity of the earliest period presented."
+    },
+    {
+      "mistake": "Putting an inventory error's effect in only one year.",
+      "correct_way": "Show both years: the year of the error and the reversal in the following year."
+    },
+    {
+      "mistake": "Writing only calculations when disclosures are asked for.",
+      "correct_way": "Write a note with the nature, reasons and amounts per line item, and future effects for estimates."
+    },
+    {
+      "mistake": "Applying a change in inventory formula prospectively.",
+      "correct_way": "A change in inventory cost formula is a policy change and is applied retrospectively, unless impracticable."
+    },
+    {
+      "mistake": "Calling the first revaluation of PPE a retrospective IAS 8 policy change.",
+      "correct_way": "Account for it as a revaluation under IAS 16 from the date of revaluation."
+    },
+    {
+      "mistake": "Treating an estimate that proved different from the actual outcome as an error.",
+      "correct_way": "It is an error only if available information was ignored or misused when the estimate was made."
+    }
+  ],
+  "exam_tips": [
+    "For every change in a question, first write its category (policy, estimate or error); the rest of the answer follows from that.",
+    "Inventory differences: draw a two-column table (opening and closing) for each year, then work out the profit effect.",
+    "For a change in estimate, start from the carrying amount at the date of change; do not go back to cost.",
+    "Learn the three disclosure lists; the Autumn 2026 question had a 26% pass rate mainly because disclosures were thin.",
+    "Show prior period adjustments as separate lines in the SOCE before the restated opening balance."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A revision to the useful life of a machine is a:",
+      "options": [
+        "Change in accounting estimate",
+        "Change in accounting policy",
+        "Prior period error",
+        "Matter not covered by IAS 8"
+      ],
+      "answer": 0,
+      "explanation": "A useful life is a judgement about the future, so revising it is a change in estimate. It is not a policy change, it is not an error if the earlier estimate was reasonable, and IAS 8 does cover it.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A change in accounting estimate is applied:",
+      "options": [
+        "Retrospectively",
+        "By note disclosure only",
+        "Prospectively",
+        "By restating the comparatives"
+      ],
+      "answer": 2,
+      "explanation": "Estimates are revised prospectively, affecting the current and future periods. Retrospective treatment and restating comparatives are for policies and errors, and a note alone is not enough because the figures change.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "An entity may voluntarily change an accounting policy when:",
+      "options": [
+        "Management wants a higher profit",
+        "The auditor suggests it",
+        "Five years have passed",
+        "The change results in reliable and more relevant information"
+      ],
+      "answer": 3,
+      "explanation": "A voluntary change is allowed only if it gives reliable and more relevant information (otherwise the change must be required by an IFRS). Profit targets, auditor preference and time periods are not valid reasons.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which of the following is a prior period error?",
+      "options": [
+        "Revising the allowance for doubtful debts after new information about customers",
+        "A mistake in the arithmetic of last year's depreciation calculation",
+        "Changing the inventory formula from FIFO to weighted average",
+        "Revaluing land for the first time"
+      ],
+      "answer": 1,
+      "explanation": "An arithmetic mistake using available information is an error. Revising the allowance is a change in estimate, the formula change is a policy change, and a first revaluation is handled under IAS 16.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Changing the inventory cost formula from FIFO to weighted average cost is a:",
+      "options": [
+        "Change in accounting estimate",
+        "Change in accounting policy",
+        "Prior period error",
+        "Not a change at all"
+      ],
+      "answer": 1,
+      "explanation": "The cost formula is a measurement basis, so changing it is a policy change, applied retrospectively. It is not an estimate or an error, and it clearly is a change.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A company changes from straight-line to reducing balance depreciation. How is this treated under IAS 8 and IAS 16?",
+      "options": [
+        "As a policy change, applied retrospectively",
+        "As a prior period error",
+        "No disclosure is needed",
+        "As a change in estimate, applied prospectively"
+      ],
+      "answer": 3,
+      "explanation": "IAS 16 treats a change in depreciation method as a change in estimate, applied prospectively with disclosure. It is not a policy change or an error, and disclosure is required.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Machinery cost Rs. 9,000,000 on 1 January 2024 (10-year life, nil residual, straight line). On 1 January 2026, its remaining useful life is revised to 4 years. What is the depreciation for 2026?",
+      "options": [
+        "Rs. 1,800,000",
+        "Rs. 900,000",
+        "Rs. 2,250,000",
+        "Rs. 1,285,714"
+      ],
+      "answer": 0,
+      "explanation": "Carrying amount = 9,000,000 − 1,800,000 = 7,200,000; ÷ 4 = Rs. 1,800,000. Rs. 900,000 keeps the old life, Rs. 2,250,000 divides cost by the remaining life, and Rs. 1,285,714 divides cost by 7.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A company adopts the revaluation model for its buildings for the first time. How is this accounted for?",
+      "options": [
+        "As a policy change applied retrospectively under IAS 8",
+        "As a change in accounting estimate",
+        "As a revaluation under IAS 16, not retrospectively under IAS 8",
+        "As a prior period error"
+      ],
+      "answer": 2,
+      "explanation": "IAS 8 specifically excludes the first application of the revaluation model; it is treated as a revaluation under IAS 16. It is not applied retrospectively, and it is neither an estimate nor an error.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "When no IFRS applies to a transaction, what does management consider first when developing a policy?",
+      "options": [
+        "Industry practice in other countries",
+        "Tax laws",
+        "The auditor's preference",
+        "Requirements of IFRS dealing with similar and related issues"
+      ],
+      "answer": 3,
+      "explanation": "IAS 8 sets the order: IFRS on similar issues first, then the Conceptual Framework. Industry practice may be considered only after those and only if it does not conflict. Tax law and auditor preference are not in the hierarchy.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "In 2026 it is found that closing inventory at 31 December 2025 was understated by Rs. 500,000 (material). Comparatives are restated. What are the effects on restated 2025 profit and on opening 2026 retained earnings?",
+      "options": [
+        "2025 profit +Rs. 500,000; opening 2026 retained earnings +Rs. 500,000",
+        "2025 profit −Rs. 500,000; opening 2026 retained earnings −Rs. 500,000",
+        "2025 profit unchanged; 2026 profit +Rs. 500,000",
+        "No effect on either"
+      ],
+      "answer": 0,
+      "explanation": "Understated closing inventory understated 2025 profit, so restating adds Rs. 500,000 to 2025 profit and to retained earnings at the start of 2026. The second option has the wrong direction, the third puts the correction in the wrong year, and the fourth ignores a material error.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A company changes its inventory policy retrospectively. Old/new closing inventory: end of 2024 Rs. 6.0m/Rs. 5.5m; end of 2025 Rs. 7.0m/Rs. 6.2m. What is the effect on restated 2025 profit?",
+      "options": [
+        "−Rs. 800,000",
+        "+Rs. 500,000",
+        "−Rs. 300,000",
+        "−Rs. 1,300,000"
+      ],
+      "answer": 2,
+      "explanation": "Opening inventory 0.5m lower gives +0.5m; closing inventory 0.8m lower gives −0.8m; net −Rs. 300,000. −Rs. 800,000 ignores the opening effect, +Rs. 500,000 ignores the closing effect, and −Rs. 1,300,000 adds both as decreases.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which of the following is NOT a required disclosure for a change in accounting estimate?",
+      "options": [
+        "The nature of the change",
+        "Restated comparative figures for each prior period",
+        "The amount of the effect on the current period",
+        "The expected effect on future periods, or that it is impracticable to estimate"
+      ],
+      "answer": 1,
+      "explanation": "Estimates are prospective, so comparatives are not restated. The nature, the current-period effect and the future effect (or impracticability) are all required.",
+      "section_id": "S7"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Fazal Limited (year end 31 December 2026) made two changes in 2026:\n(i) From 1 January 2026 it changed plant depreciation from straight line to 25% reducing balance. This increased 2026 depreciation by Rs. 1,250,000; charges will be lower in later years.\n(ii) It changed its inventory cost formula from FIFO to weighted average cost, because this better reflects the flow of goods. As a result, 2025 cost of sales was restated upwards by Rs. 200,000, and inventory at 31 December 2025 was restated down by Rs. 800,000. Retained earnings at 1 January 2025 were reduced by Rs. 600,000.\nExplain how each change is treated, and set out the disclosures required by IAS 8.",
+      "model_answer": "**(i) Depreciation method: change in accounting estimate**\n- IAS 16 treats a change in depreciation method as a change in estimate. It is applied **prospectively** from 1 January 2026, with no restatement of 2025.\n- Disclosure (Note: Change in accounting estimate): the **nature** of the change (from straight line to 25% reducing balance, to reflect the expected pattern of use); the **effect on 2026** (depreciation up, and profit down, by Rs. 1,250,000); and the **future effect** (lower depreciation in later years; disclose the amount, or that it is impracticable to estimate).\n\n**(ii) Inventory cost formula: change in accounting policy**\n- This is a voluntary policy change, allowed because it gives reliable and more relevant information. It is applied **retrospectively**.\n- Disclosure (Note: Change in accounting policy): the **nature** of the change; the **reason** it gives more relevant information; the **adjustment for each line item** of the prior period (2025 cost of sales +Rs. 200,000, profit −Rs. 200,000, inventory at 31 Dec 2025 −Rs. 800,000) and of the current period; and the adjustment for periods **before** those presented (opening 2025 retained earnings −Rs. 600,000).",
+      "marking_points": [
+        {
+          "point": "Depreciation method identified as a change in estimate",
+          "marks": 1
+        },
+        {
+          "point": "Applied prospectively, no restatement",
+          "marks": 1
+        },
+        {
+          "point": "Disclosure of nature of change",
+          "marks": 1
+        },
+        {
+          "point": "Disclosure of 2026 effect Rs. 1,250,000",
+          "marks": 1
+        },
+        {
+          "point": "Disclosure of future effect or impracticability",
+          "marks": 1
+        },
+        {
+          "point": "Inventory formula identified as a policy change, applied retrospectively",
+          "marks": 1
+        },
+        {
+          "point": "Disclosure of nature and reason (more relevant information)",
+          "marks": 1
+        },
+        {
+          "point": "Disclosure of line-item adjustments for 2025 and the earlier-period amount Rs. 600,000",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Distinguish between a change in accounting policy, a change in accounting estimate and a prior period error, giving one example of each and stating the accounting treatment of each.",
+      "model_answer": "- **Change in accounting policy**: a change in the principles, bases or rules used, for example changing the inventory formula from FIFO to weighted average. It is applied **retrospectively** (comparatives and opening equity restated).\n- **Change in accounting estimate**: an update to a judgement about the future from new information, for example revising a machine's useful life. It is applied **prospectively**.\n- **Prior period error**: a mistake in earlier statements from ignoring or misusing available information, for example last year's depreciation calculated at the wrong rate. A material error is corrected by **retrospective restatement**.",
+      "marking_points": [
+        {
+          "point": "Policy change defined with a valid example",
+          "marks": 1
+        },
+        {
+          "point": "Policy change applied retrospectively",
+          "marks": 1
+        },
+        {
+          "point": "Estimate change defined with a valid example and prospective treatment",
+          "marks": 1
+        },
+        {
+          "point": "Prior period error defined with a valid example",
+          "marks": 1
+        },
+        {
+          "point": "Error corrected by retrospective restatement",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 12,
+      "difficulty": "hard",
+      "question": "Galaxy Limited (year end 31 December) reported profit of Rs. 20,000,000 for 2025, and its draft profit for 2026 is Rs. 25,000,000. Retained earnings at 1 January 2025, as reported, were Rs. 60,000,000. No dividends; ignore tax. In 2026:\n(a) It was found that a machine bought on 1 January 2025 for Rs. 6,000,000 (5-year life, nil residual, straight line) had been charged to repairs in 2025. Nothing has been recorded for it in 2026.\n(b) The inventory formula was changed from FIFO to weighted average (FIFO/WAC): 31 Dec 2024 Rs. 4.0m/3.7m; 31 Dec 2025 Rs. 5.0m/4.6m; 31 Dec 2026 Rs. 6.2m/5.9m. The draft 2026 profit uses FIFO.\n(c) A building bought on 1 January 2016 for Rs. 36,000,000 (30-year life) had its remaining useful life revised on 1 January 2026 to 15 years. The draft profit includes depreciation of Rs. 1,200,000 for it.\nCalculate the restated opening retained earnings at 1 January 2025, the restated 2025 profit, the corrected 2026 profit and retained earnings at 31 December 2026.",
+      "model_answer": "**(a) Error (arose in 2025, so no opening effect):** 2025: add back 6,000,000 and charge depreciation 1,200,000, so +4,800,000. 2026: charge depreciation −1,200,000.\n\n**(b) Policy change (retrospective):** opening 2025 RE: 3.7m − 4.0m = −300,000. 2025: +300,000 (opening) − 400,000 (closing) = −100,000. 2026: +400,000 − 300,000 = +100,000.\n\n**(c) Estimate (prospective, 2026 only):** carrying amount at 1 Jan 2026 = 36,000,000 − (10 × 1,200,000) = 24,000,000. New depreciation = 24,000,000 ÷ 15 = 1,600,000, an extra 400,000.\n\n| | Rs. |\n|---|---|\n| Restated RE 1 Jan 2025 = 60,000,000 − 300,000 | **59,700,000** |\n| Restated 2025 profit = 20,000,000 + 4,800,000 − 100,000 | **24,700,000** |\n| Corrected 2026 profit = 25,000,000 − 1,200,000 + 100,000 − 400,000 | **23,500,000** |\n| RE 31 Dec 2026 = 59,700,000 + 24,700,000 + 23,500,000 | **107,900,000** |\n\nCheck: as reported 60m + 20m + 25m = 105m; + machine carrying amount 3.6m − closing inventory difference 0.3m − extra building depreciation 0.4m = 107.9m.",
+      "marking_points": [
+        {
+          "point": "2025 error correction +Rs. 4,800,000 (add back cost, charge depreciation)",
+          "marks": 2
+        },
+        {
+          "point": "2026 depreciation on machine −Rs. 1,200,000",
+          "marks": 1
+        },
+        {
+          "point": "Opening 2025 policy effect −Rs. 300,000",
+          "marks": 1
+        },
+        {
+          "point": "2025 policy effect −Rs. 100,000",
+          "marks": 1
+        },
+        {
+          "point": "2026 policy effect +Rs. 100,000",
+          "marks": 1
+        },
+        {
+          "point": "Revised building depreciation Rs. 1,600,000",
+          "marks": 1
+        },
+        {
+          "point": "Extra Rs. 400,000 charged in 2026 only (prospective)",
+          "marks": 1
+        },
+        {
+          "point": "Restated opening RE Rs. 59,700,000",
+          "marks": 1
+        },
+        {
+          "point": "Restated 2025 profit Rs. 24,700,000",
+          "marks": 1
+        },
+        {
+          "point": "Corrected 2026 profit Rs. 23,500,000",
+          "marks": 1
+        },
+        {
+          "point": "RE at 31 Dec 2026 Rs. 107,900,000",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "How do I know if something is a policy change or an estimate change?",
+    "Is changing from straight line to reducing balance a policy change?",
+    "Why do we restate last year for an error but not for an estimate?",
+    "How do inventory errors affect two years?",
+    "What disclosures do I write for a change in estimate?",
+    "Can a company change policy just to show higher profit?",
+    "What does 'impracticable' mean in IAS 8?",
+    "If no IFRS covers something, what do I do?",
+    "Is revaluing PPE for the first time an IAS 8 change?",
+    "How do I do the journal entry for the cumulative effect?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Within a SOCE question: change in depreciation method (estimate) and prior period inventory errors needing restatement (22% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "IAS 8 disclosures for a change in depreciation method and a change in inventory cost formula (26% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "IFRS 18 amends IAS 8 and renames it 'Basis of Preparation of Financial Statements' for periods starting on or after 1 January 2027. This file follows IAS 8 as listed in the Spring 2027 CAF 1 syllabus; check ICAP's examinable editions document.",
+    "The definition of accounting estimates in S4 follows the 2021 amendments to IAS 8 ('Definition of Accounting Estimates'); the exact wording was not checked against the standard's text.",
+    "EPS-related disclosures in S7 apply only to entities within the scope of IAS 33, which is not on the CAF 1 standards list.",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

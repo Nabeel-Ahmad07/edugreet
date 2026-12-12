@@ -1,0 +1,604 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T20",
+  "order": 20,
+  "section": "D",
+  "title": "The auditor's report (ISA 700, 705 and 706)",
+  "standards": [
+    "ISA 700 (Revised)",
+    "ISA 701",
+    "ISA 705 (Revised)",
+    "ISA 706 (Revised)"
+  ],
+  "est_hours": 10,
+  "learning_outcomes": [
+    "D.e.1 (P2/T2): Discuss the concept of unmodified and modified opinions",
+    "D.e.2 (P2/T2): Discuss the contents of an audit report",
+    "D.e.3 (P2/T2): Discuss additional reporting responsibilities",
+    "D.e.4 (P2/T2): Discuss the format and content of key audit matters, emphasis of matter paragraphs and other matter paragraphs",
+    "D.e.5 (P2/T2): Discuss circumstances where EOM and OM paragraphs are or may be necessary",
+    "D.e.6 (P2/T2): Discuss the relationship of EOM and OM paragraphs with other content of the audit report",
+    "D.e.7 (P2/T2): Discuss the impact on the audit report of the various types of opinion in scenario-based questions"
+  ],
+  "summary": "This topic covers forming the audit opinion (ISA 700), the elements of the unmodified report, Key Audit Matters (ISA 701), modified opinions under ISA 705 (qualified, adverse and disclaimer, using materiality and pervasiveness), the form and content of modified reports, and Emphasis of Matter and Other Matter paragraphs (ISA 706). In 2026, examiners penalised unjustified pervasiveness and answers giving several opinions instead of one.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Forming an opinion",
+      "content": "The auditor's report is the **output of the audit**. Before writing it, the auditor **forms an opinion** on whether the financial statements are prepared, in all material respects, in line with the **applicable financial reporting framework** (D.e.1).\n\n**The auditor concludes on whether:**\n\n1. **sufficient appropriate evidence** has been obtained (ISA 330),\n2. **uncorrected misstatements** are material, individually or in aggregate (ISA 450, T19),\n3. the FS are prepared in line with the framework, considering:\n   - **accounting policies**: properly selected, applied and disclosed,\n   - **accounting estimates**: reasonable,\n   - information is **relevant, reliable, comparable and understandable**,\n   - **adequate disclosures** so that users understand material transactions,\n   - **terminology** is appropriate, including the titles of each statement,\n4. the FS achieve **fair presentation** (a \"true and fair view\"), considering their overall presentation, structure and content, and\n5. the FS **adequately refer to or describe** the applicable framework.\n\n**Qualitative aspects of accounting practices:** the auditor also considers signs of possible **management bias** in judgements. Bias in many small judgements can together lead to material misstatement.\n\n**Two possible kinds of opinion**\n\n| Opinion | When |\n|---|---|\n| **Unmodified** | The FS are prepared, in all material respects, in line with the framework |\n| **Modified** (qualified, adverse or disclaimer) | The auditor concludes the FS as a whole are **not free** from material misstatement, or **cannot obtain** sufficient appropriate evidence to conclude (ISA 705) |",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Elements of the unmodified auditor's report",
+      "content": "**ISA 700 (Revised)** sets out the content of an auditor's report for a listed or unlisted entity (D.e.2). The main elements, in order:\n\n| Element | Content |\n|---|---|\n| **Title** | \"Independent Auditor's Report\", showing independence |\n| **Addressee** | Usually the **members (shareholders)** of the company |\n| **Opinion** | First section. Names the entity, states the FS were audited, identifies each statement and the date or period, and gives the opinion (for example \"give a true and fair view\") |\n| **Basis for Opinion** | Audit conducted under ISAs; reference to the auditor's responsibilities section; **independence** and ethical compliance (ICAP Code); belief that evidence is **sufficient and appropriate** |\n| **Going concern** | Material uncertainty section where applicable (T18) |\n| **Key Audit Matters** | **Listed** entities (ISA 701) |\n| **Other Information** | ISA 720 section where applicable |\n| **Responsibilities of management and TCWG** | Preparation and fair presentation; internal control; going concern assessment; TCWG's oversight |\n| **Auditor's Responsibilities** | Objectives (reasonable assurance; reasonable assurance is high but not a guarantee); materiality; professional judgement and skepticism; description of the audit |\n| **Other reporting responsibilities** | For example, Companies Act 2017 matters (proper books of account, compliance with the Act, Zakat deduction) |\n| **Engagement partner** | Name (listed entities) |\n| **Signature, address and date** | Auditor's signature, city, and **report date** |\n\n**The report date** is **no earlier** than the date on which sufficient appropriate evidence has been obtained, including evidence that all statements and notes have been prepared and that management has taken responsibility for them (approval of the FS).",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Key Audit Matters (ISA 701)",
+      "content": "**Key audit matters (KAMs)** are the matters that, in the auditor's professional judgement, were of **most significance** in the audit of the current period's FS (D.e.4).\n\n**Applicability:** KAMs are communicated for **listed** entities, and when the auditor is required by law or chooses to do so.\n\n**Determining KAMs: a funnel**\n\n1. Start with matters **communicated with TCWG**.\n2. Select those that required **significant auditor attention**, considering:\n   - areas of **higher assessed risk** or **significant risks**,\n   - significant auditor **judgements** on areas with significant management judgement (such as **complex estimates**),\n   - the effect of **significant events or transactions** in the period.\n3. From those, choose the matters of **most significance**: these are the KAMs.\n\n**Describing each KAM**\n\n- **Why** the matter was considered one of most significance.\n- **How** the matter was addressed in the audit.\n- A **reference** to the related disclosure(s) in the FS.\n\n**KAMs are not:**\n\n- a **substitute** for a modified opinion, for disclosures in the FS, or for the going concern material uncertainty section;\n- a **separate opinion** on individual matters.\n\nA matter giving rise to a **qualified or adverse opinion**, or a **material uncertainty about going concern**, is a KAM by nature, but it is reported in its **own section** and only referred to in the KAM section.\n\n\n**Not communicated:** if law prevents public disclosure, or (in extremely rare cases) if the adverse consequences of communication would outweigh the public interest benefits.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Modified opinions: the decision matrix",
+      "content": "**ISA 705 (Revised)** requires a modified opinion when (D.e.1, D.e.7):\n\n1. the FS as a whole are **materially misstated** (based on the evidence), or\n2. the auditor is **unable to obtain sufficient appropriate evidence** to conclude that the FS as a whole are free from material misstatement (a **limitation of scope**).\n\n**The decision matrix**\n\n| Nature of the matter | Material, **not pervasive** | Material **and pervasive** |\n|---|---|---|\n| **Material misstatement** | **Qualified** (\"except for\") | **Adverse** (\"do not give a true and fair view\") |\n| **Inability to obtain evidence** | **Qualified** (\"except for the possible effects\") | **Disclaimer** (\"we do not express an opinion\") |\n\n**Pervasive** means, in the auditor's judgement, effects that:\n\n- are **not confined** to specific elements, accounts or items of the FS,\n- if confined, represent (or could represent) a **substantial proportion** of the FS, or\n- relating to disclosures, are **fundamental** to users' understanding of the FS.\n\n**Two steps for every scenario question**\n\n1. **Is it material?** Calculate the amount against materiality (for example against profit before tax or total assets) and consider the nature of the item.\n2. **Is it pervasive?** Explain whether it is confined to specific items.\n\nThen give **one** opinion with a reason.\n\n**Spring 2026 examiners' comments:** students often treated a **limitation as pervasive** without justification, and gave **several possible opinions** instead of committing to one. Mark schemes reward one clear, justified conclusion.\n\n**Imposed limitation by management:** if management imposes a limitation that is likely to lead to a qualification or disclaimer, the auditor asks management to remove it. If it is not removed, the auditor communicates with TCWG, and considers **withdrawing** if the possible effects are pervasive (where law allows).",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Material misstatement: examples",
+      "content": "Material misstatements may relate to the **amounts**, the **selection or application of accounting policies**, or the **adequacy of disclosures**.\n\n| Type | Example |\n|---|---|\n| Inappropriate **policy selection** | Capitalising **research** costs, or development costs that do not meet IAS 38 criteria |\n| Incorrect **application** of a policy | Changing from the **cost model** to the **revaluation model** without revaluing the whole class of assets, or without proper disclosure |\n| Inappropriate **estimate** | An unreasonably low inventory write-down or provision |\n| Inadequate **disclosure** | Missing related party disclosures, or omitted disclosures about contingent liabilities |\n| Non-compliance with **law** | Required disclosures under the Companies Act missing |\n\n**Illustration: wrongly capitalised development costs**\n\nDevelopment costs of Rs. 18m were capitalised, but the project does not meet the IAS 38 criteria (technical feasibility is not demonstrated). Profit before tax is Rs. 150m; materiality is 5% of PBT = Rs. 7.5m.\n\n- **Material?** Rs. 18m is 12% of PBT and above materiality, so **yes**.\n- **Pervasive?** The effect is confined to intangible assets, expenses and profit, and is not a substantial proportion of the FS, so **no**.\n- **Opinion:** **qualified** (\"except for\"), with a **Basis for Qualified Opinion** paragraph explaining that development costs of Rs. 18m should have been expensed, so intangible assets and profit are overstated by Rs. 18m (adjusting for any amortisation and tax effects, if relevant).\n\n**If the misstatement were pervasive** (for example the FS were prepared on a going concern basis when the entity is being liquidated, or several material misstatements affect many items), the opinion would be **adverse**.\n\n**Quantify** the effects in the basis paragraph where practicable.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Inability to obtain evidence: examples",
+      "content": "A **limitation of scope** may arise from:\n\n| Cause | Example |\n|---|---|\n| **Circumstances beyond the entity's control** | Accounting **records destroyed** (fire, flood); records seized by authorities |\n| **Circumstances relating to the nature or timing of the work** | Auditor appointed **after the inventory count**; no access to a component's records |\n| **Limitations imposed by management** | Management prevents the auditor from **confirming** receivables, or refuses access to information |\n\n**Before modifying:** the auditor tries **alternative procedures** (for example testing after-date receipts instead of confirmations, or test counts after the year end and rolling back). A limitation only matters if alternative procedures **cannot** provide sufficient appropriate evidence.\n\n**Illustration: lost records**\n\nSales records for **two months** of a branch were lost in a system failure. Branch revenue for those months is Rs. 22m; total revenue is Rs. 900m; materiality is Rs. 9m. Alternative procedures (customer confirmations, bank receipts) were not possible.\n\n- **Material?** The possible effect of Rs. 22m is above Rs. 9m, so **yes**.\n- **Pervasive?** It is confined to revenue (and receivables) of one branch for two months, not a substantial proportion of the FS, so **no**.\n- **Opinion:** **qualified** (\"except for the **possible effects**\"), with a **Basis for Qualified Opinion** paragraph describing the limitation.\n\n**Disclaimer** example: records for the **whole year** were destroyed, affecting most balances and transactions, so the possible effects are pervasive.\n\n**Remember:** the effects of a limitation are **unknown**, so the wording is \"possible effects\". A disclaimer means **no opinion** is expressed; it is not an adverse opinion.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Form and content of a modified report",
+      "content": "When the opinion is modified, the report changes (D.e.7):\n\n**1. The Opinion section heading**\n\n- \"**Qualified Opinion**\", \"**Adverse Opinion**\" or \"**Disclaimer of Opinion**\".\n\n**2. The opinion wording**\n\n| Opinion | Wording |\n|---|---|\n| Qualified (misstatement) | \"Except for the effects of the matter described in the Basis for Qualified Opinion section, the FS give a true and fair view…\" |\n| Qualified (limitation) | \"Except for the **possible effects** of the matter described…\" |\n| Adverse | \"Because of the significance of the matter… the FS **do not** give a true and fair view…\" |\n| Disclaimer | \"We **do not express** an opinion… Because of the significance of the matter… we have not been able to obtain sufficient appropriate evidence to provide a basis for an audit opinion.\" |\n\n**3. The Basis for Modified Opinion section**\n\n- Replaces the normal \"Basis for Opinion\" heading.\n- Describes the **matter** giving rise to the modification and, where practicable, **quantifies** its financial effects (for example \"inventory is overstated by Rs. X; profit and equity would be reduced by Rs. X\").\n- For **disclosure** misstatements, explains how they are misstated, and includes the omitted information where practicable.\n- For a limitation, explains the **reasons** for the inability.\n- States that the evidence is sufficient and appropriate to provide a basis for the (qualified or adverse) opinion. **Not** for a disclaimer.\n\n**4. Disclaimer: other changes**\n\n- The **Auditor's Responsibilities** section is amended, and no statement is made that evidence is sufficient.\n- **KAMs** are **not** reported.\n\n**Other material matters:** even with an adverse opinion or a disclaimer, the auditor describes **any other matters** that would have required a modification.\n\n**Communicate with TCWG** before issuing a modified report, describing the circumstances and the proposed wording.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Emphasis of Matter and Other Matter paragraphs (ISA 706)",
+      "content": "**ISA 706 (Revised)** paragraphs draw attention to matters **without modifying** the opinion (D.e.4–D.e.6).\n\n| Paragraph | Purpose | Examples |\n|---|---|---|\n| **Emphasis of Matter (EOM)** | Draws attention to a matter **appropriately presented or disclosed** in the FS that is **fundamental** to users' understanding | An uncertainty about the outcome of exceptional **litigation** or regulatory action; a major **catastrophe** after the year end; early application of a new standard with a pervasive effect |\n| **Other Matter (OM)** | Draws attention to a matter **not presented or disclosed** in the FS that is relevant to users' understanding of the **audit**, the auditor's responsibilities or the report | Restrictions on distribution of the report; the prior period FS audited by **another auditor**; reporting on more than one set of FS |\n\n**Conditions for an EOM**\n\n- The matter is **not** one that leads to a **modified opinion**.\n- If ISA 701 applies, the matter is **not** a **KAM** (a KAM is reported in the KAM section instead).\n- The matter is **adequately disclosed** in the FS.\n\n**Wording:** a separate section headed \"**Emphasis of Matter**\", with a clear **reference to the note** in the FS, and a statement that \"**Our opinion is not modified** in respect of this matter\".\n\n**Common confusions**\n\n- An EOM is **not** a substitute for a **modified opinion** when there is a misstatement.\n- If a matter is **not** adequately disclosed, it is a **misstatement** (ISA 705), not an EOM.\n- **Going concern material uncertainty** has its **own section** (ISA 570), not an EOM paragraph.\n\n**Autumn 2026 Q7(b) (5 marks):** effect on the auditor's report of the insurance claim matter from Q7(a). An adjusting subsequent event left **uncorrected** is a **misstatement** (consider materiality and pervasiveness), and **not** an EOM.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Unmodified opinion",
+      "definition": "The opinion expressed when the auditor concludes that the FS are prepared, in all material respects, in line with the framework."
+    },
+    {
+      "term": "Modified opinion",
+      "definition": "A qualified opinion, an adverse opinion or a disclaimer of opinion."
+    },
+    {
+      "term": "Qualified opinion",
+      "definition": "'Except for': misstatements, or possible effects of a limitation, are material but not pervasive."
+    },
+    {
+      "term": "Adverse opinion",
+      "definition": "Misstatements are material and pervasive: the FS do not give a true and fair view."
+    },
+    {
+      "term": "Disclaimer of opinion",
+      "definition": "The auditor cannot obtain sufficient appropriate evidence, and the possible effects are material and pervasive: no opinion is expressed."
+    },
+    {
+      "term": "Pervasive",
+      "definition": "Effects not confined to specific items, or a substantial proportion of the FS, or fundamental disclosures."
+    },
+    {
+      "term": "Key Audit Matters",
+      "definition": "Matters of most significance in the audit, selected from those communicated with TCWG (ISA 701)."
+    },
+    {
+      "term": "Emphasis of Matter paragraph",
+      "definition": "Draws attention to a matter properly disclosed in the FS that is fundamental to users' understanding; the opinion is not modified."
+    },
+    {
+      "term": "Other Matter paragraph",
+      "definition": "Draws attention to a matter not disclosed in the FS that is relevant to understanding the audit or the report."
+    },
+    {
+      "term": "Limitation of scope",
+      "definition": "Inability to obtain sufficient appropriate evidence, from circumstances or imposed by management."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ISA 705 matrix",
+      "content": "| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement | Qualified | Adverse |\n| Unable to obtain evidence | Qualified | Disclaimer |",
+      "when_to_use": "Choosing the opinion."
+    },
+    {
+      "name": "Scenario steps",
+      "content": "1. Identify the issue and the correct treatment\n2. Material? (amount against materiality, and nature)\n3. Pervasive? (confined or not)\n4. Give ONE opinion\n5. State the report changes (heading, basis paragraph, quantification)",
+      "when_to_use": "Report questions."
+    },
+    {
+      "name": "Report sections (unmodified, listed)",
+      "content": "Title → Addressee → Opinion → Basis for Opinion → (Going concern MU) → KAMs → Other Information → Management and TCWG responsibilities → Auditor's responsibilities → Other legal reporting → Partner, signature, address, date",
+      "when_to_use": "Layout of ISA 700."
+    },
+    {
+      "name": "EOM vs OM vs KAM",
+      "content": "**EOM**: disclosed in the FS, fundamental\n**OM**: not disclosed, relevant to the audit or report\n**KAM**: most significant in the audit (listed entities)\nNone of these modifies the opinion",
+      "when_to_use": "Paragraph choice."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "For each situation, state the type of opinion (materiality Rs. 5m):\n(a) Inventory is overstated by Rs. 2m; management refuses to adjust.\n(b) Receivables are overstated by Rs. 14m; the effect is confined to receivables and profit; management refuses to adjust.\n(c) The auditor could not attend the inventory count and no alternative procedures were possible; inventory is Rs. 30m out of total assets of Rs. 500m.\n(d) All accounting records for the year were destroyed in a fire.",
+      "solution_steps": [
+        "(a) Rs. 2m is below materiality of Rs. 5m, and there are no qualitative factors: unmodified (record it on the schedule of uncorrected misstatements).",
+        "(b) Material (Rs. 14m > Rs. 5m) but confined to specific items, so not pervasive: qualified ('except for').",
+        "(c) A limitation: possible effect of up to Rs. 30m is material, but inventory is 6% of total assets and confined, so not pervasive: qualified ('except for the possible effects').",
+        "(d) A limitation with possible effects on almost every balance, so material and pervasive: disclaimer of opinion."
+      ],
+      "final_answer": "(a) Unmodified; (b) qualified (misstatement); (c) qualified (limitation); (d) disclaimer.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Taj Textiles Limited changed its policy for land and buildings from the cost model to the revaluation model this year. It revalued only its head office building (surplus Rs. 40m), not the other buildings in the same class. The change is not disclosed as a change in accounting policy. Total assets Rs. 2,000m; materiality Rs. 20m. Explain the audit issue and the effect on the report.",
+      "solution_steps": [
+        "Issue: under IAS 16, if the revaluation model is chosen, the entire class of assets must be revalued. Revaluing one building only is selective and not allowed. The change in policy also needs disclosure (IAS 8).",
+        "So the FS are misstated: either the surplus of Rs. 40m is inappropriate, or the other buildings should also be revalued; and the disclosure is missing.",
+        "Material? Rs. 40m > Rs. 20m (2% of total assets): yes, and the missing policy disclosure is material by nature.",
+        "Pervasive? It is confined to PPE, the revaluation surplus and related disclosures: not pervasive.",
+        "Action: ask management to revalue the whole class (or reverse the selective revaluation) and disclose the change; communicate with TCWG.",
+        "Report: if uncorrected, a qualified opinion ('except for'), with a Basis for Qualified Opinion section explaining the selective revaluation and quantifying the effect (Rs. 40m) where practicable, and noting the omitted disclosure."
+      ],
+      "final_answer": "A material but not pervasive misstatement (selective revaluation and missing disclosure): qualified opinion, with a basis paragraph quantifying Rs. 40m.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Discuss the effect on the auditor's report of Falcon Engineering Limited (listed; materiality Rs. 15m; PBT Rs. 300m) for each matter:\n(a) A major customer has sued the company for Rs. 120m. The outcome is genuinely uncertain; the matter is fully disclosed as a contingent liability; it required significant audit attention.\n(b) After the year end, a flood destroyed a warehouse (non-adjusting event), properly disclosed. It is not a KAM.\n(c) A claim of Rs. 25m against an insurer was recognised as a receivable, but after the year end the insurer rejected it because the policy had lapsed before the year end. Management will not reverse it.",
+      "solution_steps": [
+        "(a) Litigation properly disclosed, significant audit attention, listed company: report it as a KAM, describing why it is significant and how it was addressed, with a reference to the note. No EOM is needed because it is already a KAM. The opinion is unmodified for this matter.",
+        "(b) Properly disclosed, fundamental to understanding, not a KAM: an Emphasis of Matter paragraph may be included, referring to the note and stating the opinion is not modified.",
+        "(c) The rejection is an adjusting event (the condition, a lapsed policy, existed at the year end). The receivable of Rs. 25m should not be recognised. It is material (Rs. 25m > Rs. 15m; about 8% of PBT) and not pervasive (confined to receivables and profit). Opinion: qualified ('except for'), with a basis paragraph quantifying the Rs. 25m overstatement of receivables and profit. It is not an EOM, because the item is misstated.",
+        "Overall: a qualified opinion because of (c); a KAM section including (a) and referring to the Basis for Qualified Opinion section for (c); an EOM for (b) if the auditor judges it fundamental."
+      ],
+      "final_answer": "(a) KAM, unmodified for that matter; (b) EOM; (c) qualified opinion for a material, non-pervasive misstatement of Rs. 25m. Overall report: qualified opinion with KAM and EOM sections.",
+      "section_id": "S8"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Giving several possible opinions ('qualified or adverse').",
+      "correct_way": "Calculate materiality, judge pervasiveness, and give one opinion with reasons."
+    },
+    {
+      "mistake": "Calling every limitation pervasive.",
+      "correct_way": "Justify pervasiveness: a single balance is usually confined."
+    },
+    {
+      "mistake": "Using an EOM paragraph for a misstatement.",
+      "correct_way": "Misstatements lead to ISA 705 modifications; an EOM is only for properly disclosed matters."
+    },
+    {
+      "mistake": "Using an EOM for a going concern material uncertainty.",
+      "correct_way": "Use the separate 'Material Uncertainty Related to Going Concern' section."
+    },
+    {
+      "mistake": "Confusing an adverse opinion with a disclaimer.",
+      "correct_way": "Adverse = misstatement (pervasive); disclaimer = unable to obtain evidence (pervasive)."
+    },
+    {
+      "mistake": "Not quantifying the effect in the basis paragraph.",
+      "correct_way": "State the amount and the affected line items where practicable."
+    }
+  ],
+  "exam_tips": [
+    "Use the two-step structure in every report question: material? pervasive? then one opinion.",
+    "Show the materiality calculation (for example 5% of PBT) before judging.",
+    "State the report changes: heading, basis paragraph, and placement of EOM or KAM.",
+    "The examiners in 2026 penalised hedged answers; commit to one conclusion."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The first section of an ISA 700 auditor's report is:",
+      "options": [
+        "Basis for Opinion",
+        "Opinion",
+        "Key Audit Matters",
+        "Auditor's Responsibilities"
+      ],
+      "answer": 1,
+      "explanation": "ISA 700 (Revised) places the Opinion section first, followed by the Basis for Opinion.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A material misstatement that is not pervasive leads to:",
+      "options": [
+        "A disclaimer",
+        "An adverse opinion",
+        "An unmodified opinion with EOM",
+        "A qualified opinion"
+      ],
+      "answer": 3,
+      "explanation": "Material but not pervasive gives 'except for'. Adverse is pervasive; a disclaimer is for evidence; an EOM does not deal with misstatements.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Key Audit Matters are required for:",
+      "options": [
+        "Listed entities",
+        "All small entities",
+        "Only entities with going concern problems",
+        "Only public sector entities"
+      ],
+      "answer": 0,
+      "explanation": "ISA 701 applies to listed entities (and when law requires or the auditor chooses).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "An Emphasis of Matter paragraph refers to a matter that is:",
+      "options": [
+        "Misstated in the FS",
+        "Not disclosed in the FS",
+        "Appropriately disclosed and fundamental to users' understanding",
+        "Causing a disclaimer"
+      ],
+      "answer": 2,
+      "explanation": "An EOM highlights properly disclosed fundamental matters. Undisclosed audit matters go in an OM; misstatements modify the opinion.",
+      "section_id": "S8"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "The auditor cannot obtain evidence for a balance whose possible effect is material but not pervasive. The opinion is:",
+      "options": [
+        "Adverse",
+        "Disclaimer",
+        "Qualified ('except for the possible effects')",
+        "Unmodified"
+      ],
+      "answer": 2,
+      "explanation": "A material, non-pervasive limitation gives a qualified opinion. A disclaimer needs pervasive effects; adverse is for misstatements.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Which of the following is a pervasive effect?",
+      "options": [
+        "One that represents a substantial proportion of the FS",
+        "A misstatement in one receivable",
+        "A trivial error",
+        "A properly disclosed contingency"
+      ],
+      "answer": 0,
+      "explanation": "A substantial proportion of the FS is one of the tests of pervasiveness. The others are confined or not misstatements.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A material uncertainty about going concern is adequately disclosed. The report includes:",
+      "options": [
+        "An adverse opinion",
+        "An EOM paragraph",
+        "A disclaimer",
+        "A separate Material Uncertainty Related to Going Concern section, with an unmodified opinion"
+      ],
+      "answer": 3,
+      "explanation": "ISA 570 requires its own section. An EOM is wrong (a common Autumn 2026 error), and no modification is needed if disclosed.",
+      "section_id": "S8"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "In a disclaimer of opinion, the auditor:",
+      "options": [
+        "States the FS do not give a true and fair view",
+        "Does not express an opinion",
+        "Gives an unmodified opinion",
+        "Says that evidence obtained is sufficient and appropriate"
+      ],
+      "answer": 1,
+      "explanation": "A disclaimer expresses no opinion. 'Do not give a true and fair view' is adverse; the sufficiency statement is omitted.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The prior year FS were audited by another auditor. The current auditor may include:",
+      "options": [
+        "An Other Matter paragraph",
+        "An EOM paragraph",
+        "A qualified opinion",
+        "A KAM"
+      ],
+      "answer": 0,
+      "explanation": "A predecessor auditor is relevant to understanding the audit and not disclosed in the FS, so an Other Matter paragraph.",
+      "section_id": "S8"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Development costs of Rs. 12m were wrongly capitalised; materiality is Rs. 6m; the effect is confined to intangibles and profit. The opinion is:",
+      "options": [
+        "Adverse",
+        "Disclaimer",
+        "Unmodified with EOM",
+        "Qualified"
+      ],
+      "answer": 3,
+      "explanation": "Rs. 12m > Rs. 6m is material, and confined is not pervasive: qualified. An EOM cannot replace a modification.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Management imposes a limitation that is likely to lead to a disclaimer. The auditor should FIRST:",
+      "options": [
+        "Issue a disclaimer immediately",
+        "Ignore the limitation",
+        "Request management to remove the limitation",
+        "Resign immediately without communication"
+      ],
+      "answer": 2,
+      "explanation": "ISA 705 requires a request to remove the limitation, then communication with TCWG; withdrawal is considered only later.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A matter gives rise to a qualified opinion at a listed company. In the KAM section, the auditor:",
+      "options": [
+        "Describes it fully as a KAM instead of the basis paragraph",
+        "Refers to the Basis for Qualified Opinion section",
+        "Omits all KAMs",
+        "Gives a separate opinion on it"
+      ],
+      "answer": 1,
+      "explanation": "Such matters are KAMs by nature but are reported in the basis section, with only a reference in the KAM section.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "List and briefly explain six elements of an unmodified auditor's report under ISA 700 (Revised).",
+      "model_answer": "1. **Title:** 'Independent Auditor's Report', which shows independence.\n2. **Addressee:** usually the shareholders (members).\n3. **Opinion:** identifies the entity and the FS audited and states that they give a true and fair view in line with the framework.\n4. **Basis for Opinion:** the audit was performed under ISAs; the auditor is independent and complied with the Code; the evidence is sufficient and appropriate.\n5. **Responsibilities of management and TCWG:** preparation of the FS, internal control, the going concern assessment, and TCWG's oversight.\n6. **Auditor's Responsibilities:** to obtain reasonable assurance and issue a report; a description of the audit (risk assessment, skepticism, materiality).\n(Other valid elements: KAMs, Other Information, other legal reporting, partner's name, signature, address and date.)",
+      "marking_points": [
+        {
+          "point": "Title",
+          "marks": 1
+        },
+        {
+          "point": "Addressee",
+          "marks": 1
+        },
+        {
+          "point": "Opinion",
+          "marks": 1
+        },
+        {
+          "point": "Basis for opinion",
+          "marks": 1
+        },
+        {
+          "point": "Management and TCWG responsibilities",
+          "marks": 1
+        },
+        {
+          "point": "Auditor's responsibilities",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Raja Distributors Limited (materiality Rs. 10m; total assets Rs. 1,200m):\n(a) A virus corrupted the sales ledger for one branch; branch receivables of Rs. 35m could not be verified, and alternative procedures were not possible.\n(b) Inventory of Rs. 18m includes obsolete items that should be written down by Rs. 14m; management refuses.\nDiscuss the effect of each matter on the auditor's report.",
+      "model_answer": "**(a) Lost records**\n1. This is an **inability to obtain sufficient appropriate evidence** (a limitation of scope beyond management's control), after alternative procedures failed.\n2. **Material:** the possible effect of Rs. 35m exceeds materiality of Rs. 10m.\n3. **Not pervasive:** confined to one branch's receivables (about 2.9% of total assets).\n4. **Qualified** ('except for the **possible** effects'), with a Basis for Qualified Opinion describing the limitation.\n\n**(b) Obsolete inventory**\n5. A **material misstatement**: inventory and profit are overstated by Rs. 14m, above materiality of Rs. 10m.\n6. **Not pervasive:** confined to inventory and profit.\n7. **Qualified** ('except for the effects'), quantifying the Rs. 14m overstatement of inventory and profit.\n\n**Overall**\n8. A **single qualified opinion** covering both matters, with the basis section describing both; the matters together are still not pervasive. Communicate with TCWG before issuing.",
+      "marking_points": [
+        {
+          "point": "(a) Limitation identified",
+          "marks": 1
+        },
+        {
+          "point": "(a) Material",
+          "marks": 1
+        },
+        {
+          "point": "(a) Not pervasive",
+          "marks": 1
+        },
+        {
+          "point": "(a) Qualified 'possible effects'",
+          "marks": 1
+        },
+        {
+          "point": "(b) Misstatement and material",
+          "marks": 1
+        },
+        {
+          "point": "(b) Not pervasive",
+          "marks": 1
+        },
+        {
+          "point": "(b) Qualified with quantification",
+          "marks": 1
+        },
+        {
+          "point": "Combined conclusion and TCWG",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Distinguish between Key Audit Matters, Emphasis of Matter paragraphs and Other Matter paragraphs, giving one example of each.",
+      "model_answer": "1. **KAM (ISA 701):** matters of **most significance** in the audit, selected from those communicated with TCWG; required for **listed** entities; describes why it is significant and how it was addressed.\n2. KAM **example:** impairment of goodwill involving significant judgement.\n3. **EOM (ISA 706):** refers to a matter **properly presented or disclosed** in the FS that is **fundamental** to users' understanding; the opinion is not modified; not used for KAMs or misstatements.\n4. EOM **example:** major uncertain litigation, or a catastrophe after the year end, properly disclosed.\n5. **OM (ISA 706):** refers to a matter **not presented or disclosed** in the FS that is relevant to understanding the **audit**, the auditor's responsibilities or the report.\n6. OM **example:** the prior year FS were audited by another auditor, or a restriction on the distribution of the report.",
+      "marking_points": [
+        {
+          "point": "KAM explained",
+          "marks": 1
+        },
+        {
+          "point": "KAM example",
+          "marks": 1
+        },
+        {
+          "point": "EOM explained",
+          "marks": 1
+        },
+        {
+          "point": "EOM example",
+          "marks": 1
+        },
+        {
+          "point": "OM explained",
+          "marks": 1
+        },
+        {
+          "point": "OM example",
+          "marks": 1
+        }
+      ],
+      "section_id": "S8"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between a qualified opinion and an adverse opinion?",
+    "How do I decide if something is pervasive?",
+    "When do we use a disclaimer?",
+    "What's the difference between an Emphasis of Matter and an Other Matter paragraph?",
+    "Are Key Audit Matters required for all companies?",
+    "What goes in the Basis for Qualified Opinion section?",
+    "Is going concern uncertainty an Emphasis of Matter?",
+    "What should I write if management refuses to adjust a material error?",
+    "What's the order of sections in the auditor's report?",
+    "What if management limits the scope of my audit?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 10,
+      "what_was_tested": "Effect on the auditor's report of matters in a scenario (for example a change from the cost model to the revaluation model, lost records, and wrongly capitalised development costs): materiality, pervasiveness and the form of opinion",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5",
+      "marks": 6,
+      "what_was_tested": "Effect on the auditor's report of matters in a scenario, including justifying pervasiveness and giving one opinion",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7(b)",
+      "marks": 5,
+      "what_was_tested": "Effect on the auditor's report of the insurance claim matter (adjusting subsequent event) from Q7(a)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The mapping of individual scenario items (revaluation, lost records, development costs) to Spring 2026 Q8 and Autumn 2026 Q5 is based on my summary of the papers and examiners' comments; check the exact question split.",
+    "The Companies Act 2017 reporting items listed under 'other reporting responsibilities' are summarised, not quoted from the Act; check section 249 for the full list.",
+    "The report sample wording in S7 is paraphrased, not the exact ISA illustrative wording.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

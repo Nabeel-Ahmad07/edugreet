@@ -1,0 +1,638 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T08",
+  "order": 8,
+  "section": "C",
+  "title": "Property, plant and equipment (IAS 16)",
+  "standards": [
+    "IAS 16"
+  ],
+  "est_hours": 14,
+  "learning_outcomes": [
+    "C1 (P2/T2): Apply the rules for recognising, measuring (initially and later), depreciating, impairing and disposing of property, plant and equipment"
+  ],
+  "summary": "This topic covers IAS 16 Property, Plant and Equipment: what can be included in cost, component depreciation, when depreciation starts, and how changes in useful life or residual value are handled. It compares the cost and revaluation models, sets out the OCI and profit or loss rules for revaluation increases and decreases, and explains disposals and the full PPE note. PPE was tested in both 2026 papers, including a 15-mark disclosure question.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Recognition and initial measurement",
+      "content": "**Property, plant and equipment (PPE)** are tangible items that are held for use in producing goods or services, for rental to others or for administration, and are expected to be used for **more than one period**.\n\n**Recognition.** An item of PPE is recognised as an asset when it is **probable** that future economic benefits will flow to the entity and its **cost can be measured reliably**.\n\n**Initial measurement: at cost.** Cost includes:\n\n1. **Purchase price**, including import duties and **non-refundable** purchase taxes, **after deducting** trade discounts and rebates.\n2. **Directly attributable costs** of bringing the asset to the location and condition needed for it to work as management intends:\n   - site preparation,\n   - delivery and handling,\n   - installation and assembly,\n   - professional fees (engineers, architects),\n   - costs of **testing** whether the asset works properly, and\n   - employee costs arising directly from building or acquiring the asset.\n3. The initial estimate of the costs of **dismantling and removing** the item and restoring the site, where there is an obligation (recognised with a provision).\n4. **Borrowing costs** on qualifying assets (IAS 23, see T09).\n\n**Not part of cost (expense them):**\n\n- recoverable sales tax (shown as a receivable),\n- staff **training**,\n- general and administrative overheads,\n- opening ceremonies, advertising and launching a new product,\n- relocating or reorganising operations,\n- abnormal waste and errors, and\n- costs after the asset is ready but not yet in use, and initial operating losses.\n\n**Proceeds from items produced during testing** (for example samples sold before the asset is ready) are recognised in **profit or loss** together with their cost. They are **not** deducted from the cost of the asset.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Subsequent costs and components",
+      "content": "**Day-to-day servicing** (repairs, maintenance, small parts) is **expensed** as incurred.\n\n**Replacement of parts.** When a significant part is replaced (for example aircraft engines, furnace linings, a building's lift), the cost of the new part is **capitalised** if it meets the recognition criteria. The carrying amount of the replaced part is **derecognised**.\n\n**Major inspections.** The cost of a major inspection that is needed for the asset to keep operating is capitalised as a separate component and depreciated until the next inspection. Any remaining carrying amount of the previous inspection is derecognised.\n\n**Component depreciation**\n\n- Each part of an item with a cost that is **significant** in relation to the total cost is **depreciated separately** over its own useful life.\n- Example: a furnace costing Rs. 12,000,000 includes a lining costing Rs. 2,000,000 that lasts 4 years. The rest lasts 20 years. Annual depreciation = 2,000,000 ÷ 4 + 10,000,000 ÷ 20 = 500,000 + 500,000 = Rs. 1,000,000, not 12,000,000 ÷ 20 = 600,000.\n- Parts with similar useful lives and methods may be grouped.\n\n**Land and buildings** are separate assets, even when bought together. **Land** usually has an unlimited life and is **not depreciated**. **Buildings** are depreciated. When a price covers both, split it, for example using valuations.\n\n**Spring 2026:** 1-mark MCQs tested component depreciation and a change in residual value. **Autumn 2026:** examiners said students failed to exclude land from building depreciation.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Depreciation",
+      "content": "**Depreciation** is the systematic allocation of the **depreciable amount** (cost or revalued amount, less residual value) over the asset's **useful life**.\n\n**When it starts and stops**\n\n- It **starts when the asset is available for use**, that is in the location and condition needed to work as management intends. It does not start when the asset is ordered or paid for, or only when it is first used.\n- It **stops** when the asset is derecognised (sold or scrapped) or classified as held for sale. It does **not** stop when the asset is idle, unless it is fully depreciated (or a usage-based method gives zero).\n\n**Methods**\n\n- **Straight line**: an equal charge each year: (Cost − Residual value) ÷ Useful life.\n- **Reducing (diminishing) balance**: a fixed % of the carrying amount, so charges are higher early on.\n- **Units of production**: based on expected use or output.\n\nThe method must reflect the **pattern in which the asset's benefits are used up**. Methods based on revenue are generally not allowed.\n\n**Annual review.** The **residual value**, **useful life** and **depreciation method** must be reviewed at least at each year end. Any change is a **change in accounting estimate** (IAS 8, see T05), applied **prospectively**:\n\nNew depreciation = (Carrying amount at date of change − New residual value) ÷ Remaining useful life\n\n**Part-year depreciation.** Unless the question says otherwise (for example 'a full year's charge in the year of purchase'), charge depreciation **by month** from the date the asset is available for use.\n\n**Autumn 2026 examiners' comments:** students started depreciation on the wrong date, not when the asset was ready for use.\n\n**Where the charge goes in profit or loss:** factory assets → cost of sales; office assets → administrative expenses; delivery vehicles → distribution costs.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Cost model and revaluation model",
+      "content": "After initial recognition, an entity chooses one model as its **accounting policy** for each **class** of PPE.\n\n**Cost model.** Carrying amount = Cost − Accumulated depreciation − Accumulated impairment losses.\n\n**Revaluation model.** Carrying amount = **Fair value at the date of revaluation** − Subsequent accumulated depreciation − Subsequent impairment losses.\n\n**Rules for the revaluation model**\n\n- It can be used only if fair value can be **measured reliably**.\n- Revaluations must be made with **sufficient regularity** so that the carrying amount does not differ materially from fair value at the reporting date. For assets with volatile values this may mean every year; for others, every 3 to 5 years may be enough.\n- If one item is revalued, the **entire class** to which it belongs must be revalued (for example all land and buildings, or all plant). This prevents 'cherry-picking' only the assets that have increased in value.\n- Items in a class are revalued **at the same time** (or a rolling programme completed within a short period).\n\n**Classes of PPE** are groups of assets of a similar nature and use, for example land, buildings, plant and machinery, vehicles, furniture and fixtures, and office equipment.\n\n**Fair value** is usually market-based and determined by professional valuers. For specialised assets with no market, fair value may be estimated using an income or depreciated replacement cost approach.\n\n**Choosing the model** is a policy choice. Moving to the revaluation model for the first time is accounted for as a revaluation under IAS 16, not as a retrospective IAS 8 policy change.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Accounting for revaluations",
+      "content": "**Revaluation increase**\n\n- Credit **OCI**, which builds up a **revaluation surplus** in equity.\n- **Exception:** if it reverses a previous revaluation **decrease** of the same asset that was charged to **profit or loss**, credit **profit or loss** up to that amount, and only the rest to OCI.\n\n**Revaluation decrease**\n\n- Debit **OCI** (reduce the revaluation surplus) up to the credit balance of surplus for **that asset**.\n- Any excess is an expense in **profit or loss**.\n\nSurpluses and deficits are assessed **asset by asset**. A surplus on one building cannot absorb a loss on another.\n\n**Handling accumulated depreciation.** The usual CAF approach is to **eliminate** accumulated depreciation against the gross carrying amount, then restate the asset to its fair value.\n\nJournal: Dr Accumulated depreciation; Cr Asset (cost or valuation). Then Dr Asset; Cr Revaluation surplus (OCI) with the increase.\n\n**Depreciation after revaluation** = Revalued amount ÷ Remaining useful life (less residual value).\n\n**Excess depreciation transfer (optional).** Each year, an amount equal to (depreciation on the revalued amount − depreciation on historical cost) may be transferred directly from revaluation surplus to retained earnings. This is **not** through profit or loss or OCI (see T04).\n\n**Examiners' comments:** in Autumn 2026, students misplaced revaluation adjustments between OCI and profit or loss. In Spring 2026, they failed to reverse an earlier revaluation loss through profit or loss.\n\n**Effect on ratios:** revaluation increases equity (lower gearing) and increases depreciation (lower ROCE and margins). See T07.",
+      "source_ids": [
+        "R2",
+        "R4",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Derecognition and disposals",
+      "content": "An item of PPE is **derecognised**:\n\n- on **disposal** (sale, scrapping, donation), or\n- when **no future economic benefits** are expected from its use or disposal.\n\n**Gain or loss on derecognition** = Net disposal proceeds − Carrying amount at the date of disposal.\n\n- It goes to **profit or loss**, usually as other income or other expenses. It is **not** classified as revenue.\n- **Depreciation up to the date of disposal** must be charged first, so that the carrying amount is correct.\n\n**Journal entry**\n\n| Account | Dr | Cr |\n|---|---|---|\n| Bank / Receivable (proceeds) | X | |\n| Accumulated depreciation | X | |\n| PPE (cost or valuation) | | X |\n| Gain on disposal (or Dr Loss) | | X |\n\n**Revalued assets.** When a revalued asset is disposed of, any revaluation surplus remaining for it is **transferred directly to retained earnings**. It is **not** recycled through profit or loss, so the gain on disposal is calculated against the **revalued** carrying amount.\n\n**Compensation from third parties.** Insurance or compensation received for items that were impaired, lost or given up is recognised in **profit or loss when it becomes receivable**. It is not netted against the impairment or the cost of a replacement asset.\n\n**Trade-in (part exchange).** The trade-in allowance is treated as proceeds for the old asset and as part of the payment for the new one.\n\n**Common trap (T02):** disposal proceeds credited to sales or to a suspense account. Correct this by removing the proceeds and recording the gain or loss.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Disclosures and the PPE note",
+      "content": "In Autumn 2026, a 15-mark question asked for **notes** on PPE (revaluation model) and investment property. Examiners said students spent time on calculations but **left out basic disclosures**, which cost easy marks.\n\n**For each class of PPE, disclose:**\n\n- the **measurement basis** (cost or revaluation),\n- the **depreciation method**,\n- **useful lives** or depreciation rates,\n- the gross carrying amount and accumulated depreciation at the start and end of the period, and\n- a **reconciliation** of the carrying amount, showing additions, disposals, revaluations, impairment losses, depreciation and other movements.\n\n**Extra disclosures for revalued assets**\n\n- the effective date of the revaluation,\n- whether an independent valuer was involved,\n- for each revalued class, the carrying amount **that would have been recognised under the cost model**, and\n- the revaluation surplus, its movement for the period and any restrictions on distributing it to shareholders.\n\n**Typical layout of the PPE note**\n\n| | Land | Buildings | Plant | Total |\n|---|---|---|---|---|\n| **Cost / valuation** | | | | |\n| Opening | X | X | X | X |\n| Additions | | | X | X |\n| Disposals | | | (X) | (X) |\n| Elimination of accumulated depreciation on revaluation | | (X) | | (X) |\n| Revaluation surplus / (deficit) | X | X | | X |\n| Closing | X | X | X | X |\n| **Accumulated depreciation** | | | | |\n| Opening | – | X | X | X |\n| Charge for the year | – | X | X | X |\n| Disposals | | | (X) | (X) |\n| Eliminated on revaluation | | (X) | | (X) |\n| Closing | – | – | X | X |\n| **Carrying amount: closing** | X | X | X | X |",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Property, plant and equipment",
+      "definition": "Tangible items held for use in production, supply, rental or administration, expected to be used for more than one period."
+    },
+    {
+      "term": "Cost",
+      "definition": "The cash paid, or the fair value of other consideration given, to acquire an asset, including directly attributable costs."
+    },
+    {
+      "term": "Directly attributable costs",
+      "definition": "Costs needed to bring the asset to the location and condition to operate as management intends, such as installation and testing."
+    },
+    {
+      "term": "Depreciable amount",
+      "definition": "Cost (or revalued amount) less residual value."
+    },
+    {
+      "term": "Residual value",
+      "definition": "The estimated amount the entity would obtain today from disposing of the asset, less disposal costs, if it were already of the age and condition expected at the end of its useful life."
+    },
+    {
+      "term": "Useful life",
+      "definition": "The period over which the asset is expected to be available for use, or the number of units expected to be produced from it."
+    },
+    {
+      "term": "Carrying amount",
+      "definition": "The amount at which an asset is recognised after deducting accumulated depreciation and impairment losses."
+    },
+    {
+      "term": "Revaluation model",
+      "definition": "Carrying the asset at fair value at the revaluation date, less subsequent depreciation and impairment."
+    },
+    {
+      "term": "Revaluation surplus",
+      "definition": "The cumulative revaluation increases recognised in OCI and held in equity."
+    },
+    {
+      "term": "Component depreciation",
+      "definition": "Depreciating significant parts of an asset separately over their own useful lives."
+    },
+    {
+      "term": "Class of PPE",
+      "definition": "A group of assets of similar nature and use, such as land, buildings or vehicles."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Initial cost",
+      "content": "**Cost = Purchase price (net of trade discount) + Import duties + Non-refundable taxes + Directly attributable costs + Dismantling estimate (PV)**",
+      "when_to_use": "Measuring a new asset."
+    },
+    {
+      "name": "Straight-line depreciation",
+      "content": "**(Cost − Residual value) ÷ Useful life**, time-apportioned from the date available for use",
+      "when_to_use": "Annual charge."
+    },
+    {
+      "name": "Revised depreciation (change in estimate)",
+      "content": "**(Carrying amount − New residual value) ÷ Remaining useful life**",
+      "when_to_use": "After revising life, residual value or method."
+    },
+    {
+      "name": "Revaluation journal entries",
+      "content": "1. Dr Accumulated depreciation / Cr Asset (eliminate)\n2. Dr Asset / Cr Revaluation surplus (OCI) for the increase\n   (Cr P&L first, to the extent it reverses an earlier P&L decrease)\n3. Decrease: Dr Revaluation surplus (up to that asset's balance) / Dr P&L (excess) / Cr Asset",
+      "when_to_use": "Revaluation model."
+    },
+    {
+      "name": "Gain or loss on disposal",
+      "content": "**Proceeds − Carrying amount at disposal date**\n\nDr Bank; Dr Acc. depreciation; Cr Asset; Cr Gain / Dr Loss",
+      "when_to_use": "Derecognition."
+    },
+    {
+      "name": "PPE reconciliation",
+      "content": "**Opening CA + Additions − Disposals (CA) − Depreciation ± Revaluation − Impairment = Closing CA**",
+      "when_to_use": "Checking the PPE note and cash flow workings."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Bilal Engineering Limited imported a machine on 1 July 2025. Costs: list price Rs. 10,000,000 less a 5% trade discount; import duty Rs. 800,000; recoverable sales tax Rs. 1,500,000; delivery Rs. 200,000; installation Rs. 350,000; testing Rs. 150,000 (samples made during testing were sold for Rs. 50,000); staff training Rs. 120,000; allocated head office overheads Rs. 80,000; present value of the obligation to dismantle the machine at the end of its life Rs. 400,000. Calculate the cost of the machine and give the journal entries.",
+      "solution_steps": [
+        "Purchase price = 10,000,000 × 95% = 9,500,000.",
+        "Cost = 9,500,000 + 800,000 (duty) + 200,000 (delivery) + 350,000 (installation) + 150,000 (testing) + 400,000 (dismantling) = Rs. 11,400,000.",
+        "Excluded: recoverable sales tax (a receivable), training and overheads (expenses). The sample proceeds go to profit or loss and are not deducted from cost.",
+        "Journal: Dr Machine 11,400,000; Dr Sales tax recoverable 1,500,000; Dr Training expense 120,000; Dr Administrative expenses 80,000; Cr Bank/Payables 12,700,000; Cr Provision for dismantling 400,000.",
+        "Journal for samples: Dr Bank 50,000; Cr Profit or loss (other income) 50,000.",
+        "Second check: debits 11,400,000 + 1,500,000 + 120,000 + 80,000 = 13,100,000; credits 12,700,000 + 400,000 = 13,100,000 ✓. Cash total: 9,500,000 + 800,000 + 1,500,000 + 200,000 + 350,000 + 150,000 + 120,000 + 80,000 = 12,700,000 ✓."
+      ],
+      "final_answer": "The machine's cost is Rs. 11,400,000. Sales tax Rs. 1,500,000 is a receivable; training and overheads Rs. 200,000 are expensed; sample income Rs. 50,000 goes to profit or loss.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Hamid Limited bought a building on 1 January 2021 for Rs. 40,000,000 (40-year life, nil residual value, straight line). It adopts the revaluation model.\n(a) On 1 January 2026, the building is revalued to Rs. 42,000,000; the remaining life is 35 years.\n(b) The company transfers excess depreciation each year.\n(c) On 1 January 2028, the building is revalued to Rs. 30,000,000.\nGive the journal entries and the amounts for 2026 and for the 2028 revaluation.",
+      "solution_steps": [
+        "Carrying amount at 1 Jan 2026 = 40,000,000 − (5 × 1,000,000) = 35,000,000. Surplus = 42,000,000 − 35,000,000 = 7,000,000.",
+        "Journals (1 Jan 2026): Dr Accumulated depreciation 5,000,000; Cr Building 5,000,000. Dr Building 7,000,000; Cr Revaluation surplus (OCI) 7,000,000.",
+        "Depreciation for 2026 = 42,000,000 ÷ 35 = 1,200,000. On cost it would be 1,000,000, so the transfer = 200,000: Dr Revaluation surplus 200,000; Cr Retained earnings 200,000.",
+        "At 1 Jan 2028: carrying amount = 42,000,000 − (2 × 1,200,000) = 39,600,000. Surplus remaining = 7,000,000 − (2 × 200,000) = 6,600,000.",
+        "Decrease = 39,600,000 − 30,000,000 = 9,600,000. Debit OCI 6,600,000 (uses up the surplus) and profit or loss 3,000,000. Journal: Dr Accumulated depreciation 2,400,000; Cr Building 2,400,000. Dr Revaluation surplus 6,600,000; Dr Profit or loss 3,000,000; Cr Building 9,600,000.",
+        "Second check: 42,000,000 − 2,400,000 − 9,600,000 = 30,000,000 ✓; 6,600,000 + 3,000,000 = 9,600,000 ✓."
+      ],
+      "final_answer": "2026: surplus Rs. 7,000,000 in OCI; depreciation Rs. 1,200,000; transfer Rs. 200,000. 2028: decrease of Rs. 9,600,000, of which Rs. 6,600,000 goes to OCI and Rs. 3,000,000 to profit or loss.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Fauji Fabrics Limited, year ended 30 June 2026 (Rs. '000). At 1 July 2025:\n- Land (revaluation model) 20,000.\n- Buildings (revaluation model): valuation 30,000, accumulated depreciation 3,000; remaining life 18 years.\n- Plant (cost model): cost 25,000, accumulated depreciation 10,000; 20% straight line on cost, charged monthly.\nDuring the year:\n- 1 Jul 2025: plant costing 5,000 (accumulated depreciation 3,000) was sold for 2,400.\n- 1 Jan 2026: new plant was bought for 8,000.\n- 30 Jun 2026: land was revalued to 23,000 and buildings to 27,000. No earlier revaluation losses.\nPrepare the PPE note and give the journal entries.",
+      "solution_steps": [
+        "Buildings depreciation = 27,000 ÷ 18 = 1,500. Carrying amount before revaluation = 27,000 − 1,500 = 25,500; surplus = 27,000 − 25,500 = 1,500. Land surplus = 23,000 − 20,000 = 3,000. Total OCI = 4,500.",
+        "Plant depreciation: remaining cost (25,000 − 5,000) × 20% = 4,000; new plant 8,000 × 20% × 6/12 = 800; disposal made on the first day, so no charge. Total 4,800.",
+        "Disposal: carrying amount = 5,000 − 3,000 = 2,000; gain = 2,400 − 2,000 = 400. Journal: Dr Bank 2,400; Dr Accumulated depreciation 3,000; Cr Plant 5,000; Cr Gain 400.",
+        "Other journals: Dr Plant 8,000; Cr Bank 8,000. Dr Depreciation 6,300; Cr Accumulated depreciation (buildings 1,500, plant 4,800). Dr Accumulated depreciation (buildings) 4,500; Cr Buildings 4,500. Dr Buildings 1,500; Cr Revaluation surplus 1,500. Dr Land 3,000; Cr Revaluation surplus 3,000.",
+        "Note, cost/valuation: Land 20,000 + 3,000 = 23,000. Buildings 30,000 − 4,500 + 1,500 = 27,000. Plant 25,000 + 8,000 − 5,000 = 28,000. Accumulated depreciation: Buildings 3,000 + 1,500 − 4,500 = nil. Plant 10,000 + 4,800 − 3,000 = 11,800.",
+        "Closing carrying amounts: Land 23,000; Buildings 27,000; Plant 16,200; total 66,200.",
+        "Second check: opening carrying amount (20,000 + 27,000 + 15,000 = 62,000) + additions 8,000 − disposal 2,000 − depreciation 6,300 + revaluation 4,500 = 66,200 ✓."
+      ],
+      "final_answer": "Closing carrying amount Rs. 66,200,000 (land 23,000; buildings 27,000; plant 16,200, in Rs. '000). OCI surplus 4,500; depreciation 6,300; gain on disposal 400.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Capitalising training, general overheads, opening ceremonies or recoverable sales tax.",
+      "correct_way": "Capitalise only costs directly attributable to bringing the asset to working condition."
+    },
+    {
+      "mistake": "Deducting proceeds from testing samples from the asset's cost.",
+      "correct_way": "Recognise them, with their cost, in profit or loss."
+    },
+    {
+      "mistake": "Starting depreciation from the purchase date or the first-use date.",
+      "correct_way": "Start when the asset is available for use (ready as management intends)."
+    },
+    {
+      "mistake": "Depreciating land, or not splitting land from buildings.",
+      "correct_way": "Separate land and buildings; depreciate only the buildings."
+    },
+    {
+      "mistake": "Recognising the whole revaluation increase in OCI when it reverses an earlier loss charged to profit or loss.",
+      "correct_way": "Credit profit or loss up to the earlier loss, then OCI with the rest."
+    },
+    {
+      "mistake": "Charging a revaluation decrease to profit or loss when there is a surplus for that asset.",
+      "correct_way": "Use up that asset's surplus through OCI first."
+    },
+    {
+      "mistake": "Omitting the PPE note disclosures (methods, useful lives, reconciliation, cost-model amounts).",
+      "correct_way": "Learn the disclosure list and present the reconciliation table."
+    },
+    {
+      "mistake": "Recalculating earlier years' depreciation after a change in useful life or residual value.",
+      "correct_way": "It is a change in estimate: apply it prospectively from the carrying amount."
+    }
+  ],
+  "exam_tips": [
+    "For any PPE question, draw a timeline: purchase date, date available for use, revaluation dates, disposal date, year end.",
+    "Always separate land from buildings first.",
+    "Do the revaluation working asset by asset, and note any earlier revaluation losses or surpluses.",
+    "Use the reconciliation (opening CA + additions − disposals − depreciation ± revaluation = closing CA) to check your note.",
+    "Autumn 2026 Q9 had a 45% pass rate: calculations were often right but the disclosures were missing. Practise writing the full note."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following costs is NOT included in the cost of a new machine?",
+      "options": [
+        "Import duty",
+        "Installation costs",
+        "Delivery costs",
+        "Training staff to operate the machine"
+      ],
+      "answer": 3,
+      "explanation": "Training is not needed to bring the asset to working condition, so it is expensed. Import duty, installation and delivery are directly attributable costs.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Land with an unlimited useful life is normally:",
+      "options": [
+        "Not depreciated",
+        "Depreciated over 50 years",
+        "Depreciated in the same way as buildings",
+        "Expensed when bought"
+      ],
+      "answer": 0,
+      "explanation": "Land usually has an unlimited life, so it is not depreciated. Depreciating it over a set period, or with buildings, ignores this, and land is an asset, not an expense.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Depreciation of an item of PPE begins:",
+      "options": [
+        "When the purchase order is placed",
+        "When the supplier is paid",
+        "When the asset is available for use",
+        "When the asset first runs at full capacity"
+      ],
+      "answer": 2,
+      "explanation": "Depreciation starts when the asset is in the location and condition to operate as management intends. Ordering, payment and reaching full capacity are not the trigger.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "If an entity revalues one building, IAS 16 requires it to revalue:",
+      "options": [
+        "Only the items management chooses",
+        "The entire class of assets to which the building belongs",
+        "Only its land",
+        "Only assets that are impaired"
+      ],
+      "answer": 1,
+      "explanation": "Revaluation applies to the entire class, to prevent selective revaluation. The other options would allow cherry-picking or confuse revaluation with impairment.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A machine cost Rs. 6,000,000 on 1 January 2024 (6-year life, residual value Rs. 600,000, straight line). On 1 January 2026, the residual value is revised to Rs. 1,000,000, and 4 years remain. What is the 2026 depreciation?",
+      "options": [
+        "Rs. 800,000",
+        "Rs. 900,000",
+        "Rs. 833,333",
+        "Rs. 1,050,000"
+      ],
+      "answer": 0,
+      "explanation": "Carrying amount = 6,000,000 − 2 × 900,000 = 4,200,000; (4,200,000 − 1,000,000) ÷ 4 = Rs. 800,000. Rs. 900,000 is the old charge; Rs. 833,333 restarts from cost; Rs. 1,050,000 ignores the residual value.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A furnace costs Rs. 12,000,000, including a lining of Rs. 2,000,000 that must be replaced every 4 years. The rest of the furnace lasts 20 years. What is the annual depreciation (straight line, nil residual)?",
+      "options": [
+        "Rs. 600,000",
+        "Rs. 3,000,000",
+        "Rs. 1,000,000",
+        "Rs. 750,000"
+      ],
+      "answer": 2,
+      "explanation": "Components: 2,000,000 ÷ 4 = 500,000, plus 10,000,000 ÷ 20 = 500,000, total Rs. 1,000,000. Rs. 600,000 ignores the components, and Rs. 3,000,000 uses the lining's life for the whole furnace.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A revaluation increase on an asset that has never had a revaluation decrease is recognised in:",
+      "options": [
+        "Profit or loss",
+        "OCI, accumulated in a revaluation surplus",
+        "Retained earnings directly",
+        "Share premium"
+      ],
+      "answer": 1,
+      "explanation": "Increases go to OCI and the revaluation surplus. Profit or loss is used only to reverse an earlier decrease charged there. Retained earnings and share premium are wrong.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Samples produced while testing a new machine are sold for Rs. 80,000. How are the proceeds treated?",
+      "options": [
+        "Deducted from the cost of the machine",
+        "Credited to revaluation surplus",
+        "Ignored",
+        "Recognised in profit or loss, together with their cost"
+      ],
+      "answer": 3,
+      "explanation": "IAS 16 (as amended) requires the proceeds and the related cost to go to profit or loss, not to reduce the asset's cost. Revaluation surplus is unrelated, and ignoring them would be wrong.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Machinery that cost Rs. 5,000,000, with accumulated depreciation of Rs. 3,200,000, was sold for Rs. 2,100,000. What is the result on disposal?",
+      "options": [
+        "Loss of Rs. 300,000",
+        "Gain of Rs. 2,100,000",
+        "Loss of Rs. 2,900,000",
+        "Gain of Rs. 300,000"
+      ],
+      "answer": 3,
+      "explanation": "Carrying amount = 1,800,000; 2,100,000 − 1,800,000 = gain of Rs. 300,000. The other options get the direction wrong, ignore the carrying amount, or compare proceeds with cost.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A building with a carrying amount of Rs. 39,600,000 is revalued to Rs. 30,000,000. The revaluation surplus for this building is Rs. 6,600,000. How is the decrease recognised?",
+      "options": [
+        "Rs. 9,600,000 in profit or loss",
+        "Rs. 6,600,000 in OCI and Rs. 3,000,000 in profit or loss",
+        "Rs. 9,600,000 in OCI",
+        "Rs. 3,000,000 in OCI and Rs. 6,600,000 in profit or loss"
+      ],
+      "answer": 1,
+      "explanation": "The decrease of Rs. 9,600,000 first uses that asset's surplus (6,600,000) through OCI, and the excess (3,000,000) goes to profit or loss. The other options ignore the surplus, overuse it, or reverse the split.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Plant costing Rs. 9,600,000 (8-year life, nil residual) was delivered on 1 March 2026, was ready for use on 1 May 2026, and was first used on 1 July 2026. The year end is 30 June 2026. What is the depreciation for the year?",
+      "options": [
+        "Rs. 200,000",
+        "Rs. 400,000",
+        "Nil",
+        "Rs. 1,200,000"
+      ],
+      "answer": 0,
+      "explanation": "Depreciation runs from 1 May (available for use): 9,600,000 ÷ 8 × 2/12 = Rs. 200,000. Rs. 400,000 starts from delivery; nil waits for first use; Rs. 1,200,000 is a full year.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A building is revalued to Rs. 18,000,000 with 15 years of life remaining. Depreciation on historical cost would be Rs. 800,000 a year. What is the annual excess depreciation transfer?",
+      "options": [
+        "Rs. 1,200,000",
+        "Rs. 800,000",
+        "Rs. 400,000",
+        "Rs. 2,000,000"
+      ],
+      "answer": 2,
+      "explanation": "New depreciation = 18,000,000 ÷ 15 = 1,200,000. The transfer is 1,200,000 − 800,000 = Rs. 400,000. The other options are the new charge, the cost-based charge, or their sum.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Sana Packaging Limited bought plant for its factory. Costs: list price Rs. 15,000,000 less a 10% trade discount; import duties Rs. 1,200,000; recoverable sales tax Rs. 2,295,000; site preparation Rs. 600,000; installation Rs. 900,000; engineers' fees Rs. 300,000; testing Rs. 250,000 (test samples sold for Rs. 100,000); general overheads allocated Rs. 400,000; opening ceremony Rs. 150,000; cost of an installation error Rs. 200,000. The plant was available for use on 1 October 2025. Useful life 10 years, residual value Rs. 1,050,000, straight line. The year end is 30 June 2026.\nCalculate the cost of the plant and the depreciation for the year, explaining your treatment of each item.",
+      "model_answer": "- Purchase price net of discount = 15,000,000 × 90% = **13,500,000** (trade discounts are deducted).\n- Import duties **1,200,000**: included (non-refundable).\n- Site preparation 600,000, installation 900,000 and engineers' fees 300,000: directly attributable, so included (**1,800,000**).\n- Testing **250,000** is included. The sample proceeds of 100,000 go to profit or loss and are not deducted.\n- Recoverable sales tax 2,295,000: excluded (a receivable).\n- General overheads 400,000, opening ceremony 150,000 and the installation error 200,000: not directly attributable or abnormal, so expensed.\n\n**Cost** = 13,500,000 + 1,200,000 + 1,800,000 + 250,000 = **Rs. 16,750,000**.\n\n**Depreciation**: from 1 October 2025 (available for use) to 30 June 2026 = 9 months. (16,750,000 − 1,050,000) ÷ 10 × 9/12 = **Rs. 1,177,500**.",
+      "marking_points": [
+        {
+          "point": "Purchase price net of discount Rs. 13,500,000",
+          "marks": 1
+        },
+        {
+          "point": "Import duties included",
+          "marks": 1
+        },
+        {
+          "point": "Site, installation and fees included",
+          "marks": 1
+        },
+        {
+          "point": "Testing included; sample proceeds to profit or loss",
+          "marks": 1
+        },
+        {
+          "point": "Recoverable sales tax excluded",
+          "marks": 1
+        },
+        {
+          "point": "Overheads, ceremony and abnormal error expensed",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation from 1 October (9 months)",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation Rs. 1,177,500",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the cost model and the revaluation model in IAS 16, including the main rules for using the revaluation model.",
+      "model_answer": "- **Cost model**: the asset is carried at cost less accumulated depreciation and impairment losses.\n- **Revaluation model**: the asset is carried at fair value at the revaluation date, less later accumulated depreciation and impairment. It can be used only if fair value can be measured reliably.\n- Revaluations must be made **regularly enough** that the carrying amount does not differ materially from fair value at the reporting date.\n- If one item is revalued, the **whole class** of PPE must be revalued.\n- Increases go to **OCI** (revaluation surplus), unless they reverse an earlier decrease charged to profit or loss. Decreases go to **profit or loss**, unless they can be set against that asset's surplus through OCI.",
+      "marking_points": [
+        {
+          "point": "Cost model described",
+          "marks": 1
+        },
+        {
+          "point": "Revaluation model described (fair value, reliable measurement)",
+          "marks": 1
+        },
+        {
+          "point": "Regularity of revaluations",
+          "marks": 1
+        },
+        {
+          "point": "Whole class revalued",
+          "marks": 1
+        },
+        {
+          "point": "OCI and profit or loss rules for increases and decreases",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 15,
+      "difficulty": "hard",
+      "question": "Prepare the PPE note of Indus Motors Parts Limited for the year ended 31 December 2026 (Rs. '000). At 1 January 2026:\n- Land (revaluation model) 15,000. Its revaluation surplus is 1,000.\n- Buildings (revaluation model): valuation 40,000, accumulated depreciation 2,000, remaining life 19 years. A revaluation loss of 1,200 on the buildings was charged to profit or loss in 2023.\n- Plant (cost model): cost 30,000, accumulated depreciation 12,000; 10% straight line on cost, monthly.\nDuring 2026:\n- 1 Apr: plant bought for 9,000.\n- 1 Jul: plant costing 6,000 (accumulated depreciation at 1 January 4,200) sold for 1,800.\n- 31 Dec: land revalued to 13,500 and buildings to 39,000.\nAlso state the amounts in profit or loss and OCI.",
+      "model_answer": "**Workings**\n- Buildings depreciation = (40,000 − 2,000) ÷ 19 = 2,000. Carrying amount before revaluation = 38,000 − 2,000 = 36,000. Increase 3,000: **1,200 to profit or loss** (reverses the 2023 loss) and **1,800 to OCI**.\n- Land decrease 1,500: **1,000 to OCI** (uses up its surplus) and **500 to profit or loss**.\n- Plant depreciation: kept assets 24,000 × 10% = 2,400; disposed asset 6,000 × 10% × 6/12 = 300; new plant 9,000 × 10% × 9/12 = 675. **Total 3,375.**\n- Disposal: carrying amount = 6,000 − (4,200 + 300) = 1,500; **gain = 300**.\n\n| Rs. '000 | Land | Buildings | Plant | Total |\n|---|---|---|---|---|\n| Cost/valuation at 1 Jan | 15,000 | 40,000 | 30,000 | 85,000 |\n| Additions | | | 9,000 | 9,000 |\n| Disposals | | | (6,000) | (6,000) |\n| Accumulated depreciation eliminated | | (4,000) | | (4,000) |\n| Revaluation | (1,500) | 3,000 | | 1,500 |\n| **Cost/valuation at 31 Dec** | **13,500** | **39,000** | **33,000** | **85,500** |\n| Accumulated depreciation at 1 Jan | – | 2,000 | 12,000 | 14,000 |\n| Charge for the year | – | 2,000 | 3,375 | 5,375 |\n| Disposals | | | (4,500) | (4,500) |\n| Eliminated on revaluation | | (4,000) | | (4,000) |\n| **Accumulated depreciation at 31 Dec** | – | – | **10,875** | **10,875** |\n| **Carrying amount at 31 Dec** | **13,500** | **39,000** | **22,125** | **74,625** |\n\n**Profit or loss:** depreciation (5,375); gain on disposal 300; land revaluation loss (500); building revaluation gain 1,200. **OCI:** −1,000 + 1,800 = **+800**.\n\nCheck: opening carrying amount 71,000 + 9,000 − 1,500 − 5,375 + 1,500 = 74,625.",
+      "marking_points": [
+        {
+          "point": "Land decrease split: OCI 1,000 and P&L 500",
+          "marks": 2
+        },
+        {
+          "point": "Building depreciation 2,000",
+          "marks": 1
+        },
+        {
+          "point": "Building increase split: P&L 1,200 and OCI 1,800",
+          "marks": 2
+        },
+        {
+          "point": "Elimination of accumulated depreciation 4,000",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation on disposed plant to date and carrying amount 1,500",
+          "marks": 2
+        },
+        {
+          "point": "Gain on disposal 300",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation on additions 675 (9 months)",
+          "marks": 1
+        },
+        {
+          "point": "Total plant depreciation 3,375",
+          "marks": 1
+        },
+        {
+          "point": "Closing plant cost 33,000 and accumulated depreciation 10,875",
+          "marks": 2
+        },
+        {
+          "point": "Note format with closing total 74,625",
+          "marks": 1
+        },
+        {
+          "point": "Net OCI +800",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Which costs can I capitalise and which do I expense?",
+    "When does depreciation start, on the purchase date or when we start using it?",
+    "Why don't we depreciate land?",
+    "What's component depreciation? Do I really need it?",
+    "Revaluation gain: OCI or profit and loss?",
+    "What happens to accumulated depreciation when we revalue?",
+    "If residual value changes, do I redo the old years?",
+    "What goes in the PPE note?",
+    "Is the revaluation surplus moved to P&L when we sell the asset?",
+    "Where do sample sales during testing go now?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ on depreciation after a change in residual value",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ on component depreciation",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "PPE with a deferred government grant: depreciation start date and revised useful life, journal entries over three years (77% pass; combined with IAS 20)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Notes on PPE under the revaluation model and investment property under the fair value model, including a mixed-use building (45% pass; combined with IAS 40)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The rule that proceeds from items produced before an asset is ready for use go to profit or loss (S1, E1, Q8) comes from the 2020 amendment to IAS 16 ('Proceeds before Intended Use'). It was not checked against the current text in this session.",
+    "Dismantling costs (S1, E1) rely on IAS 37 for measuring the provision; IAS 37 is not on the CAF 1 standards list.",
+    "The suggested revaluation frequency (every 3 to 5 years for assets with stable values) is general guidance, not a fixed IAS 16 rule.",
+    "Impairment of PPE is covered in topic CAF-01-T10 (IAS 36).",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

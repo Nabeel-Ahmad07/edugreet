@@ -1,0 +1,568 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T03",
+  "order": 3,
+  "section": "A",
+  "title": "Quality management (ISA 220)",
+  "standards": [
+    "ISA 220"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "A.d.1 (P1/T1): Explain why quality control matters in an audit and what it aims to achieve",
+    "A.d.2 (P1/T1): Explain quality procedures for accepting and continuing clients and engagements, performing the engagement and monitoring"
+  ],
+  "summary": "This topic covers quality management at the engagement level under ISA 220 (Revised). The engagement partner takes overall responsibility for quality: leadership, ethics and independence, client acceptance and continuance, resources, direction, supervision and review, consultation, differences of opinion and engagement quality reviews. It also covers how the firm's monitoring and remediation process and documentation support audit quality. It was not tested as a separate question in 2026.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why audit quality matters, and where ISA 220 fits",
+      "content": "**Audit quality** means performing audits in line with professional standards and legal requirements, and issuing reports that are appropriate in the circumstances. Users rely on the auditor's opinion; a poor-quality audit can mislead shareholders, lenders and regulators, and damage the firm and the profession.\n\n**Objectives of quality management**\n\n- Engagements are performed in line with **professional standards** (ISAs, the Code of Ethics) and **legal requirements**.\n- **Reports** issued are **appropriate** in the circumstances.\n- Risks to quality are identified, and responses are designed and applied.\n- Deficiencies are found and **remediated**.\n\n**Two levels of quality management**\n\n| Level | Standard | Covers |\n|---|---|---|\n| **Firm** | ISQM 1 (system of quality management), ISQM 2 (engagement quality reviews) | Governance and leadership, ethics, acceptance policies, resources, monitoring and remediation for the whole firm |\n| **Engagement** | **ISA 220 (Revised)** | How the engagement partner and team apply quality management on each audit |\n\nThe CAF 8 syllabus lists **ISA 220 (Revised)** and does not list ISQM 1. Exam answers should therefore focus on the **engagement level**, while showing awareness that the firm's system supports the engagement team.\n\n**Importance for the firm:** quality reduces the risk of **litigation**, **regulatory sanctions** (including ICAP's Quality Control Review), loss of reputation and loss of clients.\n\n**Key idea:** the **engagement partner** takes **overall responsibility for managing and achieving quality** on the audit, and must be **sufficiently and appropriately involved** throughout, so that their judgement shapes the engagement.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Leadership responsibilities of the engagement partner",
+      "content": "Under ISA 220 (Revised), the **engagement partner** is responsible for creating an environment on the engagement that emphasises the firm's culture and the expected behaviour of team members.\n\n**The engagement partner should:**\n\n- take **overall responsibility** for managing and achieving quality on the audit,\n- be **sufficiently and appropriately involved** throughout the engagement (planning, significant judgements, conclusions, reporting),\n- create an environment that emphasises **professional ethics**, **professional scepticism** and the importance of quality,\n- communicate clearly to team members their responsibilities and the expected **behaviour**,\n- encourage **open and robust communication** within the team, and make sure team members can raise concerns without fear of reprisal, and\n- consider the **firm's policies and procedures** and the information they provide (for example monitoring findings).\n\n**Delegation is allowed, but responsibility stays.** The partner may assign procedures, tasks or actions to other team members (for example a manager reviewing working papers). The partner nevertheless remains responsible for:\n\n- the overall quality of the engagement, and\n- determining that assigned work is planned and performed properly and reviewed.\n\n**Warning signs of weak leadership**\n\n- The partner meets the client only at signing.\n- Deadlines and fee pressure override quality.\n- Juniors are afraid to raise problems.\n- Significant risks are handled by inexperienced staff without supervision.\n\n**Exam use:** when a scenario describes an absent or rushed partner, identify a breach of the partner's leadership and involvement responsibilities, and explain the effect on audit quality.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Relevant ethical requirements, including independence",
+      "content": "The engagement partner must have an **understanding of the relevant ethical requirements**, including those relating to **independence**, and make sure that other team members are aware of them and of the firm's related policies.\n\n**Responsibilities**\n\n1. Be alert, through observation and inquiry, to **breaches** of ethical requirements by team members.\n2. **Identify and evaluate threats** to compliance with the fundamental principles and independence (see T05).\n3. **Take action** where threats are found: eliminate the circumstance creating the threat, apply safeguards, or **withdraw** from the engagement where withdrawal is possible.\n4. Before dating the auditor's report, **determine that relevant ethical requirements, including independence, have been fulfilled**.\n\n**Examples of ethical matters at engagement level**\n\n- A team member holds shares in the client (self-interest threat): remove the member from the team and have the shares sold.\n- A senior was previously the client's accountant and prepared the records now being audited (self-review threat): remove them from that area.\n- The client offers expensive gifts to the team (self-interest and intimidation threats): decline gifts that are not trivial and inconsequential.\n- Long association of senior personnel with a listed client (familiarity threat): apply the rotation requirements.\n\n**Communication:** team members must tell the engagement partner about any threats or breaches, and the partner informs the firm where its policies require.\n\n**Spring 2026 Q3 (9 marks)** combined ethics with ISA 220. Examiners said students identified principles and threats but explained them generically. Each threat needs its own link to the facts.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Acceptance and continuance of client relationships and engagements",
+      "content": "The engagement partner must determine that the firm's policies and procedures for **acceptance and continuance** have been followed, and that the conclusions reached are appropriate.\n\n**Matters considered before accepting or continuing**\n\n| Area | Questions to ask |\n|---|---|\n| **Integrity of the client** | Are the owners and management honest? Any links to money laundering or illegal activity, a history of aggressive accounting, or disputes with previous auditors? |\n| **Competence and capabilities** | Does the team have the knowledge of the industry, relevant regulations and IT systems? Are specialists available? |\n| **Time and resources** | Can the audit be done by the deadline with sufficient staff? |\n| **Ethical requirements** | Can the firm comply with independence and other ethical requirements (fees, relationships, other services)? |\n| **Significant matters** | Did issues arise on this or previous engagements (for example fee disputes, scope limitations) that affect continuation? |\n| **Previous auditor** | For new clients, communication with the outgoing auditor (see T04 and T05) |\n\n**If information arises later** that would have caused the firm to decline the engagement (for example evidence that management was involved in fraud), the engagement partner **communicates it promptly to the firm**, so that the firm and partner can take the necessary action, including **withdrawal** where the law allows.\n\n**Why it matters:** accepting a client the firm cannot audit properly, or whose management lacks integrity, greatly increases **audit risk** and the risk of litigation.\n\n**Link to ISA 210 (T02):** even if the firm passes its acceptance checks, the **preconditions** for an audit must also be present before the terms are agreed.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Engagement resources and engagement performance",
+      "content": "**Engagement resources**\n\nThe engagement partner determines that **sufficient and appropriate resources** are assigned or made available in time. These include:\n\n- **human resources**: the engagement team, with competence, capabilities and time,\n- **technological resources**: audit software and data analytics tools, and\n- **intellectual resources**: methodologies, guides and templates.\n\nIf resources are insufficient, the partner takes action, for example asking for more staff, using an **auditor's expert** (see T16), or extending the timetable.\n\n**Direction, supervision and review**\n\nThe partner is responsible for the **nature, timing and extent** of direction and supervision of team members, and for the review of their work.\n\n- **Direction**: briefing the team on their responsibilities, the nature of the business, risk areas and problems that may arise.\n- **Supervision**: tracking progress, checking that team members understand their instructions, addressing significant matters as they arise, and identifying matters for consultation.\n- **Review**: checking that work has been performed in line with standards, that significant matters have been raised for further consideration, that conclusions are supported by evidence and properly **documented**, and that the evidence is sufficient and appropriate.\n\n**The engagement partner must review**, at appropriate times, documentation relating to:\n\n- **significant matters** and significant judgements (including difficult or contentious matters),\n- other matters that, in the partner's judgement, are relevant to their responsibilities.\n\n**Before dating the auditor's report**, the partner must be satisfied, through review and discussion, that **sufficient appropriate evidence** has been obtained to support the conclusions and the report. The partner also reviews the financial statements, the auditor's report and formal communications to management and TCWG.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Consultation, differences of opinion and engagement quality review",
+      "content": "**Consultation**\n\nThe engagement partner takes responsibility for the team undertaking **consultation** on:\n\n- **difficult or contentious matters**, and\n- matters on which the firm's policies require consultation (for example a first-time modified opinion, or a suspected fraud).\n\nThe partner makes sure that consultation happens within the team and, where needed, with others inside or outside the firm, and that the **conclusions are agreed and implemented**.\n\n**Differences of opinion**\n\nIf differences of opinion arise within the team, with people consulted, or with the **engagement quality reviewer**, the team follows the firm's policies for **resolving** them. The engagement partner:\n\n- makes sure the differences are addressed and resolved, and\n- **does not date the auditor's report** until the matter is resolved.\n\nConclusions are documented.\n\n**Engagement quality review (EQR)**\n\nAn **engagement quality review** is an **objective evaluation** of the **significant judgements** made by the engagement team and the conclusions reached on them. It is performed by an **engagement quality reviewer** (someone not on the team, with appropriate competence and authority), and it is completed **on or before the date of the auditor's report**.\n\n- Under the firm's quality management policies, an EQR is required for audits of **listed entities**, for engagements where law or regulation requires one, and for other engagements the firm decides (for example high-risk audits).\n- The engagement partner must not date the report until the EQR is **complete**.\n\n**What the reviewer looks at:** significant risks and responses, significant judgements (materiality, going concern, key estimates), independence, matters for consultation, and whether the proposed report is appropriate. The reviewer does not re-perform the audit.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Monitoring, remediation and documentation",
+      "content": "**Monitoring and remediation**\n\nThe firm's **monitoring** process checks whether the system of quality management is working. It includes:\n\n- **inspection of completed engagements** (\"cold file reviews\") by people not involved in them,\n- reviews of **in-progress** engagements (\"hot reviews\"), and\n- external inspections (for example ICAP's Quality Control Review programme).\n\nThe engagement partner must take into account **information from the firm's monitoring and remediation process** (for example findings that inventory testing is weak across the firm), and consider whether it affects the current engagement.\n\nWhen **deficiencies** are found, the firm evaluates their **root causes** and takes **remedial action**: training, changes to methodology, or disciplinary action.\n\n**Documentation (ISA 220 with ISA 230)**\n\nThe audit file must include:\n\n- **issues** identified with respect to relevant ethical requirements (including independence) and how they were resolved,\n- conclusions on **acceptance and continuance**,\n- the **nature and scope of consultations** and the conclusions, and how they were implemented,\n- the results of the **engagement quality review** (where applicable), and confirmation that it was completed before the report date, and\n- how **differences of opinion** were resolved.\n\n**Why documentation matters for quality:** it lets reviewers and inspectors see **who did what and when**, and whether the conclusions were supported. \"Not documented = not done\" in quality inspections.\n\n**Typical monitoring findings at CAF level:** insufficient evidence on revenue, weak testing of estimates, missing partner review, unresolved differences of opinion, and documentation completed after the report date.",
+      "source_ids": [
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Quality management",
+      "definition": "Policies and actions designed to ensure audits comply with standards and laws, and that reports are appropriate."
+    },
+    {
+      "term": "ISA 220 (Revised)",
+      "definition": "The ISA on quality management for an audit of financial statements, at the engagement level."
+    },
+    {
+      "term": "Engagement partner",
+      "definition": "The partner who takes overall responsibility for managing and achieving quality on an audit, and signs the report."
+    },
+    {
+      "term": "Engagement team",
+      "definition": "All partners and staff performing the engagement, and others who perform procedures on it."
+    },
+    {
+      "term": "Direction, supervision and review",
+      "definition": "Briefing, tracking and checking the work of team members to ensure quality and sufficient evidence."
+    },
+    {
+      "term": "Consultation",
+      "definition": "Discussing difficult or contentious matters with appropriate people inside or outside the firm."
+    },
+    {
+      "term": "Engagement quality review",
+      "definition": "An objective evaluation of the team's significant judgements and conclusions, completed by an independent reviewer on or before the report date."
+    },
+    {
+      "term": "Monitoring",
+      "definition": "The firm's process of inspecting engagements and evaluating whether its quality system works."
+    },
+    {
+      "term": "Remediation",
+      "definition": "Action taken to correct deficiencies found by monitoring, based on their root causes."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ISA 220 (Revised) areas (answer structure)",
+      "content": "1. Leadership responsibilities\n2. Relevant ethical requirements (independence)\n3. Acceptance and continuance\n4. Engagement resources\n5. Engagement performance (direction, supervision, review; consultation; differences of opinion; EQR)\n6. Monitoring and remediation\n7. Documentation",
+      "when_to_use": "Structuring a quality management answer."
+    },
+    {
+      "name": "Firm vs engagement level",
+      "content": "| Level | Standard | Responsible |\n|---|---|---|\n| Firm | ISQM 1 / ISQM 2 | Firm leadership |\n| Engagement | ISA 220 (Revised) | Engagement partner |",
+      "when_to_use": "Explaining the quality framework."
+    },
+    {
+      "name": "Before dating the auditor's report, the partner must be satisfied that:",
+      "content": "• Sufficient appropriate evidence obtained\n• Ethical and independence requirements fulfilled\n• Significant matters reviewed\n• Consultations concluded and implemented\n• Differences of opinion resolved\n• EQR (if required) completed",
+      "when_to_use": "Completion-stage quality questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "At Ali & Co., the engagement partner on the audit of Quetta Minerals Limited was abroad during the audit. A first-year trainee audited revenue, a significant risk. The manager was busy with other clients and did not review that section. The partner returned the day before the deadline and signed the auditor's report after a 20-minute meeting. Identify the quality issues, explain why they matter, and state the actions needed.",
+      "solution_steps": [
+        "Issue 1: the engagement partner was not sufficiently and appropriately involved in the engagement, breaching the partner's responsibility for managing and achieving quality.",
+        "Issue 2: inappropriate resources. A significant risk area (revenue) was given to a first-year trainee without the necessary competence.",
+        "Issue 3: no direction, supervision or review. The manager did not review the revenue work, and the partner did not review the significant matters before dating the report.",
+        "Why: without review, the firm cannot know whether sufficient appropriate evidence supports the opinion. An inappropriate opinion could be issued, exposing the firm to liability and regulatory sanctions.",
+        "Action: if the report has not yet been issued, delay dating it. An experienced manager should review the revenue work, perform further procedures if needed, and the partner should review significant judgements. If it has already been issued, consider (under ISA 560) whether further evidence shows the opinion is inappropriate, and inform the firm's quality leadership so that monitoring and remediation can address the failures."
+      ],
+      "final_answer": "There was a lack of partner involvement, inappropriate staffing of a significant risk area, and no review before signing. The report should not be dated until an appropriate review confirms sufficient evidence; the failure must be reported to the firm for remediation.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Your firm has been asked to audit Global Petro Traders (Private) Limited, a new client. The owner was recently named in a newspaper article about fuel smuggling. The client wants the audit completed within two weeks of its year end, and it uses a complex, specialised ERP system that no one in your firm has audited before. The proposed fee is three times your usual rate. Identify the acceptance issues, explain why they matter, and state what the firm should do.",
+      "solution_steps": [
+        "Issue 1: client integrity. Allegations of smuggling suggest that management may not be honest, raising the risk of fraud, money laundering and misstatement. This could damage the firm's reputation.",
+        "Issue 2: competence and capabilities. No one in the firm has audited this ERP system, so IT risks may not be assessed properly.",
+        "Issue 3: time and resources. A two-week deadline for a new client is very tight and increases the risk of insufficient work.",
+        "Issue 4: the unusually high fee may create a self-interest threat and pressure to accept or to keep the client happy.",
+        "Action: carry out client due diligence (background checks, anti-money-laundering procedures) and communicate with the previous auditor. Assess whether an IT specialist could be engaged, and whether the deadline can be extended.",
+        "If integrity concerns cannot be resolved, or competent resources and enough time cannot be secured, decline the engagement. Document the acceptance decision and have it approved under the firm's policies."
+      ],
+      "final_answer": "There are serious concerns about integrity, competence, time and fee pressure. The firm should perform due diligence and secure IT expertise and a realistic timetable; if the concerns remain, it should decline. The decision must be documented.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "On the audit of Indus Pharma Limited (listed), the engagement partner concluded that no material uncertainty about going concern exists, despite a loan covenant breach. The engagement quality reviewer disagrees and believes a 'Material Uncertainty Related to Going Concern' section is needed. To meet the stock exchange deadline, the partner dated and signed the auditor's report while the disagreement was unresolved, saying 'the EQR is just a formality.' Identify the issues, explain why they matter, and state the actions needed.",
+      "solution_steps": [
+        "Issue 1: an unresolved difference of opinion. The engagement partner must not date the report until differences with the engagement quality reviewer are resolved under the firm's policies.",
+        "Issue 2: the EQR was not completed before the report was dated. For a listed entity, the EQR is required, and its completion is a condition for dating the report. It is not a formality.",
+        "Issue 3: the partner's attitude shows a weak quality culture (leadership failure), with deadline pressure overriding quality.",
+        "Why: going concern is a significant judgement. A wrong conclusion could mislead investors and regulators, and would expose the firm to litigation and sanctions.",
+        "Action 1: escalate immediately under the firm's policies (consultation with the firm's technical department or quality leadership) to resolve the going concern difference.",
+        "Action 2: if the report has already been issued and the resolution shows it was inappropriate, consider the auditor's responsibilities after issue (ISA 560), discuss with management and TCWG, and consider a revised report.",
+        "Action 3: report the matter to the firm's monitoring function. Consider disciplinary action and remediation (training on quality responsibilities), and document the consultation and its outcome."
+      ],
+      "final_answer": "The report was dated before the EQR was completed and while a significant difference of opinion was unresolved, which breaches ISA 220. The going concern difference must be escalated and resolved; the report may need revising; and the breach must be reported for remediation.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Writing about ISQM 1 firm-level elements when the question is about the engagement.",
+      "correct_way": "Focus on the engagement partner's responsibilities under ISA 220 (Revised)."
+    },
+    {
+      "mistake": "Saying the engagement partner can delegate responsibility for quality.",
+      "correct_way": "Tasks can be delegated, but overall responsibility stays with the engagement partner."
+    },
+    {
+      "mistake": "Treating the engagement quality review as optional for listed entities.",
+      "correct_way": "An EQR is required for listed entity audits and must be completed before the report is dated."
+    },
+    {
+      "mistake": "Allowing the report to be dated while differences of opinion are unresolved.",
+      "correct_way": "Resolve them under the firm's policies first."
+    },
+    {
+      "mistake": "Listing acceptance factors without linking them to the scenario.",
+      "correct_way": "Explain the specific risk each fact creates (integrity, competence, time, ethics)."
+    },
+    {
+      "mistake": "Confusing monitoring (after the event, by the firm) with review (during the engagement, by the team).",
+      "correct_way": "Review is part of engagement performance; monitoring evaluates the firm's whole system."
+    }
+  ],
+  "exam_tips": [
+    "Use the ISA 220 headings (leadership, ethics, acceptance, resources, performance, monitoring, documentation) to structure answers.",
+    "In scenarios, look for an absent partner, unqualified staff, missing reviews, deadline pressure and unresolved disagreements.",
+    "Always state what must happen before the auditor's report is dated.",
+    "Link quality failures to consequences: an inappropriate opinion, litigation, regulatory action, reputation."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "ISA 220 (Revised) deals with quality management at the level of the:",
+      "options": [
+        "Audit firm as a whole",
+        "Individual audit engagement",
+        "Regulator",
+        "Client"
+      ],
+      "answer": 1,
+      "explanation": "ISA 220 applies to each audit engagement. The firm-level system is ISQM 1; regulators and clients are not covered.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Who takes overall responsibility for managing and achieving quality on an audit engagement?",
+      "options": [
+        "The audit junior",
+        "The client's CFO",
+        "The client's audit committee",
+        "The engagement partner"
+      ],
+      "answer": 3,
+      "explanation": "ISA 220 places overall responsibility on the engagement partner. Juniors, client staff and audit committees do not carry this responsibility.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The firm's overall system of quality management is set out in:",
+      "options": [
+        "ISQM 1",
+        "ISA 200",
+        "ISA 230",
+        "ISA 700"
+      ],
+      "answer": 0,
+      "explanation": "ISQM 1 covers the firm's system. ISA 200 sets the auditor's objectives, ISA 230 covers documentation, and ISA 700 covers the auditor's report.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Reviewing the work of less experienced team members is part of:",
+      "options": [
+        "Client acceptance",
+        "Monitoring",
+        "Direction, supervision and review",
+        "Independence"
+      ],
+      "answer": 2,
+      "explanation": "Review is part of engagement performance. Acceptance, monitoring and independence are separate areas.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "When deciding whether to accept a new client, which of the following relates to the integrity of the client?",
+      "options": [
+        "The client's financial year end",
+        "The location of the client's head office",
+        "Reports that the owners were involved in money laundering",
+        "The number of employees"
+      ],
+      "answer": 2,
+      "explanation": "Allegations of money laundering bear on integrity. The year end, location and size are relevant to planning and resources, not integrity.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "An engagement quality review is:",
+      "options": [
+        "An objective evaluation of the significant judgements made by the engagement team, completed on or before the date of the auditor's report",
+        "The same as a cold file review after the report is issued",
+        "Performed by the client's audit committee",
+        "Optional for all listed entities"
+      ],
+      "answer": 0,
+      "explanation": "An EQR evaluates significant judgements before the report is dated. Cold reviews are monitoring after issue, the client does not perform it, and it is required for listed entities.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A difference of opinion arises between the engagement partner and the engagement quality reviewer. What should happen?",
+      "options": [
+        "The report is issued anyway",
+        "The audit junior decides",
+        "The client decides",
+        "It is resolved under the firm's policies before the report is dated"
+      ],
+      "answer": 3,
+      "explanation": "Differences must be resolved through the firm's procedures before dating the report. Issuing anyway, letting a junior decide, or letting the client decide are all inappropriate.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The main purpose of monitoring (for example cold file reviews) is to:",
+      "options": [
+        "Detect fraud at clients",
+        "Evaluate whether the system of quality management is working and remediate deficiencies",
+        "Set audit fees",
+        "Appoint auditors"
+      ],
+      "answer": 1,
+      "explanation": "Monitoring evaluates and improves the quality system. It is not designed to detect client fraud, set fees or appoint auditors.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "On a difficult or contentious matter, the engagement partner should:",
+      "options": [
+        "Make sure appropriate consultation takes place and that its conclusions are agreed and implemented",
+        "Avoid consultation to save time",
+        "Consult only the client",
+        "Consult only after the report is issued"
+      ],
+      "answer": 0,
+      "explanation": "ISA 220 requires appropriate consultation with conclusions implemented. Avoiding it, consulting only the client, or consulting after issue defeats its purpose.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "An engagement partner signs the auditor's report without reviewing the working papers on significant risk areas, relying on the senior's sign-off. This is:",
+      "options": [
+        "Acceptable if seniors have reviewed the work",
+        "Acceptable for small clients",
+        "Only a documentation issue",
+        "A breach: the partner must review significant matters and be satisfied that sufficient appropriate evidence was obtained before dating the report"
+      ],
+      "answer": 3,
+      "explanation": "The partner must personally review significant judgements before dating the report. Delegating review does not remove this, regardless of client size, and it is more than documentation.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A firm is asked to audit a bank, but no one in the firm has banking audit experience. The firm should:",
+      "options": [
+        "Accept and learn on the job",
+        "Accept and reduce the scope of the audit",
+        "Accept only if it can obtain appropriate resources, such as experienced staff or experts",
+        "Accept and disclaim an opinion"
+      ],
+      "answer": 2,
+      "explanation": "Competence and capabilities must be in place before acceptance. Learning on the job, reducing scope or planning a disclaimer are not acceptable responses.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "During the audit, the engagement partner learns that a team member's spouse has just joined the client as CFO. What should the partner do?",
+      "options": [
+        "Ignore it until next year",
+        "Evaluate the threat and take action, such as removing the member from the team; withdraw if the threat cannot be reduced to an acceptable level",
+        "Let the client decide",
+        "Disclose it only in the auditor's report"
+      ],
+      "answer": 1,
+      "explanation": "The partner must evaluate and respond to independence threats promptly. Ignoring it, leaving it to the client, or only disclosing it does not address the threat.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the objectives and importance of quality management in an audit.",
+      "model_answer": "**Objectives**\n1. Engagements are performed in line with **professional standards** (ISAs, the Code of Ethics) and applicable **legal and regulatory requirements**.\n2. **Reports** issued are **appropriate** in the circumstances.\n3. Risks to quality are identified and responded to, and **deficiencies** are found and **remediated**.\n\n**Importance**\n4. Users (shareholders, lenders, regulators) **rely** on the auditor's opinion, and a poor-quality audit can mislead them.\n5. It protects the firm from **litigation**, **regulatory sanctions** and **loss of reputation** and clients.\n6. It supports **public confidence** in the profession and the credibility of financial reporting.",
+      "marking_points": [
+        {
+          "point": "Compliance with standards and law",
+          "marks": 1
+        },
+        {
+          "point": "Appropriate reports",
+          "marks": 1
+        },
+        {
+          "point": "Identify and remediate deficiencies",
+          "marks": 1
+        },
+        {
+          "point": "User reliance",
+          "marks": 1
+        },
+        {
+          "point": "Protection from litigation and sanctions",
+          "marks": 1
+        },
+        {
+          "point": "Public confidence",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Ahmad & Co. has been invited to audit Sapphire Real Estate (Private) Limited for the year ending 30 June 2026. The client's previous auditor resigned after a fee dispute. The managing director has refused to let Ahmad & Co. contact the previous auditor. The client's property valuations are complex, and Ahmad & Co. has no valuation specialist. The audit partner's brother is a non-executive director of the client.\nDiscuss the matters Ahmad & Co. should consider before accepting the engagement.",
+      "model_answer": "1. **Integrity of the client:** the refusal to allow contact with the previous auditor is a warning sign. The previous auditor may know of integrity issues or disagreements. Under the Code of Ethics, the firm should not accept if it cannot communicate with the previous auditor without good reason.\n2. **Fee dispute with the previous auditor:** it may suggest the client does not pay fees, or that the auditor resigned for other reasons. This needs explanation.\n3. **Competence:** complex property valuations need specialist knowledge. The firm would have to engage an **auditor's expert** (a valuer); if it cannot, it lacks the competence.\n4. **Resources and time:** the firm must check that it has staff and time to meet the 30 June 2026 reporting timetable.\n5. **Independence:** the partner's **brother** is a non-executive director, which creates a **familiarity** threat (and possibly self-interest). The partner should not lead the audit; the firm must assess whether safeguards (a different partner) are enough.\n6. **Conclusion:** unless contact with the previous auditor is allowed, a valuation expert is obtained and the independence issue is resolved, the firm should **decline**. The decision must be **documented** and approved under the firm's policies.",
+      "marking_points": [
+        {
+          "point": "Refusal of contact with the previous auditor as an integrity warning",
+          "marks": 1
+        },
+        {
+          "point": "Code requirement on communication with the previous auditor",
+          "marks": 1
+        },
+        {
+          "point": "Fee dispute implications",
+          "marks": 1
+        },
+        {
+          "point": "Competence: need for a valuation expert",
+          "marks": 1
+        },
+        {
+          "point": "Resources and time",
+          "marks": 1
+        },
+        {
+          "point": "Independence threat from the brother",
+          "marks": 1
+        },
+        {
+          "point": "Safeguard: a different partner, or decline",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion and documentation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "During a cold file review at Khan & Partners, the following were found on the completed audit of Royal Textiles Limited (listed):\n(i) Inventory (a significant risk) was audited by a trainee; the working papers show no evidence of review.\n(ii) The engagement partner's sign-off on the file is dated two days after the auditor's report.\n(iii) An engagement quality review was not performed.\n(iv) A team member held shares in Royal Textiles during the audit.\n(v) Consultation with the technical department on a revenue issue concluded that an adjustment was needed, but the adjustment was not made and the opinion was unmodified.\nExplain the quality management issue in each case and the action the firm should take.",
+      "model_answer": "(i) **Resources and review:** a significant risk was assigned to an inexperienced trainee, and there was no direction, supervision or review. The evidence on inventory may be insufficient. **Action:** re-evaluate the inventory evidence, retrain staff, and strengthen review requirements.\n\n(ii) **Partner review after the report date:** the partner did not review significant matters **before dating** the report, so the opinion was not supported at that date. **Action:** treat it as a serious deficiency, and remediate through training and possibly disciplinary action.\n\n(iii) **Missing EQR:** an engagement quality review is required for a listed entity and must be completed before the report is dated. **Action:** perform a retrospective review of the significant judgements, consider whether the opinion was appropriate, and report the deficiency.\n\n(iv) **Independence breach:** holding shares in an audit client creates a self-interest threat that no safeguard can reduce. **Action:** evaluate the significance of the breach, consider its effect on the audit, communicate with TCWG as required, and take disciplinary action.\n\n(v) **Consultation not implemented:** the conclusions of consultation must be implemented. The opinion may be inappropriate if the unadjusted misstatement is material. **Action:** reassess the misstatement; if the opinion was inappropriate, consider steps under ISA 560 (discuss with management, consider a revised report).\n\n**Overall:** perform a **root cause analysis** and **remediation** (training, changes to methodology and monitoring), and document the findings.",
+      "marking_points": [
+        {
+          "point": "(i) Inappropriate resources and no review",
+          "marks": 1
+        },
+        {
+          "point": "(i) Action",
+          "marks": 1
+        },
+        {
+          "point": "(ii) Partner review must precede report date",
+          "marks": 1
+        },
+        {
+          "point": "(ii) Action",
+          "marks": 1
+        },
+        {
+          "point": "(iii) EQR required for listed entities before dating",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Action",
+          "marks": 1
+        },
+        {
+          "point": "(iv) Independence breach (shares)",
+          "marks": 1
+        },
+        {
+          "point": "(iv) Action",
+          "marks": 1
+        },
+        {
+          "point": "(v) Consultation conclusions not implemented, opinion may be wrong",
+          "marks": 1
+        },
+        {
+          "point": "Root cause analysis and remediation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between ISQM 1 and ISA 220?",
+    "Who is responsible for audit quality on a job?",
+    "Can the partner just delegate everything to the manager?",
+    "What is an engagement quality review and when is it needed?",
+    "What happens if the EQ reviewer disagrees with the partner?",
+    "What should we check before accepting a new client?",
+    "What's the difference between review and monitoring?",
+    "Is a cold file review the same as an EQR?",
+    "What must be done before the audit report is dated?",
+    "What does 'sufficient and appropriate involvement' of the partner mean?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3",
+      "marks": 9,
+      "what_was_tested": "Fundamental ethical principles and threats including professional scepticism; the question referred to ISA 220 alongside the ICAP Code of Ethics",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The brief's title referred to ISQM 1, but the Spring 2027 CAF 8 syllabus lists only ISA 220 (Revised); ISQM 1 and ISQM 2 are mentioned only for context.",
+    "The requirement for an EQR on listed entity audits comes from ISQM 1, which is not on the CAF 8 syllabus list; it was not checked against the text in this session.",
+    "ICAP's Quality Control Review programme (S1, S7) is mentioned in general terms; its current name and process were not checked.",
+    "The syllabus wording uses 'quality control', the older term; this file uses 'quality management', as in ISA 220 (Revised).",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

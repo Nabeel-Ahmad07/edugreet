@@ -1,0 +1,302 @@
+{
+ "_note": "21 CA courses as listed on https://iqsf.pk/programs/ (research of 13 Nov 2026). Not yet confirmed by IQSF. Replace with IQSF's master course list (request item A2) when received.",
+ "courses": [
+  {
+   "code": "PRC-01",
+   "name": "Fundamentals of Accounting",
+   "stage": "PRC",
+   "group": null,
+   "fee_pkr": 14999,
+   "instructors": [
+    "Sir Taha Popatia",
+    "Sir Nasir Vohra"
+   ],
+   "source_url": "https://iqsf.pk/prc-01-fundamentals-of-accounting-by-sir-taha-sir-nasir/",
+   "conflict": "Fee warning: the page shows Rs 14,999, but the website's checkout currently charges Rs 10,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "PRC-02",
+   "name": "Quantitative Analysis for Business",
+   "stage": "PRC",
+   "group": null,
+   "fee_pkr": 14999,
+   "instructors": [
+    "Sir Naeem Ullah",
+    "Sir Taha Popatia"
+   ],
+   "source_url": "https://iqsf.pk/prc-02-quantitative-analysis-for-business-by-sir-naeem/",
+   "conflict": "Fee warning: the page shows Rs 14,999, but the website's checkout currently charges Rs 10,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "PRC-03",
+   "name": "Business and Economic Insights",
+   "stage": "PRC",
+   "group": null,
+   "fee_pkr": 14999,
+   "instructors": [
+    "Sir Owais Kasmani",
+    "Sir Nasir Vohra"
+   ],
+   "source_url": "https://iqsf.pk/prc-03-business-and-economic-insights-by-sir-ovais-sir-nasir/",
+   "conflict": "Fee warning: the page shows Rs 14,999, but the website's checkout currently charges Rs 10,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "PRC-04",
+   "name": "Introduction to Accounting",
+   "stage": "PRC",
+   "group": null,
+   "fee_pkr": null,
+   "instructors": [
+    "Sir Nasir Vohra",
+    "Sir Taha Popatia"
+   ],
+   "source_url": "https://iqsf.pk/prc-4-introduction-to-accounting-by-sir-nasir-vohra/",
+   "conflict": "The PRC bundle page says PRC has three subjects; other pages say five."
+  },
+  {
+   "code": "PRC-05",
+   "name": "Introduction to Business",
+   "stage": "PRC",
+   "group": null,
+   "fee_pkr": null,
+   "instructors": [
+    "Sir Owais Kasmani"
+   ],
+   "source_url": "https://iqsf.pk/prc-5-introduction-to-business-by-sir-owais-kasmani/",
+   "conflict": "The PRC bundle page says PRC has three subjects; other pages say five."
+  },
+  {
+   "code": "CAF-01",
+   "name": "Financial Accounting and Reporting",
+   "stage": "CAF",
+   "group": "Group A",
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Murtaza Quaid",
+    "Sir Taha Popatia"
+   ],
+   "source_url": "https://iqsf.pk/caf-01-financial-accounting-by-sir-murtaza/",
+   "conflict": null
+  },
+  {
+   "code": "CAF-02",
+   "name": "Taxation Principles and Compliance",
+   "stage": "CAF",
+   "group": "Group A",
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Murtaza Quaid"
+   ],
+   "source_url": "https://iqsf.pk/caf-02-taxation-principles-and-compliance-by-sir-murtaza/",
+   "conflict": null
+  },
+  {
+   "code": "CAF-03",
+   "name": "Data, Systems and Risks",
+   "stage": "CAF",
+   "group": "Group A",
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Muhammad Ibrahim"
+   ],
+   "source_url": "https://iqsf.pk/caf-03-data-systems-and-risks-by-sir-ibrahim/",
+   "conflict": null
+  },
+  {
+   "code": "CAF-04",
+   "name": "Business Law Dynamics",
+   "stage": "CAF",
+   "group": "Group A",
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Khalid Fareed Abbasi",
+    "Sir Muhammad Ibrahim"
+   ],
+   "source_url": "https://iqsf.pk/caf-04-business-law-dynamics-by-sir-kfa/",
+   "conflict": null
+  },
+  {
+   "code": "CAF-05",
+   "name": "Management Accounting",
+   "stage": "CAF",
+   "group": "Group B",
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Taha Popatia"
+   ],
+   "source_url": "https://iqsf.pk/caf-05-management-accounting-by-sir-taha/",
+   "conflict": null
+  },
+  {
+   "code": "CAF-06",
+   "name": "Corporate Reporting",
+   "stage": "CAF",
+   "group": "Group B",
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Murtaza Quaid",
+    "Sir Taha Popatia"
+   ],
+   "source_url": "https://iqsf.pk/caf-06-corporate-reporting-by-sir-murtaza/",
+   "conflict": null
+  },
+  {
+   "code": "CAF-07",
+   "name": "Business Insights and Analysis",
+   "stage": "CAF",
+   "group": "Group B",
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Taha Popatia"
+   ],
+   "source_url": "https://iqsf.pk/caf-07-business-insights-and-analysis-by-sir-taha/",
+   "conflict": null
+  },
+  {
+   "code": "CAF-08",
+   "name": "Audit and Assurance Essentials",
+   "stage": "CAF",
+   "group": "Group B",
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Muhammad Ibrahim"
+   ],
+   "source_url": "https://iqsf.pk/caf-08-audit-and-assurance-essentials-by-sir-ibrahim/",
+   "conflict": null
+  },
+  {
+   "code": "CFAP-01",
+   "name": "Advanced Corporate Reporting",
+   "stage": "CFAP",
+   "group": null,
+   "fee_pkr": 19999,
+   "instructors": [
+    "Sir Murtaza Quaid"
+   ],
+   "source_url": "https://iqsf.pk/cfap-01-advanced-corporate-reporting-by-sir-murtaza/",
+   "conflict": "Fee warning: the page shows Rs 19,999, but the website's checkout currently charges Rs 18,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "CFAP-02",
+   "name": "Corporate Laws and Governance",
+   "stage": "CFAP",
+   "group": null,
+   "fee_pkr": 19999,
+   "instructors": [
+    "Sir Muhammad Ibrahim"
+   ],
+   "source_url": "https://iqsf.pk/cfap-02-corporate-laws-and-governance-by-sir-muhammad-ibrahim/",
+   "conflict": "Fee warning: the page shows Rs 19,999, but the website's checkout currently charges Rs 18,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "CFAP-03",
+   "name": "Sustainability Reporting and Assurance",
+   "stage": "CFAP",
+   "group": null,
+   "fee_pkr": 19999,
+   "instructors": [
+    "Sir Muhammad Ibrahim"
+   ],
+   "source_url": "https://iqsf.pk/cfap-03-sustainability-reporting-and-assurance-by-sir-ibrahim/",
+   "conflict": "Fee warning: the page shows Rs 19,999, but the website's checkout currently charges Rs 18,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "CFAP-04",
+   "name": "Strategic Business Finance",
+   "stage": "CFAP",
+   "group": null,
+   "fee_pkr": 18000,
+   "instructors": [
+    "Sir Taha Popatia",
+    "Sir Muzzammil Munaf"
+   ],
+   "source_url": "https://iqsf.pk/cfap-04-strategic-business-finance-by-sir-taha/",
+   "conflict": null
+  },
+  {
+   "code": "CFAP-05",
+   "name": "Taxation Practice and Planning",
+   "stage": "CFAP",
+   "group": null,
+   "fee_pkr": 19999,
+   "instructors": [
+    "Sir Murtaza Quaid"
+   ],
+   "source_url": "https://iqsf.pk/cfap-05-taxation-practice-and-planning-by-sir-murtaza/",
+   "conflict": "Fee warning: the page shows Rs 19,999, but the website's checkout currently charges Rs 18,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "CFAP-06",
+   "name": "Audit, Assurance and Data",
+   "stage": "CFAP",
+   "group": null,
+   "fee_pkr": 19999,
+   "instructors": [
+    "Sir Muhammad Ibrahim"
+   ],
+   "source_url": "https://iqsf.pk/cfap-06-audit-assurance-and-data-by-sir-ibrahim/",
+   "conflict": "Fee warning: the page shows Rs 19,999, but the website's checkout currently charges Rs 18,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "MSA-01",
+   "name": "Financial Reporting and Assurance Professional Competence",
+   "stage": "MSA",
+   "group": null,
+   "fee_pkr": 15000,
+   "instructors": [
+    "Sir Muhammad Ibrahim"
+   ],
+   "source_url": "https://iqsf.pk/msa-1-financial-reporting-and-assurance-professional-competence-by-sir-muhammad-ibrahim/",
+   "conflict": "Fee warning: the page shows Rs 15,000, but the website's checkout currently charges Rs 18,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  },
+  {
+   "code": "MSA-02",
+   "name": "Management Professional Competence",
+   "stage": "MSA",
+   "group": null,
+   "fee_pkr": 15000,
+   "instructors": [
+    "Sir Muzzammil Munaf"
+   ],
+   "source_url": "https://iqsf.pk/msa-2-management-professional-competence-by-sir-muzzammil-munaf/",
+   "conflict": "Fee warning: the page shows Rs 15,000, but the website's checkout currently charges Rs 18,000 for this course. Give the page fee, mention the difference, and ask the person to confirm the current fee with IQSF on WhatsApp +92-348-2000007."
+  }
+ ],
+ "bundles": [
+  {
+   "stage": "PRC",
+   "name": "Pre-Requisite Competencies (PRC) Module",
+   "fee_pkr": 44999,
+   "prerequisite": "Eligibility criteria as per the policy of the Institute of Chartered Accountants of Pakistan",
+   "source_url": "https://iqsf.pk/pre-requisite-competencies-prc-module/"
+  },
+  {
+   "stage": "CAF",
+   "name": "Certificate in Accounting and Finance (Group A) Module",
+   "fee_pkr": 50000,
+   "prerequisite": "Student is required to clear PRC in order to appear for CAF Group A",
+   "source_url": "https://iqsf.pk/certificate-in-accounting-and-finance-group-a-module/"
+  },
+  {
+   "stage": "CAF",
+   "name": "Certificate in Accounting and Finance (Group B) Module",
+   "fee_pkr": 50000,
+   "prerequisite": "Student is required to clear at least 2 exams in CAF Group A in order to appear for CAF Group B",
+   "source_url": "https://iqsf.pk/certificate-of-accounting-and-finance-group-b-module/"
+  },
+  {
+   "stage": "CFAP",
+   "name": "Certified Finance and Accounting Professional (CFAP) Module",
+   "fee_pkr": 75000,
+   "prerequisite": "Student is required to clear CAF Group A & B in order to appear for CFAP",
+   "source_url": "https://iqsf.pk/certified-finance-and-accounting-professional-cfap-module/"
+  },
+  {
+   "stage": "MSA",
+   "name": "Multi Subject Assessment (MSA) Module",
+   "fee_pkr": 30000,
+   "prerequisite": "Student is required to clear CFAP in order to appear for MSA",
+   "source_url": "https://iqsf.pk/multi-subject-assessment-msa-module/"
+  }
+ ]
+}

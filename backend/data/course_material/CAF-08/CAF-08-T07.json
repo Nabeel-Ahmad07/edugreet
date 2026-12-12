@@ -1,0 +1,537 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T07",
+  "order": 7,
+  "section": "B",
+  "title": "Audit documentation (ISA 230)",
+  "standards": [
+    "ISA 230"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.b.1 (P1/T1): Discuss why audit documentation matters, including custody, ownership, confidentiality and retention",
+    "B.b.2 (P1/T1): Discuss permanent and current audit files, including automated and standardised working papers",
+    "B.b.3 (P1/T1): Discuss what decides the form and content of audit documentation"
+  ],
+  "summary": "This topic covers ISA 230 audit documentation: why it matters, the experienced auditor test, what must be recorded for each procedure and significant matter, permanent and current files, standardised and automated working papers, assembly of the final file, and the ownership, custody, confidentiality and retention of working papers. It also covers common weaknesses found in inspections. Documentation was not tested separately in 2026 but supports every other topic.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Purpose and importance of audit documentation",
+      "content": "**Audit documentation** (working papers) is the record of the audit procedures performed, the relevant audit evidence obtained, and the conclusions the auditor reached. ISA 230 sets the requirements.\n\n**Main purposes**\n\n1. Provides **evidence of the basis for the auditor's conclusion** on the overall objectives (the opinion).\n2. Provides evidence that the audit was **planned and performed in accordance with the ISAs** and legal requirements.\n\n**Other purposes**\n\n- Helps the team **plan and perform** the audit.\n- Helps supervisors **direct, supervise and review** the work (ISA 220, T03).\n- Makes the team **accountable** for its work.\n- Keeps a record of **matters of continuing significance** for future audits.\n- Enables **quality reviews and inspections** (the engagement quality review, firm monitoring, ICAP's Quality Control Review, the Audit Oversight Board).\n- Supports **external inspections** and, if necessary, the **defence** of the firm in legal proceedings.\n\n**\"Not documented = not done.\"** In inspections and in court, if a procedure or conclusion is not recorded, it is treated as if it was not performed. Good documentation is therefore essential protection for the auditor.\n\n**Timing:** documentation should be prepared **on a timely basis**, as the work is done, not reconstructed at the end. Timely documentation improves quality and helps the review of evidence before the report is finalised.\n\n**Form:** paper, electronic or other media. Most firms now use **audit software** that holds the whole file electronically.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Form, content and extent of documentation",
+      "content": "**The experienced auditor test.** Documentation must be sufficient to enable an **experienced auditor, with no previous connection with the audit**, to understand:\n\n1. the **nature, timing and extent** of the audit procedures performed to comply with the ISAs and legal requirements,\n2. the **results** of the procedures and the **audit evidence** obtained, and\n3. **significant matters** arising during the audit, the **conclusions** reached on them, and the **significant professional judgements** made in reaching those conclusions.\n\nAn \"experienced auditor\" means someone with practical audit experience who understands audit processes, the ISAs and legal requirements, the entity's business environment, and auditing and reporting issues in its industry.\n\n**Factors that determine the form, content and extent of documentation**\n\n- The **size and complexity** of the entity.\n- The **nature of the audit procedures** to be performed.\n- The **identified risks** of material misstatement.\n- The **significance of the evidence** obtained.\n- The **nature and extent of exceptions** identified.\n- The need to document a **conclusion**, or the basis for a conclusion, that is not readily clear from the work performed.\n- The **audit methodology and tools** used.\n\n**What is NOT required:** the auditor does not need to keep **superseded drafts** of working papers or financial statements, notes reflecting incomplete or preliminary thinking, copies of documents corrected for typing errors, or duplicates.\n\n**Oral explanations** by the auditor are not enough on their own to support the work, but may be used to clarify information in the documentation.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "What must be recorded",
+      "content": "**For each procedure, record:**\n\n| Item | Example |\n|---|---|\n| **Identifying characteristics** of the specific items or matters tested | Invoice numbers and dates for a sample of sales; the selection method (for example \"every 50th item from a random start\") |\n| **Who performed** the work and the **date** it was completed | \"Prepared by: A. Khan, 12 Aug 2026\" |\n| **Who reviewed** the work, and the **date and extent** of the review | \"Reviewed by: S. Ali (manager), 15 Aug 2026\" |\n\n**Significant matters and judgements**\n\n- **Discussions of significant matters** with management, TCWG and others: the nature of the matters, **when** the discussions took place and **with whom**.\n- How the auditor addressed any **information inconsistent** with the final conclusion on a significant matter.\n- Any **departure** from a relevant ISA requirement in exceptional circumstances: how the alternative procedures achieved the aim of the requirement, and the reasons for the departure.\n\n**Examples of significant matters**\n\n- Matters that give rise to **significant risks**.\n- Results of procedures showing possible **material misstatement**, or a need to revise risk assessments.\n- Circumstances that made it **difficult** to apply necessary procedures.\n- Findings that could result in a **modified opinion** or an emphasis of matter paragraph.\n\n**Matters arising after the report date.** If the auditor performs new or additional procedures, or reaches new conclusions, after the report date (for example on a fact discovered later, ISA 560), the auditor documents the circumstances, the procedures, the evidence, the conclusions and their effect on the report, and who made and reviewed the changes and when.\n\n**Completion memorandum:** many firms summarise significant matters in a completion memo for the engagement partner's review.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Permanent and current audit files",
+      "content": "Working papers are usually organised into a **permanent file** and a **current file**.\n\n**Permanent file:** information of **continuing importance** to the audit over several years. It is updated each year as needed.\n\n- Memorandum and **articles of association**; certificate of incorporation.\n- **Engagement letter**; details of the client's history, ownership and group structure.\n- Important **long-term contracts**: leases, loan agreements and covenants, title deeds.\n- Minutes of board meetings with **continuing relevance**.\n- Descriptions of **accounting systems** and internal controls (flowcharts and narratives), updated as systems change.\n- Key **accounting policies**.\n- Analyses of significant balances that change little (for example share capital and reserves).\n\n**Current file:** information about **this year's audit only**.\n\n- The **overall audit strategy and audit plan**, risk assessment and materiality.\n- **Financial statements** and the trial balance for the year.\n- **Lead schedules** and working papers for each area (procedures, results, conclusions).\n- **Evidence** obtained: confirmations, count notes, copies of invoices and contracts, analytical review.\n- Schedules of **misstatements** and adjustments.\n- **Written representations**, the subsequent events review, and the going concern assessment.\n- Correspondence and **reports to management and TCWG**.\n- The **completion memorandum** and review notes, with how they were cleared.\n\n**Why separate them?** It saves time: permanent information does not need to be gathered again each year. It also prevents important long-term documents being archived and lost with a single year's file.\n\n**Electronic files** use the same structure, with folders for permanent and current information.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Automated and standardised working papers",
+      "content": "**Standardised working papers** are pre-printed or template-based documents used on many audits, for example checklists, internal control questionnaires, audit programmes and lead schedule templates.\n\n**Advantages**\n\n- Improve **efficiency** (less time designing documents).\n- Promote **consistency** and a common format across audits and offices.\n- Make **delegation** to less experienced staff easier, with clear instructions.\n- Help **supervision and review**: reviewers know where to find information.\n- Reduce the risk that required procedures are **overlooked** (checklists cover the ISA requirements).\n\n**Disadvantages**\n\n- May encourage a **mechanical, tick-box approach**, with work done without thinking about the client's specific risks.\n- May **not fit** unusual entities or risks, which may then be missed.\n- May reduce the exercise of **professional judgement and scepticism**.\n\n**Automated (electronic) working papers** are prepared using audit software, often linked to the client's trial balance and data analytics tools.\n\n**Advantages**\n\n- Calculations and lead schedules **update automatically** when adjustments are made.\n- **Remote review** and sign-off are possible, with an electronic audit trail of who did what and when.\n- Easier **storage, search and retrieval**; less paper.\n- Data analytics can test **whole populations**.\n\n**Disadvantages and risks**\n\n- Risk of **data loss**, corruption or unauthorised access, so strong **IT security**, backups and access controls are needed.\n- Cost of software and **training**.\n- **Over-reliance** on software outputs without understanding them.\n- Need to keep files **readable** for the full retention period, even if software changes.\n- Confidentiality risks if files are stored or shared improperly (see T05).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Assembly, ownership, custody, confidentiality and retention",
+      "content": "**Assembly of the final audit file**\n\n- The auditor assembles the audit documentation into a final file on a **timely basis after the date of the auditor's report**. Firm policies normally set a limit of **not more than 60 days** after the report date.\n- Assembly is **administrative**: it involves no new procedures or conclusions. It may include deleting superseded documents, sorting and cross-referencing, signing off completion checklists, and adding evidence obtained (and agreed with the team) before the report date.\n\n**After assembly**, the auditor must **not delete or discard** documentation before the end of its retention period. If changes or additions are needed (for example cleaning up after internal review), the auditor documents:\n\n- the specific **reasons** for the changes, and\n- **when and by whom** they were made and reviewed.\n\n**Ownership**\n\n- Audit working papers are the **property of the audit firm**, not the client.\n- The firm may, **at its discretion**, make parts of the documentation available to the client, provided this does not undermine the validity of the work or, for assurance engagements, the auditor's **independence**.\n\n**Custody and confidentiality**\n\n- The firm must keep documentation **safe and secure**, with controls over access, to maintain its **confidentiality** (Code of Ethics, T05) and integrity.\n- Electronic files need access rights, encryption, backups and protection against unauthorised change.\n- Disclosure to third parties needs client authority or a legal or professional right or duty (for example an ICAP or AOB inspection, or a court order).\n\n**Retention**\n\n- The firm's policies (under ISQM 1) set the retention period. For audits this is generally **not shorter than five years from the date of the auditor's report**, or longer if law or regulation requires.\n- Files must remain **retrievable and readable** throughout the period.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Documentation in practice: common weaknesses",
+      "content": "Inspections by firms and regulators often find the same documentation weaknesses. Knowing them helps with scenario questions.\n\n**Common weaknesses**\n\n| Weakness | Why it is a problem |\n|---|---|\n| Sample items not identified (\"tested 25 invoices, no exceptions\") | A reviewer cannot re-perform or check the work |\n| No evidence of **review**, or review dated after the report date | Shows a lack of supervision; the conclusion was not supported at the report date |\n| Conclusions missing or not linked to the evidence | Unclear whether the objective of the procedure was met |\n| Significant judgements (estimates, going concern) explained only orally | Fails the experienced auditor test |\n| Discussions with management not recorded (what, who, when) | Cannot show how matters were resolved |\n| Contradictory evidence ignored, with no explanation | Suggests a lack of professional scepticism |\n| Documents added or changed after file assembly without explanation | May look like back-filling to mislead inspectors |\n\n**A good working paper** has:\n\n- a clear **heading**: client, year end, area, working paper reference,\n- the **objective** of the work (which assertion or risk is being addressed),\n- the **source** of the information,\n- the **work done**, with identifying characteristics of items tested,\n- the **results**, including exceptions and how they were followed up,\n- a **conclusion**, and\n- **preparer and reviewer** sign-offs with dates, plus **cross-references** to the lead schedule and other papers.\n\n**Link to quality management (T03):** the engagement partner's review of significant matters must be **documented before** the report date. Missing documentation is one of the most common findings in ICAP and AOB inspections.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Audit documentation",
+      "definition": "The record of audit procedures performed, the evidence obtained and the conclusions reached; also called working papers."
+    },
+    {
+      "term": "Audit file",
+      "definition": "One or more folders or other storage media containing the documentation for a specific engagement."
+    },
+    {
+      "term": "Experienced auditor",
+      "definition": "Someone with practical audit experience who understands audit processes, standards, the business environment and industry issues."
+    },
+    {
+      "term": "Permanent file",
+      "definition": "Working papers of continuing importance over several audits, such as constitutional documents and long-term contracts."
+    },
+    {
+      "term": "Current file",
+      "definition": "Working papers relating only to the current year's audit."
+    },
+    {
+      "term": "Significant matter",
+      "definition": "A matter such as a significant risk, a possible material misstatement or a possible modified opinion that needs documented judgement."
+    },
+    {
+      "term": "Assembly of the final audit file",
+      "definition": "The administrative process, completed normally within 60 days of the report date, of finalising the file without new procedures."
+    },
+    {
+      "term": "Standardised working papers",
+      "definition": "Template documents such as checklists and programmes used across audits."
+    },
+    {
+      "term": "Retention period",
+      "definition": "The period, normally at least five years from the report date, for which audit files must be kept."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Experienced auditor test: documentation must show",
+      "content": "1. Nature, timing and extent of procedures\n2. Results and evidence obtained\n3. Significant matters, conclusions and significant professional judgements",
+      "when_to_use": "Judging whether documentation is sufficient."
+    },
+    {
+      "name": "Record for each procedure",
+      "content": "Identifying characteristics of items tested • Who performed and when • Who reviewed, when and the extent of the review",
+      "when_to_use": "Writing or criticising a working paper."
+    },
+    {
+      "name": "Key time limits",
+      "content": "File assembly: normally ≤ 60 days after the report date\n\nRetention: normally ≥ 5 years from the report date (or longer if law requires)",
+      "when_to_use": "MCQs on assembly and retention."
+    },
+    {
+      "name": "Permanent vs current file",
+      "content": "| Permanent | Current |\n|---|---|\n| Articles, incorporation | Strategy, plan, materiality |\n| Engagement letter, structure | FS, trial balance, lead schedules |\n| Long-term contracts, title deeds | Evidence, confirmations, count notes |\n| Systems and controls descriptions | Misstatements, representations, completion memo |",
+      "when_to_use": "Classifying documents."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each document as belonging to the permanent or the current audit file of Raza Foods Limited, and explain why: (a) the company's articles of association; (b) the bank confirmation at 30 June 2026; (c) a 10-year lease agreement for the factory; (d) the inventory count observation notes for 2026; (e) the flowchart of the purchases system; (f) the written representation letter for 2026.",
+      "solution_steps": [
+        "(a) Permanent: the constitution is relevant to every year's audit.",
+        "(b) Current: evidence of this year's bank balance only.",
+        "(c) Permanent: a long-term contract affecting several years (lease terms, commitments).",
+        "(d) Current: evidence relating to this year's inventory only.",
+        "(e) Permanent: the system description is used each year and updated for changes. Each year's walkthrough confirmation goes in the current file.",
+        "(f) Current: representations relate to this year's financial statements.",
+        "Action: keep the permanent file updated each year, and cross-reference current-year working papers to permanent file documents when they are relied on."
+      ],
+      "final_answer": "Permanent: (a), (c), (e). Current: (b), (d), (f).",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A working paper for receivables at Zain Electronics Limited reads: 'Receivables tested – confirmations sent to customers – OK. No issues.' There is no list of the customers selected, no amounts, no results of replies, no conclusion on any assertion, and no reviewer sign-off. The engagement partner says, 'I discussed receivables with the CFO; it's fine.' Identify the documentation weaknesses, explain why they matter, and state the actions.",
+      "solution_steps": [
+        "Weakness 1: no identifying characteristics of the items tested (customers, amounts, selection method), so the work cannot be re-performed or checked.",
+        "Weakness 2: no results (replies received, differences, follow-up of non-replies), so it is impossible to see whether exceptions were investigated.",
+        "Weakness 3: no objective or assertion and no proper conclusion; it is unclear what risk (for example existence) was addressed.",
+        "Weakness 4: no preparer or reviewer sign-off and dates, so there is no evidence of supervision and review.",
+        "Weakness 5: the partner's discussion with the CFO is not recorded (what was discussed, when, with whom, and the conclusion), and oral explanations alone are insufficient.",
+        "Why it matters: the documentation fails the experienced auditor test. If inspected or challenged, the work would be treated as not done, and the opinion on a material balance may be unsupported.",
+        "Action: before the report is dated, complete the working paper (sample list, amounts, replies, alternative procedures for non-replies, conclusion), document the partner's discussion, and evidence the review. If the work was not actually performed, perform it."
+      ],
+      "final_answer": "The working paper fails the experienced auditor test: no items, results, conclusion, sign-offs or record of the partner's discussion. It must be completed (or the work performed) and reviewed before the report is dated.",
+      "section_id": "S7"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "The auditor's report on Crescent Mills Limited was dated 31 August 2026. On 20 November 2026, before an ICAP quality review, the audit manager added a new working paper on inventory valuation, dated 25 August 2026, and deleted an e-mail in which the junior had raised concerns about slow-moving stock. Separately, the client's new CFO has asked for a full copy of the audit file 'because we paid for it'. Identify the issues, explain why they matter, and state the actions.",
+      "solution_steps": [
+        "Issue 1: changing documentation after the assembly period. Assembly should normally be complete within 60 days (by about 30 October 2026). Adding papers later is allowed only with the reasons recorded, and who made and reviewed the change and when, with the actual date of the change.",
+        "Issue 2: backdating the new working paper (to 25 August) and deleting the junior's e-mail are serious misconduct. They misrepresent when work was done and remove evidence contradicting the conclusion, breaching integrity and professional behaviour, and they mislead the inspection.",
+        "Issue 3: the deleted e-mail suggests that inventory concerns may not have been resolved before the report date, so the opinion may be unsupported.",
+        "Issue 4: ownership. Audit working papers belong to the firm, not the client. Paying the audit fee does not give the client ownership.",
+        "Action 1: restore the deleted e-mail from backups. Correctly date the added paper, with an explanation of why it was added, by whom and when. Inform the engagement partner and the firm's quality and ethics functions, and consider disciplinary action.",
+        "Action 2: reassess whether sufficient evidence on inventory existed at the report date. If not, consider ISA 560 responsibilities and whether the opinion needs revisiting.",
+        "Action 3: tell the CFO politely that the file belongs to the firm. The firm may, at its discretion, provide selected extracts (for example schedules of adjustments) if this does not undermine the audit or independence, in line with confidentiality."
+      ],
+      "final_answer": "Backdating and deleting documents after file assembly is a serious breach. The deleted evidence must be restored, changes correctly dated and explained, the matter escalated and the inventory conclusion reassessed. The file belongs to the firm; only discretionary extracts may be given.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Recording 'tested, OK' without identifying the items, results and conclusion.",
+      "correct_way": "Record the identifying characteristics, results, exceptions, follow-up and conclusion for each procedure."
+    },
+    {
+      "mistake": "Thinking the client owns the working papers because it paid the fee.",
+      "correct_way": "Working papers belong to the audit firm; extracts may be given at its discretion."
+    },
+    {
+      "mistake": "Relying on oral explanations instead of written records of significant judgements.",
+      "correct_way": "Document significant matters, discussions (who, when) and judgements."
+    },
+    {
+      "mistake": "Changing or adding to the file after assembly without explanation, or backdating.",
+      "correct_way": "Record the reasons, who made and reviewed the change, and the actual dates."
+    },
+    {
+      "mistake": "Confusing permanent and current file contents.",
+      "correct_way": "Permanent: continuing importance (constitution, contracts, systems). Current: this year's evidence."
+    },
+    {
+      "mistake": "Keeping every draft and duplicate.",
+      "correct_way": "Superseded drafts and duplicates need not be kept."
+    }
+  ],
+  "exam_tips": [
+    "Learn the three parts of the experienced auditor test; they are the backbone of every documentation answer.",
+    "In scenario questions, list missing elements: items tested, results, conclusion, preparer, reviewer, dates.",
+    "Know the numbers: about 60 days for assembly and at least 5 years for retention.",
+    "Link documentation failures to consequences: an unsupported opinion, inspection findings, legal liability."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which ISA deals with audit documentation?",
+      "options": [
+        "ISA 320",
+        "ISA 230",
+        "ISA 530",
+        "ISA 240"
+      ],
+      "answer": 1,
+      "explanation": "ISA 230 covers documentation. ISA 320 is materiality, ISA 530 is sampling, and ISA 240 is fraud.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Who owns the audit working papers?",
+      "options": [
+        "The client",
+        "The SECP",
+        "The shareholders",
+        "The audit firm"
+      ],
+      "answer": 3,
+      "explanation": "Working papers are the property of the audit firm. The client, the regulator and the shareholders do not own them.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which document belongs in the permanent audit file?",
+      "options": [
+        "The memorandum and articles of association",
+        "The bank confirmation for the current year",
+        "This year's inventory count notes",
+        "The current year's trial balance"
+      ],
+      "answer": 0,
+      "explanation": "Constitutional documents are of continuing importance. The other items relate to the current year only.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The final audit file should normally be assembled within:",
+      "options": [
+        "One year of the report date",
+        "7 days of the report date",
+        "Not more than 60 days after the report date",
+        "Five years of the report date"
+      ],
+      "answer": 2,
+      "explanation": "Firm policies normally set a limit of 60 days after the report date. One year and 7 days are not the guide, and five years is the retention period.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Audit documentation must be sufficient to enable whom to understand the work performed?",
+      "options": [
+        "The client's management",
+        "Any member of the public",
+        "An experienced auditor with no previous connection with the audit",
+        "The audit junior who did the work"
+      ],
+      "answer": 2,
+      "explanation": "ISA 230 uses the experienced auditor test. The client, the public and the preparer are not the benchmark.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "For how long are audit files normally kept?",
+      "options": [
+        "Usually not less than five years from the date of the auditor's report",
+        "One year",
+        "Until the fee is paid",
+        "Forever"
+      ],
+      "answer": 0,
+      "explanation": "Quality management policies generally require at least five years from the report date (longer if law requires). The other options are not the standard.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which of the following does the auditor NOT need to keep in the audit file?",
+      "options": [
+        "Who performed the work, and when",
+        "Who reviewed the work, and when",
+        "Identifying characteristics of the items tested",
+        "Superseded drafts of working papers and financial statements"
+      ],
+      "answer": 3,
+      "explanation": "Superseded drafts need not be kept. The other three items are required by ISA 230.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An advantage of standardised working papers is that they:",
+      "options": [
+        "Encourage a mechanical approach",
+        "Improve efficiency and consistency, and make delegation and review easier",
+        "Remove the need for professional judgement",
+        "Remove the need for review"
+      ],
+      "answer": 1,
+      "explanation": "Standardisation improves efficiency, consistency, delegation and review. A mechanical approach is a disadvantage, and judgement and review are still needed.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "If the auditor needs to add to the documentation after the final file has been assembled, the auditor must:",
+      "options": [
+        "Document the reasons for the change, and when and by whom it was made and reviewed",
+        "Delete the old papers",
+        "Never make any change in any circumstances",
+        "Obtain the client's approval"
+      ],
+      "answer": 0,
+      "explanation": "Changes are allowed with the reasons and the who and when recorded. Deleting papers is prohibited, changes are not always banned, and client approval is irrelevant.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A client asks for a full copy of the audit file. The auditor should recognise that:",
+      "options": [
+        "The client must be given the whole file",
+        "The client must be given all the papers it asks for",
+        "The file can never be shown to anyone",
+        "The papers belong to the firm, which may provide extracts at its discretion without undermining the audit or independence"
+      ],
+      "answer": 3,
+      "explanation": "The firm owns the papers and may provide extracts at its discretion. There is no obligation to give the whole file, and a total ban is also wrong (regulators can inspect, for example).",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "After discussing a significant estimate with the CFO, the auditor reaches a conclusion. What should be documented?",
+      "options": [
+        "Nothing, because the discussion was oral",
+        "Only the final conclusion",
+        "The matter, who it was discussed with and when, and how it was resolved, including the significant judgements",
+        "Only the e-mail from the CFO"
+      ],
+      "answer": 2,
+      "explanation": "ISA 230 requires documenting significant discussions (nature, who, when) and the judgements made. The other options are incomplete.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which of the following factors affects the form, content and extent of audit documentation?",
+      "options": [
+        "The client's share price",
+        "The size and complexity of the entity, the nature of procedures, the assessed risks and the significance of the evidence",
+        "The auditor's personal preference for a format",
+        "The location of the client's office"
+      ],
+      "answer": 1,
+      "explanation": "ISA 230 lists size and complexity, the nature of procedures, risks, the significance of evidence, exceptions and methodology. The other options are irrelevant.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the purposes and importance of audit documentation.",
+      "model_answer": "1. **Evidence for the opinion:** it shows the basis for the auditor's conclusion on the overall objectives.\n2. **Evidence of compliance:** it shows the audit was planned and performed in line with the ISAs and legal requirements.\n3. **Planning and performance:** it helps the team plan and perform the audit.\n4. **Supervision and review:** it lets supervisors direct and review work, and holds team members **accountable**.\n5. **Future audits:** it keeps a record of matters of continuing significance.\n6. **Quality reviews and defence:** it enables engagement quality reviews, monitoring and external inspections (ICAP, AOB), and helps defend the firm in legal proceedings (\"not documented = not done\").",
+      "marking_points": [
+        {
+          "point": "Basis for the opinion",
+          "marks": 1
+        },
+        {
+          "point": "Compliance with ISAs",
+          "marks": 1
+        },
+        {
+          "point": "Planning and performance",
+          "marks": 1
+        },
+        {
+          "point": "Supervision, review and accountability",
+          "marks": 1
+        },
+        {
+          "point": "Continuing significance for future audits",
+          "marks": 1
+        },
+        {
+          "point": "Inspections and legal defence",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Distinguish between the permanent and current audit files, giving three examples of documents in each.",
+      "model_answer": "**Permanent file:** information of **continuing importance** over several audits, updated as needed. Examples:\n1. Memorandum and articles of association and the certificate of incorporation.\n2. Long-term agreements such as loan agreements (with covenants), leases and title deeds.\n3. Descriptions and flowcharts of accounting systems and internal controls.\n\n**Current file:** information relating to the **current year's audit only**. Examples:\n4. The audit strategy, audit plan and materiality calculations for the year.\n5. Lead schedules and evidence such as bank and receivables confirmations and inventory count notes.\n6. The written representation letter, the schedule of misstatements and the completion memorandum.",
+      "marking_points": [
+        {
+          "point": "Permanent file defined",
+          "marks": 1
+        },
+        {
+          "point": "Permanent example 1–2",
+          "marks": 1
+        },
+        {
+          "point": "Permanent example 3",
+          "marks": 1
+        },
+        {
+          "point": "Current file defined",
+          "marks": 1
+        },
+        {
+          "point": "Current example 1–2",
+          "marks": 1
+        },
+        {
+          "point": "Current example 3",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Your firm is replacing its paper-based standard working papers with an automated audit software package that links directly to clients' trial balances and stores all files in the cloud.\n(a) Discuss the advantages and disadvantages of standardised working papers. (4 marks)\n(b) Explain the risks of the new automated system for the custody, confidentiality and retention of documentation, and the controls the firm should put in place. (4 marks)",
+      "model_answer": "**(a) Standardised working papers**\n- Advantages: **efficiency** (no need to design documents for each audit) and **consistency** across the firm; easier **delegation** and **review**, because reviewers know where to find information; checklists reduce the risk of **missing required procedures**.\n- Disadvantages: may encourage a **mechanical, tick-box** approach, with less **professional judgement and scepticism**; may not fit **unusual entities or risks**, so specific risks may be missed.\n\n**(b) Automated, cloud-based system**\n- **Custody and confidentiality risk:** unauthorised access, hacking or data leakage of confidential client information. Controls: role-based **access rights**, strong passwords and multi-factor authentication, **encryption**, and agreements with the cloud provider on data protection.\n- **Integrity risk:** files could be changed after assembly without trace. Controls: **locking** of files after assembly, and an **audit trail** of all changes (who, when, why).\n- **Retention risk:** loss or corruption of data, or files becoming unreadable after software upgrades over the five-year period. Controls: regular **backups**, disaster recovery plans, and ensuring archived files remain **retrievable and readable**.\n- **Training** of staff, and monitoring of compliance with IT and confidentiality policies.",
+      "marking_points": [
+        {
+          "point": "Advantage: efficiency and consistency",
+          "marks": 1
+        },
+        {
+          "point": "Advantage: delegation, review and completeness",
+          "marks": 1
+        },
+        {
+          "point": "Disadvantage: mechanical approach and less judgement",
+          "marks": 1
+        },
+        {
+          "point": "Disadvantage: may not fit specific risks",
+          "marks": 1
+        },
+        {
+          "point": "Confidentiality risk and access controls",
+          "marks": 1
+        },
+        {
+          "point": "Encryption and cloud agreements",
+          "marks": 1
+        },
+        {
+          "point": "Integrity: file locking and audit trail",
+          "marks": 1
+        },
+        {
+          "point": "Retention: backups and readability",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Why is audit documentation so important?",
+    "What does 'experienced auditor' mean in ISA 230?",
+    "What goes in the permanent file and what goes in the current file?",
+    "Who owns the working papers, us or the client?",
+    "How long must audit files be kept?",
+    "Can I change the file after the audit report is signed?",
+    "Do I need to keep all my drafts?",
+    "What should a good working paper include?",
+    "Are standardised checklists good or bad?",
+    "What are the risks of keeping audit files in the cloud?"
+  ],
+  "past_paper_refs": [],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "This topic was not tested as a separate question in the Spring 2026 or Autumn 2026 papers, so past_paper_refs is empty.",
+    "The 60-day assembly guide and the five-year retention period come from ISQM 1 and ISA 230 application material as generally applied; they were not checked against the texts in this session.",
+    "ICAP Quality Control Review and AOB inspection practices (S1, S7) are described in general terms.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

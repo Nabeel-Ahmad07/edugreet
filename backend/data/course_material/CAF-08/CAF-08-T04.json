@@ -1,0 +1,554 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T04",
+  "order": 4,
+  "section": "A",
+  "title": "Appointment, removal and qualification of auditors (Companies Act, 2017)",
+  "standards": [
+    "Companies Act, 2017 sections 246-251"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "A.e.1 (P2/T2): Discuss the rules on appointing, removing, paying, qualifying and disqualifying auditors",
+    "A.e.2 (P1/T1): Discuss the objectives, rights and duties of external auditors in relation to financial statements"
+  ],
+  "summary": "This topic covers the Companies Act, 2017 rules on company auditors: appointment of the first and later auditors, members' right to propose an auditor, casual vacancies, removal by special resolution, the retiring auditor's right to make representations, remuneration, qualifications (CA, CMA, and QCR and AOB requirements for public interest companies), disqualifications, and the auditor's rights and duties under sections 246–251. Each rule protects the auditor's independence from the directors.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Legal framework for company audits in Pakistan",
+      "content": "The CAF 8 syllabus refers to **Sections 246 to 251 of the Companies Act, 2017**:\n\n| Section | Subject |\n|---|---|\n| 246 | Appointment, removal and fee of auditors |\n| 247 | Qualification and disqualification of auditors |\n| 248 | Auditors' right to information |\n| 249 | Duties of auditor |\n| 250 | Audit of cost accounts |\n| 251 | Signature of auditor's report |\n\n**Which companies need an audit?** Under section 223, a company's financial statements must be audited. The exception is a **private company with paid-up capital of up to Rs. 1 million** (or any higher amount the SECP notifies).\n\n**Who regulates?**\n\n- The **Securities and Exchange Commission of Pakistan (SECP)** administers the Act. It may direct or make an auditor's appointment if the company fails to do so.\n- **ICAP** regulates its members (licensing and practice certificates, the Code of Ethics, and quality control reviews).\n- The **Audit Oversight Board (AOB)** oversees the auditors of public interest companies.\n- The format of auditor's reports is prescribed by the **Auditors (Reporting Obligations) Regulations, 2018**.\n\n**Why these rules matter.** Shareholders appoint the auditor to report to **them** on the directors' stewardship. The rules on appointment, removal and disqualification protect the auditor's **independence** from the directors. If directors could freely hire and fire auditors, the auditor might be pressured into giving a favourable opinion.\n\n**Exam focus:** the rules in this topic are often tested in short MCQs (for example Autumn 2026, Q1(iv) on removal and replacement), and they support ethics answers on independence (T05).",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Appointment of auditors",
+      "content": "**First auditor**\n\n- Appointed by the **board of directors** within **90 days of incorporation**.\n- Holds office until the **conclusion of the first annual general meeting (AGM)**.\n\n**Subsequent auditors**\n\n- The company appoints the auditor at **each AGM**, on the **recommendation of the board**, after obtaining the proposed auditor's **consent**.\n- The auditor holds office from the conclusion of that AGM until the conclusion of the next AGM (a one-year term, which may be renewed).\n\n**Members' right to propose an auditor**\n\n- Members holding at least **10% of the shares** may propose an auditor for appointment.\n- They must give notice at least **7 days before the AGM**, with the proposed auditor's consent.\n\n**If the company fails to appoint**\n\n- The SECP may **direct** the company to appoint an auditor, or may **appoint one itself**.\n\n**Filing**\n\n- The company must notify the **registrar within 14 days** of appointing an auditor, together with the auditor's **written consent**.\n\n**Why consent and filing?** They prove that the auditor agreed to act and make the appointment a matter of public record.\n\n**Practical steps for a firm being appointed**\n\n1. Complete acceptance procedures (integrity, competence, independence; see T03, T05).\n2. Communicate with the outgoing auditor (Code of Ethics).\n3. Give written consent.\n4. Agree the terms of engagement (ISA 210, see T02).\n5. Check that the company has filed the appointment with the registrar.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Retiring auditor's rights and casual vacancies",
+      "content": "**Rights of the retiring auditor**\n\nWhen a person other than the retiring auditor is proposed for appointment at the AGM:\n\n- the **retiring auditor** may make a **written representation** to the company, at least **2 days before the AGM**, and\n- the representation must be **read out at the meeting**, and\n- the auditor (or a person authorised in writing) must **attend the meeting in person** to support it.\n\n**Why?** If directors want to replace an auditor who has raised difficult issues, the retiring auditor can tell the shareholders directly. This protects independence.\n\n**Casual vacancy**\n\nA casual vacancy arises when the office of auditor becomes vacant during the term, for example through:\n\n- **resignation**,\n- **removal**, or\n- **death** (or the auditor becoming disqualified).\n\n**Rules**\n\n- The **board** must fill the casual vacancy within **30 days**.\n- The new auditor holds office until the **next AGM**.\n- **If the vacancy arose from removal** of the auditor during the term, the board needs the SECP's **prior approval** to appoint the replacement.\n\n**Disqualification during the term.** An auditor who becomes disqualified during the term is treated as having **vacated office** from the date of disqualification, which creates a casual vacancy.\n\n**Exam tip:** read the facts to find **why** the vacancy arose. A resignation or death is filled by the board within 30 days; a mid-term removal also needs SECP approval for the replacement.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Removal of auditors",
+      "content": "**Removal before the end of the term**\n\n- An auditor may be removed before the expiry of the term by a **special resolution** passed at a **general meeting** of the company.\n- A special resolution needs a higher majority than an ordinary resolution, and specific notice. This makes it harder for the directors to remove an auditor who disagrees with them.\n\n**Replacing a removed auditor**\n\n- The vacancy created by removal is a casual vacancy, filled by the **board within 30 days**, but **only with the SECP's prior approval**.\n\n**Removal at the AGM (by not reappointing)**\n\n- At the AGM the members can appoint a **different** auditor instead of reappointing the retiring one. The retiring auditor then has the right to make written representations (S3).\n\n**Ethical considerations for the incoming auditor**\n\n- Before accepting, the proposed auditor should **communicate with the existing (outgoing) auditor**, with the client's permission, to find out whether there are any professional reasons not to accept, for example disagreements over accounting treatments or the scope of the audit.\n- If the client **refuses permission** to contact the outgoing auditor, the proposed auditor should normally **decline** (see T05 and T03).\n\n**Resignation by the auditor**\n\n- The auditor may resign, for example over a fee dispute or concerns about management integrity. The board then fills the casual vacancy within 30 days.\n- In practice, the resigning auditor should explain the circumstances in writing, so that the next auditor and the members can understand them.\n\n**Autumn 2026, Q1(iv):** a 1-mark MCQ tested the removal and replacement of auditors. Learn the sequence: **special resolution → casual vacancy → board appoints within 30 days with SECP approval**.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Remuneration and tenure",
+      "content": "**Who fixes the auditor's remuneration (fee)?**\n\n| Appointed by | Remuneration fixed by |\n|---|---|\n| The company in general meeting (normal AGM appointment) | The **company in general meeting** |\n| The board (first auditor or casual vacancy) | The **board** |\n| The SECP | The **SECP** |\n\n**Why members fix the fee:** if directors alone could set the fee, they could reward a compliant auditor or squeeze a challenging one. Linking the fee to the members' appointment supports independence.\n\n**Tenure**\n\n- Appointment at the AGM is for the period until the **conclusion of the next AGM**.\n- Reappointment is possible each year, but long association creates a **familiarity threat** (T05). For listed and other public interest entities, **partner rotation** rules apply under the ICAP Code of Ethics and the listed companies' regulations.\n\n**Fees and ethics**\n\n- **Fee dependency:** if fees from one client are a large share of a firm's total fees, there is a self-interest threat.\n- **Overdue fees** can turn into a loan to the client, which also creates a self-interest threat.\n- **Contingent fees** (fees depending on the result of the audit) are not allowed for audit engagements.\n- **Low-balling** (quoting a very low fee to win the audit) is acceptable only if the firm can show that enough time and qualified staff are assigned and all standards are complied with.\n\n**Disclosure.** The auditor's remuneration is disclosed in the financial statements, so members can see what the company pays the auditor for audit and other services.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Qualification and disqualification of auditors",
+      "content": "**Who may be appointed (section 247)**\n\n| Type of company | Qualified auditor |\n|---|---|\n| **Public company**; private company that is a **subsidiary of a public company**; private company with **paid-up capital of Rs. 3 million or more** | A **chartered accountant** with a valid certificate of practice, or a firm of chartered accountants |\n| **Other companies** | A chartered accountant **or cost and management accountant** with a valid certificate of practice, or a firm of either |\n| **Public interest companies** | An auditor or firm rated **satisfactory** under ICAP's **Quality Control Review (QCR)** programme and **registered with the Audit Oversight Board** |\n\n**Who is disqualified**\n\n- A person who was a **director, officer or employee** of the company at any time in the **preceding three years**.\n- An auditor whose **spouse or minor children**, or any of the **partners** of the firm, hold **shares** in the company or its **associated companies**. Shares held before appointment must be **disclosed** and **disposed of within 90 days**.\n- Others disqualified under the Act (for example persons indebted to the company beyond limits, or persons convicted of relevant offences). Check the Act for the full list.\n\n**Consequences**\n\n- An appointment of an unqualified person is **void**.\n- The SECP may appoint a qualified person instead, and the unqualified person may face **penalties**.\n- An auditor who becomes disqualified during the term **vacates office** immediately.\n\n**Link to ethics:** these legal disqualifications overlap with the Code's independence rules (self-interest and self-review threats). The **Code** is often **stricter**: for example, it prohibits any direct financial interest in an audit client held by members of the engagement team, whatever the amount.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Rights and duties of auditors",
+      "content": "**Objectives of the external auditor (A.e.2):** to obtain reasonable assurance and to report to the **members** whether the financial statements give a **true and fair view** and comply with the Act and the applicable framework.\n\n**Rights of the auditor (section 248, in summary)**\n\n- **Access at all times** to the company's books, accounts and vouchers, wherever kept.\n- The right to require from directors and officers the **information and explanations** the auditor thinks necessary.\n- The right to attend **general meetings**, receive notices of them, and be heard on matters that concern the auditor.\n- In a group, the right to information from subsidiaries needed for the audit.\n- The retiring auditor's right to make **representations** (S3).\n\nOfficers who refuse information or obstruct the auditor may face penalties under the Act.\n\n**Duties of the auditor (section 249, in summary)**\n\n- To **audit** the financial statements and **report to the members** on them.\n- To conduct the audit in accordance with the **International Standards on Auditing** as applicable in Pakistan.\n- To state in the report whether, for example:\n  - the information and explanations required were obtained,\n  - proper books of account have been kept,\n  - the statements agree with the books and comply with the Act, and\n  - the statements give a **true and fair view**.\n- To give **reasons** for any qualification or other modification.\n\n**Other sections**\n\n- **Section 250**: audit of **cost accounts** for companies required to keep them.\n- **Section 251**: the auditor's report must be **signed** by the auditor (for a firm, by the engagement partner, whose name appears on the report).\n\n**Practical link:** these statutory reporting duties form the \"Report on Other Legal and Regulatory Requirements\" section of the auditor's report (T20).",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Casual vacancy",
+      "definition": "A vacancy in the office of auditor during the term, caused by resignation, removal, death or disqualification; filled by the board within 30 days."
+    },
+    {
+      "term": "Special resolution",
+      "definition": "A resolution of members needing a higher majority and specific notice; required to remove an auditor before the term ends."
+    },
+    {
+      "term": "Retiring auditor",
+      "definition": "The current auditor whose term ends at the AGM; has the right to make written representations if another auditor is proposed."
+    },
+    {
+      "term": "Public interest company",
+      "definition": "A company of public interest whose auditor must be QCR-rated satisfactory and registered with the Audit Oversight Board."
+    },
+    {
+      "term": "Certificate of practice",
+      "definition": "ICAP's licence allowing a chartered accountant to practise as an auditor."
+    },
+    {
+      "term": "Quality Control Review (QCR)",
+      "definition": "ICAP's programme for reviewing audit firms' quality; a satisfactory rating is needed to audit public interest companies."
+    },
+    {
+      "term": "Audit Oversight Board",
+      "definition": "The body that oversees auditors of public interest companies and registers them."
+    },
+    {
+      "term": "Right of access",
+      "definition": "The auditor's legal right to the company's books and to information and explanations from officers."
+    },
+    {
+      "term": "Disqualification",
+      "definition": "A legal bar on acting as auditor, for example having been an employee within three years or holding shares in the company."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Appointment timeline",
+      "content": "| Event | Who | Time limit |\n|---|---|---|\n| First auditor | Board | 90 days from incorporation; until first AGM |\n| Annual appointment | Company at AGM (board recommends) | Each AGM |\n| Members' proposal | Members with ≥10% | Notice ≥7 days before AGM |\n| Casual vacancy | Board | Within 30 days |\n| Replacement after removal | Board | 30 days, with SECP prior approval |\n| Filing | Company | Registrar within 14 days |",
+      "when_to_use": "Appointment and removal MCQs."
+    },
+    {
+      "name": "Removal sequence",
+      "content": "Special resolution at general meeting → casual vacancy → board appoints within 30 days with SECP prior approval → file with registrar within 14 days",
+      "when_to_use": "Mid-term removal scenarios."
+    },
+    {
+      "name": "Qualification rules",
+      "content": "Public co / subsidiary of public co / private co with paid-up ≥ Rs. 3m → CA (or CA firm)\n\nOther companies → CA or CMA with practice certificate\n\nPublic interest company → QCR satisfactory + AOB registered",
+      "when_to_use": "Deciding who can be auditor."
+    },
+    {
+      "name": "Disqualifications",
+      "content": "• Director, officer or employee in the last 3 years\n• Auditor, spouse, minor child or any partner holding shares (dispose within 90 days if held before appointment)\n• Appointment of an unqualified person is void",
+      "when_to_use": "Disqualification MCQs."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Zubair Textiles Limited (a public company) proposes the following auditors for the coming year:\n(a) Mr Rashid, ACA with a practice certificate, who was the company's financial controller until 18 months ago.\n(b) Saleem & Co., Chartered Accountants, one of whose partners' wife holds 500 shares in the company.\n(c) Kamran, a cost and management accountant with a practice certificate.\nState whether each can be appointed, explain why, and state the action needed.",
+      "solution_steps": [
+        "(a) Mr Rashid is disqualified: he was an officer or employee of the company within the preceding three years. He also faces a self-review threat (he would audit records he prepared). Action: do not appoint.",
+        "(b) Saleem & Co.: if the shares were held before appointment, they must be disclosed and disposed of within 90 days for the firm to remain qualified. Under the ICAP Code, a financial interest held by an immediate family member of a partner (especially on the engagement team) creates a self-interest threat. Action: the shares must be sold, and the partner should not be on the engagement; otherwise the firm is disqualified.",
+        "(c) Kamran cannot audit a public company. For public companies, only a chartered accountant with a practice certificate (or a firm of chartered accountants) qualifies. Action: do not appoint.",
+        "General action: the board should recommend only a qualified, independent firm. The company should obtain written consent and file with the registrar within 14 days."
+      ],
+      "final_answer": "Only Saleem & Co. could be appointed, and only if the shares are disclosed and disposed of within 90 days and independence safeguards are applied. Mr Rashid (former employee within 3 years) and Kamran (not a CA, for a public company) are not eligible.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "On 1 September 2026, the members of Faisal Fabrics Limited removed their auditor, Hamid & Co., by special resolution after a disagreement about inventory valuation. On 5 September 2026, the board appointed Tariq & Co. as the new auditor at a board meeting, without contacting anyone else. Identify the legal and ethical issues and state the correct procedure.",
+      "solution_steps": [
+        "Legal issue: the vacancy arose from mid-term removal, so the board may fill it within 30 days only with the SECP's prior approval. Appointing Tariq & Co. without that approval is not valid.",
+        "Legal issue: the appointment must be filed with the registrar within 14 days, with Tariq & Co.'s written consent.",
+        "Ethical issue: Tariq & Co. should have communicated with Hamid & Co. (with the client's permission) to learn the professional reasons for the removal, especially the inventory disagreement, before accepting.",
+        "Why: the disagreement suggests a possible attempt to remove an auditor who would not accept management's view ('opinion shopping'). The communication and SECP approval protect auditor independence.",
+        "Correct procedure: (1) the board applies for the SECP's prior approval; (2) Tariq & Co. completes acceptance procedures, including contact with Hamid & Co.; (3) on approval, the board appoints within 30 days; (4) the company files with the registrar within 14 days with consent; (5) Tariq & Co. agrees the terms of engagement (ISA 210)."
+      ],
+      "final_answer": "The board's appointment is invalid without the SECP's prior approval, and Tariq & Co. should not accept without first contacting Hamid & Co. The correct route is SECP approval, ethical clearance, board appointment within 30 days, then filing within 14 days.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "At Crescent Steel Limited (listed), the auditor, Akbar & Co., raised concerns about related-party sales. The CFO then refused to give the audit team access to the sales ledger of a subsidiary, saying it was 'confidential'. The directors now plan to propose a different firm at the next AGM, with Akbar & Co.'s fee halved until then. A group of shareholders holding 12% of the shares wants Akbar & Co. reappointed. Identify the issues, explain the auditor's rights, and state the actions available to Akbar & Co. and the shareholders.",
+      "solution_steps": [
+        "Issue 1: obstruction of the auditor's right to information. Under the Act, the auditor has a right of access to books and to information and explanations, including information about subsidiaries needed for the audit. Refusal may be an offence by the officers concerned.",
+        "Issue 2: an intimidation threat to independence. Halving the fee and planning to replace the auditor after it raised concerns is pressure on the auditor's opinion.",
+        "Issue 3: a possible attempt at opinion shopping by the directors.",
+        "Akbar & Co. actions: (a) formally request access in writing, and report the refusal to TCWG (the audit committee); (b) if the information is still refused, treat it as a scope limitation and consider modifying the opinion (T20); (c) make a written representation to the company at least 2 days before the AGM, which must be read out, and attend the meeting in person; (d) document everything and consult within the firm on independence.",
+        "Fee: the members fix the remuneration of an auditor they appointed, so the directors cannot unilaterally halve the agreed fee.",
+        "Shareholders' actions: members with at least 10% of the shares (12% here) can propose an auditor (Akbar & Co.) for appointment, by giving notice at least 7 days before the AGM with the auditor's consent."
+      ],
+      "final_answer": "The CFO is obstructing the auditor's statutory right to information, and the directors are applying intimidation. Akbar & Co. should demand access, escalate to the audit committee, consider modifying its opinion, and use its right to make representations at the AGM. The 12% shareholders can propose Akbar & Co.'s reappointment with 7 days' notice.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying the board can remove the auditor by board resolution.",
+      "correct_way": "Mid-term removal requires a special resolution of the members at a general meeting."
+    },
+    {
+      "mistake": "Filling a vacancy caused by removal without SECP approval.",
+      "correct_way": "After a mid-term removal, the board needs the SECP's prior approval to appoint the replacement."
+    },
+    {
+      "mistake": "Allowing a cost and management accountant to audit a public company.",
+      "correct_way": "Public companies (and certain private companies) need a chartered accountant with a practice certificate."
+    },
+    {
+      "mistake": "Forgetting the three-year bar on former directors, officers and employees.",
+      "correct_way": "Anyone who held those positions in the preceding three years is disqualified."
+    },
+    {
+      "mistake": "Assuming directors fix the fee of an auditor appointed at the AGM.",
+      "correct_way": "The company in general meeting fixes the fee of an auditor it appoints."
+    },
+    {
+      "mistake": "Ignoring the retiring auditor's right to make representations.",
+      "correct_way": "The retiring auditor may submit a written representation at least 2 days before the AGM, to be read at the meeting."
+    }
+  ],
+  "exam_tips": [
+    "Learn the numbers: 90 days (first auditor), 30 days (casual vacancy), 14 days (filing), 10% and 7 days (members' proposal), 2 days (retiring auditor's representation), 3 years (disqualification), 90 days (disposal of shares), Rs. 3 million (CA-only threshold).",
+    "In scenarios, link legal rules to independence: each rule protects the auditor from pressure by directors.",
+    "Combine legal points with Code of Ethics points (communication with the outgoing auditor, intimidation threats) for full marks.",
+    "Check the type of company first; the qualification rules depend on it."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under the Companies Act, 2017, the first auditor of a company is appointed by:",
+      "options": [
+        "The members at the first AGM",
+        "The board within 90 days of incorporation",
+        "The SECP",
+        "The chief executive alone"
+      ],
+      "answer": 1,
+      "explanation": "The board appoints the first auditor within 90 days. Members appoint auditors at later AGMs, the SECP steps in only on default, and the CEO alone has no power.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "After the first audit, the auditor of a company is normally appointed:",
+      "options": [
+        "By the CEO each year",
+        "By the SECP",
+        "By the company's bank",
+        "By the company at each AGM, on the board's recommendation"
+      ],
+      "answer": 3,
+      "explanation": "The company appoints at each AGM on the board's recommendation. The CEO, SECP and bank do not make routine appointments.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A casual vacancy in the office of auditor is filled by:",
+      "options": [
+        "The board, within 30 days",
+        "The members, within 90 days",
+        "The SECP, within 7 days",
+        "No one until the next year"
+      ],
+      "answer": 0,
+      "explanation": "The board fills a casual vacancy within 30 days. The other options give the wrong body or time limit.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "An auditor can be removed before the end of the term by:",
+      "options": [
+        "A board resolution",
+        "A letter from the CEO",
+        "A special resolution at a general meeting",
+        "An ordinary resolution of the board"
+      ],
+      "answer": 2,
+      "explanation": "Removal requires a special resolution of the members. Board resolutions and CEO letters are not enough.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "What minimum shareholding is needed for members to propose an auditor for appointment at the AGM?",
+      "options": [
+        "5%",
+        "25%",
+        "10%",
+        "51%"
+      ],
+      "answer": 2,
+      "explanation": "Members holding at least 10% may propose an auditor. The other percentages are not the statutory threshold.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A retiring auditor who wishes to make a written representation to the members must submit it:",
+      "options": [
+        "At least 2 days before the AGM",
+        "At least 30 days before the AGM",
+        "At least 90 days before the AGM",
+        "After the AGM"
+      ],
+      "answer": 0,
+      "explanation": "The representation must be submitted at least 2 days before the AGM and read out at the meeting. The other periods are wrong, and after the AGM would be too late.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which of the following people CANNOT be appointed as auditor of a company?",
+      "options": [
+        "A chartered accountant with a practice certificate",
+        "A firm of chartered accountants",
+        "A chartered accountant who has never worked for the company",
+        "A person who was an employee of the company within the preceding three years"
+      ],
+      "answer": 3,
+      "explanation": "Former directors, officers and employees within three years are disqualified. The other options can be appointed (subject to independence).",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An auditor's spouse held shares in the company before the auditor was appointed. The shares must be:",
+      "options": [
+        "Kept, because they were bought before appointment",
+        "Disclosed and disposed of within 90 days",
+        "Transferred to the company",
+        "Kept if below 5% of capital"
+      ],
+      "answer": 1,
+      "explanation": "Shares held before appointment must be disclosed and disposed of within 90 days. Keeping them, transferring them to the company, or a 5% threshold are not the rule.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "After appointing an auditor, the company must notify the registrar:",
+      "options": [
+        "Within 14 days, with the auditor's written consent",
+        "Within 90 days",
+        "There is no filing requirement",
+        "Within one year"
+      ],
+      "answer": 0,
+      "explanation": "The Act requires notification within 14 days with consent. The other options are wrong.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "An auditor is removed mid-term by special resolution. How is the replacement appointed?",
+      "options": [
+        "The board appoints freely within 90 days",
+        "The members appoint only at the next AGM",
+        "The company has no auditor until the year end",
+        "The board appoints within 30 days, with the SECP's prior approval"
+      ],
+      "answer": 3,
+      "explanation": "A vacancy from removal is filled by the board within 30 days with prior SECP approval. The other options misstate the rule.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "The auditor of a public interest company must be:",
+      "options": [
+        "Any chartered accountant",
+        "Any cost and management accountant",
+        "Rated satisfactory under ICAP's QCR programme and registered with the Audit Oversight Board",
+        "Any firm with at least five partners"
+      ],
+      "answer": 2,
+      "explanation": "Public interest companies need a QCR-satisfactory, AOB-registered auditor. The other options do not meet the requirement.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A private company with paid-up capital of Rs. 2 million, which is not a subsidiary of a public company, must appoint as auditor:",
+      "options": [
+        "Only a chartered accountant",
+        "A chartered accountant or a cost and management accountant with a practice certificate (or a firm of either)",
+        "Any graduate",
+        "No one, because it is exempt from audit"
+      ],
+      "answer": 1,
+      "explanation": "Below Rs. 3 million (and not a public subsidiary), a CA or CMA may act. The audit exemption applies only up to Rs. 1 million, unless the SECP raises it.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the provisions of the Companies Act, 2017 for the appointment of a company's auditors, including the first auditor and members' rights to propose an auditor.",
+      "model_answer": "1. **First auditor:** appointed by the **board** within **90 days** of incorporation, holding office until the conclusion of the first AGM.\n2. **Annual appointment:** at each AGM, the company appoints the auditor on the **board's recommendation**, after obtaining the auditor's **consent**; the auditor holds office until the next AGM.\n3. **Members' proposal:** members holding at least **10%** of the shares may propose an auditor, giving notice at least **7 days** before the AGM with the auditor's consent.\n4. **Default:** if the company fails to appoint, the **SECP** may direct it to appoint, or appoint an auditor itself.\n5. **Casual vacancy:** filled by the board within **30 days** (with SECP prior approval if it arose from removal).\n6. **Filing:** the company informs the **registrar within 14 days**, attaching the auditor's written consent.",
+      "marking_points": [
+        {
+          "point": "First auditor by board within 90 days",
+          "marks": 1
+        },
+        {
+          "point": "Annual appointment at AGM on board's recommendation with consent",
+          "marks": 1
+        },
+        {
+          "point": "Members with 10% may propose, 7 days' notice",
+          "marks": 1
+        },
+        {
+          "point": "SECP powers on default",
+          "marks": 1
+        },
+        {
+          "point": "Casual vacancy rule",
+          "marks": 1
+        },
+        {
+          "point": "Filing with registrar within 14 days",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "State the qualification requirements for auditors of different types of company, and the main disqualifications under the Companies Act, 2017.",
+      "model_answer": "**Qualification**\n1. Public companies, private companies that are subsidiaries of public companies, and private companies with paid-up capital of **Rs. 3 million or more**: a **chartered accountant** with a valid practice certificate, or a CA firm.\n2. Other companies: a **chartered accountant or cost and management accountant** with a valid practice certificate, or a firm of either.\n3. Public interest companies: an auditor rated **satisfactory under ICAP's QCR** and **registered with the AOB**.\n\n**Disqualification**\n4. A person who was a **director, officer or employee** of the company in the preceding **three years**.\n5. Where the auditor, spouse, minor children or any partner holds **shares** in the company or its associated companies (shares held before appointment must be disposed of within 90 days). An appointment of an unqualified person is **void**.",
+      "marking_points": [
+        {
+          "point": "CA requirement for public and larger private companies",
+          "marks": 1
+        },
+        {
+          "point": "CA or CMA for other companies",
+          "marks": 1
+        },
+        {
+          "point": "Public interest companies: QCR and AOB",
+          "marks": 1
+        },
+        {
+          "point": "Three-year bar on former directors, officers and employees",
+          "marks": 1
+        },
+        {
+          "point": "Shareholding disqualification and void appointment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 9,
+      "difficulty": "hard",
+      "question": "Explain the rights of the auditor under the Companies Act, 2017, and discuss how the rules on removal, remuneration and the retiring auditor's representations protect the auditor's independence. Use the example of a board that wants to replace an auditor who has raised concerns about the financial statements.",
+      "model_answer": "**Rights**\n1. **Access** at all times to the books, accounts and vouchers of the company.\n2. The right to require **information and explanations** from directors and officers; obstruction may be an offence.\n3. The right to attend **general meetings**, receive notice of them, and be **heard** on matters concerning the auditor.\n\n**How the rules protect independence (example: the board wants to replace an auditor that raised concerns)**\n4. **Removal** before the end of the term needs a **special resolution of the members**, not a board decision, so directors cannot simply dismiss an auditor who disagrees with them.\n5. **Replacement** after a mid-term removal needs the **SECP's prior approval**, which allows the regulator to see whether there is opinion shopping.\n6. **Remuneration** of an auditor appointed by the members is fixed by the **members**, so the board cannot punish the auditor by cutting the fee.\n7. The **retiring auditor** can submit a **written representation** at least 2 days before the AGM, to be **read at the meeting**, so shareholders hear the auditor's side directly.\n8. The **incoming auditor** must, under the Code of Ethics, **communicate with the outgoing auditor** before accepting, and learn of any disagreement.\n9. **Conclusion:** together, these rules mean the auditor answers to the **members**, not the directors, which reduces intimidation and self-interest threats.",
+      "marking_points": [
+        {
+          "point": "Right of access to books",
+          "marks": 1
+        },
+        {
+          "point": "Right to information and explanations",
+          "marks": 1
+        },
+        {
+          "point": "Right to attend and be heard at general meetings",
+          "marks": 1
+        },
+        {
+          "point": "Removal by special resolution of members",
+          "marks": 1
+        },
+        {
+          "point": "SECP approval for replacement after removal",
+          "marks": 1
+        },
+        {
+          "point": "Members fix remuneration",
+          "marks": 1
+        },
+        {
+          "point": "Retiring auditor's written representation",
+          "marks": 1
+        },
+        {
+          "point": "Communication with the outgoing auditor",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion linking to independence",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Who appoints the first auditor of a new company?",
+    "Can the directors fire the auditor?",
+    "What's a casual vacancy and who fills it?",
+    "Can a cost and management accountant audit a public company?",
+    "My father works for the company. Can I be its auditor?",
+    "What rights does the auditor have to get information?",
+    "What can the old auditor do if the board wants to replace them?",
+    "Who decides the audit fee?",
+    "What's special about auditors of public interest companies?",
+    "Do all private companies need an audit?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ on the removal and replacement of auditors under the Companies Act, 2017",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "FAQs on Companies Regulations, 2024 and eZfile (Part 3.1: Auditor appointment and removal under the Companies Act, 2017)",
+      "publisher": "Securities and Exchange Commission of Pakistan",
+      "url": "https://secp.gov.pk/company-formation/faqs-on-company-regulation-2024",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Appointment, removal, remuneration and qualification details are taken from the SECP's FAQs on Companies Regulations, 2024 (Part 3.1). The FAQ cites only sections 223 and 36I, so the mapping of each rule to a sub-section of sections 246–247 is not given.",
+    "The rights in section 248 and the duties in section 249 are summarised in general terms; the exact wording and sub-sections were not checked in this session.",
+    "Other disqualifications in section 247 (for example indebtedness or convictions) are mentioned generally and were not checked.",
+    "Whether the SECP has raised the Rs. 1 million audit-exemption threshold was not checked.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

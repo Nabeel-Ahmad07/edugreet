@@ -1,0 +1,169 @@
+{
+  "course_code": "CAF-01",
+  "course_name": "Financial Accounting and Reporting",
+  "education_scheme": "ICAP Education Scheme 2025 (syllabus effective from Spring 2027)",
+  "syllabus_url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+  "exam_format": {
+    "duration_minutes": 195,
+    "total_marks": 100,
+    "passing_marks": null,
+    "question_types": [
+      "Paper-based exam written in black pen; all nine questions are compulsory (Spring 2026 and Autumn 2026 papers)",
+      "Duration is 3 hours 15 minutes, which includes 15 minutes of reading time",
+      "Question 1: multiple-choice questions worth 10 marks in total (mostly 1 mark each), answered on the first page of the answer script",
+      "Computational questions on single standards (about 6-10 marks), often requiring journal entries",
+      "Preparation of the statement of profit or loss and statement of financial position from a trial balance with adjustments (20 marks)",
+      "Preparation of the statement of cash flows or statement of changes in equity (15-16 marks)",
+      "Preparation of notes to the financial statements and disclosures (for example PPE, investment property, IAS 8 changes)",
+      "Written discussion and explanation questions (for example Conceptual Framework measurement bases, cash flow concepts, sometimes in email format)"
+    ]
+  },
+  "syllabus_sections": [
+    {
+      "section": "A",
+      "title": "Preparation of Statements of Financial Position and Profit or Loss",
+      "weight_percent": "30-40",
+      "learning_outcomes": [
+        "A1 (P2/T1): Use and discuss the Conceptual Framework for financial reporting",
+        "A2 (P1/T1): Explain why a regulatory system is needed and what the IFRS Foundation, IASB, IFRS Advisory Council, IFRS Interpretations Committee and ISSB each do",
+        "A3 (P2/T2): Apply company law principles and concepts when preparing the statement of financial position and statement of profit or loss",
+        "A4 (P2/T2): Prepare financial statements of not-for-profit organisations and describe the Accounting Standards for Not-for-Profit Organizations"
+      ]
+    },
+    {
+      "section": "B",
+      "title": "Preparation of Statements of Changes in Equity and Cash Flows",
+      "weight_percent": "30-40",
+      "learning_outcomes": [
+        "B1 (P2/T2): Prepare the statement of changes in equity",
+        "B2 (P2/T1): Apply the rules for choosing accounting policies, accounting for changes in estimates and correcting prior period errors",
+        "B3 (P2/T2): Prepare the statement of cash flows",
+        "B4 (P2/T2): Calculate ratios, interpret them against different benchmarks, and discuss window dressing"
+      ]
+    },
+    {
+      "section": "C",
+      "title": "Accounting for Non-Current Assets",
+      "weight_percent": "25-35",
+      "learning_outcomes": [
+        "C1 (P2/T2): Apply the rules for recognising, measuring (initially and later), depreciating, impairing and disposing of property, plant and equipment",
+        "C2 (P2/T1): Apply the rules for recognising, measuring and disclosing borrowing costs",
+        "C3 (P2/T1): Make sure assets (other than cash-generating units and goodwill) are not carried above their recoverable amount, and recognise and reverse impairment losses",
+        "C4 (P2/T2): Apply the rules for recognising, measuring, transferring, disposing of and disclosing investment property",
+        "C5 (P2/T1): Account for and disclose government grants, other government assistance and government loans (subsidised and forgivable)",
+        "C6 (P2/T1): Apply the rules for recognising, measuring and disclosing biological assets, agricultural produce and related government grants"
+      ]
+    }
+  ],
+  "topics": [
+    {"topic_id": "CAF-01-T01", "order": 1, "section": "A", "title": "Conceptual Framework and the regulatory framework", "standards": ["Conceptual Framework for Financial Reporting"], "est_hours": 10},
+    {"topic_id": "CAF-01-T02", "order": 2, "section": "A", "title": "Presentation of financial statements (IAS 1)", "standards": ["IAS 1"], "est_hours": 20},
+    {"topic_id": "CAF-01-T03", "order": 3, "section": "A", "title": "Not-for-profit organisations", "standards": ["Accounting Standards for Not-for-Profit Organizations"], "est_hours": 8},
+    {"topic_id": "CAF-01-T04", "order": 4, "section": "B", "title": "Statement of changes in equity", "standards": ["IAS 1", "IAS 8"], "est_hours": 7},
+    {"topic_id": "CAF-01-T05", "order": 5, "section": "B", "title": "Accounting policies, estimates and errors (IAS 8)", "standards": ["IAS 8"], "est_hours": 7},
+    {"topic_id": "CAF-01-T06", "order": 6, "section": "B", "title": "Statement of cash flows (IAS 7)", "standards": ["IAS 7"], "est_hours": 10},
+    {"topic_id": "CAF-01-T07", "order": 7, "section": "B", "title": "Ratio analysis and interpretation", "standards": [], "est_hours": 5},
+    {"topic_id": "CAF-01-T08", "order": 8, "section": "C", "title": "Property, plant and equipment (IAS 16)", "standards": ["IAS 16"], "est_hours": 14},
+    {"topic_id": "CAF-01-T09", "order": 9, "section": "C", "title": "Borrowing costs (IAS 23)", "standards": ["IAS 23"], "est_hours": 7},
+    {"topic_id": "CAF-01-T10", "order": 10, "section": "C", "title": "Impairment of assets (IAS 36)", "standards": ["IAS 36"], "est_hours": 8},
+    {"topic_id": "CAF-01-T11", "order": 11, "section": "C", "title": "Investment property (IAS 40)", "standards": ["IAS 40"], "est_hours": 9},
+    {"topic_id": "CAF-01-T12", "order": 12, "section": "C", "title": "Government grants (IAS 20)", "standards": ["IAS 20"], "est_hours": 7},
+    {"topic_id": "CAF-01-T13", "order": 13, "section": "C", "title": "Agriculture (IAS 41)", "standards": ["IAS 41", "IAS 16"], "est_hours": 7}
+  ],
+  "past_paper_analysis": [
+    {
+      "topic_id": "CAF-01-T01",
+      "sessions_tested": ["Spring 2026 Q1(i) (1 mark)", "Spring 2026 Q1(ii) (1 mark)", "Autumn 2026 Q1(vii) (1 mark)", "Autumn 2026 Q4 (8 marks)"],
+      "typical_marks": "1-mark MCQs, plus an 8-mark written question in some sessions",
+      "how_it_is_tested": "MCQs on capital maintenance concepts, measurement bases and the role of the IFRS Interpretations Committee. A full written question asked students to explain the measurement bases for both assets and liabilities; examiners said many covered only assets or only historical cost and fair value."
+    },
+    {
+      "topic_id": "CAF-01-T02",
+      "sessions_tested": ["Spring 2026 Q8 (20 marks)", "Spring 2026 Q1(ix) (1 mark)", "Autumn 2026 Q8 (20 marks)", "Autumn 2026 Q1(ii) (1 mark)"],
+      "typical_marks": "20 marks for full statements, plus 1-mark MCQs",
+      "how_it_is_tested": "Preparing the statement of profit or loss and statement of financial position from a trial balance with many year-end adjustments (accruals, prepayments, inventory, disposals, revaluation, receivables allowance, suspense account, borrowing costs). This was the weakest question in both 2026 sessions (9% and 12% pass). MCQs tested classification of redeemable preference shares."
+    },
+    {
+      "topic_id": "CAF-01-T03",
+      "sessions_tested": ["Spring 2026 Q5 (8 marks)", "Autumn 2026 Q1(i) (2 marks)"],
+      "typical_marks": "2-8 marks",
+      "how_it_is_tested": "Scenario on fund accounting with restricted and unrestricted funds, endowments, restricted capital grants and donated goods, asking for the correct treatment with reasons. An MCQ tested subscription income with arrears and advance receipts."
+    },
+    {
+      "topic_id": "CAF-01-T04",
+      "sessions_tested": ["Spring 2026 Q9 (15 marks)", "Autumn 2026 Q1(vi) (1 mark)"],
+      "typical_marks": "15 marks, plus 1-mark MCQs",
+      "how_it_is_tested": "Preparing a statement of changes in equity with comparatives, including final, interim and bonus dividends, a rights issue with transaction costs, a change in depreciation method and prior period errors. An MCQ tested interim dividends declared before the reporting date."
+    },
+    {
+      "topic_id": "CAF-01-T05",
+      "sessions_tested": ["Spring 2026 Q9 (15 marks, combined with T04)", "Autumn 2026 Q5 (8 marks)"],
+      "typical_marks": "8 marks on its own, or part of a 15-mark SOCE question",
+      "how_it_is_tested": "Telling a policy change from an estimate change and an error, restating opening balances for prior period errors, and writing IAS 8 disclosures for a change in depreciation method and in inventory cost formula. Examiners said students gave thin disclosures."
+    },
+    {
+      "topic_id": "CAF-01-T06",
+      "sessions_tested": ["Spring 2026 Q6 (6 marks)", "Spring 2026 Q1(x) (1 mark)", "Autumn 2026 Q7 (16 marks)"],
+      "typical_marks": "6 marks (theory) to 16 marks (full statement)",
+      "how_it_is_tested": "A full statement of cash flows using the indirect method, with PPE, investment property, interest, dividends and tax. A theory question on direct and indirect methods and on how interest, dividends and taxes can be classified, written as an email reply. An MCQ on why profit and cash differ."
+    },
+    {
+      "topic_id": "CAF-01-T07",
+      "sessions_tested": ["Autumn 2026 Q6(a) (4 marks)", "Autumn 2026 Q6(b) (4 marks)", "Autumn 2026 Q1(iv) (1 mark)", "Autumn 2026 Q1(ix) (1 mark)"],
+      "typical_marks": "1-mark MCQs to 8 marks",
+      "how_it_is_tested": "Calculating the cash operating cycle and suggesting short-term working capital measures to improve it. MCQs on interest cover (including capitalised interest) and the effect of bonus and rights issues on gearing."
+    },
+    {
+      "topic_id": "CAF-01-T08",
+      "sessions_tested": ["Spring 2026 Q1(v) (1 mark)", "Spring 2026 Q1(vi) (1 mark)", "Autumn 2026 Q3 (8 marks, combined with T12)", "Autumn 2026 Q9 (15 marks, combined with T11)"],
+      "typical_marks": "1-mark MCQs to 15 marks, often combined with IAS 20 or IAS 40",
+      "how_it_is_tested": "Depreciation with changes in residual value and useful life, component depreciation, revaluation model with surplus and deficit, and preparing the PPE note. Revaluation also appears inside the 20-mark financial statements question."
+    },
+    {
+      "topic_id": "CAF-01-T09",
+      "sessions_tested": ["Spring 2026 Q4 (8 marks)", "Autumn 2026 Q2 (7 marks)"],
+      "typical_marks": "7-8 marks",
+      "how_it_is_tested": "Calculating borrowing costs to capitalise on a qualifying asset using specific and general borrowings, the capitalisation rate, investment income on idle funds, and periods when capitalisation is suspended or must stop."
+    },
+    {
+      "topic_id": "CAF-01-T10",
+      "sessions_tested": ["Spring 2026 Q3 (8 marks)", "Autumn 2026 Q1(v) (1 mark)"],
+      "typical_marks": "1-mark MCQ to 8 marks",
+      "how_it_is_tested": "Computing value in use (pre-tax discount rate, no financing cash flows, only the remaining useful life), comparing it with fair value less costs of disposal, and the effect of an earlier impairment on later depreciation. An MCQ tested impairment indicators."
+    },
+    {
+      "topic_id": "CAF-01-T11",
+      "sessions_tested": ["Spring 2026 Q2 (10 marks)", "Autumn 2026 Q9 (15 marks, combined with T08)"],
+      "typical_marks": "10-15 marks",
+      "how_it_is_tested": "Transfers between owner-occupied property and investment property under the fair value model, splitting mixed-use buildings, separating land and building, journal entries, and preparing the investment property note."
+    },
+    {
+      "topic_id": "CAF-01-T12",
+      "sessions_tested": ["Spring 2026 Q1(vii) (1 mark)", "Autumn 2026 Q3 (8 marks, combined with T08)"],
+      "typical_marks": "1-mark MCQ to 8 marks",
+      "how_it_is_tested": "Deferred income method for asset grants, releasing the grant over a revised useful life, and repayment of a grant with journal entries over several years. Grants also appeared in the Spring 2026 borrowing costs question."
+    },
+    {
+      "topic_id": "CAF-01-T13",
+      "sessions_tested": ["Spring 2026 Q1(viii) (1 mark)", "Autumn 2026 Q1(iii) (1 mark)", "Autumn 2026 Q1(viii) (1 mark)"],
+      "typical_marks": "1-mark MCQs",
+      "how_it_is_tested": "MCQs on classifying bearer plants, produce and livestock, and on when agricultural produce leaves IAS 41 and moves to IAS 2."
+    }
+  ],
+  "unverified": [
+    "Passing marks: not stated in the syllabus. The CAF General Examination Guidance and Specific Guidance PDFs are behind the ICAP student login and could not be read.",
+    "Exam format (195 minutes including 15 minutes reading time, 100 marks, nine compulsory questions, Q1 as MCQs) is taken from the Spring 2026 and Autumn 2026 papers. It is not confirmed for Spring 2027.",
+    "The syllabus URL in the brief (www.icap.org.pk/files/per/students/edu-training/caf/CAF-Syllabus.pdf) opens an older document labelled Autumn 2025, with different section titles and weights. This file uses the Education Scheme 2025 syllabus for Spring 2027 linked from ICAP's Scheme 2025 study resources page.",
+    "Course name: ICAP calls the Scheme 2025 paper 'CAF 1: Financial Accounting and Reporting', without the '-I' used in the brief.",
+    "est_hours per topic are my own split of the official section teaching hours (A: 32-43, B: 28-30, C: 50-57, total 110-130). ICAP does not give hours per topic.",
+    "Topics from the brief that are NOT in the Spring 2027 CAF 1 syllabus, so they were left out: Incomplete records; Inventories (IAS 2); Revenue from contracts with customers (IFRS 15); Leases (IFRS 16); Provisions and contingencies (IAS 37); Events after the reporting period (IAS 10). IFRS 15, IFRS 16, IAS 37 and IAS 10 are listed under CAF 6 Corporate Reporting.",
+    "IAS 38 Intangible Assets was tested in Spring 2026 Q7 (15 marks) but is not in the Spring 2027 CAF 1 syllabus (it is listed under CAF 6). Please confirm whether it should be a CAF-01 topic.",
+    "Spring 2026 Q1(iii) and Q1(iv) tested incomplete-records techniques (profit from changes in net assets, inventory loss using gross profit). The Spring 2027 syllabus has no learning outcome that names incomplete records.",
+    "IAS 2, IAS 32, IAS 37 and IFRS 9 ideas appeared as adjustments inside the 2026 financial statements questions, although they are not in the CAF 1 standards list.",
+    "Topics added from the syllabus that were not in the brief's list: Conceptual Framework and regulatory framework (A1-A2), Not-for-profit organisations (A4), Statement of changes in equity (B1), Ratio analysis (B4), Borrowing costs IAS 23 (C2), Government grants IAS 20 (C5), Agriculture IAS 41 (C6).",
+    "Bearer plants (IAS 16) are listed with IAS 41 for topic T13 because the 2026 MCQs tested them together; the syllabus list itself names only IAS 41.",
+    "CAF 1 Study Text, Model Exam Paper and CAF Examinable Editions document are behind the ICAP student login and were not read. Examinable editions of each standard are therefore not confirmed.",
+    "Past paper and examiner comment details were read through an automated text extract of the PDFs. Sub-part marks for Spring 2026 Q2-Q9 were not shown in the extract.",
+    "Only two Scheme 2025 sessions (Spring 2026, Autumn 2026) are published, so the past paper analysis covers two papers only."
+  ]
+}

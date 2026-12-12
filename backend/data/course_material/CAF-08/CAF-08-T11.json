@@ -1,0 +1,555 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T11",
+  "order": 11,
+  "section": "C",
+  "title": "External confirmations (ISA 505)",
+  "standards": [
+    "ISA 505"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "C.b.1 (P2/T2): Define external confirmation and explain its types, methods and importance",
+    "C.b.2 (P2/T2): Discuss how external confirmations are planned and designed",
+    "C.b.3 (P2/T2): Discuss what to do with positive and negative replies from third parties",
+    "C.b.4 (P2/T2): Discuss what to do if management refuses to let the auditor send confirmation requests",
+    "C.b.5 (P2/T2): Discuss exceptions and the procedures to perform on them"
+  ],
+  "summary": "This topic covers ISA 505 external confirmations: positive, blank and negative requests, how to plan and design them while keeping the auditor in control, what to do if management refuses a request, how to judge reliability and handle non-responses, how to investigate exceptions (timing differences, cut-off errors, set-off, returns and possible fictitious sales), the conditions for negative confirmations, and bank confirmations. Autumn 2026 tested it with a 14-mark exceptions question.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What external confirmations are and why they matter",
+      "content": "An **external confirmation** is audit evidence obtained as a **direct written response** to the auditor from a **third party** (the confirming party), in paper, electronic or other form.\n\n**Why confirmations are valuable:** evidence from an **independent external source**, received **directly by the auditor**, is generally **more reliable** than evidence generated inside the entity (ISA 500). Confirmations are therefore used for higher-risk balances.\n\n**Common uses**\n\n- **Bank** balances, loans, guarantees and other banking arrangements.\n- **Trade receivables** (existence, and rights; partly valuation).\n- **Trade payables** (especially for completeness, by confirming suppliers with low or nil balances).\n- **Inventory** held by third parties (T10).\n- **Loans** from or to related parties; **legal** matters (letters to lawyers); **investments** held by custodians.\n- **Terms** of agreements, such as side agreements on sales or consignment terms.\n\n**Types of confirmation request**\n\n| Type | How it works | Evidence |\n|---|---|---|\n| **Positive** | The confirming party must **reply in every case**, either agreeing with the information given or providing the requested information | More persuasive |\n| **Blank (open) positive** | The request does **not** show the amount; the party fills it in | Reduces the risk that the party just agrees without checking, but may lower response rates |\n| **Negative** | The party replies **only if it disagrees** with the information | Less persuasive; no reply is not proof of agreement |\n\n**What confirmations do NOT prove well:** a customer confirming a balance shows that the debt **exists**, but not that it will be **collected** (valuation), so after-date receipts and ageing are also needed.\n\n**Autumn 2026 Q9 (14 marks, 22% pass)** asked students to evaluate confirmation results for four customers and recommend procedures.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Planning and designing confirmation requests",
+      "content": "When using external confirmations, the auditor must **maintain control** over the requests. The auditor:\n\n1. **Determines the information** to be confirmed or requested (for example the balance at the year end, transaction details, or the terms of an agreement).\n2. **Selects the appropriate confirming party**: someone knowledgeable about the information (for example the customer's accounts payable department, or the bank's head office).\n3. **Designs the requests**: correctly addressed, with return information directing responses **to the auditor**, and the client's **authorisation** for the party to respond.\n4. **Sends** the requests **itself**, including follow-up requests where applicable, to the confirming party.\n\n**Factors to consider in design**\n\n- The **assertions** being addressed (existence, completeness, rights).\n- **Specific risks**, including fraud risks (for example possible side agreements: ask about terms, not just balances).\n- The **layout and presentation** (positive, blank or negative form).\n- **Prior experience** on the audit or similar engagements (response rates, accuracy).\n- The **method** of communication (paper, e-mail, electronic confirmation platforms).\n- Management's **authorisation**, and whether the confirming party is likely to respond.\n\n**Selection of balances (receivables)**\n\n- **Large** balances (individually significant).\n- **Old or overdue** balances.\n- **Nil or credit** balances (possible errors or fraud).\n- **Unusual** items, related parties, and accounts written off during the year.\n- A **sample** of the rest, chosen using an appropriate method (ISA 530, T13).\n\n**Addresses:** verify addresses and e-mail domains **independently** (for example from the customer's website or invoices), not just from a list provided by the client, to reduce the risk that a reply is **intercepted or fabricated**.\n\n**Timing:** usually at the **year end**. If confirmations are done at an interim date, the auditor performs **roll-forward** procedures for the period to the year end.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "If management refuses to allow a confirmation request",
+      "content": "Sometimes management asks the auditor **not** to send a confirmation to a particular party (for example \"please don't contact our biggest customer; we are in a sensitive negotiation\").\n\n**The auditor must:**\n\n1. **Inquire** about management's **reasons**, and seek audit evidence about their **validity and reasonableness** (for example correspondence showing a genuine legal dispute).\n2. **Evaluate the implications** of the refusal for the assessment of the **risks of material misstatement, including fraud risk**, and for the nature, timing and extent of other procedures.\n3. Perform **alternative audit procedures** designed to obtain relevant and reliable evidence.\n\n**If the auditor concludes that:**\n\n- management's refusal is **unreasonable**, or\n- the auditor is **unable to obtain** relevant and reliable evidence from alternative procedures,\n\nthen the auditor **communicates with those charged with governance** and determines the **implications for the audit and the opinion** (a possible scope limitation, leading to a qualified opinion or disclaimer under ISA 705, see T20).\n\n**Possible reasons**\n\n| Possibly valid | Suspicious |\n|---|---|\n| A genuine legal dispute or litigation with the party | No convincing explanation |\n| Commercially sensitive negotiations, with evidence | The balance is unusually large, or a related party is involved |\n| | The request relates to a year-end sale that boosted revenue |\n\n**Alternative procedures for a receivable:** examine **after-date cash receipts** (with remittance advice identifying the invoices), **shipping documents** and signed delivery notes, the customer's **orders and contracts**, and correspondence.\n\n**Professional scepticism:** a refusal may indicate that management is trying to hide fictitious sales or side agreements.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Responses, reliability and non-responses",
+      "content": "**Reliability of responses**\n\nIf the auditor identifies factors that give rise to **doubts** about the reliability of a response, the auditor obtains further evidence to resolve them. Warning signs:\n\n- A reply received **indirectly** (for example handed over by the client), or from an **unexpected address** or a **personal e-mail account**.\n- A reply that seems **not to come from the original addressee** (different signature or letterhead).\n- A reply that is **too quick**, or one that looks **altered**.\n- **Restrictions or disclaimers** in the reply (for example \"provided without responsibility\"). These may affect its reliability.\n\n**Action on doubtful replies:** contact the confirming party using **independently verified** contact details (for example a phone number from its website) to check that it sent the reply.\n\n**If a response is not reliable,** the auditor evaluates the implications for the assessment of risks, including **fraud risk**, and for other procedures.\n\n**Non-responses**\n\nFor each non-response to a **positive** request, the auditor performs **alternative audit procedures** to obtain relevant and reliable evidence:\n\n| Balance | Alternative procedures |\n|---|---|\n| Receivables | **After-date cash receipts** matched to specific invoices; **dispatch notes and signed delivery documents**; customer orders and contracts |\n| Payables | **Supplier statements**; after-date payments; goods received notes and invoices |\n\n**When a positive response is essential:** if the auditor has decided that a response to a positive request is **necessary** to obtain sufficient appropriate evidence (for example for a significant risk where other evidence is unreliable), alternative procedures **will not** provide enough evidence. If the reply is not obtained, the auditor determines the implications for the audit and the **opinion**.\n\n**Second requests:** follow up non-responses with a reminder before moving to alternative procedures.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Exceptions and how to investigate them",
+      "content": "An **exception** is a response showing a **difference** between the information in the request (or the entity's records) and the information provided by the confirming party.\n\nThe auditor must **investigate exceptions** to determine whether they indicate **misstatements**. An exception may be:\n\n- a **timing difference** (for example cash in transit, or goods in transit at the year end),\n- an **error** (for example a wrong price or a posting to the wrong customer),\n- a **dispute** (for example damaged goods returned), or\n- a sign of **fraud** (fictitious sales or unrecorded credit notes).\n\n**Investigating common exceptions**\n\n| Exception | Investigation |\n|---|---|\n| Customer shows a lower balance: payment sent before the year end | Agree to the **after-date bank statement**; check that the receipt was not delayed deliberately (**cut-off**) |\n| Customer has not received goods invoiced before the year end | Inspect **dispatch notes** and the delivery date; if delivered after the year end, revenue and receivables are **overstated** and inventory **understated** (**cut-off**) |\n| Customer disputes the quality of goods | Review **credit notes** after the year end and correspondence; consider the **allowance** for credit losses |\n| Customer is also a **supplier** and nets the balances | Check the agreements for a **right of set-off**; obtain details of the payable; consider whether **offsetting** is allowed in the FS |\n| Customer denies the transaction | Investigate a possible **fictitious sale** or **posting error**; inspect orders and delivery evidence; consider fraud and control implications |\n\n**Autumn 2026 examiners' comments:** students only suggested resending to a customer that was also a supplier (missing the **set-off**); treated a cut-off error (Rs. 10 million overstatement, with inventory understated) as **timing**; ignored whether **control had passed**; dismissed a **small exception** that could be a fictitious sale; and gave procedures not linked to each exception.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Negative confirmations",
+      "content": "**Negative confirmations** provide **less persuasive** evidence than positive ones, because a **non-reply** may mean the party agrees, or it may mean the party ignored or never received the request.\n\nThe auditor **must not** use negative confirmation requests as the **sole** substantive procedure to address an assessed risk at the assertion level, **unless all** of the following are present:\n\n1. The auditor has assessed the risk of material misstatement as **low**, and has obtained sufficient appropriate evidence on the **operating effectiveness of the related controls**.\n2. The **population** consists of a **large number of small, homogeneous** account balances, transactions or conditions.\n3. A **very low exception rate** is expected.\n4. The auditor is **not aware** of circumstances or conditions that would cause recipients to **disregard** the requests.\n\n**Typical use:** a utility company, bank or telecom company with thousands of small customer balances and strong controls.\n\n**Not suitable for:**\n\n- a **few large balances** (use positive requests),\n- **high-risk** or fraud-risk areas, or\n- customers who are unlikely to read or respond (for example many dormant accounts).\n\n**Comparison**\n\n| | Positive | Negative |\n|---|---|---|\n| Reply required | Always | Only if disagreeing |\n| Persuasiveness | Higher | Lower |\n| Non-reply means | Alternative procedures needed | Assumed agreement (weak evidence) |\n| Suitable when | Higher risk, larger balances | Low risk, many small balances, effective controls |\n\n**Exam tip:** if a question suggests negative confirmations for large or risky balances, explain why they are **inappropriate**, and recommend positive confirmations with alternative procedures for non-replies.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Bank confirmations and evaluating the evidence",
+      "content": "**Bank confirmations** are sent for **all** bank accounts and relationships, including accounts closed during the year and those with nil balances. They cover:\n\n- **balances** (current, savings, deposits and overdrafts),\n- **loans and borrowings**, with interest rates and repayment terms,\n- **securities and guarantees** given or held (charges over assets),\n- **foreign exchange contracts** and other facilities, and\n- **authorised signatories**.\n\nThey provide evidence of the **existence** and **completeness** of bank balances and liabilities (including loans not recorded by the client), and disclosures of **security**.\n\n**Bank reconciliation:** agree the confirmed balance to the year-end **bank reconciliation**; trace **outstanding items** (uncleared cheques and deposits in transit) to after-date bank statements; investigate long-outstanding or unusual items.\n\n**Evaluating the overall evidence**\n\nAfter performing confirmations, exceptions follow-up and alternative procedures, the auditor evaluates whether the results provide **relevant and reliable** evidence, or whether **further** evidence is needed.\n\n- **Project** misstatements found in a sample to the population (ISA 530, T13).\n- Consider **control implications**: many exceptions suggest weak controls over sales, cut-off or credit notes.\n- Consider **fraud indicators** (S5) and reassess risks.\n- **Communicate** significant findings to management and TCWG.\n- Accumulate misstatements for evaluation (ISA 450, T19).\n\n**Answer structure for an Autumn 2026 Q9-type question (per customer):**\n\n1. **Identify** what the exception suggests (timing, error, cut-off, set-off, fraud).\n2. **Explain** the effect on the FS (which balances, and the direction).\n3. **Recommend at least three specific procedures** linked to that customer's issue.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "External confirmation",
+      "definition": "Audit evidence obtained as a direct written response to the auditor from a third party."
+    },
+    {
+      "term": "Positive confirmation request",
+      "definition": "A request asking the confirming party to reply in all cases, agreeing or providing information."
+    },
+    {
+      "term": "Negative confirmation request",
+      "definition": "A request asking the confirming party to reply only if it disagrees with the information."
+    },
+    {
+      "term": "Blank (open) confirmation",
+      "definition": "A positive request that leaves the amount blank, for the confirming party to fill in."
+    },
+    {
+      "term": "Non-response",
+      "definition": "A failure of the confirming party to reply to a positive request, or a request returned undelivered."
+    },
+    {
+      "term": "Exception",
+      "definition": "A response showing a difference between the information requested and the confirming party's information."
+    },
+    {
+      "term": "Confirming party",
+      "definition": "The third party (customer, supplier, bank, lawyer) asked to confirm information."
+    },
+    {
+      "term": "Alternative audit procedures",
+      "definition": "Procedures such as checking after-date receipts and delivery documents, used when confirmations are not received."
+    },
+    {
+      "term": "Right of set-off",
+      "definition": "A legal right to settle a receivable and a payable with the same party by netting them."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Confirmation process",
+      "content": "Determine information → Select confirming party (verify address independently) → Design request (positive, blank or negative) → **Auditor sends and receives** → Follow up non-replies → Investigate exceptions → Evaluate",
+      "when_to_use": "Planning and design questions."
+    },
+    {
+      "name": "Management refuses a request",
+      "content": "1. Inquire about the reasons and seek evidence\n2. Evaluate the implications, including fraud risk\n3. Perform alternative procedures\n4. If unreasonable or no evidence → communicate with TCWG → consider the opinion",
+      "when_to_use": "Refusal scenarios."
+    },
+    {
+      "name": "Conditions for negative confirmations alone",
+      "content": "Low ROMM and controls tested as effective • Large number of small homogeneous balances • Very low expected exceptions • No reason recipients will ignore requests",
+      "when_to_use": "Deciding on negative confirmations."
+    },
+    {
+      "name": "Per-exception answer",
+      "content": "**Issue** (what it suggests) → **Effect** (balance and direction) → **3 specific procedures**",
+      "when_to_use": "Evaluating confirmation results."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "You are planning receivables confirmations for two clients: (a) Karachi Electric Supply Co., with 2 million small household customer balances, strong controls tested as effective, and very few disputes historically; (b) Alpha Machinery Limited, with 40 customer balances, five of which make up 70% of the total, and a history of disputes. Recommend the type of confirmation for each and explain why.",
+      "solution_steps": [
+        "(a) Negative confirmations may be appropriate, combined with other procedures. There are many small, homogeneous balances, controls are effective, ROMM is assessed as low, and few exceptions are expected. All the conditions for negative confirmations are met.",
+        "(b) Positive confirmations are needed. The balances are few and large (concentrated), and disputes suggest higher risk; a non-reply cannot be taken as agreement. Confirm all five large balances, plus a sample of the rest selected with ISA 530 methods.",
+        "For (b), consider blank-form positive requests for the disputed customers, so that they state their own balance.",
+        "Action for both: the auditor controls sending and receiving, and verifies addresses independently. For (b), plan alternative procedures for non-replies (after-date receipts, delivery documents)."
+      ],
+      "final_answer": "(a) Negative confirmations are acceptable (low risk, many small balances, effective controls). (b) Positive confirmations, covering all large balances, with alternative procedures for non-replies.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "The CFO of Zenith Pharmaceuticals Limited asks you not to send a confirmation request to its largest customer, a government hospital that owes Rs. 95 million (18% of receivables). He says, 'They are slow with paperwork and will be offended.' The balance arose mainly from sales in the last two weeks of the year. Identify the issue and state the auditor's response.",
+      "solution_steps": [
+        "Issue: management refuses permission to confirm a material balance. The explanation is weak (being 'offended' is not a valid reason), and the balance arose from year-end sales, which raises the risk of fictitious or early-recognised revenue.",
+        "Response 1: inquire further into the reasons, and ask for evidence supporting them (for example correspondence showing a dispute or a sensitive negotiation).",
+        "Response 2: evaluate the implications for the risk assessment, treating this as a possible fraud risk (revenue occurrence and cut-off), and increase professional scepticism.",
+        "Response 3: perform alternative procedures: after-date cash receipts from the hospital, matched to specific invoices; signed delivery notes and hospital receiving records; purchase orders and tender documents; contract terms (including any return or side agreements).",
+        "Response 4: if the refusal is unreasonable, or the alternative procedures do not give sufficient evidence, communicate with TCWG and consider a scope limitation (qualified opinion or disclaimer if pervasive)."
+      ],
+      "final_answer": "The refusal is not reasonably explained and involves high-risk year-end sales. The auditor should seek evidence for the reasons, increase scepticism, perform strong alternative procedures, and escalate to TCWG, with possible opinion modification.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Receivables confirmations for Prime Steel Limited (year end 30 June 2026) produced these results:\n(1) AB Builders confirms Rs. 12 million against the recorded Rs. 20 million, stating that 'Rs. 8 million is offset against what Prime Steel owes us for scrap purchases.'\n(2) City Distributors confirms nil against the recorded Rs. 10 million, stating that 'goods were received on 5 July 2026.'\n(3) Metro Contractors agrees the balance, but notes that the goods are 'held at your warehouse awaiting our collection.'\n(4) Khan & Sons denies a Rs. 150,000 invoice dated 28 June 2026 (materiality is Rs. 5 million).\nEvaluate each result and recommend procedures.",
+      "solution_steps": [
+        "(1) AB Builders: the customer is also a supplier, so there may be a set-off. Effect: receivables and payables may both be overstated if a legal right of set-off exists and is used, or the balances should be shown gross if offsetting is not permitted. Procedures: inspect the agreement for set-off rights; obtain the payable balance to AB Builders and reconcile it; review after-date settlements; consider the presentation.",
+        "(2) City Distributors: goods were received after the year end, so the sale is in the wrong period. Effect: revenue and receivables overstated by Rs. 10 million, and inventory understated (at cost). Procedures: inspect dispatch notes and transport documents for the date control passed; test cut-off for other sales in late June; propose an adjustment, and consider whether this is deliberate (fraud risk).",
+        "(3) Metro Contractors: a bill-and-hold arrangement. The question is whether control passed by the year end. Procedures: review the contract terms (the customer's request, separate identification of goods, ready for transfer); inspect the warehouse to confirm the goods are segregated and labelled; check that the goods were not counted in inventory as well; obtain written confirmation of the terms from the customer.",
+        "(4) Khan & Sons: although small, a denied invoice dated just before the year end may be a fictitious sale, or show a control weakness. Procedures: inspect the order, the delivery note signed by the customer and the after-date receipt; check whether a credit note was issued after the year end; extend testing of other late-June invoices; consider the fraud implications and report the control weakness.",
+        "Overall: accumulate misstatements and project them if found in a sample, reassess the cut-off and fraud risks, and communicate to management and TCWG."
+      ],
+      "final_answer": "(1) Possible set-off: check rights and presentation. (2) A cut-off error overstating revenue and receivables by Rs. 10 million, with inventory understated. (3) Bill-and-hold: check that control passed. (4) Small but possibly fictitious: investigate and extend testing. Each needs at least three specific procedures.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Only suggesting 'resend the confirmation' when the reply shows a set-off or another substantive difference.",
+      "correct_way": "Identify what the exception means and perform specific procedures (agreements, payables, settlements)."
+    },
+    {
+      "mistake": "Treating every difference as a timing difference.",
+      "correct_way": "Check delivery dates and control transfer; many 'timing' differences are cut-off errors."
+    },
+    {
+      "mistake": "Dismissing small exceptions as immaterial.",
+      "correct_way": "Consider fraud and control weaknesses, and the possible projected effect on the population."
+    },
+    {
+      "mistake": "Letting the client send or collect the confirmations.",
+      "correct_way": "The auditor must keep control of sending and receiving requests."
+    },
+    {
+      "mistake": "Using negative confirmations for large or high-risk balances.",
+      "correct_way": "Use positive confirmations unless all four conditions for negative requests are met."
+    },
+    {
+      "mistake": "Accepting management's refusal without question.",
+      "correct_way": "Inquire, seek evidence, evaluate fraud risk, perform alternative procedures, and escalate if needed."
+    }
+  ],
+  "exam_tips": [
+    "For each customer in an exception question, give the issue, the effect and three procedures.",
+    "Learn the four conditions for negative confirmations, and the four steps when management refuses.",
+    "After-date receipts and delivery evidence are the main alternative procedures for receivables.",
+    "Autumn 2026 Q9 had a 22% pass rate; practising exception analysis gives a big advantage."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A positive confirmation request asks the confirming party to:",
+      "options": [
+        "Reply only if it disagrees",
+        "Reply in all cases, agreeing with the information or providing it",
+        "Not reply at all",
+        "Send its reply to the client"
+      ],
+      "answer": 1,
+      "explanation": "Positive requests require a reply in every case. Replying only on disagreement is a negative request, and replies must go to the auditor.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Who should keep control over sending and receiving confirmation requests?",
+      "options": [
+        "The client's sales staff",
+        "The customer",
+        "The client's CFO",
+        "The auditor"
+      ],
+      "answer": 3,
+      "explanation": "ISA 505 requires the auditor to keep control. Client staff or the customer controlling the process would undermine reliability.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Compared with positive confirmations, negative confirmations provide:",
+      "options": [
+        "Less persuasive evidence",
+        "More persuasive evidence",
+        "The same evidence",
+        "No evidence at all"
+      ],
+      "answer": 0,
+      "explanation": "A non-reply to a negative request may not mean agreement, so the evidence is less persuasive. It is still some evidence.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "There is no reply to a positive receivables confirmation. An appropriate alternative procedure is to:",
+      "options": [
+        "Ignore the balance",
+        "Accept management's word",
+        "Examine after-date cash receipts and signed delivery documents",
+        "Send a negative confirmation instead"
+      ],
+      "answer": 2,
+      "explanation": "After-date receipts and delivery evidence are standard alternatives. Ignoring the balance, relying on management or switching to a negative request are inadequate.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A blank (open) confirmation request:",
+      "options": [
+        "Shows the balance for the party to agree",
+        "Is not permitted by the ISAs",
+        "Asks the confirming party to fill in the balance, reducing the risk that it agrees without checking",
+        "Is the same as a negative request"
+      ],
+      "answer": 2,
+      "explanation": "Blank forms ask the party to provide the amount. They are a type of positive request and are allowed.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Management refuses to let the auditor send a confirmation request. The auditor should FIRST:",
+      "options": [
+        "Inquire about management's reasons and seek evidence of their validity and reasonableness",
+        "Qualify the opinion",
+        "Resign",
+        "Send the request anyway"
+      ],
+      "answer": 0,
+      "explanation": "ISA 505 starts with inquiry and evaluation of the reasons. Modifying the opinion or resigning comes later, and sending against the client's wishes is not the first step.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A confirmation reply arrives from a personal e-mail account rather than the customer's company domain. The auditor should:",
+      "options": [
+        "Treat it as fully reliable",
+        "Ignore it",
+        "Automatically treat it as a non-response",
+        "Doubt its reliability and verify it with the customer using independently obtained contact details"
+      ],
+      "answer": 3,
+      "explanation": "The unusual source raises doubts that must be resolved by independent verification. Accepting it or ignoring it is inappropriate.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A customer's reply is lower than the recorded balance because a payment was sent on 29 June and received on 2 July (year end 30 June). This is most likely:",
+      "options": [
+        "A misstatement",
+        "A timing difference: verify it to the after-date bank statement",
+        "Fraud",
+        "Something to ignore"
+      ],
+      "answer": 1,
+      "explanation": "Cash in transit is a timing difference to be verified. It is not automatically a misstatement or fraud, but it must be checked.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Negative confirmations may be the only substantive procedure when:",
+      "options": [
+        "ROMM is low, there are many small homogeneous balances, controls are effective and very few exceptions are expected",
+        "The risk is high",
+        "There are a few large balances",
+        "Fraud is suspected"
+      ],
+      "answer": 0,
+      "explanation": "All the ISA 505 conditions must be met. High risk, a few large balances or suspected fraud need positive requests.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A customer confirms a lower balance because it has netted the amount the client owes it for purchases. The auditor should:",
+      "options": [
+        "Accept the customer's figure",
+        "Treat it as a revenue misstatement",
+        "Ignore the difference",
+        "Investigate a possible set-off: check the agreement for a right of set-off, obtain the payable details and consider the presentation"
+      ],
+      "answer": 3,
+      "explanation": "The difference suggests a set-off arrangement that needs investigation. Accepting, treating as revenue error or ignoring misses the point (Autumn 2026 examiners' comment).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A customer replies that goods invoiced on 28 June were received on 5 July (year end 30 June), and control passes on delivery. The likely effect is:",
+      "options": [
+        "A timing difference only",
+        "No issue",
+        "Revenue and receivables overstated (cut-off error), and inventory understated",
+        "Payables understated"
+      ],
+      "answer": 2,
+      "explanation": "Control passed after the year end, so the sale belongs to the next period: revenue and receivables are overstated and inventory is understated. It is not just a timing difference.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A customer denies an invoice of Rs. 150,000 dated just before the year end; materiality is Rs. 5 million. The auditor should:",
+      "options": [
+        "Ignore it as immaterial",
+        "Investigate it as a possible fictitious sale or control weakness, and consider extending procedures",
+        "Write it off without inquiry",
+        "Accept the client's explanation without evidence"
+      ],
+      "answer": 1,
+      "explanation": "Even small exceptions can indicate fraud or control failures, and projected effects may be material. Ignoring, writing off without inquiry, or accepting explanations without evidence is wrong.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Describe how an auditor should plan and design external confirmation requests for trade receivables.",
+      "model_answer": "1. **Information to confirm:** decide the information (year-end balance, or specific invoices and terms) based on the **assertions** and **risks** (including fraud risk, such as side agreements).\n2. **Selection:** select all **large**, **old or overdue**, **nil or credit**, unusual and related-party balances, and a sample of the rest using ISA 530 methods.\n3. **Confirming party:** choose a knowledgeable party (for example the customer's payables department), and **verify addresses and e-mails independently**.\n4. **Form:** choose **positive** (or blank-form) requests for higher-risk balances; **negative** only when all the ISA 505 conditions are met.\n5. **Design:** prepare requests on the client's letterhead with management's **authorisation**, asking for the reply to go **directly to the auditor**.\n6. **Control:** the auditor **sends** the requests, receives the replies, sends follow-up requests for non-replies, and records everything.",
+      "marking_points": [
+        {
+          "point": "Information linked to assertions and risks",
+          "marks": 1
+        },
+        {
+          "point": "Selection of balances",
+          "marks": 1
+        },
+        {
+          "point": "Confirming party and independent address verification",
+          "marks": 1
+        },
+        {
+          "point": "Positive vs negative choice",
+          "marks": 1
+        },
+        {
+          "point": "Client authorisation; replies direct to auditor",
+          "marks": 1
+        },
+        {
+          "point": "Auditor control and follow-up",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Explain the auditor's responsibilities when management refuses to allow a confirmation request to be sent.",
+      "model_answer": "1. **Inquire** into management's **reasons**, and seek evidence about their **validity and reasonableness**.\n2. **Evaluate the implications** for the assessed risks of material misstatement, including **fraud risk**, and for the nature, timing and extent of other procedures.\n3. Perform **alternative procedures** to obtain relevant and reliable evidence (after-date receipts, delivery documents, contracts).\n4. If the refusal is **unreasonable**, or alternative procedures do not give sufficient evidence, **communicate with TCWG** and determine the implications for the **opinion** (scope limitation, under ISA 705).",
+      "marking_points": [
+        {
+          "point": "Inquire about reasons and seek evidence",
+          "marks": 1
+        },
+        {
+          "point": "Evaluate implications including fraud risk",
+          "marks": 1
+        },
+        {
+          "point": "Perform alternative procedures",
+          "marks": 1
+        },
+        {
+          "point": "Communicate with TCWG; consider the opinion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 14,
+      "difficulty": "hard",
+      "question": "Sapphire Textiles Limited (year end 31 December 2026; materiality Rs. 6 million) sent positive confirmations. The results include:\n(1) Lahore Garments: replies Rs. 18 million against the recorded Rs. 25 million. The difference is a cheque for Rs. 7 million that Lahore says it sent on 30 December.\n(2) Fashion Hub: no reply after two requests; balance Rs. 14 million.\n(3) Style Mart: confirms Rs. 9 million against the recorded Rs. 15 million, saying goods worth Rs. 6 million were returned as defective on 20 December 2026.\n(4) Zara Traders: the reply was handed to the auditor by Sapphire's sales manager.\nEvaluate each matter and recommend specific audit procedures. (12 marks)\nConclude on the overall implications. (2 marks)",
+      "model_answer": "**(1) Lahore Garments: possible cash in transit (timing difference).**\nProcedures: agree the cheque of Rs. 7 million to the **after-date bank statement** (cleared early January); check the date it was received and banked; check that it is not a lapping receipt for another customer. If confirmed, there is no misstatement.\n\n**(2) Fashion Hub: non-response.**\nProcedures: perform alternative procedures. Match **after-date receipts** to specific invoices; inspect **signed delivery notes** and orders for the balance; review correspondence and the customer's credit history; assess recoverability (ageing).\n\n**(3) Style Mart: unrecorded return of defective goods.**\nEffect: if confirmed, revenue and receivables are **overstated by Rs. 6 million** (equal to materiality), and returned inventory may need write-down. Procedures: inspect **goods returned notes** and the **credit note** (and when it was issued); count or inspect the returned goods and assess NRV; review other **returns** near the year end; propose an adjustment.\n\n**(4) Zara Traders: reply not received directly.**\nThe reliability of the reply is doubtful, because the auditor did not control it. Procedures: **resend** the request directly to an independently verified address; contact Zara using independently obtained details; consider why the sales manager had it, and treat this as a possible **fraud indicator** (re-examine sales to Zara).\n\n**Overall implications**\n- Item (3), together with any projected misstatements, may be **material**; request correction, and evaluate under ISA 450.\n- The control failure in (4) and the unrecorded return in (3) suggest weaknesses in the **sales and returns controls**: reassess control risk, extend cut-off and returns testing, and communicate to management and TCWG.",
+      "marking_points": [
+        {
+          "point": "(1) Identified as a possible timing difference",
+          "marks": 1
+        },
+        {
+          "point": "(1) After-date bank statement and lapping check",
+          "marks": 2
+        },
+        {
+          "point": "(2) Non-response requires alternative procedures",
+          "marks": 1
+        },
+        {
+          "point": "(2) After-date receipts, delivery notes, recoverability",
+          "marks": 2
+        },
+        {
+          "point": "(3) Revenue and receivables overstated by Rs. 6m",
+          "marks": 1
+        },
+        {
+          "point": "(3) Goods returned notes, credit note, inventory NRV",
+          "marks": 2
+        },
+        {
+          "point": "(4) Reply not under auditor's control; reliability doubtful",
+          "marks": 1
+        },
+        {
+          "point": "(4) Resend directly and verify; fraud consideration",
+          "marks": 2
+        },
+        {
+          "point": "Overall: materiality and ISA 450",
+          "marks": 1
+        },
+        {
+          "point": "Overall: control weaknesses and communication",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between positive and negative confirmations?",
+    "When can I use negative confirmations?",
+    "Who sends the confirmation letters, us or the client?",
+    "What do I do if a customer doesn't reply?",
+    "Client says don't contact their biggest customer. What now?",
+    "The customer's reply is lower than the books. How do I investigate?",
+    "Is cash in transit a misstatement?",
+    "Customer is also our supplier and netted the balances. Is that allowed?",
+    "Reply came from a Gmail address. Can I rely on it?",
+    "Do confirmations prove that a receivable will be paid?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q9",
+      "marks": 14,
+      "what_was_tested": "Evaluating external confirmation results for four customers (set-off, cut-off with Rs. 10m overstatement and understated inventory, control transfer, a small possibly fictitious sale) and recommending procedures (22% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Bill-and-hold criteria (E3 item 3) come from IFRS 15, which is outside CAF 8; only the audit procedures are covered.",
+    "Whether offsetting of receivables and payables is permitted (E3 item 1, Q10) depends on IAS 32 offsetting criteria, which were not covered in detail.",
+    "Bank confirmation contents (S7) are described generally; standard bank confirmation formats used in Pakistan were not checked.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

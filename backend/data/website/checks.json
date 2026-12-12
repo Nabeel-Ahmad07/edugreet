@@ -1,0 +1,762 @@
+{
+  "conflicts": [
+    {
+      "issue": "Minimum qualification needed to start ACCA",
+      "page_a": "https://iqsf.pk/",
+      "says_a": "You must have completed their Matriculation or O Levels/equivalent qualification.",
+      "page_b": "https://iqsf.pk/how-to-choose-the-best-acca-institute-in-karachi/",
+      "says_b": "To begin the ACCA qualification, students must have completed their intermediate education (A-Levels, FA/FSc, or equivalent). However, ACCA also offers a Foundation Diploma route for those without these qualifications"
+    },
+    {
+      "issue": "Which body governs CA (Pakistan's ICAP vs India's ICAI)",
+      "page_a": "https://iqsf.pk/",
+      "says_a": "In Pakistan, the Institute of Chartered Accountants of Pakistan (ICAP) is the sole body authorized to conduct CA examinations, provide training, and award the CA qualification.",
+      "page_b": "https://iqsf.pk/how-to-prepare-for-ca-articleship/",
+      "says_b": "The articleship lasts for three years under a practicing Chartered Accountant as per ICAI guidelines. / Yes, but ensure that the CA is registered with ICAI and eligible to train students."
+    },
+    {
+      "issue": "Length of CA practical training (articleship)",
+      "page_a": "https://iqsf.pk/how-to-prepare-for-ca-articleship/",
+      "says_a": "Articleship is a mandatory practical training period of three years for Chartered Accountancy students after clearing the Intermediate level.",
+      "page_b": "https://iqsf.pk/ca-subjects-in-pakistan-complete-list-and-guide/",
+      "says_b": "Alongside passing exams, students must complete a 3.5-year training period in an ICAP-approved accounti[ng firm]"
+    },
+    {
+      "issue": "Names and number of CA levels",
+      "page_a": "https://iqsf.pk/how-many-ca-levels-are-there-full-structure-guide/",
+      "says_a": "There are four main CA Levels: Foundation, Intermediate, Advanced, and Final.",
+      "page_b": "https://iqsf.pk/programs/",
+      "says_b": "CA: Pre-Requisite Competencies (PRC); Certificate In Accounting and Finance (CAF) Group A; Certificate In Accounting and Finance (CAF) Group B; Certified Finance And Accounting Proferssional (CFAP); Multi-Skilled Assessment (MSA)"
+    },
+    {
+      "issue": "First CA level and number of subjects",
+      "page_a": "https://iqsf.pk/ca-subjects-in-pakistan-complete-list-and-guide/",
+      "says_a": "There are 18 subjects divided across four levels: AFC (4), CAF (8), CFAP (6), and MSA (2).",
+      "page_b": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_b": "Pre-Requisite Competencies (PRC) Module — Includes: PRC 1, PRC 2, PRC 3"
+    },
+    {
+      "issue": "Time needed to complete CA",
+      "page_a": "https://iqsf.pk/your-ultimate-guide-to-a-career-as-a-chartered-accountant/",
+      "says_a": "it generally takes 4 to 7 years, including exams and practical training.",
+      "page_b": "https://iqsf.pk/how-many-ca-levels-are-there-full-structure-guide/",
+      "says_b": "Most students complete the CA qualification in 5 to 6 years. (Also: /whats-included-in-the-ca-syllabus-step-by-step-guide/ says \"Some students finish in 4 to 5 years, while others take longer\".)"
+    },
+    {
+      "issue": "Which qualifications IQSF teaches",
+      "page_a": "https://iqsf.pk/faqs/",
+      "says_a": "IQSF offers comprehensive e-learning programs for CA, ACCA and ICMAP qualifications",
+      "page_b": "https://iqsf.pk/programs/",
+      "says_b": "Only CA programs are listed (\"CA — Institute of Chartered Accountants of Pakistan — Active\"); the ACCA and ICMAP menu items link nowhere (#)."
+    },
+    {
+      "issue": "Number of courses on the Programs page",
+      "page_a": "https://iqsf.pk/programs/",
+      "says_a": "21 Courses",
+      "page_b": "https://iqsf.pk/programs/",
+      "says_b": "The same page lists 24 course cards (6 PRC, 4 CAF Group A, 5 CAF Group B, 7 CFAP, 2 MSA)."
+    },
+    {
+      "issue": "PRC courses: 3 or 5",
+      "page_a": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_a": "Includes: PRC 1, PRC 2, PRC 3",
+      "page_b": "https://iqsf.pk/programs/",
+      "says_b": "PRC list also shows 'PRC-4: Introduction to Accounting' (By Sir Nasir Vohra and By Sir Taha Popatia) and 'PRC-5: Introduction to Business' (By Sir Owais Kasmani)"
+    },
+    {
+      "issue": "CAF-05 instructors",
+      "page_a": "https://iqsf.pk/programs/",
+      "says_a": "CAF-05 Management Accounting — By Sir Taha/ Sir Talha Shahid",
+      "page_b": "https://iqsf.pk/caf-05-management-accounting-by-sir-taha/",
+      "says_b": "CAF-05 Management Accounting by Sir Taha (instructor: Sir Taha)"
+    },
+    {
+      "issue": "PRC-01 page title vs its syllabus",
+      "page_a": "https://iqsf.pk/prc-01-fundamentals-of-accounting-by-sir-taha-sir-nasir/",
+      "says_a": "PRC-01 Fundamentals of Accounting by Sir Taha/Sir Nasir",
+      "page_b": "https://iqsf.pk/prc-01-fundamentals-of-accounting-by-sir-taha-sir-nasir/",
+      "says_b": "Course content on the same page: A. Comprehension; B. Idea Generation and Arguments; C. Business Correspondence (the old PRC-1 Business Writing syllabus), with Miss Aliya Hassan's profile."
+    },
+    {
+      "issue": "Course descriptions on the CAF Group B module page don't match the course names",
+      "page_a": "https://iqsf.pk/certificate-of-accounting-and-finance-group-b-module/",
+      "says_a": "CAF 6 Corporate Reporting — Gain insights into the core concepts of business management, organization, and the principles of entrepreneurship.",
+      "page_b": "https://iqsf.pk/certificate-of-accounting-and-finance-group-b-module/",
+      "says_b": "CAF 7 Business Insights and Analysis — Managerial and Financial Analysis is designed to provide students with advanced knowledge and skills in financial analysis, management accounting, and decision-making."
+    },
+    {
+      "issue": "CAF Group B '7 Days Free Trial' button goes to the cart, not the free trial form",
+      "page_a": "https://iqsf.pk/certificate-of-accounting-and-finance-group-b-module/",
+      "says_a": "[7 Days Free Trial](https://iqsf.pk/cart/?add-to-cart=1261&quantity=1)",
+      "page_b": "https://iqsf.pk/certificate-in-accounting-and-finance-group-a-module/",
+      "says_b": "[7 Days Free Trial](https://iqsf.pk/free-trial/)"
+    },
+    {
+      "issue": "How the free trial works",
+      "page_a": "https://iqsf.pk/",
+      "says_a": "IQ School of Finance offers free trial to students before admission. You can also visit IQ School of Finance website to watch free trial of all CA exams",
+      "page_b": "https://iqsf.pk/free-trial/",
+      "says_b": "Request a Free Trial for any subject you want. Fill the form now! (course pages: '7 Days Free Trial')"
+    },
+    {
+      "issue": "Instructors listed on the home and About pages who have no current course page",
+      "page_a": "https://iqsf.pk/",
+      "says_a": "Our Instructors: ... Sir Ali Ahmad ... (linked to /caf-3-cost-and-management-accounting-by-sir-ali-ahmad/)",
+      "page_b": "https://iqsf.pk/caf-3-cost-and-management-accounting-by-sir-ali-ahmad/",
+      "says_b": "Redirects to the home page; no current course page is taught by Sir Ali Ahmad. (/caf-6-managerial-and-financial-analysis-by-sir-ali-ahmad/ also redirects home.)"
+    },
+    {
+      "issue": "MSA bundle price",
+      "page_a": "https://iqsf.pk/multi-subject-assessment-msa-module/",
+      "says_a": "Discounted Fee: Rs 30,000 (Total price: Rs 50,000)",
+      "page_b": "https://iqsf.pk/product/multi-subject-assessment-bundle/",
+      "says_b": "Multi Subject Assessment – Bundle: ₨30,000.00 (matches; but the MSA-2 course page bundle box says Rs 25,000, total Rs 40,000)"
+    },
+    {
+      "issue": "Module page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_a": "Discounted Fee: Rs 44,999",
+      "page_b": "https://iqsf.pk/product/pre-requisite-competencies-prc-bundle/",
+      "says_b": "Pre-Requisite Competencies (PRC) – Bundle: ₨40,000.00"
+    },
+    {
+      "issue": "Module page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/certificate-in-accounting-and-finance-group-a-module/",
+      "says_a": "Discounted Fee: Rs 50,000",
+      "page_b": "https://iqsf.pk/product/pre-requisite-competencies-prc-bundle-copy/",
+      "says_b": "Certificate in Accounting and Finance – Bundle: ₨55,000.00"
+    },
+    {
+      "issue": "Module 'Enroll Now' button adds a product that does not exist in the shop",
+      "page_a": "https://iqsf.pk/certificate-of-accounting-and-finance-group-b-module/",
+      "says_a": "Discounted Fee: Rs 50,000; Enroll Now link uses add-to-cart=1261",
+      "page_b": "https://iqsf.pk/wp-json/wc/store/v1/products",
+      "says_b": "No product with id 1261 in the shop's product list"
+    },
+    {
+      "issue": "Module page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/certified-finance-and-accounting-professional-cfap-module/",
+      "says_a": "Discounted Fee: Rs 75,000",
+      "page_b": "https://iqsf.pk/product/certified-finance-and-accounting-professional-cfap-bundle/",
+      "says_b": "Certified Finance and Accounting Professional (CFAP) – Bundle: ₨100,000.00"
+    },
+    {
+      "issue": "Course page names one instructor at the top but shows a different instructor's profile further down",
+      "page_a": "https://iqsf.pk/prc-01-fundamentals-of-accounting-by-sir-taha-sir-nasir/",
+      "says_a": "Instructor (top of page): Sir Taha/Sir Nasir",
+      "page_b": "https://iqsf.pk/prc-01-fundamentals-of-accounting-by-sir-taha-sir-nasir/",
+      "says_b": "Instructor profile section: Aliya Hassan"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/prc-01-fundamentals-of-accounting-by-sir-taha-sir-nasir/",
+      "says_a": "Fee: Rs 14,999",
+      "page_b": "https://iqsf.pk/product/prc1-business-writing-comprehensive-skill/",
+      "says_b": "PRC-1: Business Writing and Comprehension Skills by Miss Aliya Hassan: ₨10,000.00"
+    },
+    {
+      "issue": "Bundle details on a course page differ from the module page (includes, total_price)",
+      "page_a": "https://iqsf.pk/prc-01-fundamentals-of-accounting-by-sir-taha-sir-nasir/",
+      "says_a": "headline: Buy full module for Rs 44,999 and get a Rs. 5,000 discount; includes: PRC-1, PRC-2, PRC-3, PRC-4, PRC-5; total_price: Rs 50,000; discounted_price: Rs 44,999",
+      "page_b": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_b": "headline: Buy Full PRC Module for Rs 44,999; includes: PRC 1, PRC 2, PRC 3; total_price: Rs 100,000; discounted_price: Rs 44,999"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/prc-1-fundamentals-of-accounting-by-sir-taha-popatia/",
+      "says_a": "Fee: Rs 14,999",
+      "page_b": "https://iqsf.pk/product/prc-4-v2-introduction-to-accounting-by-sir-taha-popatia/",
+      "says_b": "PRC-4 V2: Introduction to Accounting by Sir Taha Popatia: ₨10,000.00"
+    },
+    {
+      "issue": "Course page's 'Enroll Now' button adds a differently numbered course to the cart",
+      "page_a": "https://iqsf.pk/prc-1-fundamentals-of-accounting-by-sir-taha-popatia/",
+      "says_a": "PRC-1 Fundamentals of Accounting by Sir Taha Popatia",
+      "page_b": "https://iqsf.pk/product/prc-4-v2-introduction-to-accounting-by-sir-taha-popatia/",
+      "says_b": "Cart product: PRC-4 V2: Introduction to Accounting by Sir Taha Popatia (₨10,000.00)"
+    },
+    {
+      "issue": "Bundle details on a course page differ from the module page (includes, total_price)",
+      "page_a": "https://iqsf.pk/prc-1-fundamentals-of-accounting-by-sir-taha-popatia/",
+      "says_a": "headline: Buy full module for Rs 44,999 and get a Rs. 5000 Rs discount; includes: PRC-1, PRC-2, PRC-3, PRC-4, PRC-5; total_price: Rs 50,000; discounted_price: Rs 44,999",
+      "page_b": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_b": "headline: Buy Full PRC Module for Rs 44,999; includes: PRC 1, PRC 2, PRC 3; total_price: Rs 100,000; discounted_price: Rs 44,999"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/prc-1-fundamental-of-accounting-by-sir-nasir-vohra/",
+      "says_a": "Fee: Rs 14,999",
+      "page_b": "https://iqsf.pk/product/prc-4-introduction-to-accounting-by-sir-nasir-vohra/",
+      "says_b": "PRC-4: Introduction to Accounting by Sir Nasir Vohra: ₨10,000.00"
+    },
+    {
+      "issue": "Course page's 'Enroll Now' button adds a differently numbered course to the cart",
+      "page_a": "https://iqsf.pk/prc-1-fundamental-of-accounting-by-sir-nasir-vohra/",
+      "says_a": "PRC-1 Fundamentals Of Accounting by Sir Nasir Vohra",
+      "page_b": "https://iqsf.pk/product/prc-4-introduction-to-accounting-by-sir-nasir-vohra/",
+      "says_b": "Cart product: PRC-4: Introduction to Accounting by Sir Nasir Vohra (₨10,000.00)"
+    },
+    {
+      "issue": "Bundle details on a course page differ from the module page (includes, total_price)",
+      "page_a": "https://iqsf.pk/prc-1-fundamental-of-accounting-by-sir-nasir-vohra/",
+      "says_a": "headline: Buy full module for Rs 44,999 and get a Rs. 5000 Rs discount; includes: PRC-1, PRC-2, PRC-3, PRC-4, PRC-5; total_price: Rs 50,000; discounted_price: Rs 44,999",
+      "page_b": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_b": "headline: Buy Full PRC Module for Rs 44,999; includes: PRC 1, PRC 2, PRC 3; total_price: Rs 100,000; discounted_price: Rs 44,999"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/prc-02-quantitative-analysis-for-business-by-sir-naeem/",
+      "says_a": "Fee: Rs 14,999",
+      "page_b": "https://iqsf.pk/product/prc-2-quantitative-methods-by-sir-naeem-ullah/",
+      "says_b": "PRC-2: Quantitative Methods by Sir Naeem Ullah: ₨10,000.00"
+    },
+    {
+      "issue": "Bundle details on a course page differ from the module page (includes, total_price)",
+      "page_a": "https://iqsf.pk/prc-02-quantitative-analysis-for-business-by-sir-naeem/",
+      "says_a": "headline: Buy full module for Rs 44,999 and get a Rs. 5000 Rs discount; includes: PRC-1, PRC-2, PRC-3, PRC-4, PRC-5; total_price: Rs 50,000; discounted_price: Rs 44,999",
+      "page_b": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_b": "headline: Buy Full PRC Module for Rs 44,999; includes: PRC 1, PRC 2, PRC 3; total_price: Rs 100,000; discounted_price: Rs 44,999"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/prc-02-quantitative-analysis-for-business-by-sir-taha/",
+      "says_a": "Fee: Rs 14,999",
+      "page_b": "https://iqsf.pk/product/prc-2-quantitative-methods-by-sir-naeem-ullah/",
+      "says_b": "PRC-2: Quantitative Methods by Sir Naeem Ullah: ₨10,000.00"
+    },
+    {
+      "issue": "Bundle details on a course page differ from the module page (includes, total_price)",
+      "page_a": "https://iqsf.pk/prc-02-quantitative-analysis-for-business-by-sir-taha/",
+      "says_a": "headline: Buy full module for Rs 44,999 and get a Rs. 5000 Rs discount; includes: PRC-1, PRC-2, PRC-3, PRC-4, PRC-5; total_price: Rs 50,000; discounted_price: Rs 44,999",
+      "page_b": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_b": "headline: Buy Full PRC Module for Rs 44,999; includes: PRC 1, PRC 2, PRC 3; total_price: Rs 100,000; discounted_price: Rs 44,999"
+    },
+    {
+      "issue": "Course page names one instructor at the top but shows a different instructor's profile further down",
+      "page_a": "https://iqsf.pk/prc-03-business-and-economic-insights-by-sir-ovais-sir-nasir/",
+      "says_a": "Instructor (top of page): Sir Ovais/ Sir Nasir",
+      "page_b": "https://iqsf.pk/prc-03-business-and-economic-insights-by-sir-ovais-sir-nasir/",
+      "says_b": "Instructor profile section: Muzammil Abbas"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/prc-03-business-and-economic-insights-by-sir-ovais-sir-nasir/",
+      "says_a": "Fee: Rs 14,999",
+      "page_b": "https://iqsf.pk/product/prc-3-principles-of-economics-by-sir-muzzammil-abbas/",
+      "says_b": "PRC-3: Principles of Economics by Sir Muzzammil Abbas: ₨10,000.00"
+    },
+    {
+      "issue": "Bundle details on a course page differ from the module page (includes, total_price)",
+      "page_a": "https://iqsf.pk/prc-03-business-and-economic-insights-by-sir-ovais-sir-nasir/",
+      "says_a": "headline: Buy full module for Rs 44,999 and get a Rs. 5000 Rs discount; includes: PRC-1, PRC-2, PRC-3, PRC-4, PRC-5; total_price: Rs 50,000; discounted_price: Rs 44,999",
+      "page_b": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_b": "headline: Buy Full PRC Module for Rs 44,999; includes: PRC 1, PRC 2, PRC 3; total_price: Rs 100,000; discounted_price: Rs 44,999"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/prc-3-business-and-economic-insights-by-sir-owais-kasmani/",
+      "says_a": "Fee: Rs 14,999",
+      "page_b": "https://iqsf.pk/product/prc-5-introduction-to-business-by-sir-owais-kasmani/",
+      "says_b": "PRC-5: Introduction to Business by Sir Owais Kasmani: ₨10,000.00"
+    },
+    {
+      "issue": "Course page's 'Enroll Now' button adds a differently numbered course to the cart",
+      "page_a": "https://iqsf.pk/prc-3-business-and-economic-insights-by-sir-owais-kasmani/",
+      "says_a": "PRC-3 Business and Economic Insights By Sir Owais Kasmani",
+      "page_b": "https://iqsf.pk/product/prc-5-introduction-to-business-by-sir-owais-kasmani/",
+      "says_b": "Cart product: PRC-5: Introduction to Business by Sir Owais Kasmani (₨10,000.00)"
+    },
+    {
+      "issue": "Bundle details on a course page differ from the module page (includes, total_price)",
+      "page_a": "https://iqsf.pk/prc-3-business-and-economic-insights-by-sir-owais-kasmani/",
+      "says_a": "headline: Buy full module for Rs 44,999 and get a Rs. 5000 Rs discount; includes: PRC-1, PRC-2, PRC-3, PRC-4, PRC-5; total_price: Rs 50,000; discounted_price: Rs 44,999",
+      "page_b": "https://iqsf.pk/pre-requisite-competencies-prc-module/",
+      "says_b": "headline: Buy Full PRC Module for Rs 44,999; includes: PRC 1, PRC 2, PRC 3; total_price: Rs 100,000; discounted_price: Rs 44,999"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a different product from the module page's 'Enroll Now' button",
+      "page_a": "https://iqsf.pk/caf-05-management-accounting-by-sir-taha/",
+      "says_a": "Bundle box: Buy CAF Group B Module for Rs 50,000 and get a Rs 22,000 discount — discounted price Rs 50,000",
+      "page_b": "https://iqsf.pk/product/pre-requisite-competencies-prc-bundle-copy/",
+      "says_b": "Cart product: Certificate in Accounting and Finance – Bundle (₨55,000.00)"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a different product from the module page's 'Enroll Now' button",
+      "page_a": "https://iqsf.pk/caf-06-corporate-reporting-by-sir-murtaza/",
+      "says_a": "Bundle box: Buy CAF Group B Module for Rs 50,000 and get a Rs 22,000 discount — discounted price Rs 50,000",
+      "page_b": "https://iqsf.pk/product/pre-requisite-competencies-prc-bundle-copy/",
+      "says_b": "Cart product: Certificate in Accounting and Finance – Bundle (₨55,000.00)"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a different product from the module page's 'Enroll Now' button",
+      "page_a": "https://iqsf.pk/caf-6-managerial-and-financial-analysis-by-sir-taha-popatia/",
+      "says_a": "Bundle box: Buy CAF Group B Module for Rs 50,000 and get a Rs 22,000 discount — discounted price Rs 50,000",
+      "page_b": "https://iqsf.pk/product/pre-requisite-competencies-prc-bundle-copy/",
+      "says_b": "Cart product: Certificate in Accounting and Finance – Bundle (₨55,000.00)"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a different product from the module page's 'Enroll Now' button",
+      "page_a": "https://iqsf.pk/caf-07-business-insights-and-analysis-by-sir-taha/",
+      "says_a": "Bundle box: Buy CAF Group B Module for Rs 50,000 and get a Rs 22,000 discount — discounted price Rs 50,000",
+      "page_b": "https://iqsf.pk/product/pre-requisite-competencies-prc-bundle-copy/",
+      "says_b": "Cart product: Certificate in Accounting and Finance – Bundle (₨55,000.00)"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a different product from the module page's 'Enroll Now' button",
+      "page_a": "https://iqsf.pk/caf-08-audit-and-assurance-essentials-by-sir-ibrahim/",
+      "says_a": "Bundle box: Buy CAF Group B Module for Rs 50,000 and get a Rs 22,000 discount — discounted price Rs 50,000",
+      "page_b": "https://iqsf.pk/product/pre-requisite-competencies-prc-bundle-copy/",
+      "says_b": "Cart product: Certificate in Accounting and Finance – Bundle (₨55,000.00)"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/cfap-01-advanced-corporate-reporting-by-sir-murtaza/",
+      "says_a": "Fee: Rs 19,999",
+      "page_b": "https://iqsf.pk/product/cfap-1-advanced-accounting-and-financial-reporting-by-sir-murtaza-quaid/",
+      "says_b": "CFAP-1: Advanced Accounting and Financial Reporting by Sir Murtaza Quaid: ₨18,000.00"
+    },
+    {
+      "issue": "Course page shows two different bundle prices in the same bundle box",
+      "page_a": "https://iqsf.pk/cfap-01-advanced-corporate-reporting-by-sir-murtaza/",
+      "says_a": "Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount",
+      "page_b": "https://iqsf.pk/cfap-01-advanced-corporate-reporting-by-sir-murtaza/",
+      "says_b": "Discounted price: Rs 75,000"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/cfap-02-corporate-laws-and-governance-by-sir-muhammad-ibrahim/",
+      "says_a": "Fee: Rs 19,999",
+      "page_b": "https://iqsf.pk/product/cfap-2-advanced-corporate-laws-and-practices-by-muhammad-ibrahim/",
+      "says_b": "CFAP-2: Advanced Corporate Laws and Practices by Muhammad Ibrahim: ₨18,000.00"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a single course to the cart, not the bundle",
+      "page_a": "https://iqsf.pk/cfap-02-corporate-laws-and-governance-by-sir-muhammad-ibrahim/",
+      "says_a": "Bundle box: Buy CFAP Module for Rs 75,000 and get a Rs 45,000 discount — discounted price Rs 75,000",
+      "page_b": "https://iqsf.pk/product/cfap-1-advanced-accounting-and-financial-reporting-by-sir-murtaza-quaid/",
+      "says_b": "Cart product: CFAP-1: Advanced Accounting and Financial Reporting by Sir Murtaza Quaid (₨18,000.00)"
+    },
+    {
+      "issue": "Course page names one instructor at the top but shows a different instructor's profile further down",
+      "page_a": "https://iqsf.pk/cfap-03-sustainability-reporting-and-assurance-by-sir-ibrahim/",
+      "says_a": "Instructor (top of page): Sir Ibrahim",
+      "page_b": "https://iqsf.pk/cfap-03-sustainability-reporting-and-assurance-by-sir-ibrahim/",
+      "says_b": "Instructor profile section: Muzzammil Munaf"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/cfap-03-sustainability-reporting-and-assurance-by-sir-ibrahim/",
+      "says_a": "Fee: Rs 19,999",
+      "page_b": "https://iqsf.pk/product/cfap-3-strategy-and-performance-measurement-by-sir-muzammil-munaf/",
+      "says_b": "CFAP-3: Strategy and Performance Measurement by Sir Muzammil Munaf: ₨18,000.00"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a single course to the cart, not the bundle",
+      "page_a": "https://iqsf.pk/cfap-03-sustainability-reporting-and-assurance-by-sir-ibrahim/",
+      "says_a": "Bundle box: Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount — discounted price Rs 75,000",
+      "page_b": "https://iqsf.pk/product/cfap-1-advanced-accounting-and-financial-reporting-by-sir-murtaza-quaid/",
+      "says_b": "Cart product: CFAP-1: Advanced Accounting and Financial Reporting by Sir Murtaza Quaid (₨18,000.00)"
+    },
+    {
+      "issue": "Course page shows two different bundle prices in the same bundle box",
+      "page_a": "https://iqsf.pk/cfap-03-sustainability-reporting-and-assurance-by-sir-ibrahim/",
+      "says_a": "Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount",
+      "page_b": "https://iqsf.pk/cfap-03-sustainability-reporting-and-assurance-by-sir-ibrahim/",
+      "says_b": "Discounted price: Rs 75,000"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a single course to the cart, not the bundle",
+      "page_a": "https://iqsf.pk/cfap-04-strategic-business-finance-by-sir-taha/",
+      "says_a": "Bundle box: Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount — discounted price Rs 75,000",
+      "page_b": "https://iqsf.pk/product/cfap-1-advanced-accounting-and-financial-reporting-by-sir-murtaza-quaid/",
+      "says_b": "Cart product: CFAP-1: Advanced Accounting and Financial Reporting by Sir Murtaza Quaid (₨18,000.00)"
+    },
+    {
+      "issue": "Course page shows two different bundle prices in the same bundle box",
+      "page_a": "https://iqsf.pk/cfap-04-strategic-business-finance-by-sir-taha/",
+      "says_a": "Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount",
+      "page_b": "https://iqsf.pk/cfap-04-strategic-business-finance-by-sir-taha/",
+      "says_b": "Discounted price: Rs 75,000"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a single course to the cart, not the bundle",
+      "page_a": "https://iqsf.pk/cfap-4-business-finance-decisions-by-sir-muzzammil-munaf/",
+      "says_a": "Bundle box: Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount — discounted price Rs 75,000",
+      "page_b": "https://iqsf.pk/product/cfap-1-advanced-accounting-and-financial-reporting-by-sir-murtaza-quaid/",
+      "says_b": "Cart product: CFAP-1: Advanced Accounting and Financial Reporting by Sir Murtaza Quaid (₨18,000.00)"
+    },
+    {
+      "issue": "Course page shows two different bundle prices in the same bundle box",
+      "page_a": "https://iqsf.pk/cfap-4-business-finance-decisions-by-sir-muzzammil-munaf/",
+      "says_a": "Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount",
+      "page_b": "https://iqsf.pk/cfap-4-business-finance-decisions-by-sir-muzzammil-munaf/",
+      "says_b": "Discounted price: Rs 75,000"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/cfap-05-taxation-practice-and-planning-by-sir-murtaza/",
+      "says_a": "Fee: Rs 19,999",
+      "page_b": "https://iqsf.pk/product/cfap-5-tax-planning-and-practices-by-sir-murtaza-quaid/",
+      "says_b": "CFAP-5: Tax Planning and Practices by Sir Murtaza Quaid: ₨18,000.00"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a single course to the cart, not the bundle",
+      "page_a": "https://iqsf.pk/cfap-05-taxation-practice-and-planning-by-sir-murtaza/",
+      "says_a": "Bundle box: Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount — discounted price Rs 75,000",
+      "page_b": "https://iqsf.pk/product/cfap-1-advanced-accounting-and-financial-reporting-by-sir-murtaza-quaid/",
+      "says_b": "Cart product: CFAP-1: Advanced Accounting and Financial Reporting by Sir Murtaza Quaid (₨18,000.00)"
+    },
+    {
+      "issue": "Course page shows two different bundle prices in the same bundle box",
+      "page_a": "https://iqsf.pk/cfap-05-taxation-practice-and-planning-by-sir-murtaza/",
+      "says_a": "Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount",
+      "page_b": "https://iqsf.pk/cfap-05-taxation-practice-and-planning-by-sir-murtaza/",
+      "says_b": "Discounted price: Rs 75,000"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/cfap-06-audit-assurance-and-data-by-sir-ibrahim/",
+      "says_a": "Fee: Rs 19,999",
+      "page_b": "https://iqsf.pk/product/cfap-6-audit-assurance-and-related-services-by-sir-ibrahim/",
+      "says_b": "CFAP-6: Audit, Assurance and Related Services by Sir Ibrahim: ₨18,000.00"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a single course to the cart, not the bundle",
+      "page_a": "https://iqsf.pk/cfap-06-audit-assurance-and-data-by-sir-ibrahim/",
+      "says_a": "Bundle box: Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount — discounted price Rs 75,000",
+      "page_b": "https://iqsf.pk/product/cfap-1-advanced-accounting-and-financial-reporting-by-sir-murtaza-quaid/",
+      "says_b": "Cart product: CFAP-1: Advanced Accounting and Financial Reporting by Sir Murtaza Quaid (₨18,000.00)"
+    },
+    {
+      "issue": "Course page shows two different bundle prices in the same bundle box",
+      "page_a": "https://iqsf.pk/cfap-06-audit-assurance-and-data-by-sir-ibrahim/",
+      "says_a": "Buy CFAP Module for Rs 85,000 and get a Rs 45,000 discount",
+      "page_b": "https://iqsf.pk/cfap-06-audit-assurance-and-data-by-sir-ibrahim/",
+      "says_b": "Discounted price: Rs 75,000"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/msa-1-financial-reporting-and-assurance-professional-competence-by-sir-muhammad-ibrahim/",
+      "says_a": "Fee: Rs 15,000",
+      "page_b": "https://iqsf.pk/product/msa-1-financial-reporting-and-assurance-professional-competence-by-sir-ibrahim/",
+      "says_b": "MSA-1: Financial Reporting and Assurance Professional Competence by Sir Ibrahim: ₨18,000.00"
+    },
+    {
+      "issue": "Course page fee differs from the price of the product its 'Enroll Now' button puts in the cart",
+      "page_a": "https://iqsf.pk/msa-2-management-professional-competence-by-sir-muzzammil-munaf/",
+      "says_a": "Fee: Rs 15,000",
+      "page_b": "https://iqsf.pk/product/msa-2-management-professional-competence-by-sir-muzammil-munaf/",
+      "says_b": "MSA-2: Management Professional Competence by Sir Muzammil Munaf: ₨18,000.00"
+    },
+    {
+      "issue": "The bundle 'Enroll Now' button on this course page adds a single course to the cart, not the bundle",
+      "page_a": "https://iqsf.pk/msa-2-management-professional-competence-by-sir-muzzammil-munaf/",
+      "says_a": "Bundle box: Buy MSA Module for Rs 25,000 and get a Rs 20,000 discount — discounted price Rs 25,000",
+      "page_b": "https://iqsf.pk/product/msa-1-financial-reporting-and-assurance-professional-competence-by-sir-ibrahim/",
+      "says_b": "Cart product: MSA-1: Financial Reporting and Assurance Professional Competence by Sir Ibrahim (₨18,000.00)"
+    },
+    {
+      "issue": "Bundle details on a course page differ from the module page (total_price, discounted_price)",
+      "page_a": "https://iqsf.pk/msa-2-management-professional-competence-by-sir-muzzammil-munaf/",
+      "says_a": "headline: Buy MSA Module for Rs 25,000 and get a Rs 20,000 discount; includes: MSA-1, MSA-2; total_price: Rs 40,000; discounted_price: Rs 25,000",
+      "page_b": "https://iqsf.pk/multi-subject-assessment-msa-module/",
+      "says_b": "headline: Buy MSA Module for Rs 30,000 and get a Rs 20,000 discount; includes: MSA-1, MSA-2; total_price: Rs 50,000; discounted_price: Rs 30,000"
+    }
+  ],
+  "not_on_website": [
+    "Class timings / weekly schedule for any course",
+    "Batch or session start dates, and which exam attempt (e.g. Spring/Autumn) a course prepares for",
+    "Course duration, number of lectures or hours per course",
+    "How each course is delivered (recorded, live online, or on campus) — pages mention 'recorded lectures and live Q&A sessions', 'Live interactive lessons', 'online and hybrid programs' and a 'PURPOSE BUILD & SECURED CAMPUS', but no course page says which applies",
+    "How long access to recorded lectures lasts after enrolling",
+    "Refund policy (/refund-policy/ redirects to the home page)",
+    "Privacy policy (/privacy-policy/ redirects to the home page)",
+    "Real terms and conditions (the Terms page contains only Lorem Ipsum)",
+    "Accepted payment methods (only an easypaisa logo image appears; no text names any method) and bank/easypaisa account details",
+    "Instalment / 'flexible payment plans' details (mentioned on /faqs/ without terms)",
+    "Scholarship, concession and discount criteria and how to apply ('SCHOLARSHIPS, CONCESSIONS & DISCOUNTS' on home page has no details)",
+    "Whether fees are per course, per attempt or per month, and whether they include notes/books",
+    "What is included with a course (notes, books, tests, mock exams, Q&A sessions)",
+    "Details of the 'PROPER TESTING SYSTEM', 'ASSISTANCE IN ARTICLESHIP PLACEMENT' and 'CO CIRRICULAR ACTIVITIES & EVENTS' listed on the home page",
+    "ACCA and ICMAP course list, fees and instructors (menu items exist but have no pages)",
+    "HOC and MPT program details and fees ('MPT — Mastering Pakistan Taxation by Sir Muhammad Ali' is named on the home page with no page)",
+    "Office / campus visiting hours",
+    "Mobile app name and download link ('SOPHISTICATED & EASY TO USE APP' on home page)",
+    "How to get IQSF Portal login details and who to contact for login problems",
+    "What the free trial includes and how quickly access is given after the form",
+    "What happens after checkout (confirmation, portal access timing); checkout page fields and payment options could not be seen with an empty cart",
+    "Other branches or cities with a physical campus (home page says '250 + Cities Nationwide')",
+    "ICAP registration and exam fees, and exam dates (sent to ICAP's website)"
+  ],
+  "login_only_pages": [
+    "https://iqsf.pk/my-account/",
+    "https://iqsf.pk/my-account/lost-password/",
+    "https://iqsf.pk/dashboard/",
+    "https://iqsf-v4.techsol360.com/ (IQSF Portal, separate site)"
+  ],
+  "skipped_pages": {
+    "/programs-2/": "Older duplicate of /programs/ (not linked from the menu).",
+    "/sample-page-1/": "Leftover draft page, not linked anywhere; duplicates home page reviews and FAQs.",
+    "/blogs/": "Blog listing page: only excerpts of 4 posts; every post is included in full in blog.json.",
+    "/terms-and-conditions/": "Contains only Lorem Ipsum placeholder text, no real terms.",
+    "/courses/": "Empty page (no content).",
+    "/courses/ca/": "Empty page (no content).",
+    "/cart/": "Shopping cart, empty ('Your cart is currently empty.').",
+    "/my-account/": "Login form only.",
+    "https://iqsf.pk/product/* (27 pages)": "Old shop catalogue with old course names; used only to record the prices actually charged at checkout (see conflicts).",
+    "https://iqsf.pk/category/*, /product-category/uncategorized/, /author/yasir26563gmailcom/": "Archive listings; no unique content.",
+    "https://iqsf.pk/checkout/": "Redirects to the empty cart.",
+    "https://iqsf.pk/shop/": "'Page Not Found'.",
+    "https://iqsf.pk/sitemap.xml": "SEO spam (thousands of sneaker-keyword URLs); the real sitemap is /sitemap_index.xml."
+  },
+  "site_issues": [
+    "Hidden spam links were found and removed from the content: /about/ (fashion-wear.com.ua), CAF-01 by Sir Taha (vp-service.com.ua), CAF-01 by Sir Murtaza (star-i.com.ua), CAF-02 (tetz.com.ua), CAF-03 (energo.dn.ua), CAF-04 by Sir KFA (relaxstudio.com.ua), CAF-04 by Sir Ibrahim (paperhouse.com.ua), CAF-05 (sneakerium.com.ua), CAF-06 (evroturizm.com.ua). Together with the spam /sitemap.xml this suggests the site is compromised.",
+    "Footer 'Terms and Conditions' and some course-page module links point to a staging domain (lightslategray-mongoose-642998.hostingersite.com); these links were rewritten to iqsf.pk in the content.",
+    "Many course links on /programs/ and the home page use old URLs that redirect to the new course pages; /caf-1-financial-accounting-and-reporting-1-by-sir-mutaza-quaid/ did not respond during the crawl.",
+    "Course-page bundle boxes still link to https://iqsf.pk/bundle-page, which does not exist.",
+    "Blog posts partly describe India's CA system (ICAI, Ind AS, CA Intermediate/Final) — treat blog facts about CA structure with care.",
+    "FAQ 'What sets IQSF apart from other educational institutions?' on /faqs/ has a Lorem Ipsum answer; it was left out of faqs.json and pages.json."
+  ],
+  "student_questions": [
+    {
+      "q": "What is the fee for CAF-02 Taxation Principles and Compliance?",
+      "url": "https://iqsf.pk/caf-02-taxation-principles-and-compliance-by-sir-murtaza/"
+    },
+    {
+      "q": "CAF-01 ki fees kitni hai?",
+      "url": "https://iqsf.pk/caf-01-financial-accounting-by-sir-murtaza/"
+    },
+    {
+      "q": "How much does the full PRC module cost?",
+      "url": "https://iqsf.pk/pre-requisite-competencies-prc-module/"
+    },
+    {
+      "q": "PRC module mein kaun kaun se subjects hain?",
+      "url": "https://iqsf.pk/pre-requisite-competencies-prc-module/"
+    },
+    {
+      "q": "What is the price of the CAF Group A bundle and how much discount do I get?",
+      "url": "https://iqsf.pk/certificate-in-accounting-and-finance-group-a-module/"
+    },
+    {
+      "q": "CAF Group B module mein kaunse courses shamil hain?",
+      "url": "https://iqsf.pk/certificate-of-accounting-and-finance-group-b-module/"
+    },
+    {
+      "q": "What do I need to clear before I can appear for CAF Group B?",
+      "url": "https://iqsf.pk/certificate-of-accounting-and-finance-group-b-module/"
+    },
+    {
+      "q": "CAF Group A ke liye pehle kya clear karna zaroori hai?",
+      "url": "https://iqsf.pk/certificate-in-accounting-and-finance-group-a-module/"
+    },
+    {
+      "q": "How much is the CFAP module bundle?",
+      "url": "https://iqsf.pk/certified-finance-and-accounting-professional-cfap-module/"
+    },
+    {
+      "q": "CFAP dene ke liye kya requirement hai?",
+      "url": "https://iqsf.pk/certified-finance-and-accounting-professional-cfap-module/"
+    },
+    {
+      "q": "What is the fee for MSA-1 and MSA-2?",
+      "url": "https://iqsf.pk/multi-subject-assessment-msa-module/"
+    },
+    {
+      "q": "MSA ke liye eligibility kya hai?",
+      "url": "https://iqsf.pk/multi-subject-assessment-msa-module/"
+    },
+    {
+      "q": "Who teaches CAF-08 Audit and Assurance Essentials?",
+      "url": "https://iqsf.pk/caf-08-audit-and-assurance-essentials-by-sir-ibrahim/"
+    },
+    {
+      "q": "Tax kaun parhata hai IQSF mein?",
+      "url": "https://iqsf.pk/caf-02-taxation-principles-and-compliance-by-sir-murtaza/"
+    },
+    {
+      "q": "Who teaches CAF-04 Business Law Dynamics?",
+      "url": "https://iqsf.pk/certificate-in-accounting-and-finance-group-a-module/"
+    },
+    {
+      "q": "Is there a free trial before I pay?",
+      "url": "https://iqsf.pk/free-trial/"
+    },
+    {
+      "q": "Free trial kitne din ka hota hai?",
+      "url": "https://iqsf.pk/caf-02-taxation-principles-and-compliance-by-sir-murtaza/"
+    },
+    {
+      "q": "How do I request a free trial?",
+      "url": "https://iqsf.pk/free-trial/"
+    },
+    {
+      "q": "What is the IQSF phone number?",
+      "url": "https://iqsf.pk/contact-us/"
+    },
+    {
+      "q": "IQSF ka WhatsApp number kya hai?",
+      "url": "https://iqsf.pk/contact-us/"
+    },
+    {
+      "q": "What is IQSF's email address?",
+      "url": "https://iqsf.pk/contact-us/"
+    },
+    {
+      "q": "Where is IQSF located in Karachi?",
+      "url": "https://iqsf.pk/contact-us/"
+    },
+    {
+      "q": "IQSF ka address kya hai?",
+      "url": "https://iqsf.pk/contact-us/"
+    },
+    {
+      "q": "What is the eligibility to start CA in Pakistan?",
+      "url": "https://iqsf.pk/"
+    },
+    {
+      "q": "CA shuru karne ke liye kya qualification chahiye?",
+      "url": "https://iqsf.pk/"
+    },
+    {
+      "q": "What are the basic academic requirements for ACCA?",
+      "url": "https://iqsf.pk/"
+    },
+    {
+      "q": "ACCA exams saal mein kitni dafa hote hain?",
+      "url": "https://iqsf.pk/"
+    },
+    {
+      "q": "Who awards the CA qualification in Pakistan?",
+      "url": "https://iqsf.pk/"
+    },
+    {
+      "q": "Are scholarships available for CA students?",
+      "url": "https://iqsf.pk/"
+    },
+    {
+      "q": "Kya scholarship ya financial aid milti hai?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "Does IQSF offer flexible payment plans?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "Can I study at my own pace?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "Can I watch lectures on my mobile phone?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "Kya resources offline download ho sakte hain?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "Can international students join IQSF?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "Does IQSF provide career guidance?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "How do I enroll in a program?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "Is the online platform interactive or only recorded?",
+      "url": "https://iqsf.pk/faqs/"
+    },
+    {
+      "q": "Where can I log in to my IQSF account?",
+      "url": "https://iqsf.pk/student-registration/"
+    },
+    {
+      "q": "How can I create a student account?",
+      "url": "https://iqsf.pk/student-registration/"
+    },
+    {
+      "q": "How do I request books I need?",
+      "url": "https://iqsf.pk/resources/"
+    },
+    {
+      "q": "Who is Sir Muhammad Ibrahim?",
+      "url": "https://iqsf.pk/about/"
+    },
+    {
+      "q": "Sir Murtaza Quaid kaun hain?",
+      "url": "https://iqsf.pk/caf-02-taxation-principles-and-compliance-by-sir-murtaza/"
+    },
+    {
+      "q": "Who is Sir Muzzammil Munaf?",
+      "url": "https://iqsf.pk/msa-2-management-professional-competence-by-sir-muzzammil-munaf/"
+    },
+    {
+      "q": "How many students have IQSF served?",
+      "url": "https://iqsf.pk/"
+    },
+    {
+      "q": "Which IQSF students won gold medals?",
+      "url": "https://iqsf.pk/"
+    },
+    {
+      "q": "What topics are covered in CFAP-01 Advanced Corporate Reporting?",
+      "url": "https://iqsf.pk/cfap-01-advanced-corporate-reporting-by-sir-murtaza/"
+    },
+    {
+      "q": "CAF-02 ka course content kya hai?",
+      "url": "https://iqsf.pk/caf-02-taxation-principles-and-compliance-by-sir-murtaza/"
+    },
+    {
+      "q": "What will I learn in MSA-2 Management Professional Competence?",
+      "url": "https://iqsf.pk/msa-2-management-professional-competence-by-sir-muzzammil-munaf/"
+    },
+    {
+      "q": "Is there a demo lecture for CFAP-01?",
+      "url": "https://iqsf.pk/cfap-01-advanced-corporate-reporting-by-sir-murtaza/"
+    },
+    {
+      "q": "Which courses are in the CFAP module?",
+      "url": "https://iqsf.pk/certified-finance-and-accounting-professional-cfap-module/"
+    },
+    {
+      "q": "PRC-02 Quantitative Analysis kaun parhata hai?",
+      "url": "https://iqsf.pk/pre-requisite-competencies-prc-module/"
+    },
+    {
+      "q": "What programs does IQSF offer?",
+      "url": "https://iqsf.pk/programs/"
+    },
+    {
+      "q": "How long does CA articleship last?",
+      "url": "https://iqsf.pk/how-to-prepare-for-ca-articleship/"
+    },
+    {
+      "q": "How many hours should I study daily for CAF-01 Business Law Dynamics?",
+      "url": "https://iqsf.pk/how-to-pass-caf-01-business-law-dynamics-on-the-first-attempt/"
+    },
+    {
+      "q": "Audit paper mein common mistakes se kaise bachein?",
+      "url": "https://iqsf.pk/how-to-avoid-common-mistakes-students-make-in-audit-papers/"
+    },
+    {
+      "q": "How many subjects are there in ACCA?",
+      "url": "https://iqsf.pk/subjects-of-acca-in-pakistan-full-syllabus-guide/"
+    },
+    {
+      "q": "ACCA ki fees structure mein kya kya shamil hota hai?",
+      "url": "https://iqsf.pk/understanding-the-acca-fee-structure-made-easy/"
+    },
+    {
+      "q": "Can I earn in dollars after CA or ACCA?",
+      "url": "https://iqsf.pk/earn-in-dollars-top-destination-for-career-after-acca-ca/"
+    },
+    {
+      "q": "What makes IQSF different from other institutes?",
+      "url": "https://iqsf.pk/what-makes-iqsf-different-from-other-institutes/"
+    }
+  ]
+}

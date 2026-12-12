@@ -1,0 +1,630 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T06",
+  "order": 6,
+  "section": "B",
+  "title": "Statement of cash flows (IAS 7)",
+  "standards": [
+    "IAS 7"
+  ],
+  "est_hours": 10,
+  "learning_outcomes": [
+    "B3 (P2/T2): Prepare the statement of cash flows"
+  ],
+  "summary": "This topic covers the statement of cash flows under IAS 7: why profit and cash differ, what counts as cash and cash equivalents, and how cash flows are split into operating, investing and financing activities. It explains the direct and indirect methods, the classification choices for interest, dividends and tax, and the workings needed for PPE, investment property, tax and interest. The 2026 papers tested it as a 16-mark preparation question and a 6-mark theory question.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why cash flow information matters",
+      "content": "Profit and cash are not the same. A company can report a healthy profit and still run out of cash, for example if customers pay late, inventory builds up or large assets are bought for cash. The **statement of cash flows** shows where cash came from and where it went during the period.\n\n**Why profit and cash differ**\n\n- **Accruals**: sales on credit are income before the cash arrives; expenses are recorded when incurred, not when paid.\n- **Non-cash items**: depreciation, impairment and fair value gains change profit but not cash.\n- **Working capital**: cash tied up in inventory and receivables, or freed by delaying payments to suppliers.\n- **Capital spending**: buying PPE uses cash but appears in profit only gradually, through depreciation.\n- **Financing**: loans, share issues and dividends move cash but are not income or expenses.\n\n**How users benefit**\n\n- They can judge **liquidity and solvency**: can the company pay its debts and dividends?\n- Cash is **harder to manipulate** than profit, because it involves fewer estimates and policy choices, so it is useful for comparing companies.\n- It helps assess the **quality of earnings**: profit that does not turn into cash over time is a warning sign.\n- It helps forecast **future cash flows** and shows how the company finances its growth.\n\n**Limits of cash flow information:** it is backward-looking, and it can be improved temporarily (for example by delaying payments at year end). It also does not show profitability; users need both statements.\n\nIn Spring 2026, an MCQ tested why a business can report profit while its cash falls.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Cash, cash equivalents and the three activities",
+      "content": "**Cash** is cash in hand and demand deposits. **Cash equivalents** are short-term, highly liquid investments that are readily convertible into known amounts of cash and are subject to an insignificant risk of changes in value. As a guide, an investment qualifies only if it has a **short maturity of three months or less from the date of acquisition**. Shares are normally not cash equivalents.\n\n**Bank overdrafts** repayable on demand that form part of cash management are **included** in cash and cash equivalents (as a negative amount).\n\n**Movements between items within cash and cash equivalents** (for example moving money from a current account into a one-month deposit) are **not** cash flows.\n\n**The three activities**\n\n| Activity | Meaning | Examples |\n|---|---|---|\n| **Operating** | Main revenue-producing activities, and anything not investing or financing | Receipts from customers; payments to suppliers and staff; income tax (usually) |\n| **Investing** | Buying and selling long-term assets and investments not in cash equivalents | Buying or selling PPE, investment property or intangibles; buying shares of other entities |\n| **Financing** | Changes in the size and make-up of equity and borrowings | Issuing shares; raising or repaying loans; paying dividends (option); paying interest (option) |\n\n**Non-cash transactions** are excluded from the statement but disclosed in the notes. Examples: buying an asset with a loan from the seller, converting debt into shares, and bonus issues.\n\n**Structure of the statement:** Net cash from operating activities + Net cash used in investing activities + Net cash from/used in financing activities = Net increase/(decrease) in cash and cash equivalents. Then: + Opening cash and cash equivalents = Closing cash and cash equivalents.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Direct and indirect methods for operating cash flows",
+      "content": "IAS 7 allows **two methods** for reporting operating cash flows. Investing and financing sections are the same under both.\n\n**Direct method:** shows the main classes of **gross cash receipts and payments**:\n\n- cash received from customers,\n- cash paid to suppliers,\n- cash paid to and on behalf of employees,\n- other operating payments.\n\nIAS 7 **encourages** this method, because it shows actual sources and uses of cash and helps users forecast. The figures are found by adjusting income and expenses for working capital movements. For example: cash from customers = opening receivables + sales − closing receivables.\n\n**Indirect method:** starts with **profit before tax** and adjusts it for:\n\n- **non-cash items** (depreciation, impairment, fair value gains or losses, provisions),\n- **items that belong to investing or financing** (gains or losses on disposal, interest expense, investment income), and\n- **changes in working capital** (inventory, receivables, payables).\n\nMost companies use it, and most CAF questions ask for it. It explains **why profit differs from operating cash**.\n\n**Both methods give the same net cash from operating activities.** The direct method shows *what* the cash flows were; the indirect method shows *why* profit and cash differ.\n\n**Spring 2026 examiners' comments:** students listed the two methods without explaining the difference, left out interest and dividends received, and ignored the request in the scenario to discuss consistent presentation. When a question is set as an email or memo, answer **every** point the sender raises.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "The indirect method step by step",
+      "content": "**Reconciliation of profit before tax to cash generated from operations**\n\n| Item | Adjustment | Reason |\n|---|---|---|\n| Profit before tax | Start | |\n| Depreciation, amortisation, impairment | **Add** | Non-cash expenses |\n| Loss on disposal of PPE | **Add** | Non-cash; proceeds are shown in investing |\n| Gain on disposal of PPE | **Deduct** | As above |\n| Fair value gain on investment property | **Deduct** | Non-cash income |\n| Increase in provisions | **Add** | Expense with no cash yet |\n| Interest expense (finance cost) | **Add** | Shown separately as interest paid |\n| Investment / interest income | **Deduct** | Shown separately as received |\n| Increase in inventory | **Deduct** | Cash tied up |\n| Decrease in inventory | **Add** | Cash released |\n| Increase in trade receivables | **Deduct** | Sales not yet collected |\n| Decrease in trade receivables | **Add** | |\n| Increase in trade payables | **Add** | Costs not yet paid |\n| Decrease in trade payables | **Deduct** | |\n| **= Cash generated from operations** | | |\n\nThen deduct **interest paid** (if classified as operating) and **income tax paid**, giving **net cash from operating activities**.\n\n**Watch the working capital lines carefully**\n\n- Use **trade** payables for working capital. Payables for **PPE purchases**, interest accruals and dividends payable belong to other sections.\n- Check that receivables are taken **net** of the allowance only if the allowance change was not already adjusted elsewhere.\n\n**Autumn 2026 examiners' advice:** reconcile ledger balances (PPE, tax, interest, loans) **first**, then build the statement. Students who went line by line got depreciation wrong because their asset reconciliation was incomplete, and they mishandled payables and accruals.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Interest, dividends and taxes",
+      "content": "IAS 7 allows non-financial entities some **choice** in classifying interest and dividends, but the choice must be applied **consistently** from period to period.\n\n| Item | Possible classification |\n|---|---|\n| **Interest paid** | Operating (it enters profit) **or** financing (it is a cost of obtaining finance) |\n| **Interest received** | Operating **or** investing (a return on investments) |\n| **Dividends received** | Operating **or** investing |\n| **Dividends paid** | Financing (a cost of obtaining finance) **or** operating (to help users judge whether operations can pay dividends) |\n| **Income taxes paid** | **Operating**, unless they can be specifically identified with investing or financing activities |\n\nEach item must be **disclosed separately**.\n\n**Total interest paid includes capitalised interest.** Interest capitalised under IAS 23 is still a cash payment. It is part of interest paid (or can be shown with the asset purchase in investing, if the question says so).\n\n**Finding the cash amounts (T-account logic)**\n\n- **Interest paid** = Opening accrued interest + Interest expense (+ capitalised interest) − Closing accrued interest\n- **Tax paid** = Opening tax payable + Tax expense − Closing tax payable (include deferred tax balances only if given)\n- **Dividends paid** = Opening dividends payable + Dividends declared (from the SOCE) − Closing dividends payable\n\n**Autumn 2026 examiners' comments:** many students classified interest paid and dividends paid as operating when the question required financing. Follow the policy stated in the question. If none is stated, state your choice and apply it consistently.",
+      "source_ids": [
+        "R2",
+        "R6",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Investing activities: PPE and investment property workings",
+      "content": "The hardest numbers in a cash flow question are usually the **cash paid for PPE** and the **disposal proceeds**. Find them with an asset working.\n\n**PPE working (carrying amount)**\n\n| | Rs. |\n|---|---|\n| Opening carrying amount | X |\n| + Revaluation surplus for the year (from the SOCE / OCI) | X |\n| + Additions (**balancing figure**, or given) | X |\n| + Transfers in (for example from capital work-in-progress) | X |\n| − Depreciation for the year | (X) |\n| − Carrying amount of disposals | (X) |\n| − Impairment | (X) |\n| = Closing carrying amount | X |\n\n**Disposal proceeds** = Carrying amount disposed + Gain (or − Loss).\n\n**Non-cash additions.** If some additions were bought on credit, through a loan from the seller, or by issuing shares, deduct them from total additions to get the **cash paid**, and disclose the non-cash part.\n\n**Capital work-in-progress (CWIP).** A transfer from CWIP to buildings or plant is **not** a cash flow. Only the cash spent on CWIP during the year is an investing outflow. In Autumn 2026, students misclassified CWIP transfers.\n\n**Investment property.** Use the same working: Opening + additions − disposals ± fair value change = Closing. A **fair value gain is not cash**; deduct it in the operating reconciliation. Cash paid for additions is an investing outflow.\n\n**Journal entries help.** For example, a disposal: Dr Bank (proceeds); Dr Accumulated depreciation; Cr PPE cost; Cr Gain (or Dr Loss). Writing the entry shows which figures are cash and which are not.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Financing activities and the final statement",
+      "content": "**Financing cash flows**\n\n- **Proceeds from issuing shares**: the increase in share capital plus share premium, **excluding** bonus issues (non-cash) and net of issue costs paid.\n- **Proceeds from, or repayment of, loans**: the change in loans, after adjusting for any non-cash movements (for example a loan used directly to buy an asset).\n- **Dividends paid** (if classified as financing).\n- **Interest paid** (if classified as financing).\n\n**Bonus issues are not cash flows.** If share capital rose partly because of a bonus issue from retained earnings, exclude that part.\n\n**Layout (indirect method)**\n\n| Statement of cash flows for the year ended … | Rs. |\n|---|---|\n| **Cash flows from operating activities** | |\n| Cash generated from operations (reconciliation) | X |\n| Interest paid | (X) |\n| Income tax paid | (X) |\n| **Net cash from operating activities** | **X** |\n| **Cash flows from investing activities** | |\n| Purchase of PPE | (X) |\n| Proceeds from disposal of PPE | X |\n| Purchase of investment property | (X) |\n| Interest/dividends received | X |\n| **Net cash used in investing activities** | **(X)** |\n| **Cash flows from financing activities** | |\n| Proceeds from issue of shares | X |\n| Repayment of long-term loan | (X) |\n| Dividends paid | (X) |\n| **Net cash from/(used in) financing activities** | **X** |\n| **Net increase/(decrease) in cash and cash equivalents** | X |\n| Cash and cash equivalents at the start of the year | X |\n| **Cash and cash equivalents at the end of the year** | **X** |\n\n**Final check:** the net change must equal closing cash minus opening cash from the SOFP. If it does not, recheck the workings, especially the tax, interest and PPE accounts.\n\n**Presentation marks:** use exact headings, show outflows in brackets, and number your workings.",
+      "source_ids": [
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Cash",
+      "definition": "Cash in hand and demand deposits."
+    },
+    {
+      "term": "Cash equivalents",
+      "definition": "Short-term, highly liquid investments readily convertible into known amounts of cash with insignificant risk of value changes; usually maturing within three months of acquisition."
+    },
+    {
+      "term": "Operating activities",
+      "definition": "The main revenue-producing activities of the entity, and other activities that are not investing or financing."
+    },
+    {
+      "term": "Investing activities",
+      "definition": "Buying and disposing of long-term assets and other investments not included in cash equivalents."
+    },
+    {
+      "term": "Financing activities",
+      "definition": "Activities that change the size and make-up of the entity's equity and borrowings."
+    },
+    {
+      "term": "Direct method",
+      "definition": "Presenting operating cash flows as gross receipts and payments, such as cash from customers and cash paid to suppliers."
+    },
+    {
+      "term": "Indirect method",
+      "definition": "Presenting operating cash flows by adjusting profit before tax for non-cash items, non-operating items and working capital changes."
+    },
+    {
+      "term": "Cash generated from operations",
+      "definition": "Operating cash flow before interest and tax payments."
+    },
+    {
+      "term": "Non-cash transaction",
+      "definition": "An investing or financing transaction that does not use cash, such as an asset bought with a loan from the seller; disclosed, not shown in the statement."
+    },
+    {
+      "term": "Working capital",
+      "definition": "Current assets less current liabilities used in daily operations, mainly inventory, receivables and payables."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Indirect method reconciliation",
+      "content": "**PBT + Depreciation/impairment + Loss on disposal − Gain on disposal − FV gains + Finance cost − Investment income − Increase in inventory − Increase in receivables + Increase in payables = Cash generated from operations**",
+      "when_to_use": "Operating section, indirect method."
+    },
+    {
+      "name": "Tax paid",
+      "content": "**Tax paid = Opening tax payable + Tax expense − Closing tax payable**",
+      "when_to_use": "Operating section."
+    },
+    {
+      "name": "Interest paid",
+      "content": "**Interest paid = Opening accrued interest + Interest expense + Capitalised interest − Closing accrued interest**",
+      "when_to_use": "Operating or financing section, per the entity's policy."
+    },
+    {
+      "name": "PPE additions (carrying amount working)",
+      "content": "**Additions = Closing CA − Opening CA − Revaluation gain + Depreciation + CA of disposals + Impairment**\n\nCash paid = Additions − Non-cash additions",
+      "when_to_use": "Investing section."
+    },
+    {
+      "name": "Disposal proceeds",
+      "content": "**Proceeds = Carrying amount disposed + Gain (or − Loss)**\n\nJournal: Dr Bank; Dr Acc. depreciation; Cr PPE cost; Cr Gain / Dr Loss",
+      "when_to_use": "Investing section."
+    },
+    {
+      "name": "Cash received from customers (direct method)",
+      "content": "**Cash from customers = Opening receivables + Sales − Closing receivables** (adjust for write-offs if given)",
+      "when_to_use": "Direct method operating section."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Kashif Limited's profit before tax for 2026 is Rs. 5,400,000. It includes depreciation Rs. 1,200,000, a gain on disposal of equipment Rs. 150,000 and interest expense Rs. 300,000. Inventory increased by Rs. 400,000, trade receivables decreased by Rs. 250,000 and trade payables increased by Rs. 180,000. Interest paid was Rs. 280,000 and tax paid Rs. 1,100,000 (both classified as operating). Calculate cash generated from operations and net cash from operating activities using the indirect method.",
+      "solution_steps": [
+        "Start with PBT 5,400,000.",
+        "Add depreciation 1,200,000; deduct gain on disposal 150,000; add interest expense 300,000. Subtotal = 6,750,000.",
+        "Working capital: −400,000 (inventory up); +250,000 (receivables down); +180,000 (payables up). Net working capital effect = −400,000 + 250,000 + 180,000 = +30,000.",
+        "Cash generated from operations = 6,750,000 + 30,000 = Rs. 6,780,000.",
+        "Net cash from operating activities = 6,780,000 − 280,000 − 1,100,000 = Rs. 5,400,000.",
+        "Second check, adding all items at once: 5,400,000 + 1,200,000 − 150,000 + 300,000 − 400,000 + 250,000 + 180,000 = 6,780,000 ✓; 6,780,000 − 1,380,000 = 5,400,000 ✓."
+      ],
+      "final_answer": "Cash generated from operations Rs. 6,780,000; net cash from operating activities Rs. 5,400,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Extracts for Ghani Steel Limited (carrying amounts of PPE): 31 Dec 2025 Rs. 24,000,000; 31 Dec 2026 Rs. 30,500,000. During 2026: depreciation Rs. 3,200,000; a revaluation gain of Rs. 2,000,000 was credited to OCI; a machine with a carrying amount of Rs. 1,300,000 was sold at a loss of Rs. 300,000. Additions included a machine of Rs. 1,500,000 bought with a loan from the supplier. Calculate the cash paid for PPE and the disposal proceeds, and give the journal entries for the disposal and the loan-financed purchase.",
+      "solution_steps": [
+        "PPE working: 24,000,000 + 2,000,000 (revaluation) + additions − 3,200,000 (depreciation) − 1,300,000 (disposal) = 30,500,000. Additions = 30,500,000 − 24,000,000 − 2,000,000 + 3,200,000 + 1,300,000 = Rs. 9,000,000.",
+        "Cash paid for PPE = 9,000,000 − 1,500,000 (non-cash, loan from supplier) = Rs. 7,500,000. The Rs. 1,500,000 is disclosed as a non-cash transaction.",
+        "Disposal proceeds = carrying amount 1,300,000 − loss 300,000 = Rs. 1,000,000 (investing inflow). The loss of 300,000 is added back in the operating reconciliation.",
+        "Journal (disposal): Dr Bank 1,000,000; Dr Loss on disposal 300,000; Cr PPE (carrying amount) 1,300,000.",
+        "Journal (loan-financed purchase): Dr PPE 1,500,000; Cr Supplier loan 1,500,000. No cash moves.",
+        "Second check: 24,000,000 + 2,000,000 + 9,000,000 − 3,200,000 − 1,300,000 = 30,500,000 ✓."
+      ],
+      "final_answer": "Cash paid for PPE Rs. 7,500,000 (investing outflow); disposal proceeds Rs. 1,000,000 (investing inflow); Rs. 1,500,000 non-cash addition disclosed.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Mehran Limited, statements of financial position at 31 December (Rs. '000), 2026 / 2025:\nPPE 48,000 / 40,000; Investment property 9,000 / 8,000; Inventory 7,500 / 6,000; Trade receivables 5,200 / 5,800; Cash 2,350 / 1,200.\nShare capital 20,000 / 15,000; Share premium 6,000 / 3,000; Revaluation surplus 3,000 / 1,000; Retained earnings 26,500 / 22,300; Long-term loan 10,000 / 14,000; Trade payables 4,800 / 4,200; Accrued interest 150 / 200; Tax payable 1,600 / 1,300.\n2026 information: profit before tax 9,000 (after interest expense 1,100, depreciation 4,500, a gain on PPE disposal of 600 and a fair value gain on investment property of 1,000); tax expense 1,800; dividends paid 3,000; PPE with a carrying amount of 2,000 was sold; PPE was revalued upwards by 2,000; no investment property was bought or sold. Interest paid and dividends paid are classified as financing.\nPrepare the statement of cash flows (indirect method), with key journal entries.",
+      "solution_steps": [
+        "Operating: 9,000 + depreciation 4,500 − gain 600 − FV gain 1,000 + interest expense 1,100 = 13,000. Working capital: inventory −1,500; receivables +600; payables +600. Cash generated from operations = 12,700.",
+        "Tax paid = 1,300 + 1,800 − 1,600 = 1,500 (journal: Dr Tax payable 1,500; Cr Bank 1,500). Net cash from operating activities = 12,700 − 1,500 = 11,200.",
+        "PPE: 40,000 + 2,000 (revaluation) + additions − 4,500 − 2,000 = 48,000, so additions = 12,500. Disposal proceeds = 2,000 + 600 = 2,600 (journal: Dr Bank 2,600; Cr PPE 2,000; Cr Gain 600). Revaluation journal: Dr PPE 2,000; Cr Revaluation surplus 2,000 (non-cash). Net cash used in investing = −12,500 + 2,600 = (9,900).",
+        "Financing: shares issued = (20,000 + 6,000) − (15,000 + 3,000) = 8,000; loan repaid = 14,000 − 10,000 = (4,000); interest paid = 200 + 1,100 − 150 = (1,150); dividends paid (3,000). Net cash used in financing = (150).",
+        "Net increase in cash = 11,200 − 9,900 − 150 = 1,150. Opening cash 1,200 + 1,150 = closing cash 2,350 ✓.",
+        "Second check, retained earnings: 22,300 + profit after tax (9,000 − 1,800 = 7,200) − dividends 3,000 = 26,500 ✓. Investment property: 8,000 + 1,000 FV gain = 9,000, so there is no cash flow ✓."
+      ],
+      "final_answer": "Net cash from operating activities Rs. 11,200,000; used in investing (Rs. 9,900,000); used in financing (Rs. 150,000); net increase Rs. 1,150,000, taking cash from Rs. 1,200,000 to Rs. 2,350,000.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Building the statement line by line without reconciling the ledger balances first.",
+      "correct_way": "Do T-account workings for PPE, tax, interest, loans and equity before writing the statement."
+    },
+    {
+      "mistake": "Treating a CWIP transfer or a revaluation as a cash flow.",
+      "correct_way": "Transfers and revaluations are non-cash; only cash spent is an investing outflow."
+    },
+    {
+      "mistake": "Classifying interest paid and dividends paid as operating when the question requires financing.",
+      "correct_way": "Follow the policy given in the question and apply it consistently; state the choice if none is given."
+    },
+    {
+      "mistake": "Using the tax expense or interest expense instead of the cash paid.",
+      "correct_way": "Adjust each for opening and closing payables or accruals."
+    },
+    {
+      "mistake": "Getting working capital signs wrong (for example adding an increase in receivables).",
+      "correct_way": "An increase in an asset uses cash (deduct); an increase in a liability saves cash (add)."
+    },
+    {
+      "mistake": "Forgetting to deduct the fair value gain on investment property, or forgetting to add back a loss on disposal.",
+      "correct_way": "Remove every non-cash income or expense item from profit before tax."
+    },
+    {
+      "mistake": "Including bonus issues or non-cash asset purchases in the cash flows.",
+      "correct_way": "Exclude them, and disclose significant non-cash transactions in a note."
+    },
+    {
+      "mistake": "Using wrong or missing section headings.",
+      "correct_way": "Use the three IAS 7 headings and show net cash for each section."
+    }
+  ],
+  "exam_tips": [
+    "Make the final cash change agree with the SOFP cash balances; it is a built-in check.",
+    "Do the PPE working first; depreciation, disposals and revaluations drive several lines of the statement.",
+    "In theory questions written as emails or memos, answer every request in the email (the Spring 2026 question had a 20% pass rate partly because students skipped parts).",
+    "Learn the classification options for interest, dividends and tax; they appear often in MCQs and theory.",
+    "Brackets for outflows and clear subtotals earn presentation marks.",
+    "Autumn 2026 cash flow question: 59% pass. It is very scoreable if your workings are organised."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is a cash equivalent?",
+      "options": [
+        "Inventory",
+        "Trade receivables",
+        "A deposit maturing within three months of acquisition",
+        "Shares held as a long-term investment"
+      ],
+      "answer": 2,
+      "explanation": "A short-term, highly liquid deposit maturing within three months is a cash equivalent. Inventory and receivables are working capital, and long-term shares carry value risk.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Cash paid to buy a new machine is classified as:",
+      "options": [
+        "Investing",
+        "Operating",
+        "Financing",
+        "Not a cash flow"
+      ],
+      "answer": 0,
+      "explanation": "Buying long-term assets is an investing activity. It is not part of operations or financing, and it is a real cash payment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Under the indirect method, depreciation is:",
+      "options": [
+        "Deducted from profit",
+        "Added back to profit",
+        "Shown in investing activities",
+        "Ignored"
+      ],
+      "answer": 1,
+      "explanation": "Depreciation reduced profit but used no cash, so it is added back. It is not deducted, it is not an investing flow, and ignoring it would understate operating cash.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Cash received from issuing ordinary shares is classified as:",
+      "options": [
+        "Operating",
+        "Investing",
+        "Not a cash flow",
+        "Financing"
+      ],
+      "answer": 3,
+      "explanation": "Issuing shares changes the entity's equity, so it is a financing activity. It is a real inflow, and it is neither operating nor investing.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "In the indirect method, an increase in trade receivables during the year is:",
+      "options": [
+        "Added to profit",
+        "Shown as an investing outflow",
+        "Ignored",
+        "Deducted from profit"
+      ],
+      "answer": 3,
+      "explanation": "More receivables means sales have not yet been collected, so profit is higher than cash and the increase is deducted. It is not added, it is not an investing flow, and it cannot be ignored.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "For a non-financial entity, how may interest paid be classified under IAS 7?",
+      "options": [
+        "Only as investing",
+        "As operating or financing",
+        "Only as operating",
+        "It is never shown"
+      ],
+      "answer": 1,
+      "explanation": "IAS 7 allows interest paid to be operating or financing, applied consistently. It is not investing, it is not restricted to operating, and it must be shown separately.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Tax payable was Rs. 800,000 at the start of the year and Rs. 900,000 at the end. The tax expense for the year was Rs. 1,500,000. What was the tax paid?",
+      "options": [
+        "Rs. 1,500,000",
+        "Rs. 1,600,000",
+        "Rs. 1,400,000",
+        "Rs. 700,000"
+      ],
+      "answer": 2,
+      "explanation": "800,000 + 1,500,000 − 900,000 = Rs. 1,400,000. Rs. 1,500,000 is the expense, Rs. 1,600,000 reverses the balances, and Rs. 700,000 nets the balances wrongly.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A gain on disposal of Rs. 200,000 is included in profit before tax. Under the indirect method:",
+      "options": [
+        "It is deducted from profit, and the sale proceeds are shown in investing activities",
+        "It is added to profit",
+        "It is shown in financing activities",
+        "It is shown as an operating inflow"
+      ],
+      "answer": 0,
+      "explanation": "The gain is not an operating cash flow; the whole proceeds are an investing inflow, so the gain is deducted from profit. Adding it, or putting it in financing or operating, would count it wrongly.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A company made a good profit, but its cash balance fell during the year. Which of the following could explain this?",
+      "options": [
+        "A high depreciation charge",
+        "A decrease in inventory",
+        "A large purchase of PPE paid in cash",
+        "An increase in trade payables"
+      ],
+      "answer": 2,
+      "explanation": "Buying PPE for cash uses cash but reduces profit only gradually through depreciation. Depreciation is non-cash. Lower inventory and higher payables both increase cash.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "PPE (carrying amount) was Rs. 15m at the start of the year and Rs. 18m at the end. Depreciation was Rs. 2.5m, a disposal had a carrying amount of Rs. 1m, and a revaluation gain of Rs. 1.5m was recognised. What were the PPE additions?",
+      "options": [
+        "Rs. 6,500,000",
+        "Rs. 5,000,000",
+        "Rs. 3,000,000",
+        "Rs. 3,500,000"
+      ],
+      "answer": 1,
+      "explanation": "Additions = 18 − 15 − 1.5 + 2.5 + 1 = Rs. 5.0m. Rs. 6.5m ignores the revaluation. Rs. 3m is just the change in carrying amount. Rs. 3.5m leaves out the disposal and treats the revaluation wrongly.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Accrued interest was Rs. 120,000 at the start of the year and Rs. 80,000 at the end. The interest expense in profit or loss was Rs. 900,000, and a further Rs. 150,000 of interest was capitalised into a qualifying asset. What was the total interest paid?",
+      "options": [
+        "Rs. 1,090,000",
+        "Rs. 940,000",
+        "Rs. 860,000",
+        "Rs. 1,030,000"
+      ],
+      "answer": 0,
+      "explanation": "120,000 + 900,000 + 150,000 − 80,000 = Rs. 1,090,000. Rs. 940,000 leaves out the capitalised interest, Rs. 860,000 also reverses the accrual movement, and Rs. 1,030,000 leaves out the opening accrual adjustment.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Profit before tax is Rs. 3,000,000. Depreciation is Rs. 700,000, interest expense Rs. 200,000 and loss on disposal Rs. 100,000. Inventory rose by Rs. 400,000, receivables fell by Rs. 150,000 and trade payables fell by Rs. 250,000. What is the cash generated from operations?",
+      "options": [
+        "Rs. 3,900,000",
+        "Rs. 3,300,000",
+        "Rs. 4,000,000",
+        "Rs. 3,500,000"
+      ],
+      "answer": 3,
+      "explanation": "3,000,000 + 700,000 + 200,000 + 100,000 − 400,000 + 150,000 − 250,000 = Rs. 3,500,000. The other answers get the working capital signs wrong or leave out the interest add-back.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Your CEO emails: 'Our auditors say there are two ways to report operating cash flows, and that interest, dividends and tax can be shown in different places. Please explain briefly.' Reply by email.",
+      "model_answer": "**To:** CEO **From:** Finance **Subject:** Operating cash flows and classification\n\nDear Sir,\n\n**Direct and indirect methods.** The **direct method** shows the main gross cash receipts and payments, such as cash from customers and cash paid to suppliers and employees. IAS 7 encourages it because it shows the actual sources of cash. The **indirect method** starts from profit before tax and adjusts for non-cash items (such as depreciation), non-operating items and working capital changes. It explains why profit differs from cash. Both give the same net operating cash flow.\n\n**Classification choices.** **Interest paid** may be shown as operating (it is part of profit) or financing (a cost of raising finance). **Interest and dividends received** may be operating or investing. **Dividends paid** may be financing, or operating to show whether operations can fund dividends. **Income tax paid** is operating unless it can be linked specifically to investing or financing activities. Whatever we choose must be disclosed separately and applied consistently every year.\n\nRegards, Finance",
+      "marking_points": [
+        {
+          "point": "Direct method explained",
+          "marks": 1
+        },
+        {
+          "point": "Indirect method explained, and same net result",
+          "marks": 1
+        },
+        {
+          "point": "Interest paid: operating or financing",
+          "marks": 1
+        },
+        {
+          "point": "Interest/dividends received: operating or investing",
+          "marks": 1
+        },
+        {
+          "point": "Dividends paid: financing or operating",
+          "marks": 1
+        },
+        {
+          "point": "Tax operating unless specifically identifiable; consistency and separate disclosure",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Explain why a profitable company may have a cash shortage, and explain how the statement of cash flows helps users.",
+      "model_answer": "**Reasons profit and cash differ**\n1. **Accruals**: credit sales are recorded before cash is collected, and expenses are recorded when incurred, not when paid.\n2. **Non-cash items**: depreciation, impairment and fair value changes affect profit but not cash.\n3. **Working capital**: growth in inventory and receivables ties up cash, while paying suppliers faster uses cash.\n4. **Capital expenditure**: buying PPE uses large amounts of cash at once, but it reduces profit only gradually through depreciation.\n5. **Financing flows**: loan repayments and dividends use cash but are not expenses.\n\n**Usefulness of the statement of cash flows**\n6. It shows **liquidity**: whether the company can pay its debts, interest and dividends.\n7. Cash figures involve fewer estimates and policy choices, so they are **harder to manipulate** and easier to compare between companies.\n8. It helps users judge the **quality of earnings** and forecast future cash flows: profit that is regularly not turned into cash is a warning sign.",
+      "marking_points": [
+        {
+          "point": "Accrual accounting",
+          "marks": 1
+        },
+        {
+          "point": "Non-cash items",
+          "marks": 1
+        },
+        {
+          "point": "Working capital movements",
+          "marks": 1
+        },
+        {
+          "point": "Capital expenditure",
+          "marks": 1
+        },
+        {
+          "point": "Financing flows (loan repayments and dividends)",
+          "marks": 1
+        },
+        {
+          "point": "Assessing liquidity and solvency",
+          "marks": 1
+        },
+        {
+          "point": "Less affected by estimates; comparability",
+          "marks": 1
+        },
+        {
+          "point": "Quality of earnings and forecasting",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 12,
+      "difficulty": "hard",
+      "question": "Data for Raza Packaging Limited, 31 December (Rs. '000), 2026 / 2025:\nPPE 26,000 / 20,000; Inventory 4,000 / 3,500; Receivables 3,000 / 3,400; Cash 900 / 500.\nShare capital 12,000 / 10,000; Retained earnings 13,550 / 8,300; Loan 5,000 / 6,000; Trade payables 2,800 / 2,600; Tax payable 550 / 500.\n2026: profit before tax 7,500, after interest expense 600 (all paid), depreciation 3,000 and a loss on disposal of 200. PPE with a carrying amount of 1,200 was sold. Tax expense 1,250. Dividends paid 1,000. Interest paid is classified as operating; dividends paid as financing.\nPrepare the statement of cash flows (indirect method).",
+      "model_answer": "| Rs. '000 | |\n|---|---|\n| Profit before tax | 7,500 |\n| Depreciation | 3,000 |\n| Loss on disposal | 200 |\n| Interest expense | 600 |\n| Increase in inventory | (500) |\n| Decrease in receivables | 400 |\n| Increase in payables | 200 |\n| **Cash generated from operations** | **11,400** |\n| Interest paid | (600) |\n| Tax paid (500 + 1,250 − 550) | (1,200) |\n| **Net cash from operating activities** | **9,600** |\n| Purchase of PPE (W1) | (10,200) |\n| Disposal proceeds (1,200 − 200) | 1,000 |\n| **Net cash used in investing activities** | **(9,200)** |\n| Issue of shares (12,000 − 10,000) | 2,000 |\n| Loan repaid (6,000 − 5,000) | (1,000) |\n| Dividends paid | (1,000) |\n| **Net cash from financing activities** | **–** |\n| **Net increase in cash** | **400** |\n| Opening cash | 500 |\n| **Closing cash** | **900** |\n\nW1: 20,000 + additions − 3,000 − 1,200 = 26,000, so additions = 10,200.",
+      "marking_points": [
+        {
+          "point": "Add-backs: depreciation, loss and interest",
+          "marks": 1
+        },
+        {
+          "point": "Inventory adjustment (500)",
+          "marks": 1
+        },
+        {
+          "point": "Receivables adjustment +400",
+          "marks": 1
+        },
+        {
+          "point": "Payables adjustment +200",
+          "marks": 1
+        },
+        {
+          "point": "Interest paid (600) in operating",
+          "marks": 1
+        },
+        {
+          "point": "Tax paid (1,200)",
+          "marks": 1
+        },
+        {
+          "point": "PPE purchases working 10,200",
+          "marks": 2
+        },
+        {
+          "point": "Disposal proceeds 1,000",
+          "marks": 1
+        },
+        {
+          "point": "Shares 2,000 and loan repayment (1,000)",
+          "marks": 1
+        },
+        {
+          "point": "Dividends paid (1,000) in financing",
+          "marks": 1
+        },
+        {
+          "point": "Net change 400 reconciled to cash balances",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Why is the company making profit but has no cash?",
+    "Direct vs indirect method: which one do I use in the exam?",
+    "Do I add or subtract an increase in receivables?",
+    "Where does interest paid go, operating or financing?",
+    "How do I find the cash paid for PPE when it isn't given?",
+    "Is a revaluation a cash flow?",
+    "How do I work out tax paid?",
+    "Is a bank overdraft part of cash and cash equivalents?",
+    "What do I do with the fair value gain on investment property?",
+    "My net cash flow doesn't match the change in cash. Help!"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6",
+      "marks": 6,
+      "what_was_tested": "Theory in email format: direct versus indirect method, alternative classification of interest, dividends and taxes, and consistent presentation (20% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(x)",
+      "marks": 1,
+      "what_was_tested": "MCQ on profit versus cash position (one of the weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7",
+      "marks": 16,
+      "what_was_tested": "Statement of cash flows, indirect method, including PPE, investment property, interest, dividends and tax (59% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "IFRS 18 amends IAS 7 for periods starting on or after 1 January 2027, including the starting point of the indirect method (operating profit) and the classification of interest and dividends for many entities. This file follows the IAS 7 options as tested in the 2026 CAF 1 papers; check ICAP's examinable editions document for Spring 2027.",
+    "The three-month guide for cash equivalents and the classification options in S5 are written from general knowledge of IAS 7 and were not checked against the standard's text in this session.",
+    "The time and pass-rate figures are taken from the 2026 examiners' comments as extracted.",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

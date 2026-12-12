@@ -1,0 +1,522 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T21",
+  "order": 21,
+  "section": "D",
+  "title": "Review engagements (ISRE 2400)",
+  "standards": [
+    "ISRE 2400"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "D.f.1 (P1/T1): Discuss the concept and scope of a review engagement",
+    "D.f.2 (P1/T1): Explain the difference between an audit and a review engagement",
+    "D.f.3 (P1/T1): Discuss the procedures to be performed by the practitioner in a review engagement"
+  ],
+  "summary": "This topic covers engagements to review historical financial statements under ISRE 2400 (Revised): the objective and limited assurance, the differences from an audit, acceptance preconditions and terms, inquiry and analytical procedures, additional procedures when a possible material misstatement is found, written representations, and the review report with its negative-form conclusion and modified conclusions. Autumn 2026 tested review inquiries in an MCQ.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What a review engagement is",
+      "content": "A **review engagement** under **ISRE 2400 (Revised)** is an engagement to review **historical financial statements**, in which the practitioner obtains **limited assurance** (D.f.1).\n\n**Objective:** to obtain **limited assurance**, mainly by performing **inquiry** and **analytical procedures**, about whether the FS as a whole are free from material misstatement, so that the practitioner can express a **conclusion** on whether anything has come to their attention that causes them to believe the FS are not prepared, in all material respects, in line with the framework.\n\n**Who performs it?** ISRE 2400 applies when the practitioner is **not the auditor** of the entity. When the entity's own auditor reviews **interim** financial information, a separate standard applies (ISRE 2410).\n\n**Typical users and reasons**\n\n- Smaller entities that are **exempt from audit** but whose banks or investors want some independent assurance.\n- Lenders requiring a review as a **loan condition**.\n- A cheaper and quicker alternative to an audit, where a lower level of assurance is acceptable.\n\n**Elements (as for any assurance engagement):** a three-party relationship (practitioner, responsible party, intended users), an appropriate **subject matter** (the FS), suitable **criteria** (the financial reporting framework), sufficient appropriate **evidence**, and a written **report**.\n\n**Ethics and quality:** the practitioner complies with relevant ethical requirements (including **independence**), applies **professional skepticism** and **judgement**, and works under the firm's quality management system.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Audit versus review",
+      "content": "The syllabus requires students to **explain the differences** between an audit and a review (D.f.2).\n\n| Aspect | Audit (ISAs) | Review (ISRE 2400) |\n|---|---|---|\n| **Level of assurance** | **Reasonable** (high, not absolute) | **Limited** (meaningful, but lower) |\n| **Main procedures** | Risk assessment; tests of controls; substantive procedures (inspection, observation, confirmation, recalculation, reperformance, analytics, inquiry) | Mainly **inquiry** and **analytical procedures** |\n| **Understanding of internal control** | Required for risk assessment; controls may be tested | Understanding of the entity, but controls are **not tested** |\n| **Response to risk** | Detailed responses to assessed risks at assertion level | Procedures focus on areas where material misstatements are **likely** |\n| **Opinion or conclusion** | **Positive** opinion: \"the FS **give** a true and fair view\" | **Negative** conclusion: \"**nothing has come to our attention** that causes us to believe the FS do not…\" |\n| **Evidence** | More persuasive and extensive | Less extensive |\n| **Cost and time** | Higher | Lower |\n| **Risk of an inappropriate conclusion** | Low (acceptably low) | Higher than in an audit |\n\n**Key point:** a review is **not an audit**. The practitioner does **not** obtain evidence about every material assertion, and cannot detect all material misstatements. The report must make clear that an audit was **not** performed and that **no audit opinion** is expressed.\n\n**Exam tip:** when asked to compare, always cover **assurance level**, **procedures**, and **form of conclusion**, with the wording of each.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Acceptance and agreeing the terms",
+      "content": "**Preconditions for acceptance**\n\nThe practitioner accepts a review engagement only if:\n\n- there is a **rational purpose**,\n- the practitioner expects to be able to obtain the evidence needed,\n- the financial reporting framework is **acceptable**, and\n- management **acknowledges its responsibilities** for:\n  - preparing the FS in line with the framework (including fair presentation where relevant),\n  - **internal control** needed to prepare FS free from material misstatement, and\n  - giving the practitioner **access** to all relevant information, additional information requested, and **unrestricted access** to people in the entity.\n\n**Do not accept if:**\n\n- management or TCWG impose a **limitation** on the scope that the practitioner believes will lead to a **disclaimer**,\n- the practitioner is not satisfied about the **integrity** of management, or\n- the practitioner cannot meet the **ethical** requirements.\n\n**Engagement letter**\n\nThe terms are agreed in writing, including:\n\n- the **intended use and distribution** of the FS,\n- the applicable **framework**,\n- the **objective and scope** of the review,\n- the **responsibilities** of the practitioner and of management,\n- a statement that the engagement is **not an audit** and that the practitioner will not express an audit opinion, and\n- the expected **form and content of the report**.\n\n**Recurring engagements:** the practitioner considers whether circumstances (for example a change in management or ownership) require **revising** the terms.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Procedures in a review engagement",
+      "content": "The practitioner designs and performs **inquiry and analytical procedures** that address **all material items** in the FS, focusing on areas where material misstatements are **likely to arise** (D.f.3).\n\n**Understanding the entity:** industry, regulation, ownership, governance, the financial reporting framework, accounting systems and records.\n\n**Materiality** is determined for the FS as a whole and applied in designing procedures and evaluating results.\n\n**Inquiries of management and others**, for example about:\n\n- how management makes **significant accounting estimates**,\n- the identification of **related parties** and **related party transactions**, including their purpose,\n- **significant, unusual or complex** transactions, events or matters,\n- **fraud**, suspected fraud, and non-compliance with laws,\n- **subsequent events**,\n- **going concern** issues,\n- material **commitments**, contractual obligations or contingencies, and\n- material non-monetary transactions.\n\n**Analytical procedures**, for example:\n\n- comparing current figures with **prior periods**, **budgets** and **industry** data,\n- analysing **ratios** (gross margin, receivable days, inventory days, current ratio), and\n- investigating **unexpected** fluctuations or relationships.\n\n**Other procedures:** reconciling the FS to the **accounting records**; reading **minutes**; obtaining **written representations** from management.\n\n**Autumn 2026 Q1(v) (1 mark):** an MCQ on the **inquiries** a practitioner makes in a review, including about **related party and unusual transactions**.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Additional procedures and written representations",
+      "content": "**When the practitioner becomes aware of a matter**\n\nIf the practitioner becomes aware of a matter that causes them to believe the FS **may be materially misstated**, they design and perform **additional procedures** sufficient to be able to:\n\n- conclude that the matter is **not likely** to cause the FS as a whole to be materially misstated, or\n- determine that the matter **causes** the FS as a whole to be materially misstated.\n\n**Example:** analytical procedures show that receivable days have doubled while sales are flat. Inquiry suggests a major customer is in difficulty. The practitioner should perform additional procedures, such as reviewing **after-date receipts**, correspondence with the customer, and management's **impairment** assessment.\n\n**Going concern and subsequent events** are considered through inquiry. If the practitioner becomes aware of events that may cast doubt on going concern, additional procedures follow.\n\n**Written representations**\n\nThe practitioner requests written representations that management has:\n\n- fulfilled its responsibilities for preparing the FS,\n- provided all relevant information and access,\n- recorded and reflected **all transactions**, and\n- disclosed related parties, fraud, non-compliance, going concern matters, subsequent events, and commitments.\n\nThe representations are dated **as near as practicable to, but not after**, the date of the practitioner's report.\n\n**If management refuses** or the representations are unreliable, the practitioner considers the effect on the report, which may lead to a **disclaimer** of conclusion, or withdrawal from the engagement.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "The review report",
+      "content": "**Forming the conclusion:** the practitioner evaluates whether the evidence obtained gives **limited assurance**, and whether anything has come to their attention that the FS are not prepared, in all material respects, in line with the framework.\n\n**Main elements of the report**\n\n- Title (\"Independent Practitioner's **Review** Report\") and addressee.\n- Introductory paragraph identifying the FS reviewed.\n- Management's responsibilities.\n- The practitioner's responsibilities: a review under ISRE 2400; **limited assurance**; procedures primarily of **inquiry and analytical procedures**; a statement that the procedures are **substantially less** than an audit and that the practitioner does **not express an audit opinion**.\n- The **conclusion**, then signature, date and location.\n\n**Types of conclusion**\n\n| Situation | Conclusion |\n|---|---|\n| Nothing has come to the practitioner's attention | **Unmodified** (negative form): \"Based on our review, **nothing has come to our attention** that causes us to believe the FS do not give a true and fair view…\" |\n| Material misstatement, **not pervasive** | **Qualified** conclusion: \"Except for the effects of…\" |\n| Material misstatement, **pervasive** | **Adverse** conclusion |\n| Unable to obtain sufficient evidence, material (and possibly pervasive) | **Qualified** conclusion or **disclaimer** of conclusion |\n\n**Emphasis of Matter and Other Matter** paragraphs may also be used, as in audit reports.\n\n**Remember the wording:** an audit says the FS **\"give\"** a true and fair view; a review says **\"nothing has come to our attention\"** that they **do not**.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Review engagement",
+      "definition": "An engagement to review historical FS in which the practitioner obtains limited assurance, mainly through inquiry and analytical procedures."
+    },
+    {
+      "term": "ISRE 2400 (Revised)",
+      "definition": "The standard for engagements to review historical financial statements, used by a practitioner who is not the entity's auditor."
+    },
+    {
+      "term": "Limited assurance",
+      "definition": "A meaningful but lower level of assurance than an audit, expressed as a conclusion in negative form."
+    },
+    {
+      "term": "Negative assurance",
+      "definition": "A conclusion that nothing has come to the practitioner's attention that the FS are not prepared in line with the framework."
+    },
+    {
+      "term": "Inquiry",
+      "definition": "Seeking information from knowledgeable people inside or outside the entity; a main review procedure."
+    },
+    {
+      "term": "Analytical procedures",
+      "definition": "Evaluating financial information through relationships among data; a main review procedure."
+    },
+    {
+      "term": "Additional procedures",
+      "definition": "Further work performed when a matter suggests the FS may be materially misstated."
+    },
+    {
+      "term": "Modified conclusion",
+      "definition": "A qualified or adverse conclusion, or a disclaimer of conclusion, in a review report."
+    },
+    {
+      "term": "ISRE 2410",
+      "definition": "The standard for reviews of interim financial information performed by the entity's own auditor."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Audit vs review: three key differences",
+      "content": "**Assurance**: reasonable vs limited\n**Procedures**: full range vs mainly inquiry and analytics\n**Report**: positive opinion ('give a true and fair view') vs negative conclusion ('nothing has come to our attention')",
+      "when_to_use": "Comparison questions."
+    },
+    {
+      "name": "Review conclusions",
+      "content": "No issues → unmodified (negative form)\n\nMaterial, not pervasive misstatement → qualified\n\nMaterial and pervasive misstatement → adverse\n\nUnable to obtain evidence → qualified or disclaimer",
+      "when_to_use": "Review reports."
+    },
+    {
+      "name": "Review procedure plan",
+      "content": "1. Understand the entity\n2. Set materiality\n3. Inquiries (estimates, related parties, unusual transactions, fraud, going concern, subsequent events)\n4. Analytical procedures (prior year, budget, ratios)\n5. Reconcile FS to records\n6. Additional procedures if needed\n7. Written representations\n8. Conclude and report",
+      "when_to_use": "Designing a review."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Mr. Hamid, the owner of Hamid Traders (Private) Limited, says: \"My bank wants a review of our financial statements. A review is the same as an audit, but cheaper, so the bank will get the same comfort.\" Spot the issue, explain why, and state what the practitioner should do.",
+      "solution_steps": [
+        "Issue: Mr. Hamid misunderstands the nature of a review. It is not the same as an audit.",
+        "Why: a review gives only limited assurance, using mainly inquiry and analytical procedures; it does not test controls or obtain detailed evidence. The conclusion is in negative form, not a positive opinion. The bank will get less comfort than from an audit.",
+        "Action: explain the differences to Mr. Hamid, and confirm with him (and if possible the bank) that a review meets the bank's needs. Set out in the engagement letter that the engagement is not an audit and no audit opinion will be expressed."
+      ],
+      "final_answer": "The owner is confusing a review with an audit. The practitioner should explain limited assurance and the negative conclusion, check that a review meets the bank's purpose, and record this in the engagement letter.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "During a review of Noor Pharma (Private) Limited, analytical procedures show that gross margin rose from 25% to 38% while sales volumes were flat. Management says it is \"due to better purchasing\". Spot the issue, explain why it matters, and state the action.",
+      "solution_steps": [
+        "Issue: an unexpected and large increase in margin, with an unconvincing explanation.",
+        "Why: it may indicate a material misstatement, for example overstated closing inventory, unrecorded purchases, cut-off errors, or fictitious sales. In a review, a matter that suggests a possible material misstatement requires additional procedures.",
+        "Action: inquire further about purchase prices and supplier terms, and corroborate with supplier invoices; perform additional procedures on inventory valuation and cut-off; review after-date purchase invoices for unrecorded liabilities; consider the reliability of management's explanations.",
+        "Conclusion: if the additional procedures show a material misstatement that management will not correct, modify the conclusion (qualified, or adverse if pervasive)."
+      ],
+      "final_answer": "An unexplained margin increase is a matter suggesting possible material misstatement: perform additional procedures (purchase prices, inventory, cut-off) and modify the conclusion if a material misstatement is confirmed.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "At the end of a review of Zafar Builders (Private) Limited, management refuses to provide written representations about related parties and going concern. In addition, an inquiry revealed a loan of Rs. 40m to a director's company that has not been disclosed (materiality Rs. 8m). Spot the issues, explain them, and state the effect on the review report.",
+      "solution_steps": [
+        "Issue 1: refusal of written representations. Representations are required evidence in a review; the refusal also raises doubts about management's integrity and about the reliability of other inquiry responses, which are the main evidence in a review.",
+        "Action: discuss with management; reassess integrity; consider the effect on the conclusion. If the evidence is insufficient and the possible effects are pervasive, a disclaimer of conclusion is likely; withdrawal may also be considered where possible.",
+        "Issue 2: an undisclosed related party loan of Rs. 40m. This is above materiality and is material by nature (related party, director). It is a material misstatement of disclosure.",
+        "Action: request disclosure; if refused, it would lead to a qualified conclusion (not pervasive on its own).",
+        "Overall: because the refused representations undermine the whole review, a disclaimer of conclusion is likely, with the basis section also describing the related party disclosure misstatement."
+      ],
+      "final_answer": "Refused representations make the evidence insufficient and question integrity (likely disclaimer); the undisclosed Rs. 40m related party loan is a material disclosure misstatement, also described in the report.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying a review gives the same assurance as an audit.",
+      "correct_way": "A review gives limited assurance only."
+    },
+    {
+      "mistake": "Writing an audit-style positive opinion in a review report.",
+      "correct_way": "Use the negative form: 'nothing has come to our attention'."
+    },
+    {
+      "mistake": "Listing tests of controls or detailed substantive testing as review procedures.",
+      "correct_way": "Review procedures are mainly inquiry and analytical procedures, plus additional procedures when needed."
+    },
+    {
+      "mistake": "Ignoring matters that suggest possible material misstatement.",
+      "correct_way": "Perform additional procedures until a conclusion can be reached."
+    },
+    {
+      "mistake": "Forgetting written representations in a review.",
+      "correct_way": "They are required, as in an audit."
+    }
+  ],
+  "exam_tips": [
+    "For 'difference between audit and review', compare assurance, procedures and report wording.",
+    "For procedure questions, give specific inquiries and analytical procedures tied to the scenario.",
+    "Quote the negative conclusion wording accurately.",
+    "Autumn 2026 tested inquiries about related party and unusual transactions in an MCQ."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A review engagement under ISRE 2400 provides:",
+      "options": [
+        "Reasonable assurance",
+        "Limited assurance",
+        "Absolute assurance",
+        "No assurance"
+      ],
+      "answer": 1,
+      "explanation": "A review gives limited assurance. Reasonable assurance is for audits; no assurance is for compilations or agreed-upon procedures.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The main procedures in a review engagement are:",
+      "options": [
+        "Tests of controls",
+        "External confirmations",
+        "Inventory count attendance",
+        "Inquiry and analytical procedures"
+      ],
+      "answer": 3,
+      "explanation": "ISRE 2400 relies mainly on inquiry and analytical procedures. The others are audit procedures.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The conclusion in an unmodified review report is expressed:",
+      "options": [
+        "In negative form ('nothing has come to our attention')",
+        "In positive form ('the FS give a true and fair view')",
+        "As a list of findings",
+        "As an absolute guarantee"
+      ],
+      "answer": 0,
+      "explanation": "Limited assurance is expressed in negative form. Positive wording is for audits.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "ISRE 2400 is used by:",
+      "options": [
+        "The entity's internal auditor",
+        "The tax authority",
+        "A practitioner who is not the entity's auditor",
+        "Management"
+      ],
+      "answer": 2,
+      "explanation": "ISRE 2400 applies where the practitioner is not the auditor; ISRE 2410 covers reviews by the entity's auditor.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which is a precondition for accepting a review engagement?",
+      "options": [
+        "The entity must be listed",
+        "Management must agree to test controls",
+        "Management must acknowledge its responsibilities for the FS and internal control",
+        "The fee must be fixed"
+      ],
+      "answer": 2,
+      "explanation": "Management's acknowledgement of its responsibilities is a precondition. Listing, control testing and fees are not.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "During a review, a matter suggests the FS may be materially misstated. The practitioner should:",
+      "options": [
+        "Perform additional procedures",
+        "Ignore it, because a review gives limited assurance",
+        "Issue an adverse conclusion immediately",
+        "Convert the engagement to an audit automatically"
+      ],
+      "answer": 0,
+      "explanation": "ISRE 2400 requires additional procedures. Ignoring the matter or jumping to a conclusion is wrong.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Compared with an audit, a review engagement:",
+      "options": [
+        "Gives a higher level of assurance",
+        "Involves tests of controls",
+        "Results in a positive opinion",
+        "Involves procedures that are substantially less in scope"
+      ],
+      "answer": 3,
+      "explanation": "Review procedures are substantially less than an audit; the other options describe audits or are wrong.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which inquiry is MOST relevant in a review engagement?",
+      "options": [
+        "Asking a bank to confirm balances",
+        "Asking management about significant, unusual or related party transactions",
+        "Testing the operating effectiveness of controls",
+        "Recalculating depreciation for every asset"
+      ],
+      "answer": 1,
+      "explanation": "Inquiries about unusual and related party transactions are core review procedures (tested in Autumn 2026). The others are audit procedures.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A review finds a material misstatement that is not pervasive and is not corrected. The conclusion is:",
+      "options": [
+        "Qualified",
+        "Adverse",
+        "Disclaimer",
+        "Unmodified"
+      ],
+      "answer": 0,
+      "explanation": "Material but not pervasive misstatement gives a qualified conclusion.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Management imposes a limitation on scope that will lead to a disclaimer of conclusion. Before the engagement, the practitioner should:",
+      "options": [
+        "Accept and issue a disclaimer later",
+        "Accept and perform an audit instead",
+        "Accept and ignore the limitation",
+        "Not accept the engagement"
+      ],
+      "answer": 3,
+      "explanation": "ISRE 2400 says the engagement should not be accepted if an imposed limitation will lead to a disclaimer.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Management refuses to provide written representations in a review. The MOST likely effect is:",
+      "options": [
+        "An unmodified conclusion",
+        "An Emphasis of Matter paragraph only",
+        "A disclaimer of conclusion, or withdrawal",
+        "A positive opinion"
+      ],
+      "answer": 2,
+      "explanation": "Refused representations make the evidence insufficient and raise integrity concerns, which usually leads to a disclaimer or withdrawal.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which statement about review engagements is TRUE?",
+      "options": [
+        "The practitioner tests all material assertions",
+        "The report states that an audit has not been performed and no audit opinion is expressed",
+        "Internal controls must be tested",
+        "Limited assurance means no assurance"
+      ],
+      "answer": 1,
+      "explanation": "The report must state that the review is not an audit. Reviews do not test every assertion or controls, and limited assurance is still meaningful.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain three differences between an audit and a review engagement.",
+      "model_answer": "1. **Level of assurance:** an audit gives **reasonable** assurance (high, not absolute).\n2. A review gives **limited** assurance (meaningful, but lower).\n3. **Procedures:** an audit uses a full range of procedures (risk assessment, tests of controls, detailed substantive procedures).\n4. A review uses mainly **inquiry and analytical procedures**, with additional procedures only when a matter suggests possible material misstatement.\n5. **Report:** an audit gives a **positive** opinion ('the FS give a true and fair view').\n6. A review gives a **negative** conclusion ('nothing has come to our attention that causes us to believe the FS do not give a true and fair view').",
+      "marking_points": [
+        {
+          "point": "Audit: reasonable assurance",
+          "marks": 1
+        },
+        {
+          "point": "Review: limited assurance",
+          "marks": 1
+        },
+        {
+          "point": "Audit procedures",
+          "marks": 1
+        },
+        {
+          "point": "Review procedures",
+          "marks": 1
+        },
+        {
+          "point": "Audit positive opinion",
+          "marks": 1
+        },
+        {
+          "point": "Review negative conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "List six inquiries a practitioner would make of management in a review engagement under ISRE 2400.",
+      "model_answer": "Inquiries about:\n1. How management makes **significant accounting estimates**, and the assumptions used.\n2. The identification of **related parties** and related party transactions, and their business purpose.\n3. **Significant, unusual or complex** transactions, events or matters during the period.\n4. Actual, suspected or alleged **fraud** or non-compliance with laws and regulations.\n5. Events after the reporting date (**subsequent events**) that may need adjustment or disclosure.\n6. **Going concern**: events or conditions that may cast doubt on the entity's ability to continue.\n(Other valid inquiries: commitments and contingencies; non-monetary transactions; changes in accounting policies; minutes of meetings.)",
+      "marking_points": [
+        {
+          "point": "Estimates",
+          "marks": 1
+        },
+        {
+          "point": "Related parties",
+          "marks": 1
+        },
+        {
+          "point": "Unusual transactions",
+          "marks": 1
+        },
+        {
+          "point": "Fraud and non-compliance",
+          "marks": 1
+        },
+        {
+          "point": "Subsequent events",
+          "marks": 1
+        },
+        {
+          "point": "Going concern",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Describe the types of conclusion a practitioner may express in a review report, and when each is appropriate.",
+      "model_answer": "1. **Unmodified conclusion:** when nothing has come to the practitioner's attention that causes them to believe the FS are not prepared, in all material respects, in line with the framework; expressed in negative form.\n2. **Qualified conclusion (misstatement):** when the FS are materially misstated, but the effects are **not pervasive** ('except for').\n3. **Adverse conclusion:** when the FS are materially misstated and the effects are **pervasive**.\n4. **Qualified conclusion (limitation):** when the practitioner cannot obtain sufficient evidence for a matter whose possible effects are material but **not pervasive**.\n5. **Disclaimer of conclusion:** when the inability to obtain evidence has possible effects that are material and **pervasive**, so no conclusion is expressed.",
+      "marking_points": [
+        {
+          "point": "Unmodified (negative form)",
+          "marks": 1
+        },
+        {
+          "point": "Qualified (misstatement)",
+          "marks": 1
+        },
+        {
+          "point": "Adverse",
+          "marks": 1
+        },
+        {
+          "point": "Qualified (limitation)",
+          "marks": 1
+        },
+        {
+          "point": "Disclaimer",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is a review engagement?",
+    "What's the difference between an audit and a review?",
+    "What does limited assurance mean?",
+    "What procedures are done in a review?",
+    "What does the review conclusion look like?",
+    "What happens if I find something suspicious during a review?",
+    "Can a review conclusion be modified?",
+    "Do we need written representations in a review?",
+    "Who uses ISRE 2400 and who uses ISRE 2410?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ on the inquiries made in a review engagement, including about related party and unusual transactions (ISRE 2400)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Autumn 2026 Q1(v) was linked to ISRE 2400 in my summary of the paper; the exact wording of the question and options was not checked.",
+    "The reference to ISRE 2410 for interim reviews by the entity's auditor is background; ISRE 2410 is not listed in the CAF 8 syllabus.",
+    "The report wording in S6 is paraphrased, not the illustrative wording in ISRE 2400.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

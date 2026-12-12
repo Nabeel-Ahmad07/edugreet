@@ -1,0 +1,607 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T03",
+  "order": 3,
+  "section": "A",
+  "title": "Not-for-profit organisations",
+  "standards": [
+    "Accounting Standards for Not-for-Profit Organizations"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "A4 (P2/T2): Prepare financial statements of not-for-profit organisations and describe the Accounting Standards for Not-for-Profit Organizations"
+  ],
+  "summary": "This topic covers how not-for-profit organisations such as trusts, welfare societies and clubs prepare their financial statements. It explains the receipts and payments account, the income and expenditure account, subscriptions, and fund accounting for restricted, unrestricted and endowment contributions under the deferral method and the restricted fund method. Donated goods, capital grants, and turning a cash summary into full statements are also covered. NPO questions had very low scores in 2026, so the contribution rules are a good place to gain marks.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What makes a not-for-profit organisation different",
+      "content": "A **not-for-profit organisation (NPO)** exists to serve a social, educational, health, religious, sports or charitable purpose, not to make profit for owners. Examples are trusts, hospitals run by foundations, welfare societies, schools, and sports and social clubs.\n\n**Key differences from a company**\n\n| Company | NPO |\n|---|---|\n| Owners (shareholders) | No owners; resources come from donors, members and grants |\n| Equity / share capital | **Net assets** or **accumulated fund** (fund balances) |\n| Profit or loss | **Surplus** (excess of income over expenditure) or **deficit** |\n| Main users: investors, lenders | Donors, members, grant givers, regulators, beneficiaries |\n\n**Why special rules are needed.** Much of an NPO's income comes from **contributions** (donations, grants, endowments). Donors often place **restrictions** on how money may be used. Users want to know whether the NPO used donations for the purposes the donors intended. The accounts must therefore separate **restricted** resources from **unrestricted** ones.\n\n**Which standard?** The CAF syllabus requires you to prepare NPO financial statements and to describe the **Accounting Standards for Not-for-Profit Organizations**. These standards deal mainly with **contributions**: when they become revenue, how restrictions are shown, and how donated goods and endowments are treated. Ordinary transactions (PPE, inventory, payables) follow normal accounting principles.\n\n**Terms to use in answers:** \"surplus\" instead of profit, \"accumulated fund\" or \"net assets\" instead of capital, and \"income and expenditure\" instead of profit or loss.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Financial statements of an NPO",
+      "content": "**Receipts and payments account.** This is a summary of the **cash book**. It shows the opening cash and bank balance, all cash received and paid during the year (of any period, capital or revenue), and the closing balance. It ignores accruals, depreciation and non-cash items, so it does **not** show the surplus or deficit. Small clubs often keep only this account, and CAF questions ask you to convert it into full statements.\n\n**Income and expenditure account (statement of income and expenditure).** This is the NPO's version of a statement of profit or loss. It:\n\n- uses the **accrual basis**: only income and expenses that belong to the year,\n- includes non-cash items such as depreciation,\n- excludes capital receipts and payments, and\n- ends with a **surplus** or **deficit**.\n\n**Statement of financial position.** This shows assets, liabilities and **net assets / fund balances**. Under fund accounting, net assets are split into, for example, an unrestricted fund, restricted funds, an endowment fund and an amount invested in capital assets.\n\n**Statement of changes in net assets (fund balances).** This shows how each fund moved during the year: the opening balance, plus the surplus or deficit, plus endowment contributions, plus or minus transfers between funds.\n\n**Statement of cash flows.** This is prepared in the same way as for a company.\n\n**Opening accumulated fund.** When it is not given, find it as opening assets minus opening liabilities. This is the most common first step in club questions.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Subscriptions, arrears and advances",
+      "content": "Members' **subscriptions** are usually a club's main income. Cash received in a year often includes amounts for **other** years, so the income must be adjusted to the accrual basis.\n\n**Four balances to watch**\n\n| Balance | Meaning | Where it goes |\n|---|---|---|\n| Opening arrears | Last year's subscriptions still unpaid at the start | Asset at the start |\n| Closing arrears | This year's subscriptions still unpaid at the end | Asset (receivable) at the end |\n| Opening advance | Received last year for this year | Liability at the start |\n| Closing advance | Received this year for next year | Liability at the end |\n\n**Formula**\n\nSubscription income = Cash received − Arrears received for earlier years − Advances received for next year + Opening advance (relating to this year) + Closing arrears for this year\n\n**Subscriptions account method (safer for complex data):**\n\n- **Debit side**: opening arrears, closing advance, and income to I&E (the balancing figure).\n- **Credit side**: opening advance, cash received, amounts written off, and closing arrears.\n\n**Arrears that will not be collected.** If last year's arrears are written off, do not reduce **this** year's subscription income. Treat the write-off as an expense, unless the club's policy is to recognise subscriptions only when received.\n\n**Life membership and entrance fees.** These depend on the club's policy. Life membership is often credited to a fund and released over the expected membership period. Entrance fees may be revenue or capital. Follow the question's instructions.\n\nIn Autumn 2026, a 2-mark MCQ tested subscription income with arrears and advances.",
+      "source_ids": [
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Fund accounting: restricted, unrestricted and endowment",
+      "content": "**Fund accounting** separates resources by the purpose they may be used for.\n\n**Types of contributions**\n\n- **Unrestricted contribution**: the donor sets no conditions. The NPO may use it for any of its activities.\n- **Restricted contribution**: the donor says it must be used for a particular purpose (for example a medical camp) or a particular period.\n- **Endowment contribution**: a restricted contribution where the donor requires the **principal to be kept permanently**. Only the investment income may be used, sometimes only for a stated purpose.\n\n**Why it matters.** A donor who gives Rs. 5 million for scholarships wants to see that the money was spent on scholarships. Showing all donations as general income would mislead users about what is actually available for day-to-day use.\n\n**Two methods of accounting for contributions**\n\n1. **Deferral method**: restricted contributions are **deferred** and recognised as revenue only when the related expense is incurred. Endowments go directly to net assets. (See S5.)\n2. **Restricted fund method**: the NPO keeps separate restricted funds and records restricted contributions as revenue **of that fund** when received. Endowments are revenue of an endowment fund.\n\nUnder both methods, **unrestricted contributions** are revenue of the general (operating) fund when received or receivable.\n\n**Endowment principal is never ordinary income.** In Spring 2026, examiners noted that many students treated endowment principal as income and did not split the investment income correctly between restricted and unrestricted uses. More than a third of students scored zero on that 8-mark question.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "The deferral method in detail",
+      "content": "Under the **deferral method**, revenue from a restricted contribution is **matched with the expense** it was given for.\n\n| Contribution | Treatment |\n|---|---|\n| **Unrestricted** | Revenue when received or receivable |\n| **Restricted for future expenses** | Deferred (a liability, \"deferred contributions\"). Released to revenue in the year the related expense is incurred |\n| **Restricted to buy a capital asset that is depreciated** | Deferred, then released to revenue **at the same rate as the asset's depreciation** |\n| **Restricted to buy land (not depreciated)** | Credited directly to net assets, not to revenue |\n| **Endowment** | Credited **directly to net assets** (endowment fund), never revenue |\n| **Investment income on endowment** | Unrestricted → revenue. Restricted → deferred and released when spent |\n\n**Why defer?** If a restricted grant were shown as revenue immediately, the NPO would show a large surplus in the year of receipt and deficits later, when the money is actually spent. Deferral shows the matching revenue in the year of spending.\n\n**Journal entries (deferral method)**\n\n- Receipt of a restricted grant: Dr Bank; Cr Deferred contributions.\n- Spending on the restricted purpose: Dr Expense; Cr Bank. Then: Dr Deferred contributions; Cr Revenue from restricted contributions (same amount).\n- Capital grant release each year: Dr Deferred capital contributions; Cr Revenue (amortisation of deferred contributions), equal to the asset's depreciation.\n\n**Result:** restricted items have **no net effect** on the surplus. The surplus is driven by unrestricted income and spending.\n\nIn Spring 2026, examiners also said students did not explain **how** the deferred grant income is released. Always state the basis: the expense incurred, or the depreciation of the asset.",
+      "source_ids": [
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Donated goods, donated services and other items",
+      "content": "**Donated materials and other assets.** NPOs often receive goods instead of cash: medicines, food, equipment or vehicles.\n\n- Donated **materials** used in normal operations may be recognised at **fair value** when fair value can be reasonably estimated and the NPO would otherwise have bought them.\n- Donated **capital assets** (for example a donated ambulance) are generally recorded at **fair value**, with the matching credit treated as a contribution (deferred and amortised under the deferral method).\n- When donated goods are recognised, both a **contribution (revenue)** and an **expense or asset** appear, so a donation of goods that is used up has no net effect on the surplus.\n\n**Donated services.** Volunteers' time can be recognised on the same conditions as donated materials, but in practice it is often not recorded because its fair value is hard to measure.\n\n**Pledges and promises.** A promise to donate is recognised only when the amount can be reasonably estimated and collection is reasonably assured.\n\n**Other club items**\n\n- **Bar, canteen or shop**: prepare a separate trading account. Only the **net profit or loss** goes to I&E.\n- **Sale of old equipment**: a capital receipt. Show only the gain or loss on disposal in I&E.\n- **Prize funds or special funds**: income and spending linked to a specific fund are kept in that fund on the SOFP, not in the general I&E.\n- **Investments**: income earned on them is income; the investment itself is an asset.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "From receipts and payments to full statements: method",
+      "content": "Club questions usually give an opening position, a receipts and payments account, and year-end information. Use this order:\n\n1. **Opening statement of affairs.** List opening assets (cash, equipment, arrears, inventory, prepayments) and liabilities (advances, accrued expenses). Opening accumulated fund = assets − liabilities.\n2. **Separate capital from revenue.** Purchases of equipment are capital (they go to the SOFP). Wages, utilities and repairs are revenue (they go to I&E).\n3. **Adjust each revenue item to the accrual basis.** Expense = Cash paid − Opening accrual + Closing accrual − Closing prepayment + Opening prepayment. Use the subscriptions method from S3 for subscriptions.\n4. **Trading activities.** Canteen profit = Sales − (Opening inventory + Purchases − Closing inventory). Take only the profit to I&E.\n5. **Depreciation** on the year-end cost or carrying amount, as the question says.\n6. **Contributions.** Apply the method the question specifies (deferral or restricted fund) to grants, endowments and donations.\n7. **Prepare the I&E** and find the surplus or deficit.\n8. **Prepare the closing SOFP.** The accumulated fund equals the opening fund plus the surplus (minus a deficit) plus direct credits such as endowments. Check that the SOFP balances.\n\n**Closing cash.** The closing cash is the last line of the receipts and payments account. If it is not given, calculate it as opening cash + receipts − payments.\n\n**Exam presentation:** use NPO terms (surplus, accumulated fund), show workings for subscriptions and canteen profit, and give reasons, not just one-line conclusions. Examiners criticised one-line answers in Spring 2026.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Not-for-profit organisation",
+      "definition": "An entity that works for a social, charitable or member purpose, with no owners receiving profit."
+    },
+    {
+      "term": "Accumulated fund",
+      "definition": "The NPO equivalent of capital: total assets minus total liabilities."
+    },
+    {
+      "term": "Surplus / deficit",
+      "definition": "The excess of income over expenditure (or of expenditure over income) for the period."
+    },
+    {
+      "term": "Receipts and payments account",
+      "definition": "A summary of cash received and paid during the year, of any nature, showing opening and closing cash."
+    },
+    {
+      "term": "Income and expenditure account",
+      "definition": "An accrual-basis statement of an NPO's revenue income and expenses, ending in a surplus or deficit."
+    },
+    {
+      "term": "Restricted contribution",
+      "definition": "A donation or grant that the donor requires to be used for a specific purpose or period."
+    },
+    {
+      "term": "Endowment contribution",
+      "definition": "A restricted contribution whose principal must be kept permanently; only its income may be used."
+    },
+    {
+      "term": "Deferral method",
+      "definition": "Restricted contributions are deferred and recognised as revenue when the related expenses are incurred; endowments go directly to net assets."
+    },
+    {
+      "term": "Restricted fund method",
+      "definition": "Separate restricted funds are kept, and restricted contributions are recognised as revenue of the relevant fund when received."
+    },
+    {
+      "term": "Subscriptions in arrears",
+      "definition": "Members' subscriptions for a period that are still unpaid; an asset."
+    },
+    {
+      "term": "Subscriptions in advance",
+      "definition": "Subscriptions received for a future period; a liability."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Opening accumulated fund",
+      "content": "**Opening accumulated fund = Opening assets − Opening liabilities**",
+      "when_to_use": "When a club question does not give the opening fund."
+    },
+    {
+      "name": "Subscription income",
+      "content": "**Income = Cash received − Arrears for earlier years received − Advance for next year + Opening advance + Closing arrears**",
+      "when_to_use": "Adjusting subscriptions to the accrual basis."
+    },
+    {
+      "name": "Subscriptions account (T-account)",
+      "content": "| Dr | Cr |\n|---|---|\n| Opening arrears | Opening advance |\n| Closing advance | Cash received |\n| **Income to I&E (balancing figure)** | Written off |\n| | Closing arrears |",
+      "when_to_use": "When there are several arrears, advances and write-offs."
+    },
+    {
+      "name": "Deferral method entries",
+      "content": "Receipt of restricted grant: Dr Bank / Cr Deferred contributions\n\nSpending: Dr Expense / Cr Bank, **and** Dr Deferred contributions / Cr Revenue (restricted contributions)\n\nCapital grant release: Dr Deferred capital contributions / Cr Revenue (= depreciation)\n\nEndowment: Dr Bank or Investment / Cr Endowment fund (net assets)",
+      "when_to_use": "Accounting for restricted contributions."
+    },
+    {
+      "name": "Closing accumulated fund",
+      "content": "**Closing fund = Opening fund + Surplus (− Deficit) + Endowments and other direct credits**",
+      "when_to_use": "Checking the closing SOFP."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Lahore Gymkhana Club (year end 31 December 2026) received Rs. 1,450,000 in subscriptions during 2026. This included Rs. 120,000 for 2025 and Rs. 90,000 for 2027. On 1 January 2026, subscriptions in arrears were Rs. 150,000 and subscriptions received in advance for 2026 were Rs. 60,000. The remaining 2025 arrears are irrecoverable and are to be written off. Subscriptions of Rs. 80,000 for 2026 were still unpaid at 31 December 2026. Calculate subscription income for 2026.",
+      "solution_steps": [
+        "Formula: 1,450,000 − 120,000 (2025 arrears) − 90,000 (2027 advance) + 60,000 (opening advance for 2026) + 80,000 (2026 still unpaid) = Rs. 1,380,000.",
+        "2025 arrears not received = 150,000 − 120,000 = 30,000. This is written off as an expense; it does not reduce 2026 income.",
+        "Second check (subscriptions account): Dr side = opening arrears 150,000 + closing advance 90,000 + income X. Cr side = opening advance 60,000 + cash 1,450,000 + write-off 30,000 + closing arrears 80,000 = 1,620,000. So X = 1,620,000 − 240,000 = Rs. 1,380,000 ✓."
+      ],
+      "final_answer": "Subscription income for 2026 is Rs. 1,380,000; Rs. 30,000 of 2025 arrears is written off as an expense.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Sehat Welfare Trust uses the deferral method (year end 30 June 2026). During the year:\n(a) It received unrestricted donations of Rs. 2,000,000.\n(b) It received a grant of Rs. 1,800,000 restricted to buying medicines for a free clinic, and spent Rs. 1,200,000 on medicines during the year.\n(c) On 1 July 2025 it received Rs. 6,000,000 restricted to buying an ambulance, which it bought the same day. The ambulance has a 5-year life and no residual value (straight line).\n(d) It received an endowment of Rs. 10,000,000, which was invested. Investment income of Rs. 800,000 was earned and is unrestricted.\n\nGive the journal entries and calculate total revenue, total expenses and the surplus. State the year-end balances of deferred contributions and the endowment fund.",
+      "solution_steps": [
+        "(a) Dr Bank 2,000,000; Cr Donation revenue 2,000,000.",
+        "(b) Receipt: Dr Bank 1,800,000; Cr Deferred contributions 1,800,000. Spending: Dr Medicines expense 1,200,000; Cr Bank 1,200,000. Release: Dr Deferred contributions 1,200,000; Cr Revenue from restricted contributions 1,200,000. Deferred balance = 600,000.",
+        "(c) Receipt: Dr Bank 6,000,000; Cr Deferred capital contributions 6,000,000. Purchase: Dr Ambulance 6,000,000; Cr Bank 6,000,000. Depreciation = 6,000,000 ÷ 5 = 1,200,000: Dr Depreciation 1,200,000; Cr Accumulated depreciation 1,200,000. Release: Dr Deferred capital contributions 1,200,000; Cr Amortisation of deferred contributions (revenue) 1,200,000. Balance = 4,800,000.",
+        "(d) Dr Investments 10,000,000; Cr Endowment fund (net assets) 10,000,000. This is not revenue. Investment income: Dr Bank 800,000; Cr Investment income 800,000.",
+        "Revenue = 2,000,000 + 1,200,000 + 1,200,000 + 800,000 = Rs. 5,200,000. Expenses = 1,200,000 + 1,200,000 = Rs. 2,400,000. Surplus = Rs. 2,800,000.",
+        "Second check: restricted items have equal revenue and expense, so the surplus should equal unrestricted income: 2,000,000 + 800,000 = 2,800,000 ✓. Deferred: 1,800,000 − 1,200,000 = 600,000 and 6,000,000 − 1,200,000 = 4,800,000 ✓."
+      ],
+      "final_answer": "Revenue Rs. 5,200,000; expenses Rs. 2,400,000; surplus Rs. 2,800,000. Deferred contributions Rs. 600,000 (medicines) and Rs. 4,800,000 (ambulance); endowment fund Rs. 10,000,000.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Green Valley Sports Club, year ended 31 December 2026.\nBalances at 1 January 2026: cash Rs. 400,000; equipment (carrying amount) Rs. 2,000,000; subscriptions in arrears Rs. 100,000; subscriptions in advance Rs. 50,000; accrued wages Rs. 40,000.\nReceipts in 2026: subscriptions Rs. 1,800,000 (including Rs. 100,000 for 2025 and Rs. 70,000 for 2027); unrestricted donation Rs. 300,000; canteen sales Rs. 600,000.\nPayments in 2026: wages Rs. 700,000 (including the opening accrual); canteen purchases Rs. 380,000; new equipment Rs. 500,000 (bought 1 January 2026); utilities Rs. 220,000.\nAt 31 December 2026: 2026 subscriptions unpaid Rs. 120,000; wages owing Rs. 55,000; canteen inventory Rs. 30,000 (no opening inventory); depreciation 10% on the total carrying amount of equipment (opening amount plus additions).\nPrepare the income and expenditure account and the closing statement of financial position, with the journal entries for the year-end adjustments.",
+      "solution_steps": [
+        "Opening accumulated fund = 400,000 + 2,000,000 + 100,000 − 50,000 − 40,000 = Rs. 2,410,000.",
+        "Subscription income = 1,800,000 − 100,000 − 70,000 + 50,000 + 120,000 = Rs. 1,800,000. Check (T-account): Cr 50,000 + 1,800,000 + 120,000 = 1,970,000; Dr 100,000 + 70,000 + X, so X = 1,800,000 ✓. Journal: Dr Subscriptions in arrears 120,000; Cr Subscription income 120,000. Dr Subscription income 70,000; Cr Subscriptions in advance 70,000.",
+        "Wages = 700,000 − 40,000 + 55,000 = Rs. 715,000. Journal: Dr Wages 55,000; Cr Accrued wages 55,000.",
+        "Canteen profit = 600,000 − (380,000 − 30,000) = Rs. 250,000. Journal: Dr Canteen inventory 30,000; Cr Canteen cost of sales 30,000.",
+        "Depreciation = (2,000,000 + 500,000) × 10% = Rs. 250,000. Journal: Dr Depreciation 250,000; Cr Accumulated depreciation 250,000.",
+        "I&E: income = subscriptions 1,800,000 + donation 300,000 + canteen profit 250,000 = 2,350,000. Expenditure = wages 715,000 + utilities 220,000 + depreciation 250,000 = 1,185,000. Surplus = Rs. 1,165,000.",
+        "Closing cash = 400,000 + (1,800,000 + 300,000 + 600,000) − (700,000 + 380,000 + 500,000 + 220,000) = Rs. 1,300,000.",
+        "SOFP assets: equipment 2,250,000; canteen inventory 30,000; subscriptions in arrears 120,000; cash 1,300,000; total 3,700,000. Liabilities: subscriptions in advance 70,000; accrued wages 55,000; total 125,000. Accumulated fund = 2,410,000 + 1,165,000 = 3,575,000.",
+        "Second check: 3,575,000 + 125,000 = 3,700,000 = total assets ✓. Net assets method: 3,700,000 − 125,000 − 2,410,000 = 1,165,000 = surplus ✓."
+      ],
+      "final_answer": "Surplus Rs. 1,165,000. Closing SOFP total Rs. 3,700,000: accumulated fund Rs. 3,575,000 and liabilities Rs. 125,000.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating endowment principal as income in the year received.",
+      "correct_way": "Credit the endowment directly to net assets (endowment fund). Only the investment income can be revenue."
+    },
+    {
+      "mistake": "Recognising a restricted grant as revenue in full when received, under the deferral method.",
+      "correct_way": "Defer it, and release it to revenue as the related expense is incurred or as the related asset is depreciated."
+    },
+    {
+      "mistake": "Not explaining how deferred grant income is released.",
+      "correct_way": "State the basis clearly: matched to the expense incurred, or at the same rate as the asset's depreciation."
+    },
+    {
+      "mistake": "Including all subscription cash received as this year's income.",
+      "correct_way": "Remove arrears for earlier years and advances for next year, then add the opening advance and closing arrears."
+    },
+    {
+      "mistake": "Putting equipment purchases or canteen sales directly into I&E.",
+      "correct_way": "Capitalise equipment; show only the canteen's net profit or loss in I&E."
+    },
+    {
+      "mistake": "Giving one-line conclusions without reasons in NPO theory parts.",
+      "correct_way": "Explain the reason for each treatment (type of restriction, method used, and the amount)."
+    },
+    {
+      "mistake": "Using company terms (profit, capital, retained earnings).",
+      "correct_way": "Use NPO terms: surplus or deficit, accumulated fund or net assets, income and expenditure."
+    }
+  ],
+  "exam_tips": [
+    "Start every club question with the opening accumulated fund. It often earns a mark by itself and is needed for the closing SOFP.",
+    "Use a subscriptions T-account when there are more than two adjustments; it prevents sign errors.",
+    "For contributions, first decide the type (unrestricted, restricted, endowment), then the method (deferral or restricted fund), then the amount.",
+    "Under the deferral method, restricted items have no net effect on the surplus. Use this as a quick check.",
+    "The Spring 2026 NPO question had a 29% pass rate, and 36% of students scored zero. Learning the contribution rules well can give you marks many others miss.",
+    "Show the canteen or bar trading account separately, and carry only its result to I&E."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "In an NPO, which item takes the place of shareholders' equity?",
+      "options": [
+        "Share capital",
+        "Accumulated fund / net assets",
+        "Retained earnings",
+        "Revaluation surplus"
+      ],
+      "answer": 1,
+      "explanation": "An NPO has no owners, so its equity equivalent is the accumulated fund (net assets or fund balances). Share capital and retained earnings are company terms. A revaluation surplus is only one possible reserve.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "In an income and expenditure account, the excess of income over expenditure is called a:",
+      "options": [
+        "Gross profit",
+        "Net profit",
+        "Dividend",
+        "Surplus"
+      ],
+      "answer": 3,
+      "explanation": "NPOs call it a surplus, because there are no owners to earn profit. Gross and net profit are trading terms, and a dividend is a distribution to owners.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A receipts and payments account is best described as:",
+      "options": [
+        "A summary of cash received and paid during the year",
+        "A statement prepared on the accrual basis",
+        "The same as an income and expenditure account",
+        "A statement of assets and liabilities"
+      ],
+      "answer": 0,
+      "explanation": "It summarises the cash book, including capital items and other periods' amounts. It is not accrual-based, so it differs from the income and expenditure account, and it is not a statement of financial position.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Subscriptions received during the year for the following year are shown as:",
+      "options": [
+        "Income of the current year",
+        "A current asset",
+        "A liability",
+        "Part of the accumulated fund"
+      ],
+      "answer": 2,
+      "explanation": "Money received for a future period creates an obligation to provide membership benefits, so it is a liability (income received in advance). It is not this year's income, not an asset, and not part of the fund.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A club received subscriptions of Rs. 900,000. This includes Rs. 50,000 of arrears from the previous year and Rs. 40,000 for next year. Subscriptions of Rs. 30,000 for this year were received last year, and Rs. 25,000 for this year is still unpaid. What is subscription income for the year?",
+      "options": [
+        "Rs. 900,000",
+        "Rs. 875,000",
+        "Rs. 865,000",
+        "Rs. 835,000"
+      ],
+      "answer": 2,
+      "explanation": "900,000 − 50,000 − 40,000 + 30,000 + 25,000 = Rs. 865,000. Rs. 900,000 is the cash figure. Rs. 875,000 and Rs. 835,000 come from leaving out or wrongly signing one of the adjustments.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Under the deferral method, a contribution restricted to paying for next year's training programme is:",
+      "options": [
+        "Deferred, and recognised as revenue when the related training expenses are incurred",
+        "Recognised as revenue immediately",
+        "Credited directly to an endowment fund",
+        "Presented as share capital"
+      ],
+      "answer": 0,
+      "explanation": "The deferral method matches restricted revenue with the expense it funds. Immediate recognition is how unrestricted contributions are treated. Endowment treatment applies only when the principal must be kept permanently, and NPOs have no share capital.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "An NPO using the deferral method received a grant of Rs. 3,000,000 restricted to buying equipment with a 6-year life (straight line, no residual value). What revenue is recognised each year from the grant?",
+      "options": [
+        "Rs. 3,000,000 in year 1",
+        "Nil",
+        "Rs. 300,000",
+        "Rs. 500,000"
+      ],
+      "answer": 3,
+      "explanation": "Capital contributions are released at the same rate as depreciation: 3,000,000 ÷ 6 = Rs. 500,000 a year. Recognising all of it in year 1 ignores deferral, nil ignores the release, and Rs. 300,000 uses a 10-year life.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Under the deferral method, how is a donation that must be kept permanently as an endowment recorded?",
+      "options": [
+        "As revenue in the year received",
+        "As a direct increase in net assets (endowment fund), not revenue",
+        "Deferred and released over 10 years",
+        "As a liability to the donor"
+      ],
+      "answer": 1,
+      "explanation": "Endowment contributions are credited directly to net assets, because the principal can never be spent. They are never revenue or deferred income, and there is no obligation to repay the donor.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Donated materials may be recognised at fair value when:",
+      "options": [
+        "They are always recorded at nil",
+        "The donor specifically asks for them to be recorded",
+        "They are received only in cash",
+        "Fair value can be reasonably estimated, and the materials are used in normal operations and would otherwise have been bought"
+      ],
+      "answer": 3,
+      "explanation": "The conditions are a reasonable estimate of fair value and use in normal operations that would otherwise require a purchase. A nil value is not required, the donor's request is not the test, and cash is not a donated material.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "An NPO using the deferral method received a restricted grant of Rs. 2,400,000 for a vaccination drive and spent Rs. 1,500,000 on it during the year. What are the revenue and the year-end deferred balance?",
+      "options": [
+        "Revenue Rs. 2,400,000; deferred nil",
+        "Revenue nil; deferred Rs. 2,400,000",
+        "Revenue Rs. 1,500,000; deferred Rs. 900,000",
+        "Revenue Rs. 900,000; deferred Rs. 1,500,000"
+      ],
+      "answer": 2,
+      "explanation": "Revenue equals the amount spent (1,500,000), and the unspent 900,000 stays deferred. The first option ignores the restriction, the second ignores the spending, and the last reverses the two figures.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "An NPO using the deferral method receives an endowment of Rs. 5,000,000. It earns investment income of Rs. 400,000, which the donor restricted to scholarships, and spends Rs. 250,000 on scholarships this year. What revenue is recognised?",
+      "options": [
+        "Rs. 5,400,000",
+        "Rs. 250,000",
+        "Rs. 400,000",
+        "Nil"
+      ],
+      "answer": 1,
+      "explanation": "The endowment principal goes directly to net assets. The restricted income is deferred and released only as it is spent, so revenue is Rs. 250,000. Rs. 5,400,000 wrongly includes the principal, Rs. 400,000 ignores the restriction, and nil ignores the spending.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "At the start of the year a club had cash Rs. 200,000, equipment Rs. 1,500,000, subscriptions in arrears Rs. 60,000, subscriptions in advance Rs. 20,000 and creditors Rs. 90,000. What is the opening accumulated fund?",
+      "options": [
+        "Rs. 1,650,000",
+        "Rs. 1,760,000",
+        "Rs. 1,870,000",
+        "Rs. 1,740,000"
+      ],
+      "answer": 0,
+      "explanation": "Assets 1,760,000 − liabilities 110,000 = Rs. 1,650,000. Rs. 1,760,000 ignores liabilities, Rs. 1,870,000 adds them, and Rs. 1,740,000 deducts only the advance.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Hope Foundation uses the deferral method and its year ends on 31 December 2026. Explain how each of the following is accounted for, giving the amounts for 2026:\n(a) An endowment of Rs. 20,000,000 was received and invested. It earned income of Rs. 1,600,000; the donor stated that half must be used for scholarships and half may be used freely. Rs. 500,000 was spent on scholarships in 2026.\n(b) A grant of Rs. 4,800,000 was received to buy an X-ray machine, bought on 1 January 2026 with an 8-year life.\n(c) Medicines with a fair value of Rs. 300,000 were donated and used in the clinic. The Foundation would otherwise have bought them.",
+      "model_answer": "(a) The endowment principal of Rs. 20,000,000 must be kept permanently, so it is credited directly to net assets (endowment fund) and is not revenue. Of the investment income, Rs. 800,000 is unrestricted and is recognised as revenue. The other Rs. 800,000 is restricted to scholarships, so it is deferred. Rs. 500,000 is recognised as revenue in 2026 to match the scholarships paid, and Rs. 300,000 stays as deferred contributions.\n\n(b) The grant is a restricted contribution for a depreciable asset, so it is recorded as deferred capital contributions. The machine is depreciated at 4,800,000 ÷ 8 = Rs. 600,000 a year, and the same Rs. 600,000 of the deferred contribution is released to revenue. The deferred balance at year end is Rs. 4,200,000.\n\n(c) The medicines meet the conditions for recognising donated materials (reliable fair value, used in normal operations, would otherwise be bought). Contribution revenue of Rs. 300,000 and a medicines expense of Rs. 300,000 are recognised, so there is no net effect on the surplus.",
+      "marking_points": [
+        {
+          "point": "Endowment principal credited directly to net assets, not revenue",
+          "marks": 1
+        },
+        {
+          "point": "Unrestricted income Rs. 800,000 recognised as revenue",
+          "marks": 1
+        },
+        {
+          "point": "Restricted Rs. 800,000 deferred; Rs. 500,000 released as spent",
+          "marks": 1
+        },
+        {
+          "point": "Deferred balance of restricted income Rs. 300,000",
+          "marks": 1
+        },
+        {
+          "point": "Capital grant recorded as deferred capital contributions",
+          "marks": 1
+        },
+        {
+          "point": "Release of Rs. 600,000 matching depreciation",
+          "marks": 1
+        },
+        {
+          "point": "Deferred capital balance Rs. 4,200,000",
+          "marks": 1
+        },
+        {
+          "point": "Donated medicines recognised at fair value as revenue and expense Rs. 300,000",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State five differences between a receipts and payments account and an income and expenditure account.",
+      "model_answer": "1. **Basis**: the receipts and payments account is on a cash basis; the I&E account is on an accrual basis.\n2. **Nature**: R&P is a summary of the cash book (a real account); I&E is like a statement of profit or loss (a nominal account).\n3. **Capital and revenue**: R&P includes both capital and revenue receipts and payments; I&E includes only revenue items.\n4. **Periods**: R&P includes amounts for earlier and later periods if received or paid this year; I&E includes only items that belong to the current year.\n5. **Result**: R&P starts with opening cash and ends with the closing cash balance; I&E ends with a surplus or deficit. Non-cash items such as depreciation appear only in I&E.",
+      "marking_points": [
+        {
+          "point": "Cash basis versus accrual basis",
+          "marks": 1
+        },
+        {
+          "point": "Summary of cash book versus performance statement",
+          "marks": 1
+        },
+        {
+          "point": "Capital and revenue items versus revenue items only",
+          "marks": 1
+        },
+        {
+          "point": "Items of any period versus current period only",
+          "marks": 1
+        },
+        {
+          "point": "Ends with cash balance versus surplus/deficit (non-cash items only in I&E)",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 12,
+      "difficulty": "hard",
+      "question": "Karachi Literary Society, year ended 31 December 2026.\nAt 1 January 2026: cash Rs. 250,000; furniture Rs. 800,000; subscriptions in arrears Rs. 40,000; subscriptions in advance Rs. 25,000; utilities payable Rs. 15,000.\nReceipts: subscriptions Rs. 1,100,000 (including all the opening arrears and Rs. 35,000 for 2027); hall rental income Rs. 180,000; unrestricted donation Rs. 150,000.\nPayments: salaries Rs. 520,000; utilities Rs. 135,000 (including the opening payable); furniture bought on 1 January 2026 Rs. 200,000; repairs Rs. 60,000.\nAt 31 December 2026: subscriptions for 2026 unpaid Rs. 50,000; utilities owing Rs. 20,000; salaries paid in advance Rs. 10,000; depreciation of furniture 10% of the closing total (Rs. 1,000,000).\nCalculate (a) the opening accumulated fund, (b) the surplus for 2026 and (c) the closing statement of financial position totals.",
+      "model_answer": "(a) Opening fund = 250,000 + 800,000 + 40,000 − 25,000 − 15,000 = **Rs. 1,050,000**.\n\n(b) Subscription income = 1,100,000 − 40,000 − 35,000 + 25,000 + 50,000 = 1,100,000.\nUtilities = 135,000 − 15,000 + 20,000 = 140,000. Salaries = 520,000 − 10,000 = 510,000. Depreciation = 1,000,000 × 10% = 100,000.\nIncome = 1,100,000 + 180,000 + 150,000 = 1,430,000. Expenditure = 510,000 + 140,000 + 60,000 + 100,000 = 810,000.\n**Surplus = Rs. 620,000.**\n\n(c) Closing cash = 250,000 + 1,430,000 − (520,000 + 135,000 + 200,000 + 60,000) = 765,000.\nAssets: furniture 900,000 + subscriptions in arrears 50,000 + prepaid salaries 10,000 + cash 765,000 = **Rs. 1,725,000**.\nLiabilities: subscriptions in advance 35,000 + utilities owing 20,000 = 55,000.\nAccumulated fund = 1,050,000 + 620,000 = **Rs. 1,670,000**. Check: 1,670,000 + 55,000 = 1,725,000.",
+      "marking_points": [
+        {
+          "point": "Opening assets and liabilities identified",
+          "marks": 1
+        },
+        {
+          "point": "Opening accumulated fund Rs. 1,050,000",
+          "marks": 1
+        },
+        {
+          "point": "Subscription adjustments applied correctly",
+          "marks": 1
+        },
+        {
+          "point": "Subscription income Rs. 1,100,000",
+          "marks": 1
+        },
+        {
+          "point": "Utilities expense Rs. 140,000",
+          "marks": 1
+        },
+        {
+          "point": "Salaries expense Rs. 510,000 (prepayment excluded)",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation Rs. 100,000",
+          "marks": 1
+        },
+        {
+          "point": "Total income and total expenditure correct",
+          "marks": 1
+        },
+        {
+          "point": "Surplus Rs. 620,000",
+          "marks": 1
+        },
+        {
+          "point": "Closing cash Rs. 765,000",
+          "marks": 1
+        },
+        {
+          "point": "Closing accumulated fund Rs. 1,670,000",
+          "marks": 1
+        },
+        {
+          "point": "SOFP balances at Rs. 1,725,000",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between restricted and unrestricted donations?",
+    "Is an endowment income or not?",
+    "How does the deferral method actually work?",
+    "Subscriptions in arrears and advance confuse me. Is there a formula?",
+    "Why do NPOs say 'surplus' and not 'profit'?",
+    "How do I find the opening accumulated fund if the question doesn't give it?",
+    "Do donated medicines get recorded at all?",
+    "Should the canteen sales go straight into income and expenditure?",
+    "What do I do with life membership fees?",
+    "Is the receipts and payments account the same as the cash book?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Deferral method of fund accounting: an endowment, a restricted equipment grant, donated goods and a donation linked to a loan (29% pass; 36% scored zero)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": 2,
+      "what_was_tested": "MCQ on subscription income with arrears and advance receipts",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The exact title, issuer and edition of the 'Accounting Standards for Not-for-Profit Organizations' examinable in CAF 1 were not confirmed. The deferral and restricted fund method rules in S4–S6 follow the generally used not-for-profit contribution model, which matches the Spring 2026 examiners' comments, but were not checked against the standard's own text.",
+    "The recognition conditions for donated materials, donated services and pledges (S6) were not checked against the standard's text.",
+    "The treatment of life membership fees and entrance fees (S3) depends on the organisation's policy and is not taken from a specific standard.",
+    "The Spring 2026 Q5 scenario included a donation linked to a loan; its exact facts were not available, so it is not reproduced here.",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

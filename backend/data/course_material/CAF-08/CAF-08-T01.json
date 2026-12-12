@@ -1,0 +1,605 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T01",
+  "order": 1,
+  "section": "A",
+  "title": "Objective of an audit and assurance engagements (ISA 200)",
+  "standards": [
+    "ISA 200"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "A.a.1 (P1/T1): Describe the IAASB's history, vision, mission, objectives and functions",
+    "A.a.2: Discuss the types and scope of external audit and its built-in limitations",
+    "A.a.3: Discuss true and fair view, professional scepticism, professional judgement, accountability and stewardship",
+    "A.a.4: Discuss what management, those charged with governance and external auditors are each responsible for in relation to financial statements",
+    "A.b.1 (P1/T1): Discuss the objectives, elements, phases, types and levels of assurance engagements",
+    "A.b.2 (P1/T1): Describe non-assurance engagements such as preparing accounting records and financial statements, valuation work and recruitment services",
+    "A.b.4–A.b.9 (P1/T1): Material misstatement, evidence, contradictory and connected information, and sufficiency of evidence in assurance engagements"
+  ],
+  "summary": "This topic covers the foundations of auditing: the IAASB and its pronouncements, the auditor's overall objectives under ISA 200, types of audit and their inherent limitations, the meaning of a true and fair view, professional scepticism and judgement, and the responsibilities of management, those charged with governance and auditors. It also compares assurance and non-assurance engagements and explains how evidence supports an assurance conclusion. Autumn 2026 tested true and fair and the limits of assurance.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The IAASB: who sets auditing standards",
+      "content": "The **International Auditing and Assurance Standards Board (IAASB)** is the independent body that sets international standards for auditing, assurance, review, related services and quality management.\n\n**History in brief**\n\n- Before 2002, international auditing guidance was issued by the **International Auditing Practices Committee (IAPC)** of the International Federation of Accountants (IFAC).\n- The IAPC was restructured and renamed the **IAASB** to strengthen its independence and public-interest focus.\n- The IAASB now works within a public-interest structure with independent oversight of its standard-setting.\n\n**Vision and mission (in simple words):** to serve the public interest by setting high-quality standards that improve the quality and consistency of audits and other engagements worldwide, and so strengthen public confidence in the profession.\n\n**Pronouncements issued by the IAASB**\n\n| Pronouncement | Used for |\n|---|---|\n| **ISAs**: International Standards on Auditing | Audits of historical financial information |\n| **ISQMs**: International Standards on Quality Management | Firm-level quality management |\n| **ISREs**: International Standards on Review Engagements | Reviews of historical financial information (for example ISRE 2400) |\n| **ISAEs**: International Standards on Assurance Engagements | Assurance on other subject matters |\n| **ISSA 5000** | Sustainability assurance engagements |\n| **ISRSs**: International Standards on Related Services | Agreed-upon procedures, compilations |\n\n**Functions:** developing and revising standards through due process (consultation papers, exposure drafts and final standards), issuing implementation guidance, and working with national standard-setters.\n\n**In Pakistan,** ICAP adopts the IAASB's standards for use by its members, and audits of companies are carried out under the ISAs as adopted, together with the Companies Act, 2017.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "What an audit is and the auditor's overall objectives",
+      "content": "An **external audit** of financial statements is an independent examination that leads the auditor to express an **opinion** on whether the financial statements are prepared, in all material respects, in accordance with an applicable financial reporting framework (for example IFRS as notified in Pakistan, and the Companies Act, 2017).\n\n**The purpose** is to increase the confidence of intended users (shareholders, lenders and others) in the financial statements.\n\n**Overall objectives of the auditor (ISA 200)**\n\n1. To obtain **reasonable assurance** about whether the financial statements as a whole are **free from material misstatement**, whether due to **fraud or error**, so that the auditor can express an opinion on whether they are prepared, in all material respects, in accordance with the framework; and\n2. To **report** on the financial statements and **communicate** as the ISAs require, in line with the auditor's findings.\n\nIf reasonable assurance cannot be obtained and a qualified opinion is not enough, the auditor must **disclaim** an opinion or **withdraw** from the engagement where the law allows.\n\n**Key terms inside the objective**\n\n- **Reasonable assurance**: a **high, but not absolute**, level of assurance. It is reached by gathering sufficient appropriate evidence to reduce audit risk to an acceptably low level.\n- **Material misstatement**: a misstatement (or misstatements together) that could reasonably be expected to influence users' economic decisions.\n- **Fraud or error**: the auditor must consider both intentional and unintentional misstatement.\n\n**The auditor must comply with:** all ISAs relevant to the audit, relevant ethical requirements (including independence), and professional scepticism and judgement throughout.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Types, scope and inherent limitations of an audit",
+      "content": "**Types of audit**\n\n| Type | Main features |\n|---|---|\n| **Statutory (external) audit** | Required by law (Companies Act, 2017 for companies); performed by an independent external auditor; reports to the members |\n| **Non-statutory audit** | Not required by law, but requested by owners, lenders or donors (for example a partnership or a trust) |\n| **Internal audit** | Carried out by employees or an outsourced team for management and those charged with governance; focuses on risk management, controls and efficiency |\n| **Special purpose audit** | Of special purpose financial statements or specific items (for example a single statement or a grant report) |\n\n**Scope** of an external audit is set by law, the ISAs and the engagement letter. It covers the financial statements as a whole, not every transaction.\n\n**Why only reasonable (not absolute) assurance? Inherent limitations**\n\n1. **Nature of financial reporting**: many figures involve **judgement and estimates** (depreciation, provisions, fair values, impairment). Some amounts are inherently uncertain.\n2. **Nature of audit procedures**:\n   - management may not provide all information, intentionally or not,\n   - **fraud** may involve collusion, forgery or management override designed to hide it,\n   - an audit is not a legal investigation, and the auditor has no power to search or subpoena.\n3. **Timeliness and cost-benefit**: the audit must be done within a reasonable time and cost, so the auditor uses **sampling** and focuses on risk areas rather than testing everything.\n\nOther factors: evidence is mostly **persuasive rather than conclusive**, and internal controls can be overridden.\n\n**Autumn 2026, Q4(b) (5 marks):** examiners said students gave only sampling and reasonable assurance as reasons, leaving out estimates, judgement and materiality.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "True and fair view and fair presentation",
+      "content": "Under the Companies Act, 2017, the auditor reports whether the financial statements give a **true and fair view**. Under ISA 700, the opinion for a fair presentation framework says the financial statements **present fairly, in all material respects** (or give a true and fair view).\n\n**What 'true and fair' means**\n\n- **True**: the information is factually correct, records transactions that actually happened, and conforms to the applicable framework.\n- **Fair**: the information is presented **without bias**, faithfully reflects the substance of transactions, and is clear and not misleading.\n\n**What it does NOT mean**\n\n- It does **not** mean the statements are **free from all errors**. Immaterial misstatements may remain.\n- It does **not** mean every figure is exact. Estimates and judgements are involved.\n- It does **not** mean the company is well run or will survive.\n\n**How the idea works in practice**\n\n- Statements prepared in compliance with IFRS and company law, with **adequate disclosure**, normally give a true and fair view.\n- In rare cases, extra disclosures may be needed beyond the specific requirements to achieve fair presentation.\n- **Materiality** is central: the opinion is about the statements **as a whole**, in all **material** respects.\n\n**Autumn 2026 examiners' comments:** students equated 'true and fair' with being **error-free**, and did not link it to **fair presentation** under the framework.\n\n**A good exam answer** on true and fair should cover: the meaning of true; the meaning of fair; the link to the framework and fair presentation; materiality; and the fact that judgement and estimates mean exactness is impossible.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Professional scepticism, judgement, accountability and stewardship",
+      "content": "**Professional scepticism** is an attitude that includes a **questioning mind**, being alert to conditions that may indicate misstatement due to error or fraud, and a **critical assessment of audit evidence**.\n\nIn practice the auditor:\n\n- does not accept management's explanations without corroboration,\n- watches for evidence that contradicts other evidence,\n- questions the reliability of documents and responses (for example a photocopy instead of an original), and\n- considers whether more procedures are needed.\n\nScepticism does not mean assuming management is dishonest. It also does not mean ignoring past experience of a client's honesty when assessing current evidence.\n\n**Professional judgement** is the application of relevant training, knowledge and experience to make informed decisions. Examples: setting materiality, assessing risks, choosing procedures, evaluating whether evidence is enough, and evaluating management's estimates. Judgement must be **documented** and supported by facts.\n\n**Accountability** means that those who are given responsibility must explain and justify how they have used it. Directors are accountable to shareholders for running the company; financial statements are a key means of accountability.\n\n**Stewardship** means looking after resources on behalf of others. Directors are stewards of the shareholders' investment. The audit gives the owners independent assurance on the directors' stewardship report (the financial statements).\n\n**Why audits exist (agency theory):** owners (principals) and directors (agents) are separate, so there is a risk that agents act in their own interests. An independent audit reduces this **information risk**.\n\n**Spring 2026:** examiners linked weak answers to a lack of professional scepticism, and an ethics question included scepticism.",
+      "source_ids": [
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Responsibilities of management, TCWG and auditors",
+      "content": "An audit is conducted on the **premise** that management (and, where appropriate, those charged with governance) acknowledge and understand their responsibilities.\n\n**Management (directors) is responsible for:**\n\n1. **preparing the financial statements** in accordance with the applicable framework (true and fair view),\n2. **internal control** that management considers necessary to prepare statements free from material misstatement, whether due to fraud or error, and\n3. providing the auditor with **access** to all relevant information, any additional information requested, and unrestricted access to people within the entity.\n\n**Those charged with governance (TCWG)** (for example the board and its audit committee) **oversee** the financial reporting process, internal control and the external audit.\n\n**The auditor is responsible for:**\n\n- forming and expressing an **opinion** on the financial statements,\n- planning and performing the audit in accordance with the ISAs, and\n- reporting and communicating as required (to members, management and TCWG).\n\n**The audit does not relieve management of its responsibilities.** The auditor does not prepare the financial statements; even if the audit firm helps with technical drafting, the statements remain management's.\n\n**The expectation gap** is the difference between what the public believes auditors do and what they actually do. Common misunderstandings:\n\n- the auditor prepares the financial statements,\n- an audit guarantees that the company will not fail,\n- the auditor checks every transaction, and\n- the auditor's main job is to find all fraud.\n\n**Reducing the gap:** the engagement letter (see T02) and the auditor's report both explain the respective responsibilities. **Spring 2026 Q4(a):** students described the engagement letter rather than explaining how it narrows the expectation gap.",
+      "source_ids": [
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Assurance and non-assurance engagements",
+      "content": "**Assurance engagement:** an engagement in which a practitioner obtains sufficient appropriate evidence to express a **conclusion** designed to **increase the confidence** of intended users (other than the responsible party) about a subject matter measured against criteria.\n\n**The five elements**\n\n1. A **three-party relationship**: practitioner, responsible party, intended users.\n2. An appropriate **subject matter** (for example financial statements, controls or sustainability information).\n3. Suitable **criteria** (for example IFRS) to evaluate the subject matter.\n4. Sufficient appropriate **evidence**.\n5. A **written assurance report** with the conclusion.\n\n**Levels of assurance**\n\n| | Reasonable assurance | Limited assurance |\n|---|---|---|\n| Example | Audit of financial statements | Review of financial statements (ISRE 2400) |\n| Work done | Extensive: risk assessment, tests of controls, substantive procedures | Mainly inquiry and analytical procedures |\n| Conclusion | **Positive** form: \"the financial statements present fairly…\" | **Negative** form: \"nothing has come to our attention that causes us to believe…\" |\n| Risk accepted | Low | Higher (but still meaningful) |\n\n**Phases:** acceptance, planning, evidence gathering, evaluation, and reporting.\n\n**Non-assurance engagements** give **no** assurance conclusion. Examples in the syllabus:\n\n- **preparing accounting records and financial statements** (compilation),\n- **valuation services**, and\n- **recruitment services**.\n\nOther examples are agreed-upon procedures (the practitioner reports factual findings only) and tax services.\n\n**Ethical point:** giving non-assurance services to an audit client can create threats (for example self-review), see T05.\n\n**Spring 2026 Q1(iii):** an MCQ asked which engagements meet the definition of an assurance engagement. Check for all five elements; a compilation or agreed-upon procedures engagement lacks a conclusion.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Evidence and judgements in assurance engagements",
+      "content": "The syllabus (A.b.4–A.b.9) covers how evidence supports an assurance conclusion. The same ideas run through all of CAF 8.\n\n**Material misstatement in an assurance engagement:** a difference between the subject matter information and what it should be under the criteria, large enough (by size or nature) to influence users' decisions. The practitioner plans the work to detect material misstatements.\n\n**Relevant and reliable evidence**\n\n- **Relevant**: it relates logically to the purpose of the procedure and the assertion being tested.\n- **Reliable**: it depends on its source and nature. Generally, evidence is more reliable when it comes from **independent external** sources, is obtained **directly** by the practitioner, is **documentary**, and is an **original** rather than a copy.\n\n**Contradictory evidence.** If one piece of evidence is inconsistent with another, or there are doubts about reliability, the practitioner must find out what changes or additions to procedures are needed to resolve the matter, and consider the effect on other aspects of the engagement. **Ignoring** contradictory evidence is a failure of professional scepticism.\n\n**Connected information.** Information reported in one place should be consistent with related information elsewhere (for example sustainability targets and the financial effects of climate risks in the financial statements). The practitioner checks this consistency.\n\n**Automated tools and procedures** (A.b.5): data analytics can test whole populations, find unusual items and reconcile data. Their output is evidence only if the data is complete and accurate.\n\n**Sufficiency** is about **quantity**: more evidence is needed when risk is higher and less when the evidence is of higher quality. The practitioner concludes on whether **sufficient appropriate evidence** has been obtained and **documented** before reporting.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "IAASB",
+      "definition": "The independent board that sets international standards on auditing, assurance, review, related services and quality management."
+    },
+    {
+      "term": "Reasonable assurance",
+      "definition": "A high but not absolute level of assurance, obtained when audit risk is reduced to an acceptably low level."
+    },
+    {
+      "term": "Material misstatement",
+      "definition": "A misstatement that, individually or in aggregate, could reasonably be expected to influence users' economic decisions."
+    },
+    {
+      "term": "True and fair view",
+      "definition": "Financial statements that are factually correct, conform to the framework, and are presented without bias; not the same as error-free."
+    },
+    {
+      "term": "Professional scepticism",
+      "definition": "An attitude with a questioning mind, alertness to possible misstatement, and critical assessment of evidence."
+    },
+    {
+      "term": "Professional judgement",
+      "definition": "Applying training, knowledge and experience to make informed decisions during the audit."
+    },
+    {
+      "term": "Inherent limitations of an audit",
+      "definition": "Factors (judgement in reporting, nature of procedures, timeliness and cost) that prevent absolute assurance."
+    },
+    {
+      "term": "Expectation gap",
+      "definition": "The difference between what the public expects of auditors and what auditors actually do."
+    },
+    {
+      "term": "Assurance engagement",
+      "definition": "An engagement with a three-party relationship, subject matter, criteria, evidence and a written conclusion that increases users' confidence."
+    },
+    {
+      "term": "Limited assurance",
+      "definition": "A lower level of assurance than an audit, usually expressed in negative form, as in a review engagement."
+    },
+    {
+      "term": "Stewardship",
+      "definition": "Looking after resources on behalf of others; directors are stewards of shareholders' investment."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Overall objective of the auditor (ISA 200)",
+      "content": "1. Obtain **reasonable assurance** that the FS as a whole are **free from material misstatement**, whether due to fraud or error → express an opinion\n2. **Report** and **communicate** as required by the ISAs",
+      "when_to_use": "Any question on the purpose of an audit."
+    },
+    {
+      "name": "Elements of an assurance engagement",
+      "content": "| Element | Example in an audit |\n|---|---|\n| Three parties | Auditor, directors, shareholders |\n| Subject matter | Financial statements |\n| Criteria | IFRS + Companies Act, 2017 |\n| Evidence | Sufficient appropriate audit evidence |\n| Report | Auditor's report with opinion |",
+      "when_to_use": "Deciding if an engagement is an assurance engagement."
+    },
+    {
+      "name": "Reasonable vs limited assurance",
+      "content": "| | Reasonable | Limited |\n|---|---|---|\n| Engagement | Audit | Review |\n| Procedures | Extensive | Mainly inquiry and analytics |\n| Wording | Positive opinion | Negative conclusion |",
+      "when_to_use": "Comparing audit and review."
+    },
+    {
+      "name": "Inherent limitations (structure for answers)",
+      "content": "1. Nature of financial reporting (estimates, judgement)\n2. Nature of audit procedures (management may withhold information; fraud and collusion; no legal powers)\n3. Timeliness and cost (sampling, risk focus)\n4. Evidence is persuasive, not conclusive",
+      "when_to_use": "Explaining why assurance is not absolute."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Kiran & Co., Chartered Accountants, has been asked by Saleem Traders (a sole trader) to (a) prepare its financial statements from its books, (b) perform agreed procedures on its stock records requested by its bank and report the findings, and (c) audit the financial statements of Saleem's newly formed company, Saleem Traders (Private) Limited. Identify which of these are assurance engagements, explain why, and state what Kiran & Co. should do.",
+      "solution_steps": [
+        "(a) Preparing financial statements is a compilation, a non-assurance engagement. There is no conclusion that increases users' confidence, and no evidence-gathering to support assurance.",
+        "(b) Agreed-upon procedures: the firm only reports factual findings; the bank draws its own conclusions. It is not an assurance engagement, because no assurance conclusion is expressed.",
+        "(c) The audit of the company's financial statements has all five elements: a three-party relationship (auditor, directors, members), subject matter (FS), criteria (IFRS and the Companies Act), evidence and a written opinion. It is a reasonable assurance engagement.",
+        "Action: use separate engagement letters stating the nature of each service. Make sure the compilation and agreed-upon procedures reports do not express or imply assurance. For (a) and (c) together, assess the self-review threat before accepting (see T05)."
+      ],
+      "final_answer": "Only (c), the statutory audit, is an assurance engagement (reasonable assurance). (a) is a compilation and (b) is agreed-upon procedures; both are non-assurance and must be reported without implying assurance.",
+      "section_id": "S7"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "At the AGM of Zafar Steel Limited, a shareholder complains: 'The auditors gave a clean opinion, but last month we found that a cashier had stolen Rs. 300,000 during the year. The auditors should have checked every payment and must repay us.' Profit before tax was Rs. 400 million. Identify the issue, explain the auditor's position, and state the action the auditor should take.",
+      "solution_steps": [
+        "Issue: an expectation gap. The shareholder believes the auditor checks every transaction and guarantees that all fraud is found.",
+        "Why: an audit gives reasonable, not absolute, assurance. Auditors test samples and focus on risks of material misstatement. A Rs. 300,000 theft against profit of Rs. 400 million is very likely immaterial, so the audit was not designed to detect it.",
+        "Management (the directors) is primarily responsible for preventing and detecting fraud through internal controls. The auditor's responsibility is limited to obtaining reasonable assurance that the FS as a whole are free from material misstatement, whether due to fraud or error.",
+        "Inherent limitations: fraud by an employee may involve concealment or forged documents, which an audit is not designed to uncover in every case.",
+        "Action: respond professionally at the AGM, explaining the auditor's responsibilities as set out in the auditor's report and the engagement letter. Check whether the theft indicates control weaknesses that should have been reported to management, and consider them in the next audit. Do not admit liability without legal advice."
+      ],
+      "final_answer": "This is an expectation gap. The theft is immaterial, and an audit gives reasonable assurance on material misstatement, not detection of all fraud. Management is responsible for fraud prevention. The auditor should explain these responsibilities and review the control weakness for the next audit.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "During the audit of Hassan Pharma Limited (year end 30 June 2026), a junior auditor finds that June 2026 sales are three times the monthly average. The sales director explains this as 'a special order from a new distributor'. The junior accepts this and records 'Explained by management, no issue'. Delivery notes for the order are photocopies, and the distributor's address is the same as a warehouse rented by the sales director's brother. Identify the issues, explain why they matter, and state the audit actions needed.",
+      "solution_steps": [
+        "Issue 1: lack of professional scepticism. The junior accepted management's explanation without corroboration, even though the spike is unusual at year end.",
+        "Issue 2: contradictory and unreliable evidence. Photocopied delivery notes are less reliable than originals, and the address link to the director's relative suggests a possible undisclosed related party and fictitious sales.",
+        "Why it matters: there is a risk of material misstatement due to fraud. Revenue may be overstated (occurrence and cut-off), possibly to meet targets or bonuses. Sales directors have the opportunity to override controls.",
+        "Action 1: obtain original delivery notes, the signed contract and the purchase order; send an external confirmation to the distributor; check receipt of cash after the year end.",
+        "Action 2: perform cut-off testing around 30 June and check for credit notes or returns after the year end.",
+        "Action 3: make related-party inquiries (search company registrations and ask the directors), and consider the fraud implications under ISA 240.",
+        "Action 4: the supervisor or manager should review the working paper, coach the junior on scepticism, and escalate the matter to the engagement partner and, if needed, to those charged with governance."
+      ],
+      "final_answer": "The junior failed to apply professional scepticism. Unusual year-end sales, photocopied evidence and a possible related-party link point to possible fictitious revenue. The audit team must obtain original and external evidence, test cut-off and after-date receipts, investigate the related party and escalate.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying an audit gives absolute assurance or guarantees no fraud.",
+      "correct_way": "An audit gives reasonable assurance that the FS as a whole are free from material misstatement."
+    },
+    {
+      "mistake": "Equating 'true and fair' with 'free from all errors'.",
+      "correct_way": "True and fair means presented fairly in all material respects under the framework, without bias; immaterial errors may remain."
+    },
+    {
+      "mistake": "Giving only sampling as the reason for reasonable assurance.",
+      "correct_way": "Also cover judgement and estimates in financial reporting, the nature of evidence, fraud concealment, and cost and timeliness."
+    },
+    {
+      "mistake": "Stating that the auditor is responsible for preparing the financial statements.",
+      "correct_way": "Management prepares the FS; the auditor gives an opinion on them."
+    },
+    {
+      "mistake": "Calling a compilation or an agreed-upon procedures engagement an 'assurance engagement'.",
+      "correct_way": "Check for all five elements, including a conclusion that increases users' confidence."
+    },
+    {
+      "mistake": "Defining scepticism as distrust of management.",
+      "correct_way": "Scepticism is a questioning mind and critical assessment of evidence, not an assumption of dishonesty."
+    }
+  ],
+  "exam_tips": [
+    "For 'explain why an audit cannot give absolute assurance', structure your answer under the inherent limitation headings.",
+    "Link every theory point to the scenario's facts; generic answers score poorly (Autumn 2026 Q4 had a 19% pass rate).",
+    "Learn the five elements of an assurance engagement word for word; they are an easy MCQ.",
+    "Use the terms 'reasonable assurance', 'material' and 'as a whole' in every answer about audit objectives.",
+    "When asked about the expectation gap, name specific misconceptions and explain how the engagement letter and the auditor's report address them."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The overall objective of the auditor under ISA 200 includes obtaining:",
+      "options": [
+        "Absolute assurance that the financial statements are free from all errors",
+        "Reasonable assurance that the financial statements as a whole are free from material misstatement, whether due to fraud or error",
+        "Assurance that the company will continue for the next five years",
+        "Assurance that management has detected all fraud"
+      ],
+      "answer": 1,
+      "explanation": "ISA 200 refers to reasonable assurance about material misstatement in the FS as a whole. Absolute assurance is impossible, and going concern beyond the framework and management's fraud detection are not the auditor's objective.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Who is responsible for preparing the financial statements of a company?",
+      "options": [
+        "The external auditor",
+        "The shareholders",
+        "Management (the directors)",
+        "The SECP"
+      ],
+      "answer": 2,
+      "explanation": "Management prepares the FS. The auditor gives an opinion, shareholders receive the reports, and the regulator does not prepare them.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which of the following is NOT one of the elements of an assurance engagement?",
+      "options": [
+        "A three-party relationship",
+        "Suitable criteria",
+        "A written report with a conclusion",
+        "A guarantee of the subject matter's accuracy"
+      ],
+      "answer": 3,
+      "explanation": "The elements are three parties, subject matter, criteria, evidence and a written report. No engagement guarantees accuracy.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A review engagement on financial statements normally provides:",
+      "options": [
+        "Limited assurance, expressed in negative form",
+        "Reasonable assurance, expressed in positive form",
+        "Absolute assurance",
+        "No assurance"
+      ],
+      "answer": 0,
+      "explanation": "A review gives limited assurance with a negative-form conclusion. Reasonable assurance in positive form is an audit; absolute assurance does not exist; and a review is an assurance engagement.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which of the following is an inherent limitation of an audit?",
+      "options": [
+        "The auditor is not independent",
+        "Many amounts involve judgement and estimates",
+        "The ISAs are optional",
+        "Auditors are not allowed to use sampling"
+      ],
+      "answer": 1,
+      "explanation": "Judgement and estimates in financial reporting limit assurance. Auditors must be independent, ISAs are mandatory, and sampling is allowed (and is itself a reason for limitation).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "An auditor accepts a photocopy of an important contract without trying to see the original, even though the photocopy looks altered. This shows a lack of:",
+      "options": [
+        "Independence",
+        "Materiality",
+        "Professional scepticism",
+        "Stewardship"
+      ],
+      "answer": 2,
+      "explanation": "Scepticism requires questioning the reliability of documents. The issue is not independence, materiality or stewardship.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which statement about a 'true and fair view' is correct?",
+      "options": [
+        "It means the statements contain no errors at all",
+        "It means every figure is exact",
+        "It guarantees the company will be profitable next year",
+        "It means the statements are presented fairly, in all material respects, in accordance with the applicable framework"
+      ],
+      "answer": 3,
+      "explanation": "True and fair links to fair presentation in all material respects. It allows immaterial errors and estimates, and it says nothing about future profitability.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which of the following engagements is an assurance engagement?",
+      "options": [
+        "Compiling financial statements from the client's records",
+        "An agreed-upon procedures engagement reporting factual findings",
+        "An audit of a company's financial statements",
+        "Recruiting a finance manager for a client"
+      ],
+      "answer": 2,
+      "explanation": "Only the audit gives an assurance conclusion. Compilation, agreed-upon procedures and recruitment are non-assurance services.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The 'expectation gap' refers to:",
+      "options": [
+        "The difference between what the public expects of auditors and what auditors actually do",
+        "The difference between budgeted and actual audit fees",
+        "The time between the year end and the audit report",
+        "The gap between materiality and performance materiality"
+      ],
+      "answer": 0,
+      "explanation": "The expectation gap is about public understanding of an audit. The other options describe fees, timing and materiality.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "During an audit, a bank confirmation shows a loan that does not appear in the client's records or in management's written representations. What should the auditor do first?",
+      "options": [
+        "Ignore the confirmation, because management has represented otherwise",
+        "Resolve the inconsistency by modifying or adding procedures and considering the effect on other evidence",
+        "Issue a disclaimer of opinion immediately",
+        "Accept management's explanation by telephone"
+      ],
+      "answer": 1,
+      "explanation": "Contradictory evidence must be investigated: more procedures, and a reassessment of the reliability of management's representations. Ignoring it, disclaiming straight away, or accepting an uncorroborated explanation are wrong.",
+      "section_id": "S8"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Which audit evidence is generally the MOST reliable?",
+      "options": [
+        "An oral explanation from the sales manager",
+        "A photocopy of a supplier's invoice provided by the client",
+        "An internal report prepared by the accounts department",
+        "A confirmation received directly by the auditor from the client's bank"
+      ],
+      "answer": 3,
+      "explanation": "Evidence obtained directly by the auditor from an independent external source is the most reliable. Oral, copied and internal evidence are less reliable.",
+      "section_id": "S8"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "An audit cannot be relied on to detect every fraud mainly because:",
+      "options": [
+        "Fraud may involve collusion, forgery and management override designed to hide it, and auditors test samples",
+        "Auditors are never allowed to look for fraud",
+        "Fraud is always immaterial",
+        "Fraud is the responsibility of the shareholders"
+      ],
+      "answer": 0,
+      "explanation": "Concealment through collusion and forgery, together with sampling, limits detection. Auditors do consider fraud, fraud can be material, and management (not shareholders) is responsible for preventing it.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A director of Faraz Foods Limited tells you: 'Your audit report says our financial statements give a true and fair view, so they must be 100% correct.' Explain the meaning of a 'true and fair view' and why an audit cannot provide absolute assurance.",
+      "model_answer": "**Meaning of true and fair**\n- **True**: the financial statements are factually correct, record transactions that occurred, and comply with the applicable framework (IFRS as notified and the Companies Act, 2017).\n- **Fair**: they are presented without bias, reflect the substance of transactions, and include the disclosures needed for fair presentation.\n- It means the statements are presented fairly **in all material respects**. It does **not** mean 100% correct, because immaterial misstatements may remain.\n\n**Why only reasonable assurance**\n- Financial reporting involves **judgement and estimates** (for example useful lives, provisions and fair values), so many amounts cannot be exact.\n- Audit procedures use **sampling** and focus on material risks; evidence is mostly **persuasive, not conclusive**. Fraud may be concealed by collusion or override.\n- The audit must be completed within a **reasonable time and cost**, and the auditor has no legal powers of investigation.",
+      "marking_points": [
+        {
+          "point": "Meaning of 'true' with reference to the framework",
+          "marks": 1
+        },
+        {
+          "point": "Meaning of 'fair' (unbiased, substance, disclosure)",
+          "marks": 1
+        },
+        {
+          "point": "In all material respects, not error-free",
+          "marks": 1
+        },
+        {
+          "point": "Judgement and estimates in financial reporting",
+          "marks": 1
+        },
+        {
+          "point": "Nature of procedures and evidence, fraud concealment, time and cost",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Describe the elements of an assurance engagement and distinguish between reasonable and limited assurance engagements, giving an example of each.",
+      "model_answer": "**Elements**\n1. A **three-party relationship**: the practitioner, the responsible party and the intended users.\n2. An appropriate **subject matter** (for example financial statements).\n3. Suitable **criteria** against which the subject matter is measured (for example IFRS).\n4. Sufficient appropriate **evidence** to support the conclusion.\n5. A **written assurance report** containing the conclusion.\n\n**Reasonable vs limited**\n- **Reasonable assurance** (for example a statutory audit): extensive procedures reduce risk to an acceptably low level; the opinion is in **positive** form.\n- **Limited assurance** (for example a review of interim financial statements under ISRE 2400): mainly inquiry and analytical procedures; the conclusion is in **negative** form ('nothing has come to our attention…').",
+      "marking_points": [
+        {
+          "point": "Three-party relationship",
+          "marks": 1
+        },
+        {
+          "point": "Subject matter and criteria",
+          "marks": 1
+        },
+        {
+          "point": "Evidence and written report",
+          "marks": 1
+        },
+        {
+          "point": "Reasonable assurance with example",
+          "marks": 1
+        },
+        {
+          "point": "Limited assurance with example",
+          "marks": 1
+        },
+        {
+          "point": "Positive vs negative form of conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Explain the respective responsibilities of management, those charged with governance and the external auditor for the financial statements, and explain how the auditor's report and engagement letter help to reduce the expectation gap.",
+      "model_answer": "**Management** is responsible for: preparing financial statements that give a true and fair view in accordance with the applicable framework; designing and maintaining the internal control needed to prevent and detect material misstatement, including fraud; and giving the auditor access to all information and people.\n\n**Those charged with governance** (the board and audit committee) oversee the financial reporting process, internal control and the external audit, and approve the financial statements.\n\n**The auditor** is responsible for obtaining reasonable assurance and expressing an independent opinion, in line with the ISAs and ethical requirements. The audit does not relieve management of its responsibilities.\n\n**Reducing the expectation gap**\n- The **engagement letter** states in writing the objective and scope of the audit, management's responsibilities, the inherent limitations, and that the auditor does not prepare the FS or guarantee fraud detection. This makes expectations clear before the audit starts.\n- The **auditor's report** includes separate sections describing management's and TCWG's responsibilities and the auditor's responsibilities, and explains reasonable assurance and materiality, so all users understand what an audit is and is not.",
+      "marking_points": [
+        {
+          "point": "Management: preparation of FS",
+          "marks": 1
+        },
+        {
+          "point": "Management: internal control and access",
+          "marks": 1
+        },
+        {
+          "point": "TCWG: oversight role",
+          "marks": 1
+        },
+        {
+          "point": "Auditor: opinion under ISAs, reasonable assurance",
+          "marks": 1
+        },
+        {
+          "point": "Audit does not relieve management of responsibilities",
+          "marks": 1
+        },
+        {
+          "point": "Engagement letter clarifies scope and responsibilities",
+          "marks": 1
+        },
+        {
+          "point": "Engagement letter states limitations",
+          "marks": 1
+        },
+        {
+          "point": "Auditor's report describes responsibilities, reasonable assurance and materiality",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between reasonable and absolute assurance?",
+    "Does 'true and fair' mean there are no mistakes?",
+    "Who prepares the financial statements, the auditor or the company?",
+    "Why can't auditors find all frauds?",
+    "What exactly is professional scepticism?",
+    "Is a review the same as an audit?",
+    "Which engagements count as assurance engagements?",
+    "What is the expectation gap? Can you give an example?",
+    "What does the IAASB do?",
+    "What are the five elements of an assurance engagement?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ identifying which engagements meet the definition of an assurance engagement",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(b)",
+      "marks": 5,
+      "what_was_tested": "Meaning of 'true and fair view' and the limits of audit assurance (part of a question with a 19% pass rate)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "IAASB Handbook page (Auditing Standards & Ethics Board)",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/aseb/audit-assurance/iaasb-2023-2024-handbook",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The IAASB history (formation in 2002 from the IAPC) is written from general knowledge and was not checked against an IAASB source in this session.",
+    "ICAP's adoption of IAASB standards in Pakistan (S1) is based on the ICAP page hosting the IAASB Handbook; the formal adoption notification was not checked.",
+    "Sustainability assurance (A.b.3) is covered in topic CAF-08-T22 rather than here.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

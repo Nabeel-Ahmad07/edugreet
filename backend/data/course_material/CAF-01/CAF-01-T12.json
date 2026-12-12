@@ -1,0 +1,600 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T12",
+  "order": 12,
+  "section": "C",
+  "title": "Government grants (IAS 20)",
+  "standards": [
+    "IAS 20"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C5 (P2/T1): Account for and disclose government grants, other government assistance and government loans (subsidised and forgivable)"
+  ],
+  "summary": "This topic covers IAS 20 government grants: when grants are recognised (reasonable assurance), grants related to assets (deferred income or deduction from cost) and grants related to income, forgivable loans, below-market government loans, non-monetary grants, and the repayment of grants as a change in estimate. It also shows how to work combined IAS 16 and IAS 20 questions over several years, which were tested in Autumn 2026.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Government grants and government assistance",
+      "content": "**Government grants** are transfers of resources from government to an entity in return for past or future compliance with certain conditions relating to the entity's operations. Examples:\n\n- a cash grant to buy machinery for a factory in a less-developed area,\n- a subsidy for each new employee hired,\n- a forgivable loan that is waived if conditions are met, and\n- land given free of charge.\n\n**Government** includes government agencies and similar bodies, whether local, national or international.\n\n**Government assistance** is a wider term: action by government to give an economic benefit to a particular entity or group. Some assistance **cannot reasonably be valued** (for example free technical advice, or a guarantee) or cannot be separated from normal trading (for example the government being a major customer). It is **not recognised**, but significant assistance is **disclosed**.\n\n**Not covered by IAS 20**\n\n- Government assistance given through **income tax** benefits (tax holidays, tax credits). These fall under IAS 12.\n- Government ownership of the entity (equity investment).\n- Grants for agricultural activity measured at fair value less costs to sell (IAS 41, see T13).\n\n**Two types of grants**\n\n| Type | Meaning |\n|---|---|\n| **Grants related to assets** | The main condition is that the entity buys, builds or acquires long-term assets |\n| **Grants related to income** | All other grants, for example a grant to cover wages or running costs |\n\n**Why the accounting matters:** a grant is not owners' capital, and it is earned by meeting conditions. It should therefore be matched with the costs it compensates, through profit or loss, over the relevant periods.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Recognition principles",
+      "content": "**When to recognise.** A grant (including a non-monetary grant at fair value) is recognised only when there is **reasonable assurance** that:\n\n1. the entity **will comply** with the conditions attached to it, and\n2. the grant **will be received**.\n\nReceiving the cash does not by itself prove the conditions will be met. A grant received in advance of meeting the conditions is shown as a **liability (deferred income)** until reasonable assurance exists.\n\n**How to recognise: the income approach.** Grants are recognised in **profit or loss** on a **systematic basis** over the periods in which the entity recognises as expenses the related costs the grant is meant to compensate.\n\n- A grant must **not** be credited directly to equity.\n- A grant is **not** recognised as income all at once on receipt (unless it compensates for costs already incurred, or there is no future related cost).\n\n**Matching examples**\n\n| Grant | Recognised in profit or loss |\n|---|---|\n| Towards a depreciable asset | Over the asset's useful life, in line with depreciation |\n| Towards land (not depreciated) with a condition to build on it | Over the life of the building that the condition requires |\n| Towards wages for 2 years | As the wages are expensed |\n| Compensation for costs already incurred, or immediate financial support with no future costs | In the period it becomes **receivable** |\n\n**Grants with several conditions** may need to be split, each part being recognised as its own condition's costs are incurred.\n\n**Autumn 2026 examiners' comments:** students started depreciating, and releasing the grant, from the wrong date, and did not reflect a revised useful life in the grant release. The grant release must follow the depreciation of the related asset, including any changes in estimates.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Grants related to assets: two presentation methods",
+      "content": "IAS 20 allows **two methods** for presenting grants related to assets. Both give the **same net effect on profit**.\n\n**Method 1: Deferred income**\n\n- Record the grant as **deferred income** (a liability, split into current and non-current portions).\n- Release it to profit or loss (as other income) on a systematic basis over the asset's useful life, usually in line with depreciation.\n- The asset is shown at its **full cost** and depreciated normally.\n\nJournals: on receipt, Dr Bank; Cr Deferred grant income. Each year, Dr Deferred grant income; Cr Grant income (P&L).\n\n**Method 2: Deduct from the asset's carrying amount**\n\n- Deduct the grant from the **cost of the asset**.\n- The grant is recognised in profit or loss through **lower depreciation** over the asset's life.\n\nJournal: Dr Bank; Cr PPE (cost).\n\n**Example.** A machine costs Rs. 10,000,000, and a grant of Rs. 2,000,000 is received. Life 5 years, nil residual value, straight line.\n\n| | Deferred income | Deduction from cost |\n|---|---|---|\n| Asset cost | 10,000,000 | 8,000,000 |\n| Annual depreciation | (2,000,000) | (1,600,000) |\n| Annual grant income | 400,000 | – |\n| **Net annual charge** | **(1,600,000)** | **(1,600,000)** |\n| Liability (deferred income) at end of year 1 | 1,600,000 | – |\n\n**Statement of cash flows:** the purchase of the asset and the receipt of the grant are often shown as **separate** investing items, whichever method is used. Disclosure is required if the grant is deducted from the asset.\n\n**Which method?** It is a policy choice, applied consistently. In CAF questions, follow the method the question states. If none is stated, use deferred income and say so.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Grants related to income",
+      "content": "**Grants related to income** (for example wage subsidies, a grant for training costs, a contribution towards rent, or support for running a rural branch) are recognised in profit or loss as the related costs are expensed.\n\n**Two presentation options**\n\n1. Present the grant as **other income** (or \"government grant income\"), separately or under a general heading, **or**\n2. **Deduct it** from the related expense (for example show wages net of the wage subsidy).\n\nBoth are allowed. Disclosure may be needed to understand the financial statements, and the effect on each line should be clear.\n\n**Grants received before the costs are incurred.** Recognise them as **deferred income** (a liability). Release them as the costs are incurred.\n\n**Grants for costs already incurred, or immediate support.** A grant that compensates for **expenses or losses already incurred**, or gives **immediate financial support** with no future related costs, is recognised in profit or loss in the period in which it becomes **receivable**. It is disclosed so its effect is clear.\n\n**Examples**\n\n| Situation | Treatment |\n|---|---|\n| Rs. 1,200,000 grant on 1 January to subsidise staff wages for the year | Release Rs. 100,000 a month as the wages are expensed |\n| Rs. 3,000,000 grant after floods to cover losses already suffered | Profit or loss when receivable |\n| Rs. 2,000,000 grant received in advance for next year's training programme | Deferred income at year end |\n\n**Journal (wage subsidy, month 1):** Dr Deferred grant income 100,000; Cr Wages expense (or Cr Grant income) 100,000.\n\n**Link to IAS 8:** if the expected period of the costs changes, the release pattern changes prospectively as a change in estimate.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Forgivable loans, below-market loans and non-monetary grants",
+      "content": "The syllabus specifically includes **government loans (subsidised and forgivable)**.\n\n**Forgivable loans.** A loan from government where the lender agrees to **waive repayment** if certain conditions are met (for example employing a number of local staff for 3 years).\n\n- When there is **reasonable assurance** that the entity will meet the conditions for forgiveness, the loan is treated as a **government grant**.\n- Until then, it is a **liability**.\n\n**Loans at below-market interest rates (subsidised loans).** The benefit of the low interest rate is treated as a **government grant**.\n\n1. Measure the loan initially at its **fair value**: the present value of the future payments, discounted at the **market rate** for a similar loan.\n2. **Grant benefit = Cash received − Fair value of the loan.**\n3. Recognise the benefit as a grant (deferred income), released in line with the costs it is meant to compensate.\n4. Account for the loan itself at **amortised cost**: interest expense at the market rate on the fair value, and the carrying amount builds up to the amount repayable.\n\n**Example (PV factors at 10%: 0.909, 0.826, 0.751).** A Rs. 10,000,000 loan at 2% (interest paid yearly, principal repaid after 3 years). Fair value = 200,000 × 0.909 + 200,000 × 0.826 + 10,200,000 × 0.751 = **Rs. 8,007,200**. Grant benefit = **Rs. 1,992,800**. Interest expense in year 1 = 8,007,200 × 10% = Rs. 800,720.\n\n**Non-monetary grants.** A grant of land or another non-monetary asset is usually recognised at **fair value** (both the asset and the grant). The alternative is to record both at a **nominal amount**.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Repayment of government grants",
+      "content": "A grant may become **repayable** if conditions are not met (for example the entity moves its factory out of the designated area). Repayment is accounted for as a **change in accounting estimate** under IAS 8, so it is **prospective**, not a prior period error.\n\n**Repayment of a grant related to income**\n\n1. Apply the repayment first against any **unamortised deferred credit** (deferred income balance) for that grant.\n2. Any **excess** is recognised immediately in **profit or loss**.\n\n**Repayment of a grant related to an asset**\n\n- **Deferred income method:** reduce the deferred income balance; any excess goes to profit or loss immediately.\n- **Deduction method:** increase the carrying amount of the asset by the repayment. Then recognise **immediately in profit or loss** the **cumulative additional depreciation** that would have been charged to date if there had been no grant.\n\n**Both methods give the same profit effect.** Example: asset Rs. 20m, grant Rs. 5m, 10-year life. After 3 years the full grant is repayable.\n\n- Deferred income method: balance = 5m − 3 × 0.5m = 3.5m. Repay 5m, so Dr Deferred income 3.5m; Dr P&L 1.5m; Cr Liability/Bank 5m.\n- Deduction method: Dr Asset 5m; Cr Liability 5m. Catch-up depreciation 3 × 0.5m = 1.5m: Dr P&L 1.5m; Cr Accumulated depreciation 1.5m.\n\nIn both cases, **Rs. 1.5m goes to profit or loss**, and future depreciation is Rs. 2m a year.\n\n**Impairment check:** the circumstances that cause the repayment may also indicate impairment (IAS 36, see T10).\n\n**Spring 2026:** a 1-mark MCQ tested repayable grants and their link to IAS 8. **Autumn 2026:** an 8-mark question required journal entries over three years, including grant repayment and a change in useful life.",
+      "source_ids": [
+        "R2",
+        "R6",
+        "R4"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Disclosures and combined questions with IAS 16",
+      "content": "**Disclosures required by IAS 20**\n\n- The **accounting policy** for government grants, including the method of presentation (deferred income or deduction from cost; other income or deduction from expense).\n- The **nature and extent** of grants recognised, and other forms of government assistance from which the entity has directly benefited.\n- **Unfulfilled conditions** and other **contingencies** attaching to grants that have been recognised.\n\n**Combined IAS 16 and IAS 20 questions (Autumn 2026, Q3: 8 marks, 77% pass)**\n\nThese questions follow one asset over several years. Use this method:\n\n1. **Timeline:** grant receipt date, purchase date, **date available for use** (when depreciation and grant release start), any revision of useful life, any repayment, year ends.\n2. **Depreciation schedule:** cost ÷ life, monthly from the available-for-use date. After a revision, use (carrying amount − residual value) ÷ remaining life.\n3. **Grant release schedule** (deferred income method): deferred balance ÷ remaining life, **using the same revised life as the asset**.\n4. **Journal entries for each year:** depreciation, grant release, and any repayment or change.\n5. **Balances** at each year end: carrying amount, deferred income (current and non-current).\n\n**Before the asset is available for use,** a grant received in advance sits in deferred income with **no release**, because there is no depreciation yet to match.\n\n**Check:** under the deferred income method, the deferred income balance divided by the asset's carrying amount should equal the original grant divided by cost (if the grant relates to the whole asset and there have been no repayments).\n\n**Presentation in the SOFP:** split deferred income into the amount to be released within 12 months (current) and the rest (non-current).",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Government grant",
+      "definition": "A transfer of resources from government to an entity in return for past or future compliance with conditions relating to its operations."
+    },
+    {
+      "term": "Government assistance",
+      "definition": "Government action to give an economic benefit to a particular entity; some assistance cannot be valued and is only disclosed."
+    },
+    {
+      "term": "Grant related to assets",
+      "definition": "A grant whose main condition is that the entity buys, builds or acquires long-term assets."
+    },
+    {
+      "term": "Grant related to income",
+      "definition": "Any government grant other than one related to assets."
+    },
+    {
+      "term": "Reasonable assurance",
+      "definition": "The recognition threshold: the entity will comply with the conditions and the grant will be received."
+    },
+    {
+      "term": "Deferred income method",
+      "definition": "Showing an asset grant as a liability released to profit or loss over the asset's life."
+    },
+    {
+      "term": "Deduction method",
+      "definition": "Deducting an asset grant from the asset's cost, so that it reduces depreciation."
+    },
+    {
+      "term": "Forgivable loan",
+      "definition": "A government loan whose repayment is waived if conditions are met; treated as a grant when there is reasonable assurance of forgiveness."
+    },
+    {
+      "term": "Below-market loan benefit",
+      "definition": "The difference between the cash received and the fair value of a government loan at a low interest rate; treated as a grant."
+    },
+    {
+      "term": "Repayment of a grant",
+      "definition": "Accounted for prospectively as a change in estimate, first against the deferred balance, with any excess or catch-up depreciation in profit or loss."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Asset grant release (deferred income method)",
+      "content": "**Annual release = Grant ÷ Useful life** (from the date available for use)\n\nAfter a revision: Deferred balance ÷ Remaining life\n\nDr Deferred income / Cr Grant income (P&L)",
+      "when_to_use": "Grants related to depreciable assets."
+    },
+    {
+      "name": "Deduction method",
+      "content": "**Net cost = Cost − Grant**; Depreciation = Net cost ÷ Life\n\nDr Bank / Cr PPE",
+      "when_to_use": "When the grant is deducted from the asset."
+    },
+    {
+      "name": "Below-market loan",
+      "content": "**Fair value = Σ Payments × Market-rate discount factors**\n\n**Grant benefit = Cash received − Fair value**\n\nInterest expense = Opening carrying amount × Market rate",
+      "when_to_use": "Subsidised government loans."
+    },
+    {
+      "name": "Repayment: deferred income method",
+      "content": "Dr Deferred income (balance) / Dr P&L (excess) / Cr Bank or Liability (repayment)",
+      "when_to_use": "Grants that become repayable."
+    },
+    {
+      "name": "Repayment: deduction method",
+      "content": "Dr Asset / Cr Bank or Liability (repayment)\n\nDr P&L / Cr Accumulated depreciation (**cumulative extra depreciation** with no grant)",
+      "when_to_use": "Grants that become repayable."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Mir Agro Limited bought a machine on 1 January 2026 for Rs. 10,000,000 and received a government grant of Rs. 2,000,000 towards it the same day. The machine has a 5-year life, nil residual value, straight line. Show the journal entries and the amounts for 2026 under (a) the deferred income method and (b) the deduction method.",
+      "solution_steps": [
+        "(a) Deferred income: Dr Machine 10,000,000; Cr Bank 10,000,000. Dr Bank 2,000,000; Cr Deferred grant income 2,000,000.",
+        "Depreciation = 10,000,000 ÷ 5 = 2,000,000: Dr Depreciation 2,000,000; Cr Accumulated depreciation 2,000,000. Grant release = 2,000,000 ÷ 5 = 400,000: Dr Deferred grant income 400,000; Cr Grant income 400,000. Net charge = 1,600,000.",
+        "Year-end balances: machine 8,000,000; deferred income 1,600,000 (current 400,000; non-current 1,200,000).",
+        "(b) Deduction: Dr Machine 10,000,000; Cr Bank 10,000,000. Dr Bank 2,000,000; Cr Machine 2,000,000. Net cost 8,000,000. Depreciation = 8,000,000 ÷ 5 = 1,600,000. Year-end carrying amount 6,400,000.",
+        "Second check: the net effect on profit is the same, 1,600,000 under both methods ✓. Net assets are also equal: (a) 8,000,000 − 1,600,000 = 6,400,000 and (b) 6,400,000 ✓."
+      ],
+      "final_answer": "Both methods charge Rs. 1,600,000 net to profit in 2026. Deferred income method: machine Rs. 8,000,000 and deferred income Rs. 1,600,000. Deduction method: machine Rs. 6,400,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Noor Ceramics Limited (year end 31 December) bought a kiln on 1 October 2022 for Rs. 12,000,000. It was installed and ready for use on 1 January 2023. A government grant of Rs. 3,000,000 was received on 1 October 2022 (deferred income method). The useful life was 6 years (nil residual). On 1 January 2025, the remaining life was revised to 2 years. Give the journal entries for 2022 to 2025.",
+      "solution_steps": [
+        "2022: Dr Kiln 12,000,000; Cr Bank 12,000,000. Dr Bank 3,000,000; Cr Deferred grant income 3,000,000. No depreciation and no release, because the kiln was not available for use until 1 January 2023.",
+        "2023 and 2024 (each year): Dr Depreciation 2,000,000; Cr Accumulated depreciation 2,000,000 (12,000,000 ÷ 6). Dr Deferred grant income 500,000; Cr Grant income 500,000 (3,000,000 ÷ 6).",
+        "At 1 Jan 2025: kiln carrying amount = 12,000,000 − 4,000,000 = 8,000,000; deferred income = 3,000,000 − 1,000,000 = 2,000,000.",
+        "2025 (revised life, prospective): Dr Depreciation 4,000,000; Cr Accumulated depreciation 4,000,000 (8,000,000 ÷ 2). Dr Deferred grant income 1,000,000; Cr Grant income 1,000,000 (2,000,000 ÷ 2).",
+        "Balances at 31 Dec 2025: kiln 4,000,000; deferred income 1,000,000.",
+        "Second check: the grant-to-carrying-amount ratio stays at 25% (3/12 = 2/8 = 1/4) ✓; by the end of 2026, total depreciation 12,000,000 and total release 3,000,000 ✓."
+      ],
+      "final_answer": "2023–2024: depreciation Rs. 2,000,000 and grant income Rs. 500,000 each year. 2025: depreciation Rs. 4,000,000 and grant income Rs. 1,000,000. Nothing in 2022.",
+      "section_id": "S7"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Haq Chemicals Limited bought a plant on 1 January 2023 for Rs. 20,000,000, with a government grant of Rs. 5,000,000 (10-year life, nil residual, straight line). On 1 January 2026 it moved part of the operation out of the designated area, breaching the grant conditions, and the full grant became repayable. Show the accounting for the repayment and the depreciation for 2026 under (a) the deferred income method and (b) the deduction method.",
+      "solution_steps": [
+        "(a) Deferred income: annual release = 5,000,000 ÷ 10 = 500,000. Balance at 1 Jan 2026 = 5,000,000 − 3 × 500,000 = 3,500,000.",
+        "Repayment journal: Dr Deferred grant income 3,500,000; Dr Profit or loss 1,500,000; Cr Grant repayable/Bank 5,000,000. Depreciation for 2026 is unchanged at 20,000,000 ÷ 10 = 2,000,000.",
+        "(b) Deduction: net cost 15,000,000; depreciation 1,500,000 a year; carrying amount at 1 Jan 2026 = 15,000,000 − 4,500,000 = 10,500,000.",
+        "Repayment journals: Dr Plant 5,000,000; Cr Grant repayable/Bank 5,000,000. Catch-up depreciation = (2,000,000 − 1,500,000) × 3 = 1,500,000: Dr Profit or loss 1,500,000; Cr Accumulated depreciation 1,500,000.",
+        "New carrying amount = 10,500,000 + 5,000,000 − 1,500,000 = 14,000,000. Depreciation for 2026 = 14,000,000 ÷ 7 = 2,000,000.",
+        "Second check: both methods charge 1,500,000 to profit or loss on repayment and 2,000,000 depreciation in 2026 ✓. Under (a), the carrying amount at 1 Jan 2026 = 20,000,000 − 6,000,000 = 14,000,000, which matches (b) ✓."
+      ],
+      "final_answer": "Under both methods, Rs. 1,500,000 is charged to profit or loss on repayment, and 2026 depreciation is Rs. 2,000,000. The repayment is a change in estimate (prospective).",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Recognising a grant as income when the cash is received.",
+      "correct_way": "Recognise it in profit or loss over the periods of the related costs (depreciation for asset grants)."
+    },
+    {
+      "mistake": "Crediting grants directly to equity.",
+      "correct_way": "IAS 20 uses the income approach; grants go through profit or loss."
+    },
+    {
+      "mistake": "Starting the grant release (and depreciation) from the purchase or receipt date.",
+      "correct_way": "Start both when the asset is available for use."
+    },
+    {
+      "mistake": "Keeping the old release rate after the asset's useful life is revised.",
+      "correct_way": "Release the remaining deferred income over the revised remaining life."
+    },
+    {
+      "mistake": "Treating repayment of a grant as a prior period error.",
+      "correct_way": "Repayment is a change in estimate, applied prospectively."
+    },
+    {
+      "mistake": "Ignoring the catch-up depreciation when repaying a grant under the deduction method.",
+      "correct_way": "Charge the cumulative extra depreciation to profit or loss immediately."
+    },
+    {
+      "mistake": "Recording a below-market government loan at its face value with no grant.",
+      "correct_way": "Measure the loan at fair value; the difference from the cash received is a grant."
+    }
+  ],
+  "exam_tips": [
+    "Write a timeline: grant date, purchase date, date available for use, revisions, repayment, year ends.",
+    "Run the depreciation schedule and the grant release schedule side by side; they must use the same life.",
+    "State the presentation method you use if the question does not specify one.",
+    "Both asset-grant methods give the same profit; use this to check your answer.",
+    "The Autumn 2026 grant question had a 77% pass rate. Errors were mostly in dates and revised lives."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A government grant is recognised when:",
+      "options": [
+        "The cash is received, whatever the conditions",
+        "The application is submitted",
+        "The government announces the grant scheme",
+        "There is reasonable assurance that the entity will comply with the conditions and the grant will be received"
+      ],
+      "answer": 3,
+      "explanation": "IAS 20 requires reasonable assurance of both compliance and receipt. Cash alone, an application or an announcement is not enough.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Can a government grant be credited directly to equity?",
+      "options": [
+        "Yes, always",
+        "No, it is recognised in profit or loss on a systematic basis",
+        "Only grants related to assets",
+        "Only if the government is a shareholder"
+      ],
+      "answer": 1,
+      "explanation": "IAS 20 rejects the capital approach: grants are income recognised in profit or loss over the related periods. Government ownership is outside IAS 20.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which presentation methods does IAS 20 allow for grants related to assets?",
+      "options": [
+        "Deferred income, or deduction from the carrying amount of the asset",
+        "Revenue immediately",
+        "Share capital",
+        "Other comprehensive income"
+      ],
+      "answer": 0,
+      "explanation": "Both the deferred income and the deduction method are allowed. Immediate revenue, share capital and OCI are not.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A grant that compensates for expenses already incurred, with no future related costs, is recognised:",
+      "options": [
+        "Over 5 years as deferred income",
+        "Directly in equity",
+        "In profit or loss in the period it becomes receivable",
+        "As a deduction from PPE"
+      ],
+      "answer": 2,
+      "explanation": "With no future costs to match, it is recognised when receivable. Deferral, equity and PPE treatments do not apply.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A grant of Rs. 1,800,000 towards a machine with a 6-year life is presented as deferred income. What is the annual release?",
+      "options": [
+        "Rs. 1,800,000",
+        "Rs. 300,000",
+        "Rs. 360,000",
+        "Nil"
+      ],
+      "answer": 1,
+      "explanation": "1,800,000 ÷ 6 = Rs. 300,000 a year, in line with depreciation. Recognising all of it at once, using 5 years, or releasing nothing is wrong.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A forgivable government loan, where there is reasonable assurance that the forgiveness conditions will be met, is treated as:",
+      "options": [
+        "Always a liability",
+        "Ignored",
+        "A government grant",
+        "Equity"
+      ],
+      "answer": 2,
+      "explanation": "IAS 20 treats it as a grant once forgiveness is reasonably assured. Until then it is a liability; it is never equity or ignored.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "For a government loan at a below-market interest rate, the grant benefit is:",
+      "options": [
+        "The total interest saved, recognised immediately",
+        "Nil",
+        "The face value of the loan",
+        "The difference between the cash received and the fair value of the loan"
+      ],
+      "answer": 3,
+      "explanation": "The benefit is cash received minus fair value (at the market rate), treated as a grant. It is not the undiscounted saving, nil, or the face value.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The repayment of a government grant is accounted for as:",
+      "options": [
+        "A change in accounting estimate, applied prospectively",
+        "A prior period error",
+        "A change in accounting policy",
+        "Nothing; it is ignored"
+      ],
+      "answer": 0,
+      "explanation": "IAS 20 treats repayment as a change in estimate. It is not an error or a policy change, and it is not ignored.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A machine costs Rs. 9,000,000 and a grant of Rs. 3,000,000 is deducted from its cost. The life is 6 years with nil residual value. What is the annual depreciation?",
+      "options": [
+        "Rs. 1,500,000",
+        "Rs. 500,000",
+        "Rs. 1,000,000",
+        "Rs. 2,000,000"
+      ],
+      "answer": 2,
+      "explanation": "(9,000,000 − 3,000,000) ÷ 6 = Rs. 1,000,000. Rs. 1,500,000 ignores the grant, Rs. 500,000 is the grant alone ÷ 6, and Rs. 2,000,000 has no basis.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Under the deferred income method, a grant's deferred balance is Rs. 3.5m when the full grant of Rs. 5m becomes repayable. What is charged to profit or loss?",
+      "options": [
+        "Rs. 1,500,000",
+        "Rs. 5,000,000",
+        "Nil",
+        "Rs. 3,500,000"
+      ],
+      "answer": 0,
+      "explanation": "The repayment is set first against the deferred balance (3.5m), and the excess of Rs. 1.5m goes to profit or loss. The other options ignore that order.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A grant of Rs. 2.4m (deferred income method) relates to an asset with an 8-year life. After 2 years, the remaining life is revised to 3 years. What is the annual grant release from then on?",
+      "options": [
+        "Rs. 300,000",
+        "Rs. 800,000",
+        "Rs. 450,000",
+        "Rs. 600,000"
+      ],
+      "answer": 3,
+      "explanation": "Deferred balance = 2.4m − 2 × 0.3m = 1.8m; ÷ 3 = Rs. 600,000. Rs. 300,000 keeps the old rate, Rs. 800,000 uses the full grant, and Rs. 450,000 uses 4 years.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Under IAS 20, a non-monetary grant such as land is recognised:",
+      "options": [
+        "Always at nil",
+        "Either at fair value, or at a nominal amount",
+        "Directly in equity",
+        "Not at all"
+      ],
+      "answer": 1,
+      "explanation": "IAS 20 allows fair value (usual) or a nominal amount. Nil, equity or no recognition are not the permitted choices.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Javed Textiles Limited (year end 30 June) bought a weaving plant for Rs. 18,000,000. It was delivered on 1 May 2023 and was ready for use on 1 July 2023. A government grant of Rs. 6,000,000 was received on 1 May 2023 and is presented as deferred income. The useful life is 6 years (nil residual). On 1 July 2025, the remaining life was revised to 3 years. Give the journal entries for the years ended 30 June 2023 to 30 June 2026.",
+      "model_answer": "**FY2023 (to 30 June 2023):** Dr Plant 18,000,000; Cr Bank 18,000,000. Dr Bank 6,000,000; Cr Deferred grant income 6,000,000. No depreciation or release, because the plant was not available for use until 1 July 2023.\n\n**FY2024 and FY2025 (each year):** Dr Depreciation 3,000,000; Cr Accumulated depreciation 3,000,000 (18,000,000 ÷ 6). Dr Deferred grant income 1,000,000; Cr Grant income 1,000,000 (6,000,000 ÷ 6).\n\n**At 1 July 2025:** carrying amount = 18,000,000 − 6,000,000 = 12,000,000; deferred income = 6,000,000 − 2,000,000 = 4,000,000.\n\n**FY2026 (revised life, prospective):** Dr Depreciation 4,000,000; Cr Accumulated depreciation 4,000,000 (12,000,000 ÷ 3). Dr Deferred grant income 1,333,333; Cr Grant income 1,333,333 (4,000,000 ÷ 3).",
+      "marking_points": [
+        {
+          "point": "No depreciation or release before the asset is available for use",
+          "marks": 1
+        },
+        {
+          "point": "FY2024 depreciation Rs. 3,000,000",
+          "marks": 1
+        },
+        {
+          "point": "FY2024 grant release Rs. 1,000,000",
+          "marks": 1
+        },
+        {
+          "point": "FY2025 repeated correctly",
+          "marks": 1
+        },
+        {
+          "point": "Revised depreciation Rs. 4,000,000",
+          "marks": 1
+        },
+        {
+          "point": "Revised release Rs. 1,333,333 using the same revised life",
+          "marks": 1
+        },
+        {
+          "point": "Journal entries for receipt and purchase",
+          "marks": 1
+        },
+        {
+          "point": "Journal entries for depreciation and release each year",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain when government grants are recognised, and how grants related to assets and grants related to income are presented under IAS 20.",
+      "model_answer": "- **Recognition:** only when there is reasonable assurance that the entity will comply with the conditions and that the grant will be received. Receiving cash is not proof by itself.\n- **Income approach:** grants go to profit or loss on a systematic basis over the periods in which the related costs are expensed, never directly to equity.\n- **Grants related to assets:** presented either as **deferred income** released over the asset's life, or by **deducting** the grant from the asset's carrying amount (which reduces depreciation).\n- **Grants related to income:** presented either as **other income** or as a **deduction from the related expense**.\n- Grants for costs already incurred, or for immediate support with no future costs, are recognised when **receivable**.",
+      "marking_points": [
+        {
+          "point": "Reasonable assurance of compliance and receipt",
+          "marks": 1
+        },
+        {
+          "point": "Systematic recognition in profit or loss, not equity",
+          "marks": 1
+        },
+        {
+          "point": "Asset grants: deferred income method",
+          "marks": 1
+        },
+        {
+          "point": "Asset grants: deduction method; income grants: income or deduction from expense",
+          "marks": 1
+        },
+        {
+          "point": "Grants for past costs recognised when receivable",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "Explain and calculate the accounting for the following items of Rural Foods Limited for the year ended 31 December 2026:\n(a) On 1 January 2026 the government lent the company Rs. 10,000,000 at 2% a year (interest paid each 31 December; principal repaid on 31 December 2028) to support the running costs of a new rural branch for 2026 and 2027. The market rate for a similar loan is 10% (discount factors 0.909, 0.826, 0.751). (5 marks)\n(b) On 1 January 2026 the government gave a forgivable loan of Rs. 5,000,000, which will be waived if the company employs 50 local staff for the next three years. The company is confident it will do so. (2 marks)\n(c) A grant of Rs. 4,000,000 was deducted from the cost of a Rs. 16,000,000 machine bought on 1 January 2023 (8-year life). On 1 January 2026 the full grant became repayable. (3 marks)",
+      "model_answer": "**(a) Below-market loan**\n- Fair value = 200,000 × 0.909 + 200,000 × 0.826 + 10,200,000 × 0.751 = **8,007,200**.\n- Grant benefit = 10,000,000 − 8,007,200 = **1,992,800**. It is a grant related to income (branch running costs for 2026–2027), so it is deferred and released **996,400** a year: 996,400 in 2026 profit or loss and 996,400 deferred.\n- Interest expense for 2026 = 8,007,200 × 10% = **800,720** (cash paid 200,000; the loan's carrying amount rises to 8,607,920).\n\n**(b) Forgivable loan**\n- There is reasonable assurance that the conditions will be met, so it is treated as a **government grant**. It is related to income (local staff costs over 3 years), so it is recognised as the staff costs are incurred: **1,666,667** in 2026, with 3,333,333 deferred.\n\n**(c) Repayment (deduction method)**\n- Carrying amount at 1 January 2026 = 12,000,000 − 3 × 1,500,000 = 7,500,000. Increase it by the repayment of 4,000,000, giving 11,500,000.\n- Catch-up depreciation = 3 × 500,000 = **1,500,000**, charged to profit or loss. New carrying amount 10,000,000; depreciation from 2026 = 10,000,000 ÷ 5 = **2,000,000**.",
+      "marking_points": [
+        {
+          "point": "Fair value of the loan Rs. 8,007,200",
+          "marks": 2
+        },
+        {
+          "point": "Grant benefit Rs. 1,992,800",
+          "marks": 1
+        },
+        {
+          "point": "Release Rs. 996,400 in 2026",
+          "marks": 1
+        },
+        {
+          "point": "Interest expense Rs. 800,720 at market rate",
+          "marks": 1
+        },
+        {
+          "point": "Forgivable loan treated as a grant",
+          "marks": 1
+        },
+        {
+          "point": "Released Rs. 1,666,667 in 2026",
+          "marks": 1
+        },
+        {
+          "point": "Carrying amount increased by the repayment",
+          "marks": 1
+        },
+        {
+          "point": "Catch-up depreciation Rs. 1,500,000 to P&L",
+          "marks": 1
+        },
+        {
+          "point": "Future depreciation Rs. 2,000,000",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "When can I record a government grant?",
+    "Deferred income or deduct from asset: which one should I use?",
+    "When do I start releasing the grant?",
+    "If the asset's useful life changes, does the grant release change too?",
+    "What happens if we have to pay the grant back?",
+    "Is a forgivable loan a liability or a grant?",
+    "How do I treat a cheap government loan?",
+    "Can a grant go straight to equity?",
+    "What if the government gives us land for free?",
+    "Are tax holidays government grants?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on repayable government grants and their IAS 8 treatment",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Government grant with depreciation, a change in useful life and grant repayment; journal entries for 2023–2025 (77% pass; combined with IAS 16)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Measuring below-market government loans at fair value and amortised cost (S5, W3) relies on IFRS 9, which is not on the CAF 1 standards list; the depth ICAP expects was not confirmed.",
+    "Grants related to non-depreciable land are covered in S2 only for the common case where the condition is to build on it; other land-grant conditions were not covered.",
+    "The cash flow presentation of grants (S3) follows general practice; IAS 20 requires disclosure of the separate items.",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

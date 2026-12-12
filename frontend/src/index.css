@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eef7f6;
+  --color-brand-100: #d3ecea;
+  --color-brand-200: #a8d8d4;
+  --color-brand-300: #74c0ba;
+  --color-brand-400: #3fa49d;
+  --color-brand-500: #1f8a84;
+  --color-brand-600: #17716c;
+  --color-brand-700: #135b57;
+  --color-brand-800: #0f4744;
+  --color-brand-900: #0b3533;
+
+  /* Public website (dark, warm) */
+  --color-ink-950: #17120e;
+  --color-ink-900: #1f1914;
+  --color-ink-850: #261f19;
+  --color-ink-800: #2e261f;
+  --color-ink-700: #3d3329;
+  --color-ink-600: #54483c;
+  --color-cream: #f2ebe0;
+  --color-sand: #b9ad9d;
+  --color-dust: #8a7f71;
+  --color-mint: #9ad9bf;
+  --color-mint-deep: #5fb89a;
+
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+}
+
+
+/* study notes (Markdown) */
+.prose-notes { @apply text-sm leading-relaxed text-slate-700; }
+.prose-notes > * + * { @apply mt-3; }
+.prose-notes ul { @apply list-disc space-y-1 pl-5; }
+.prose-notes ol { @apply list-decimal space-y-1 pl-5; }
+.prose-notes li > ul, .prose-notes li > ol { @apply mt-1; }
+.prose-notes strong { @apply font-semibold text-slate-900; }
+.prose-notes :is(h1, h2, h3, h4) { @apply font-semibold text-slate-900; }
+.prose-notes a { @apply text-brand-600 underline; }
+.prose-notes code { @apply rounded bg-slate-100 px-1; }
+.prose-notes table { @apply w-full border-collapse text-sm; }
+.prose-notes th, .prose-notes td { @apply border border-slate-200 px-3 py-1.5 text-left align-top; }
+.prose-answer { @apply text-slate-800; }
+.prose-answer .cite { @apply ml-0.5 rounded bg-brand-100 px-1 text-[10px] font-semibold text-brand-700; }
+.prose-notes th { @apply bg-slate-100 font-semibold text-slate-900; }
+
+/* ---------- public website ---------- */
+.site {
+  @apply min-h-screen bg-ink-950 text-cream;
+  background-image:
+    radial-gradient(1200px 600px at 10% -10%, rgb(80 60 40 / 0.25), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* painterly hero background, drawn in CSS (no image files) */
+.paint {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(55% 70% at 85% 25%, #c9b27a 0%, transparent 60%),
+    radial-gradient(45% 60% at 65% 80%, #4f7a5c 0%, transparent 65%),
+    radial-gradient(60% 80% at 100% 100%, #2f5d57 0%, transparent 70%),
+    radial-gradient(50% 60% at 40% 10%, #8a8f78 0%, transparent 70%),
+    radial-gradient(70% 90% at 0% 60%, #3a3025 0%, transparent 70%),
+    linear-gradient(160deg, #5e5a46, #2b3a33 55%, #1f2a26);
+}
+.paint::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.35;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .04' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .85  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+}
+.paint::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgb(23 18 14 / 0.72) 0%, rgb(23 18 14 / 0.35) 55%, rgb(23 18 14 / 0.1) 100%);
+}
+
+.glass {
+  @apply rounded-2xl border border-white/10 bg-ink-900/85 shadow-2xl backdrop-blur-md;
+}
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fade-up 0.6s ease both; }
+@media (prefers-reduced-motion: reduce) { .fade-up { animation: none; } }
+
+/* ---------- portals (student and staff): same dark, warm look as the public site ----------
+   The portal pages use Tailwind's slate / white / brand / status colours. Inside .portal those
+   colour variables are re-pointed to the warm dark palette, so the layout and classes stay the same. */
+.portal {
+  color-scheme: dark;
+
+  /* neutrals: light-theme roles mapped to dark (50 = page, white = cards, 900 = headings) */
+  --color-white: #1f1914;
+  --color-slate-50: #17120e;
+  --color-slate-100: #2a221c;
+  --color-slate-200: #352c24;
+  --color-slate-300: #4a3f34;
+  --color-slate-400: #8a7f71;
+  --color-slate-500: #a89d8e;
+  --color-slate-600: #c2b7a8;
+  --color-slate-700: #d9cfc1;
+  --color-slate-800: #e8e0d4;
+  --color-slate-900: #f2ebe0;
+
+  /* brand: mint accent; buttons are mint with dark text */
+  --color-brand-50: #1a2924;
+  --color-brand-100: #1f3a31;
+  --color-brand-200: #2f5a4b;
+  --color-brand-300: #3f7d68;
+  --color-brand-400: #5fb89a;
+  --color-brand-500: #7cc9ad;
+  --color-brand-600: #9ad9bf;
+  --color-brand-700: #b5e6d1;
+  --color-brand-800: #cdeee0;
+  --color-brand-900: #1c2f28;
+
+  /* status colours: dark tints with light text */
+  --color-emerald-50: #16271f;
+  --color-emerald-100: #1c3328;
+  --color-emerald-200: #2a4d3c;
+  --color-emerald-400: #4f9e7c;
+  --color-emerald-700: #8fd9b6;
+  --color-emerald-800: #a6e3c6;
+  --color-emerald-900: #c2eed8;
+  --color-rose-50: #2c1719;
+  --color-rose-200: #5a2a2e;
+  --color-rose-400: #c0646b;
+  --color-rose-600: #f08a90;
+  --color-rose-700: #f2a0a5;
+  --color-rose-800: #f5b3b7;
+  --color-rose-900: #f8c9cc;
+  --color-amber-50: #2b2213;
+  --color-amber-200: #5a4620;
+  --color-amber-700: #e9c27a;
+  --color-amber-800: #efcd8c;
+  --color-amber-900: #f4dba6;
+  --color-sky-50: #142430;
+  --color-sky-200: #24445a;
+  --color-sky-700: #8cc8ec;
+
+  color: var(--color-slate-800);
+  background-color: var(--color-slate-50);
+}
+.portal h1 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}

@@ -1,0 +1,652 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T02",
+  "order": 2,
+  "section": "A",
+  "title": "Presentation of financial statements (IAS 1)",
+  "standards": [
+    "IAS 1"
+  ],
+  "est_hours": 20,
+  "learning_outcomes": [
+    "A3 (P2/T2): Apply company law principles and concepts when preparing the statement of financial position and statement of profit or loss"
+  ],
+  "summary": "This topic shows how to prepare and present the statement of financial position and the statement of profit or loss and other comprehensive income under IAS 1, together with the company law points the CAF syllabus requires. It covers the general features of presentation, current and non-current classification, analysing expenses by function, and all the usual year-end adjustments. The 20-mark financial statements question built on this topic was the weakest question in both 2026 sessions, so a clear method and complete proformas are essential.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Purpose of IAS 1 and the complete set of financial statements",
+      "content": "IAS 1 sets out **how** general purpose financial statements are presented, so that they can be compared with the entity's earlier years and with other entities. It gives the overall structure, guidance on content and the minimum items to show.\n\n**A complete set of financial statements has:**\n\n1. a statement of financial position at the end of the period,\n2. a statement of profit or loss and other comprehensive income for the period,\n3. a statement of changes in equity,\n4. a statement of cash flows,\n5. notes, including material accounting policy information, and\n6. comparative information for the previous period.\n\nA third statement of financial position (at the start of the earliest comparative period) is needed when a policy is applied retrospectively, or items are restated or reclassified, and the effect is material.\n\n**Things that are NOT part of the financial statements:** the directors' report, the chairman's review and the auditor's report. They are published in the same annual report, but IAS 1 does not cover them.\n\nEach statement must be **clearly identified**. It must show the entity's name, the reporting date or period, the currency, and the level of rounding (for example Rs. '000). These small details are easy presentation marks in the exam.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "General features of presentation",
+      "content": "IAS 1 lists general features that apply to every set of financial statements.\n\n- **Fair presentation and compliance with IFRS**: the statements faithfully show the effects of transactions. Applying IFRS, with extra disclosure where needed, is presumed to give fair presentation. An entity that complies must state that compliance explicitly.\n- **Going concern**: the statements are prepared on a going concern basis unless management intends, or has no realistic alternative but, to liquidate or stop trading. Material uncertainties must be disclosed.\n- **Accrual basis**: items are recognised when they occur, not when cash moves. The statement of cash flows is the only exception.\n- **Materiality and aggregation**: each material class of similar items is shown separately. Immaterial items can be combined. Do not hide material information among unimportant detail.\n- **Offsetting**: assets and liabilities, or income and expenses, are **not** offset unless an IFRS requires or permits it.\n- **Frequency**: financial statements are prepared at least once a year.\n- **Comparative information**: previous-period figures are shown for all amounts, including narrative where it is relevant.\n- **Consistency**: presentation and classification are kept the same from one period to the next, unless a change gives more relevant information or an IFRS requires it.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Statement of financial position",
+      "content": "**Classification.** Assets and liabilities are split into **current** and **non-current**, unless a liquidity order gives more reliable and relevant information (as for banks).\n\nAn **asset is current** if:\n\n- it is expected to be realised, sold or used in the normal operating cycle,\n- it is held mainly for trading,\n- it is expected to be realised within **12 months** after the reporting period, or\n- it is cash or a cash equivalent that is not restricted.\n\nA **liability is current** if:\n\n- it is expected to be settled in the normal operating cycle,\n- it is held mainly for trading,\n- it is due to be settled within **12 months** after the reporting period, or\n- the entity does not have the right, at the reporting date, to defer settlement for at least 12 months.\n\nEverything else is non-current.\n\n**Loan instalments:** the part of a long-term loan due within 12 months is a **current liability**, and the rest is non-current.\n\n**Minimum line items** include: property, plant and equipment; investment property; intangible assets; financial assets; biological assets; inventories; trade and other receivables; cash and cash equivalents; trade and other payables; provisions; financial liabilities; current tax; deferred tax; share capital and reserves.\n\n**Typical layout:**\n\n| |\n|---|\n| Non-current assets + Current assets = **Total assets** |\n| Equity + Non-current liabilities + Current liabilities = **Total equity and liabilities** |",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Statement of profit or loss and other comprehensive income",
+      "content": "The entity can present either **one statement** (profit or loss followed by OCI) or **two statements** (a separate statement of profit or loss, then a statement starting with profit and adding OCI).\n\n**Analysing expenses.** Expenses are classified either:\n\n- **by function**: cost of sales, distribution costs, administrative expenses. This is the format usually used in CAF questions. An entity using this method must also disclose expenses by nature, such as depreciation and employee benefits, in the notes; or\n- **by nature**: raw materials used, employee costs, depreciation and so on.\n\n**Typical CAF layout (by function)**\n\n| Line | Rs. |\n|---|---|\n| Revenue | X |\n| Cost of sales | (X) |\n| **Gross profit** | X |\n| Other income | X |\n| Distribution costs | (X) |\n| Administrative expenses | (X) |\n| Other expenses | (X) |\n| Finance costs | (X) |\n| **Profit before tax** | X |\n| Income tax expense | (X) |\n| **Profit for the year** | X |\n| Other comprehensive income (for example revaluation surplus) | X |\n| **Total comprehensive income** | X |\n\n**Where common items go**\n\n- Depreciation of factory assets → cost of sales. Office assets → administrative. Delivery vehicles → distribution.\n- Inventory write-downs to NRV → cost of sales.\n- Interest on loans → finance costs.\n- Bad debts and the movement in the allowance → usually administrative, or as the question directs.\n- Gain or loss on disposal of PPE → other income or other expenses.\n\n**No extraordinary items.** IAS 1 does not allow any item to be called \"extraordinary\".",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Equity, share capital and company law points",
+      "content": "The syllabus asks you to apply **company law principles** when you prepare the statement of financial position and the statement of profit or loss. For a Pakistani company, the main points are:\n\n- **Share capital terms**: *authorised* capital is the maximum the company may issue. *Issued, subscribed and paid-up* capital is what has actually been issued and paid for. Only the paid-up amount appears in the equity total. Authorised capital is disclosed.\n- **Share premium**: the amount received above the face (par) value of shares. It is a **capital reserve** and is not available to pay cash dividends.\n- **Revenue reserves**: retained earnings and general reserves come from profits and can be used for dividends.\n- **Dividends**: a dividend is a distribution to owners. It goes in the statement of changes in equity, **never** in profit or loss. A dividend declared after the reporting date is not a liability at year end; it is disclosed in the notes.\n- **Redeemable preference shares**: if the company **must** redeem them (or pay fixed dividends it cannot avoid), they are a **financial liability**, not equity, even though they are called shares. Their \"dividends\" are then shown as finance costs.\n\n**Fair presentation under law.** Company law also requires the financial statements to give a **true and fair view** and to follow the applicable financial reporting standards. In CAF questions, this is why you must apply IAS 1 classification and the other Standards to every adjustment.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Year-end adjustments: accruals, prepayments, inventory and depreciation",
+      "content": "Most marks in the 20-mark question come from **adjustments to the trial balance**. Each adjustment affects **both** profit or loss and the statement of financial position.\n\n**Accruals (expenses incurred but not yet paid or recorded)**\n\n- Dr Expense; Cr Accrued liabilities (current liability).\n- Example: loan interest for the year not fully paid → accrue the unpaid part as a finance cost.\n\n**Prepayments (paid in advance for future periods)**\n\n- Dr Prepayments (current asset); Cr Expense.\n- Work out the months that relate to the **next** year.\n\n**Income received in advance**\n\n- Dr Income; Cr Deferred income (liability).\n\n**Inventory**\n\n- Closing inventory is measured at the **lower of cost and net realisable value (NRV)**, item by item.\n- A write-down increases cost of sales: Dr Cost of sales; Cr Inventory.\n- Closing inventory reduces cost of sales: **Cost of sales = Opening inventory + Purchases − Closing inventory** (plus factory depreciation and other production costs if given).\n- Purchase or sales returns that were not recorded must be adjusted in both revenue or purchases and in receivables or payables.\n\n**Depreciation**\n\n- Charge it on the correct basis (straight-line or reducing balance) for the correct period, including part-year charges for additions and disposals.\n- Dr Depreciation expense (in the correct function); Cr Accumulated depreciation.\n\n**Tip:** write a separate working for each adjustment, and tick it off in both statements once posted.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Year-end adjustments: receivables, disposals, revaluation and suspense",
+      "content": "**Receivables**\n\n- **Write off bad debts first**: Dr Bad debts expense; Cr Trade receivables.\n- Then work out the required allowance on the **remaining** receivables.\n- Charge only the **movement** in the allowance to profit or loss: an increase is an expense, and a decrease reduces the expense.\n- In the statement of financial position: receivables less the closing allowance.\n\n**Disposal of PPE**\n\n- Remove the cost and the accumulated depreciation, and record the proceeds.\n- Gain or loss = Proceeds − Carrying amount.\n- A common trap: the proceeds were credited to **sales** or to a suspense account. Take them out, and record the gain or loss instead.\n\n**Revaluation of PPE (more in T08)**\n\n- An increase goes to **OCI** and builds a revaluation surplus, **except** that the part reversing an earlier revaluation loss on the same asset that was charged to profit or loss is credited to **profit or loss**.\n- A decrease goes to profit or loss, unless there is a surplus on the same asset to absorb it.\n\n**Suspense account**\n\n- A suspense account holds a difference until errors are found. Correct each error with a journal entry, and make sure the suspense balance ends at **zero**.\n- Only errors that affect one side of the double entry pass through suspense.\n\nExaminers in Spring 2026 noted that students charged the full allowance instead of its movement, left out parts of disposal entries, and forgot to reverse an earlier revaluation loss through profit or loss.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Answering the 20-mark financial statements question",
+      "content": "This question was the **weakest in both 2026 sessions**: 9% passed in Spring and 12% in Autumn. Examiners said many students left it until last, gave only part of the statements or loose workings, or adjusted profit without making the matching change in the statement of financial position.\n\n**A reliable method**\n\n1. **Read the requirement first.** Note which statements are needed, the year end and the rounding unit.\n2. **Draw both proformas** (SOPL and SOFP) with headings before doing any working. A complete format earns presentation marks even if some figures are wrong.\n3. **List the adjustments** and do one working per adjustment. For each one, write the journal entry. This forces you to see both sides.\n4. **Post the trial balance figures** into the proformas, then post each adjustment and tick it off.\n5. **Work out profit** and carry it to retained earnings (or to the statement of changes in equity, if required).\n6. **Balance the SOFP.** If it does not balance, check the double entry of the adjustments; do not just force a figure.\n7. **Show workings** clearly and refer to them (W1, W2…). Examiners give method marks only when they can follow your workings.\n\n**Time management:** at about 1.8 minutes per mark, a 20-mark question needs around 36 minutes. Attempt it **early**, not last.\n\n**Classic adjustments to expect:** inventory written down to NRV, prepaid and accrued expenses, unrecorded interest, disposals, revaluations, receivables allowances, unrecorded returns and suspense items.",
+      "source_ids": [
+        "R6",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Complete set of financial statements",
+      "definition": "SOFP, statement of profit or loss and OCI, statement of changes in equity, statement of cash flows, notes and comparative information."
+    },
+    {
+      "term": "Fair presentation",
+      "definition": "Faithfully showing the effects of transactions under the definitions and recognition criteria of the Conceptual Framework. It is presumed when IFRS are applied with any extra disclosure needed."
+    },
+    {
+      "term": "Current asset",
+      "definition": "An asset expected to be realised or used within the normal operating cycle or 12 months, held for trading, or unrestricted cash."
+    },
+    {
+      "term": "Current liability",
+      "definition": "A liability due within the operating cycle or 12 months, held for trading, or one the entity cannot defer for at least 12 months."
+    },
+    {
+      "term": "Offsetting",
+      "definition": "Netting assets against liabilities, or income against expenses. Not allowed unless an IFRS requires or permits it."
+    },
+    {
+      "term": "Analysis of expenses by function",
+      "definition": "Grouping expenses into cost of sales, distribution, administrative and other categories."
+    },
+    {
+      "term": "Other comprehensive income (OCI)",
+      "definition": "Income and expenses that IFRS require or permit to be kept outside profit or loss, such as revaluation surpluses."
+    },
+    {
+      "term": "Accrual",
+      "definition": "An expense incurred in the period but not yet paid or recorded, shown as a liability."
+    },
+    {
+      "term": "Prepayment",
+      "definition": "An amount paid in the current period for a benefit in a future period, shown as a current asset."
+    },
+    {
+      "term": "Net realisable value",
+      "definition": "Estimated selling price less the estimated costs to complete and sell the item."
+    },
+    {
+      "term": "Allowance for doubtful debts",
+      "definition": "A deduction from receivables for amounts not expected to be collected. Only its movement goes to profit or loss."
+    },
+    {
+      "term": "Suspense account",
+      "definition": "A temporary account holding the difference in a trial balance until the errors causing it are corrected."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Cost of sales",
+      "content": "**Cost of sales = Opening inventory + Purchases (− purchase returns) + Production costs − Closing inventory (at lower of cost and NRV)**",
+      "when_to_use": "Every statement of profit or loss prepared from a trial balance."
+    },
+    {
+      "name": "Allowance for doubtful debts",
+      "content": "1. Receivables after write-offs\n2. Required allowance = % × receivables after write-offs\n3. **P&L charge = Bad debts written off + (Closing allowance − Opening allowance)**",
+      "when_to_use": "Receivables adjustments."
+    },
+    {
+      "name": "Gain or loss on disposal",
+      "content": "**Gain/(loss) = Proceeds − (Cost − Accumulated depreciation)**\n\nDr Bank; Dr Accumulated depreciation; Cr PPE (cost); Cr/Dr Gain/Loss on disposal",
+      "when_to_use": "When an asset is sold or scrapped during the year."
+    },
+    {
+      "name": "Accrual and prepayment entries",
+      "content": "| Adjustment | Dr | Cr |\n|---|---|---|\n| Accrued expense | Expense | Accrued liabilities |\n| Prepaid expense | Prepayments | Expense |\n| Income in advance | Income | Deferred income |\n| Accrued income | Accrued income (asset) | Income |",
+      "when_to_use": "Year-end cut-off adjustments."
+    },
+    {
+      "name": "Statement of financial position format",
+      "content": "**Assets:** Non-current assets (PPE, investment property, intangibles) → Current assets (inventories, trade receivables, prepayments, cash)\n\n**Equity and liabilities:** Share capital, share premium, revaluation surplus, retained earnings → Non-current liabilities (long-term loans, redeemable preference shares) → Current liabilities (trade payables, accruals, current portion of loans, current tax)",
+      "when_to_use": "Layout for any SOFP question."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Hira Limited's year end is 30 June 2026. Classify each balance as current or non-current, and calculate total current assets, non-current assets, current liabilities, non-current liabilities and equity.\n- Inventory Rs. 3,400,000\n- Trade receivables Rs. 2,600,000\n- Machinery (carrying amount) Rs. 15,000,000\n- Cash at bank Rs. 500,000\n- Long-term security deposit Rs. 300,000\n- Trade payables Rs. 1,900,000\n- Bank loan Rs. 10,000,000, repayable in five equal yearly instalments, the first on 31 March 2027\n- Redeemable preference shares Rs. 4,000,000, which must be redeemed in 2029\n- Accrued expenses Rs. 250,000",
+      "solution_steps": [
+        "Current assets: inventory 3,400,000 + receivables 2,600,000 + cash 500,000 = Rs. 6,500,000.",
+        "Non-current assets: machinery 15,000,000 + security deposit 300,000 = Rs. 15,300,000.",
+        "Bank loan: each instalment is 10,000,000 ÷ 5 = 2,000,000. The instalment due on 31 March 2027 falls within 12 months, so Rs. 2,000,000 is current and Rs. 8,000,000 is non-current.",
+        "Redeemable preference shares: mandatory redemption makes them a financial liability, due in 2029 → non-current.",
+        "Current liabilities: payables 1,900,000 + loan instalment 2,000,000 + accruals 250,000 = Rs. 4,150,000.",
+        "Non-current liabilities: loan 8,000,000 + preference shares 4,000,000 = Rs. 12,000,000.",
+        "Equity (balancing figure) = total assets 21,800,000 − total liabilities 16,150,000 = Rs. 5,650,000.",
+        "Second check: 6,500,000 + 15,300,000 = 21,800,000; and 5,650,000 + 12,000,000 + 4,150,000 = 21,800,000 ✓."
+      ],
+      "final_answer": "Current assets Rs. 6,500,000; non-current assets Rs. 15,300,000; current liabilities Rs. 4,150,000; non-current liabilities Rs. 12,000,000; equity Rs. 5,650,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Faraz Limited's year end is 30 June 2026. None of the following has been adjusted yet:\n(a) Insurance of Rs. 960,000 was paid on 1 April 2026 for the 12 months to 31 March 2027 and charged in full to administrative expenses.\n(b) The electricity bill for June 2026, Rs. 85,000, was received in July 2026 and has not been recorded.\n(c) Rent of Rs. 300,000 was received on 1 May 2026 from a sub-tenant for the six months to 31 October 2026 and credited in full to rental income.\n\nGive the journal entries, the effect on profit, and the year-end balances in the statement of financial position.",
+      "solution_steps": [
+        "(a) Insurance used in the year: April–June = 3 months. Expense = 960,000 × 3/12 = 240,000. Prepaid = 960,000 × 9/12 = 720,000. Journal: Dr Prepayments 720,000; Cr Administrative expenses 720,000. Profit rises by 720,000.",
+        "(b) June electricity belongs to this year. Journal: Dr Administrative expenses 85,000; Cr Accrued liabilities 85,000. Profit falls by 85,000.",
+        "(c) Rent earned this year: May–June = 2 months = 300,000 × 2/6 = 100,000. Unearned = 300,000 × 4/6 = 200,000. Journal: Dr Rental income 200,000; Cr Deferred income 200,000. Profit falls by 200,000.",
+        "Net effect on profit: +720,000 − 85,000 − 200,000 = +Rs. 435,000.",
+        "SOFP: current asset prepayment Rs. 720,000; current liabilities: accrued electricity Rs. 85,000 and deferred rental income Rs. 200,000.",
+        "Second check: insurance expense left = 960,000 − 720,000 = 240,000 = 3 months × 80,000 ✓. Rent income left = 300,000 − 200,000 = 100,000 = 2 months × 50,000 ✓."
+      ],
+      "final_answer": "Profit increases by Rs. 435,000. Prepayment Rs. 720,000 (current asset); accrual Rs. 85,000 and deferred income Rs. 200,000 (current liabilities).",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Saleem Limited's trial balance at 30 June 2026 (Rs. '000):\nDr: Purchases 30,000; Inventory 1 July 2025 5,000; Administrative expenses 4,200; Distribution costs 2,800; Loan interest paid 600; Buildings at cost 25,000; Machinery at cost 18,000; Trade receivables 7,500; Cash at bank 1,800. Total 94,900.\nCr: Share capital 15,000; Retained earnings 1 July 2025 4,500; Sales 48,000; 10% bank loan (taken on 1 July 2025, repayable 2030) 12,000; Accumulated depreciation, machinery 6,000; Accumulated depreciation, buildings 5,000; Allowance for doubtful debts 300; Trade payables 4,100. Total 94,900.\n\nAdjustments:\n1. Closing inventory at cost is 6,200. It includes items costing 400 with a net realisable value of 250.\n2. Administrative expenses include rent of 1,200 paid on 1 January 2026 for the year to 31 December 2026.\n3. Interest on the bank loan for the full year must be recorded.\n4. Depreciation: buildings 4% on cost (administrative); machinery 20% reducing balance (cost of sales).\n5. Write off bad debts of 500. The allowance must be 5% of the remaining receivables (charge to administrative expenses).\nIgnore taxation.\n\nPrepare the statement of profit or loss and the statement of financial position, with journal entries for the adjustments.",
+      "solution_steps": [
+        "Journals (Rs. '000): (1) Dr Inventory (SOFP) 6,050; Cr Cost of sales 6,050. This is cost 6,200 less the write-down 150 (400 − 250). (2) Dr Prepayments 600; Cr Administrative 600 (6 of 12 months of 1,200 relate to July–December 2026). (3) Interest due 12,000 × 10% = 1,200, of which 600 is paid, so Dr Finance cost 600; Cr Accrued interest 600. (4) Dr Administrative 1,000; Cr Accumulated depreciation, buildings 1,000 (25,000 × 4%). Dr Cost of sales 2,400; Cr Accumulated depreciation, machinery 2,400 ((18,000 − 6,000) × 20%). (5) Dr Administrative 500; Cr Receivables 500. Required allowance = (7,500 − 500) × 5% = 350; increase = 350 − 300 = 50, so Dr Administrative 50; Cr Allowance 50.",
+        "Cost of sales = 5,000 + 30,000 − 6,050 + 2,400 = 31,350. Gross profit = 48,000 − 31,350 = 16,650.",
+        "Administrative expenses = 4,200 − 600 + 1,000 + 500 + 50 = 5,150. Distribution = 2,800. Finance cost = 600 + 600 = 1,200.",
+        "Profit for the year = 16,650 − 5,150 − 2,800 − 1,200 = 7,500.",
+        "SOFP, non-current assets: buildings 25,000 − 6,000 = 19,000; machinery 18,000 − 8,400 = 9,600; total 28,600.",
+        "Current assets: inventory 6,050; receivables 7,000 − 350 = 6,650; prepayment 600; cash 1,800; total 15,100. Total assets = 43,700.",
+        "Equity: share capital 15,000 + retained earnings (4,500 + 7,500) 12,000 = 27,000. Non-current liability: bank loan 12,000. Current liabilities: payables 4,100 + accrued interest 600 = 4,700. Total = 43,700.",
+        "Second check: total assets 28,600 + 15,100 = 43,700; total equity and liabilities 27,000 + 12,000 + 4,700 = 43,700 ✓. Profit recheck by income less all expenses: 48,000 − (31,350 + 5,150 + 2,800 + 1,200) = 48,000 − 40,500 = 7,500 ✓."
+      ],
+      "final_answer": "Profit for the year Rs. 7,500,000 (gross profit Rs. 16,650,000). SOFP totals Rs. 43,700,000: equity Rs. 27,000,000, non-current liabilities Rs. 12,000,000, current liabilities Rs. 4,700,000.",
+      "section_id": "S8"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Giving only extracts or loose workings instead of complete statements.",
+      "correct_way": "Draw full proformas with every heading first, then fill in the figures. Complete formats earn presentation marks."
+    },
+    {
+      "mistake": "Adjusting profit without the matching change in the SOFP (for example recording a prepayment in P&L only).",
+      "correct_way": "Write the journal entry for every adjustment, so that both sides are posted."
+    },
+    {
+      "mistake": "Charging the full closing allowance for doubtful debts to profit or loss.",
+      "correct_way": "Charge bad debts written off plus only the movement (closing allowance − opening allowance)."
+    },
+    {
+      "mistake": "Leaving disposal proceeds in sales, or removing only the cost of the asset sold.",
+      "correct_way": "Remove cost and accumulated depreciation, take the proceeds out of sales, and record the gain or loss on disposal."
+    },
+    {
+      "mistake": "Crediting the whole revaluation increase to OCI when an earlier revaluation loss on the same asset went to profit or loss.",
+      "correct_way": "Credit the reversal of the earlier loss to profit or loss first, and only the excess to OCI."
+    },
+    {
+      "mistake": "Showing redeemable preference shares in equity, or dividends declared after year end as a liability.",
+      "correct_way": "Mandatorily redeemable preference shares are liabilities. Dividends declared after year end are disclosed, not accrued."
+    },
+    {
+      "mistake": "Showing the whole long-term loan as non-current.",
+      "correct_way": "Split out the instalment due within 12 months as a current liability."
+    },
+    {
+      "mistake": "Forgetting the inventory write-down to NRV, or putting it outside cost of sales.",
+      "correct_way": "Value closing inventory at the lower of cost and NRV item by item; the write-down increases cost of sales."
+    }
+  ],
+  "exam_tips": [
+    "Attempt the 20-mark financial statements question early in the paper. Leaving it last was the main reason for the low pass rates in 2026.",
+    "Show the rounding unit (for example Rs. '000) and the entity name and date in each heading; these are easy marks.",
+    "Number your workings (W1, W2…) and refer to them in the statements, so the examiner can give method marks.",
+    "For every adjustment, ask: what happens in P&L, and what happens in the SOFP?",
+    "If the SOFP does not balance, do not use a balancing figure. Check the double entry of the adjustments, then move on if time is short.",
+    "Learn the current and non-current tests; loan instalments and redeemable preference shares are popular MCQ items.",
+    "Classify depreciation by where the asset is used: factory → cost of sales, office → administrative, delivery → distribution."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is part of a complete set of financial statements under IAS 1?",
+      "options": [
+        "Directors' report",
+        "Chairman's review",
+        "Statement of changes in equity",
+        "Auditor's report"
+      ],
+      "answer": 2,
+      "explanation": "IAS 1 lists the SOFP, statement of profit or loss and OCI, statement of changes in equity, statement of cash flows, notes and comparatives. The directors' report, chairman's review and auditor's report appear in the annual report but are not financial statements.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A trade payable due to be paid two months after the reporting date is classified as a:",
+      "options": [
+        "Current liability",
+        "Non-current liability",
+        "Part of equity",
+        "Contingent liability"
+      ],
+      "answer": 0,
+      "explanation": "It is due within 12 months of the reporting date, so it is current. It is not non-current, it is not equity because it is an obligation, and it is not contingent because the obligation already exists.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Under IAS 1, may an entity offset assets against liabilities in its statement of financial position?",
+      "options": [
+        "Yes, whenever the same counterparty is involved",
+        "Yes, if management prefers to show net figures",
+        "Yes, for all receivables and payables",
+        "No, unless an IFRS requires or permits it"
+      ],
+      "answer": 3,
+      "explanation": "IAS 1 bans offsetting unless an IFRS requires or permits it. Dealing with the same counterparty, management preference, or the type of balance does not by itself allow netting.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "An entity that analyses its expenses 'by function' presents them as:",
+      "options": [
+        "Raw materials, employee costs and depreciation",
+        "Cost of sales, distribution costs and administrative expenses",
+        "Finance costs only",
+        "Expenses net of related income"
+      ],
+      "answer": 1,
+      "explanation": "The function method groups expenses by activity: cost of sales, distribution and administration. Raw materials, employee costs and depreciation are the 'by nature' method. The other options are not analysis methods.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Closing inventory includes an item at its cost of Rs. 900,000. Its net realisable value is Rs. 760,000. What is the effect of correcting this?",
+      "options": [
+        "Profit increases by Rs. 140,000",
+        "Profit decreases by Rs. 140,000",
+        "Profit decreases by Rs. 760,000",
+        "No effect, because inventory is shown at cost"
+      ],
+      "answer": 1,
+      "explanation": "Inventory must be at the lower of cost (900,000) and NRV (760,000). The write-down of 140,000 increases cost of sales, so profit falls by Rs. 140,000. It does not increase profit, the whole NRV is not written off, and keeping cost breaks the lower-of rule.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A company issued preference shares that it must redeem for cash on a fixed future date. How are they presented in the statement of financial position?",
+      "options": [
+        "As share capital within equity",
+        "As a capital reserve",
+        "As dividends payable",
+        "As a liability"
+      ],
+      "answer": 3,
+      "explanation": "A compulsory cash redemption is an obligation the company cannot avoid, so the shares are a financial liability. They are not equity or a reserve. Dividends payable relates only to dividends already declared.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The opening allowance for doubtful debts was Rs. 450,000. Year-end receivables (after write-offs) are Rs. 9,000,000, and the required allowance is 4%. What is the effect on profit or loss of the allowance adjustment?",
+      "options": [
+        "A credit (reduction in expense) of Rs. 90,000",
+        "An expense of Rs. 360,000",
+        "An expense of Rs. 810,000",
+        "An expense of Rs. 90,000"
+      ],
+      "answer": 0,
+      "explanation": "Required allowance = 9,000,000 × 4% = 360,000. The allowance falls from 450,000 to 360,000, so the 90,000 decrease is credited to profit or loss. Rs. 360,000 charges the full closing allowance. Rs. 810,000 adds the two balances. Rs. 90,000 as an expense gets the direction wrong.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Rent of Rs. 720,000 was paid on 1 March 2026 for the 12 months to 28 February 2027. The year end is 30 June 2026. What prepayment is shown?",
+      "options": [
+        "Rs. 240,000",
+        "Rs. 720,000",
+        "Rs. 480,000",
+        "Rs. 600,000"
+      ],
+      "answer": 2,
+      "explanation": "Four months (March–June) were used, so 8 months are prepaid: 720,000 × 8/12 = Rs. 480,000. Rs. 240,000 is the expense for the year. Rs. 720,000 ignores the time used. Rs. 600,000 uses the wrong number of months.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A bank loan of Rs. 6,000,000 is repayable in three equal yearly instalments, the first falling six months after the reporting date. What is the current liability?",
+      "options": [
+        "Rs. 6,000,000",
+        "Rs. 2,000,000",
+        "Rs. 4,000,000",
+        "Nil"
+      ],
+      "answer": 1,
+      "explanation": "Only the instalment due within 12 months is current: 6,000,000 ÷ 3 = Rs. 2,000,000. The full amount, Rs. 4,000,000 (which is the non-current part) and nil all misapply the 12-month test.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A building is revalued upwards by Rs. 800,000. In an earlier year a revaluation decrease of Rs. 300,000 on the same building was charged to profit or loss. How is the increase recognised?",
+      "options": [
+        "Rs. 300,000 in profit or loss and Rs. 500,000 in OCI",
+        "Rs. 800,000 in OCI",
+        "Rs. 800,000 in profit or loss",
+        "Rs. 500,000 in profit or loss and Rs. 300,000 in OCI"
+      ],
+      "answer": 0,
+      "explanation": "The increase first reverses the earlier loss charged to profit or loss (300,000), and the remaining 500,000 goes to OCI as revaluation surplus. Putting all 800,000 in OCI ignores the reversal rule. Putting all of it in profit or loss is wrong, and the last option reverses the split.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Proceeds of Rs. 500,000 from selling a machine were credited to sales. The machine cost Rs. 1,800,000, and its accumulated depreciation was Rs. 1,500,000. What is the effect of correcting this?",
+      "options": [
+        "Profit increases by Rs. 200,000",
+        "Profit is unchanged and only sales fall",
+        "Profit falls by Rs. 500,000",
+        "Profit falls by Rs. 300,000 and sales fall by Rs. 500,000"
+      ],
+      "answer": 3,
+      "explanation": "Carrying amount = 300,000, so gain = 500,000 − 300,000 = 200,000. Removing 500,000 from sales and adding a 200,000 gain reduces profit by Rs. 300,000. The other options ignore either the sales reversal or the carrying amount being written off.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A trial balance has a debit suspense balance of Rs. 40,000. The only error is that an electricity expense of Rs. 20,000 was credited to the electricity expense account instead of being debited. What is the correcting entry?",
+      "options": [
+        "Dr Suspense 40,000; Cr Electricity expense 40,000",
+        "Dr Electricity expense 20,000; Cr Suspense 20,000",
+        "Dr Electricity expense 40,000; Cr Suspense 40,000",
+        "Dr Electricity expense 20,000; Cr Bank 20,000"
+      ],
+      "answer": 2,
+      "explanation": "Posting 20,000 on the wrong side makes the debits short by 40,000 (20,000 missing plus 20,000 on the wrong side). The correction debits electricity by 40,000 and clears the 40,000 suspense balance. The other entries get the amount or the direction wrong, or touch the bank account, which was correct.",
+      "section_id": "S7"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Explain the general features of financial statements set out in IAS 1 that a company must follow when it prepares its annual financial statements.",
+      "model_answer": "1. **Fair presentation and compliance**: the statements must faithfully show transactions. Applying IFRS with any extra disclosure needed is presumed to achieve this, and compliance must be stated explicitly.\n2. **Going concern**: the statements are prepared assuming the entity will continue, unless it intends or needs to liquidate or stop trading. Material uncertainties are disclosed.\n3. **Accrual basis**: items are recognised when they happen, not when cash moves (except in the statement of cash flows).\n4. **Materiality and aggregation**: each material class of items is shown separately; immaterial items may be combined.\n5. **Offsetting**: assets and liabilities, or income and expenses, are not netted unless an IFRS requires or permits it.\n6. **Frequency**: financial statements are presented at least annually. If the period changes, the reason is disclosed.\n7. **Comparative information**: previous-period amounts are given for all figures, and for narrative where relevant.\n8. **Consistency**: presentation and classification are kept the same between periods, unless a change improves relevance or an IFRS requires it.",
+      "marking_points": [
+        {
+          "point": "Fair presentation and explicit statement of compliance",
+          "marks": 1
+        },
+        {
+          "point": "Going concern basis and disclosure of uncertainties",
+          "marks": 1
+        },
+        {
+          "point": "Accrual basis (cash flow statement exception)",
+          "marks": 1
+        },
+        {
+          "point": "Materiality and aggregation",
+          "marks": 1
+        },
+        {
+          "point": "Offsetting not allowed unless an IFRS requires or permits it",
+          "marks": 1
+        },
+        {
+          "point": "Frequency of reporting (at least annually)",
+          "marks": 1
+        },
+        {
+          "point": "Comparative information",
+          "marks": 1
+        },
+        {
+          "point": "Consistency of presentation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "(a) State the criteria in IAS 1 for classifying a liability as current. (3 marks)\n(b) Zubair Limited (year end 31 December 2026) has a loan of Rs. 9,000,000 repayable in three equal yearly instalments, starting on 30 June 2027. Show how the loan is presented. (2 marks)",
+      "model_answer": "(a) A liability is current if:\n- it is expected to be settled in the entity's normal operating cycle,\n- it is held mainly for trading,\n- it is due to be settled within 12 months after the reporting period, or\n- the entity does not have the right, at the reporting date, to defer settlement for at least 12 months.\nAll other liabilities are non-current.\n\n(b) Each instalment is 9,000,000 ÷ 3 = Rs. 3,000,000. The instalment due on 30 June 2027 falls within 12 months of 31 December 2026, so Rs. 3,000,000 is a current liability. The remaining Rs. 6,000,000 is a non-current liability.",
+      "marking_points": [
+        {
+          "point": "Settled within the normal operating cycle / held for trading",
+          "marks": 1
+        },
+        {
+          "point": "Due within 12 months after the reporting period",
+          "marks": 1
+        },
+        {
+          "point": "No right to defer settlement for at least 12 months",
+          "marks": 1
+        },
+        {
+          "point": "Current portion Rs. 3,000,000",
+          "marks": 1
+        },
+        {
+          "point": "Non-current portion Rs. 6,000,000",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 12,
+      "difficulty": "hard",
+      "question": "The draft profit of Usman Industries Limited for the year ended 30 June 2026 is Rs. 9,600,000. The following have not been dealt with correctly:\n(a) Closing inventory includes damaged goods at their cost of Rs. 700,000. They can be sold for Rs. 330,000 after repair costs of Rs. 50,000.\n(b) An insurance premium of Rs. 360,000 that relates to the next year was charged to expenses.\n(c) Interest of Rs. 450,000 on a bank loan for June 2026 has not been recorded.\n(d) A machine that cost Rs. 3,000,000, with accumulated depreciation of Rs. 2,100,000, was sold for Rs. 1,200,000. The proceeds were credited to sales; nothing else was recorded.\n(e) The opening allowance for doubtful debts is Rs. 520,000. It should be 5% of year-end receivables of Rs. 8,000,000.\n(f) A building was revalued upwards by Rs. 1,500,000 and nothing has been recorded. A revaluation loss of Rs. 600,000 on this building was charged to profit or loss two years ago.\n\nCalculate the corrected profit and state the amount of other comprehensive income.",
+      "model_answer": "| Item | Working | Effect on profit (Rs.) |\n|---|---|---|\n| Draft profit | | 9,600,000 |\n| (a) Inventory | NRV = 330,000 − 50,000 = 280,000; write-down = 700,000 − 280,000 | (420,000) |\n| (b) Insurance prepaid | Remove from expenses; record prepayment | 360,000 |\n| (c) Accrued interest | Add finance cost | (450,000) |\n| (d) Disposal | Remove proceeds from sales (1,200,000); gain = 1,200,000 − (3,000,000 − 2,100,000) = 300,000 | (900,000) |\n| (e) Allowance | Required 8,000,000 × 5% = 400,000; decrease from 520,000 = 120,000 | 120,000 |\n| (f) Revaluation | Reversal of earlier P&L loss | 600,000 |\n| **Corrected profit** | | **8,910,000** |\n\n**Other comprehensive income:** revaluation surplus = 1,500,000 − 600,000 = **Rs. 900,000**.\n\nCheck: 9,600,000 − 420,000 + 360,000 − 450,000 − 900,000 + 120,000 + 600,000 = 8,910,000.",
+      "marking_points": [
+        {
+          "point": "NRV correctly calculated as Rs. 280,000",
+          "marks": 1
+        },
+        {
+          "point": "Inventory write-down of Rs. 420,000 deducted",
+          "marks": 1
+        },
+        {
+          "point": "Insurance prepayment Rs. 360,000 added back",
+          "marks": 1
+        },
+        {
+          "point": "Accrued interest Rs. 450,000 deducted",
+          "marks": 1
+        },
+        {
+          "point": "Proceeds Rs. 1,200,000 removed from sales",
+          "marks": 1
+        },
+        {
+          "point": "Carrying amount Rs. 900,000 calculated",
+          "marks": 1
+        },
+        {
+          "point": "Gain on disposal Rs. 300,000 recognised",
+          "marks": 1
+        },
+        {
+          "point": "Required allowance Rs. 400,000",
+          "marks": 1
+        },
+        {
+          "point": "Reduction of Rs. 120,000 credited to profit",
+          "marks": 1
+        },
+        {
+          "point": "Rs. 600,000 reversal credited to profit or loss",
+          "marks": 1
+        },
+        {
+          "point": "OCI revaluation surplus Rs. 900,000",
+          "marks": 1
+        },
+        {
+          "point": "Corrected profit Rs. 8,910,000",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "How do I start the 20-mark financial statements question? I always panic.",
+    "Is the directors' report part of the financial statements?",
+    "Where does depreciation go, cost of sales or admin?",
+    "Why are redeemable preference shares a liability if they're called shares?",
+    "Do I charge the whole doubtful debt allowance or just the change?",
+    "What do I do with a suspense account in the trial balance?",
+    "Is a loan current or non-current if it's paid in instalments?",
+    "Can dividends go in the profit or loss statement?",
+    "My SOFP isn't balancing, what should I check first?",
+    "What's the difference between 'by function' and 'by nature'?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 20,
+      "what_was_tested": "Statement of profit or loss and SOFP from a trial balance: inventory and sales returns, prepaid and accrued rent, accrued interest, asset disposal, building revaluation, allowance for doubtful debts (9% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ on classifying redeemable preference shares",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 20,
+      "what_was_tested": "Statement of profit or loss and SOFP with adjustments for inventory, borrowing costs, unrecorded transactions, rights issue, suspense account, depreciation and receivables (12% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on redeemable preference shares as liabilities and their presentation",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards navigator (list of standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "IFRS 18 Presentation and Disclosure in Financial Statements is due to replace IAS 1 for periods starting on or after 1 January 2027. This file follows IAS 1 because the Spring 2027 CAF 1 syllabus lists IAS 1; check ICAP's examinable editions document for any change.",
+    "The company law points in S5 (share capital terms, capital and revenue reserves, true and fair view) are general Companies Act, 2017 principles. Specific sections and the Fourth/Fifth Schedule disclosure requirements were not checked in this session.",
+    "Redeemable preference share classification and the inventory (IAS 2) and receivables (IFRS 9) adjustments are covered only as far as the 2026 CAF 1 papers used them inside the financial statements question; these standards are not on the CAF 1 standards list.",
+    "The time guide of about 1.8 minutes per mark assumes 180 minutes of writing time for 100 marks.",
+    "Content is written from the IFRS Accounting Standards as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

@@ -1,0 +1,725 @@
+{
+  "course_code": "CAF-01",
+  "topic_id": "CAF-01-T01",
+  "order": 1,
+  "section": "A",
+  "title": "Conceptual Framework and the regulatory framework",
+  "standards": [
+    "Conceptual Framework for Financial Reporting"
+  ],
+  "est_hours": 10,
+  "learning_outcomes": [
+    "A1 (P2/T1): Use and discuss the Conceptual Framework for financial reporting",
+    "A2 (P1/T1): Explain why a regulatory system is needed and what the IFRS Foundation, IASB, IFRS Advisory Council, IFRS Interpretations Committee and ISSB each do"
+  ],
+  "summary": "This topic covers the rules behind the rules. First it explains why financial reporting needs regulation and what each body of the IFRS Foundation does: the IASB, the Interpretations Committee, the Advisory Council and the ISSB. It then works through the Conceptual Framework: its status, the objective and users of financial reports, the qualitative characteristics, the five elements, recognition, measurement bases, presentation and capital maintenance. These ideas appear in CAF 1 as 1-mark MCQs and as written questions of up to 8 marks, and they support every other topic in the course.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why financial reporting needs regulation",
+      "source_ids": [
+        "R1",
+        "R4"
+      ],
+      "content": "Financial statements are prepared by management but used mainly by outsiders: shareholders, banks, suppliers and possible investors. These people cannot check the company's books themselves, so they rely on what is published.\n\nWithout common rules, two companies with the same performance could report very different profits, and management could choose methods that flatter the results. A **regulatory system** prevents this by:\n\n- setting **common accounting standards**,\n- making them **enforceable** through company law and regulators, and\n- providing a **process to update** the rules as business changes.\n\n**Benefits**\n\n- **Comparability** across companies, years and countries.\n- **Trust**: users rely more on the figures, which can make finance cheaper to raise.\n- **Efficiency**: groups operating in many countries can use one set of rules.\n\n**Limits**\n\n- Standards still allow choices and need judgement, so figures are never perfectly comparable.\n- No set of rules removes all creative accounting.\n- Compliance costs time and money, especially for small entities.\n\nIFRS do not apply to a company automatically. Each country adopts them through its own law. In Pakistan, IFRS reach companies through national company law."
+    },
+    {
+      "id": "S2",
+      "heading": "The IFRS Foundation and its bodies",
+      "source_ids": [
+        "R4",
+        "R5",
+        "R6",
+        "R7"
+      ],
+      "content": "The **IFRS Foundation** is a not-for-profit organisation that works in the public interest. Know what each of its bodies does:\n\n| Body | Role |\n|---|---|\n| **Trustees** | Oversee the Foundation; appoint members of the IASB and the Interpretations Committee |\n| **IASB** | Independent board that develops and publishes **IFRS Accounting Standards** (including IFRS for SMEs) and approves Interpretations |\n| **IFRS Interpretations Committee** | 14 voting members; supports **consistent application** by answering application questions; its Interpretations need IASB approval; also publishes agenda decisions |\n| **IFRS Advisory Council** | Formal strategic advisory body; advises the Trustees, IASB and ISSB; meets at least twice a year |\n| **ISSB** | Independent board, announced on 3 November 2021 at COP26 in Glasgow; develops **sustainability disclosure standards** for investors |\n\n**Memory aid**\n\n- IASB **writes** accounting standards.\n- Interpretations Committee **explains** how to apply them.\n- Advisory Council **advises**.\n- ISSB **writes** sustainability standards.\n- Trustees **appoint and oversee**.\n\nMCQs often swap these roles. For example, the Interpretations Committee does not issue Standards, and the Advisory Council does not vote on them."
+    },
+    {
+      "id": "S3",
+      "heading": "Purpose and status of the Conceptual Framework",
+      "source_ids": [
+        "R2",
+        "R3"
+      ],
+      "content": "The **Conceptual Framework for Financial Reporting** sets out the basic ideas behind IFRS Accounting Standards. The current version was issued in **March 2018**. It applied straight away to the IASB and the Interpretations Committee. Companies using it to develop accounting policies apply it for periods starting on or after **1 January 2020**.\n\n**Purpose**\n\n1. It helps the **IASB** write consistent Standards, so that similar transactions are treated alike.\n2. It helps **preparers** develop a policy when no Standard covers a transaction.\n3. It helps **everyone** understand and interpret the Standards.\n\n**Status (a favourite MCQ)**\n\n- The Framework is **not a Standard**.\n- It does **not override** any Standard or requirement.\n- If the two conflict, **the Standard wins**. The IASB may depart from the Framework when that serves the objective of financial reporting.\n\n**The eight chapters**\n\n1. Objective of general purpose financial reporting\n2. Qualitative characteristics\n3. Financial statements and the reporting entity\n4. Elements\n5. Recognition and derecognition\n6. Measurement\n7. Presentation and disclosure\n8. Capital and capital maintenance"
+    },
+    {
+      "id": "S4",
+      "heading": "Objective, primary users and going concern",
+      "source_ids": [
+        "R3",
+        "R2"
+      ],
+      "content": "**Objective.** Financial reporting gives information that helps users decide whether to **provide resources** to the entity, for example by buying or selling shares or by giving loans.\n\n**Primary users** are existing and potential **investors**, **lenders** and **other creditors**. They depend on published reports because they cannot demand information directly. Regulators and the public may also use the reports, but the reports are not aimed at them. Management is not a primary user, because it has internal information.\n\n**Users need to assess:**\n\n- the entity's **future net cash inflows** (amount, timing and uncertainty), and\n- how well **management has looked after** the entity's resources (stewardship).\n\n**Limitations.** Reports cannot meet every need, and much of the content relies on estimates and judgement.\n\n**Going concern.** Financial statements normally assume the entity will **continue operating for the foreseeable future**, with no intention or need to close down or to cut operations a lot. If this is not true, a different basis may be needed and must be explained.\n\n**Reporting entity.** This is an entity that must, or chooses to, prepare financial statements. It need not be a legal entity, but its boundary must make sense for users."
+    },
+    {
+      "id": "S5",
+      "heading": "Qualitative characteristics of useful information",
+      "source_ids": [
+        "R3"
+      ],
+      "content": "**Fundamental characteristics: information needs both**\n\n1. **Relevance**: the information can change users' decisions through **predictive value** (it helps forecast) or **confirmatory value** (it confirms or corrects past expectations). **Materiality** is part of relevance: an item is material if leaving it out, misstating it or hiding it could reasonably influence users. It depends on the item's size and nature for that entity.\n2. **Faithful representation**: the information shows the **substance** of what it describes, and is ideally **complete**, **neutral** and **free from error** (no mistakes in the description or process, not perfect accuracy).\n\n**Prudence** is caution when making judgements under uncertainty. It **supports neutrality** and never allows deliberate understatement or overstatement.\n\n**Enhancing characteristics: they make useful information more useful**\n\n- **Comparability**: similarities and differences can be seen.\n- **Verifiability**: informed people would broadly agree with the figure.\n- **Timeliness**: available in time to affect decisions.\n- **Understandability**: clearly classified and presented.\n\nEnhancing characteristics cannot rescue information that is irrelevant or unfaithful.\n\n**Cost constraint:** the benefit of information should justify its cost."
+    },
+    {
+      "id": "S6",
+      "heading": "The five elements of financial statements",
+      "source_ids": [
+        "R3"
+      ],
+      "content": "| Element | Meaning |\n|---|---|\n| **Asset** | A present economic resource controlled by the entity as a result of past events |\n| **Economic resource** | A **right** that has the potential to produce economic benefits |\n| **Liability** | A present obligation to transfer an economic resource as a result of past events; an obligation is a duty the entity has **no practical ability to avoid** |\n| **Equity** | The residual interest in assets after deducting all liabilities |\n| **Income** | Increases in assets or decreases in liabilities that increase equity, excluding owners' contributions |\n| **Expenses** | Decreases in assets or increases in liabilities that decrease equity, excluding distributions to owners |\n\n**Asset tests**\n\n1. Is there a **right** (ownership, licence, contract)?\n2. Does it have the **potential** to produce economic benefits? It does not need to be certain.\n3. Does the entity **control** it, so it can direct its use and keep the benefits?\n\n**Liability tests**\n\n1. Is there an **obligation** the entity cannot practically avoid?\n2. Is it an obligation to **transfer an economic resource**?\n3. Does it exist **now** because of a **past event**?\n\nFrom these definitions: **Assets − Liabilities = Equity**. Owners' capital and drawings change equity but are not income or expenses.\n\n**Example:** skilled staff are valuable, but employees can leave, so the company does not control them. Training costs are therefore an expense."
+    },
+    {
+      "id": "S7",
+      "heading": "Recognition and derecognition",
+      "source_ids": [
+        "R3"
+      ],
+      "content": "**Recognition** means including an item in the statement of financial position or the statement of profit or loss.\n\n**Two-step test**\n\n1. The item must **meet the definition** of an element.\n2. Recognising it must give **relevant** information **and** a **faithful representation**.\n\n**Step 2 may fail because of:**\n\n- **existence uncertainty**: it is unclear whether the item exists,\n- **low probability** of any inflow or outflow of benefits, or\n- **measurement uncertainty** so high that no figure would be faithful.\n\nThe **cost constraint** also applies. An item that is not recognised may still need **disclosure**.\n\nThe 2018 Framework replaced the older fixed test (a \"probable\" inflow plus reliable measurement) with this judgement, although some Standards still contain probability tests.\n\n**Derecognition** removes all or part of an item. It normally happens when:\n\n- **asset**: the entity **loses control** of it (for example on sale), or\n- **liability**: the entity **no longer has a present obligation** (for example on payment or release).\n\n**Executory contracts** are contracts that neither side has performed yet, such as an order for next month's goods. Usually nothing is recorded until one party performs, unless a Standard says otherwise."
+    },
+    {
+      "id": "S8",
+      "heading": "Measurement bases",
+      "source_ids": [
+        "R3"
+      ],
+      "content": "**Historical cost**\n\n- **Asset**: acquisition cost including transaction costs, less depreciation and impairment.\n- **Liability**: amount received less transaction costs, increased if it becomes onerous.\n\n**Current value**\n\n| Basis | Assets | Liabilities | View |\n|---|---|---|---|\n| **Fair value** | Price to **sell** | Price to **transfer** | Market participants; exit price; transaction costs **not** deducted |\n| **Value in use / Fulfilment value** | PV of cash flows from using and disposing of the asset | PV of resources to settle the liability | **Entity-specific** |\n| **Current cost** | Cost of an **equivalent asset** today | Amount received for an **equivalent liability** today | Entry value |\n\n**Choosing a basis.** The IASB considers:\n\n- **relevance**: how the item produces cash flows, its sensitivity to market factors, and the entity's business activities,\n- **faithful representation**: measurement uncertainty and measurement inconsistency (accounting mismatch), and\n- **cost**.\n\nDifferent items may use different bases, so financial statements often mix historical cost and current values.\n\n**Exam warning:** when asked about measurement \"for assets and liabilities\", cover **both sides** for every basis. In Autumn 2026, many students wrote about assets only, or about historical cost and fair value only."
+    },
+    {
+      "id": "S9",
+      "heading": "Concepts of capital and capital maintenance",
+      "source_ids": [
+        "R8",
+        "R2"
+      ],
+      "content": "**Concepts of capital**\n\n- **Financial**: capital is the money invested, equal to net assets (equity).\n- **Physical**: capital is productive capacity (operating capability), such as the units the business can produce or buy.\n\n**Capital maintenance:** profit is earned only after opening capital has been kept intact.\n\n**Financial capital maintenance** compares closing and opening net assets, after removing owners' contributions and distributions. It can be measured in:\n\n- **nominal money**: the whole money increase is profit, including price rises on assets held, or\n- **constant purchasing power**: opening capital is first raised by **general inflation**. Only the excess is profit; the inflation part is a **capital maintenance adjustment** in equity.\n\n**Physical capital maintenance:** profit is earned only if closing productive capacity is more than opening capacity. Assets are usually measured at **current cost**, so rises in the **specific prices** of the entity's assets are capital maintenance adjustments, not profit.\n\n**Which concept fits?** If users care about invested money or its purchasing power, use the financial concept. If they care about keeping the business operating at the same level, use the physical concept.\n\n**Net assets method (CAF MCQs):**\nProfit = Closing net assets − Opening net assets + Drawings − Capital introduced"
+    },
+    {
+      "id": "S10",
+      "heading": "Presentation and disclosure: profit or loss and OCI",
+      "source_ids": [
+        "R3"
+      ],
+      "content": "**Statement of profit or loss**\n\n- It is the **main source** of information about performance for the period.\n- It must show a total or subtotal for **profit or loss**.\n- In principle, **all income and expenses** go into profit or loss.\n\n**Other comprehensive income (OCI)**\n\n- OCI is used only in **exceptional cases**: when a Standard decides that keeping some current value changes outside profit or loss makes profit or loss **more relevant** or **more faithful**.\n- CAF example: the **revaluation surplus** on property, plant and equipment under IAS 16.\n\n**Recycling**\n\n- In principle, OCI items are later moved into profit or loss when that improves relevance or faithfulness.\n- Where there is no clear basis for this, a Standard may say an item is **never recycled**. The IAS 16 revaluation surplus is not recycled, but it may be transferred directly to retained earnings.\n\n**Other presentation ideas**\n\n- **Classification**: group similar items, for example current and non-current.\n- **Aggregation**: combine similar items without hiding important detail.\n- **Offsetting**: generally avoid netting assets against liabilities.\n\nThese ideas are applied in detail when you prepare financial statements in topic CAF-01-T02."
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Conceptual Framework",
+      "definition": "The IASB's set of basic concepts for general purpose financial reporting. It guides the writing of Standards and helps preparers set policies when no Standard applies. It is not a Standard and does not override one."
+    },
+    {
+      "term": "Primary users",
+      "definition": "Existing and potential investors, lenders and other creditors, who depend on general purpose financial reports because they cannot demand information directly."
+    },
+    {
+      "term": "Relevance",
+      "definition": "A fundamental qualitative characteristic: information that can make a difference to users' decisions through predictive or confirmatory value."
+    },
+    {
+      "term": "Faithful representation",
+      "definition": "A fundamental qualitative characteristic: information that shows the substance of what it claims to show, and is complete, neutral and free from error."
+    },
+    {
+      "term": "Prudence",
+      "definition": "Being careful when making judgements under uncertainty. It supports neutrality and never permits deliberate overstatement or understatement."
+    },
+    {
+      "term": "Asset",
+      "definition": "A present economic resource controlled by the entity as a result of past events."
+    },
+    {
+      "term": "Economic resource",
+      "definition": "A right that has the potential to produce economic benefits."
+    },
+    {
+      "term": "Liability",
+      "definition": "A present obligation of the entity to transfer an economic resource as a result of past events."
+    },
+    {
+      "term": "Equity",
+      "definition": "The residual interest in the entity's assets after deducting all its liabilities."
+    },
+    {
+      "term": "Fair value",
+      "definition": "The price that would be received to sell an asset, or paid to transfer a liability, in an orderly transaction between market participants at the measurement date."
+    },
+    {
+      "term": "Value in use",
+      "definition": "The present value of the cash flows an entity expects to get from continuing to use an asset and from disposing of it at the end; an entity-specific current value."
+    },
+    {
+      "term": "Fulfilment value",
+      "definition": "The present value of the cash or other resources an entity expects to transfer to settle a liability; the liability equivalent of value in use."
+    },
+    {
+      "term": "Current cost",
+      "definition": "The cost of an equivalent asset today, or the amount received today to take on an equivalent liability; an entry value."
+    },
+    {
+      "term": "Capital maintenance",
+      "definition": "The idea that profit exists only after the capital at the start of the period (financial or physical) has been kept intact."
+    },
+    {
+      "term": "Going concern assumption",
+      "definition": "The assumption that the entity will keep operating for the foreseeable future, with no intention or need to liquidate or to cut its operations a lot."
+    },
+    {
+      "term": "IFRS Interpretations Committee",
+      "definition": "A 14-member body of the IFRS Foundation that answers application questions to support consistent use of IFRS Accounting Standards. Its Interpretations are approved by the IASB."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Accounting equation",
+      "content": "**Assets − Liabilities = Equity**",
+      "when_to_use": "To check whether a transaction changes equity (income or expense) or only swaps assets and liabilities."
+    },
+    {
+      "name": "Profit by the net assets method (financial capital, nominal terms)",
+      "content": "**Profit = Closing net assets − Opening net assets + Drawings/Dividends − Capital introduced**",
+      "when_to_use": "MCQs that give opening and closing net assets plus owners' transactions and ask for profit."
+    },
+    {
+      "name": "Profit under constant purchasing power",
+      "content": "Capital to maintain = Opening capital × (Closing general price index ÷ Opening general price index)\n\n**Profit = Closing net assets − Capital to maintain** (after adjusting for owners' transactions)\n\nCapital maintenance adjustment = Capital to maintain − Opening capital",
+      "when_to_use": "When general inflation is given and the question asks for profit in real (purchasing power) terms."
+    },
+    {
+      "name": "Profit under physical capital maintenance",
+      "content": "Capital to maintain = Opening physical capacity × Current (replacement) cost at year end\n\n**Profit = Closing net assets − Capital to maintain**\n\nCapital maintenance adjustment = Capital to maintain − Opening capital",
+      "when_to_use": "When specific replacement costs of the entity's assets are given."
+    },
+    {
+      "name": "Journal entry for a capital maintenance adjustment",
+      "content": "| Account | Dr (Rs.) | Cr (Rs.) |\n|---|---|---|\n| Profit or loss – capital maintenance adjustment | X | |\n| Capital maintenance reserve (equity) | | X |",
+      "when_to_use": "To show that part of the money gain is not profit but capital that must be kept in the business."
+    },
+    {
+      "name": "Measurement bases summary",
+      "content": "| Basis | Assets | Liabilities |\n|---|---|---|\n| Historical cost | Cost less depreciation and impairment | Proceeds received less costs, increased if onerous |\n| Fair value | Exit price to sell | Price to transfer |\n| Value in use / Fulfilment value | PV of entity's expected cash inflows | PV of entity's expected cash outflows |\n| Current cost | Cost of equivalent asset today | Amount received for equivalent liability today |",
+      "when_to_use": "Written questions asking you to explain measurement bases for both assets and liabilities."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "section_id": "S8",
+      "question": "Noor Industries bought a machine on 1 January 2024 for Rs. 2,400,000. Its useful life is 8 years, with no residual value, and it is depreciated on the straight-line method. At 31 December 2026:\n- A similar used machine (same age and condition) could be sold in the market for Rs. 1,650,000. Selling costs would be Rs. 50,000.\n- Noor expects net cash inflows of Rs. 400,000 a year for the remaining 5 years. The discount rate is 10% (5-year annuity factor at 10% = 3.7908).\n- A brand-new equivalent machine now costs Rs. 3,000,000.\n\nCalculate the machine's carrying amount at 31 December 2026 under each measurement basis: historical cost, fair value, value in use and current cost.",
+      "solution_steps": [
+        "Historical cost: annual depreciation = Rs. 2,400,000 ÷ 8 = Rs. 300,000. Three years have passed (2024, 2025, 2026), so accumulated depreciation = Rs. 900,000. Carrying amount = Rs. 2,400,000 − Rs. 900,000 = Rs. 1,500,000.",
+        "Fair value: this is the market exit price. Transaction (selling) costs are not deducted, so fair value = Rs. 1,650,000.",
+        "Value in use: PV of the entity's own expected cash flows = Rs. 400,000 × 3.7908 = Rs. 1,516,320.",
+        "Current cost: the cost of an equivalent asset of the same age. 5 of 8 years of life remain, so current cost = Rs. 3,000,000 × 5/8 = Rs. 1,875,000.",
+        "Second check: historical cost 2,400,000 × 5/8 = 1,500,000 ✓; value in use 400,000 × 3 = 1,200,000, plus 400,000 × 0.7908 = 316,320, total 1,516,320 ✓; current cost 3,000,000 ÷ 8 = 375,000, × 5 = 1,875,000 ✓."
+      ],
+      "final_answer": "Historical cost Rs. 1,500,000; fair value Rs. 1,650,000; value in use Rs. 1,516,320; current cost Rs. 1,875,000."
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "section_id": "S6",
+      "question": "Zarnab Traders prepares financial statements for the year ended 30 June 2026. During June 2026:\n(a) It paid Rs. 600,000 to train its sales staff.\n(b) It bought a delivery van for Rs. 4,000,000, paying Rs. 1,000,000 in cash. The balance is payable in December 2026.\n(c) It signed a contract to buy raw materials of Rs. 900,000, to be delivered and paid for in August 2026. The contract is not loss-making.\n(d) It received Rs. 250,000 in advance from a customer for goods to be delivered in July 2026.\n\nUsing the Conceptual Framework definitions, decide how each item should be treated. Give the journal entries and the overall effect on assets, liabilities and equity.",
+      "solution_steps": [
+        "(a) Training: the company does not control its employees, who can leave, so there is no asset. The payment reduces an asset (cash) and equity, so it is an expense. Dr Staff training expense Rs. 600,000; Cr Bank Rs. 600,000.",
+        "(b) Van: the company has a right to use the van, potential benefits and control, so it is an asset at full cost. The unpaid balance is a present obligation from a past event (the purchase), so it is a liability. Dr Vehicles Rs. 4,000,000; Cr Bank Rs. 1,000,000; Cr Payable for vehicle Rs. 3,000,000.",
+        "(c) Purchase order: this is an executory contract, because neither side has performed yet. No asset or liability is recognised at 30 June 2026. No entry; the commitment can be disclosed if material.",
+        "(d) Customer advance: the company must deliver goods, which is an obligation to transfer an economic resource, so it is a liability, not income. Dr Bank Rs. 250,000; Cr Advance from customer (liability) Rs. 250,000.",
+        "Effect on assets: +4,000,000 (van) − 1,000,000 (cash) − 600,000 (cash) + 250,000 (cash) = +Rs. 2,650,000.",
+        "Effect on liabilities: +3,000,000 + 250,000 = +Rs. 3,250,000. Effect on equity: −Rs. 600,000 (training expense).",
+        "Second check using the accounting equation: change in assets (2,650,000) − change in liabilities (3,250,000) = −600,000 = change in equity ✓."
+      ],
+      "final_answer": "(a) Expense Rs. 600,000. (b) Asset Rs. 4,000,000 and liability Rs. 3,000,000. (c) No entry (executory contract). (d) Liability Rs. 250,000. Net effect: assets +Rs. 2,650,000, liabilities +Rs. 3,250,000, equity −Rs. 600,000."
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "section_id": "S9",
+      "question": "Haris started a trading business on 1 July 2025 with capital of Rs. 10,000,000 in cash. On the same day he bought 1,000 units of stock at Rs. 10,000 each. He sold all the units for Rs. 15,000,000 in cash on 30 June 2026, and there were no other transactions. During the year the general price index rose by 8%. At 30 June 2026 the supplier's price (replacement cost) was Rs. 12,000 per unit.\n\nCalculate profit for the year under (i) financial capital maintenance in nominal terms, (ii) financial capital maintenance in constant purchasing power terms, and (iii) physical capital maintenance. Give the journal entry for the capital maintenance adjustment in (ii) and (iii), and show closing equity.",
+      "solution_steps": [
+        "Closing net assets = cash Rs. 15,000,000. Opening capital = Rs. 10,000,000. There were no drawings or extra capital.",
+        "(i) Nominal financial capital: capital to maintain = Rs. 10,000,000. Profit = 15,000,000 − 10,000,000 = Rs. 5,000,000. No adjustment is needed.",
+        "(ii) Constant purchasing power: capital to maintain = 10,000,000 × 1.08 = Rs. 10,800,000. Profit = 15,000,000 − 10,800,000 = Rs. 4,200,000. Capital maintenance adjustment = 10,800,000 − 10,000,000 = Rs. 800,000.",
+        "Journal entry (ii): Dr Profit or loss – capital maintenance adjustment Rs. 800,000; Cr Capital maintenance reserve (equity) Rs. 800,000.",
+        "(iii) Physical capital: to keep the same capacity, Haris must be able to buy 1,000 units at today's price: 1,000 × 12,000 = Rs. 12,000,000. Profit = 15,000,000 − 12,000,000 = Rs. 3,000,000. Capital maintenance adjustment = 12,000,000 − 10,000,000 = Rs. 2,000,000.",
+        "Journal entry (iii): Dr Profit or loss – capital maintenance adjustment Rs. 2,000,000; Cr Capital maintenance reserve (equity) Rs. 2,000,000.",
+        "Closing equity: (i) 10,000,000 + 5,000,000 = Rs. 15,000,000; (ii) 10,000,000 + 800,000 + 4,200,000 = Rs. 15,000,000; (iii) 10,000,000 + 2,000,000 + 3,000,000 = Rs. 15,000,000.",
+        "Second check: in every case profit + capital maintenance adjustment = total money gain of Rs. 5,000,000 (5,000,000 + 0; 4,200,000 + 800,000; 3,000,000 + 2,000,000) ✓. Closing equity always equals closing net assets of Rs. 15,000,000 ✓."
+      ],
+      "final_answer": "Profit: (i) Rs. 5,000,000; (ii) Rs. 4,200,000 with a Rs. 800,000 capital maintenance reserve; (iii) Rs. 3,000,000 with a Rs. 2,000,000 capital maintenance reserve. Closing equity is Rs. 15,000,000 in all three cases; only the split between profit and capital changes."
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Explaining measurement bases only for assets when the question asks about assets and liabilities.",
+      "correct_way": "For each basis, give the asset meaning and the liability meaning (for example value in use for assets and fulfilment value for liabilities)."
+    },
+    {
+      "mistake": "Discussing only historical cost and fair value.",
+      "correct_way": "Cover all the bases: historical cost, and the current values: fair value, value in use/fulfilment value and current cost."
+    },
+    {
+      "mistake": "Deducting selling costs when working out fair value.",
+      "correct_way": "Fair value is a market exit price and is not reduced by transaction costs. (Fair value less costs of disposal is a different, IAS 36 figure.)"
+    },
+    {
+      "mistake": "Saying the Conceptual Framework overrides a Standard when the two disagree.",
+      "correct_way": "The Framework is not a Standard and never overrides one. The Standard's requirement is followed."
+    },
+    {
+      "mistake": "Treating prudence as permission to understate assets or overstate provisions 'to be safe'.",
+      "correct_way": "Prudence means caution in judgements under uncertainty. It supports neutrality, so deliberate understatement or overstatement is not allowed."
+    },
+    {
+      "mistake": "Forgetting drawings and capital introduced in the net assets profit formula, or using the wrong signs.",
+      "correct_way": "Add back drawings or dividends (they reduced net assets but are not expenses) and deduct capital introduced (it increased net assets but is not income)."
+    },
+    {
+      "mistake": "Recording a customer advance as income, or recording a signed purchase order as an asset and liability.",
+      "correct_way": "An advance is a liability until goods are delivered. An executory contract is usually not recognised until one party performs."
+    },
+    {
+      "mistake": "Using the replacement cost for constant purchasing power, or the general inflation rate for physical capital.",
+      "correct_way": "Constant purchasing power uses the general price index. Physical capital maintenance uses the specific current (replacement) cost of the entity's own assets."
+    }
+  ],
+  "exam_tips": [
+    "Learn the exact job of each IFRS body (Trustees, IASB, Interpretations Committee, Advisory Council, ISSB). 1-mark MCQs often swap their roles.",
+    "In written questions on measurement, make a small table with columns for assets and liabilities. It makes sure you cover both sides and every basis.",
+    "For a capital maintenance calculation, always show three lines: capital to maintain, profit, and capital maintenance adjustment. Check that profit plus adjustment equals the money gain.",
+    "When an MCQ asks whether something is an asset, test the three parts: right, potential to produce economic benefits, and control.",
+    "Remember that the Framework is not a Standard. Any option saying it overrides IFRS is wrong.",
+    "Theory questions in this topic have had low pass rates (26% for Autumn 2026 Q4), and many students skipped them. Prepare theory as seriously as calculations; these are easy marks.",
+    "Keep answers linked to the facts in the question. Examiners reward explanation, not lists of memorised headings."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "section_id": "S4",
+      "question": "According to the Conceptual Framework, who are the primary users of general purpose financial reports?",
+      "options": [
+        "Management and employees of the entity",
+        "Existing and potential investors, lenders and other creditors",
+        "Tax authorities and other regulators",
+        "Customers and suppliers only"
+      ],
+      "answer": 1,
+      "explanation": "The Framework names existing and potential investors, lenders and other creditors as primary users, because they cannot demand information directly. Management can get internal information, so it is not a primary user. Regulators, customers and suppliers may find the reports useful, but the reports are not aimed mainly at them."
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "section_id": "S5",
+      "question": "Which of the following is a fundamental qualitative characteristic of useful financial information?",
+      "options": [
+        "Comparability",
+        "Timeliness",
+        "Verifiability",
+        "Faithful representation"
+      ],
+      "answer": 3,
+      "explanation": "The two fundamental characteristics are relevance and faithful representation. Comparability, timeliness and verifiability are enhancing characteristics: they make useful information more useful but cannot make it useful on their own."
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "section_id": "S2",
+      "question": "Which body develops and publishes IFRS Accounting Standards?",
+      "options": [
+        "International Accounting Standards Board (IASB)",
+        "International Sustainability Standards Board (ISSB)",
+        "IFRS Advisory Council",
+        "IFRS Interpretations Committee"
+      ],
+      "answer": 0,
+      "explanation": "The IASB writes and issues IFRS Accounting Standards. The ISSB writes sustainability disclosure standards. The Advisory Council only gives strategic advice. The Interpretations Committee answers application questions, and its Interpretations need IASB approval."
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "section_id": "S3",
+      "question": "Which statement about the status of the Conceptual Framework is correct?",
+      "options": [
+        "It is an IFRS Standard and overrides other Standards when they conflict",
+        "It applies only to not-for-profit organisations",
+        "It is not a Standard and does not override any Standard",
+        "It replaces IAS 1 for small companies"
+      ],
+      "answer": 2,
+      "explanation": "The Framework is not a Standard and nothing in it overrides a Standard. It applies to general purpose financial reporting by all entities using IFRS, not only not-for-profit organisations, and it does not replace IAS 1."
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "section_id": "S6",
+      "question": "Which of the following meets the Conceptual Framework definition of an asset of Sana Ltd?",
+      "options": [
+        "A licence bought by Sana Ltd that gives it the exclusive right to use a design for five years",
+        "A team of highly skilled employees working for Sana Ltd",
+        "Orders that a loyal customer is expected to place next year, with no contract signed",
+        "Spending on an advertising campaign expected to improve brand awareness"
+      ],
+      "answer": 0,
+      "explanation": "The licence is a right that Sana controls, came from a past purchase and can produce economic benefits. Sana cannot control its employees, who can leave. Expected orders with no contract give no present right. Advertising creates no right that Sana controls, so it is an expense."
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "section_id": "S8",
+      "question": "Which measurement basis reflects the entity's own expectations of the cash it will need to pay to settle a liability?",
+      "options": [
+        "Fair value",
+        "Current cost",
+        "Fulfilment value",
+        "Historical cost"
+      ],
+      "answer": 2,
+      "explanation": "Fulfilment value is the entity-specific present value of the resources expected to be transferred to settle a liability. Fair value takes a market participant's view. Current cost is an entry value for an equivalent liability. Historical cost is based on the original transaction price."
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "section_id": "S9",
+      "question": "A sole trader's net assets were Rs. 8,400,000 at the start of the year and Rs. 9,900,000 at the end. During the year the owner withdrew Rs. 600,000 and introduced extra capital of Rs. 1,000,000. What was the profit for the year?",
+      "options": [
+        "Rs. 1,500,000",
+        "Rs. 1,100,000",
+        "Rs. 2,100,000",
+        "Rs. 900,000"
+      ],
+      "answer": 1,
+      "explanation": "Profit = 9,900,000 − 8,400,000 + 600,000 − 1,000,000 = Rs. 1,100,000. Rs. 1,500,000 ignores both owner transactions. Rs. 2,100,000 adds back drawings but forgets to deduct capital introduced. Rs. 900,000 deducts drawings instead of adding them back and ignores capital introduced."
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "section_id": "S5",
+      "question": "Which statement best describes prudence under the Conceptual Framework?",
+      "options": [
+        "Prudence allows assets to be understated to build hidden reserves",
+        "Prudence requires expenses to be recognised before they are incurred",
+        "Prudence means income is recognised only when cash is received",
+        "Prudence is caution when making judgements under uncertainty and it supports neutrality"
+      ],
+      "answer": 3,
+      "explanation": "Prudence means caution in judgements under uncertainty, and it supports neutrality. It does not permit hidden reserves or early expenses, because those would be biased. Recognising income only on receipt of cash is cash accounting, not prudence."
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "section_id": "S2",
+      "question": "Which of the following describes the role of the IFRS Interpretations Committee?",
+      "options": [
+        "It sets auditing standards for audits of IFRS financial statements",
+        "It appoints the members of the IASB",
+        "It supports consistent application of IFRS Accounting Standards by responding to application questions, and its Interpretations are approved by the IASB",
+        "It develops sustainability disclosure standards for investors"
+      ],
+      "answer": 2,
+      "explanation": "The Committee helps companies apply IFRS Accounting Standards consistently, and the IASB approves its Interpretations. Auditing standards come from the IAASB, not the IFRS Foundation. The Trustees appoint IASB members. Sustainability disclosure standards are the ISSB's job."
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "section_id": "S9",
+      "question": "An entity's opening capital was Rs. 5,000,000 and its closing net assets were Rs. 6,200,000. There were no capital introductions or distributions. General prices rose by 10% during the year. What is the profit under financial capital maintenance in constant purchasing power terms?",
+      "options": [
+        "Rs. 1,200,000",
+        "Rs. 700,000",
+        "Rs. 620,000",
+        "Rs. 500,000"
+      ],
+      "answer": 1,
+      "explanation": "Capital to maintain = 5,000,000 × 1.10 = 5,500,000. Profit = 6,200,000 − 5,500,000 = Rs. 700,000. Rs. 1,200,000 is the nominal money profit. Rs. 620,000 wrongly applies the 10% to closing net assets. Rs. 500,000 is the capital maintenance adjustment, not the profit."
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "section_id": "S7",
+      "question": "An item meets the definition of an asset, but its value is so uncertain that any figure would not faithfully represent it. Under the 2018 Conceptual Framework, which statement is correct?",
+      "options": [
+        "It must always be recognised because it meets the definition of an asset",
+        "It is recognised only after cash has been received from it",
+        "It must be recognised at fair value even if no reasonable estimate exists",
+        "It may not be recognised, because recognition must give relevant information and a faithful representation"
+      ],
+      "answer": 3,
+      "explanation": "Meeting the definition is only the first step. Recognition must also give relevant information and a faithful representation, and very high measurement uncertainty can fail that test (disclosure may still be needed). Meeting the definition alone is not enough. Cash receipt is not a recognition criterion. A figure cannot be forced without a reasonable estimate."
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "section_id": "S9",
+      "question": "A trader started the year with 2,000 units of stock that cost Rs. 2,000 each (total capital Rs. 4,000,000). He sold all the units for Rs. 5,400,000 in cash. At year end the replacement cost was Rs. 2,300 per unit, and general inflation was 6%. There were no other transactions. What is the profit under physical capital maintenance?",
+      "options": [
+        "Rs. 800,000",
+        "Rs. 1,400,000",
+        "Rs. 1,160,000",
+        "Rs. 600,000"
+      ],
+      "answer": 0,
+      "explanation": "Physical capital to maintain = 2,000 × 2,300 = 4,600,000, so profit = 5,400,000 − 4,600,000 = Rs. 800,000. Rs. 1,400,000 is the nominal money profit. Rs. 1,160,000 is the constant purchasing power profit (5,400,000 − 4,240,000). Rs. 600,000 subtracts the 6% inflation adjustment on top of the physical adjustment, which double counts."
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "section_id": "S8",
+      "question": "The finance director of Saba Chemicals Limited says: 'Under the Conceptual Framework there are only two ways to measure things: what we paid, and what the market would pay us.' Explain the measurement bases described in the Conceptual Framework for both assets and liabilities, and the factors the IASB considers when choosing a basis.",
+      "model_answer": "The director's statement is incomplete. The Framework describes historical cost and several current value bases.\n\n**Historical cost.** For an asset, it is the cost of acquiring it, including transaction costs, reduced later by depreciation and impairment. For a liability, it is the amount received to take on the obligation, less transaction costs, increased later if the liability becomes onerous.\n\n**Fair value.** For an asset, it is the price that would be received to sell it in an orderly transaction between market participants at the measurement date. For a liability, it is the price that would be paid to transfer it. It is an exit price based on the market's view, and it is not reduced by transaction costs.\n\n**Value in use and fulfilment value.** These are entity-specific values. Value in use is the present value of the cash flows the entity expects from using an asset and disposing of it. Fulfilment value is the present value of the cash or other resources the entity expects to transfer to settle a liability.\n\n**Current cost.** For an asset, it is the cost of an equivalent asset at the measurement date. For a liability, it is the amount that would be received today to take on an equivalent liability. It is an entry value.\n\n**Choosing a basis.** The IASB considers relevance (how the item contributes to cash flows, its sensitivity to market factors and the entity's business activities), faithful representation (measurement uncertainty and measurement inconsistency) and the cost constraint. Different items can therefore use different bases.",
+      "marking_points": [
+        {
+          "point": "Historical cost for assets: cost including transaction costs, less depreciation and impairment",
+          "marks": 1
+        },
+        {
+          "point": "Historical cost for liabilities: amount received less transaction costs, increased if onerous",
+          "marks": 1
+        },
+        {
+          "point": "Fair value explained for both assets (sell) and liabilities (transfer), as a market participant exit price",
+          "marks": 1
+        },
+        {
+          "point": "Value in use explained as entity-specific PV of cash flows from an asset",
+          "marks": 1
+        },
+        {
+          "point": "Fulfilment value explained as entity-specific PV of resources to settle a liability",
+          "marks": 1
+        },
+        {
+          "point": "Current cost explained as an entry value for both assets and liabilities",
+          "marks": 1
+        },
+        {
+          "point": "Factors for selection: relevance (cash flow characteristics, business activities)",
+          "marks": 1
+        },
+        {
+          "point": "Factors for selection: faithful representation (measurement uncertainty and inconsistency) and the cost constraint",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "easy",
+      "section_id": "S2",
+      "question": "Explain why a regulatory system for financial reporting is needed, and briefly describe the role of each of the following: Trustees of the IFRS Foundation, IASB, IFRS Interpretations Committee, IFRS Advisory Council and ISSB.",
+      "model_answer": "**Need for regulation.** Users of financial statements cannot check a company's records themselves. Common, enforceable standards make statements comparable and reliable, and they reduce the chance that management picks methods that make results look better.\n\n**Trustees.** They oversee the IFRS Foundation and appoint the members of the IASB and the Interpretations Committee.\n\n**IASB.** It is the independent board that develops and publishes IFRS Accounting Standards, including the IFRS for SMEs Standard, and it approves Interpretations.\n\n**IFRS Interpretations Committee.** It supports consistent application of the Standards by answering application questions. Its Interpretations are approved by the IASB, and it also publishes agenda decisions.\n\n**IFRS Advisory Council.** It is a formal strategic advisory body that advises the Trustees, the IASB and the ISSB.\n\n**ISSB.** It is the independent board within the Foundation that develops sustainability disclosure standards focused on investors' needs.",
+      "marking_points": [
+        {
+          "point": "Need for regulation: comparability and reliability for users who cannot access records",
+          "marks": 1
+        },
+        {
+          "point": "Trustees: oversee the Foundation and appoint board and committee members",
+          "marks": 1
+        },
+        {
+          "point": "IASB: develops and issues IFRS Accounting Standards and approves Interpretations",
+          "marks": 1
+        },
+        {
+          "point": "Interpretations Committee: consistent application, answers application questions, Interpretations approved by IASB",
+          "marks": 1
+        },
+        {
+          "point": "Advisory Council: strategic advice to Trustees, IASB and ISSB",
+          "marks": 1
+        },
+        {
+          "point": "ISSB: develops sustainability disclosure standards for investors",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "section_id": "S9",
+      "question": "Ayesha began trading on 1 January 2026 with capital of Rs. 6,000,000 in cash, which she used immediately to buy 300 units of a product at Rs. 20,000 each. On 31 December 2026 she sold all 300 units for Rs. 8,100,000 in cash. The general price index was 100 on 1 January 2026 and 112 on 31 December 2026. On 31 December 2026 the supplier's price was Rs. 23,000 per unit. There were no other transactions.\n\n(a) Calculate profit for 2026 under financial capital maintenance (nominal and constant purchasing power) and under physical capital maintenance. (5 marks)\n(b) Give the journal entry for the capital maintenance adjustment under physical capital maintenance. (1 mark)\n(c) Explain which concept better shows whether Ayesha can carry on trading at the same level. (2 marks)",
+      "model_answer": "(a) Closing net assets = Rs. 8,100,000.\n- Nominal financial capital: profit = 8,100,000 − 6,000,000 = **Rs. 2,100,000**.\n- Constant purchasing power: capital to maintain = 6,000,000 × 112/100 = 6,720,000. Profit = 8,100,000 − 6,720,000 = **Rs. 1,380,000**. Capital maintenance adjustment = Rs. 720,000.\n- Physical capital: capital to maintain = 300 × 23,000 = 6,900,000. Profit = 8,100,000 − 6,900,000 = **Rs. 1,200,000**. Capital maintenance adjustment = Rs. 900,000.\n- Check: 1,380,000 + 720,000 = 2,100,000, and 1,200,000 + 900,000 = 2,100,000.\n\n(b) Dr Profit or loss – capital maintenance adjustment Rs. 900,000; Cr Capital maintenance reserve (equity) Rs. 900,000.\n\n(c) Physical capital maintenance is better. It treats as profit only the amount left after Ayesha can replace the same 300 units at the new supplier price, so it shows whether her operating capability is kept intact. Under the nominal concept, Rs. 900,000 of the Rs. 2,100,000 'profit' is needed just to buy back the same stock. If she withdrew the full nominal profit, she could buy fewer units next year.",
+      "marking_points": [
+        {
+          "point": "Nominal financial capital profit Rs. 2,100,000",
+          "marks": 1
+        },
+        {
+          "point": "Constant purchasing power capital to maintain Rs. 6,720,000",
+          "marks": 1
+        },
+        {
+          "point": "Constant purchasing power profit Rs. 1,380,000",
+          "marks": 1
+        },
+        {
+          "point": "Physical capital to maintain Rs. 6,900,000",
+          "marks": 1
+        },
+        {
+          "point": "Physical capital profit Rs. 1,200,000",
+          "marks": 1
+        },
+        {
+          "point": "Journal entry Dr P&L capital maintenance adjustment / Cr capital maintenance reserve Rs. 900,000",
+          "marks": 1
+        },
+        {
+          "point": "Physical concept identified as better for operating capability, with reason (replacing the same 300 units)",
+          "marks": 1
+        },
+        {
+          "point": "Explains the risk that withdrawing the nominal profit reduces the units she can buy",
+          "marks": 1
+        }
+      ]
+    }
+  ],
+  "student_questions": [
+    "What's the point of the Conceptual Framework if it isn't even a standard?",
+    "If IFRS and the Framework say different things, which one do I follow?",
+    "Who are the 'primary users'? Why not management?",
+    "I keep mixing up relevance and faithful representation. Easy way to remember?",
+    "Is prudence still in the Framework? Does it mean we should always be conservative?",
+    "Why is staff training an expense when skilled staff are so valuable to the company?",
+    "What's the difference between value in use and fair value?",
+    "How do I calculate profit using the capital maintenance concepts, step by step?",
+    "IASB vs Interpretations Committee vs Advisory Council: who does what? I always get confused in MCQs.",
+    "What is ISSB, and is it in CAF 1?",
+    "Profit from opening and closing net assets: do I add or subtract drawings?",
+    "Do I need to learn paragraph numbers of the Framework for the exam?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ on capital maintenance concepts (physical versus financial)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on measurement bases under the Conceptual Framework (one of the weakest MCQs according to the examiner)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on calculating profit from movements in net assets and owners' capital",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on the role of the IFRS Interpretations Committee",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Written explanation of the measurement bases for assets and liabilities under the Conceptual Framework (26% pass; over half scored zero or skipped it)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "Conceptual Framework for Financial Reporting (standard page)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/conceptual-framework/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "Conceptual Framework Project Summary (March 2018)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/-/media/project/conceptual-framework/fact-sheet-project-summary-and-feedback-statement/conceptual-framework-project-summary.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "International Accounting Standards Board",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/groups/international-accounting-standards-board/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "IFRS Interpretations Committee",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/groups/ifrs-interpretations-committee/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "IFRS Advisory Council",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/groups/ifrs-advisory-council/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R7",
+      "title": "International Sustainability Standards Board",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/groups/international-sustainability-standards-board/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R8",
+      "title": "Concepts of Capital and Capital Maintenance",
+      "publisher": "Australian Accounting Standards Board (reproducing IFRS Foundation material)",
+      "url": "https://standards.aasb.gov.au/node/187",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 1 Financial Accounting and Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 1 Financial Accounting and Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-1/2026/&file=CAF-1-FAR-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 1 Examiners' comments – Autumn 2026",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-1/2026/&file=CAF-1-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "No Conceptual Framework paragraph numbers are given, because the full text on ifrs.org could not be opened in this session. Concepts were checked against the IFRS Foundation's March 2018 Project Summary and standard page.",
+    "The going concern assumption and the materiality explanation (S4, S5) follow the Framework's chapter headings as listed on ifrs.org; their exact wording was not checked against the full text.",
+    "Capital maintenance concepts (S9) were checked against an AASB reproduction of the IFRS Foundation text and the ifrs.org chapter list, not the ifrs.org full text.",
+    "S1 says that IFRS apply to Pakistani companies through national company law. The exact legal provision (Companies Act, 2017 and the SECP's notification of applicable standards) was not checked in this session.",
+    "The number of IASB members is not given, because the IASB page did not state it.",
+    "The ISSB's individual standards (names and issue dates) are not given, because the ISSB page did not list them.",
+    "Executory contracts (S7, E2(c)) are explained in general terms; their treatment under individual Standards was not checked.",
+    "ICAP's CAF 1 Study Text is behind the student login and was not used, so ICAP's own wording and emphasis for this chapter were not compared."
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T02",
+  "order": 2,
+  "section": "A",
+  "title": "Agreeing the terms of audit engagements (ISA 210)",
+  "standards": [
+    "ISA 210"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "A.c.1 (P1/T1): Discuss what an engagement letter is, why it matters and what it contains",
+    "A.c.2 (P1/T1): Discuss what to consider for recurring audits",
+    "A.c.3 (P1/T1): Discuss the preconditions for an audit and what to do if they are missing"
+  ],
+  "summary": "This topic covers ISA 210: the preconditions for an audit (an acceptable framework and management's acknowledgement of its responsibilities), what to do when they are missing, and the audit engagement letter: its importance, its mandatory and optional contents, and its role in reducing the expectation gap. It also covers when terms need revising on recurring audits, and how to respond when a client asks to change the engagement. Spring 2026 tested the letter's contents and its link to the expectation gap.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Purpose of ISA 210",
+      "content": "**ISA 210 Agreeing the Terms of Audit Engagements** deals with the auditor's responsibilities in agreeing the terms of the audit with management and, where appropriate, those charged with governance (TCWG).\n\n**Objective of the auditor:** to accept or continue an audit engagement **only when the basis on which it is to be performed has been agreed**, by:\n\n1. establishing whether the **preconditions for an audit** are present (see S2), and\n2. confirming that there is a **common understanding** between the auditor and management (and TCWG) of the **terms** of the engagement.\n\n**Why this matters**\n\n- It avoids **misunderstandings** about what the auditor will and will not do.\n- It protects the auditor if a dispute arises later (for example about responsibility for fraud).\n- It makes sure the audit can be done properly: without an acceptable framework or management's cooperation, a meaningful opinion is impossible.\n\n**Where ISA 210 fits in the audit process**\n\n| Stage | Key standards |\n|---|---|\n| Client acceptance and continuance | Code of Ethics, ISQM 1 / ISA 220 (T03, T05) |\n| Agreeing terms | **ISA 210** |\n| Planning | ISA 300, ISA 320 (T06) |\n\n**Statutory audits in Pakistan.** For a company, the auditor's appointment and many duties come from the **Companies Act, 2017** (see T04). Even where the law sets the terms, ISA 210 still requires the auditor to agree the terms in writing, normally through an **engagement letter**, and to refer to the relevant law.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Preconditions for an audit",
+      "content": "The **preconditions for an audit** are:\n\n**1. An acceptable financial reporting framework**\n\nThe auditor determines whether the framework management uses to prepare the financial statements is acceptable. Factors include:\n\n- the nature of the entity (company, NPO or public sector body),\n- the purpose of the financial statements (general purpose or special purpose), and\n- whether law or regulation prescribes the framework.\n\nFor Pakistani companies, the framework is set by the Companies Act, 2017 and the accounting standards notified under it (IFRS for listed and larger companies; other frameworks for smaller entities and NPOs).\n\n**2. Management's agreement that it acknowledges and understands its responsibility:**\n\n- (a) for **preparing the financial statements** in accordance with the applicable framework, including fair presentation where relevant;\n- (b) for such **internal control** as management determines is necessary to prepare financial statements free from material misstatement, whether due to fraud or error; and\n- (c) to provide the auditor with:\n  - **access** to all information relevant to preparing the financial statements (records, documentation and other matters),\n  - **additional information** the auditor may request, and\n  - **unrestricted access** to persons within the entity from whom the auditor needs evidence.\n\nThis is often called the **'premise'** on which an audit is conducted. Management's agreement is later confirmed in **written representations** (ISA 580, see T18).\n\n**Easy memory aid:** **F**ramework + **P**repare + **C**ontrol + **A**ccess = **FPCA**.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "When preconditions are not present",
+      "content": "**If the preconditions are not present**, the auditor **discusses** the matter with management. Unless required by law or regulation to do so, the auditor **does not accept** the proposed audit engagement if:\n\n- the financial reporting framework is **not acceptable** (except in limited cases where law prescribes it, with added disclosure), or\n- management does **not agree** to acknowledge its responsibilities (preparation, internal control and access).\n\n**Limitation of scope imposed before acceptance**\n\nIf management or TCWG impose a **limitation on the scope** of the auditor's work in the proposed terms, and the auditor believes it would result in a **disclaimer of opinion**, the auditor **does not accept** the engagement as an audit, unless required by law or regulation.\n\nExample: the directors say the auditor may not attend the year-end inventory count or contact any customers. If inventory and receivables are material and no alternative evidence exists, the auditor would be unable to form an opinion, so the engagement should be declined.\n\n**Framework prescribed by law but not acceptable**\n\nIf law prescribes a framework that would otherwise be unacceptable, the auditor accepts only if:\n\n- management agrees to provide **additional disclosures** needed to avoid the statements being misleading, and\n- the auditor's report includes an **emphasis of matter** paragraph drawing attention to those disclosures.\n\n**Practical steps**\n\n1. Identify which precondition is missing.\n2. Discuss with management and try to resolve it (for example obtain a signed acknowledgement).\n3. If it cannot be resolved, decline (or, for an existing client, consider withdrawal).\n4. Document the decision and the reasons.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "The engagement letter: importance and contents",
+      "content": "The agreed terms are recorded in an **audit engagement letter** or other suitable form of written agreement.\n\n**Why it is important**\n\n- Puts the **terms in writing**, so both sides share the same understanding.\n- Clearly sets out **management's responsibilities** (the premise of the audit).\n- Explains the **objective, scope and limitations** of the audit, which reduces the expectation gap.\n- Provides **evidence** if a dispute or legal claim arises.\n- Covers practical matters (timing, fees, access).\n\n**Mandatory contents (ISA 210)**\n\n1. The **objective and scope** of the audit.\n2. The **responsibilities of the auditor**.\n3. The **responsibilities of management**.\n4. Identification of the applicable **financial reporting framework**.\n5. Reference to the expected **form and content of any reports** to be issued, with a statement that there may be circumstances in which a report may differ from its expected form and content.\n\n**Other contents that may be included**\n\n- Elaboration of the scope, including reference to legislation and the ISAs.\n- The form of other communications of results.\n- The fact that, because of the **inherent limitations** of an audit, some material misstatements may not be detected.\n- Arrangements for planning and performing the audit, including the team.\n- The expectation that management will provide **written representations**.\n- Agreement to make draft financial statements and other information available in time.\n- **Fees** and billing.\n- Involvement of **other auditors, experts or internal auditors**.\n- Any restriction on the auditor's liability, where allowed.\n- Request for management to acknowledge receipt and agree to the terms.\n\n**Spring 2026 Q1(iv):** a 1-mark MCQ tested which items are **mandatory**. Learn the five.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "The engagement letter and the expectation gap",
+      "content": "**Spring 2026 Q4(a) (4 marks)** asked how the engagement letter addresses the **expectation gap**. Examiners said students simply described what an engagement letter is, instead of linking it to the gap.\n\n**The expectation gap** (see T01) is the difference between what users believe an audit does and what it actually does. Common misunderstandings, and how the letter corrects each:\n\n| Misunderstanding | How the engagement letter addresses it |\n|---|---|\n| \"The auditor prepares the financial statements\" | States that management is responsible for preparing the FS and the auditor only expresses an opinion |\n| \"The auditor checks every transaction\" | Explains that the audit uses testing and sampling, and gives reasonable, not absolute, assurance |\n| \"The auditor will find all fraud\" | States management's responsibility for internal control and fraud prevention, and that some material misstatements (especially fraud) may not be detected because of inherent limitations |\n| \"A clean opinion means the company is safe\" | Explains the objective and scope: an opinion on the FS, not a guarantee of future viability or efficiency |\n| \"The auditor will give legal or tax advice as part of the audit\" | Defines scope; other services are agreed separately |\n\n**How to write a good answer**\n\n1. Define the expectation gap in one line.\n2. Take **specific** misconceptions.\n3. For each, show **which part** of the letter corrects it.\n4. Add that the letter is **signed by management**, which shows its acceptance of these responsibilities and gives evidence if there is a dispute.\n\n**Link:** the auditor's report (ISA 700, T20) repeats these responsibilities for all users. The engagement letter does it **before** the audit, for management and TCWG.",
+      "source_ids": [
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Recurring audits",
+      "content": "On a **recurring audit**, the auditor assesses whether circumstances require the terms to be **revised**, and whether management needs to be **reminded** of the existing terms. A new engagement letter is not always needed every year, but these factors may make one necessary:\n\n- Any indication that the entity **misunderstands** the objective and scope of the audit.\n- Any **revised or special terms** of the engagement.\n- A recent **change of senior management** (for example a new CEO or CFO who has not seen the letter).\n- A significant **change in ownership** (for example a new major shareholder or a takeover).\n- A significant change in the **nature or size** of the entity's business (for example a new overseas subsidiary, or listing on the stock exchange).\n- A change in **legal or regulatory requirements** (for example new reporting requirements).\n- A change in the **financial reporting framework** adopted in preparing the FS.\n- A change in **other reporting requirements** (for example a new requirement to report on internal controls or sustainability).\n\n**Practical approach:** each year, as part of **preliminary engagement activities** (see T06), the engagement partner reviews these factors, together with ethical and acceptance considerations, and decides whether to issue a new letter or a reminder.\n\n**Example.** Last year, Rehman Foods (Private) Limited was audited under an engagement letter signed by its founder. This year it has been bought by a foreign group, has a new CFO, and will prepare group reporting packs to the group's deadline. A **new engagement letter** is needed: ownership, management and reporting requirements have all changed.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Requests to change the terms",
+      "content": "Sometimes, **before completing** the audit, management asks the auditor to change the engagement, for example to a **review** or a **related service** (agreed-upon procedures or a compilation), which gives a lower level of assurance or none.\n\n**Step 1: is there a reasonable justification?**\n\n| Reasonable justification | Not reasonable |\n|---|---|\n| A change in circumstances affecting the need for the service (for example a bank no longer requires an audit) | The change relates to information that is **incorrect, incomplete or otherwise unsatisfactory** |\n| A misunderstanding about the nature of the service originally requested | Management wants to **avoid a modified opinion** (for example the auditor has found a problem with inventory) |\n| | A **scope limitation** imposed by management |\n\nThe auditor **does not agree** to a change in terms without reasonable justification.\n\n**Step 2: if the change is agreed**\n\n- If changing to a review or related service, the auditor's report for the new engagement **does not refer** to the original audit or to procedures already performed (except for agreed-upon procedures, where the procedures are the report).\n- New terms are agreed and recorded in a new letter.\n\n**Step 3: if the change is not agreed**\n\nIf the auditor will not agree, and management does not allow the auditor to continue the original audit, the auditor:\n\n- **withdraws** from the engagement where possible under law or regulation, and\n- considers whether there is any obligation, contractual or otherwise, to **report the circumstances** to other parties, such as TCWG, owners or regulators.\n\n**Statutory audits** usually cannot be changed into reviews, because the law requires an audit.\n\n**Change of terms within an audit** (for example the reporting deadline) is also agreed and recorded in writing.",
+      "source_ids": [
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Preconditions for an audit",
+      "definition": "An acceptable financial reporting framework, and management's agreement to its responsibilities for preparing the FS, internal control, and giving the auditor access."
+    },
+    {
+      "term": "Premise of an audit",
+      "definition": "The basis that management and TCWG acknowledge their responsibilities, on which the audit is conducted."
+    },
+    {
+      "term": "Engagement letter",
+      "definition": "A written agreement recording the terms of the audit engagement."
+    },
+    {
+      "term": "Acceptable financial reporting framework",
+      "definition": "A framework suitable for the entity and the purpose of the FS, for example IFRS as notified under the Companies Act, 2017."
+    },
+    {
+      "term": "Recurring audit",
+      "definition": "An audit of a client that the firm has audited in previous years."
+    },
+    {
+      "term": "Scope limitation",
+      "definition": "A restriction on the auditor's work, imposed by management or by circumstances, that may prevent sufficient appropriate evidence being obtained."
+    },
+    {
+      "term": "Reasonable justification",
+      "definition": "A valid reason (such as changed circumstances or a misunderstanding) for agreeing to change the engagement terms."
+    },
+    {
+      "term": "Expectation gap",
+      "definition": "The difference between what users expect an audit to achieve and what it actually achieves."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Preconditions checklist",
+      "content": "1. Acceptable **framework**\n2. Management acknowledges responsibility to **prepare** the FS\n3. … for **internal control**\n4. … to give **access** (information, additional information, people)",
+      "when_to_use": "Client acceptance and continuance."
+    },
+    {
+      "name": "Mandatory engagement letter contents",
+      "content": "1. Objective and scope\n2. Auditor's responsibilities\n3. Management's responsibilities\n4. Applicable framework\n5. Expected form and content of reports (and that they may differ)",
+      "when_to_use": "MCQs and written questions on engagement letters."
+    },
+    {
+      "name": "Recurring audit triggers",
+      "content": "Misunderstanding • Revised/special terms • New senior management • Ownership change • Change in size or nature of business • Legal/regulatory change • Framework change • Other reporting requirements",
+      "when_to_use": "Deciding whether to issue a new letter."
+    },
+    {
+      "name": "Request to change terms: decision",
+      "content": "Reasonable justification? → Yes: agree new terms (no reference to original audit) → No: refuse; if management won't let you continue → withdraw (where allowed) and consider reporting to others",
+      "when_to_use": "Scenario questions on changing engagements."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Nadeem Builders (Private) Limited asks your firm to be its auditor. In the meeting, its managing director says: 'We will prepare the accounts in our own simple format; IFRS is too complicated. Also, internal control is your job as auditor, not ours.' Identify the issues, explain why they matter, and state the action your firm should take.",
+      "solution_steps": [
+        "Issue 1: no acceptable financial reporting framework. 'Our own format' is not an acceptable framework for a company, which must follow the framework required by the Companies Act, 2017.",
+        "Issue 2: management refuses to acknowledge its responsibility for internal control, which is one of the preconditions for an audit.",
+        "Why: without an acceptable framework, there are no criteria against which to give an opinion. Without management's acknowledgement of responsibility, the premise of the audit does not exist, and the expectation gap would be large.",
+        "Action: explain the preconditions to the managing director: the company must use the applicable framework, and management is responsible for preparing the FS, for internal control and for giving access.",
+        "If management agrees in writing, proceed to issue an engagement letter recording these responsibilities. If it does not, decline the engagement (it is not a case where law requires acceptance) and document the reasons."
+      ],
+      "final_answer": "The preconditions for an audit are not present. Discuss with management; accept only if it adopts the required framework and acknowledges its responsibilities in writing; otherwise decline and document.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Your firm has audited Lahore Leather Limited for five years under an engagement letter signed in 2021. This year: a Chinese company bought 60% of the shares; the founder has retired and a new CEO has been appointed; and the company has started exporting through a new subsidiary in Dubai. Identify whether the engagement terms need revising and state the action.",
+      "solution_steps": [
+        "Issue: the terms of this recurring audit may be out of date.",
+        "Factors present: a significant change in ownership (60% acquired by a foreign company); a change in senior management (new CEO); a significant change in the size and nature of the business (new overseas subsidiary, possibly group reporting).",
+        "Why: the new owners and CEO may not understand the auditor's and management's responsibilities, and the scope may now include group reporting packs or new deadlines. The old letter may not reflect the new reporting requirements.",
+        "Action: issue a revised engagement letter, signed by the new management (and acknowledged by TCWG), confirming the framework, responsibilities, scope (including any group reporting), timing and fees.",
+        "Also reconsider acceptance and ethical matters (independence from the new parent, and resources and competence for the new subsidiary) before continuing."
+      ],
+      "final_answer": "Yes, the terms need revising: there are changes in ownership, senior management and the nature of the business. Issue a new engagement letter signed by the new management after reconsidering acceptance and ethics.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "During the audit of Margalla Traders (Private) Limited (a non-statutory audit required only by its bank), you find that inventory of Rs. 80 million cannot be verified because count records are missing. Material, unadjusted errors in receivables are also likely. The finance director then asks you to 'change the job to a review, so that we don't get a qualified audit report', and says the bank 'will accept anything'. Identify the issues, explain your position, and state the actions.",
+      "solution_steps": [
+        "Issue: a request to change from an audit to a review, before completion, to avoid a modified opinion.",
+        "Why it is not reasonably justified: the reason is that the information is incomplete (missing count records) and the client wants to avoid a modified opinion. There has been no genuine change in circumstances (the bank still requires an audit) and no misunderstanding. ISA 210 says the auditor should not agree without reasonable justification.",
+        "Ethical point: agreeing could mislead the bank and would threaten integrity and objectivity.",
+        "Action 1: refuse the change. Explain to the finance director and TCWG why it cannot be accepted, and seek alternative evidence for inventory (for example subsequent sales and a roll-back from a later count).",
+        "Action 2: if management will not let you continue the audit, withdraw from the engagement where possible, and consider any obligation to report the circumstances to the bank (under the engagement terms) or to TCWG.",
+        "Action 3: if the audit continues and the inventory cannot be verified, modify the opinion (qualified or disclaimer, depending on pervasiveness, see T20).",
+        "Document all discussions, the reasons for refusal and the consultation with the engagement partner."
+      ],
+      "final_answer": "The change has no reasonable justification: its purpose is to avoid a modified opinion. Refuse it, seek alternative evidence, modify the opinion if needed, or withdraw and consider reporting to the bank and TCWG if management stops the audit.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Describing the engagement letter in general terms when asked how it reduces the expectation gap.",
+      "correct_way": "Link specific contents (responsibilities, scope, limitations) to specific misconceptions."
+    },
+    {
+      "mistake": "Listing fees or the audit timetable as mandatory contents.",
+      "correct_way": "The five mandatory items are objective and scope, auditor's and management's responsibilities, the framework, and the form of reports."
+    },
+    {
+      "mistake": "Accepting an audit where management refuses to acknowledge responsibility for internal control.",
+      "correct_way": "This precondition is missing; decline unless the law requires acceptance."
+    },
+    {
+      "mistake": "Agreeing to change to a review because the client wants to avoid a qualified opinion.",
+      "correct_way": "That is not a reasonable justification; refuse, and withdraw if necessary."
+    },
+    {
+      "mistake": "Thinking a new engagement letter must be issued every year.",
+      "correct_way": "On recurring audits, assess the triggers; a reminder may be enough if nothing significant has changed."
+    }
+  ],
+  "exam_tips": [
+    "Memorise the preconditions (FPCA) and the five mandatory letter contents; both are 1–2 mark MCQs.",
+    "In scenario questions, name the trigger (for example 'change in ownership') from the facts before recommending action.",
+    "For change-of-terms questions, always test 'reasonable justification' and give the withdrawal and reporting consequence.",
+    "Spring 2026 Q4(a): link every point to the expectation gap; describing the letter alone scored low."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which ISA deals with agreeing the terms of audit engagements?",
+      "options": [
+        "ISA 230",
+        "ISA 210",
+        "ISA 240",
+        "ISA 320"
+      ],
+      "answer": 1,
+      "explanation": "ISA 210 covers terms of engagement. ISA 230 is documentation, ISA 240 is fraud, and ISA 320 is materiality.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which of the following is a precondition for an audit?",
+      "options": [
+        "The audit fee is paid in advance",
+        "The company is profitable",
+        "The auditor owns shares in the client",
+        "The use of an acceptable financial reporting framework"
+      ],
+      "answer": 3,
+      "explanation": "An acceptable framework is a precondition. Fees and profitability are not preconditions, and owning shares would breach independence.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The terms of an audit engagement are agreed with:",
+      "options": [
+        "Management and, where appropriate, those charged with governance",
+        "The client's bank",
+        "The SECP",
+        "The client's customers"
+      ],
+      "answer": 0,
+      "explanation": "ISA 210 requires agreement with management and, where appropriate, TCWG. Banks, regulators and customers are not parties to the terms.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which of the following MUST be included in an audit engagement letter?",
+      "options": [
+        "The names of all audit staff",
+        "The detailed audit plan",
+        "The objective and scope of the audit",
+        "The materiality level"
+      ],
+      "answer": 2,
+      "explanation": "The objective and scope are mandatory. Staff names, the detailed plan and materiality are not required in the letter.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "On a recurring audit, which of the following is most likely to require revised engagement terms?",
+      "options": [
+        "Management is unchanged",
+        "Last year's fee was paid on time",
+        "A significant change in ownership",
+        "An audit team member went on holiday"
+      ],
+      "answer": 2,
+      "explanation": "A change in ownership is a listed trigger. Unchanged management, prompt payment and staff holidays are not.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Before accepting an audit, management imposes a scope limitation that the auditor believes would lead to a disclaimer of opinion. The auditor should:",
+      "options": [
+        "Not accept the engagement, unless required by law or regulation",
+        "Accept and issue a qualified opinion",
+        "Accept and ignore the limitation",
+        "Accept and perform a review instead"
+      ],
+      "answer": 0,
+      "explanation": "ISA 210 says such an engagement should not be accepted as an audit unless law requires it. The other options would lead to an unsupportable audit or a change of engagement type.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Management refuses to acknowledge its responsibility for internal control. Unless law requires otherwise, the auditor should:",
+      "options": [
+        "Accept the engagement anyway",
+        "Reduce the audit fee",
+        "Automatically perform a review instead",
+        "Not accept the engagement"
+      ],
+      "answer": 3,
+      "explanation": "A missing precondition means the auditor should not accept. Accepting, changing the fee or switching to a review does not address the issue.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "How does an engagement letter help to reduce the expectation gap?",
+      "options": [
+        "By setting the audit fee",
+        "By stating in writing the responsibilities of management and the auditor and the limitations of an audit",
+        "By making the auditor liable for all fraud",
+        "By guaranteeing the accuracy of the financial statements"
+      ],
+      "answer": 1,
+      "explanation": "Clear written responsibilities and limitations correct misconceptions. Fees, unlimited liability and guarantees do not.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which of the following is NOT a reasonable justification for changing an audit into a review?",
+      "options": [
+        "The client wants to avoid a qualified opinion on inventory",
+        "A change in circumstances affecting the need for the service",
+        "A misunderstanding of the nature of the service originally requested",
+        "The lender no longer requires audited financial statements"
+      ],
+      "answer": 0,
+      "explanation": "Avoiding a modified opinion is not a reasonable justification. Changed circumstances, a genuine misunderstanding, or the lender's changed requirements can be.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "The auditor refuses an unjustified request to change the engagement terms, and management will not allow the audit to continue. The auditor should:",
+      "options": [
+        "Issue an unmodified opinion",
+        "Issue a review report",
+        "Ignore the matter",
+        "Withdraw where possible and consider any obligation to report the circumstances to others"
+      ],
+      "answer": 3,
+      "explanation": "ISA 210 requires withdrawal where possible and consideration of reporting to others. An unmodified opinion or review report would be unsupported, and ignoring it is wrong.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Which of the following is a MANDATORY content of an audit engagement letter under ISA 210?",
+      "options": [
+        "Arrangements for planning the audit",
+        "Fees and billing arrangements",
+        "Reference to the expected form and content of reports, with a statement that they may differ",
+        "Agreement on using the internal auditors"
+      ],
+      "answer": 2,
+      "explanation": "The expected form and content of reports is mandatory. Planning arrangements, fees and use of internal auditors are optional contents.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Under the Companies Act, 2017, the auditor of a company after its first audit is normally appointed by:",
+      "options": [
+        "The chief executive",
+        "The members (shareholders) in general meeting",
+        "The SECP alone",
+        "The company's bank"
+      ],
+      "answer": 1,
+      "explanation": "Members appoint the auditor at the general meeting (the board appoints the first auditor). The CEO and bank do not; the SECP appoints only in specific cases.",
+      "section_id": "S1"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Explain how an audit engagement letter helps to address the expectation gap.",
+      "model_answer": "The **expectation gap** is the difference between what users think an audit does and what it actually does. The engagement letter addresses it as follows:\n1. It states that **management is responsible for preparing the financial statements** and for internal control, correcting the belief that the auditor prepares them or guarantees the controls.\n2. It sets out the **objective and scope** of the audit: an opinion on whether the FS are free from material misstatement, not a guarantee of the company's future or a check of every transaction.\n3. It explains the **inherent limitations** of an audit, for example that some material misstatements, especially those due to fraud, may not be detected, correcting the belief that auditors find all fraud.\n4. It is **signed by management** before the audit, so expectations are agreed in writing at the start, and it gives evidence if there is a later dispute.",
+      "marking_points": [
+        {
+          "point": "Management's responsibilities stated",
+          "marks": 1
+        },
+        {
+          "point": "Objective and scope clarify what an audit gives",
+          "marks": 1
+        },
+        {
+          "point": "Inherent limitations / fraud not always detected",
+          "marks": 1
+        },
+        {
+          "point": "Written, signed agreement at the start",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "State the matters that ISA 210 requires to be included in an audit engagement letter, and four other matters that may be included.",
+      "model_answer": "**Required**\n1. The objective and scope of the audit.\n2. The responsibilities of the auditor.\n3. The responsibilities of management.\n4. The applicable financial reporting framework.\n5. The expected form and content of reports, and a statement that they may differ in some circumstances.\n\n**May include (any four, for example)**\n- The inherent limitations of an audit.\n- Arrangements for planning and performing the audit, including the team.\n- The expectation that management will provide written representations.\n- Fees and billing; involvement of experts, other auditors or internal auditors; timetable for draft FS.",
+      "marking_points": [
+        {
+          "point": "Objective and scope",
+          "marks": 1
+        },
+        {
+          "point": "Auditor's responsibilities",
+          "marks": 1
+        },
+        {
+          "point": "Management's responsibilities",
+          "marks": 1
+        },
+        {
+          "point": "Applicable framework",
+          "marks": 1
+        },
+        {
+          "point": "Form and content of reports",
+          "marks": 1
+        },
+        {
+          "point": "Four valid optional contents",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "You are the audit manager of Hilal Packaging (Private) Limited, a recurring client. During this year's audit:\n(a) The company has appointed a new CFO, and it plans to list on the Pakistan Stock Exchange next year.\n(b) Near the end of fieldwork, the CFO asks you to 'turn the audit into a review' because you have found significant unexplained differences in receivables. The audit is required by the Companies Act, 2017.\nDiscuss the implications of each matter and the action you would take.",
+      "model_answer": "**(a) New CFO and planned listing**\n- These are triggers for revising the terms on a recurring audit: a change in senior management, and a significant change in the nature of the business and its reporting requirements (listing brings additional regulatory and reporting obligations).\n- The new CFO may not understand the respective responsibilities, so there is a risk of misunderstanding.\n- **Action:** issue a revised engagement letter, signed by the new CFO and acknowledged by TCWG. Reconsider acceptance and ethics for a listed (public interest) entity, including rotation and fee requirements, and check that the firm has the resources.\n\n**(b) Request to change to a review**\n- The request is not reasonably justified: it relates to unsatisfactory information (unexplained receivables differences) and aims to avoid a modified opinion.\n- In any case, a statutory audit is **required by law**, so it cannot be replaced by a review.\n- **Action:** refuse the request and explain the reasons to the CFO and TCWG. Extend procedures on receivables (confirmations, after-date cash). If the differences remain unresolved and material, modify the opinion.\n- If management obstructs the audit, consider withdrawal only where the law allows, and the obligation to report to TCWG and the members or regulator. Document everything and consult the engagement partner.",
+      "marking_points": [
+        {
+          "point": "(a) New CFO identified as a trigger",
+          "marks": 1
+        },
+        {
+          "point": "(a) Listing identified as a change in nature and reporting",
+          "marks": 1
+        },
+        {
+          "point": "(a) Revised engagement letter signed by new management",
+          "marks": 1
+        },
+        {
+          "point": "(a) Reconsider acceptance and ethics for a listed entity",
+          "marks": 1
+        },
+        {
+          "point": "(b) No reasonable justification (avoiding modified opinion)",
+          "marks": 1
+        },
+        {
+          "point": "(b) Statutory audit cannot be changed to a review",
+          "marks": 1
+        },
+        {
+          "point": "(b) Refuse, extend procedures, modify opinion if needed",
+          "marks": 1
+        },
+        {
+          "point": "(b) Communicate with TCWG, document, consider withdrawal or reporting",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "What are the preconditions for an audit?",
+    "What MUST be in an engagement letter?",
+    "Do we need a new engagement letter every year?",
+    "Client won't accept responsibility for internal control. Can I still do the audit?",
+    "Client wants to switch from audit to review halfway. Is that allowed?",
+    "How does the engagement letter reduce the expectation gap?",
+    "Who signs the engagement letter?",
+    "What if management won't let me attend the stock count?",
+    "Is an engagement letter needed for a statutory audit if the law already sets the terms?",
+    "What does 'premise of an audit' mean?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ on the mandatory contents of an audit engagement letter",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(a)",
+      "marks": 4,
+      "what_was_tested": "Role of the audit engagement letter in addressing the expectation gap",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "Appointment of auditors under the Companies Act, 2017 (Q12, S1) is covered in detail in topic CAF-08-T04; the section numbers were not checked in this session.",
+    "The frameworks applicable to different classes of Pakistani companies (S2) are described in general terms and were not checked against SECP notifications.",
+    "Requirements specific to listed companies (rotation, fee caps) mentioned in W3 come from the ICAP Code of Ethics and were not checked here.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

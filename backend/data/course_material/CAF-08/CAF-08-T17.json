@@ -1,0 +1,577 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T17",
+  "order": 17,
+  "section": "C",
+  "title": "Related parties",
+  "standards": [
+    "ISA 550"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "C.i.1 (P2/T2): Describe related parties using simple examples",
+    "C.i.2 (P2/T2): Discuss how related party transactions can lead to risks of material misstatement",
+    "C.i.3 (P2/T2): Describe procedures to identify related parties and their transactions, and to respond to the risks"
+  ],
+  "summary": "This topic covers related parties: who they are (simple IAS 24-based examples), why related party transactions create higher risks of material misstatement, risk assessment procedures for identifying them, the treatment of significant transactions outside the normal course of business as significant risks, what to do when an undisclosed related party is discovered, arm's length assertions, written representations and communication with TCWG. Spring 2026 Q7 tested a related party transfer of a development project.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Who are related parties?",
+      "content": "**Related parties** are people or entities closely connected with the reporting entity, so that transactions between them may not be on the same terms as with independent parties. The accounting definition comes from **IAS 24 Related Party Disclosures**. At CAF 8 level, you need to recognise related parties from **simple examples** (C.i.1).\n\n**Persons who are related parties of an entity**\n\n- A person (or a **close member of that person's family**, such as a spouse, children or dependants) who:\n  - has **control** or **joint control** over the entity,\n  - has **significant influence** over it, or\n  - is a member of its **key management personnel** (directors and others with authority for planning, directing and controlling).\n\n**Entities that are related parties**\n\n- The entity's **parent**, **subsidiaries** and **fellow subsidiaries** (same group).\n- **Associates** and **joint ventures** of the entity or its group.\n- An entity **controlled** or jointly controlled by a person identified above (for example a company owned by the managing director's wife).\n- A post-employment benefit plan (pension or gratuity fund) for the entity's employees.\n\n**Examples**\n\n| Related party | Not a related party (by that fact alone) |\n|---|---|\n| A supplier company owned by the CEO's brother | A major customer on normal terms |\n| The parent company | A bank providing normal loans |\n| The finance director (KMP) | A government department dealing in the normal course |\n| An associate in which the entity has 30% | A supplier on which the entity is economically dependent |\n\n**Substance over form:** look at the substance of the relationship, not just its legal form.\n\n**Related party transaction:** a transfer of resources, services or obligations between the entity and a related party, **regardless of whether a price is charged**.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Why related party transactions create risks of material misstatement",
+      "content": "Many related party transactions are normal business (for example sales to a subsidiary on normal terms). However, the **nature** of related party relationships can create **higher risks of material misstatement** than transactions with unrelated parties (C.i.2).\n\n**Reasons**\n\n1. **Not at arm's length:** prices and terms may not reflect market conditions (for example selling goods to the director's company at below cost), which affects revenue, profit and asset values.\n2. **Complex relationships and structures:** many entities and layers make transactions harder to identify and understand.\n3. **Weak information systems:** systems may not identify or summarise related party transactions and balances.\n4. **Concealment and fraud:** related parties can be used to **commit or hide fraud**, for example fictitious sales to an affiliated company, transferring assets out at undervalue, or hiding liabilities through guarantees.\n5. **Management override:** management may override controls to benefit itself or related entities.\n6. **Disclosure omissions:** the framework requires disclosure of related party relationships, transactions and balances. Missing or incomplete disclosure is a misstatement in itself and can be **material by nature**, even when the amounts are small.\n7. **Guarantees and commitments** may not be recorded (for example the entity guaranteeing a loan of a director's company).\n\n**The auditor's objectives (ISA 550)**\n\n- To understand related party relationships and transactions well enough to **recognise fraud risk factors** and conclude whether the financial statements achieve **fair presentation**.\n- To obtain sufficient appropriate evidence on whether related party relationships and transactions are **properly identified, accounted for and disclosed**.\n\n**Materiality:** related party disclosures often need a **lower, specific materiality** (T06), because users are sensitive to them.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Risk assessment procedures for related parties",
+      "content": "As part of risk assessment (ISA 315, T08), the auditor performs procedures specific to related parties (C.i.3).\n\n**1. Inquiries of management** about:\n\n- the **identity** of the entity's related parties, including changes from the prior period,\n- the **nature** of the relationships, and\n- whether the entity entered into any **transactions** with them during the period, and their type and purpose.\n\n**2. Understanding controls.** Inquire of management and others, and perform other procedures, to understand the controls management has established to:\n\n- **identify, account for and disclose** related party relationships and transactions,\n- **authorise and approve** significant transactions with related parties, and\n- authorise and approve significant transactions **outside the normal course of business**.\n\n**3. Engagement team discussion.** Include the susceptibility of the FS to material misstatement through related parties, including **fraud**.\n\n**4. Staying alert during the audit.** While inspecting records, stay alert for arrangements that may indicate **undisclosed** related parties. Records to inspect:\n\n- **bank and legal confirmations** (guarantees, accounts with unexpected parties),\n- **minutes** of shareholders' and board meetings,\n- **contracts and agreements**, especially those outside the normal course of business,\n- the **shareholder register** and statutory registers (directors' interests),\n- **income tax returns** and information supplied to regulators,\n- invoices and correspondence from lawyers and consultants, and\n- life insurance policies acquired by the entity.\n\n**5. Sharing information.** Share related party information with the engagement team.\n\n**Indicators of possible undisclosed related parties:** unusual terms (very low interest, no fixed repayment), transactions with no clear business purpose, payments to companies sharing an address or phone number with a director, and guarantees given without consideration.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Significant transactions outside the normal course of business",
+      "content": "**Significant related party transactions outside the entity's normal course of business** are treated as giving rise to **significant risks** (T08).\n\n**For such transactions, the auditor:**\n\n1. **Inspects** the underlying **contracts or agreements**, if any, and evaluates whether:\n   - the **business rationale** (or lack of it) suggests the transactions may have been entered into to engage in **fraudulent financial reporting** or to **conceal misappropriation** of assets,\n   - the **terms** are consistent with management's explanations, and\n   - the transactions have been **appropriately accounted for and disclosed** in line with the framework.\n2. Obtains evidence that the transactions were appropriately **authorised and approved** (for example by the board, with interested directors not voting, or by shareholders where the law requires).\n\n**Spring 2026 Q7 (10 marks):** a transfer of a **research and development project** to a related party.\n\n- **Examiners' findings:** most candidates **missed that the transfer was an unusual transaction outside the normal course of business**. Some treated a related party that was **disclosed** as **undisclosed**.\n- **Missing procedures:**\n  - assessing **transfer of control** and **derecognition** of the project (has the entity really given up control and the risks and rewards?),\n  - verifying the **carrying amount** of the project before the transfer (were costs properly capitalised under IAS 38?),\n  - **confirming the consideration** with the counterparty, and checking receipt, and\n  - obtaining and evaluating the **independent valuation report** (whether the price was fair, and the competence and objectivity of the valuer).\n\n**Further procedures for such transactions:** confirm the terms with the related party; inspect evidence held by the other party; consider whether **substance** differs from legal form (for example a sale with an agreement to buy back); check for **side agreements**; and review events after the year end.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Previously unidentified or undisclosed related parties",
+      "content": "If the auditor identifies arrangements or information suggesting **related parties or significant related party transactions that management has not previously identified or disclosed** to the auditor, the auditor:\n\n1. **Communicates** the relevant information promptly to the other members of the engagement team.\n2. Where the framework has related party requirements, **requests management to identify all transactions** with the newly identified related parties for further evaluation.\n3. **Inquires** why the entity's **controls** failed to identify or disclose those relationships or transactions.\n4. Performs appropriate **substantive procedures** on the newly identified related parties or significant transactions.\n5. **Reconsiders the risk** that other related parties or significant transactions may exist that management has not identified, and performs additional procedures as necessary.\n6. If the non-disclosure by management appears **intentional** (and therefore indicates a risk of material misstatement due to fraud), evaluates the **implications for the audit**, including the reliability of management's **representations** and other evidence.\n\n**Example of discovery:** while testing purchases, the auditor notices a supplier that shares its address with the managing director's home, receives prices 20% above market, and was not on management's list of related parties.\n\n**Possible consequences**\n\n- **Misstatement** of purchases (overpriced) and missing **disclosure**.\n- **Fraud** risk (diversion of funds to the director).\n- **Control deficiency** in identifying related parties, to be communicated to TCWG.\n- Reduced reliance on management's **written representations**.\n\n**Remember:** if the related party **was disclosed** by management, the issue is **not** non-disclosure. The audit focuses instead on whether the transactions are **properly accounted for, at stated terms, and fully disclosed** (a Spring 2026 point).",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Arm's length assertions, representations, communication and reporting",
+      "content": "**Arm's length assertions**\n\nIf management states in the financial statements that a related party transaction was conducted on terms equivalent to those in an **arm's length** transaction, the auditor obtains **sufficient appropriate evidence** about that assertion. This is often difficult, because comparable market transactions may not exist. Procedures include comparing terms with transactions with unrelated parties, using an expert to evaluate the price, and comparing with market data. If the assertion cannot be supported, the auditor considers its effect on the report.\n\n**Evaluating accounting and disclosure**\n\nThe auditor evaluates whether:\n\n- identified relationships and transactions have been appropriately **accounted for and disclosed**, and\n- their effects prevent the FS from achieving **fair presentation** (or from being misleading).\n\n**Written representations (ISA 580, T18)**\n\nManagement (and TCWG, where appropriate) confirm that they have:\n\n- **disclosed to the auditor** the identity of the entity's related parties and all related party relationships and transactions of which they are aware, and\n- appropriately **accounted for and disclosed** such relationships and transactions.\n\n**Communication with TCWG**\n\nThe auditor communicates **significant matters** arising during the audit in connection with related parties (for example non-disclosure by management, significant transactions not properly authorised, disagreements over disclosure, or a breach of law).\n\n**Documentation:** the names of identified related parties and the nature of the relationships.\n\n**Reporting:** if related party disclosures are **materially** misstated or omitted, the opinion is modified (qualified or adverse, T20). If sufficient evidence cannot be obtained, a scope limitation applies.\n\n**Autumn 2026 Q1(v):** an MCQ on inquiries about related-party and unusual transactions, cited in the paper as ISRE 2400 (see T21). The point is that inquiry of management about related parties and unusual transactions is a basic procedure in both audits and reviews.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Related party",
+      "definition": "A person or entity closely connected with the reporting entity, such as a parent, subsidiary, associate, key manager, close family member, or entity they control."
+    },
+    {
+      "term": "Related party transaction",
+      "definition": "A transfer of resources, services or obligations between an entity and a related party, whether or not a price is charged."
+    },
+    {
+      "term": "Key management personnel",
+      "definition": "People with authority and responsibility for planning, directing and controlling the entity's activities, including directors."
+    },
+    {
+      "term": "Close family member",
+      "definition": "Family members expected to influence or be influenced by the person, such as a spouse, children and dependants."
+    },
+    {
+      "term": "Arm's length transaction",
+      "definition": "A transaction on terms between a willing buyer and seller who are unrelated and acting independently."
+    },
+    {
+      "term": "Business rationale",
+      "definition": "The commercial reason for a transaction; its absence may indicate fraud or concealment."
+    },
+    {
+      "term": "Transaction outside the normal course of business",
+      "definition": "A significant transaction that is unusual given the entity's nature or ordinary operations; treated as a significant risk if with a related party."
+    },
+    {
+      "term": "Undisclosed related party",
+      "definition": "A related party not identified or disclosed by management to the auditor."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Risk assessment procedures (ISA 550)",
+      "content": "Inquire about identity, relationships and transactions • Understand controls (identification, authorisation) • Team discussion • Stay alert when inspecting records (confirmations, minutes, contracts, registers, tax returns)",
+      "when_to_use": "Identifying related parties."
+    },
+    {
+      "name": "Significant RP transaction outside the normal course",
+      "content": "Inspect contracts → evaluate business rationale, terms vs explanations, accounting and disclosure → evidence of authorisation and approval\n\nPlus: confirm the terms with the counterparty, independent valuation, check for side agreements",
+      "when_to_use": "Spring 2026-type scenarios."
+    },
+    {
+      "name": "Newly found undisclosed related party",
+      "content": "1. Tell the team\n2. Management identifies all transactions\n3. Ask why controls failed\n4. Substantive procedures\n5. Reconsider other undisclosed RPs\n6. If intentional → fraud implications; reliability of representations",
+      "when_to_use": "Discovery scenarios."
+    },
+    {
+      "name": "RP answer structure",
+      "content": "**Relationship** (why it is an RP) → **Risk** (accounting or disclosure, fraud) → **Procedures** (specific) → **Reporting / communication**",
+      "when_to_use": "Any related party question."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "For Mehran Sugar Mills Limited, state whether each is a related party, and why: (a) the wife of the managing director; (b) Mehran Holdings, which owns 60% of the shares; (c) Allied Bank, which provides a normal loan; (d) a transport company owned by the finance director's son; (e) the company's largest customer, a supermarket chain with no ownership links; (f) the company's employees' gratuity fund.",
+      "solution_steps": [
+        "(a) Related: a close family member of key management personnel.",
+        "(b) Related: the parent company, which controls the entity.",
+        "(c) Not related by that fact alone: a bank providing normal finance in the ordinary course.",
+        "(d) Related: an entity controlled by a close family member of KMP (the finance director).",
+        "(e) Not related: a major customer without control, influence or KMP links, even if the entity is economically dependent on it.",
+        "(f) Related: a post-employment benefit plan for the entity's employees.",
+        "Audit relevance: check that transactions with (a), (b), (d) and (f) are identified, properly accounted for and disclosed."
+      ],
+      "final_answer": "Related parties: (a), (b), (d), (f). Not related: (c) and (e).",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "While testing purchases at Khyber Textiles Limited, the auditor finds that a supplier, Star Yarns, was paid Rs. 90 million during the year at prices about 15% above other suppliers. Star Yarns' registered address is the same as the CEO's residence. Management's list of related parties does not include Star Yarns, and the CEO says, 'They are just a regular supplier.' Identify the issues and state the auditor's actions.",
+      "solution_steps": [
+        "Issue 1: a possible undisclosed related party. The shared address with the CEO suggests that Star Yarns may be controlled by the CEO or his family.",
+        "Issue 2: transactions not at arm's length. Prices 15% above market may mean the entity is overpaying, diverting funds to a related party (misappropriation, or fraudulent reporting).",
+        "Issue 3: a control failure in identifying related parties, and possibly intentional non-disclosure by management, which raises doubt about the reliability of management's representations.",
+        "Action 1: tell the engagement team; obtain the company registry records (SECP) for Star Yarns' ownership and directors.",
+        "Action 2: ask management to identify all transactions with Star Yarns, and inquire why it was not identified as a related party.",
+        "Action 3: perform substantive procedures: vouch purchases to goods received; compare prices with other suppliers and market prices; check authorisation of the supplier's appointment.",
+        "Action 4: reconsider whether other related parties may be undisclosed. If non-disclosure appears intentional, treat it as a fraud risk, reassess the representations, and communicate with TCWG.",
+        "Reporting: if confirmed, the related party disclosure (and possibly the overpayment) must be corrected; otherwise modify the opinion."
+      ],
+      "final_answer": "Star Yarns is a possible undisclosed related party receiving above-market prices. The auditor must verify ownership, identify all transactions, test pricing and authorisation, consider fraud and the reliability of management, and communicate with TCWG.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "On 25 June 2026 (year end 30 June), Medisoft Limited transferred a capitalised software development project (carrying amount Rs. 120 million) to TechVentures (Private) Limited, owned by Medisoft's chairman, for Rs. 150 million, recording a gain of Rs. 30 million. The transfer is disclosed as a related party transaction. Payment is due in 18 months. Medisoft's engineers continue to work on the project. A valuation report was prepared by a firm that also advises TechVentures. Identify the audit issues and describe the substantive procedures.",
+      "solution_steps": [
+        "Issue 1: a significant related party transaction outside the normal course of business, near the year end, so a significant risk. The disclosure exists, so the issue is not non-disclosure but whether the accounting and terms are appropriate.",
+        "Issue 2: derecognition. Medisoft's engineers still work on the project, which suggests Medisoft may not have transferred control. If not, derecognition and the Rs. 30 million gain are not appropriate, and profit is overstated.",
+        "Issue 3: carrying amount before transfer. Were the development costs properly capitalised (IAS 38 criteria)? If not, the asset and the 'gain' are misstated.",
+        "Issue 4: consideration and recoverability. Deferred payment of 18 months from a related party raises recoverability and discounting issues, and the receivable may be overstated.",
+        "Issue 5: the valuation's objectivity. The valuer also advises the buyer, so its independence is threatened and the evidence is less reliable.",
+        "Procedures: inspect the transfer agreement for the terms, transfer of control, ongoing involvement and any buy-back or side agreements; review board minutes for approval (with the chairman abstaining); confirm the terms and the outstanding consideration directly with TechVentures; review the project's cost records and the capitalisation criteria to verify the Rs. 120 million carrying amount; evaluate the valuation report (competence, objectivity, assumptions) and consider an independent auditor's expert; assess the receivable's recoverability and discounting; review after-date events (payments, reversal of the transfer).",
+        "Reporting and communication: request the necessary adjustments; obtain written representations on related parties; communicate with TCWG; modify the opinion if material misstatements remain."
+      ],
+      "final_answer": "An unusual year-end related party transfer with continuing involvement, an objectivity-impaired valuation and deferred payment. The auditor must test derecognition, the carrying amount, the consideration and the valuation, confirm the terms with the buyer, check authorisation, and communicate with TCWG.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Missing that a related party transaction is outside the normal course of business.",
+      "correct_way": "Identify unusual transactions (asset or project transfers, loans, guarantees) as significant risks."
+    },
+    {
+      "mistake": "Treating a disclosed related party as undisclosed.",
+      "correct_way": "If disclosed, focus on the accounting, terms and completeness of disclosure."
+    },
+    {
+      "mistake": "Accepting management's claim of arm's length terms without evidence.",
+      "correct_way": "Obtain evidence: comparable transactions, market data, an expert valuation."
+    },
+    {
+      "mistake": "Giving generic procedures (for example 'check disclosure').",
+      "correct_way": "Give specific procedures: inspect agreements, confirm with the counterparty, verify the carrying amount, evaluate the valuation."
+    },
+    {
+      "mistake": "Assuming major customers or banks are related parties.",
+      "correct_way": "Economic dependence or normal finance alone does not create a related party relationship."
+    },
+    {
+      "mistake": "Ignoring the fraud implications of intentional non-disclosure.",
+      "correct_way": "Reassess risks and the reliability of representations, and communicate with TCWG."
+    }
+  ],
+  "exam_tips": [
+    "For every scenario, ask: is it an RP? Is the transaction normal or unusual? Is it disclosed? Is the accounting right?",
+    "Spring 2026 Q7: learn the four key procedures (control transfer and derecognition, carrying amount, consideration confirmation, independent valuation).",
+    "Mention specific records for finding undisclosed related parties (registers, minutes, confirmations, tax returns).",
+    "Related party disclosures can be material by nature even when the amounts are small."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is a related party of Company X?",
+      "options": [
+        "X's largest customer, with no ownership links",
+        "The spouse of X's managing director",
+        "X's bank, providing a normal loan",
+        "A supplier trading on normal terms"
+      ],
+      "answer": 1,
+      "explanation": "A close family member of key management personnel is a related party. Customers, banks and suppliers on normal terms are not, by that fact alone.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which ISA deals with related parties?",
+      "options": [
+        "ISA 505",
+        "ISA 570",
+        "ISA 520",
+        "ISA 550"
+      ],
+      "answer": 3,
+      "explanation": "ISA 550 covers related parties. ISA 505 is confirmations, ISA 570 is going concern, and ISA 520 is analytical procedures.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Why are related party transactions often a higher audit risk?",
+      "options": [
+        "They may not be on arm's length terms and can be used to conceal fraud",
+        "They are always immaterial",
+        "They are always fully disclosed",
+        "They are never complex"
+      ],
+      "answer": 0,
+      "explanation": "Non-arm's length terms and the possibility of concealment raise the risk. The other statements are false.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "As a risk assessment procedure, the auditor asks management about:",
+      "options": [
+        "Their salaries",
+        "Their holiday plans",
+        "The identity of related parties, the nature of the relationships and the transactions entered into",
+        "The office layout"
+      ],
+      "answer": 2,
+      "explanation": "ISA 550 requires inquiries about identity, relationships and transactions. The other topics are irrelevant.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which records are MOST useful for identifying undisclosed related parties?",
+      "options": [
+        "Payroll records only",
+        "Price lists",
+        "Bank and legal confirmations, minutes, contracts, shareholder registers and tax returns",
+        "Marketing brochures"
+      ],
+      "answer": 2,
+      "explanation": "These records can reveal unexpected relationships and transactions. Payroll, price lists and brochures are much less useful.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A significant related party transaction outside the normal course of business should be treated as:",
+      "options": [
+        "A significant risk: inspect contracts, evaluate the business rationale, terms, accounting and disclosure, and authorisation",
+        "Something to ignore",
+        "An item for analytical review only",
+        "Covered by management's representation alone"
+      ],
+      "answer": 0,
+      "explanation": "ISA 550 treats such transactions as significant risks needing specific procedures. Ignoring them, analytics alone or representations alone are insufficient.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Management states that a related party transaction was on arm's length terms. The auditor should:",
+      "options": [
+        "Accept the statement",
+        "Ignore it",
+        "Report it as fraud",
+        "Obtain sufficient appropriate evidence to support the assertion"
+      ],
+      "answer": 3,
+      "explanation": "Arm's length assertions need evidence. Accepting, ignoring or assuming fraud are all wrong.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The auditor discovers a related party that management did not disclose. The FIRST step is to:",
+      "options": [
+        "Issue a qualified opinion",
+        "Communicate it to the team, ask management to identify all transactions with it, and inquire why it was not identified",
+        "Resign",
+        "Ignore it"
+      ],
+      "answer": 1,
+      "explanation": "ISA 550 requires communication, identification of transactions and inquiry into the control failure. The other options are premature or wrong.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Written representations on related parties should confirm that management has:",
+      "options": [
+        "Disclosed to the auditor all related parties and transactions it knows of, and accounted for and disclosed them appropriately",
+        "Nothing; they are not required",
+        "Representations from the auditor only",
+        "Representations from customers only"
+      ],
+      "answer": 0,
+      "explanation": "ISA 550 and ISA 580 require these representations from management. The other options are wrong.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Just before the year end, a company transfers a development project to a company owned by its chairman at a gain, but continues to work on the project. The main issue is:",
+      "options": [
+        "A routine sale with no concerns",
+        "Disclosure only",
+        "There is no risk",
+        "An unusual transaction outside the normal course of business, with risks over derecognition, the gain, valuation and disclosure; the business rationale and an independent valuation must be evaluated"
+      ],
+      "answer": 3,
+      "explanation": "Continued involvement and related party pricing raise derecognition and valuation risks. It is not routine or disclosure-only.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A related party transaction has been properly disclosed by management. The auditor should:",
+      "options": [
+        "Treat it as undisclosed",
+        "Ignore it",
+        "Still verify the transaction's terms, accounting and the completeness of the disclosure",
+        "Check only undisclosed parties"
+      ],
+      "answer": 2,
+      "explanation": "Disclosed transactions still need audit evidence on terms, accounting and disclosure. Treating them as undisclosed was a Spring 2026 error.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Intentional non-disclosure of a related party by management indicates:",
+      "options": [
+        "Nothing",
+        "A possible fraud: reassess risks and the reliability of management's representations, and communicate with TCWG",
+        "Lower audit risk",
+        "That the matter is immaterial"
+      ],
+      "answer": 1,
+      "explanation": "Intentional concealment is a fraud risk indicator affecting the whole audit. It does not lower risk and is not automatically immaterial.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "On 28 December 2026 (year end 31 December), Orient Biotech Limited sold a partially completed drug research project, carried at Rs. 200 million, to Genome (Private) Limited for Rs. 260 million. Genome is owned by Orient's managing director, and the sale is disclosed as a related party transaction. Orient's laboratory staff continue to work on the project under a 'service agreement'. The price was supported by a valuation commissioned by the managing director.\n(a) Explain the audit issues arising. (3 marks)\n(b) Describe the substantive procedures the auditor should perform. (7 marks)",
+      "model_answer": "**(a) Issues**\n1. A significant related party transaction **outside the normal course of business**, made just before the year end: a **significant risk** of fraudulent reporting (a gain of Rs. 60 million inflating profit).\n2. **Derecognition:** continued work by Orient's staff suggests Orient may not have transferred control. If so, the sale and gain should not be recognised.\n3. **Valuation and objectivity:** the price relies on a valuation commissioned by the interested director, so its objectivity is doubtful; the carrying amount of Rs. 200 million also needs support.\n\n**(b) Procedures**\n1. Inspect the **sale agreement** and the **service agreement** for terms, transfer of control, rights to future benefits, and any buy-back or side agreements.\n2. Review **board minutes** for approval, and check that the MD did not vote; check any shareholder approval required.\n3. **Confirm** the terms and the consideration directly with Genome, and check **receipt** of cash (including after the year end).\n4. Verify the **carrying amount** of the project before sale: review cost records and check that the capitalisation criteria were met.\n5. Evaluate the **valuation report**: the valuer's competence and objectivity, and the assumptions; consider appointing an **independent auditor's expert**.\n6. Evaluate the **business rationale** for selling a research project to the MD's company at the year end, and whether the substance is a financing arrangement.\n7. Check the **disclosure** (nature of the relationship, amounts, terms, balances) and obtain **written representations**; communicate with **TCWG**.",
+      "marking_points": [
+        {
+          "point": "Unusual transaction outside the normal course; significant risk",
+          "marks": 1
+        },
+        {
+          "point": "Derecognition and continuing involvement",
+          "marks": 1
+        },
+        {
+          "point": "Valuation objectivity and carrying amount",
+          "marks": 1
+        },
+        {
+          "point": "Inspect sale and service agreements",
+          "marks": 1
+        },
+        {
+          "point": "Board approval with interested director abstaining",
+          "marks": 1
+        },
+        {
+          "point": "Confirm terms and consideration with Genome; receipt",
+          "marks": 1
+        },
+        {
+          "point": "Verify carrying amount and capitalisation",
+          "marks": 1
+        },
+        {
+          "point": "Evaluate valuation; independent expert",
+          "marks": 1
+        },
+        {
+          "point": "Evaluate business rationale and substance",
+          "marks": 1
+        },
+        {
+          "point": "Disclosure, representations and TCWG",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain why related party relationships and transactions may give rise to higher risks of material misstatement.",
+      "model_answer": "1. **Not at arm's length:** terms and prices may differ from market terms, misstating revenue, expenses or asset values.\n2. **Complexity:** complex structures and many entities make related party transactions hard to identify.\n3. **Weak systems:** information systems may not identify or summarise related party transactions.\n4. **Fraud and override:** related parties can be used to commit or hide fraud (fictitious sales, asset stripping, hidden guarantees), often through management override.\n5. **Disclosure:** the framework requires specific disclosures; omissions are misstatements and may be material by nature even when amounts are small.",
+      "marking_points": [
+        {
+          "point": "Not at arm's length",
+          "marks": 1
+        },
+        {
+          "point": "Complexity",
+          "marks": 1
+        },
+        {
+          "point": "Weak information systems",
+          "marks": 1
+        },
+        {
+          "point": "Fraud and management override",
+          "marks": 1
+        },
+        {
+          "point": "Disclosure omissions, material by nature",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Describe the audit procedures for identifying related parties and related party transactions.",
+      "model_answer": "1. **Inquire of management** about the identity of related parties, changes from the prior year, the nature of the relationships, and the transactions entered into.\n2. **Understand the controls** for identifying, authorising, approving, accounting for and disclosing related party transactions.\n3. Hold a **team discussion** about how related parties could be used to misstate the FS or commit fraud.\n4. **Review the prior year's file** and the statutory registers (members, directors' interests), and check company registry records for directors' other interests.\n5. **Inspect records** for signs of undisclosed related parties: bank and legal confirmations (guarantees), board minutes, significant contracts, tax returns and lawyers' invoices.\n6. **Stay alert** to unusual terms or transactions without a clear purpose, share findings with the team, and obtain **written representations** on related parties.",
+      "marking_points": [
+        {
+          "point": "Inquiries of management",
+          "marks": 1
+        },
+        {
+          "point": "Understanding controls",
+          "marks": 1
+        },
+        {
+          "point": "Team discussion",
+          "marks": 1
+        },
+        {
+          "point": "Prior-year file and registers",
+          "marks": 1
+        },
+        {
+          "point": "Inspection of confirmations, minutes, contracts, tax returns",
+          "marks": 1
+        },
+        {
+          "point": "Alertness and written representations",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "Who counts as a related party? Is my biggest customer one?",
+    "Why are related party transactions risky for auditors?",
+    "How do we find related parties that the client didn't tell us about?",
+    "What do I do if I discover an undisclosed related party?",
+    "What's a transaction 'outside the normal course of business'?",
+    "If the related party is disclosed, is there still an audit issue?",
+    "How can the auditor check if a deal was at arm's length?",
+    "What should management confirm in writing about related parties?",
+    "Can small related party transactions be material?",
+    "What procedures do I write for a related party asset transfer?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 10,
+      "what_was_tested": "Related party transfer of a development project: identifying audit issues (an unusual transaction outside the normal course of business) and substantive procedures (control transfer and derecognition, carrying amount, consideration, independent valuation)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ on inquiries about related-party and unusual transactions (cited in the paper as ISRE 2400; see also CAF-08-T21)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements (contains ISA 550 Related Parties)",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "ISA 550 is not in the CAF 8 syllabus reference list as extracted, although related parties are learning outcomes C.i.1–C.i.3. This file uses ISA 550, because it is the standard on the subject.",
+    "The definition of related parties is a CAF-level summary of IAS 24, which is not on the CAF 8 list; it is not a complete statement of IAS 24.",
+    "Approval requirements for related party transactions under the Companies Act, 2017 and the listed companies' regulations (for example shareholder approval or interested directors abstaining) are mentioned generally and were not checked.",
+    "The source URL for ISA 550 points to the IAASB Handbook page; a direct link to the individual standard was not confirmed.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T18",
+  "order": 18,
+  "section": "D",
+  "title": "Completion: subsequent events, going concern and written representations",
+  "standards": [
+    "ISA 560",
+    "ISA 570 (Revised)",
+    "ISA 580"
+  ],
+  "est_hours": 12,
+  "learning_outcomes": [
+    "D.a.1 (P2/T2): Explain the requirements on subsequent events and how the auditor responds",
+    "D.a.2 (P2/T2): Describe the auditor's duties for events up to the report date, facts found after the report date but before issue, and facts found after issue",
+    "D.b.1–D.b.4 (P2/T2): Explain written representations; what to do when they are doubtful or not provided; and the effect on the auditor's report",
+    "D.c.1–D.c.5 (P2/T2): Discuss the going concern assumption, responsibilities, indicators, review procedures and the effect on the auditor's report"
+  ],
+  "summary": "This topic covers the completion stage: subsequent events under ISA 560 (adjusting and non-adjusting events and the auditor's duties in three periods), going concern under ISA 570 (Revised) (the assumption, responsibilities, indicators, procedures and the four reporting outcomes, including the Material Uncertainty Related to Going Concern section), and written representations under ISA 580 (required and other representations, reliability, and the effect of refusals). It carried the most CAF 8 marks across the 2026 papers.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Subsequent events: types and the auditor's objectives",
+      "content": "**Subsequent events** are events between the **date of the financial statements** and the **date of the auditor's report**, and **facts that become known** after the report date. The auditing standard is **ISA 560**; the accounting standard is **IAS 10**.\n\n| Type | Meaning | Examples | Treatment |\n|---|---|---|---|\n| **Adjusting** | Evidence of **conditions that existed at the reporting date** | Customer insolvency after year end (debt existed at year end); settlement of a court case about a past event; inventory sold below cost after year end; discovery of fraud or errors | **Adjust** the amounts |\n| **Non-adjusting** | Conditions that **arose after** the reporting date | Fire or flood after year end; a major acquisition; a share issue; dividends declared after year end | **Disclose** if material |\n\n**Exception:** if events after the year end show the **going concern** basis is no longer appropriate, it must not be used.\n\n**The auditor's objectives:** obtain sufficient appropriate evidence that events up to the report date needing adjustment or disclosure are properly reflected, and respond to **facts discovered after** the report date that might have changed it.\n\n| Period | Auditor's duty |\n|---|---|\n| Year end → report date | **Active**: perform procedures |\n| Report date → FS issued | **Passive**: respond if facts become known |\n| After FS issued | **Passive**: respond if facts become known |",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Period 1: procedures up to the auditor's report date",
+      "content": "The auditor performs procedures covering the period **as close as practicable** to the report date (D.a.1):\n\n- understand **management's procedures** for identifying subsequent events,\n- **inquire** of management and TCWG about new commitments, borrowings or guarantees; asset sales or acquisitions; share issues; assets destroyed; litigation developments; unusual adjustments; and going concern events,\n- **read minutes** of shareholders', board and audit committee meetings held after the year end,\n- read the latest **interim accounts**, budgets and cash flow forecasts,\n- review **after-date** receipts, sales, returns, payments and bank statements,\n- review **legal correspondence**, and\n- obtain **written representations** on subsequent events.\n\nWhen an event is found, decide whether it is **adjusting or non-adjusting** and check the FS treatment.\n\n**Autumn 2026 Q7(a) (9 marks, 42% pass):** an insurance claim for a fire was **rejected after the year end** because the insurance certificate had **expired before** the year end. Students wrongly called the rejection **non-adjusting**, or treated the **fire** as the subsequent event. The rejection was evidence of a **condition existing at the reporting date** (expired cover), so it was **adjusting**, and the claim receivable should **not be recognised**. Students also added procedures on an inventory write-off already handled correctly, and irrelevant going concern discussion.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Periods 2 and 3: facts discovered after the report date",
+      "content": "There is **no duty to search** after the report date. But if a fact becomes known that might have changed the report, the auditor acts (D.a.2).\n\n**Period 2: before the FS are issued**\n\n1. **Discuss** with management (and TCWG) and decide whether the FS **need amendment**.\n2. **If amended:** audit the amendment, **extend** subsequent events procedures to the new report date, and issue a **new auditor's report** (dated no earlier than approval of the amended FS).\n3. **If not amended:**\n   - report not yet given to the entity: **modify** the opinion;\n   - report already given: tell management and TCWG **not to issue** the FS. If they are issued anyway, act to **prevent reliance** on the report (with legal advice).\n\n**Period 3: after the FS have been issued**\n\n1. **Discuss** with management and TCWG, and decide whether amendment is needed.\n2. **If amended:** audit the amendment; review the steps taken to **inform recipients** of the old FS; issue a **new report** with an **emphasis of matter or other matter paragraph** referring to the reason for the amendment.\n3. **If management does not act:** notify management and TCWG that the auditor will seek to **prevent future reliance**, and take appropriate action with **legal advice** (for example statements at the AGM, or informing regulators).",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Going concern: the assumption and responsibilities",
+      "content": "**Going concern assumption** (D.c.1): the entity will continue in business for the **foreseeable future**, with no intention or need to **liquidate** or **cease trading**. If the assumption is inappropriate, another basis (for example **break-up**) may be needed.\n\n**Management's responsibilities** (D.c.2)\n\n- **Assess** the ability to continue as a going concern (IAS 1), covering **at least 12 months from the reporting date**.\n- **Disclose** material uncertainties that may cast significant doubt.\n- Use the going concern basis unless it intends, or has no realistic alternative but, to liquidate or cease trading.\n\n**The auditor's responsibilities**\n\n- Obtain evidence and **conclude** whether management's use of the going concern basis is **appropriate**.\n- **Conclude** whether a **material uncertainty** exists that may cast **significant doubt**.\n- **Report** in line with ISA 570.\n\n**Period:** the auditor considers the same period as management. If management's assessment covers **less than 12 months**, the auditor asks for it to be **extended**.\n\n**Inherent limitation:** the auditor cannot predict the future. The absence of a going concern reference in the report is **not a guarantee** that the entity will survive.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Indicators that an entity may not be a going concern",
+      "content": "**Financial indicators** (D.c.3)\n\n- **Net liabilities** or **net current liabilities**.\n- Borrowings near **maturity** with no realistic renewal; reliance on **short-term** loans for long-term assets.\n- **Negative operating cash flows**; substantial **operating losses**.\n- Adverse **ratios** (falling margins, low current and quick ratios, high gearing, low interest cover).\n- Arrears or stopping of **dividends**.\n- Inability to **pay creditors** on time; suppliers moving to **cash on delivery**.\n- **Covenant breaches**; withdrawal of creditor support; inability to finance new products.\n\n**Operating indicators**\n\n- Management plans to **liquidate** or cease operations.\n- Loss of **key management**, a **major market or customer**, a licence, or a **principal supplier**.\n- **Labour** problems or **shortages** of supplies; a strong new **competitor**.\n\n**Other indicators**\n\n- Non-compliance with **capital or statutory** requirements.\n- **Legal proceedings** that could lead to claims the entity cannot meet.\n- Adverse changes in **law or government policy**.\n- **Uninsured** catastrophes.\n\n**Spring 2026 Q9(a) (8 marks):** students compared balances year on year **without analysing profitability, liquidity and gearing**, and often **did not conclude** on significant doubt. Calculate the ratios, interpret them, and conclude.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Going concern procedures",
+      "content": "**Evaluating management's assessment** (D.c.4)\n\n- Check the **period** (at least 12 months from the reporting date).\n- Evaluate the **process**, **assumptions** and management's **plans**, and whether the plans are **feasible**.\n- Check that all relevant information the auditor knows of has been considered.\n\n**Additional procedures when events or conditions are identified**\n\n- Ask management to make an assessment if it has not done so.\n- Evaluate **plans** (asset sales, borrowing, restructuring, cost cuts, new capital) and their feasibility.\n- Analyse **cash flow and profit forecasts**: the reliability of the data and whether the **assumptions** are supportable (compare with past results and after-date performance).\n- Consider **additional facts** that have arisen since management's assessment.\n- Obtain **written representations** on management's plans.\n\n**Specific procedures**\n\n- Review **after-date** management accounts and cash flows.\n- Inspect **loan agreements** for covenants and repayment dates; obtain **bank confirmations** and correspondence on renewals or **waivers**.\n- Read **board minutes** on liquidity and financing.\n- Inspect after-date **supplier payments** to see whether credit continues.\n- Analyse **receivables and inventory trends**.\n- Review **legal correspondence** for claims.\n- Confirm any **financial support** from a parent, and the supporter's ability to give it.\n\n**Spring 2026 Q9(b) (8 marks):** students missed after-date supplier payments, receivables and inventory trends, covenant compliance and board minutes.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Going concern: effect on the auditor's report",
+      "content": "**The four outcomes** (D.c.5)\n\n| Auditor's conclusion | Auditor's report |\n|---|---|\n| Basis **appropriate**, **no material uncertainty** | **Unmodified** |\n| Basis appropriate, material uncertainty **adequately disclosed** | **Unmodified** opinion with a separate **\"Material Uncertainty Related to Going Concern\"** section, referring to the note and stating the opinion is not modified |\n| Basis appropriate, material uncertainty **not adequately disclosed** | **Qualified** or **adverse** (depending on pervasiveness) |\n| Basis **inappropriate**, but the FS use it | **Adverse** |\n\n**Other situations**\n\n- Management **unwilling to make or extend** its assessment: a possible **scope limitation** (qualified or disclaimer).\n- **Multiple** significant uncertainties: in rare cases, a **disclaimer**.\n- **Close calls** (events identified but no material uncertainty): evaluate whether the FS disclose the events adequately.\n\n**Communication with TCWG:** whether a material uncertainty exists, whether the basis is appropriate, the adequacy of disclosures, and the effect on the report.\n\n**Autumn 2026 Q1(vii):** many candidates chose an **Emphasis of Matter paragraph** where the separate **Material Uncertainty Related to Going Concern section** was required. Going concern uncertainty has its own section, **not** an EOM paragraph.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Written representations",
+      "content": "**Written representations** (ISA 580) are written statements by management to the auditor confirming certain matters or supporting other evidence (D.b.1).\n\n**Form and timing**\n\n- Requested from management with **appropriate responsibilities** for the FS (usually the CEO and CFO).\n- A **representation letter addressed to the auditor**.\n- **Dated as near as practicable to, but not after, the date of the auditor's report**.\n\n**Required representations**\n\n1. Management has fulfilled its responsibility for **preparing the FS** in line with the framework (including fair presentation).\n2. Management has provided **all relevant information and access**, and **all transactions are recorded** in the FS.\n\n**Other ISAs require specific representations** on, for example, **fraud**, **laws and regulations**, **related parties**, **subsequent events**, **going concern** plans, **uncorrected misstatements** and estimates.\n\n**Other representations** may support other evidence where it is limited (for example management's intentions, or the completeness of litigation).\n\n**Status as evidence**\n\n- They are **necessary** evidence, but **not sufficient on their own** for any matter they cover.\n- They do **not** reduce the other evidence the auditor must obtain.\n- If a representation is **inconsistent** with other evidence, the auditor performs procedures to resolve it.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S9",
+      "heading": "When representations are doubtful or not provided",
+      "content": "**Doubts about reliability** (D.b.2)\n\nIf there are concerns about management's **competence, integrity, ethical values or diligence**, the auditor considers the effect on the reliability of **all representations** and on other evidence. Inconsistencies with other evidence are investigated; if unresolved, the auditor reconsiders management's integrity.\n\n**Requested representations not provided** (D.b.3)\n\n1. **Discuss** the matter with management.\n2. **Re-evaluate management's integrity** and the effect on other representations and evidence.\n3. Determine the possible effect on the **opinion**.\n\n**Effect on the auditor's report** (D.b.4)\n\n| Situation | Opinion |\n|---|---|\n| **Required** representations **not provided** | **Disclaimer** |\n| Doubt about integrity makes the **required** representations **unreliable** | **Disclaimer** |\n| A **specific (other)** representation is refused and other evidence is insufficient | **Scope limitation**: **qualified** or **disclaimer**, depending on pervasiveness; reassess integrity |\n\n**Spring 2026 Q1(vi) (2 marks):** refusal to sign the representation letter and its implications.\n\n**Autumn 2026 Q8(a) (6 marks):** refusal of a **specific** representation about whistle-blower allegations. Students discussed **report implications** that the requirement excluded, and missed that **confidentiality does not justify withholding** allegations from the auditor. The expected response was a **scope limitation** approach: reassess integrity, perform alternative procedures and communicate with TCWG.",
+      "source_ids": [
+        "R2",
+        "R6",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Subsequent events",
+      "definition": "Events between the FS date and the auditor's report date, and facts that become known to the auditor after the report date."
+    },
+    {
+      "term": "Adjusting event",
+      "definition": "An event after the reporting period that gives evidence of conditions existing at the reporting date."
+    },
+    {
+      "term": "Non-adjusting event",
+      "definition": "An event after the reporting period that indicates conditions arising after the reporting date; disclosed if material."
+    },
+    {
+      "term": "Going concern assumption",
+      "definition": "The assumption that the entity will continue in business for the foreseeable future, with no intention or need to liquidate or cease trading."
+    },
+    {
+      "term": "Material uncertainty",
+      "definition": "An uncertainty about events or conditions that may cast significant doubt on going concern, so significant that disclosure of its nature and implications is necessary."
+    },
+    {
+      "term": "Material Uncertainty Related to Going Concern section",
+      "definition": "A separate section in an unmodified auditor's report drawing attention to adequate disclosure of a going concern uncertainty."
+    },
+    {
+      "term": "Written representations",
+      "definition": "Written statements by management to the auditor confirming matters or supporting other evidence; necessary but not sufficient on their own."
+    },
+    {
+      "term": "Date of the auditor's report",
+      "definition": "The date the auditor signs the report, no earlier than the date sufficient appropriate evidence was obtained and the FS were approved."
+    },
+    {
+      "term": "Dual dating",
+      "definition": "Dating a report for an amendment with a second date that applies only to the subsequent event."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Subsequent events decision",
+      "content": "Did the **condition exist at the reporting date**? → Yes: **adjusting** (change the figures). → No: **non-adjusting** (disclose if material). Exception: going concern no longer appropriate → do not use the going concern basis",
+      "when_to_use": "Classifying events."
+    },
+    {
+      "name": "Three periods (ISA 560)",
+      "content": "Year end → report date: **active** procedures\n\nReport date → FS issued: **passive**; if a fact is found → discuss, amend, new report (or modify / prevent reliance)\n\nAfter issue: **passive**; if found → discuss, amend, new report with EOM/OM, inform recipients (or prevent reliance)",
+      "when_to_use": "Timing questions."
+    },
+    {
+      "name": "Going concern reporting",
+      "content": "Appropriate, no MU → unmodified\n\nMU adequately disclosed → unmodified + **MU Related to GC section**\n\nMU not adequately disclosed → qualified or adverse\n\nBasis inappropriate → adverse",
+      "when_to_use": "Reporting outcomes."
+    },
+    {
+      "name": "Going concern ratio analysis",
+      "content": "**Profitability** (margins, losses) + **Liquidity** (current and quick ratios, cash flows, payables days) + **Gearing** (debt/equity, interest cover, covenants) → **Conclusion** on significant doubt",
+      "when_to_use": "Spring 2026 Q9(a)-type questions."
+    },
+    {
+      "name": "Written representations: effect",
+      "content": "Required reps not provided or unreliable → **disclaimer**\n\nSpecific rep refused, other evidence insufficient → **scope limitation** (qualified or disclaimer) + reassess integrity",
+      "when_to_use": "Representation scenarios."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "The year end of Rafay Steel Limited is 30 June 2026, and the auditor's report will be signed on 25 September 2026. Classify each event as adjusting or non-adjusting, and state the treatment: (a) on 15 August, a major customer owing Rs. 40 million at 30 June was declared bankrupt; (b) on 20 July, a fire destroyed a warehouse with inventory of Rs. 60 million; (c) on 10 August, inventory held at 30 June was sold for less than its cost; (d) on 1 September, the company issued new shares; (e) on 5 September, a court case about a 2025 accident was settled for more than the amount provided.",
+      "solution_steps": [
+        "(a) Adjusting: the customer's inability to pay existed at the year end (the bankruptcy is evidence of it). Write down or provide against the receivable.",
+        "(b) Non-adjusting: the fire happened after the year end. Disclose its nature and financial effect if material, and consider whether it affects going concern.",
+        "(c) Adjusting: the after-date sale is evidence of NRV at the year end. Write inventory down to NRV.",
+        "(d) Non-adjusting: a new share issue. Disclose if material.",
+        "(e) Adjusting: the obligation existed at the year end (the accident occurred in 2025). Adjust the provision to the settlement amount.",
+        "Auditor's action: check that the FS reflect these treatments; obtain evidence (court documents, sale invoices, insurance details); obtain written representations on subsequent events."
+      ],
+      "final_answer": "Adjusting: (a), (c), (e), so adjust the amounts. Non-adjusting: (b), (d), so disclose if material, and consider the fire's going concern effect.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Extracts for Sabir Garments Limited (Rs. million), 2026 / 2025: revenue 800 / 1,000; gross profit 80 / 220; net result (90) loss / 40 profit; current assets 300 / 420, including inventory 180 / 150; current liabilities 450 / 350; long-term loans 600 / 400; equity 200 / 290. The main bank loan has a covenant requiring a current ratio of at least 1.0, and two key suppliers now insist on cash on delivery. Analyse the going concern indicators and conclude.",
+      "solution_steps": [
+        "Profitability: gross margin fell from 22% to 10%, and the company moved from a Rs. 40m profit to a Rs. 90m loss (−11% of revenue). Revenue fell by 20%. This suggests loss of market or pricing pressure.",
+        "Liquidity: the current ratio fell from 1.2 to 0.67, so there are net current liabilities of Rs. 150m. The quick ratio fell from 0.77 to 0.27. Inventory rose while sales fell, so stock may be slow-moving. Suppliers demanding cash on delivery shows a loss of credit.",
+        "Gearing: debt/equity rose from 138% to 300%, as loans increased by Rs. 200m while equity fell. This means higher interest burden and refinancing risk.",
+        "Covenant: the current ratio of 0.67 breaches the 1.0 covenant, so the loan may become repayable on demand and must be classified as current (unless a waiver was obtained before the year end), which worsens liquidity further.",
+        "Conclusion: together, these indicators (losses, net current liabilities, a covenant breach, loss of supplier credit, rising gearing) cast significant doubt on the company's ability to continue as a going concern. A material uncertainty is likely, unless management's plans (for example new financing or a waiver) are feasible and supported.",
+        "Action: perform additional going concern procedures (S6) and assess the disclosures and the reporting outcome."
+      ],
+      "final_answer": "All three areas have deteriorated sharply (10% margin, a loss, a 0.67 current ratio, 300% gearing, a covenant breach, cash-on-delivery suppliers). There is significant doubt about going concern; additional procedures are needed, and a material uncertainty is likely.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Delta Foods Limited's year end is 31 December 2026, and the auditor's report is planned for 15 March 2027. A fire on 10 November 2026 destroyed a production line (carrying amount Rs. 50 million). Management recognised an insurance claim receivable of Rs. 50 million. On 20 January 2027, the insurer rejected the claim because Delta's fire insurance certificate had expired on 31 October 2026. Management says the rejection is a 2027 event and wants to keep the receivable, and it also refuses to sign a written representation that 'there are no other uninsured losses'. Identify the issues and state the auditor's response.",
+      "solution_steps": [
+        "Issue 1: classification. The fire happened before the year end (a 2026 event). The rejection in January 2027 gives evidence of a condition that existed at the reporting date (the insurance had expired on 31 October 2026). It is therefore an adjusting event: the Rs. 50m receivable should not be recognised, and profit and assets are overstated by Rs. 50m.",
+        "Issue 2: management's argument that the rejection is a 2027 event is incorrect. Discuss it with management and TCWG, and request an adjustment.",
+        "Procedures: inspect the insurance policy and certificate (dates), the rejection letter and correspondence; confirm the claim status directly with the insurer; check whether any other cover exists; consider legal advice on any appeal, and its likelihood.",
+        "Issue 3: refusal of a specific representation. Management will not confirm there are no other uninsured losses. Re-evaluate management's integrity and the reliability of other representations; perform alternative procedures (review all insurance policies and their expiry dates, board minutes and the loss records); communicate with TCWG.",
+        "Reporting: if the receivable is not removed, the FS contain a material misstatement, so a qualified opinion (or adverse, if pervasive). If the other evidence is insufficient on uninsured losses, also consider a scope limitation. Give one clear conclusion based on the facts, rather than several possible opinions.",
+        "Written representations: obtain representations on subsequent events, dated as near as practicable to, but not after, 15 March 2027."
+      ],
+      "final_answer": "The claim rejection is an adjusting event (the expired cover existed at the year end), so the Rs. 50m receivable must be removed. Refusing the specific representation requires reassessing integrity and performing alternative procedures. If the FS are not corrected, the opinion is qualified (or adverse if pervasive).",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating an after-date rejection of a claim as non-adjusting, when the cause existed at the year end.",
+      "correct_way": "Ask whether the condition existed at the reporting date; if it did, the event is adjusting."
+    },
+    {
+      "mistake": "Choosing an Emphasis of Matter paragraph for an adequately disclosed going concern uncertainty.",
+      "correct_way": "Use the separate 'Material Uncertainty Related to Going Concern' section."
+    },
+    {
+      "mistake": "Comparing balances without analysing profitability, liquidity and gearing, and without concluding.",
+      "correct_way": "Calculate and interpret the ratios, then give a clear conclusion on significant doubt."
+    },
+    {
+      "mistake": "Giving general going concern procedures.",
+      "correct_way": "Give specific ones: after-date supplier payments, covenants, board minutes, cash flow assumptions, financing confirmations."
+    },
+    {
+      "mistake": "Treating written representations as sufficient evidence.",
+      "correct_way": "They are necessary but must be supported by other evidence."
+    },
+    {
+      "mistake": "Discussing report implications when the requirement excludes them, or giving several possible opinions.",
+      "correct_way": "Answer only what is asked, and reach one conclusion supported by the facts."
+    }
+  ],
+  "exam_tips": [
+    "For subsequent events, always ask: 'Did the condition exist at the year end?'",
+    "Learn the four going concern reporting outcomes; MCQs test the MU section versus EOM.",
+    "In going concern analysis, use three headings (profitability, liquidity, gearing) and finish with a conclusion.",
+    "Know that written representations are dated as near as possible to, but not after, the report date.",
+    "This topic carried the most marks in CAF 8 in 2026; practise full scenarios."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is an ADJUSTING event after the reporting period?",
+      "options": [
+        "A fire destroying a warehouse after the year end",
+        "A customer declared insolvent after the year end, owing a debt that existed at the year end",
+        "A share issue after the year end",
+        "A major acquisition after the year end"
+      ],
+      "answer": 1,
+      "explanation": "The insolvency is evidence of the customer's condition at the year end. The fire, share issue and acquisition arise after the year end (non-adjusting).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "During which period does the auditor have an ACTIVE duty to perform subsequent events procedures?",
+      "options": [
+        "After the FS have been issued",
+        "Never",
+        "Only on the year-end date",
+        "From the period end to the date of the auditor's report"
+      ],
+      "answer": 3,
+      "explanation": "Active procedures cover the year end up to the report date. After that, the duty is passive.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Management's going concern assessment should cover at least:",
+      "options": [
+        "12 months from the end of the reporting period",
+        "3 months",
+        "5 years",
+        "The period until the AGM"
+      ],
+      "answer": 0,
+      "explanation": "IAS 1 requires at least 12 months from the reporting date. The other periods are not the requirement.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Written representations should be dated:",
+      "options": [
+        "At the year end",
+        "After the auditor's report",
+        "As near as practicable to, but not after, the date of the auditor's report",
+        "At any time"
+      ],
+      "answer": 2,
+      "explanation": "ISA 580 requires dating as near as practicable to, but not after, the report date.",
+      "section_id": "S8"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A material uncertainty about going concern exists and is adequately disclosed. The auditor's report should contain:",
+      "options": [
+        "A qualified opinion",
+        "An adverse opinion",
+        "An unmodified opinion with a separate 'Material Uncertainty Related to Going Concern' section",
+        "A disclaimer of opinion"
+      ],
+      "answer": 2,
+      "explanation": "Adequate disclosure leads to an unmodified opinion with the separate MU section. Modified opinions apply when disclosure is inadequate or the basis is inappropriate.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "After the auditor's report date but before the FS are issued, the auditor learns of a fact that would have changed the report. The auditor should:",
+      "options": [
+        "Discuss with management, decide whether the FS need amending, and if they are amended, extend procedures and issue a new report",
+        "Ignore it, because the report has been signed",
+        "Withdraw the report from the public",
+        "Inform only the shareholders"
+      ],
+      "answer": 0,
+      "explanation": "ISA 560 requires discussion, a decision on amendment, and a new report if amended. Ignoring it is wrong, and the other actions are premature or incomplete.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which of the following is an indicator of going concern problems?",
+      "options": [
+        "An increase in sales",
+        "A new bank facility being agreed",
+        "A profitable new product",
+        "Net current liabilities and a loan covenant breach"
+      ],
+      "answer": 3,
+      "explanation": "Net current liabilities and covenant breaches are financial indicators. The other options are positive.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Management refuses to provide the required written representation on its responsibility for preparing the FS. The auditor should issue:",
+      "options": [
+        "A qualified opinion",
+        "A disclaimer of opinion",
+        "An unmodified opinion with an emphasis of matter",
+        "An unmodified opinion"
+      ],
+      "answer": 1,
+      "explanation": "Failure to provide the required representations leads to a disclaimer under ISA 580.",
+      "section_id": "S9"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which statement about written representations is correct?",
+      "options": [
+        "They are necessary evidence but are not sufficient on their own for the matters they cover",
+        "They are sufficient evidence on their own",
+        "They are not required",
+        "They are provided by the auditor"
+      ],
+      "answer": 0,
+      "explanation": "Representations are necessary but must be supported by other evidence. They are required and are provided by management.",
+      "section_id": "S8"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "The going concern basis is inappropriate, but management has prepared the FS on a going concern basis. The opinion should be:",
+      "options": [
+        "Unmodified",
+        "Qualified",
+        "Unmodified with an emphasis of matter",
+        "Adverse"
+      ],
+      "answer": 3,
+      "explanation": "An inappropriate basis is a pervasive misstatement, so an adverse opinion.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "An insurance claim recognised at the year end is rejected after the year end because the insurance had expired before the year end. This is:",
+      "options": [
+        "A non-adjusting event",
+        "Something to ignore",
+        "An adjusting event: the condition existed at the reporting date, so the receivable should not be recognised",
+        "A contingent asset to disclose only"
+      ],
+      "answer": 2,
+      "explanation": "The expired cover existed at the year end, so the rejection confirms there was no valid claim then (Autumn 2026 examiners' point). It is not non-adjusting or a contingent asset.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Management refuses a specific representation about the completeness of litigation, and other evidence is insufficient. The auditor should:",
+      "options": [
+        "Give an unmodified opinion",
+        "Reconsider management's integrity and treat it as a scope limitation: a qualified opinion or disclaimer, depending on pervasiveness",
+        "Always give an adverse opinion",
+        "Add an emphasis of matter paragraph"
+      ],
+      "answer": 1,
+      "explanation": "A refused specific representation with insufficient alternative evidence is a scope limitation, and integrity must be reassessed. An adverse opinion is for misstatements, and EOM is not a modification.",
+      "section_id": "S9"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Extracts for Rehmat Ceramics Limited (Rs. million), 2026 / 2025: revenue 1,200 / 1,500; gross profit 120 / 330; profit/(loss) before tax (150) / 60; current assets 480 / 600 (inventory 300 / 250); current liabilities 640 / 500; long-term borrowings 900 / 700; equity 300 / 450; finance cost 110 / 70. The company's main lender requires a current ratio of at least 1.0. Analyse the going concern indicators and conclude.",
+      "model_answer": "**Profitability**\n- Gross margin fell from **22% to 10%**, and revenue fell by **20%**.\n- A profit of Rs. 60m turned into a **loss of Rs. 150m**, after finance costs that rose to Rs. 110m.\n\n**Liquidity**\n- The current ratio fell from **1.2 to 0.75**, so there are **net current liabilities** of Rs. 160m.\n- The quick ratio fell from **0.70 to 0.28**; inventory **rose** despite falling sales, which suggests slow-moving stock.\n- A current ratio of 0.75 **breaches the 1.0 covenant**, so the lender may demand repayment and the borrowings may need to be classified as current.\n\n**Gearing**\n- Debt/equity rose from **156% to 300%**; finance costs rose by 57%, and interest is not covered by operating results.\n\n**Conclusion**\nThe combination of losses, falling margins, net current liabilities, a covenant breach and rising gearing **casts significant doubt** on the company's ability to continue as a going concern. Unless management's plans (a waiver or refinancing) are feasible and supported, a **material uncertainty** exists, which requires disclosure and affects the auditor's report.",
+      "marking_points": [
+        {
+          "point": "Gross margin and revenue decline",
+          "marks": 1
+        },
+        {
+          "point": "Loss and rising finance cost",
+          "marks": 1
+        },
+        {
+          "point": "Current ratio and net current liabilities",
+          "marks": 1
+        },
+        {
+          "point": "Quick ratio and inventory build-up",
+          "marks": 1
+        },
+        {
+          "point": "Covenant breach and loan classification",
+          "marks": 1
+        },
+        {
+          "point": "Gearing increase",
+          "marks": 1
+        },
+        {
+          "point": "Clear conclusion: significant doubt",
+          "marks": 1
+        },
+        {
+          "point": "Link to material uncertainty and disclosure",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "In the situation in W1, describe the audit procedures the auditor should perform to evaluate going concern.",
+      "model_answer": "1. Obtain and evaluate **management's going concern assessment**, covering at least 12 months from the reporting date; request an extension if it is shorter.\n2. Analyse the **cash flow forecasts**: test the assumptions against past performance and after-date results, and check the arithmetic.\n3. Inspect the **loan agreement** and covenant terms, recalculate compliance, and obtain correspondence or confirmation from the **lender** about any **waiver** or renegotiation.\n4. Review **after-date supplier payments**, to see whether suppliers continue to give credit or demand cash on delivery.\n5. Analyse **receivables collection** and **inventory saleability** after the year end (ageing, sales prices).\n6. Read **board minutes** for discussions of liquidity, financing and restructuring plans.\n7. Evaluate the **feasibility of management's plans** (asset sales, new equity, cost cuts) and obtain supporting evidence (signed agreements, offers).\n8. Review **legal correspondence** for claims, obtain **written representations** on management's plans, and evaluate the **adequacy of disclosures**.",
+      "marking_points": [
+        {
+          "point": "Evaluate management's assessment and period",
+          "marks": 1
+        },
+        {
+          "point": "Cash flow forecast assumptions",
+          "marks": 1
+        },
+        {
+          "point": "Covenants and lender correspondence or waiver",
+          "marks": 1
+        },
+        {
+          "point": "After-date supplier payments",
+          "marks": 1
+        },
+        {
+          "point": "Receivables and inventory trends",
+          "marks": 1
+        },
+        {
+          "point": "Board minutes",
+          "marks": 1
+        },
+        {
+          "point": "Feasibility of management's plans",
+          "marks": 1
+        },
+        {
+          "point": "Legal review, representations, disclosures",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 9,
+      "difficulty": "hard",
+      "question": "Hilal Pharma Limited's year end is 30 June 2026, and the auditor's report is due on 30 September 2026. A flood on 5 June 2026 damaged inventory costing Rs. 80 million. Management wrote the inventory down to nil and recognised an insurance claim receivable of Rs. 80 million. On 25 August 2026, the insurer rejected the claim, because Hilal had not paid the renewal premium due on 1 May 2026. Management argues that the rejection is a non-adjusting event and plans only to disclose it.\nExplain whether management's treatment is correct, and describe the audit procedures. (Do not discuss audit report implications.)",
+      "model_answer": "**Treatment**\n1. The flood occurred **before** the year end, so the loss belongs to 2026, and the **inventory write-down is correct**.\n2. The insurer's rejection in August gives **evidence about a condition existing at 30 June 2026**: the cover had lapsed because the premium due on 1 May was not paid.\n3. It is therefore an **adjusting event**. The Rs. 80m receivable did not meet the recognition criteria at the year end and should be **removed**, which reduces profit and assets by Rs. 80m. Management's 'non-adjusting' argument is **incorrect**.\n4. Since the receivable equals more than materiality, the adjustment is likely to be **material**. Discuss it with management and TCWG and **request the adjustment**.\n\n**Procedures**\n5. Inspect the **insurance policy**, the renewal notice and the premium payment records, to confirm that the cover had lapsed on 1 May 2026.\n6. Inspect the insurer's **rejection letter**, and **confirm** the claim status directly with the insurer.\n7. Inquire whether management plans to **appeal**; obtain **legal advice** or the lawyer's view on the chances of success (a contingent asset is disclosed only if an inflow is probable).\n8. Review **other insurance policies** for similar lapses (other uninsured assets), and board minutes on the matter.\n9. Obtain **written representations** on subsequent events, dated near 30 September 2026, and document the conclusion.",
+      "marking_points": [
+        {
+          "point": "Flood before year end; write-down correct",
+          "marks": 1
+        },
+        {
+          "point": "Rejection evidences a condition at the reporting date",
+          "marks": 1
+        },
+        {
+          "point": "Adjusting event; receivable removed",
+          "marks": 1
+        },
+        {
+          "point": "Materiality; discuss and request adjustment",
+          "marks": 1
+        },
+        {
+          "point": "Inspect policy and premium records",
+          "marks": 1
+        },
+        {
+          "point": "Rejection letter and confirmation with insurer",
+          "marks": 1
+        },
+        {
+          "point": "Appeal, legal advice, contingent asset",
+          "marks": 1
+        },
+        {
+          "point": "Other policies and board minutes",
+          "marks": 1
+        },
+        {
+          "point": "Written representations and documentation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    }
+  ],
+  "student_questions": [
+    "How do I know if an event after the year end is adjusting or non-adjusting?",
+    "What does the auditor do if something is discovered after the report is signed?",
+    "What are the signs that a company may not be a going concern?",
+    "What procedures do I do for going concern?",
+    "Material uncertainty: emphasis of matter or separate section?",
+    "What opinion is given if the going concern basis is wrong?",
+    "What are written representations and are they enough evidence?",
+    "What happens if management won't sign the representation letter?",
+    "When should the representation letter be dated?",
+    "The insurance claim was rejected after the year end. Is that adjusting?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vi)",
+      "marks": 2,
+      "what_was_tested": "MCQ on management's refusal to sign the written representation letter and its audit implications",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9",
+      "marks": 16,
+      "what_was_tested": "Going concern analysis using profitability, liquidity and gearing indicators (8 marks) and going concern audit procedures (8 marks); 22% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ on going concern uncertainty and reporting options (MU section versus emphasis of matter)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7(a)",
+      "marks": 9,
+      "what_was_tested": "Insurance claim recognition and disclosure, subsequent events, contingent assets and audit procedures (42% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8(a)",
+      "marks": 6,
+      "what_was_tested": "Refusal to give a specific written representation; scope limitation and auditor's response (16% pass for the whole question)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "2025 Handbook of International Quality Management, Auditing, Review, Other Assurance, and Related Services Pronouncements",
+      "publisher": "IAASB",
+      "url": "https://www.iaasb.org/publications/2025-handbook-international-quality-management-auditing-review-other-assurance-and-related-services",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The search results for this session noted that the IAASB has issued ISA 570 (Revised 2024), with a later effective date. This file follows ISA 570 (Revised) as listed in the Spring 2027 CAF 8 syllabus; check ICAP's examinable editions document for which version applies.",
+    "Adjusting and non-adjusting event examples follow IAS 10, which is outside the CAF 8 standards list; only their audit implications are examinable here.",
+    "Contingent asset recognition (W3) relies on IAS 37, which is outside the CAF 8 list.",
+    "The exact wording of ISA 560 options for amended FS (including dual dating where law allows) was not checked against the text in this session.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}

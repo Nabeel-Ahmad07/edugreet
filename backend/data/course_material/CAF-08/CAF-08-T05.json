@@ -1,0 +1,610 @@
+{
+  "course_code": "CAF-08",
+  "topic_id": "CAF-08-T05",
+  "order": 5,
+  "section": "A",
+  "title": "Professional ethics and independence",
+  "standards": [
+    "ICAP Code of Ethics for Chartered Accountants (Revised 2024) sections 100-120 and 320"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "A.f.1 (P2/T2): Discuss the fundamental principles and the threats to independence and objectivity",
+    "A.f.2 (P2/T2): Discuss threats and the safeguards that deal with them, for compliance with the fundamental principles and independence",
+    "A.f.3 (P2/T2): Explain what to consider before accepting a client or an engagement"
+  ],
+  "summary": "This topic covers the ICAP Code of Ethics: the five fundamental principles, the conceptual framework (identify, evaluate, address), the five threats with audit examples, safeguards and when they are not enough, independence situations, confidentiality (including using AI tools with client data), and Section 320 on professional appointments. Ethics carried 9 to 11 marks in both 2026 papers, and most lost marks came from generic, unlinked explanations.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The Code of Ethics and the fundamental principles",
+      "content": "Chartered accountants in Pakistan follow the **ICAP Code of Ethics for Chartered Accountants**, which is based on the IESBA International Code. The CAF 8 syllabus covers Sections **100–120** (the fundamental principles and the conceptual framework) and **320** (professional appointments).\n\n**The five fundamental principles**\n\n| Principle | Meaning in simple words |\n|---|---|\n| **Integrity** | Be straightforward and honest in all professional and business relationships. Do not be associated with information you believe is false or misleading, or that omits or hides something important. |\n| **Objectivity** | Do not let bias, conflict of interest or the undue influence of others override your professional judgement. |\n| **Professional competence and due care** | Keep your knowledge and skill at the level needed for competent service, and act diligently in line with technical and professional standards. |\n| **Confidentiality** | Respect the confidentiality of information obtained through professional work. Do not disclose it without proper and specific authority (unless there is a legal or professional right or duty), and do not use it for personal advantage. |\n| **Professional behaviour** | Comply with laws and regulations, and avoid any conduct that might discredit the profession. |\n\n**Why ethics matter in audit:** users rely on the auditor's opinion only if the auditor is honest, unbiased, competent and independent.\n\n**Spring 2026 Q3 (9 marks)** and **Autumn 2026 Q3 (11 marks)** were both ethics questions. Pass rates were low (Autumn: 25%). The main reason was generic explanations that were not linked to the facts.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The conceptual framework approach",
+      "content": "The Code does not try to list every situation. Instead, it requires a **conceptual framework** approach. The professional accountant must:\n\n1. **Identify** threats to compliance with the fundamental principles.\n2. **Evaluate** whether the threats are at an **acceptable level**.\n3. **Address** threats that are not at an acceptable level by:\n   - **eliminating** the circumstances that create them (for example selling the shares, or removing a person from the team),\n   - **applying safeguards** where available and capable of reducing the threat to an acceptable level, or\n   - **declining or ending** the specific professional activity or engagement.\n\n**Acceptable level:** a level at which a **reasonable and informed third party** would be likely to conclude that the accountant complies with the fundamental principles.\n\n**Reasonable and informed third party test:** consider the view of someone with relevant knowledge, skills and experience, who weighs all the facts the accountant knows (or could reasonably be expected to know). This test is used both to evaluate threats and to judge whether safeguards work.\n\n**Factors affecting the significance of a threat**\n\n- The **nature** of the matter (for example a direct financial interest is always significant).\n- **Amounts** involved, relative to the person and the client.\n- **Seniority** of the person involved (partner versus junior).\n- Whether the client is a **public interest entity**.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "The five threats",
+      "content": "| Threat | Meaning | Audit examples |\n|---|---|---|\n| **Self-interest** | A financial or other interest will inappropriately influence judgement or behaviour | Shares in the client; a loan from the client; fee dependence on one client; overdue fees; fear of losing the client; using an unapproved tool to save time |\n| **Self-review** | The accountant will not appropriately evaluate a judgement or work that they (or their firm) previously performed | Preparing the client's financial statements or valuations and then auditing them; a staff member auditing accounts they prepared as the client's employee |\n| **Advocacy** | The accountant promotes a client's position to the point that objectivity is compromised | Promoting the client's shares; representing the client in a tax dispute or litigation |\n| **Familiarity** | A long or close relationship makes the accountant too sympathetic or too accepting of the client's work | Long association of a senior partner; a close family member as the client's director or CFO; a former partner joining the client |\n| **Intimidation** | The accountant is deterred from acting objectively by actual or perceived pressure | Threat to change auditor; threat of litigation; pressure to cut fees or audit time; aggressive management behaviour |\n\n**One situation can create more than one threat.** For example, a former client accountant now on the audit team creates **self-review** (auditing their own work) and **familiarity** (relationships with former colleagues). Explain each **separately**.\n\n**How to explain a threat (examiners' requirement):**\n\n1. **Name** the threat.\n2. **Link** it to the specific fact in the scenario.\n3. **Explain** how it could affect behaviour or judgement (which principle is at risk, and how).\n\n**Spring 2026 examiners' comments:** students used **one explanation for several threats**, did not show each threat's effect on each principle, and discussed **safeguards when not asked**.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Addressing threats: safeguards and other actions",
+      "content": "**Safeguards** are actions, individually or in combination, that the professional accountant takes and that effectively reduce threats to compliance with the fundamental principles to an acceptable level.\n\n**Examples of safeguards in audit**\n\n| Threat | Possible safeguard or action |\n|---|---|\n| Self-interest (shares, loans) | **Eliminate**: dispose of the interest, or remove the person from the team |\n| Self-interest (fee dependence) | Review by an independent professional (pre- or post-issuance), reducing other services, disclosure to TCWG |\n| Self-review (non-assurance services) | Use **separate teams** for the service and the audit; make sure **management takes responsibility** for decisions; have an independent partner review |\n| Familiarity (long association) | **Rotation** of key audit partners (required for public interest entities); review by another partner |\n| Familiarity (family member at client) | Remove the related person from the team |\n| Advocacy | Decline the advocacy role, or use separate personnel |\n| Intimidation | Discuss with TCWG; consult within the firm; in serious cases, resign |\n\n**When safeguards are not enough**\n\nSome threats are **so significant** that no safeguard can reduce them. The accountant must then **eliminate** the circumstance or **decline or end** the engagement. Examples:\n\n- a **direct financial interest** in an audit client held by a member of the audit team,\n- an audit firm acting as **management** for an audit client, and\n- contingent fees for an audit.\n\n**Answer only what is asked.** If the question asks you to *identify and explain threats*, do **not** list safeguards. If it asks for *significance and safeguards* (as in Autumn 2026 Q3), give **reasons** for the significance (for example the seniority of the person, the amounts, or whether the client is a public interest entity) before suggesting a **specific** safeguard.\n\n**Autumn 2026 examiners' comments:** students asserted significance without reasons and recommended unnecessary safeguards.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Independence: key situations for audit clients",
+      "content": "**Independence** has two parts:\n\n- **Independence of mind**: a state of mind that allows an opinion without being affected by influences that compromise professional judgement.\n- **Independence in appearance**: avoiding facts and circumstances so significant that a reasonable and informed third party would conclude that integrity, objectivity or scepticism had been compromised.\n\n**Common situations (CAF level)**\n\n| Situation | Threat | Usual response |\n|---|---|---|\n| Direct financial interest in the client (or by immediate family) | Self-interest | Not allowed for the team or firm; dispose of it |\n| Loan from or to an audit client (unless from a bank on normal terms) | Self-interest | Not allowed |\n| Family member is a director or in a key accounting role at the client | Familiarity, self-interest | Remove the person from the team |\n| Team member joins the client as director or CFO | Familiarity, intimidation | Review the work; consider the cooling-off period |\n| Long association of senior personnel | Familiarity | Rotation (mandatory for public interest entities) |\n| Preparing accounts or valuations for the client | Self-review | Restricted; not allowed for public interest entities if material |\n| Overdue or significant fees | Self-interest | Get payment before issuing the report; review; disclosure |\n| Contingent fee for audit | Self-interest | Not allowed |\n| Gifts and hospitality | Self-interest, familiarity | Decline unless trivial and inconsequential |\n\n**Public interest entities (for example listed companies)** have **stricter** rules: partner rotation, limits on non-assurance services and fee-dependency thresholds.\n\n**Link to law (T04):** the Companies Act, 2017 also disqualifies former employees within three years and auditors whose close family or partners hold shares.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Confidentiality, including the use of technology",
+      "content": "**Confidentiality** requires the accountant to:\n\n- be alert to the possibility of **inadvertent disclosure**, including in a social setting and to close family,\n- maintain confidentiality within the firm, and with prospective clients and employers,\n- **not disclose** confidential information outside the firm without proper and specific authority,\n- **not use** confidential information for personal advantage or for a third party's advantage, and\n- take reasonable steps to make sure that **staff and others** working for the accountant respect confidentiality.\n\n**When disclosure is allowed or required**\n\n- When **permitted by the client** (properly authorised).\n- When **required by law**: for example producing documents in legal proceedings, or reporting under anti-money-laundering law.\n- When there is a **professional duty or right**: for example responding to a quality review by ICAP or a regulator, complying with technical and ethical standards, or defending the accountant in legal proceedings.\n\n\n**Technology and confidentiality (Autumn 2026 Q3, 11 marks)**\n\nA team member **uploaded confidential client data to an unapproved AI tool** to speed up analysis.\n\n- **Confidentiality** is breached **at the moment of upload**: the data has been disclosed to a third-party platform without authority. It is not only a \"future leakage risk\". Examiners stressed this point.\n- **Professional competence and due care**: the output of an unassessed tool may be unreliable, and using it as audit evidence without validation is a lack of due care.\n- **Professional behaviour**: breaching firm policy, and possibly data protection law, could discredit the profession.\n- **Self-interest threat**: arises from the wish to save time by using an unassessed platform, not from financial gain.\n- **Self-review was not relevant** in that scenario. Examiners criticised students who listed it.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Section 320: professional appointments",
+      "content": "**Section 320** sets out what to consider before accepting a new client or engagement, including when replacing another accountant (A.f.3).\n\n**Client acceptance**\n\n- **Integrity of the client**: threats to integrity or professional behaviour may arise from questionable issues about the client (its owners, management and activities), for example involvement in illegal activities, dishonesty or questionable financial reporting practices.\n- Consider the client's **reputation**, attitude to internal control and to aggressive accounting, and its relationship with previous auditors.\n- **Action:** obtain knowledge and understanding of the client and its owners, and secure the client's commitment to address the questionable issues (for example improving governance). If threats cannot be reduced, **decline**.\n\n**Engagement acceptance**\n\n- **Professional competence and due care**: does the firm have sufficient knowledge of the client's business and industry, the necessary skills, and the **time and staff** to do the work?\n- **Self-interest threat from fees:** a very low fee (low-balling) may threaten due care unless the firm can show that sufficient time and qualified staff will be used.\n- **Action:** assign suitable staff, use experts where needed, agree realistic timetables, or decline.\n\n**Changes in professional appointments (replacing an existing auditor)**\n\n- The proposed accountant must determine whether there are any reasons for **not accepting**. These may come from facts the existing accountant knows about.\n- With the **client's permission**, the proposed accountant **communicates with the existing accountant** and asks about any professional reasons not to accept.\n- If the client **refuses permission**, the proposed accountant should normally **decline** the engagement, unless there are exceptional circumstances.\n- The existing accountant must answer honestly, within the limits of confidentiality.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Answering ethics scenario questions",
+      "content": "Ethics questions are worth 9–11 marks and appear in every paper. Pass rates were low because answers were generic. Use this method.\n\n**Step 1: read the requirement carefully.**\n\n- *'Identify and explain'*: name the threat and principle, link to the facts, explain the effect. **No safeguards.**\n- *'Evaluate the significance'*: give reasons (who is involved, how much, how long, whether the client is a PIE).\n- *'Recommend safeguards or actions'*: give specific actions for each threat.\n\n**Step 2: go through the scenario fact by fact.** For each fact, ask which **principle** is at risk and which **threat** it creates.\n\n**Step 3: write in a three-part pattern:**\n\n> \"**[Fact]** Asad, the audit senior, holds 2,000 shares in the client. **[Threat]** This creates a self-interest threat, **[Effect]** because he would benefit from higher reported profits and may be reluctant to propose adjustments that reduce them, threatening his **objectivity**.\"\n\n**Step 4: keep threats separate.** If one fact creates two threats, write two short explanations. Do not combine them.\n\n**Step 5: do not include threats that are not supported by the facts.** In Autumn 2026, many students wrongly identified a self-review threat.\n\n**Step 6: if asked for actions,** match each one to a threat: eliminate (sell the shares, remove the person), apply a safeguard (independent review, separate teams), or decline or resign.",
+      "source_ids": [
+        "R6",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Integrity",
+      "definition": "Being straightforward and honest in all professional and business relationships."
+    },
+    {
+      "term": "Objectivity",
+      "definition": "Not allowing bias, conflict of interest or undue influence to override professional judgement."
+    },
+    {
+      "term": "Professional competence and due care",
+      "definition": "Maintaining the necessary knowledge and skill, and acting diligently in line with standards."
+    },
+    {
+      "term": "Confidentiality",
+      "definition": "Not disclosing or using information obtained through professional work without proper authority or a legal or professional right or duty."
+    },
+    {
+      "term": "Professional behaviour",
+      "definition": "Complying with laws and regulations and avoiding conduct that discredits the profession."
+    },
+    {
+      "term": "Conceptual framework",
+      "definition": "The approach of identifying, evaluating and addressing threats to the fundamental principles."
+    },
+    {
+      "term": "Acceptable level",
+      "definition": "A level at which a reasonable and informed third party would conclude the accountant complies with the fundamental principles."
+    },
+    {
+      "term": "Safeguard",
+      "definition": "An action that effectively reduces a threat to an acceptable level."
+    },
+    {
+      "term": "Independence in appearance",
+      "definition": "Avoiding circumstances that would lead a reasonable and informed third party to doubt the auditor's objectivity."
+    },
+    {
+      "term": "Self-review threat",
+      "definition": "The risk that an accountant will not properly evaluate their own or their firm's earlier work."
+    },
+    {
+      "term": "Intimidation threat",
+      "definition": "The risk that actual or perceived pressure deters the accountant from acting objectively."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Conceptual framework steps",
+      "content": "1. **Identify** threats\n2. **Evaluate** whether they are at an acceptable level (reasonable and informed third party test)\n3. **Address**: eliminate the circumstance / apply safeguards / decline or end the engagement",
+      "when_to_use": "Any ethics question."
+    },
+    {
+      "name": "Threat explanation pattern",
+      "content": "**Fact** (from the scenario) → **Threat** (name) → **Effect** (which principle, and how judgement or behaviour may be affected)",
+      "when_to_use": "Writing each point in a scenario answer."
+    },
+    {
+      "name": "Five principles and five threats",
+      "content": "| Principles | Threats |\n|---|---|\n| Integrity | Self-interest |\n| Objectivity | Self-review |\n| Professional competence and due care | Advocacy |\n| Confidentiality | Familiarity |\n| Professional behaviour | Intimidation |",
+      "when_to_use": "Quick recall."
+    },
+    {
+      "name": "Significance factors",
+      "content": "Nature of the matter • Amount • Seniority of the person • PIE or not • Duration • Existing policies and procedures",
+      "when_to_use": "'Evaluate the significance' requirements."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Before year end, the managing director of a long-standing audit client, Pearl Foods Limited, gives each member of the audit team a new smartphone worth Rs. 150,000 'as thanks for your hard work'. He also invites the engagement partner to a family holiday in Dubai at the company's expense. Identify the issues, explain the threats, and state the action.",
+      "solution_steps": [
+        "Issue: gifts and hospitality from an audit client that are clearly not trivial and inconsequential.",
+        "Self-interest threat: team members gain personally and may be reluctant to challenge management in case the benefits stop, threatening objectivity.",
+        "Familiarity threat: the holiday creates a close personal relationship between the engagement partner and the MD, so the partner may become too accepting of management's explanations.",
+        "Intimidation (perceived): the gifts may create a sense of obligation, putting pressure on the team to 'return the favour' with a favourable opinion.",
+        "Action: decline both the phones and the holiday. Explain the firm's policy to the MD. Report the offer to the firm's ethics partner and document it. If any gift was already accepted, return it, and consider whether the team member should be removed from the engagement."
+      ],
+      "final_answer": "The gifts are not trivial and create self-interest, familiarity and perceived intimidation threats. They must be declined, reported within the firm and documented.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "During the audit of Margalla Pharma Limited, audit senior Hira uploaded the client's full sales ledger and customer list to a free online AI tool that the firm has not approved, in order to analyse unusual transactions quickly. She used the tool's output as evidence for revenue without checking it. Identify the ethical issues and explain the principles at risk.",
+      "solution_steps": [
+        "Confidentiality: uploading client data to an unapproved third-party platform is an unauthorised disclosure. The breach has already happened at the time of upload, not only as a future risk of leakage.",
+        "Professional competence and due care: using output from an unassessed tool as audit evidence without validating its completeness and accuracy is not diligent work and may give unreliable conclusions.",
+        "Professional behaviour: breaching the firm's IT policy and, possibly, data protection obligations could discredit the firm and the profession.",
+        "Self-interest threat: Hira's wish to save time and meet the deadline led her to use an unapproved platform. The interest here is convenience, not financial gain.",
+        "Action: stop using the tool and inform the engagement partner. Assess the extent of the data disclosed and the firm's legal obligations (including informing the client where required). Re-perform the revenue procedures using approved tools. Provide training, and enforce the IT policy."
+      ],
+      "final_answer": "The upload breached confidentiality immediately, the unvalidated output breaches due care, and the policy breach affects professional behaviour, driven by a time-saving self-interest threat. The work must be redone and the breach escalated.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Asif & Co. audits Sunrise Textiles Limited (listed). Facts:\n(i) Fees from Sunrise (audit and tax) are 18% of the firm's total fees for two years in a row.\n(ii) The engagement partner has led the audit for 8 years.\n(iii) The firm prepared the fair value valuation of Sunrise's investment property, which is material.\n(iv) Last year's audit fee is still unpaid, and the CFO says it will be paid 'once you sign this year's report'.\n(v) The audit manager's sister has just become Sunrise's financial controller.\nIdentify the threats, evaluate their significance and recommend actions.",
+      "solution_steps": [
+        "(i) Fee dependence creates a self-interest threat: the firm may fear losing a large client. It is significant because Sunrise is a public interest entity and fees are well above a typical comfort level for two years. Action: disclose to TCWG, arrange an independent pre-issuance review, and reduce dependence (for example by reducing non-audit services).",
+        "(ii) Long association creates a familiarity threat: after 8 years the partner may over-trust management. It is significant for a listed client. Action: rotate the engagement partner in line with the Code's PIE rotation requirements.",
+        "(iii) Valuation of a material amount creates a self-review threat: the firm would audit its own valuation. For a PIE, providing a valuation that is material to the FS is prohibited. Action: the firm must not provide (or must withdraw from) the valuation service; the client should use an independent valuer.",
+        "(iv) Overdue fees linked to the opinion create self-interest and intimidation threats: the unpaid fee is like a loan, and the CFO links payment to signing. Action: obtain payment before issuing the report, discuss the pressure with TCWG, and consider resigning if it continues.",
+        "(v) A close family member in a key accounting position creates familiarity and self-interest threats: the manager may be reluctant to challenge her sister's work. Action: remove the manager from the engagement.",
+        "Overall: several significant threats at a PIE. The firm should consult its ethics partner, document its evaluation, and consider whether the combined threats can be reduced; if not, withdraw."
+      ],
+      "final_answer": "There are significant self-interest (fees, overdue fees), familiarity (long association, sister), self-review (valuation) and intimidation threats at a listed client. Actions: rotate the partner, stop the valuation, collect the fees and involve TCWG, remove the manager, arrange independent review, and withdraw if the threats cannot be reduced.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Giving one explanation for several threats.",
+      "correct_way": "Explain each threat separately, linked to its own fact and its effect on a principle."
+    },
+    {
+      "mistake": "Listing threats that the facts do not support (for example self-review where no prior work was done).",
+      "correct_way": "Only identify threats that the scenario's facts create."
+    },
+    {
+      "mistake": "Discussing safeguards when the question asks only to identify and explain threats.",
+      "correct_way": "Answer only the requirement; safeguards earn no marks there."
+    },
+    {
+      "mistake": "Stating that a threat is 'significant' without reasons.",
+      "correct_way": "Support significance with factors: amount, seniority, PIE status, duration."
+    },
+    {
+      "mistake": "Treating confidentiality breaches through technology as only a future risk.",
+      "correct_way": "Disclosure to an unapproved third-party platform is itself a breach at the time of upload."
+    },
+    {
+      "mistake": "Suggesting safeguards for situations that are prohibited (for example a direct financial interest held by a team member).",
+      "correct_way": "Eliminate the circumstance (dispose of the interest, remove the person) or decline."
+    }
+  ],
+  "exam_tips": [
+    "Use the three-part pattern (fact → threat → effect) for every point.",
+    "Count the marks: roughly 1–2 marks per well-explained threat. Aim for enough distinct points.",
+    "Underline the verbs in the requirement: identify, explain, evaluate, recommend.",
+    "Learn the PIE rules (rotation, valuation and fee dependence); listed clients appear often in scenarios.",
+    "Ethics questions had pass rates of about 25% in Autumn 2026; disciplined technique gives a big advantage."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is a fundamental principle of the Code of Ethics?",
+      "options": [
+        "Profitability",
+        "Objectivity",
+        "Popularity",
+        "Efficiency"
+      ],
+      "answer": 1,
+      "explanation": "Objectivity is one of the five principles (integrity, objectivity, competence and due care, confidentiality, professional behaviour). The others are not.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "An auditor audits figures that the audit firm itself prepared for the client. This creates which threat?",
+      "options": [
+        "Advocacy",
+        "Intimidation",
+        "Familiarity",
+        "Self-review"
+      ],
+      "answer": 3,
+      "explanation": "Evaluating one's own firm's work is a self-review threat. Advocacy is promoting the client's position, intimidation is pressure, and familiarity is a close relationship.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A client threatens to replace the auditor unless a proposed adjustment is dropped. This is mainly a(n):",
+      "options": [
+        "Intimidation threat",
+        "Self-review threat",
+        "Advocacy threat",
+        "Familiarity threat"
+      ],
+      "answer": 0,
+      "explanation": "Pressure from the threat of replacement is intimidation. There is no prior work, advocacy or close relationship involved.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The principle of confidentiality requires an accountant to:",
+      "options": [
+        "Never disclose any information in any circumstances",
+        "Disclose information to anyone if it seems to be in the public interest",
+        "Not disclose confidential information without proper authority, unless there is a legal or professional right or duty",
+        "Share client information with the client's competitors"
+      ],
+      "answer": 2,
+      "explanation": "Disclosure is allowed with proper authority, or under a legal or professional right or duty. Absolute secrecy, disclosure to anyone, or disclosure to competitors are all wrong.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An audit firm promotes the shares of its audit client to investors. Which threat does this create?",
+      "options": [
+        "Self-review",
+        "Familiarity",
+        "Advocacy",
+        "Intimidation"
+      ],
+      "answer": 2,
+      "explanation": "Promoting the client's position is advocacy. It does not involve reviewing own work, a close relationship or pressure.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Which test does the Code use to judge whether a threat is at an acceptable level?",
+      "options": [
+        "The reasonable and informed third party test",
+        "The client approval test",
+        "The engagement partner's personal view",
+        "Materiality alone"
+      ],
+      "answer": 0,
+      "explanation": "The Code uses the reasonable and informed third party test. Client approval, personal views or materiality alone are not the test.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "An audit senior was the client's accountant until a year ago and prepared last year's financial statements. Which threat is MOST relevant?",
+      "options": [
+        "Familiarity only",
+        "Advocacy",
+        "Intimidation",
+        "Self-review (and familiarity)"
+      ],
+      "answer": 3,
+      "explanation": "Auditing figures she prepared creates a self-review threat, and her former colleagues create familiarity. Advocacy and intimidation are not supported by the facts.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A fee for an audit engagement that depends on the outcome of the audit (a contingent fee) is:",
+      "options": [
+        "Allowed with disclosure",
+        "Not permitted",
+        "Allowed if below 10% of total fees",
+        "Allowed for listed clients only"
+      ],
+      "answer": 1,
+      "explanation": "Contingent fees for audit engagements create a self-interest threat that no safeguard can reduce, so they are not permitted.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A prospective client refuses to allow the proposed auditor to contact the existing auditor. The proposed auditor should normally:",
+      "options": [
+        "Decline the engagement",
+        "Accept anyway",
+        "Contact the existing auditor without permission",
+        "Report the client to the police"
+      ],
+      "answer": 0,
+      "explanation": "Under Section 320, the proposed auditor should normally decline. Accepting ignores the risk, contacting without permission breaches confidentiality, and police reporting is not appropriate.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "An audit senior uploads confidential client data to an unapproved AI tool. Which principle is MOST directly breached?",
+      "options": [
+        "Professional competence only",
+        "Objectivity",
+        "Integrity only",
+        "Confidentiality (unauthorised disclosure), with professional behaviour and due care also at risk"
+      ],
+      "answer": 3,
+      "explanation": "The upload is an unauthorised disclosure, a direct confidentiality breach. Competence and behaviour are also affected, but confidentiality is the primary breach. Objectivity is not the main issue.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A significant audit fee from last year remains unpaid at the time of this year's audit. This creates a:",
+      "options": [
+        "Advocacy threat",
+        "Familiarity threat",
+        "Self-interest threat",
+        "No threat"
+      ],
+      "answer": 2,
+      "explanation": "Overdue fees are like a loan to the client and create a self-interest threat. Advocacy and familiarity are unrelated, and there is a threat.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A question asks you only to 'identify and explain the threats'. Should you also discuss safeguards?",
+      "options": [
+        "Yes, always",
+        "No: answer only what is asked, explaining each threat with the facts",
+        "Only for listed clients",
+        "Only if the threat is insignificant"
+      ],
+      "answer": 1,
+      "explanation": "Examiners give no marks for safeguards when they are not asked for, and noted this as a common error in Spring 2026. Client type and significance do not change the requirement.",
+      "section_id": "S8"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 9,
+      "difficulty": "medium",
+      "question": "You are the audit manager of Royal Ceramics Limited. You learn that:\n(i) Bilal, an audit senior, owns 3,000 shares in Royal Ceramics, bought last month.\n(ii) Royal Ceramics' finance director has asked your firm to prepare its deferred tax computation, which is material, because 'you understand our numbers best'.\n(iii) The CEO has said that if the audit is not finished in two weeks, 'we will look for more cooperative auditors'.\nIdentify and explain the ethical threats in each situation. (Do not discuss safeguards.)",
+      "model_answer": "**(i) Shares held by Bilal**\n- **Self-interest threat:** Bilal benefits personally from higher reported profits and share prices, so he may be reluctant to propose adjustments that reduce profit. This threatens his **objectivity**.\n- The holding also damages **independence in appearance**: a reasonable and informed third party would doubt the audit's objectivity.\n\n**(ii) Preparing the deferred tax computation**\n- **Self-review threat:** the audit team would audit a material figure prepared by its own firm and may not challenge it properly. This threatens **objectivity** and **professional scepticism**.\n- **Management responsibility:** preparing it may mean the firm takes on a management responsibility, which further threatens independence.\n\n**(iii) The CEO's statement**\n- **Intimidation threat:** the threat to replace the auditor puts pressure on the team to rush and accept management's views, threatening **objectivity**.\n- **Self-interest threat:** the firm may fear losing the client and its fees, and cut corners.\n- **Professional competence and due care** is at risk if the timetable is too short for sufficient evidence to be gathered.",
+      "marking_points": [
+        {
+          "point": "(i) Self-interest threat explained with the facts",
+          "marks": 2
+        },
+        {
+          "point": "(i) Independence in appearance",
+          "marks": 1
+        },
+        {
+          "point": "(ii) Self-review threat explained",
+          "marks": 2
+        },
+        {
+          "point": "(ii) Management responsibility point",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Intimidation threat explained",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Self-interest from fear of losing the client",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Due care at risk from the timetable",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State and explain the five fundamental principles of the ICAP Code of Ethics.",
+      "model_answer": "1. **Integrity:** be straightforward and honest; do not be associated with false or misleading information.\n2. **Objectivity:** do not allow bias, conflict of interest or undue influence to override professional judgement.\n3. **Professional competence and due care:** maintain knowledge and skill and act diligently in line with standards.\n4. **Confidentiality:** do not disclose or use information obtained in professional work without proper authority, unless there is a legal or professional right or duty.\n5. **Professional behaviour:** comply with laws and regulations and avoid conduct that discredits the profession.",
+      "marking_points": [
+        {
+          "point": "Integrity",
+          "marks": 1
+        },
+        {
+          "point": "Objectivity",
+          "marks": 1
+        },
+        {
+          "point": "Professional competence and due care",
+          "marks": 1
+        },
+        {
+          "point": "Confidentiality",
+          "marks": 1
+        },
+        {
+          "point": "Professional behaviour",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 11,
+      "difficulty": "hard",
+      "question": "During the audit of Sitara Chemicals Limited (listed), you discover that:\n- Audit assistant Ayesha uploaded the client's payroll file (names, CNIC numbers and salaries) to a public AI chatbot to 'find unusual payments'.\n- The chatbot's output was copied into the working papers as evidence, without checking.\n- Ayesha says she did this because the senior told her the payroll work 'must be finished today'.\n(a) Identify the threats to the fundamental principles and explain them. (6 marks)\n(b) Evaluate the significance of the matter and recommend actions the firm should take. (5 marks)",
+      "model_answer": "**(a) Threats and principles**\n1. **Confidentiality breached:** uploading personal and confidential payroll data to a public platform is an **unauthorised disclosure** that has **already occurred**; it is not just a risk of future leakage.\n2. **Professional competence and due care:** using unvalidated chatbot output as audit evidence means the payroll conclusions may be unreliable. The evidence is not sufficient or appropriate.\n3. **Professional behaviour:** breaching firm policy and possibly data protection obligations could discredit the firm and the profession.\n4. **Self-interest threat:** Ayesha used an unassessed platform to save time and meet the deadline. Her interest was convenience and avoiding criticism, not financial gain.\n5. **Intimidation threat:** the senior's pressure to finish 'today' pushed her to take shortcuts.\n6. A **self-review** threat does **not** arise, because no earlier work of the firm is being reviewed.\n\n**(b) Significance and actions**\n- **Significance is high:** the data is **personal and sensitive** (CNIC numbers, salaries), the client is a **listed** entity, the disclosure has **already happened** and cannot be reversed, and evidence for a material area is unreliable.\n- **Actions:**\n  1. Stop use of the tool immediately and escalate to the engagement partner and the firm's ethics and IT functions.\n  2. Assess what data was disclosed and the firm's legal and contractual obligations, including **informing the client** where required.\n  3. **Re-perform** the payroll procedures using approved tools, and remove the unvalidated output from the file.\n  4. Address the senior's pressure (supervision and coaching), and review whether the timetable is realistic.\n  5. Provide firm-wide training on the use of technology and confidentiality; consider disciplinary measures, and document the matter.",
+      "marking_points": [
+        {
+          "point": "Confidentiality breach at the time of upload",
+          "marks": 1
+        },
+        {
+          "point": "Due care: unvalidated evidence",
+          "marks": 1
+        },
+        {
+          "point": "Professional behaviour",
+          "marks": 1
+        },
+        {
+          "point": "Self-interest threat (time saving, not financial)",
+          "marks": 1
+        },
+        {
+          "point": "Intimidation from the senior's pressure",
+          "marks": 1
+        },
+        {
+          "point": "Self-review correctly not identified / explained as not applicable",
+          "marks": 1
+        },
+        {
+          "point": "Significance with reasons (sensitive data, listed client, irreversible)",
+          "marks": 1
+        },
+        {
+          "point": "Stop and escalate",
+          "marks": 1
+        },
+        {
+          "point": "Assess obligations and inform the client",
+          "marks": 1
+        },
+        {
+          "point": "Re-perform procedures",
+          "marks": 1
+        },
+        {
+          "point": "Training, supervision and documentation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What are the five fundamental principles? Easy way to remember them?",
+    "What's the difference between self-review and familiarity threats?",
+    "Do I write safeguards in every ethics answer?",
+    "How do I explain a threat properly to get full marks?",
+    "Can an auditor accept gifts from a client?",
+    "Is using ChatGPT on client data a breach of confidentiality?",
+    "What does 'reasonable and informed third party' mean?",
+    "If my cousin works at the client, can I be on the audit team?",
+    "What should I do if the client won't let me contact the previous auditor?",
+    "Why are listed companies treated more strictly?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3",
+      "marks": 9,
+      "what_was_tested": "Fundamental ethical principles and threats, including professional scepticism (ICAP Code of Ethics, ISA 220)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3",
+      "marks": 11,
+      "what_was_tested": "Threats to the fundamental principles from unauthorised use of AI tools with client data; significance and safeguards (25% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027)",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R2",
+      "title": "ICAP Code of Ethics for Chartered Accountants (Revised 2024), Sections 100–120 and 320, as listed in the CAF 8 syllabus",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 8 Audit and Assurance Essentials – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Autumn-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-8/2026/&file=CAF-8-AAE-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 8 Audit and Assurance Essentials – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-8/2026/&file=CAF-8-Spring-2026.pdf",
+      "accessed": "2026-12-09"
+    }
+  ],
+  "unverified": [
+    "The ICAP Code of Ethics (Revised 2024) text was not opened in this session. The principles, threats and Section 320 points are written from the IESBA-based Code as generally applied, and checked against the syllabus and the 2026 examiners' comments.",
+    "The specific independence rules for public interest entities (rotation periods, fee-dependence thresholds, valuation prohibitions) are described in general terms; exact periods and percentages were not checked.",
+    "The source URL for the Code points to the CAF syllabus that lists the examinable sections; a direct URL for the Code itself was not confirmed.",
+    "The 2027 syllabus lists Sections 100–120 and 320. Independence situations (S5) come from the International Independence Standards parts of the Code, which the syllabus refers to through outcome A.f.1–A.f.2.",
+    "Content is written from the ISAs as generally applied, and checked against the CAF syllabus, the 2026 papers and the examiners' comments. Individual ISA texts were not opened in this session, so no paragraph numbers are given.",
+    "ICAP's CAF 8 Study Text and MCQ book are behind the student login and were not used, so ICAP's own wording and emphasis were not compared."
+  ]
+}
