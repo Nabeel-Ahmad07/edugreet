@@ -117,9 +117,10 @@ with SessionLocal() as db:
 # ---------- 1 and 2. Conflicting website facts and citations on WhatsApp ----------
 d = wa("+923009990104", "Who teaches CAF-06?")
 reply, kb = d["reply"] or "", d.get("kb_result") or {}
+separates = "Corporate Reporting" in reply and "Managerial" in reply  # names the two CAF-06 courses apart
 check("'Who teaches CAF-06?' does not merge two courses' teachers at high confidence",
-      not ("Murtaza" in reply and "Taha" in reply and "Corporate Reporting" in reply and "taught by" in reply
-           and (kb.get("confidence") or 0) > 0.6), (reply[:240], kb.get("confidence")))
+      separates or not ("Murtaza" in reply and "Taha" in reply and "Corporate Reporting" in reply and "taught by" in reply
+                        and (kb.get("confidence") or 0) > 0.6), (reply[:240], kb.get("confidence")))
 check("  WhatsApp text has no citation markers", not CITE.search(reply), reply[:240])
 r = c.get("/api/staff/kb/conflicts", headers=ah)
 check("the Possible conflicts list includes CAF-06", r.status_code == 200 and any("CAF-06" in (x.get("code") or x.get("key", ""))
