@@ -3,33 +3,44 @@
 Everything here is per student AND per course. Nothing in one course reads or changes another course,
 so a student with several courses keeps a separate, independent path for each.
 
-How a chapter's status is decided:
-  - latest chapter test >= 75%   -> completed  (move on)
-  - latest chapter test 50-74%   -> revise     (move on, added to revision)
-  - latest chapter test  < 50%   -> redo       (redo the chapter)
-  - practised but no test yet    -> in_progress
-  - nothing yet                  -> not_started
-The weekly schedule is rebuilt from these statuses every time it is shown, so it updates itself.
+How a chapter's status is decided (the chapter test is now the mock exam, see mock.py):
+  - latest mock exam >= 75%   -> completed  (move on)
+  - latest mock exam 50-74%   -> revise     (move on, added to revision)
+  - latest mock exam  < 50%   -> redo       (redo the chapter)
+  - practised but no exam yet -> in_progress
+  - nothing yet               -> not_started
+"needs_work" on each chapter is the ONE list of chapters that need attention (revise, redo, or weak in practice).
+The dashboard, the study path, the Exam Assistant header and its "study record" answers all read it from here.
+
+The weekly schedule is rebuilt from these statuses every time it is shown, so it updates itself:
+  - weeks run from today up to the day BEFORE the exam; nothing is ever scheduled on or after exam day
+  - a part week gets part of the weekly hours (weekly hours x days / 7), so the total never exceeds the time left
+  - when the time is short, chapters are chosen by syllabus weight and the plan says which chapters it leaves out,
+    instead of squeezing every chapter into a few minutes
+  - revision weeks give weak chapters a fair share and always keep mixed revision of the whole course
 """
+import hashlib
+import json
 import math
-import random
+import threading
 from datetime import date, datetime, timedelta, timezone
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from . import exam, llm, material
-from .models import ChapterTest, Document, PracticeQuestion, StudyPlan, Topic, User
+from .text import plural
+from . import exam, llm, material, mock
+from .database import SessionLocal
+from .models import ChapterTest, Course, Document, StudyPlan, Topic, User
 
 PASS = 0.75
 REVISE = 0.50
-TEST_SIZE = 5
-SECONDS_PER_QUESTION = 90
+FINISHED = ("submitted", "auto_submitted")
 
 RECOMMENDATION = {
     "completed": "Well done. Move on to the next chapter.",
     "revise": "Move on, and come back to this chapter in revision.",
-    "redo": "Redo this chapter: re-read the notes, practise, then retake the test.",
+    "redo": "Redo this chapter: re-read the notes, practise, then take a new mock exam.",
     "not_started": "Read the notes, then practise.",
 }
 
@@ -57,14 +68,27 @@ def save_settings(db: Session, user: User, course_code: str, exam_date: date, ho
 # ---------- Chapter states ----------
 
 def _tests(db: Session, user: User, course_code: str) -> list[ChapterTest]:
-    return list(db.scalars(
+    """Finished attempts that count (not voided or reset; flagged ones only once accepted, when that setting is on)."""
+    flag_rule = mock.need_accept(db)
+    return [t for t in db.scalars(
         select(ChapterTest).where(ChapterTest.user_id == user.id, ChapterTest.course_code == course_code,
-                                  ChapterTest.submitted_at.is_not(None))
-        .order_by(ChapterTest.submitted_at)
-    ))
+                                  ChapterTest.status.in_(FINISHED), ChapterTest.submitted_at.is_not(None))
+        .order_by(ChapterTest.submitted_at)) if mock.counts(t, flag_rule)]
+
+
+def needs_work(status: str, practice_level: str, latest: float | None) -> str | None:
+    """Why a chapter needs attention, or None. The single rule every screen uses."""
+    if status == "redo":
+        return f"mock exam {latest:.0%}: redo the chapter"
+    if status == "revise":
+        return f"mock exam {latest:.0%}: revise"
+    if practice_level == "weak":
+        return "weak in practice"
+    return None
 
 
 def chapter_states(db: Session, user: User, course_code: str) -> list[dict]:
+    mock.expire_due(db, user.id)  # an exam whose time ran out counts straight away
     practice = exam.topic_mastery(db, user, course_code)
     tests_by_topic: dict[int, list[ChapterTest]] = {}
     for t in _tests(db, user, course_code):
@@ -79,14 +103,15 @@ def chapter_states(db: Session, user: User, course_code: str) -> list[dict]:
             rec = RECOMMENDATION[status]
         elif p["attempts"]:
             status = "in_progress"
-            rec = ("Practice shows this chapter is weak. Re-read the notes and practise more before the test."
-                   if p["status"] == "weak" else "Practise a little more, or take the chapter test when ready.")
+            rec = ("Practice shows this chapter is weak. Re-read the notes and practise more before the mock exam."
+                   if p["status"] == "weak" else "Practise a little more, or take the mock exam when ready.")
         else:
             status, rec = "not_started", RECOMMENDATION["not_started"]
         out.append({
             "topic_id": p["topic_id"], "chapter": no, "section": p["chapter"], "title": p["title"],
             "est_hours": p["est_hours"],
             "status": status, "recommendation": rec,
+            "needs_work": needs_work(status, p["status"], latest),
             "practice": {"attempts": p["attempts"], "correct": p["correct"],
                          "accuracy": round(p["correct"] / p["attempts"], 2) if p["attempts"] else None,
                          "level": p["status"]},
@@ -101,115 +126,246 @@ def next_step(chapters: list[dict]) -> dict:
         return next((c for c in chapters if c["status"] == status), None)
 
     for status, text in [
-        ("redo", "Redo chapter {ch}: {title}. Your last test was below 50%."),
-        ("in_progress", "Finish chapter {ch}: {title}. Practise, then take the chapter test."),
+        ("redo", "Redo chapter {ch}: {title}. Your last mock exam was below 50%."),
+        ("in_progress", "Finish chapter {ch}: {title}. Practise, then take the mock exam."),
         ("not_started", "Start chapter {ch}: {title}."),
-        ("revise", "Revise chapter {ch}: {title}, then retake its test."),
+        ("revise", "Revise chapter {ch}: {title}, then retake its mock exam."),
     ]:
         c = pick(status)
         if c:
             return {"topic_id": c["topic_id"], "text": text.format(ch=c["chapter"], title=c["title"]),
                     "status": status}
     return {"topic_id": None, "status": "done",
-            "text": "Every chapter is complete. Keep retaking chapter tests to stay exam-ready."}
+            "text": "Every chapter is complete. Keep retaking mock exams to stay exam-ready."}
 
 
 # ---------- Live schedule ----------
 
-def build_schedule(chapters: list[dict], settings: StudyPlan | None) -> dict | None:
+def _section_weights(code: str) -> dict[str, float]:
+    """Midpoint of each syllabus section's exam weight, e.g. "30-40" -> 35."""
+    try:
+        data = json.loads((material.MATERIAL_DIR / code / f"{code}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    out = {}
+    for sec in data.get("syllabus_sections") or []:
+        nums = [float(x) for x in str(sec.get("weight_percent") or "").replace("%", "").split("-") if x.strip()]
+        if nums:
+            out[sec["section"]] = sum(nums) / len(nums)
+    return out
+
+
+def half(h: float) -> float:
+    """Hours to the nearest half hour (plans never show 9.9 h or 0.2 h)."""
+    return round(h * 2) / 2
+
+
+def half_up(h: float) -> float:
+    return max(0.5, math.ceil(h * 2 - 1e-9) / 2)
+
+
+def _weeks(today: date, exam_day: date, hpw: float) -> list[dict]:
+    """Calendar weeks from today to the day before the exam, each with its share of the weekly hours."""
+    out, start = [], today
+    while start < exam_day:
+        end = min(start + timedelta(days=6), exam_day - timedelta(days=1))
+        days = (end - start).days + 1
+        out.append({"starts": start, "ends": end, "days": days, "cap": math.floor(hpw * days / 7 * 2) / 2})
+        start = end + timedelta(days=1)
+    return out
+
+
+ACTIVITY = {"not_started": "Notes, practice, then mock exam", "in_progress": "Practice, then mock exam",
+            "redo": "Re-read notes, practise, retake mock exam"}
+
+
+def build_schedule(chapters: list[dict], settings: StudyPlan | None, code: str | None = None) -> dict | None:
     if not settings:
         return None
     today = date.today()
     exam_day = date.fromisoformat(settings.exam_date)
     hpw = settings.hours_per_week
-    days_left = (exam_day - today).days
+    days_left = (exam_day - today).days  # study days: today up to the day before the exam
     base = {"exam_date": settings.exam_date, "hours_per_week": hpw, "days_left": days_left}
     if days_left <= 0:
-        return {**base, "weeks": [], "warning": "Your exam date has passed. Set a new date to get a plan."}
+        return {**base, "weeks": [], "available_hours": 0, "planned_hours": 0, "not_covered": [],
+                "warning": "Your exam date has passed. Set a new date to get a plan."}
 
-    weeks_total = max(1, math.ceil(days_left / 7))
-    revision_weeks = 0 if weeks_total <= 1 else 1 if weeks_total <= 4 else 2
-    study_weeks = max(1, weeks_total - revision_weeks)
+    weeks = _weeks(today, exam_day, hpw)
+    available = round(sum(w["cap"] for w in weeks), 1)
+    full_weeks = sum(w["days"] >= 4 for w in weeks)
+    n_rev = 0 if full_weeks <= 1 else 1 if full_weeks <= 4 else 2  # revision weeks at the end
+    # a short last week is joined to the revision time before it
+    rev_idx = set(range(len(weeks) - n_rev - (1 if n_rev and weeks[-1]["days"] < 4 else 0), len(weeks))) if n_rev else set()
+    study = [w for i, w in enumerate(weeks) if i not in rev_idx]
+    revision = [w for i, w in enumerate(weeks) if i in rev_idx]
+    capacity = round(sum(w["cap"] for w in study), 1)
 
-    weight = {"not_started": 1.0, "redo": 0.8, "in_progress": 0.6}
+    # what each unfinished chapter needs
+    factor = {"not_started": 1.0, "redo": 0.8, "in_progress": 0.6}
     todo = []
-    for c in chapters:  # syllabus order is the suggested order; students may still open any chapter
-        if c["status"] in weight:
-            h = c["est_hours"] * weight[c["status"]] * (1.3 if c["practice"]["level"] == "weak" else 1.0)
-            todo.append((c, h))
-    needed = sum(h for _, h in todo)
-    capacity = study_weeks * hpw
-    scale = min(1.0, capacity / needed) if needed else 1.0
-    # spread the work evenly over the study weeks, never above the student's weekly hours
-    # (10% headroom so whole chapters fit without spilling into the revision weeks)
-    budget = min(hpw, needed * scale / study_weeks * 1.1) if needed else hpw
-    budget = max(budget, min(hpw, 2.0))
+    for c in chapters:
+        if c["status"] in factor:
+            need = c["est_hours"] * factor[c["status"]] * (1.3 if c["practice"]["level"] == "weak" else 1.0)
+            todo.append({"c": c, "need": round(need, 1)})
+    needed = round(sum(x["need"] for x in todo), 1)
 
-    weeks, items, used = [], [], 0.0
-    for c, h in todo:
-        remaining, part = round(max(0.5, h * scale), 1), 0
-        while remaining > 0.05:
-            space = budget - used
-            if space < min(1.0, remaining) and items:  # avoid tiny leftovers at the end of a week
-                weeks.append(items)
-                items, used = [], 0.0
-                space = budget
-            take = round(min(remaining, space), 1)
-            part += 1
-            items.append({"topic_id": c["topic_id"], "chapter": c["chapter"], "title": c["title"], "hours": take,
-                          "status": c["status"], "continued": part > 1,
-                          "activity": {"not_started": "Notes, practice, then chapter test",
-                                       "in_progress": "Practice, then chapter test",
-                                       "redo": "Re-read notes, practise, retake test"}[c["status"]]})
-            used += take
-            remaining = round(remaining - take, 1)
-    if items:
-        weeks.append(items)
+    # Enough time: everything at full length. Slightly short (85%+): trim evenly. Shorter: choose by syllabus weight.
+    not_covered, warning, note = [], None, None
+    if needed and needed > capacity:
+        if capacity >= 0.85 * needed:
+            for x in todo:
+                x["hours"] = round(x["need"] * capacity / needed, 1)
+            warning = (f"Your chapters need about {needed:g} h but you have {capacity:g} h of study time before revision, "
+                       "so each chapter's time is trimmed a little.")
+        else:
+            weights = _section_weights(code) if code else {}
+            sec_hours: dict[str, float] = {}
+            for c in chapters:
+                sec_hours[c["section"]] = sec_hours.get(c["section"], 0) + c["est_hours"]
+            for x in todo:  # exam marks each hour of this chapter is worth (higher first)
+                sec = x["c"]["section"]
+                x["value"] = weights.get(sec, 100 / max(1, len(sec_hours))) / max(1, sec_hours.get(sec, 1))
+                x["value"] *= {"redo": 1.15, "in_progress": 1.1}.get(x["c"]["status"], 1.0)  # already started
+            left = capacity
+            for x in sorted(todo, key=lambda x: (-x["value"], x["c"]["chapter"])):
+                if x["need"] <= left + 0.05:
+                    x["hours"], left = x["need"], round(left - x["need"], 1)
+                elif left >= 1.0:  # start the next most valuable chapter with the time that is left
+                    x["hours"], left, x["partial"] = round(left, 1), 0.0, True
+                else:
+                    x["hours"] = 0
+            not_covered = [{"topic_id": x["c"]["topic_id"], "chapter": x["c"]["chapter"], "title": x["c"]["title"],
+                            "hours_needed": x["need"]} for x in todo if not x["hours"]]
+            warning = (f"You have {available:g} h before the exam ({capacity:g} h for chapters, the rest for revision), "
+                       f"but your chapters need about {needed:g} h. The plan covers the chapters worth the most marks"
+                       + (f" and leaves out {plural(len(not_covered), 'chapter')}, listed below" if not_covered else "")
+                       + ". Add hours per week or move the exam date to cover everything.")
+    else:
+        for x in todo:
+            x["hours"] = x["need"]
 
-    revise = sorted([c for c in chapters if c["status"] in ("revise", "redo")],
-                    key=lambda c: c["test"]["latest"] if c["test"]["latest"] is not None else 0)
-    revision_items = [{"topic_id": c["topic_id"], "chapter": c["chapter"], "title": c["title"],
-                       "hours": round(hpw / max(1, min(len(revise), 6)), 1), "status": c["status"],
-                       "continued": False, "activity": "Revise notes and retake the chapter test"}
-                      for c in revise[:6]]
-    if not revision_items:
-        revision_items = [{"topic_id": None, "chapter": "", "title": "Mixed revision of all chapters", "hours": hpw,
-                           "status": "revision", "continued": False,
-                           "activity": "Retake chapter tests across the course"}]
-
-    schedule = []
-    for i, w in enumerate(weeks):
-        schedule.append({"week": i + 1, "starts": (today + timedelta(days=7 * i)).isoformat(), "phase": "study",
-                         "items": w, "hours": round(sum(x["hours"] for x in w), 1)})
-    start = len(weeks)
-    for r in range(max(revision_weeks, 1 if not weeks else 0)):
-        d = today + timedelta(days=7 * (start + r))
-        if d >= exam_day:
+    # every chapter in half-hour steps, never more than the study time
+    for x in todo:
+        if x.get("hours"):
+            x["hours"] = max(0.5, half(x["hours"]))
+    while sum(x.get("hours", 0) for x in todo) > capacity + 1e-9:
+        big = max((x for x in todo if x.get("hours", 0) > 0.5), key=lambda x: x["hours"], default=None)
+        if not big:
             break
-        schedule.append({"week": start + r + 1, "starts": d.isoformat(), "phase": "revision",
-                         "items": revision_items, "hours": hpw})
-    warning = None
-    note = None
-    if weeks and budget < hpw - 0.5:
-        note = (f"Your chapters need about {budget:.1f} h a week, so the plan is spread evenly until the exam. "
-                f"Use the rest of your {hpw:g} h for extra practice and chapter tests.")
-    if scale < 1.0:
-        warning = (f"Your hours cover about {int(scale * 100)}% of the suggested study time. Time per chapter "
-                   "was reduced; add more hours per week or move the exam date if you can.")
-    return {**base, "weeks": schedule, "warning": warning, "note": note}
+        big["hours"] -= 0.5
+
+    # fill the study weeks in syllabus order, spreading the work evenly over the weeks
+    planned = sum(x.get("hours", 0) for x in todo)
+    targets = [half(w["cap"] * planned / capacity) if capacity else 0 for w in study]
+    if planned and planned < capacity - 0.5 * len(study) and not not_covered:
+        note = (f"Your chapters need about {planned:g} h, less than your {capacity:g} h of study time, so the plan is "
+                "spread evenly. Use the spare time for extra practice and mock exams.")
+    plan_weeks = [{"w": w, "items": [], "used": 0.0} for w in study]
+    wi = 0
+    for x in todo:
+        remaining, part = x.get("hours", 0), 0
+        while remaining > 0 and plan_weeks:
+            pw = plan_weeks[wi]
+            room = min(targets[wi], pw["w"]["cap"]) - pw["used"]
+            hard_room = pw["w"]["cap"] - pw["used"]
+            if remaining <= hard_room and remaining - room <= 0.5:
+                take = remaining  # finish a chapter in this week instead of leaving a small piece
+            elif room >= 0.5:
+                take = min(remaining, room)
+            elif wi < len(plan_weeks) - 1:
+                wi += 1
+                continue
+            else:
+                take = min(remaining, hard_room)
+                if take < 0.5:
+                    break
+            take = half(take)
+            if take < 0.5:
+                if wi < len(plan_weeks) - 1:
+                    wi += 1
+                    continue
+                break
+            if remaining - take == 0.5 and take + 0.5 <= hard_room:
+                take = remaining  # no 0.5 h leftover carried into next week
+            part += 1
+            pw["items"].append({"topic_id": x["c"]["topic_id"], "chapter": x["c"]["chapter"], "title": x["c"]["title"],
+                                "hours": take, "status": x["c"]["status"], "continued": part > 1,
+                                "partial": bool(x.get("partial")), "activity": ACTIVITY[x["c"]["status"]]})
+            pw["used"] += take
+            remaining -= take
+
+    # revision: weak chapters get a fair share; mixed revision of every chapter always stays
+    weak = [c for c in chapters if c["status"] in ("revise", "redo") or c["practice"]["level"] == "weak"]
+    weak.sort(key=lambda c: c["test"]["latest"] if c["test"]["latest"] is not None else 0.5)
+    sev = {c["topic_id"]: 2.0 if c["status"] == "redo" else 1.0 for c in weak}
+    weak_share = min(0.5, 0.15 * sum(sev.values()))  # e.g. one "revise" chapter: 15% of revision time
+
+    def revision_items(cap: float) -> list[dict]:
+        items, total_sev = [], sum(sev.values())
+        for c in weak:
+            h = half(cap * weak_share * sev[c["topic_id"]] / total_sev)
+            if h >= 0.5:
+                items.append({"topic_id": c["topic_id"], "chapter": c["chapter"], "title": c["title"], "hours": h,
+                              "status": c["status"], "continued": False, "partial": False,
+                              "activity": "Revise notes, practise, retake the mock exam"})
+        mixed = round(cap - sum(i["hours"] for i in items), 1)
+        if mixed > 0.05:
+            items.append({"topic_id": None, "chapter": "", "title": "Mixed revision of all chapters", "hours": mixed,
+                          "status": "revision", "continued": False, "partial": False,
+                          "activity": "Mock exams and practice across the whole course"})
+        return items
+
+    schedule, n = [], 0
+    for pw in plan_weeks:
+        if not pw["items"] and pw["w"]["cap"] > 0:  # nothing left to study: use the week for revision
+            pw["items"] = revision_items(pw["w"]["cap"])
+            phase = "revision"
+        else:
+            phase = "study"
+        if pw["items"]:
+            n += 1
+            schedule.append({"week": n, "phase": phase, "starts": pw["w"]["starts"].isoformat(),
+                             "ends": pw["w"]["ends"].isoformat(), "days": pw["w"]["days"],
+                             "items": pw["items"], "hours": round(sum(i["hours"] for i in pw["items"]), 1)})
+    for w in revision:
+        n += 1
+        items = revision_items(w["cap"])
+        schedule.append({"week": n, "phase": "revision", "starts": w["starts"].isoformat(), "ends": w["ends"].isoformat(),
+                         "days": w["days"], "items": items, "hours": round(sum(i["hours"] for i in items), 1)})
+    return {**base, "weeks": schedule, "warning": warning, "note": note, "available_hours": available,
+            "planned_hours": round(sum(w["hours"] for w in schedule), 1), "not_covered": not_covered}
+
+
+def progress_key(chapters: list[dict], settings: StudyPlan) -> str:
+    """Changes whenever the advice would change: a chapter's status or weak flag, the exam date, or the hours."""
+    raw = json.dumps([[c["topic_id"], c["status"], c["needs_work"]] for c in chapters]
+                     + [settings.exam_date, settings.hours_per_week])
+    return hashlib.sha1(raw.encode()).hexdigest()[:16]
 
 
 def overview(db: Session, user: User, course_code: str) -> dict:
     chapters = chapter_states(db, user, course_code)
     settings = get_settings(db, user, course_code)
     scores = [c["test"]["latest"] for c in chapters if c["test"]["latest"] is not None]
+    schedule = build_schedule(chapters, settings, course_code)
+    nxt = next_step(chapters)
+    if schedule and schedule.get("not_covered") and any(c["topic_id"] == nxt["topic_id"] for c in schedule["not_covered"]):
+        first = next((i for w in schedule["weeks"] for i in w["items"] if i["topic_id"]), None)
+        if first:  # short on time: the next step follows the plan, not syllabus order
+            st = next(c for c in chapters if c["topic_id"] == first["topic_id"])
+            verb = {"redo": "Redo", "in_progress": "Finish", "revise": "Revise"}.get(st["status"], "Start")
+            nxt = {"topic_id": st["topic_id"], "status": st["status"],
+                   "text": f"{verb} chapter {st['chapter']}: {st['title']}. It is first in your plan because it is worth "
+                           "the most marks for the time you have."}
+    advice = advice_from_plan(course_code, chapters, schedule) if settings else None  # always matches the plan
     return {
         "course_code": course_code,
         "settings": {"exam_date": settings.exam_date, "hours_per_week": settings.hours_per_week,
-                     "advice": (settings.plan or {}).get("advice"),
+                     "advice": advice,
                      "generated_at": (settings.plan or {}).get("generated_at")} if settings else None,
         "chapters": chapters,
-        "next_step": next_step(chapters),
+        "next_step": nxt,
         "progress": {
             "total": len(chapters),
             "completed": sum(c["status"] == "completed" for c in chapters),
@@ -217,21 +373,66 @@ def overview(db: Session, user: User, course_code: str) -> dict:
             "to_redo": sum(c["status"] == "redo" for c in chapters),
             "average_test": round(sum(scores) / len(scores), 2) if scores else None,
         },
-        "schedule": build_schedule(chapters, settings),
+        "schedule": schedule,
     }
 
 
 # ---------- Plan generation (shown live on screen, step by step) ----------
 
-def _advice_fallback(code: str, chapters: list[dict], sched: dict) -> list[str]:
-    weak = [c for c in chapters if c["status"] in ("redo", "revise") or c["practice"]["level"] == "weak"]
-    study = [w for w in sched["weeks"] if w["phase"] == "study"]
-    tips = [f"Follow the weekly plan in order: {len(study)} study week(s), then revision before your {code} exam."]
-    if weak:
-        tips.append("Start with the chapters you found hard: " + ", ".join(f"Ch {c['chapter']}" for c in weak[:3]) + ".")
-    tips.append("For each chapter: read the notes, practise until most answers are right, then take the chapter test.")
-    tips.append("Aim for 75% or more in every chapter test. Below 50% means redo the chapter.")
-    return tips
+def _span(days: int) -> str:
+    weeks, rest = divmod(days, 7)
+    parts = ([plural(weeks, "week")] if weeks else []) + ([plural(rest, "day")] if rest else [])
+    return " and ".join(parts) or "0 days"
+
+
+def advice_from_plan(code: str, chapters: list[dict], sched: dict | None) -> list[str]:
+    """Study advice written from the computed plan itself, so every number and chapter it names matches the plan
+    on screen (no separate AI text that could contradict it)."""
+    if not sched or not sched.get("weeks"):
+        return [sched["warning"]] if sched and sched.get("warning") else []
+    weeks = sched["weeks"]
+    study = [w for w in weeks if w["phase"] == "study"]
+    revision = [w for w in weeks if w["phase"] == "revision"]
+    d = date.fromisoformat(sched["exam_date"])
+    exam_day = f"{d.day} {d:%b %Y}"
+    tips = []
+    span = f"{plural(len(study), 'study week')}" if study else "no study weeks"
+    rev_days = sum(w["days"] for w in revision)
+    tips.append(f"You have {sched['days_left']} days and {sched['planned_hours']:g} h planned before your {code} exam on "
+                f"{exam_day}: {span}" + (f", then {_span(rev_days)} of revision." if revision else "."))
+    rev_hours: dict[int, float] = {}
+    for w in revision:
+        for i in w["items"]:
+            if i["topic_id"]:
+                rev_hours[i["topic_id"]] = rev_hours.get(i["topic_id"], 0) + i["hours"]
+    for c in [c for c in chapters if c["needs_work"]][:2]:
+        h = rev_hours.get(c["topic_id"], 0)
+        latest = c["test"]["latest"]
+        goal = " (aim for 75% or more)" if latest is not None and latest < PASS else ""
+        if h:
+            tips.append(f"Ch {c['chapter']} {c['title']} needs work ({c['needs_work']}): {h:g} h in revision to re-read "
+                        f"the notes, practise and retake the mock exam{goal}.")
+        elif any(i["topic_id"] == c["topic_id"] for w in study for i in w["items"]):
+            tips.append(f"Ch {c['chapter']} {c['title']} needs work ({c['needs_work']}): it is in your study weeks, "
+                        f"so redo it there{goal}.")
+        else:
+            tips.append(f"Ch {c['chapter']} {c['title']} needs work ({c['needs_work']}), but there is no time left "
+                        "for it in this plan. Add hours per week to fit it in.")
+    if study:
+        first = [i for i in study[0]["items"] if i["topic_id"]]
+        if first:
+            tips.append("This week: " + ", ".join(f"Ch {i['chapter']} {i['title']} ({i['hours']:g} h)" for i in first[:3])
+                        + ". For each chapter read the notes, practise, then take the mock exam.")
+    elif not any(c["status"] in ("not_started", "in_progress", "redo") for c in chapters):
+        tips.append("Every chapter has been studied: use the revision time for mock exams and mixed practice.")
+    if sched.get("not_covered"):
+        tips.append("Not enough time for every chapter: the plan leaves out " +
+                    ", ".join(f"Ch {c['chapter']}" for c in sched["not_covered"][:5]) + ".")
+    return tips[:4]
+
+
+def write_advice(code: str, course_name: str, chapters: list[dict], sched: dict, hours_per_week: float) -> tuple[list[str], str]:
+    return advice_from_plan(code, chapters, sched), "plan"
 
 
 def generate(db: Session, user: User, course_code: str, course_name: str, exam_date: date,
@@ -261,11 +462,12 @@ def generate(db: Session, user: User, course_code: str, course_name: str, exam_d
     row = save_settings(db, user, course_code, exam_date, hours_per_week)
     days = (exam_date - date.today()).days
     time.sleep(pace)
+    weeks_n = math.ceil(days / 7)
     step("time", "Worked out your time", "done",
-         f"{days} days to the exam · {math.ceil(days / 7)} weeks · {hours_per_week:g} h a week")
+         f"{days} days to the exam · about {weeks_n} week{'s' if weeks_n != 1 else ''} · {hours_per_week:g} h a week")
 
     step("schedule", "Building your weekly schedule", "running")
-    sched = build_schedule(chapters, row)
+    sched = build_schedule(chapters, row, course_code)
     time.sleep(pace)
     n_study = sum(w["phase"] == "study" for w in sched["weeks"])
     n_rev = sum(w["phase"] == "revision" for w in sched["weeks"])
@@ -273,32 +475,11 @@ def generate(db: Session, user: User, course_code: str, course_name: str, exam_d
          f"{n_study} study weeks + {n_rev} revision weeks" + (" · tight on time" if sched.get("warning") else ""))
 
     step("advice", "Writing your personal study advice", "running")
-    advice, source = None, "template"
-    if llm.online():
-        brief = "; ".join(f"Ch {c['chapter']} {c['title']} ({c['status']}, practice {c['practice']['level']})"
-                          for c in chapters)
-        try:
-            out = llm.generate_json(
-                f"You are a study coach for {course_code} {course_name}. The student has {days} days until the exam "
-                f"and {hours_per_week:g} hours a week. Plan: {n_study} study weeks then {n_rev} revision weeks. "
-                f"Chapters: {brief}. {sched.get('warning') or ''}\n"
-                "Write 3 or 4 short, specific, encouraging tips in simple English (max 25 words each) for following "
-                "this plan. Mention chapters by number when useful. Only suggest what EduGreet offers: chapter notes, "
-                "practice questions, chapter tests and the Exam Assistant (no past papers). Do not invent syllabus facts. "
-                'Return JSON {"tips": ["...", "..."]}.',
-                temperature=0.4,
-            )
-            tips = [str(t).strip() for t in (out.get("tips") or []) if str(t).strip()]
-            if tips:
-                advice, source = tips[:4], "ai"
-        except llm.LLMUnavailable:
-            pass
-    if not advice:
-        advice = _advice_fallback(course_code, chapters, sched)
-    row.plan = {**(row.plan or {}), "advice": advice,
+    advice, source = write_advice(course_code, course_name, chapters, sched, hours_per_week)
+    row.plan = {**(row.plan or {}), "advice": advice, "advice_key": progress_key(chapters, row),
                 "generated_at": datetime.now(timezone.utc).isoformat()}
     db.commit()
-    step("advice", "Wrote your study advice", "done", "written by AI" if source == "ai" else "standard advice (AI offline)")
+    step("advice", "Wrote your study advice", "done", "built from your plan")
 
     step("first", "Choosing your first step", "running")
     result = overview(db, user, course_code)
@@ -314,69 +495,20 @@ def generate(db: Session, user: User, course_code: str, course_name: str, exam_d
 def chapter_detail(db: Session, user: User, course_code: str, topic: Topic) -> dict:
     notes = db.scalars(select(Document).where(Document.store == course_code, Document.topic_id == topic.id)).all()
     state = next(c for c in chapter_states(db, user, course_code) if c["topic_id"] == topic.id)
-    history = [t for t in _tests(db, user, course_code) if t.topic_id == topic.id]
+    flag_rule = mock.need_accept(db)
+    history = db.scalars(select(ChapterTest).where(
+        ChapterTest.user_id == user.id, ChapterTest.topic_id == topic.id, ChapterTest.status.in_(FINISHED),
+        ChapterTest.submitted_at.is_not(None)).order_by(ChapterTest.submitted_at)).all()
+    active = mock.active_for_user(db, user)
     return {
         **state,
         "material": material.topic_material(course_code, topic.title),
         "notes": [{"title": d.title, "content": d.content, "source_type": d.source_type} for d in notes],
-        "tests": [{"id": t.id, "score": t.score, "correct": t.correct, "total": t.total,
-                   "submitted_at": t.submitted_at.isoformat()} for t in reversed(history)],
-        "test_format": {"questions": TEST_SIZE, "minutes": TEST_SIZE * SECONDS_PER_QUESTION // 60 + 0.5},
+        "tests": [{"id": t.id, "score": t.score, "correct": t.correct, "total": t.total, "flagged": bool(t.flagged),
+                   "submit_reason": t.submit_reason, "submitted_at": t.submitted_at.isoformat(),
+                   **mock.student_review_state(t, flag_rule)}
+                  for t in reversed(history)],
+        "test_format": {**mock.exam_format(topic), "max_violations": mock.max_violations(db)},
+        "active_mock": {"id": active.id, "topic_id": active.topic_id, "course_code": active.course_code,
+                        "deadline": mock.utc(active.deadline).isoformat()} if active else None,
     }
-
-
-# ---------- Chapter tests ----------
-
-def start_test(db: Session, user: User, course_code: str, topic: Topic) -> ChapterTest:
-    pool = list(db.scalars(select(PracticeQuestion).where(PracticeQuestion.topic_id == topic.id)))
-    last = db.scalar(select(ChapterTest).where(ChapterTest.user_id == user.id, ChapterTest.topic_id == topic.id)
-                     .order_by(ChapterTest.id.desc()).limit(1))
-    recent = set(last.question_ids) if last else set()
-    fresh = [q for q in pool if q.id not in recent]
-    random.shuffle(fresh)
-    chosen = fresh[:TEST_SIZE]
-    if len(chosen) < TEST_SIZE and llm.online():
-        try:  # write new exam-style questions from this chapter's notes so each attempt is different
-            chosen += exam._generate_questions(db, course_code, topic, TEST_SIZE - len(chosen))
-        except llm.LLMUnavailable:
-            pass
-    if len(chosen) < TEST_SIZE:
-        rest = [q for q in pool if q not in chosen]
-        random.shuffle(rest)
-        chosen += rest[: TEST_SIZE - len(chosen)]
-    if not chosen:
-        raise ValueError("There are no questions for this chapter yet.")
-    test = ChapterTest(user_id=user.id, course_code=course_code, topic_id=topic.id,
-                       question_ids=[q.id for q in chosen], total=len(chosen),
-                       time_limit_sec=len(chosen) * SECONDS_PER_QUESTION)
-    db.add(test)
-    db.commit()
-    return test
-
-
-def test_questions(db: Session, test: ChapterTest) -> list[PracticeQuestion]:
-    by_id = {q.id: q for q in db.scalars(select(PracticeQuestion).where(PracticeQuestion.id.in_(test.question_ids)))}
-    return [by_id[i] for i in test.question_ids if i in by_id]
-
-
-def submit_test(db: Session, user: User, test: ChapterTest, answers: list[int | None]) -> dict:
-    if test.submitted_at:
-        raise ValueError("This test has already been submitted.")
-    questions = test_questions(db, test)
-    answers = (list(answers) + [None] * len(questions))[: len(questions)]
-    review, correct = [], 0
-    for q, a in zip(questions, answers):
-        ok = a == q.correct_index
-        correct += ok
-        review.append({"id": q.id, "question": q.question, "options": q.options, "chosen": a,
-                       "correct_index": q.correct_index, "is_correct": ok, "explanation": q.explanation,
-                       "origin": q.origin})
-    now = datetime.now(timezone.utc)
-    started = test.started_at if test.started_at.tzinfo else test.started_at.replace(tzinfo=timezone.utc)
-    test.answers, test.correct, test.submitted_at = answers, correct, now
-    test.score = round(correct / len(questions), 2) if questions else 0.0
-    db.commit()
-    state = next(c for c in chapter_states(db, user, test.course_code) if c["topic_id"] == test.topic_id)
-    return {"score": test.score, "correct": correct, "total": len(questions),
-            "overtime": (now - started).total_seconds() > test.time_limit_sec + 30,
-            "review": review, "chapter": state}

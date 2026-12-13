@@ -71,6 +71,9 @@ class Topic(Base):
     title: Mapped[str] = mapped_column(String(200))
     order: Mapped[int] = mapped_column(Integer, default=0)
     est_hours: Mapped[float] = mapped_column(Float, default=4.0)
+    # Mock exam settings for this chapter (None = default: 10 questions, 1.5 minutes each)
+    mock_questions: Mapped[int] = mapped_column(Integer, default=10)
+    mock_minutes: Mapped[int | None] = mapped_column(Integer)
 
 
 class Document(Base):
@@ -122,7 +125,9 @@ class KnowledgeGap(Base):
     question: Mapped[str] = mapped_column(Text)
     confidence: Mapped[float] = mapped_column(Float)
     channel: Mapped[str] = mapped_column(String(20))
-    status: Mapped[str] = mapped_column(String(20), default="open")  # open | approved | rejected
+    status: Mapped[str] = mapped_column(String(20), default="open")  # open | proposed | approved | rejected
+    reject_reason: Mapped[str | None] = mapped_column(String(20))  # off_topic | duplicate | already_answered | other
+    reject_note: Mapped[str | None] = mapped_column(Text)
     approved_answer: Mapped[str | None] = mapped_column(Text)
     reviewed_by: Mapped[int | None] = mapped_column(ForeignKey("users.id"))
     reviewed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
@@ -141,6 +146,9 @@ class PracticeQuestion(Base):
     correct_index: Mapped[int] = mapped_column(Integer)
     explanation: Mapped[str] = mapped_column(Text)
     origin: Mapped[str] = mapped_column(String(20))  # bank | generated
+    difficulty: Mapped[str | None] = mapped_column(String(12))  # easy | medium | exam | hard
+    pool: Mapped[str] = mapped_column(String(10), default="practice")  # practice | mock (never shown in practice)
+    retired_by_staff: Mapped[bool] = mapped_column(Boolean, default=False)  # staff took it out of the mock exam
     source_chunk_ids: Mapped[list] = mapped_column(JSON, default=list)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
 
@@ -171,7 +179,11 @@ class StudyPlan(Base):
 
 
 class ChapterTest(Base):
-    """A timed chapter test (mock exam). Students can take it any time, as often as they like."""
+    """A chapter mock exam attempt. The server owns the timer, the answers and the marking.
+
+    status: active -> submitted (by the student) | auto_submitted (deadline or integrity limit)
+    Older plain chapter tests are kept as status "submitted"; unfinished old ones as "abandoned".
+    """
     __tablename__ = "chapter_tests"
     id: Mapped[int] = mapped_column(primary_key=True)
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), index=True)
@@ -185,6 +197,18 @@ class ChapterTest(Base):
     time_limit_sec: Mapped[int] = mapped_column(Integer)
     started_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
     submitted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    deadline: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    status: Mapped[str] = mapped_column(String(16), default="active")
+    option_orders: Mapped[list | None] = mapped_column(JSON)  # per question: shown position -> original option
+    events: Mapped[list | None] = mapped_column(JSON)  # integrity log: [{"at", "kind", "detail"}]
+    violations: Mapped[int] = mapped_column(Integer, default=0)
+    flagged: Mapped[bool] = mapped_column(Boolean, default=False)
+    session_token: Mapped[str | None] = mapped_column(String(40))  # only the newest tab or device may answer
+    submit_reason: Mapped[str | None] = mapped_column(String(30))  # student | deadline | violations
+    review: Mapped[str | None] = mapped_column(String(12))  # staff decision: accepted | voided | reset
+    review_reason: Mapped[str | None] = mapped_column(Text)
+    reviewed_by: Mapped[int | None] = mapped_column(Integer)
+    reviewed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
 
 class ChatThread(Base):
@@ -305,6 +329,7 @@ class ConversationMessage(Base):
     sender: Mapped[str] = mapped_column(String(20))  # user | ai | staff | system
     sender_name: Mapped[str | None] = mapped_column(String(80))
     text: Mapped[str] = mapped_column(Text)
+    meta: Mapped[dict | None] = mapped_column(JSON)  # assistant replies: kind, sources and confidence (staff only)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
 
 
@@ -313,7 +338,7 @@ class ConversationMessage(Base):
 class Record(Base):
     __tablename__ = "records"
     id: Mapped[int] = mapped_column(primary_key=True)
-    kind: Mapped[str] = mapped_column(String(20), index=True)  # lead | applicant | student
+    kind: Mapped[str] = mapped_column(String(20), index=True)  # lead | applicant | student | guardian
     stage: Mapped[str] = mapped_column(String(30), index=True)
     name: Mapped[str] = mapped_column(String(120))
     email: Mapped[str | None] = mapped_column(String(120))
@@ -325,6 +350,7 @@ class Record(Base):
     iqsf_student_id: Mapped[str | None] = mapped_column(String(40), unique=True)
     user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id"))
     notes: Mapped[str | None] = mapped_column(Text)
+    linked_record_id: Mapped[int | None] = mapped_column(Integer)  # a guardian's claimed student (not verified)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
     updated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=now)
 

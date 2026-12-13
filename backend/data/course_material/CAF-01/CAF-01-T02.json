@@ -259,10 +259,10 @@
       "difficulty": "easy",
       "question": "Which of the following is part of a complete set of financial statements under IAS 1?",
       "options": [
-        "Directors' report",
-        "Chairman's review",
-        "Statement of changes in equity",
-        "Auditor's report"
+        "Detailed review report prepared directly by the board of directors",
+        "Comprehensive narrative report presented by the company chairman",
+        "Formal statement showing all movements and changes in equity",
+        "Independent assurance report provided by the external auditor"
       ],
       "answer": 2,
       "explanation": "IAS 1 lists the SOFP, statement of profit or loss and OCI, statement of changes in equity, statement of cash flows, notes and comparatives. The directors' report, chairman's review and auditor's report appear in the annual report but are not financial statements.",
@@ -301,10 +301,10 @@
       "difficulty": "easy",
       "question": "An entity that analyses its expenses 'by function' presents them as:",
       "options": [
-        "Raw materials, employee costs and depreciation",
+        "Raw materials consumed, employee benefit costs and total depreciation",
         "Cost of sales, distribution costs and administrative expenses",
-        "Finance costs only",
-        "Expenses net of related income"
+        "Finance costs only arising from long-term borrowings and overdrafts",
+        "Expenses net of related income earned from secondary operations"
       ],
       "answer": 1,
       "explanation": "The function method groups expenses by activity: cost of sales, distribution and administration. Raw materials, employee costs and depreciation are the 'by nature' method. The other options are not analysis methods.",
@@ -343,10 +343,10 @@
       "difficulty": "medium",
       "question": "The opening allowance for doubtful debts was Rs. 450,000. Year-end receivables (after write-offs) are Rs. 9,000,000, and the required allowance is 4%. What is the effect on profit or loss of the allowance adjustment?",
       "options": [
-        "A credit (reduction in expense) of Rs. 90,000",
-        "An expense of Rs. 360,000",
-        "An expense of Rs. 810,000",
-        "An expense of Rs. 90,000"
+        "A credit entry recorded as a reduction in expense of Rs. 90,000",
+        "An operating expense entry charged directly to profit of Rs. 360,000",
+        "An operating expense entry charged directly to profit of Rs. 810,000",
+        "An operating expense entry charged directly to profit of Rs. 90,000"
       ],
       "answer": 0,
       "explanation": "Required allowance = 9,000,000 × 4% = 360,000. The allowance falls from 450,000 to 360,000, so the 90,000 decrease is credited to profit or loss. Rs. 360,000 charges the full closing allowance. Rs. 810,000 adds the two balances. Rs. 90,000 as an expense gets the direction wrong.",
@@ -399,10 +399,10 @@
       "difficulty": "hard",
       "question": "Proceeds of Rs. 500,000 from selling a machine were credited to sales. The machine cost Rs. 1,800,000, and its accumulated depreciation was Rs. 1,500,000. What is the effect of correcting this?",
       "options": [
-        "Profit increases by Rs. 200,000",
-        "Profit is unchanged and only sales fall",
-        "Profit falls by Rs. 500,000",
-        "Profit falls by Rs. 300,000 and sales fall by Rs. 500,000"
+        "Operating profit increases by exactly the sum of Rs. 200,000",
+        "Operating profit remains unchanged while total sales revenue falls",
+        "Operating profit decreases by exactly the sum of Rs. 500,000",
+        "Operating profit falls by Rs. 300,000 and total sales fall by Rs. 500,000"
       ],
       "answer": 3,
       "explanation": "Carrying amount = 300,000, so gain = 500,000 − 300,000 = 200,000. Removing 500,000 from sales and adding a 200,000 gain reduces profit by Rs. 300,000. The other options ignore either the sales reversal or the carrying amount being written off.",

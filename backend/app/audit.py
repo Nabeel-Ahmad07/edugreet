@@ -6,6 +6,7 @@ If someone edits or deletes a row directly in the database, verify_chain() finds
 import hashlib
 import json
 import threading
+from datetime import timedelta
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session
@@ -33,11 +34,29 @@ def audit(db: Session, user: User | None, action: str, resource: str, outcome: s
         _append(db, user, action, resource, outcome, detail, actor_name)
 
 
+VIEW_DEDUP_SECONDS = 2
+
+
+def _is_view(action: str) -> bool:
+    return action.endswith("_viewed") or action.endswith("_view")
+
+
 def _append(db: Session, user: User | None, action: str, resource: str, outcome: str, detail: dict,
             actor_name: str | None) -> None:
     last = db.scalar(select(AuditLog).order_by(AuditLog.id.desc()).limit(1))
     prev_hash = last.hash if last else GENESIS
-    created = now().replace(microsecond=0)
+    exact = now()
+    created = exact.replace(microsecond=0)
+    if _is_view(action) and outcome == "allowed" and user is not None:
+        # The same person opening the same screen twice within 2 seconds (a double request) is one view.
+        # New rows are simply not written; existing rows and the hash chain are untouched. Stored times are whole
+        # seconds, so the window is measured from the exact time: at most 2 seconds, never more.
+        since = exact - timedelta(seconds=VIEW_DEDUP_SECONDS)
+        twin = db.scalar(select(AuditLog.id).where(AuditLog.actor_id == user.id, AuditLog.action == action,
+                                                   AuditLog.resource == resource, AuditLog.outcome == outcome,
+                                                   AuditLog.created_at > since).limit(1))
+        if twin:
+            return
     actor_id = user.id if user else None
     row = AuditLog(
         actor_id=actor_id,

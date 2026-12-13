@@ -257,10 +257,10 @@
       "difficulty": "easy",
       "question": "An entity may voluntarily change an accounting policy when:",
       "options": [
-        "Management wants a higher profit",
-        "The auditor suggests it",
-        "Five years have passed",
-        "The change results in reliable and more relevant information"
+        "Management wants to report a higher profit for bonus targets to maximize executive compensation",
+        "The external auditor suggests it during the annual statutory audit review process",
+        "Exactly five years have passed since the previous voluntary accounting policy amendment",
+        "The change results in financial statements providing reliable and more relevant information"
       ],
       "answer": 3,
       "explanation": "A voluntary change is allowed only if it gives reliable and more relevant information (otherwise the change must be required by an IFRS). Profit targets, auditor preference and time periods are not valid reasons.",
@@ -341,10 +341,10 @@
       "difficulty": "medium",
       "question": "When no IFRS applies to a transaction, what does management consider first when developing a policy?",
       "options": [
-        "Industry practice in other countries",
-        "Tax laws",
-        "The auditor's preference",
-        "Requirements of IFRS dealing with similar and related issues"
+        "Industry practice in other countries with similar economic and regulatory environments",
+        "Income tax laws and local statutory reporting regulations enforced by tax authorities",
+        "The external auditor's professional preference and their standard methodology guidelines",
+        "Requirements of IFRS dealing with similar and related issues and the Conceptual Framework"
       ],
       "answer": 3,
       "explanation": "IAS 8 sets the order: IFRS on similar issues first, then the Conceptual Framework. Industry practice may be considered only after those and only if it does not conflict. Tax law and auditor preference are not in the hierarchy.",

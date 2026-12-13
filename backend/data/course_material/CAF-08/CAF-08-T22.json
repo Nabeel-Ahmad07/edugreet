@@ -257,10 +257,10 @@
       "difficulty": "medium",
       "question": "Which criteria are presumed suitable under ISSA 5000?",
       "options": [
-        "Any criteria chosen by management",
-        "Unpublished internal criteria",
+        "Criteria chosen entirely by management to reflect internal operational priorities",
+        "Unpublished internal criteria developed without stakeholder consultation",
         "Criteria set by law or recognised bodies through a transparent due process",
-        "Criteria chosen by the practitioner"
+        "Criteria chosen exclusively by the lead practitioner to simplify testing"
       ],
       "answer": 2,
       "explanation": "The presumption covers law, regulation and recognised due-process frameworks; entity-developed criteria must be evaluated.",
@@ -272,9 +272,9 @@
       "question": "ISSA 5000 can be used by:",
       "options": [
         "Professional accountants and other practitioners meeting equivalent ethics and quality requirements",
-        "Only chartered accountants",
-        "Only government auditors",
-        "Only environmental engineers"
+        "Chartered accountants registered specifically under historical statutory audit boards",
+        "Government auditors operating exclusively within public sector reporting mandates",
+        "Environmental engineers certified under international carbon accounting standards"
       ],
       "answer": 0,
       "explanation": "ISSA 5000 is profession-agnostic.",
@@ -327,10 +327,10 @@
       "difficulty": "hard",
       "question": "Scope 2 emissions are calculated using an outdated emission factor. The practitioner should:",
       "options": [
-        "Accept management's figure",
-        "Issue a disclaimer immediately",
-        "Ignore it under limited assurance",
-        "Recalculate using the current factor and evaluate any difference"
+        "Accept management's figure based on the assumption of immaterial variance",
+        "Issue a disclaimer of conclusion immediately without performing further tests",
+        "Ignore it under limited assurance engagements because precision is not required",
+        "Recalculate using the current factor and evaluate any resulting difference"
       ],
       "answer": 3,
       "explanation": "Recalculating with the current factor tests accuracy; limited assurance does not mean ignoring known issues.",

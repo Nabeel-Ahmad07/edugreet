@@ -38,8 +38,9 @@ export default function Login() {
       <div className="hidden md:block">
         <Heading as="h1" className="text-5xl">Welcome back.</Heading>
         <p className="mt-4 max-w-sm text-sand">
-          Students sign in with the student ID and password from their institute. Staff and administrators use
-          their EduGreet account.
+          {kind === 'student'
+            ? 'Sign in with the student ID and password from your institute to reach your courses, study path and Exam Assistant.'
+            : 'Staff and administrators sign in with their EduGreet account to handle conversations, escalations, records and reports.'}
         </p>
       </div>
 
@@ -54,6 +55,7 @@ export default function Login() {
               key={k}
               type="button"
               onClick={() => {
+                if (k !== kind) { setId(''); setPassword('') }
                 setKind(k)
                 setError(null)
               }}

@@ -242,10 +242,10 @@
       "difficulty": "easy",
       "question": "Why are related party transactions often a higher audit risk?",
       "options": [
-        "They may not be on arm's length terms and can be used to conceal fraud",
-        "They are always immaterial",
-        "They are always fully disclosed",
-        "They are never complex"
+        "They may not be on arm's length terms and can be used to conceal fraudulent activities",
+        "They are always deemed immaterial due to their routine and predictable operational nature",
+        "They are always fully disclosed in the financial statements without exception or omission",
+        "They are never complex enough to require specialized valuation or legal interpretation"
       ],
       "answer": 0,
       "explanation": "Non-arm's length terms and the possibility of concealment raise the risk. The other statements are false.",
@@ -256,10 +256,10 @@
       "difficulty": "easy",
       "question": "As a risk assessment procedure, the auditor asks management about:",
       "options": [
-        "Their salaries",
-        "Their holiday plans",
-        "The identity of related parties, the nature of the relationships and the transactions entered into",
-        "The office layout"
+        "The exact salaries of executive directors and their annual performance bonuses",
+        "Their personal holiday plans and scheduled absences during the audit period",
+        "The identity of related parties, the nature of the relationships and transactions",
+        "The physical office layout and seating arrangements of the accounting department"
       ],
       "answer": 2,
       "explanation": "ISA 550 requires inquiries about identity, relationships and transactions. The other topics are irrelevant.",
@@ -270,10 +270,10 @@
       "difficulty": "medium",
       "question": "Which records are MOST useful for identifying undisclosed related parties?",
       "options": [
-        "Payroll records only",
-        "Price lists",
+        "Payroll records only, specifically focusing on monthly salary disbursements and deductions",
+        "Price lists and standard catalog discount structures applied to commercial customers",
         "Bank and legal confirmations, minutes, contracts, shareholder registers and tax returns",
-        "Marketing brochures"
+        "Marketing brochures and public promotional materials distributed to prospective clients"
       ],
       "answer": 2,
       "explanation": "These records can reveal unexpected relationships and transactions. Payroll, price lists and brochures are much less useful.",
@@ -298,10 +298,10 @@
       "difficulty": "medium",
       "question": "Management states that a related party transaction was on arm's length terms. The auditor should:",
       "options": [
-        "Accept the statement",
-        "Ignore it",
-        "Report it as fraud",
-        "Obtain sufficient appropriate evidence to support the assertion"
+        "Accept the verbal statement without further testing due to the integrity of management",
+        "Ignore it completely as pricing is purely an internal commercial decision",
+        "Report it immediately as suspected fraud to the regulatory authorities and police",
+        "Obtain sufficient appropriate evidence to support the assertion regarding market terms"
       ],
       "answer": 3,
       "explanation": "Arm's length assertions need evidence. Accepting, ignoring or assuming fraud are all wrong.",
@@ -312,10 +312,10 @@
       "difficulty": "medium",
       "question": "The auditor discovers a related party that management did not disclose. The FIRST step is to:",
       "options": [
-        "Issue a qualified opinion",
+        "Issue a qualified audit opinion immediately without discussing the matter with directors",
         "Communicate it to the team, ask management to identify all transactions with it, and inquire why it was not identified",
-        "Resign",
-        "Ignore it"
+        "Resign from the audit engagement immediately to avoid potential legal liability",
+        "Ignore it because subsequent discovery does not affect the reported financial position"
       ],
       "answer": 1,
       "explanation": "ISA 550 requires communication, identification of transactions and inquiry into the control failure. The other options are premature or wrong.",
@@ -326,13 +326,13 @@
       "difficulty": "medium",
       "question": "Written representations on related parties should confirm that management has:",
       "options": [
-        "Disclosed to the auditor all related parties and transactions it knows of, and accounted for and disclosed them appropriately",
-        "Nothing; they are not required",
-        "Representations from the auditor only",
-        "Representations from customers only"
+        "Disclosed all known related parties and transactions, and accounted for and disclosed them in accordance with the applicable framework",
+        "Confirmed that no related party transactions occurred, as these are not required to be reported under the current accounting standards",
+        "Obtained formal written representations from the auditor confirming that all related party transactions were identified during the audit",
+        "Obtained formal written representations from all major customers confirming that they are not related parties to the reporting entity"
       ],
       "answer": 0,
-      "explanation": "ISA 550 and ISA 580 require these representations from management. The other options are wrong.",
+      "explanation": "ISA 550 and ISA 580 require management to confirm the identification, accounting, and disclosure of related parties. Option 1 is correct. Option 2 is wrong as representations are required. Options 3 and 4 are wrong as representations come from management, not auditors or customers.",
       "section_id": "S6"
     },
     {
@@ -340,13 +340,13 @@
       "difficulty": "hard",
       "question": "Just before the year end, a company transfers a development project to a company owned by its chairman at a gain, but continues to work on the project. The main issue is:",
       "options": [
-        "A routine sale with no concerns",
-        "Disclosure only",
-        "There is no risk",
-        "An unusual transaction outside the normal course of business, with risks over derecognition, the gain, valuation and disclosure; the business rationale and an independent valuation must be evaluated"
+        "A routine sale of assets that requires no additional audit procedures beyond verifying the invoice amount and the bank receipt",
+        "A matter of disclosure only, requiring the auditor to ensure the transaction is listed in the notes without further investigation",
+        "A transaction with no inherent risk since the chairman is authorized to make decisions regarding the company's development projects",
+        "An unusual transaction outside the normal course of business, requiring evaluation of business rationale, derecognition, valuation and disclosure"
       ],
       "answer": 3,
-      "explanation": "Continued involvement and related party pricing raise derecognition and valuation risks. It is not routine or disclosure-only.",
+      "explanation": "Continued involvement and related party pricing raise derecognition and valuation risks. Option 4 is correct. Option 1 is wrong as it is not routine. Option 2 is wrong as it requires more than disclosure. Option 3 is wrong as related party transactions carry inherent risks.",
       "section_id": "S4"
     },
     {
@@ -354,13 +354,13 @@
       "difficulty": "hard",
       "question": "A related party transaction has been properly disclosed by management. The auditor should:",
       "options": [
-        "Treat it as undisclosed",
-        "Ignore it",
-        "Still verify the transaction's terms, accounting and the completeness of the disclosure",
-        "Check only undisclosed parties"
+        "Treat the transaction as if it were undisclosed to ensure that the audit procedures remain sufficiently skeptical and rigorous",
+        "Ignore the transaction entirely because management has already fulfilled its responsibility by including it in the financial statements",
+        "Verify the transaction's terms, the accounting treatment applied, and the completeness of the related party disclosure provided",
+        "Check only for other undisclosed parties, assuming that the disclosed transactions are already accurate and require no further testing"
       ],
       "answer": 2,
-      "explanation": "Disclosed transactions still need audit evidence on terms, accounting and disclosure. Treating them as undisclosed was a Spring 2026 error.",
+      "explanation": "Disclosed transactions still require audit evidence regarding terms, accounting, and completeness. Option 3 is correct. Option 1 is wrong as it misapplies audit procedures. Option 2 is wrong as management's disclosure does not replace audit evidence. Option 4 is wrong as disclosed items must still be verified.",
       "section_id": "S5"
     },
     {
@@ -368,13 +368,13 @@
       "difficulty": "hard",
       "question": "Intentional non-disclosure of a related party by management indicates:",
       "options": [
-        "Nothing",
+        "That the audit can proceed as planned because the omission of a single party does not impact the overall audit strategy",
         "A possible fraud: reassess risks and the reliability of management's representations, and communicate with TCWG",
-        "Lower audit risk",
-        "That the matter is immaterial"
+        "A lower audit risk because management is likely hiding only minor transactions that do not affect the financial statements",
+        "That the matter is immaterial and should be ignored, provided the financial impact of the transaction is below the threshold"
       ],
       "answer": 1,
-      "explanation": "Intentional concealment is a fraud risk indicator affecting the whole audit. It does not lower risk and is not automatically immaterial.",
+      "explanation": "Intentional concealment is a fraud risk indicator affecting the whole audit. Option 2 is correct. Option 1 is wrong as it ignores fraud risk. Option 3 is wrong as it increases risk. Option 4 is wrong as fraud is never immaterial.",
       "section_id": "S5"
     }
   ],

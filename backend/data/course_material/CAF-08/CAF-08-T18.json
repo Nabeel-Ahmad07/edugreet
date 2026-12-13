@@ -252,13 +252,13 @@
       "difficulty": "easy",
       "question": "Which of the following is an ADJUSTING event after the reporting period?",
       "options": [
-        "A fire destroying a warehouse after the year end",
-        "A customer declared insolvent after the year end, owing a debt that existed at the year end",
-        "A share issue after the year end",
-        "A major acquisition after the year end"
+        "A fire destroying a warehouse facility occurring shortly after the reporting period",
+        "A customer declared insolvent after the year end, confirming a debt existed at year end",
+        "A new share issue occurring shortly after the reporting period to raise capital",
+        "A major corporate acquisition occurring shortly after the reporting period for expansion"
       ],
       "answer": 1,
-      "explanation": "The insolvency is evidence of the customer's condition at the year end. The fire, share issue and acquisition arise after the year end (non-adjusting).",
+      "explanation": "The insolvency is evidence of the customer's financial condition at the year end. The fire, share issue, and acquisition are non-adjusting events as they arise after the year end.",
       "section_id": "S1"
     },
     {
@@ -266,13 +266,13 @@
       "difficulty": "easy",
       "question": "During which period does the auditor have an ACTIVE duty to perform subsequent events procedures?",
       "options": [
-        "After the FS have been issued",
-        "Never",
-        "Only on the year-end date",
-        "From the period end to the date of the auditor's report"
+        "During the period starting after the financial statements have been formally issued",
+        "At no point during the audit engagement as it is not a required auditor duty",
+        "Only on the specific calendar date of the entity's financial year-end balance sheet",
+        "From the period end date up to the date of the signed auditor's report"
       ],
       "answer": 3,
-      "explanation": "Active procedures cover the year end up to the report date. After that, the duty is passive.",
+      "explanation": "Active procedures cover the period from the year end up to the report date. After the report date, the auditor's duty is passive.",
       "section_id": "S1"
     },
     {
@@ -280,13 +280,13 @@
       "difficulty": "easy",
       "question": "Management's going concern assessment should cover at least:",
       "options": [
-        "12 months from the end of the reporting period",
-        "3 months",
-        "5 years",
-        "The period until the AGM"
+        "A period of 12 months from the end of the reporting period",
+        "A period of 3 months from the end of the reporting period",
+        "A period of 5 years from the end of the reporting period",
+        "A period until the next annual general meeting of shareholders"
       ],
       "answer": 0,
-      "explanation": "IAS 1 requires at least 12 months from the reporting date. The other periods are not the requirement.",
+      "explanation": "IAS 1 requires management to assess going concern for at least 12 months from the reporting date. The other periods do not meet this standard requirement.",
       "section_id": "S4"
     },
     {
@@ -294,13 +294,13 @@
       "difficulty": "easy",
       "question": "Written representations should be dated:",
       "options": [
-        "At the year end",
-        "After the auditor's report",
-        "As near as practicable to, but not after, the date of the auditor's report",
-        "At any time"
+        "At the exact date of the financial year end for the entity",
+        "After the date of the signed auditor's report has passed",
+        "As near as practicable to, but not after, the auditor's report date",
+        "At any time during the audit process before the final audit file"
       ],
       "answer": 2,
-      "explanation": "ISA 580 requires dating as near as practicable to, but not after, the report date.",
+      "explanation": "ISA 580 requires written representations to be dated as near as practicable to, but not after, the date of the auditor's report.",
       "section_id": "S8"
     },
     {
@@ -308,13 +308,13 @@
       "difficulty": "medium",
       "question": "A material uncertainty about going concern exists and is adequately disclosed. The auditor's report should contain:",
       "options": [
-        "A qualified opinion",
-        "An adverse opinion",
-        "An unmodified opinion with a separate 'Material Uncertainty Related to Going Concern' section",
-        "A disclaimer of opinion"
+        "A qualified opinion due to the existence of the uncertainty",
+        "An adverse opinion due to the existence of the uncertainty",
+        "An unmodified opinion with a separate 'Material Uncertainty' section",
+        "A disclaimer of opinion due to the existence of the uncertainty"
       ],
       "answer": 2,
-      "explanation": "Adequate disclosure leads to an unmodified opinion with the separate MU section. Modified opinions apply when disclosure is inadequate or the basis is inappropriate.",
+      "explanation": "Adequate disclosure leads to an unmodified opinion with the separate MU section. Modified opinions are only required if disclosure is inadequate or the going concern basis is inappropriate.",
       "section_id": "S7"
     },
     {
@@ -322,13 +322,13 @@
       "difficulty": "medium",
       "question": "After the auditor's report date but before the FS are issued, the auditor learns of a fact that would have changed the report. The auditor should:",
       "options": [
-        "Discuss with management, decide whether the FS need amending, and if they are amended, extend procedures and issue a new report",
-        "Ignore it, because the report has been signed",
-        "Withdraw the report from the public",
-        "Inform only the shareholders"
+        "Discuss with management, decide if FS need amending, and if amended, extend procedures and issue a new report",
+        "Ignore the new information because the audit report has already been signed and released",
+        "Immediately withdraw the audit report from the public domain without discussing with management",
+        "Inform only the shareholders of the new fact without involving the board of directors"
       ],
       "answer": 0,
-      "explanation": "ISA 560 requires discussion, a decision on amendment, and a new report if amended. Ignoring it is wrong, and the other actions are premature or incomplete.",
+      "explanation": "ISA 560 requires discussion with management, a decision on amendment, and a new report if amended. Ignoring it is incorrect, and the other actions are premature or incomplete.",
       "section_id": "S3"
     },
     {
@@ -336,10 +336,10 @@
       "difficulty": "medium",
       "question": "Which of the following is an indicator of going concern problems?",
       "options": [
-        "An increase in sales",
-        "A new bank facility being agreed",
-        "A profitable new product",
-        "Net current liabilities and a loan covenant breach"
+        "A steady increase in annual sales and customer acquisition rates",
+        "A new long-term bank facility being agreed by core lenders",
+        "A highly profitable new product line launched in the market",
+        "Net current liabilities and a serious loan covenant breach"
       ],
       "answer": 3,
       "explanation": "Net current liabilities and covenant breaches are financial indicators. The other options are positive.",
@@ -365,9 +365,9 @@
       "question": "Which statement about written representations is correct?",
       "options": [
         "They are necessary evidence but are not sufficient on their own for the matters they cover",
-        "They are sufficient evidence on their own",
-        "They are not required",
-        "They are provided by the auditor"
+        "They are considered sufficient audit evidence on their own for all major financial statement assertions",
+        "They are completely optional audit evidence that can be omitted without impairing overall file quality",
+        "They are provided directly by the external auditor to management for formal annual sign-off purposes"
       ],
       "answer": 0,
       "explanation": "Representations are necessary but must be supported by other evidence. They are required and are provided by management.",

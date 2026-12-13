@@ -281,10 +281,10 @@
       "difficulty": "easy",
       "question": "The main purpose of a walkthrough is to:",
       "options": [
-        "Test the operating effectiveness of controls throughout the year",
-        "Count inventory",
+        "Test the operating effectiveness of controls across the entire financial period",
+        "Perform a physical count of closing inventory items at the main warehouse",
         "Confirm the auditor's understanding of the system and that controls are implemented",
-        "Recalculate depreciation"
+        "Recalculate depreciation charges using the entity's stated useful life"
       ],
       "answer": 2,
       "explanation": "A walkthrough confirms understanding and implementation, not effectiveness over the period. Counting and recalculation are different procedures.",
@@ -295,10 +295,10 @@
       "difficulty": "medium",
       "question": "Which is a test of control over the authorisation of purchase orders?",
       "options": [
-        "Recalculating supplier invoices",
-        "Confirming payables balances",
+        "Recalculating mathematical accuracy on a sample of supplier invoices",
+        "Confirming ending balances directly with a sample of trade payables",
         "Inspecting a sample of purchase orders for evidence of approval by an authorised manager",
-        "Performing an analytical review of purchases"
+        "Performing a high level analytical review of monthly purchase fluctuations"
       ],
       "answer": 2,
       "explanation": "Inspecting for approval tests the control. Recalculation, confirmation and analytics are substantive procedures.",
@@ -323,9 +323,9 @@
       "difficulty": "medium",
       "question": "An internal control questionnaire (ICQ) mainly contains:",
       "options": [
-        "Questions about whether the figures are correct",
-        "Information about audit fees",
-        "Staff names",
+        "Detailed questions about whether the financial statement figures are correct",
+        "Information regarding estimated audit fees and engagement terms",
+        "Administrative records showing staff names and department titles",
         "Questions designed to establish whether controls exist, such as 'Are purchase orders authorised?'"
       ],
       "answer": 3,
@@ -352,9 +352,9 @@
       "question": "Is inquiry alone sufficient as a test of controls?",
       "options": [
         "No; it must be combined with inspection, observation or re-performance",
-        "Yes",
-        "Yes, and it is the best evidence",
-        "Inquiry is not allowed at all"
+        "Yes; because management responses provide conclusive audit evidence",
+        "Yes; and it is considered the best evidence available to the auditor",
+        "Inquiry is not allowed at all under current auditing standards"
       ],
       "answer": 0,
       "explanation": "Inquiry alone is insufficient but can be combined with other methods. It is not the best evidence, and it is not banned.",
@@ -365,9 +365,9 @@
       "difficulty": "hard",
       "question": "At an inventory count, scanners update the stock system immediately as items are counted. What is the main effect on the count's reliability?",
       "options": [
-        "There is no issue",
-        "It increases reliability",
-        "It affects only payroll",
+        "There is no issue because real time updates ensure complete accuracy",
+        "It increases reliability by eliminating manual transcription errors",
+        "It affects only payroll processing controls and has no impact on inventory",
         "It weakens the audit trail: differences may be overwritten and recurring discrepancies hidden"
       ],
       "answer": 3,
@@ -379,10 +379,10 @@
       "difficulty": "hard",
       "question": "A deviation is found while testing a control. The auditor should:",
       "options": [
-        "Ignore it",
-        "Replace the item",
+        "Ignore it if the monetary amount involved is considered clearly trivial",
+        "Replace the tested item with a new one that shows a successful control outcome",
         "Evaluate its cause; consider increasing substantive procedures and reporting the deficiency",
-        "Stop the audit"
+        "Stop the audit immediately and issue a disclaimer of opinion on the financial statements"
       ],
       "answer": 2,
       "explanation": "Deviations must be evaluated, and they may reduce reliance on the control. Ignoring or replacing the item would bias the results, and stopping is excessive.",
@@ -393,10 +393,10 @@
       "difficulty": "hard",
       "question": "Controls were tested at the interim audit. What is needed for the period to the year end?",
       "options": [
-        "Nothing",
-        "Evidence about significant changes and the operation of controls in the remaining period (roll-forward)",
-        "Redoing the full year's testing",
-        "Relying on management's assurance"
+        "Perform no further audit procedures because interim testing is fully sufficient for the year",
+        "Obtain evidence about significant changes and the operation of controls in the remaining period",
+        "Repeat the entire set of control tests across the whole year to cover both periods together",
+        "Obtain written assurance from management regarding the ongoing effectiveness of systems"
       ],
       "answer": 1,
       "explanation": "Roll-forward procedures cover the remaining period. Doing nothing or relying on management is inadequate; redoing the whole year is unnecessary.",

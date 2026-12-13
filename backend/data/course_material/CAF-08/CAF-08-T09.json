@@ -255,10 +255,10 @@
       "difficulty": "easy",
       "question": "Primary responsibility for preventing and detecting fraud lies with:",
       "options": [
-        "The external auditor",
-        "The internal auditor only",
-        "The SECP",
-        "Management and those charged with governance"
+        "The external audit firm conducting the statutory audit engagement",
+        "The internal audit department reporting functionally to the board",
+        "The Securities and Exchange Commission through regulatory oversight",
+        "Management and those charged with governance of the entity"
       ],
       "answer": 3,
       "explanation": "Management and TCWG are primarily responsible. The external auditor seeks reasonable assurance; internal audit and regulators support but do not hold primary responsibility.",
@@ -270,9 +270,9 @@
       "question": "The three elements of the fraud triangle are:",
       "options": [
         "Incentive or pressure, opportunity, and attitude or rationalisation",
-        "Planning, testing and reporting",
-        "Inherent, control and detection risk",
-        "Integrity, objectivity and confidentiality"
+        "Planning phase, substantive testing phase and final reporting phase",
+        "Inherent risk factor, control risk factor and detection risk factor",
+        "Professional integrity, professional objectivity and client confidentiality"
       ],
       "answer": 0,
       "explanation": "The fraud triangle is incentive or pressure, opportunity, and attitude or rationalisation. The others are audit stages, audit risk components and ethical principles.",
@@ -312,9 +312,9 @@
       "question": "The risk of management override of controls is:",
       "options": [
         "Present in all entities, and specific procedures are always required",
-        "Relevant only for listed companies",
-        "Relevant only when controls are weak",
-        "Never a significant risk"
+        "Relevant only for listed companies with public shareholdings",
+        "Relevant only when internal controls are documented as weak",
+        "Never treated as a significant risk under auditing standards"
       ],
       "answer": 0,
       "explanation": "ISA 240 treats management override as a significant risk in every audit. It is not limited to listed entities or weak controls.",
@@ -325,9 +325,9 @@
       "difficulty": "medium",
       "question": "Which procedure responds specifically to the risk of management override?",
       "options": [
-        "Sending confirmations to customers only",
-        "Counting petty cash",
-        "Agreeing share capital to the register",
+        "Sending external bank confirmations to major customers only",
+        "Counting physical petty cash balances at year-end unannounced",
+        "Agreeing ordinary share capital movements to the share register",
         "Testing the appropriateness of journal entries and other adjustments"
       ],
       "answer": 3,
@@ -354,9 +354,9 @@
       "question": "Which of the following is an example of attitude or rationalisation?",
       "options": [
         "The CFO says small misstatements 'don't matter, everyone does it'",
-        "Weak segregation of duties",
-        "A profit-linked bonus scheme",
-        "A loan covenant close to breach"
+        "Weak segregation of duties across authorization and custody functions",
+        "A profit-linked bonus scheme creating aggressive growth targets",
+        "A restrictive loan covenant close to breach at the reporting date"
       ],
       "answer": 0,
       "explanation": "Dismissing misstatements as normal is rationalisation. Weak segregation is an opportunity; bonuses and covenants are incentives or pressures.",
@@ -381,10 +381,10 @@
       "difficulty": "hard",
       "question": "The auditor suspects fraud involving senior management. To whom should it be communicated?",
       "options": [
-        "Only junior staff",
-        "Only the media",
-        "Those charged with governance, and authorities if required by law",
-        "No one"
+        "Communicate exclusively with junior staff members without notifying any higher supervisory personnel",
+        "Disclose the findings solely to external media channels to protect public interest promptly",
+        "Report to those charged with governance, and inform authorities if required by law or regulation",
+        "Keep the suspicion completely confidential by disclosing it to no one inside or outside the entity"
       ],
       "answer": 2,
       "explanation": "Fraud involving management must be communicated to TCWG, with reporting to authorities where law requires. Juniors, the media or silence are inappropriate.",
@@ -395,13 +395,13 @@
       "difficulty": "hard",
       "question": "The auditor's responsibility in relation to fraud is to:",
       "options": [
-        "Detect all fraud",
-        "Obtain reasonable assurance that the FS as a whole are free from material misstatement, whether due to fraud or error",
-        "Take no responsibility at all",
-        "Report only fraud that management has discovered"
+        "Guarantee the absolute detection of every single instance of fraud within the entity completely",
+        "Obtain reasonable assurance that the financial statements as a whole are free from misstatement, whether due to fraud or error",
+        "Assume zero responsibility for identifying anomalies since management prepares the entire record",
+        "Verify only those fraudulent transactions that have already been discovered and reported by management"
       ],
       "answer": 1,
-      "explanation": "ISA 240 and ISA 200 require reasonable assurance about material misstatement from fraud or error. Detecting all fraud is impossible, and the other options understate the duty.",
+      "explanation": "ISA 240 and ISA 200 require reasonable assurance about misstatement from fraud or error. Detecting all fraud is impossible, and the other options understate the duty.",
       "section_id": "S3"
     }
   ],

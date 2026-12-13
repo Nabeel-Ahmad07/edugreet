@@ -148,7 +148,7 @@ export default function Assistant() {
   const courseName = (code) => courses.find((c) => c.code === code)?.name
   const groups = [
     ...courses.map((c) => ({ code: c.code, name: c.name, items: threads.filter((t) => t.course_code === c.code) })),
-    { code: 'other', name: 'Other', items: threads.filter((t) => !courses.some((c) => c.code === t.course_code)) },
+    { code: 'other', name: 'All your courses: each question goes to the right one', items: threads.filter((t) => !courses.some((c) => c.code === t.course_code)) },
   ].filter((g) => g.items.length || g.code !== 'other')
   const empty = !chatId && !pending
 
@@ -168,8 +168,8 @@ export default function Assistant() {
         <div className="flex-1 space-y-5 overflow-y-auto px-3 pb-4">
           {groups.map((g) => (
             <div key={g.code}>
-              <div className="px-2 font-mono text-[10px] uppercase tracking-wider text-brand-600">{g.code === 'other' ? 'Other' : g.code}</div>
-              {g.code !== 'other' && <div className="truncate px-2 text-[11px] text-slate-400">{g.name}</div>}
+              <div className="px-2 font-mono text-[10px] uppercase tracking-wider text-brand-600">{g.code === 'other' ? 'Auto' : g.code}</div>
+              <div className="truncate px-2 text-[11px] text-slate-400">{g.name}</div>
               <ul className="mt-1.5 space-y-0.5">
                 {g.items.map((t) => (
                   <li key={t.id} className="group relative">
@@ -204,10 +204,21 @@ export default function Assistant() {
         {thread && (
           <header className="flex items-center justify-between gap-3 border-b border-slate-200 px-6 py-3">
             <div className="min-w-0 truncate text-sm font-medium text-slate-800">{thread.title}</div>
-            {thread.course_code && <Badge tone="brand">{thread.course_code} · {courseName(thread.course_code) || 'course'}</Badge>}
+            {thread.course_code ? <Badge tone="brand">{thread.course_code} · {courseName(thread.course_code) || 'course'}</Badge> : <Badge tone="slate">Auto · all your courses</Badge>}
           </header>
         )}
-        <ErrorBox error={loadErr} />
+        {loadErr && (
+          <div className="m-6 space-y-3">
+            <ErrorBox error={loadErr} />
+            <button type="button" onClick={() => { setLoadErr(null); newChat() }} className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white hover:bg-brand-700">Start a new chat</button>
+          </div>
+        )}
+        {start?.active_mock && (
+          <div className="m-6 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+            You have a mock exam in progress ({start.active_mock.course_code}). The Exam Assistant is closed until you submit it.{' '}
+            <Link className="font-medium underline" to={`/student/path/${start.active_mock.course_code}/${start.active_mock.topic_id}?tab=test`}>Go to the exam</Link>
+          </div>
+        )}
 
         {empty ? (
           <div className="flex flex-1 flex-col items-center justify-center px-6 pb-16">
@@ -331,7 +342,7 @@ function AssistantMessage({ m }) {
       {showSources && <Sources sources={meta.sources} />}
       {meta.removed_claims?.length > 0 && (
         <details className="mt-2 text-xs text-slate-500">
-          <summary className="cursor-pointer">{meta.removed_claims.length} unsupported statement(s) removed by the answer check</summary>
+          <summary className="cursor-pointer">{meta.removed_claims.length} unsupported {meta.removed_claims.length === 1 ? "statement" : "statements"} removed by the answer check</summary>
           <ul className="mt-1 list-disc pl-5">{meta.removed_claims.map((c, j) => <li key={j}>{c}</li>)}</ul>
         </details>
       )}
@@ -430,8 +441,10 @@ function Composer({ onSend, busy, courses, lockedCourse, courseChoice, setCourse
         </button>
       </div>
       <div className="mt-2 flex items-center justify-between gap-3">
-        {lockedCourse ? (
-          <span className="text-xs text-slate-500">This chat stays in <span className="text-brand-600">{lockedCourse}</span></span>
+        {lockedCourse === null ? (
+          <span className="text-xs text-slate-500">Auto: each question goes to the right course</span>
+        ) : lockedCourse ? (
+          <span className="text-xs text-slate-500">This chat is for <span className="text-brand-600">{lockedCourse}</span>. A question from another of your courses is answered from that course.</span>
         ) : (
           <select
             value={courseChoice}

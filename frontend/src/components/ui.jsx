@@ -132,5 +132,12 @@ export function Sources({ sources }) {
   )
 }
 
-export const fmtDate = (iso) => (iso ? new Date(iso + (iso.endsWith('Z') || iso.includes('+') ? '' : 'Z')).toLocaleString() : '—')
+// Pakistani style: 13 Dec 2026, 2:06 AM (Pakistan time)
+export const fmtDate = (iso) => {
+  if (!iso) return '—'
+  const d = new Date(iso + (iso.endsWith('Z') || iso.includes('+') ? '' : 'Z'))
+  const day = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Karachi' })
+  const time = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Karachi' })
+  return `${day}, ${time}`
+}
 export const fmtFee = (v) => (v ? `Rs ${v.toLocaleString()}` : 'Not listed')

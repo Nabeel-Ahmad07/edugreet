@@ -9,6 +9,7 @@ from datetime import datetime, timedelta, timezone
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from .text import plural
 from . import llm, settings_store
 from .audit import verify_chain
 from .models import AuditLog, Escalation, IntegrationLog, Payment, ReconMismatch
@@ -54,7 +55,7 @@ def compute(db: Session) -> list[dict]:
                                                         IntegrationLog.status == "failed")).all()
     if sync_fail:
         add("critical" if len(sync_fail) > 2 else "warning", "failure", "IQSF integration failures",
-            f"{len(sync_fail)} failed call(s) to IQSF in 24 hours. Latest: {sync_fail[-1].detail or sync_fail[-1].operation}")
+            f"{plural(len(sync_fail), 'failed call')} to IQSF in 24 hours. Latest: {sync_fail[-1].detail or sync_fail[-1].operation}")
 
     if not llm.online():
         add("warning", "failure", "AI service offline", "Gemini is not available. Answers use offline fallbacks.")
@@ -71,7 +72,7 @@ def compute(db: Session) -> list[dict]:
     stale = db.scalars(select(Escalation).where(Escalation.status != "resolved",
                                                 Escalation.created_at <= _since(24))).all()
     if stale:
-        add("info", "failure", f"{len(stale)} escalation(s) waiting over 24 hours",
+        add("info", "failure", f"{plural(len(stale), 'escalation')} waiting over 24 hours",
             "Users are waiting for a staff reply.")
     order = {"critical": 0, "warning": 1, "info": 2}
     return sorted(out, key=lambda a: order[a["severity"]])

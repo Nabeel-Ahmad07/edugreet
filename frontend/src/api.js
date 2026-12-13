@@ -11,7 +11,36 @@ export class ApiError extends Error {
   }
 }
 
-export async function api(path, { method = 'GET', body } = {}) {
+// The same GET already on its way (e.g. React running a page's first effect twice in development) shares one
+// request, so the server sees, and audits, a single view.
+const inflight = new Map()
+
+export function api(path, opts = {}) {
+  if ((opts.method || 'GET') !== 'GET') return request(path, opts)
+  const key = `${getToken() || ''} ${path}`
+  if (inflight.has(key)) return inflight.get(key)
+  const p = request(path, opts).finally(() => setTimeout(() => inflight.delete(key), 300))
+  inflight.set(key, p)
+  return p
+}
+
+// Turns the server's field checks into plain sentences ("Must be at most 30.").
+function friendly(d) {
+  const field = (d.loc || []).filter((x) => x !== 'body' && typeof x === 'string').pop()
+  const name = field ? field.replace(/_/g, ' ') : ''
+  const lim = d.ctx && (d.ctx.le ?? d.ctx.ge ?? d.ctx.lt ?? d.ctx.gt ?? d.ctx.max_length ?? d.ctx.min_length)
+  let text = d.msg || 'Invalid value'
+  if (/less than or equal/.test(text)) text = `must be at most ${lim}`
+  else if (/greater than or equal/.test(text)) text = `must be at least ${lim}`
+  else if (/at most \d+ character/.test(text)) text = `must be ${lim} characters or fewer`
+  else if (/at least \d+ character/.test(text)) text = `must be at least ${lim} characters`
+  else if (/valid integer|valid number/.test(text)) text = 'must be a number'
+  else if (/Field required/.test(text)) text = 'is required'
+  else text = text.replace(/^Value error, /, '')
+  return name ? `${name[0].toUpperCase()}${name.slice(1)} ${text}.` : `${text[0].toUpperCase()}${text.slice(1)}.`
+}
+
+async function request(path, { method = 'GET', body } = {}) {
   const headers = { 'Content-Type': 'application/json' }
   const token = getToken()
   if (token) headers.Authorization = `Bearer ${token}`
@@ -28,8 +57,11 @@ export async function api(path, { method = 'GET', body } = {}) {
       window.dispatchEvent(new Event('edugreet:logout'))
     }
     let msg = data?.detail
-    if (Array.isArray(msg)) msg = msg.map((d) => d.msg).join('; ')
-    throw new ApiError(res.status, msg || `Request failed (${res.status})`)
+    if (Array.isArray(msg)) msg = msg.map(friendly).join(' ')
+    else if (msg && typeof msg === 'object') msg = msg.message || JSON.stringify(msg)
+    const err = new ApiError(res.status, msg || `Request failed (${res.status})`)
+    err.data = data?.detail
+    throw err
   }
   return data
 }

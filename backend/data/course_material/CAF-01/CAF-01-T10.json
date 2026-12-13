@@ -230,10 +230,10 @@
       "difficulty": "easy",
       "question": "Recoverable amount is defined as:",
       "options": [
-        "The lower of fair value and value in use",
-        "Fair value less costs of disposal only",
+        "The lower of fair value less costs of disposal and value in use",
+        "Fair value less costs of disposal excluding any disposal costs",
         "The higher of fair value less costs of disposal and value in use",
-        "The carrying amount"
+        "The carrying amount recorded in the statement of financial position"
       ],
       "answer": 2,
       "explanation": "IAS 36 uses the higher of FVLCOD and VIU. The lower would understate it, FVLCOD alone ignores VIU, and the carrying amount is what it is compared with.",
@@ -300,9 +300,9 @@
       "difficulty": "medium",
       "question": "Which discount rate is used to calculate value in use?",
       "options": [
-        "A post-tax rate",
-        "Always the entity's borrowing rate",
-        "Zero, because cash flows are not discounted",
+        "A post-tax rate adjusted for general entity-wide operating costs",
+        "Always the entity's incremental weighted average borrowing rate",
+        "A nominal zero rate because future cash flows are not discounted",
         "A pre-tax rate reflecting the time value of money and asset-specific risks"
       ],
       "answer": 3,
@@ -370,10 +370,10 @@
       "difficulty": "hard",
       "question": "Management has a 5-year budget for an asset with 3 years of useful life remaining. Which cash flows are used in value in use?",
       "options": [
-        "Only the 3 years of remaining life (plus disposal proceeds)",
-        "All 5 years",
-        "Cash flows in perpetuity",
-        "Only the next year"
+        "Only the 3 years of remaining useful life plus any estimated disposal proceeds",
+        "All 5 years included within the official management operating budget period",
+        "Estimated annual cash flows projected in perpetuity from the reporting date",
+        "Only the next year based on the most recent annual financial statement"
       ],
       "answer": 0,
       "explanation": "Value in use covers the asset's remaining useful life. Using 5 years or perpetuity overstates it, and using one year understates it.",

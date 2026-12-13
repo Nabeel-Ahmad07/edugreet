@@ -14,14 +14,18 @@ export default function Escalations() {
   const [pending, setPending] = useState(null)
   const [error, setError] = useState(null)
   const [msg, setMsg] = useState(null)
+  const [openRows, setOpenRows] = useState(null) // open escalations, for the tab badge on every tab
 
+  const refreshOpen = useCallback(() => { api('/api/staff/escalations?status=open').then(setOpenRows).catch(() => {}) }, [])
   const load = useCallback(() => {
     setRows(null)
     if (tab === 'pending') api('/api/staff/pending-actions').then(setPending).catch(setError)
-    else api(`/api/staff/escalations?status=${tab}`).then(setRows).catch(setError)
+    else api(`/api/staff/escalations?status=${tab}`).then((r) => { setRows(r); if (tab === 'open') setOpenRows(r) }).catch(setError)
   }, [tab])
   useEffect(load, [load])
-  useEffect(() => { api('/api/staff/pending-actions').then(setPending).catch(() => {}) }, [])
+  useEffect(() => { setMsg(null); setError(null) }, [tab]) // a success message belongs to the tab it was shown on
+  useEffect(() => { api('/api/staff/pending-actions').then(setPending).catch(() => {}); refreshOpen() }, [refreshOpen])
+  const replied = openRows ? openRows.filter((e) => e.status === 'in_progress').length : 0
 
   const act = async (fn, done) => {
     setError(null)
@@ -29,6 +33,7 @@ export default function Escalations() {
       const r = await fn()
       setMsg(typeof done === 'function' ? done(r) : done)
       load()
+      refreshOpen()
       api('/api/staff/pending-actions').then(setPending).catch(() => {})
     } catch (e) {
       setError(e)
@@ -42,7 +47,7 @@ export default function Escalations() {
         subtitle="Requests the AI passed to staff because it could not decide the right action, plus everything else waiting for a person."
       />
       <Tabs value={tab} onChange={setTab} tabs={[
-        { value: 'open', label: 'Escalation queue', count: rows && tab === 'open' ? rows.length : undefined },
+        { value: 'open', label: 'Escalation queue', count: openRows?.length, hint: replied ? `${replied} replied, not yet resolved` : undefined },
         { value: 'pending', label: 'Pending actions', count: pending?.length },
         { value: 'resolved', label: 'Resolved' },
       ]} />
@@ -87,7 +92,7 @@ function EscalationCard({ e, canAct, act }) {
     <Card>
       <div className="flex flex-wrap items-center gap-2 text-xs">
         <Badge tone={CHANNEL[e.channel]?.tone}>{CHANNEL[e.channel]?.label || e.channel}</Badge>
-        <span className="font-medium text-slate-700">{conv?.name && conv.name !== 'Unknown caller' ? `${conv.name} · ` : ''}{e.contact}</span>
+        <span className="font-medium text-slate-700">{e.name || e.contact}</span>
         {e.context?.contact_kind && <Badge tone={{ student: 'green', applicant: 'blue', lead: 'amber' }[e.context.contact_kind]}>{e.context.contact_kind === 'student' ? 'IQSF student' : e.context.contact_kind}</Badge>}
         {conv?.simulated && <Badge>simulated</Badge>}
         {e.context?.record_id && <Link to={`/staff/records/${e.context.record_id}`} className="text-brand-600 hover:underline">record</Link>}
@@ -95,7 +100,7 @@ function EscalationCard({ e, canAct, act }) {
         <Badge tone="amber">{e.reason}</Badge>
         {e.department && <Badge>{e.department}</Badge>}
         <Badge tone={e.status === 'open' ? 'red' : e.status === 'in_progress' ? 'blue' : 'green'}>
-          {e.status === 'open' ? 'Waiting for staff' : e.status === 'in_progress' ? (voice ? 'Staff on the call' : 'Staff replied') : 'Resolved'}
+          {e.status === 'open' ? 'Waiting for staff' : e.status === 'in_progress' ? (voice ? 'Staff on the call' : 'Staff replied · awaiting resolution') : 'Resolved'}
         </Badge>
         <span className="text-slate-400">{fmtDate(e.at)}</span>
       </div>

@@ -278,10 +278,10 @@
       "difficulty": "medium",
       "question": "Audit documentation must be sufficient to enable whom to understand the work performed?",
       "options": [
-        "The client's management",
-        "Any member of the public",
-        "An experienced auditor with no previous connection with the audit",
-        "The audit junior who did the work"
+        "The client's internal management team responsible for preparing the financial statements",
+        "Any interested member of the general public reviewing the published reports",
+        "An experienced auditor with no previous connection with the specific audit engagement",
+        "The specific audit junior who originally performed the detailed testing work"
       ],
       "answer": 2,
       "explanation": "ISA 230 uses the experienced auditor test. The client, the public and the preparer are not the benchmark.",
@@ -293,9 +293,9 @@
       "question": "For how long are audit files normally kept?",
       "options": [
         "Usually not less than five years from the date of the auditor's report",
-        "One year",
-        "Until the fee is paid",
-        "Forever"
+        "Exactly one year following the completion of the interim field work phase",
+        "Until the final outstanding statutory audit fee is fully settled",
+        "Forever without any destruction allowed under firm retention policy"
       ],
       "answer": 0,
       "explanation": "Quality management policies generally require at least five years from the report date (longer if law requires). The other options are not the standard.",
@@ -320,10 +320,10 @@
       "difficulty": "medium",
       "question": "An advantage of standardised working papers is that they:",
       "options": [
-        "Encourage a mechanical approach",
+        "Encourage a mechanical approach to testing without proper critical thinking",
         "Improve efficiency and consistency, and make delegation and review easier",
-        "Remove the need for professional judgement",
-        "Remove the need for review"
+        "Remove the need for exercising complex professional judgement entirely",
+        "Remove the need for partner review of routine documentation tasks"
       ],
       "answer": 1,
       "explanation": "Standardisation improves efficiency, consistency, delegation and review. A mechanical approach is a disadvantage, and judgement and review are still needed.",
@@ -335,9 +335,9 @@
       "question": "If the auditor needs to add to the documentation after the final file has been assembled, the auditor must:",
       "options": [
         "Document the reasons for the change, and when and by whom it was made and reviewed",
-        "Delete the old papers",
-        "Never make any change in any circumstances",
-        "Obtain the client's approval"
+        "Delete the old papers immediately to ensure only current records are retained",
+        "Never make any change in any circumstances after assembly is completed",
+        "Obtain the formal approval of the client before modifying working papers"
       ],
       "answer": 0,
       "explanation": "Changes are allowed with the reasons and the who and when recorded. Deleting papers is prohibited, changes are not always banned, and client approval is irrelevant.",

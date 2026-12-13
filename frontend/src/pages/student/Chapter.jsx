@@ -1,16 +1,23 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { api } from '../../api'
-import { AnswerText, Badge, Button, Card, ConfidenceBadge, ErrorBox, Sources, Spinner, fmtDate, inputCls } from '../../components/ui'
+import { AnswerText, Button, Card, ConfidenceBadge, ErrorBox, Sources, Spinner, inputCls } from '../../components/ui'
 import { Markdown } from '../../components/Markdown'
 import ChapterNotes from './ChapterNotes'
+import { MockTab } from './MockExam'
 import { McqCard, StatusBadge, pct } from './pathUi'
 
 const TABS = [
   ['learn', 'Learn'],
   ['practice', 'Practice'],
-  ['test', 'Chapter test'],
+  ['test', 'Mock exam'],
 ]
+
+// A short, properly cased example question for the chapter, e.g. "Explain IAS 16 simply"
+function exampleQuestion(title) {
+  const t = title.split(/[(:]/)[0].replace(/\band the\b.*$/i, '').trim()
+  return `e.g. Explain ${t.length > 28 ? t.slice(0, t.lastIndexOf(' ', 28)) : t}`
+}
 
 export default function Chapter() {
   const { code, topicId } = useParams()
@@ -27,8 +34,10 @@ export default function Chapter() {
     reload()
   }, [reload])
 
-  if (err) return <ErrorBox error={err} />
+  if (err) return <ErrorWithBack error={err} code={code} />
   if (!ch) return <Spinner label="Loading chapter..." />
+  const lockedHere = ch.active_mock && String(ch.active_mock.topic_id) === String(topicId)
+  const lockedElsewhere = ch.active_mock && !lockedHere
 
   return (
     <>
@@ -48,7 +57,7 @@ export default function Chapter() {
           <div className="text-xs text-slate-500">{ch.practice.correct}/{ch.practice.attempts} correct</div>
         </Card>
         <Card className="p-4 sm:col-span-1">
-          <div className="text-xs font-medium uppercase tracking-wide text-slate-500">Chapter test</div>
+          <div className="text-xs font-medium uppercase tracking-wide text-slate-500">Mock exam</div>
           <div className="mt-1 text-xl font-semibold">{pct(ch.test.latest)}</div>
           <div className="text-xs text-slate-500">{ch.test.attempts ? `latest of ${ch.test.attempts} · best ${pct(ch.test.best)}` : 'not taken yet'}</div>
         </Card>
@@ -58,8 +67,15 @@ export default function Chapter() {
         </Card>
       </div>
 
+      {ch.active_mock && (
+        <div className="mt-5 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
+          You have a mock exam in progress{lockedElsewhere ? ' in another chapter' : ''}. Notes, practice and the Exam Assistant are closed until you submit it.
+          {lockedElsewhere && <> <Link className="font-medium underline" to={`/student/path/${ch.active_mock.course_code}/${ch.active_mock.topic_id}?tab=test`}>Go to the exam</Link></>}
+        </div>
+      )}
+
       <div className="mt-6 flex gap-1 border-b border-slate-200">
-        {TABS.map(([k, label]) => (
+        {TABS.filter(([k]) => !ch.active_mock || k === 'test').map(([k, label]) => (
           <button
             key={k}
             type="button"
@@ -72,9 +88,9 @@ export default function Chapter() {
       </div>
 
       <div className="mt-5">
-        {tab === 'learn' && <Learn ch={ch} code={code} onPractice={() => setParams({ tab: 'practice' })} />}
-        {tab === 'practice' && <Practice code={code} topicId={Number(topicId)} onChange={reload} onTest={() => setParams({ tab: 'test' })} />}
-        {tab === 'test' && <ChapterTest ch={ch} code={code} topicId={topicId} onChange={reload} />}
+        {tab === 'learn' && !ch.active_mock && <Learn ch={ch} code={code} onPractice={() => setParams({ tab: 'practice' })} />}
+        {tab === 'practice' && !ch.active_mock && <Practice code={code} topicId={Number(topicId)} onChange={reload} onTest={() => setParams({ tab: 'test' })} />}
+        {(tab === 'test' || ch.active_mock) && <MockTab ch={ch} code={code} topicId={topicId} onChange={reload} />}
       </div>
     </>
   )
@@ -126,8 +142,8 @@ function Learn({ ch, code, onPractice }) {
         <Card>
           <div className="font-semibold text-slate-900">Ask about this chapter</div>
           <p className="mt-1 text-xs text-slate-500">Answers come from your {code} material, with sources.</p>
-          <form onSubmit={ask} className="mt-3 flex gap-2">
-            <input className={inputCls} value={q} onChange={(e) => setQ(e.target.value)} placeholder={`e.g. explain ${ch.title.split('(')[0].trim().toLowerCase()} simply`} />
+          <form onSubmit={ask} className="mt-3 flex flex-col items-end gap-2">
+            <input className={inputCls} value={q} onChange={(e) => setQ(e.target.value)} placeholder={exampleQuestion(ch.title)} />
             <Button type="submit" disabled={busy}>{busy ? '...' : 'Ask'}</Button>
           </form>
           {busy && <div className="mt-3"><Spinner label="Searching your course material..." /></div>}
@@ -136,7 +152,7 @@ function Learn({ ch, code, onPractice }) {
         {answers.map((a, i) => (
           <Card key={i} className="p-4">
             <div className="text-sm font-medium text-slate-900">{a.question}</div>
-            <div className="my-2"><ConfidenceBadge level={a.level} value={a.confidence} /></div>
+            {a.level !== "n/a" && <div className="my-2"><ConfidenceBadge level={a.level} value={a.confidence} /></div>}
             <AnswerText text={a.answer} />
             <Sources sources={a.sources} />
           </Card>
@@ -206,9 +222,9 @@ function Practice({ code, topicId, onChange, onTest }) {
           {finished && (
             <Card className="flex flex-wrap items-center justify-between gap-3 bg-slate-50">
               <div className="text-sm text-slate-700">
-                You got <strong>{score} / {set.questions.length}</strong>. Practise more, or check yourself with the chapter test.
+                You got <strong>{score} / {set.questions.length}</strong>. Practise more, or check yourself with the mock exam.
               </div>
-              <Button onClick={onTest}>Go to chapter test</Button>
+              <Button onClick={onTest}>Go to the mock exam</Button>
             </Card>
           )}
         </>
@@ -217,131 +233,19 @@ function Practice({ code, topicId, onChange, onTest }) {
   )
 }
 
-/* ---------- Chapter test: timed, unlimited attempts ---------- */
+/* ---------- Errors with a way back ---------- */
 
-function ChapterTest({ ch, code, topicId, onChange }) {
-  const [test, setTest] = useState(null)
-  const [chosen, setChosen] = useState([])
-  const [result, setResult] = useState(null)
-  const [left, setLeft] = useState(0)
-  const [busy, setBusy] = useState(false)
-  const [err, setErr] = useState(null)
-  const submitted = useRef(false)
-
-  const start = async () => {
-    setBusy(true)
-    setErr(null)
-    setResult(null)
-    try {
-      const t = await api(`/api/student/path/${code}/chapters/${topicId}/tests`, { method: 'POST' })
-      submitted.current = false
-      setTest(t)
-      setChosen(t.questions.map(() => null))
-      setLeft(t.time_limit_sec)
-    } catch (e) {
-      setErr(e)
-    } finally {
-      setBusy(false)
-    }
-  }
-
-  const submit = useCallback(async () => {
-    if (!test || submitted.current) return
-    submitted.current = true
-    setBusy(true)
-    try {
-      setResult(await api(`/api/student/tests/${test.test_id}/submit`, { method: 'POST', body: { answers: chosen } }))
-      setTest(null)
-      onChange()
-    } catch (e) {
-      submitted.current = false
-      setErr(e)
-    } finally {
-      setBusy(false)
-    }
-  }, [test, chosen, onChange])
-
-  // countdown; submits automatically when time runs out
-  useEffect(() => {
-    if (!test) return
-    if (left <= 0) {
-      submit()
-      return
-    }
-    const t = setTimeout(() => setLeft((s) => s - 1), 1000)
-    return () => clearTimeout(t)
-  }, [test, left, submit])
-
-  if (test) {
-    const answered = chosen.filter((c) => c != null).length
-    return (
-      <div className="space-y-4">
-        <div className="sticky top-0 z-10 flex items-center justify-between rounded-xl border border-slate-200 bg-white/95 px-5 py-3 shadow-sm backdrop-blur">
-          <span className="text-sm text-slate-600">{answered} of {test.questions.length} answered</span>
-          <span className={`font-mono text-lg font-semibold ${left < 60 ? 'text-rose-600' : 'text-slate-900'}`}>
-            {Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}
-          </span>
-          <Button onClick={submit} disabled={busy}>{busy ? 'Marking...' : 'Submit test'}</Button>
-        </div>
-        {test.questions.map((q, n) => (
-          <McqCard key={q.id} index={n} question={q} chosen={chosen[n]} onChoose={(i) => setChosen((c) => c.map((v, j) => (j === n ? i : v)))} />
-        ))}
-        <ErrorBox error={err} />
-      </div>
-    )
-  }
-
-  if (result) {
-    const tone = { completed: 'bg-emerald-50 border-emerald-200 text-emerald-900', revise: 'bg-amber-50 border-amber-200 text-amber-900', redo: 'bg-rose-50 border-rose-200 text-rose-900' }[result.chapter.status]
-    return (
-      <div className="space-y-4">
-        <div className={`rounded-xl border p-5 ${tone}`}>
-          <div className="text-sm font-medium">Your score</div>
-          <div className="mt-1 text-3xl font-semibold">{Math.round(result.score * 100)}% <span className="text-base font-normal">({result.correct}/{result.total})</span></div>
-          <div className="mt-2 font-medium">{result.chapter.recommendation}</div>
-          {result.overtime && <div className="mt-1 text-xs">Submitted after the time limit.</div>}
-          <div className="mt-4 flex gap-2">
-            <Button onClick={start} disabled={busy}>{busy ? 'Preparing...' : 'Retake with new questions'}</Button>
-            <Link to={`/student/path?course=${code}`} className="rounded-lg border border-current/20 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50">Back to study path</Link>
-          </div>
-        </div>
-        <div className="text-sm font-semibold text-slate-900">Review your answers</div>
-        {result.review.map((q, n) => (
-          <McqCard key={q.id} index={n} question={q} chosen={q.chosen} result={q} onChoose={() => {}} />
-        ))}
-      </div>
-    )
-  }
-
+function ErrorWithBack({ error, code }) {
+  const notEnrolled = error?.status === 403
   return (
-    <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
-      <Card>
-        <div className="font-semibold text-slate-900">Chapter test</div>
-        <ul className="mt-3 space-y-1.5 text-sm text-slate-600">
-          <li>• {ch.test_format.questions} exam-style questions, {ch.test_format.minutes} minutes</li>
-          <li>• No feedback until you submit, like a real exam</li>
-          <li>• Take it any time, as often as you like. New questions each attempt</li>
-          <li>• Your latest score decides the chapter: 75%+ completed, 50–74% revise later, below 50% redo</li>
-        </ul>
-        <Button className="mt-5" onClick={start} disabled={busy}>{busy ? 'Preparing your test...' : ch.test.attempts ? 'Retake test' : 'Start test'}</Button>
-        {busy && <p className="mt-2 text-xs text-slate-500">Writing fresh questions from this chapter can take a few seconds.</p>}
-        <ErrorBox error={err} />
-      </Card>
-      <Card className="h-fit">
-        <div className="font-semibold text-slate-900">Your attempts</div>
-        {ch.tests.length ? (
-          <ul className="mt-3 divide-y divide-slate-100">
-            {ch.tests.map((t, i) => (
-              <li key={t.id} className="flex items-center justify-between py-2 text-sm">
-                <span className="text-slate-500">{i === 0 ? 'Latest · ' : ''}{fmtDate(t.submitted_at)}</span>
-                <Badge tone={t.score >= 0.75 ? 'green' : t.score >= 0.5 ? 'amber' : 'red'}>{Math.round(t.score * 100)}% · {t.correct}/{t.total}</Badge>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="mt-2 text-sm text-slate-500">No attempts yet.</p>
-        )}
-      </Card>
+    <div className="space-y-3">
+      <ErrorBox error={error} />
+      <div className="flex gap-2">
+        <Link to={notEnrolled ? '/student' : `/student/path?course=${code}`} className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white hover:bg-brand-700">
+          {notEnrolled ? 'Back to dashboard' : `Back to ${code} study path`}
+        </Link>
+        {!notEnrolled && <Link to="/student" className="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50">Dashboard</Link>}
+      </div>
     </div>
   )
 }

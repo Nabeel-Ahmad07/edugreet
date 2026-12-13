@@ -22,7 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from sqlalchemy import delete, select  # noqa: E402
+from sqlalchemy import delete, func, select  # noqa: E402
 
 from app.audit import audit  # noqa: E402
 from app.config import DATA_DIR  # noqa: E402
@@ -89,12 +89,18 @@ def build() -> tuple[list[tuple], dict, dict]:
                 f"{' or '.join(prices)} for this {what}. Give the page fee, mention the difference, and ask the person to "
                 "confirm the current fee with IQSF on WhatsApp +92-348-2000007.")
 
-    # One fact sheet per course code (the site has several pages for some codes, one per instructor)
+    # One fact sheet per course (the site has several pages for some courses, one per instructor). Two different
+    # courses under one code (CAF-06, CFAP-04 on the website) get a sheet each and are never merged.
+    from app import kb_conflicts
     by_code: dict[str, list[dict]] = {}
     for c in courses["courses"]:
-        by_code.setdefault(c["code"], []).append(c)
+        key = (c["code"], kb_conflicts._title_key(kb_conflicts.course_title(c["name"])))
+        by_code.setdefault(key, []).append(c)
+    titles_per_code: dict[str, list[str]] = {}
+    for (code, _), items in by_code.items():
+        titles_per_code.setdefault(code, []).append(kb_conflicts.course_title(items[0]["name"]))
     course_rows = {}
-    for code, items in by_code.items():
+    for (code, _), items in by_code.items():
         names = []
         for c in items:
             names += [n for n in instructors(c["instructors"], c["name"]) if n not in names]
@@ -110,15 +116,26 @@ def build() -> tuple[list[tuple], dict, dict]:
         if videos:
             lines.append("Demo lecture video: " + ", ".join(videos) + ".")
         lines.append("Duration, class timings, start dates and delivery mode are not published on the website.")
+        own = kb_conflicts.course_title(items[0]["name"])
+        others = [t for t in titles_per_code[code] if t != own]
+        if others:
+            lines.append(f"Note: the website also lists a different course under the same code {code}: "
+                         + "; ".join(f"“{t}”" for t in others) + ". These are separate courses with different "
+                         "teachers, so please say which one you mean. You can confirm the current course with IQSF "
+                         "on WhatsApp +92-348-2000007.")
         warn = warning(" / ".join(fees), prices, "course") if prices and fees else None
         if warn:
             lines.append(warn)
         title = re.sub(r"\s+by\s+.*$", "", items[0]["name"], flags=re.I).strip()
         if not title.upper().startswith(code.split("-")[0]):  # e.g. 'Management Professional Competence (MSA-2)'
             title = f"{code} {re.sub(r'\s*\(.*?\)', '', title)}"
+        if others:
+            title = f"{code} {own}"
         docs.append((f"{title}: course fee, instructors and free trial", "\n".join(lines), items[0]["url"], NOTE))
-        course_rows[code] = {"title": title, "instructors": names, "fee": rs(fees[0]) if fees else None, "url": items[0]["url"],
-                             "conflict": warn}
+        row = {"title": title, "instructors": names, "fee": rs(fees[0]) if fees else None, "url": items[0]["url"],
+               "conflict": warn or (f"The website lists {len(others) + 1} different courses under {code}: "
+                                    + " / ".join([own] + others) + ". Confirm with IQSF." if others else None)}
+        course_rows[code if code not in course_rows else f"{code} ({own})"] = row
 
     bundle_rows = []
     for b in courses["bundles"]:
@@ -151,19 +168,53 @@ def build() -> tuple[list[tuple], dict, dict]:
                "How to enrol: " + " ".join(inst["how_to_enrol_steps"]),
                "Office hours, payment methods, refund policy and class timings are not published on the website."]
     docs.append(("IQSF contact details, address and how to enrol", "\n".join(contact), "https://iqsf.pk/contact-us/", NOTE))
+    # The same enrolment steps on their own, so "how do I register / get admission / join CAF-01?" finds them
+    enrol = ["How to enrol, register or get admission at IQSF for any course (for example CAF-01, PRC-01 or a "
+             "module bundle). Steps described on the website:"] + [f"- {step}" for step in inst["how_to_enrol_steps"]]
+    enrol.append("A student account on the website is created on the Student Registration page "
+                 "(https://iqsf.pk/student-registration/); an existing account logs in at https://iqsf.pk/dashboard/.")
+    docs.append(("How to enrol, register or get admission at IQSF", "\n".join(enrol), "https://iqsf.pk/faqs/", NOTE))
+
+    # Some blog posts give a subject the wrong code (one calls Business Law "CAF-01"; the course pages say CAF-04).
+    # The course pages win: "<wrong code> <subject name>" is rewritten with the subject's code from its course page.
+    subjects = []
+    for code, row in course_rows.items():
+        core = re.sub(r"^(PRC|CAF|CFAP|MSA)-\d+\s*", "", row["title"]).split()
+        if len(core) >= 2:
+            subjects.append((code, re.compile(r"\b(?:PRC|CAF|CFAP|MSA)[- ]?0?\d{1,2}(?=\s+" + re.escape(" ".join(core[:2])) + r")", re.I)))
+    fixed = []
+
+    def fix_codes(text: str) -> str:
+        for code, pat in subjects:
+            new = pat.sub(code, text)
+            if new != text:
+                fixed.extend(m.group(0) + " -> " + code for m in pat.finditer(text) if m.group(0).upper() != code)
+            text = new
+        return text
 
     left_out = {b["url"] for b in blog if len(INDIA.findall(b["content"])) >= 5}
     for f in faqs:
         if f["url"] in left_out or INDIA.search(f["question"] + " " + f["answer"]):
             continue
-        docs.append((f"FAQ: {f['question']}", f"Question: {f['question']}\nAnswer: {f['answer']}", f["url"], NOTE))
+        q, a = fix_codes(f["question"]), fix_codes(f["answer"])
+        docs.append((f"FAQ: {q}", f"Question: {q}\nAnswer: {a}", f["url"], NOTE))
 
     skipped = []
+    # course pages whose "What you will learn" text describes another subject (copied on the website)
+    wrong_text = {(x["entries"][0].get("url") or "").rstrip("/") for x in kb_conflicts.detect() if x["kind"] == "page_text"}
     for p in pages:
         if p["type"] in ("blog", "faq"):  # blog posts come from blog.json, FAQs from faqs.json
             continue
         short = len(clean(p["content"]).split()) < 60
         text = clean(p["content"], keep_links=short)  # short pages (forms, login) keep their link addresses
+        if p["url"].rstrip("/") in wrong_text:
+            parts = re.split(r"(?im)^(#+\s*What you will learn.*)$", text)
+            if len(parts) >= 3:
+                rest = re.split(r"(?m)^#+ ", parts[2], maxsplit=1)
+                text = (parts[0] + "(The website's \u201cWhat you will learn\u201d text on this page describes a "
+                        "different subject, so it is left out until IQSF corrects the page.)\n"
+                        + ("## " + rest[1] if len(rest) > 1 else ""))
+                fixed.append(f"left out wrong page text: {p['title'].strip()}")
         if len(text.split()) < 8:
             continue
         if short:
@@ -173,25 +224,35 @@ def build() -> tuple[list[tuple], dict, dict]:
         if len(INDIA.findall(b["content"])) >= 5:
             skipped.append(b["title"])
             continue
-        docs.append((f"IQSF blog ({b.get('date') or 'undated'}): {b['title']}", clean(b["content"]), b["url"],
+        docs.append((f"IQSF blog ({b.get('date') or 'undated'}): {fix_codes(b['title'])}", fix_codes(clean(b["content"])), b["url"],
                      f"IQSF blog post, {b.get('date') or 'undated'}; general guidance, pending IQSF confirmation"))
-    return docs, {"courses": course_rows, "bundles": bundle_rows}, {"skipped_blog": skipped}
+    return docs, {"courses": course_rows, "bundles": bundle_rows}, {"skipped_blog": skipped,
+                                                                     "fixed_codes": sorted(set(fixed))}
 
 
 def main(dry: bool):
     docs, meta, info = build()
     words = sum(len(d[1].split()) for d in docs)
-    print(f"{len(docs)} documents, {words:,} words; blog posts left out: {info['skipped_blog']}")
+    print(f"{len(docs)} documents, {words:,} words; blog posts left out: {info['skipped_blog']}; course codes corrected: {info['fixed_codes']}")
     if dry:
         for t, c, u, _ in docs[:5]:
             print("---", t, "|", u, "\n", c[:400])
         return
     with SessionLocal() as db:
         old = db.scalars(select(Document.id).where(Document.store == "kb", Document.source_type == "website")).all()
+        # Embeddings of text that has not changed are reused, so a reload only spends quota on what changed
+        known = {c.text: (c.embedding, c.embed_model) for c in db.scalars(
+            select(Chunk).where(Chunk.store == "kb", Chunk.embedding.is_not(None)))}
         db.execute(delete(Chunk).where(Chunk.document_id.in_(old)))
         db.execute(delete(Document).where(Document.id.in_(old)))
         for title, content, url, note in docs:
             rag.add_document(db, "kb", title[:250], content, "website", url, verified=False, verification_note=note[:300])
+        db.flush()
+        reused = 0
+        for ch in db.scalars(select(Chunk).where(Chunk.store == "kb", Chunk.embedding.is_(None))):
+            if ch.text in known:
+                ch.embedding, ch.embed_model = known[ch.text]
+                reused += 1
         for code, r in meta["courses"].items():
             c = db.get(Course, code)
             if c:
@@ -202,9 +263,16 @@ def main(dry: bool):
         db.commit()
         rag.invalidate("kb")
         audit(db, None, "kb_reloaded", "kb", detail={"removed": len(old), "added": len(docs), "words": words})
-        print(f"Replaced {len(old)} old website documents with {len(docs)}. Computing embeddings...")
-        rag.ensure_embeddings(db, "kb", background=True)
-        print("Embeddings ready.")
+        todo = db.scalar(select(func.count(Chunk.id)).where(Chunk.store == "kb", Chunk.embedding.is_(None)))
+        print(f"Replaced {len(old)} old website documents with {len(docs)}. Reused {reused} embeddings; "
+              f"{todo} chunk(s) need new ones...")
+        try:
+            rag.ensure_embeddings(db, "kb", background=True)
+            print("Embeddings ready.")
+        except Exception as e:  # e.g. the free tier's daily embedding quota is used up
+            db.rollback()
+            print(f"Embeddings not computed now ({str(e)[:120]}). Keyword search works meanwhile; the missing "
+                  "embeddings are added automatically on a later question once Gemini is available again.")
     # Keep the public bundles list (Partners page) in step with the website
     cpath = DATA_DIR / "courses.json"
     cdata = json.loads(cpath.read_text(encoding="utf-8"))

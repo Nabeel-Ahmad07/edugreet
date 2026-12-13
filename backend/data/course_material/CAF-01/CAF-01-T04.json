@@ -313,10 +313,10 @@
       "difficulty": "medium",
       "question": "An interim dividend of Rs. 1.50 per share on 6,000,000 shares is declared and paid before the year end. How is it presented?",
       "options": [
-        "As an expense of Rs. 9,000,000 in profit or loss",
-        "As a liability only",
-        "As a deduction of Rs. 9,000,000 from retained earnings in the SOCE",
-        "Disclosed in the notes only"
+        "Recognized as an operating expense of Rs. 9,000,000 within the current period profit or loss statement",
+        "Recognized as a short-term financial liability of Rs. 9,000,000 only without any equity impact",
+        "Presented as a deduction of Rs. 9,000,000 from retained earnings directly within the statement of changes in equity",
+        "Disclosed exclusively within the financial statement notes without any primary statement entry required"
       ],
       "answer": 2,
       "explanation": "A dividend declared in the year is a distribution to owners, deducted from retained earnings in the SOCE. It is never an expense, it has already been paid so no liability remains, and it is more than a disclosure because it was declared during the year.",
@@ -341,10 +341,10 @@
       "difficulty": "medium",
       "question": "A material prior period error is corrected in the SOCE by:",
       "options": [
-        "Including the correction in the current year's profit",
-        "Giving a note only",
-        "Changing share capital",
-        "Adjusting the opening retained earnings of the earliest period presented"
+        "Included directly within the current year operating profit computation before tax",
+        "Disclosed exclusively through a narrative note without adjusting any financial figures",
+        "Processed through a permanent transfer between share capital and share premium accounts",
+        "Adjusting the opening retained earnings balance of the earliest period presented retrospectively"
       ],
       "answer": 3,
       "explanation": "IAS 8 requires retrospective restatement, so opening equity of the earliest period presented is adjusted. It is not taken through current profit, a note alone is not enough, and share capital is not affected.",

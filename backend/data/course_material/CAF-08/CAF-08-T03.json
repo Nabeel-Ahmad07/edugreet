@@ -256,10 +256,10 @@
       "difficulty": "easy",
       "question": "Reviewing the work of less experienced team members is part of:",
       "options": [
-        "Client acceptance",
-        "Monitoring",
-        "Direction, supervision and review",
-        "Independence"
+        "Initial client acceptance and retention procedures",
+        "Firm-wide monitoring of completed audit engagements",
+        "Direction, supervision and review of audit work",
+        "Compliance with ethical independence requirements"
       ],
       "answer": 2,
       "explanation": "Review is part of engagement performance. Acceptance, monitoring and independence are separate areas.",
@@ -284,10 +284,10 @@
       "difficulty": "medium",
       "question": "An engagement quality review is:",
       "options": [
-        "An objective evaluation of the significant judgements made by the engagement team, completed on or before the date of the auditor's report",
-        "The same as a cold file review after the report is issued",
-        "Performed by the client's audit committee",
-        "Optional for all listed entities"
+        "An objective evaluation of significant judgements made before report date",
+        "A retrospective cold file review conducted after the report is issued",
+        "An independent evaluation performed directly by the client committee",
+        "An optional quality procedure for all small and medium entities"
       ],
       "answer": 0,
       "explanation": "An EQR evaluates significant judgements before the report is dated. Cold reviews are monitoring after issue, the client does not perform it, and it is required for listed entities.",
@@ -298,9 +298,9 @@
       "difficulty": "medium",
       "question": "A difference of opinion arises between the engagement partner and the engagement quality reviewer. What should happen?",
       "options": [
-        "The report is issued anyway",
-        "The audit junior decides",
-        "The client decides",
+        "The audit report is signed and issued without any delay",
+        "The final decision is delegated to the junior audit staff",
+        "The management of the audit client makes the final choice",
         "It is resolved under the firm's policies before the report is dated"
       ],
       "answer": 3,
@@ -312,10 +312,10 @@
       "difficulty": "medium",
       "question": "The main purpose of monitoring (for example cold file reviews) is to:",
       "options": [
-        "Detect fraud at clients",
+        "Detect financial statement fraud during current client audits",
         "Evaluate whether the system of quality management is working and remediate deficiencies",
-        "Set audit fees",
-        "Appoint auditors"
+        "Determine appropriate billing rates and negotiate annual audit fees",
+        "Facilitate the annual appointment of statutory external auditors"
       ],
       "answer": 1,
       "explanation": "Monitoring evaluates and improves the quality system. It is not designed to detect client fraud, set fees or appoint auditors.",
@@ -327,9 +327,9 @@
       "question": "On a difficult or contentious matter, the engagement partner should:",
       "options": [
         "Make sure appropriate consultation takes place and that its conclusions are agreed and implemented",
-        "Avoid consultation to save time",
-        "Consult only the client",
-        "Consult only after the report is issued"
+        "Avoid formal consultation procedures in order to save billable audit time",
+        "Consult exclusively with executive management of the reporting client entity",
+        "Consult with external technical specialists only after issuing the audit report"
       ],
       "answer": 0,
       "explanation": "ISA 220 requires appropriate consultation with conclusions implemented. Avoiding it, consulting only the client, or consulting after issue defeats its purpose.",
@@ -354,10 +354,10 @@
       "difficulty": "hard",
       "question": "A firm is asked to audit a bank, but no one in the firm has banking audit experience. The firm should:",
       "options": [
-        "Accept and learn on the job",
-        "Accept and reduce the scope of the audit",
-        "Accept only if it can obtain appropriate resources, such as experienced staff or experts",
-        "Accept and disclaim an opinion"
+        "Accept the engagement immediately and learn the specialized banking industry procedures on the job",
+        "Accept the engagement and reduce the required scope of the audit to match existing staff capabilities",
+        "Accept the engagement only if it can obtain appropriate resources, such as experienced staff or experts",
+        "Accept the engagement and plan to disclaim an opinion due to lack of prior banking experience"
       ],
       "answer": 2,
       "explanation": "Competence and capabilities must be in place before acceptance. Learning on the job, reducing scope or planning a disclaimer are not acceptable responses.",

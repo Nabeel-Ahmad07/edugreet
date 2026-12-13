@@ -227,10 +227,10 @@
       "difficulty": "easy",
       "question": "At which stages are analytical procedures REQUIRED by the ISAs?",
       "options": [
-        "At planning only",
+        "Specifically restricted to the planning phase only to determine preliminary audit strategy",
         "At planning (risk assessment) and near the end of the audit (overall conclusion)",
-        "Never; they are always optional",
-        "Only as substantive procedures"
+        "Exclusively conducted during fieldwork testing as mandatory substantive procedures",
+        "Entirely optional throughout the entire engagement without any regulatory requirement"
       ],
       "answer": 1,
       "explanation": "ISA 315 requires them for risk assessment and ISA 520 for the overall conclusion. Substantive use is optional.",
@@ -241,9 +241,9 @@
       "difficulty": "easy",
       "question": "Which of the following is an analytical procedure?",
       "options": [
-        "Attending the physical inventory count",
-        "Sending a bank confirmation",
-        "Inspecting a title deed",
+        "Attending the physical inventory count to observe the warehouse operations",
+        "Sending a direct written confirmation to the primary bank regarding balances",
+        "Inspecting an original legal title deed to verify ownership of property",
         "Comparing the gross margin with the prior year and the industry average"
       ],
       "answer": 3,
@@ -256,9 +256,9 @@
       "question": "Substantive analytical procedures are most suitable for:",
       "options": [
         "Large volumes of transactions that are predictable over time",
-        "A single large unusual transaction",
-        "Areas with suspected fraud",
-        "Litigation and claims"
+        "A single large unusual transaction recorded near the year-end",
+        "Complex areas with suspected intentional management fraud",
+        "Contingent liabilities arising from ongoing litigation and claims"
       ],
       "answer": 0,
       "explanation": "SAPs suit predictable, high-volume populations. Unusual, fraud-related or legal matters need tests of details.",
@@ -298,9 +298,9 @@
       "question": "Which factor affects the reliability of data used in a substantive analytical procedure?",
       "options": [
         "The source of the data and the controls over its preparation",
-        "The colour of the report",
-        "The length of the report",
-        "Whether the CFO personally prepared it"
+        "The physical colour and binding quality of the management report",
+        "The total page length and formatting style of the monthly report",
+        "Whether the Chief Financial Officer personally prepared the file"
       ],
       "answer": 0,
       "explanation": "Reliability depends on the source (independence) and controls. Appearance, length and personal preparation are irrelevant, or even reduce reliability.",
@@ -311,9 +311,9 @@
       "difficulty": "medium",
       "question": "The precision of an auditor's expectation improves by:",
       "options": [
-        "Using annual totals only",
-        "Using management's sales targets",
-        "Using a higher threshold",
+        "Aggregating information by utilizing broad annual totals only",
+        "Relying entirely upon internal management sales targets and budgets",
+        "Applying a significantly higher materiality threshold to calculations",
         "Disaggregating data (by month, product or location)"
       ],
       "answer": 3,
@@ -339,10 +339,10 @@
       "difficulty": "medium",
       "question": "The purpose of analytical procedures near the end of the audit is to:",
       "options": [
-        "Form an overall conclusion on whether the FS are consistent with the auditor's understanding of the entity",
-        "Replace all substantive tests",
-        "Set materiality",
-        "Plan the audit"
+        "Form an overall conclusion on whether financial statements align with the auditor's understanding of operations",
+        "Replace all detailed substantive testing procedures across every significant financial statement balance and transaction",
+        "Set overall performance materiality thresholds for planning and scoping the entire audit engagement properly",
+        "Plan the initial audit strategy and risk assessment procedures before performing any interim fieldwork"
       ],
       "answer": 0,
       "explanation": "Final analytics support the overall conclusion. They do not replace tests, set materiality or plan the audit.",
@@ -353,10 +353,10 @@
       "difficulty": "hard",
       "question": "Recorded revenue is very close to an expectation based on a marketing brochure that overstates subscriber numbers. This indicates:",
       "options": [
-        "Revenue is accurate",
-        "No issue",
-        "Less testing is needed",
-        "Possible overstatement of revenue: the expectation's source is unreliable"
+        "Recorded revenue is completely accurate and supported by valid underlying transactions without any misstatement",
+        "No operational issue exists because internal expectations and recorded accounting figures match perfectly",
+        "Less substantive testing is needed since corroborative corroboration has been successfully achieved",
+        "Possible overstatement of revenue because the expectation's external source is inherently unreliable"
       ],
       "answer": 3,
       "explanation": "Agreement with an inflated expectation suggests revenue may also be inflated. It gives no comfort, and testing should increase, not decrease.",
@@ -367,10 +367,10 @@
       "difficulty": "hard",
       "question": "Receivables days rose from 45 to 75 while sales were flat. The main risk is:",
       "options": [
-        "Payables understated",
-        "Inventory obsolete",
-        "Receivables recoverability (valuation), or fictitious sales (occurrence)",
-        "No risk"
+        "Trade payables are materially understated due to unrecorded vendor liabilities and delayed invoice processing",
+        "Inventory is entirely obsolete because slow-moving stock items remain unsold within the warehouse facility",
+        "Receivables recoverability valuation issues exist, or fictitious credit sales lack proper commercial substance",
+        "No risk of misstatement exists because cash flows remain stable despite changing credit terms"
       ],
       "answer": 2,
       "explanation": "Longer collection with flat sales points to recoverability problems or fictitious sales. The other options are unrelated.",
@@ -381,10 +381,10 @@
       "difficulty": "hard",
       "question": "Gross margin rose although the industry declined and the client cut its prices. This may indicate:",
       "options": [
-        "Good performance, so no risk",
-        "Overstated inventory (understated cost of sales), or revenue cut-off errors",
-        "Lower audit risk",
-        "Nothing to consider"
+        "Exceptional operational performance occurred, indicating very low risk and requiring minimal additional verification",
+        "Overstated inventory causing understated cost of sales, or improper revenue cut-off errors inflating profit",
+        "Lower overall audit risk profile because gross profitability increased despite hostile macroeconomic conditions",
+        "Nothing unusual to consider since management successfully bypassed adverse industry trends through efficiency"
       ],
       "answer": 1,
       "explanation": "An unexpected margin rise suggests profit overstatement through inventory or cut-off. It should increase, not reduce, audit attention.",

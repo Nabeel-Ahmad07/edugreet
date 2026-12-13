@@ -121,7 +121,7 @@ export default function Console() {
                   <>
                     <span className="font-medium text-slate-900">{c.name}</span>
                     {c.iqsf_student_id && <span className="text-slate-500">{c.iqsf_student_id}</span>}
-                    {c.course_interest && <span className="text-slate-500">· {c.course_interest}</span>}
+                    {c.courses?.length ? <span className="text-slate-500">· {c.courses.join(", ")}</span> : c.course_interest && <span className="text-slate-500">· interested in {c.course_interest}</span>}
                     {c.record_id && <Link to={`/staff/records/${c.record_id}`} className="text-brand-600 hover:underline">Open record</Link>}
                   </>
                 )}

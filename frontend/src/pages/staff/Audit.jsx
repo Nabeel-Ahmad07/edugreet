@@ -1,13 +1,16 @@
 import { Fragment, useCallback, useEffect, useState } from 'react'
 import { api } from '../../api'
 import { Badge, Button, Card, ErrorBox, Field, PageHeader, Spinner, fmtDate, inputCls } from '../../components/ui'
-import { FilterBar, label } from '../../components/staffUi'
+import { DateInput, FilterBar, label } from '../../components/staffUi'
+
+const PAGE = 50
 
 const TONE = { allowed: 'green', denied: 'red', failed: 'amber' }
 const EMPTY = { actor: '', action: '', outcome: '', date_from: '', date_to: '' }
 
 export default function Audit() {
-  const [rows, setRows] = useState(null)
+  const [data, setData] = useState(null)
+  const [offset, setOffset] = useState(0)
   const [f, setF] = useState(EMPTY)
   const [actions, setActions] = useState([])
   const [chain, setChain] = useState(null)
@@ -17,13 +20,17 @@ export default function Audit() {
   useEffect(() => { api('/api/admin/audit/actions').then(setActions).catch(() => {}) }, [])
   const load = useCallback(() => {
     const p = new URLSearchParams(Object.entries(f).filter(([, v]) => v))
-    api(`/api/admin/audit?${p}`).then(setRows).catch(setError)
-  }, [f])
+    p.set('paged', 'true')
+    p.set('offset', offset)
+    p.set('limit', PAGE)
+    api(`/api/admin/audit?${p}`).then(setData).catch(setError)
+  }, [f, offset])
+  const rows = data?.items
   useEffect(() => {
     const t = setTimeout(load, 250)
     return () => clearTimeout(t)
   }, [load])
-  const set = (k) => (e) => setF({ ...f, [k]: e.target.value })
+  const set = (k) => (e) => { setOffset(0); setF({ ...f, [k]: e?.target ? e.target.value : e }) }
 
   return (
     <>
@@ -50,9 +57,9 @@ export default function Audit() {
             <option value="">All</option><option value="allowed">Allowed</option><option value="denied">Denied</option><option value="failed">Failed</option>
           </select>
         </Field>
-        <Field label="From"><input type="date" className={`${inputCls} w-40`} value={f.date_from} onChange={set('date_from')} /></Field>
-        <Field label="To"><input type="date" className={`${inputCls} w-40`} value={f.date_to} onChange={set('date_to')} /></Field>
-        {Object.values(f).some(Boolean) && <button type="button" className="pb-2 text-sm text-brand-600 hover:underline" onClick={() => setF(EMPTY)}>Clear</button>}
+        <Field label="From"><DateInput className={`${inputCls} w-36`} value={f.date_from} onChange={set('date_from')} /></Field>
+        <Field label="To"><DateInput className={`${inputCls} w-36`} value={f.date_to} onChange={set('date_to')} /></Field>
+        {Object.values(f).some(Boolean) && <button type="button" className="pb-2 text-sm text-brand-600 hover:underline" onClick={() => { setOffset(0); setF(EMPTY) }}>Clear</button>}
       </FilterBar>
       {!rows ? <Spinner label="Loading..." /> : (
         <Card className="overflow-x-auto p-0">
@@ -76,7 +83,16 @@ export default function Audit() {
               ))}
             </tbody>
           </table>
-          <div className="border-t border-slate-100 px-4 py-2 text-xs text-slate-500">{rows.length} entr{rows.length === 1 ? 'y' : 'ies'} (latest 500). Click a row for details. Entries cannot be edited or deleted.</div>
+          <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 px-4 py-2 text-xs text-slate-500">
+            <span>
+              {data.total ? `Showing ${data.offset + 1}–${data.offset + rows.length} of ${data.total} entr${data.total === 1 ? 'y' : 'ies'}` : 'No entries match.'}
+              {' '}Times are Pakistan time. Click a row for details. Entries cannot be edited or deleted.
+            </span>
+            <span className="flex gap-2">
+              <Button variant="secondary" className="!px-3 !py-1 text-xs" disabled={offset === 0} onClick={() => setOffset(Math.max(0, offset - PAGE))}>Newer</Button>
+              <Button variant="secondary" className="!px-3 !py-1 text-xs" disabled={data.offset + rows.length >= data.total} onClick={() => setOffset(offset + PAGE)}>Older</Button>
+            </span>
+          </div>
         </Card>
       )}
     </>

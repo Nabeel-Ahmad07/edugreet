@@ -56,13 +56,20 @@ export default function Dashboard() {
                 </div>
                 <div className="mt-3"><Bar value={c.summary.coverage} /></div>
                 <div className="mt-4">
-                  <div className="text-xs font-medium uppercase tracking-wide text-slate-500">Weak topics</div>
+                  <div className="text-xs font-medium uppercase tracking-wide text-slate-500">Chapters that need work</div>
                   {c.summary.weak_topics.length ? (
-                    <div className="mt-2 flex flex-wrap gap-1">
-                      {c.summary.weak_topics.map((t) => <Badge key={t} tone="red">{t}</Badge>)}
-                    </div>
+                    <ul className="mt-2 space-y-1">
+                      {c.summary.weak_topics.map((t) => (
+                        <li key={t.topic_id}>
+                          <Link to={`/student/path/${c.code}/${t.topic_id}`} className="flex flex-wrap items-center gap-2 text-sm hover:underline">
+                            <Badge tone="red">{t.title}</Badge>
+                            <span className="text-xs text-slate-500">{t.reason}</span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
                   ) : (
-                    <p className="mt-1 text-sm text-slate-500">None flagged yet. Practise to find them.</p>
+                    <p className="mt-1 text-sm text-slate-500">None flagged yet. Practice and mock exams will show them.</p>
                   )}
                 </div>
                 {c.path && (
@@ -101,9 +108,11 @@ export default function Dashboard() {
         {data.recent_questions.length ? (
           <ul className="mt-3 divide-y divide-slate-100">
             {data.recent_questions.map((q, i) => (
-              <li key={i} className="flex items-center justify-between gap-4 py-2 text-sm">
-                <span className="truncate text-slate-700">{q.question}</span>
-                <span className="shrink-0 text-xs text-slate-400">{q.store} · {fmtDate(q.at)}</span>
+              <li key={i}>
+                <Link to={`/student/assistant?chat=${q.thread_id}`} className="-mx-2 flex items-center justify-between gap-4 rounded-md px-2 py-2 text-sm hover:bg-slate-50">
+                  <span className="truncate text-slate-700">{q.question}</span>
+                  <span className="shrink-0 text-xs text-slate-400">{q.store ? `${q.store} · ` : ''}{fmtDate(q.at)} →</span>
+                </Link>
               </li>
             ))}
           </ul>

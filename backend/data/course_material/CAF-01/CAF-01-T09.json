@@ -263,10 +263,10 @@
       "difficulty": "easy",
       "question": "Capitalisation of borrowing costs stops when:",
       "options": [
-        "The asset is first used",
+        "The physical asset is put into commercial operation",
         "Substantially all activities needed to prepare the asset are complete",
-        "The loan is repaid",
-        "The year ends"
+        "The related construction loan is fully repaid by the entity",
+        "The current financial reporting year reaches its final date"
       ],
       "answer": 1,
       "explanation": "Cessation is at substantial completion. First use, loan repayment and the year end are not the test.",
@@ -277,10 +277,10 @@
       "difficulty": "easy",
       "question": "Income earned by temporarily investing unspent specific borrowings during the capitalisation period is:",
       "options": [
-        "Recognised as revenue",
-        "Ignored",
-        "Deducted from the borrowing costs capitalised",
-        "Added to the cost of the asset"
+        "Recognised directly as operational revenue in the income statement",
+        "Ignored entirely for accounting purposes during the project lifecycle",
+        "Deducted from the borrowing costs capitalised to the qualifying asset",
+        "Added directly to the historical cost of the constructed asset"
       ],
       "answer": 2,
       "explanation": "IAS 23 deducts such income from the borrowing costs eligible for capitalisation. It is not separate revenue, it is not ignored, and it does not increase cost.",
@@ -321,8 +321,8 @@
       "options": [
         "During extended periods when active development of the asset stops",
         "During temporary delays that are a necessary part of construction",
-        "During normal public holidays",
-        "Never"
+        "During normal statutory public holidays recognized in the jurisdiction",
+        "Never under any circumstances during the entire construction phase"
       ],
       "answer": 0,
       "explanation": "Only extended stoppages of active development cause suspension. Necessary temporary delays and normal holidays do not, and suspension does exist.",

@@ -19,6 +19,7 @@ from rank_bm25 import BM25Okapi
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from ..text import plural
 from .. import llm
 from ..config import settings
 from ..models import Chunk, Document, KnowledgeGap, QueryLog, User
@@ -94,7 +95,7 @@ def ensure_embeddings(db: Session, store: str, background: bool = False) -> None
     ).all()
     if not pending:
         return
-    if not background and len(pending) > 10:
+    if not background and len(pending) > 40:
         # Large re-index during a live request would burn the free-tier quota; run the seed script instead.
         raise RuntimeError(f"{len(pending)} chunks in '{store}' need indexing; run scripts.seed")
     vectors, used = llm.embed([c.text for c in pending], background=background)
@@ -298,8 +299,21 @@ def _units(answer: str) -> list[str]:
     return out
 
 
+def _recite(sentence: str, by: list[int]) -> str:
+    """Point a sentence's citation markers at the sources that really support it."""
+    marks = "".join(f"[{n}]" for n in by)
+    cleaned = re.sub(r"(\[\d+\])+", "", sentence).rstrip()
+    if not marks:
+        return cleaned
+    m = re.search(r"([.!?|]?)\s*$", cleaned)
+    end = m.group(1) if m else ""
+    body = cleaned[: len(cleaned) - len(end)] if end else cleaned
+    return (body.rstrip() + " " + marks + end) if end != "|" else cleaned
+
+
 def _validate(answer: str, sources: str, question: str, simple: bool = False) -> tuple[str, list[str]]:
-    """Remove sentences that are not supported by the sources (M5 FE-5)."""
+    """Remove sentences that are not supported by the sources (M5 FE-5), and make each citation point at a source
+    that really supports its sentence: a sentence cited to [1] but supported only by [3] is re-cited to [3]."""
     sentences = _units(answer)
     if len(sentences) <= 1 and len(answer) < 40:
         return answer, []
@@ -312,18 +326,28 @@ def _validate(answer: str, sources: str, question: str, simple: bool = False) ->
             "line is supported. "
             + ("Plain-language rewording, everyday comparisons and small made-up examples are supported when they "
                "agree with the SOURCES. " if simple else "")
-            + "Greetings and claims not found in the SOURCES are not supported. Return JSON "
-            '{"results": [{"i": 1, "supported": true}, ...]}.\n\n'
+            + "Greetings and claims not found in the SOURCES are not supported. For each supported sentence, "
+            "also list in \"by\" the numbers of the sources that actually contain its facts (empty for connecting "
+            "phrases and the student's own arithmetic). Judge support from the source text, not from the citation "
+            "marker written in the sentence. Return JSON "
+            '{"results": [{"i": 1, "supported": true, "by": [2]}, ...]}.\n\n'
             f"QUESTION: {question}\n\nSOURCES:\n{sources}\n\nSENTENCES:\n"
             + "\n".join(f"{i}. {s}" for i, s in enumerate(sentences, 1)),
             temperature=0.0,
         )
         verdict = {int(r["i"]): bool(r["supported"]) for r in out.get("results", [])}
-    except (llm.LLMUnavailable, KeyError, ValueError, TypeError):
+        support = {int(r["i"]): [int(n) for n in (r.get("by") or []) if str(n).isdigit()]
+                   for r in out.get("results", []) if isinstance(r, dict)}
+    except (llm.LLMUnavailable, KeyError, ValueError, TypeError, AttributeError):
         return answer, []
     removed = [s for i, s in enumerate(sentences, 1) if not verdict.get(i, True)]
-    # Remove unsupported sentences in place, so line breaks and bullet lists survive.
     cleaned = answer
+    for i, s in enumerate(sentences, 1):
+        cited = [int(n) for n in re.findall(r"\[(\d+)\]", s)]
+        by = support.get(i)
+        if verdict.get(i, True) and cited and by and not set(cited) & set(by) and not s.startswith("|"):
+            cleaned = cleaned.replace(s, _recite(s, by), 1)  # cited the wrong source
+    # Remove unsupported sentences in place, so line breaks and bullet lists survive.
     for s in removed:
         cleaned = cleaned.replace(s, "", 1)
     cleaned = re.sub(r"^[ \t]*(?:[-*•]|\d+[.)])[ \t]*$", "", cleaned, flags=re.M)  # bullets left empty
@@ -357,13 +381,15 @@ def _write_styled(audience: str, style: str, convo: str, sources: str, question:
 
 def answer(db: Session, store: str, question: str, *, channel: str, user: User | None,
            store_label: str, audience: str, on_step=None, history: str | None = None, style: str | None = None,
-           on_draft=None, learner=None, extra_sources: list[tuple[str, str]] | None = None) -> dict:
+           on_draft=None, learner=None, extra_sources: list[tuple[str, str]] | None = None,
+           log_gap: bool = True) -> dict:
     """Answer from one knowledge store. `on_step(key, label, status, detail)` reports live progress
     (the chat screen shows what the assistant is doing); `history` holds earlier turns of a chat.
 
     Exam Assistant extras: `style` is a key of STYLES; `on_draft(text)` receives the answer while it is written;
     `learner(topic_ids)` returns a hint about this student for the prompt; `extra_sources` are (title, text)
-    passages such as the student's own marked answer."""
+    passages such as the student's own marked answer. `log_gap=False` leaves gap logging to the caller (the Exam
+    Assistant first checks the student's other courses, so a question asked in the wrong course is not a gap)."""
     def step(key, label, status, detail=None):
         if on_step:
             on_step(key, label, status, detail)
@@ -386,6 +412,14 @@ def answer(db: Session, store: str, question: str, *, channel: str, user: User |
         step("rewrite", "Rephrased the search", "done", detail)
 
     docs = {h["chunk_id"]: db.get(Chunk, h["chunk_id"]).document for h in hits}
+    conflicts = []
+    if store == "kb" and hits:
+        from .. import kb_conflicts
+        conflicts = kb_conflicts.for_question(db, question, [docs[h["chunk_id"]].title for h in hits])
+        if conflicts:
+            step("conflict", "The website disagrees with itself on this course", "done",
+                 "; ".join(c["summary"] for c in conflicts if c["kind"] != "sections")[:200] or "sections per teacher")
+            extra_sources = list(extra_sources or []) + [("Website conflict check", kb_conflicts.prompt_note(conflicts))]
     removed: list[str] = []
     answerable = bool(hits) and r_conf >= settings.confidence_low
     mode = "online" if llm.online() else "offline"
@@ -424,7 +458,7 @@ def answer(db: Session, store: str, question: str, *, channel: str, user: User |
                     answerable = False
                 text = validated or text
                 step("check", "Checked the answer", "done",
-                     f"removed {len(removed)} unsupported sentence(s)" if removed else "every sentence is supported")
+                     f"removed {plural(len(removed), 'unsupported sentence')}" if removed else "every sentence is supported")
         except llm.LLMUnavailable:
             mode = "offline"
             step("write", "AI unavailable, quoting the best passage", "done", "offline mode")
@@ -440,6 +474,8 @@ def answer(db: Session, store: str, question: str, *, channel: str, user: User |
         confidence = 0.5 * r_conf + 0.5 * (kept_ratio if answerable else 0.0)
     else:
         confidence = r_conf if answerable else min(r_conf, settings.confidence_low - 0.01)
+    if any(c["kind"] in ("title", "fee") for c in conflicts):
+        confidence = min(confidence, 0.6)  # the sources disagree: never a high-confidence answer
     confidence = round(float(confidence), 3)
     level = "high" if confidence >= settings.confidence_high else "medium" if confidence >= settings.confidence_low else "low"
 
@@ -459,7 +495,8 @@ def answer(db: Session, store: str, question: str, *, channel: str, user: User |
         })
     for n, (title, body) in enumerate(extra_sources or [], len(hits) + 1):
         if n in cited_nums:
-            source_list.append({"n": n, "title": title, "url": None, "verified": False, "source_type": "own_work",
+            source_list.append({"n": n, "title": title, "url": None, "verified": False,
+                                "source_type": "conflict_check" if title == "Website conflict check" else "own_work",
                                 "cited": True, "topic_id": None, "snippet": _plain(body)[:280]})
     cited_unverified = {s["source_type"] for s in source_list if s["cited"] and not s["verified"]}
     if level != "low" and "website" in cited_unverified:
@@ -471,7 +508,7 @@ def answer(db: Session, store: str, question: str, *, channel: str, user: User |
                     answer=text, confidence=confidence, sources=[s["title"] for s in source_list],
                     removed_claims=removed))
     gap_id = None
-    if level == "low":
+    if level == "low" and log_gap:
         gap = KnowledgeGap(store=store, question=question, confidence=confidence, channel=channel)
         db.add(gap)
         db.flush()
@@ -482,4 +519,5 @@ def answer(db: Session, store: str, question: str, *, channel: str, user: User |
         "answer": text, "confidence": confidence, "level": level, "sources": source_list if level != "low" else [],
         "removed_claims": removed, "corrected_query": corrected_query, "mode": mode, "gap_id": gap_id,
         "retrieval_confidence": r_conf,
+        "conflicts": [c["summary"] for c in conflicts if c["kind"] != "sections"],
     }

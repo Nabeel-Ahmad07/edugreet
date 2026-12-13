@@ -328,9 +328,9 @@
       "difficulty": "medium",
       "question": "Which statement about a 'true and fair view' is correct?",
       "options": [
-        "It means the statements contain no errors at all",
-        "It means every figure is exact",
-        "It guarantees the company will be profitable next year",
+        "It means the financial statements contain absolutely zero errors and complete precision throughout",
+        "It means every recorded figure and calculation in the accounts is completely exact and verified",
+        "It guarantees that the company will remain highly profitable and financially stable next year",
         "It means the statements are presented fairly, in all material respects, in accordance with the applicable framework"
       ],
       "answer": 3,
@@ -356,10 +356,10 @@
       "difficulty": "medium",
       "question": "The 'expectation gap' refers to:",
       "options": [
-        "The difference between what the public expects of auditors and what auditors actually do",
-        "The difference between budgeted and actual audit fees",
-        "The time between the year end and the audit report",
-        "The gap between materiality and performance materiality"
+        "The difference between what the general public expects of auditors and what auditors actually do",
+        "The financial difference between the initially budgeted audit fees and final actual billings",
+        "The extended time period between the financial year end and the signing of the audit report",
+        "The technical gap between overall financial statement materiality and performance materiality levels"
       ],
       "answer": 0,
       "explanation": "The expectation gap is about public understanding of an audit. The other options describe fees, timing and materiality.",
@@ -370,10 +370,10 @@
       "difficulty": "hard",
       "question": "During an audit, a bank confirmation shows a loan that does not appear in the client's records or in management's written representations. What should the auditor do first?",
       "options": [
-        "Ignore the confirmation, because management has represented otherwise",
+        "Completely ignore the bank confirmation because executive management has represented otherwise in writing",
         "Resolve the inconsistency by modifying or adding procedures and considering the effect on other evidence",
-        "Issue a disclaimer of opinion immediately",
-        "Accept management's explanation by telephone"
+        "Issue a qualified disclaimer of audit opinion immediately upon discovering the missing bank loan record",
+        "Accept management's casual explanation given by telephone without requiring further written evidence"
       ],
       "answer": 1,
       "explanation": "Contradictory evidence must be investigated: more procedures, and a reassessment of the reliability of management's representations. Ignoring it, disclaiming straight away, or accepting an uncorroborated explanation are wrong.",
@@ -399,9 +399,9 @@
       "question": "An audit cannot be relied on to detect every fraud mainly because:",
       "options": [
         "Fraud may involve collusion, forgery and management override designed to hide it, and auditors test samples",
-        "Auditors are never allowed to look for fraud",
-        "Fraud is always immaterial",
-        "Fraud is the responsibility of the shareholders"
+        "Auditors are legally restricted and never allowed by professional standards to look for fraud",
+        "Fraudulent activities are always considered completely immaterial by regulatory auditing frameworks",
+        "Fraud prevention and detection is strictly the primary legal responsibility of company shareholders"
       ],
       "answer": 0,
       "explanation": "Concealment through collusion and forgery, together with sampling, limits detection. Auditors do consider fraud, fraud can be material, and management (not shareholders) is responsible for preventing it.",

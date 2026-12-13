@@ -6,11 +6,11 @@ and the right to view the report's underlying resource (records, analytics or pa
 """
 from datetime import timedelta
 
-from sqlalchemy import select
+from sqlalchemy import func, or_, select
 from sqlalchemy.orm import Session
 
 from . import payments as pay
-from .models import (Attempt, ChapterTest, ChatThread, Course, Invoice, Payment, QueryLog, ReconMismatch, Record,
+from .models import (Attempt, ChapterTest, ChatMessage, ChatThread, Course, Invoice, Payment, QueryLog, ReconMismatch, Record,
                      ReportDelivery, ReportSchedule, StudyPlan, User, now)
 from .records import STAGE_LABEL
 from .security import is_scoped, permissions_for
@@ -52,33 +52,62 @@ def _admissions(db: Session, user: User) -> dict:
 
 
 def _exam_prep(db: Session, user: User) -> dict:
+    """Exam preparation usage per student and course. The mock exam score uses the student portal's rule: the latest
+    attempt that counts in each chapter, averaged over the chapters taken. Withdrawn students are left out."""
+    from . import mock
+    from .security import student_has_access
+
+    rule = mock.need_accept(db)
     rows = []
-    totals = {"questions": 0, "attempts": 0, "tests": 0}
+    totals = {"questions": 0, "attempts": 0, "tests": 0, "flagged": 0, "voided": 0}
+    left_out = 0
     for course in db.scalars(select(Course).where(Course.has_material).order_by(Course.code)).all():
         for u in db.scalars(select(User).where(User.role == "student").order_by(User.username)).all():
             if not any(e.course_code == course.code for e in u.enrollments):
                 continue
-            qs = len(db.scalars(select(QueryLog.id).where(QueryLog.user_id == u.id, QueryLog.store == course.code)).all())
+            if not student_has_access(u) or not any(e.course_code == course.code and e.status == "active"
+                                                    for e in u.enrollments):
+                left_out += 1
+                continue
+            qs = db.scalar(select(func.count(ChatMessage.id)).join(ChatThread, ChatThread.id == ChatMessage.thread_id)
+                           .where(ChatThread.user_id == u.id, ChatMessage.role == "student",
+                                  or_(ChatThread.course_code == course.code,
+                                      ChatMessage.meta["answered_from"].as_string() == course.code))) or 0
             chats = len(db.scalars(select(ChatThread.id).where(ChatThread.user_id == u.id,
                                                                ChatThread.course_code == course.code)).all())
             att = db.scalars(select(Attempt).where(Attempt.user_id == u.id, Attempt.course_code == course.code)).all()
             tests = db.scalars(select(ChapterTest).where(ChapterTest.user_id == u.id, ChapterTest.course_code == course.code,
-                                                         ChapterTest.submitted_at.is_not(None))).all()
+                                                         ChapterTest.submitted_at.is_not(None))
+                               .order_by(ChapterTest.submitted_at)).all()
+            latest = {}
+            for t in tests:
+                if mock.counts(t, rule):
+                    latest[t.topic_id] = t.score
+            flagged = sum(bool(t.flagged) for t in tests)
+            voided = sum(t.review in ("voided", "reset") for t in tests)
             plan = db.scalar(select(StudyPlan).where(StudyPlan.user_id == u.id, StudyPlan.course_code == course.code))
             acc = f"{sum(a.is_correct for a in att) / len(att):.0%}" if att else "-"
-            avg = f"{sum(t.score for t in tests) / len(tests):.0%}" if tests else "-"
-            rows.append([u.full_name, u.iqsf_student_id, course.code, qs, chats, len(att), acc, len(tests), avg,
-                         "yes" if plan else "no"])
+            score = f"{sum(latest.values()) / len(latest):.0%}" if latest else "-"
+            rows.append([u.full_name, u.iqsf_student_id, course.code, qs, chats, len(att), acc, len(tests),
+                         len(latest), score, flagged, voided, "yes" if plan else "no"])
             totals["questions"] += qs
             totals["attempts"] += len(att)
             totals["tests"] += len(tests)
+            totals["flagged"] += flagged
+            totals["voided"] += voided
     active = len({r[1] for r in rows if r[3] or r[5] or r[7]})
     return {
         "columns": ["Student", "Student ID", "Course", "Questions", "Chats", "Practice answers", "Accuracy",
-                    "Chapter tests", "Avg test", "Study plan"],
+                    "Mock exams taken", "Chapters with a score", "Mock exam score", "Flagged", "Voided", "Study plan"],
         "rows": rows,
-        "summary": [f"{len(rows)} student-course enrolments in courses with study material; {active} students used exam preparation.",
-                    f"{totals['questions']} questions asked · {totals['attempts']} practice answers · {totals['tests']} chapter tests taken."],
+        "summary": [f"{len(rows)} student-course enrolments in courses with study material; {active} students used exam preparation."
+                    + (f" {left_out} withdrawn enrolment{'s' if left_out != 1 else ''} not shown." if left_out else ""),
+                    f"{totals['questions']} questions asked · {totals['attempts']} practice answers · "
+                    f"{totals['tests']} mock exam{'s' if totals['tests'] != 1 else ''} taken "
+                    f"({totals['flagged']} flagged, {totals['voided']} voided or reset).",
+                    "Mock exam score: the latest attempt that counts in each chapter, averaged over the chapters taken "
+                    "(the same rule as the student portal)."
+                    + (" Flagged attempts count only after staff accept them." if rule else "")],
         "kpis": {"enrolments": len(rows), "active_students": active, **totals},
     }
 

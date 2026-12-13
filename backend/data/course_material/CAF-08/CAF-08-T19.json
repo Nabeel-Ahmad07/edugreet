@@ -270,10 +270,10 @@
       "difficulty": "medium",
       "question": "A judgemental misstatement arises from:",
       "options": [
-        "A duplicate payment",
-        "An arithmetic error",
+        "A duplicate payment resulting from processing identical invoices twice",
+        "An arithmetic error discovered during footing of the sub-ledger",
         "A difference from an estimate of management's that the auditor considers unreasonable",
-        "An error projected from a sample"
+        "An error projected from a sample applied to the entire population"
       ],
       "answer": 2,
       "explanation": "Judgemental misstatements relate to unreasonable estimates or inappropriate policies. Duplicates and arithmetic errors are factual; projections are projected.",
@@ -285,9 +285,9 @@
       "question": "Accumulated uncorrected misstatements total Rs. 2.8m, and materiality is Rs. 3m. The auditor should:",
       "options": [
         "Consider additional procedures, because the aggregate approaches materiality and undetected misstatements may exist",
-        "Issue an unmodified opinion without further consideration",
-        "Issue an adverse opinion",
-        "Issue a disclaimer"
+        "Issue an unmodified opinion without further consideration since aggregate variance remains below benchmark",
+        "Issue an adverse opinion immediately because total errors approach the primary threshold",
+        "Issue a disclaimer of opinion due to pervasive uncertainty within the financial statements"
       ],
       "answer": 0,
       "explanation": "An aggregate close to materiality requires considering the risk of undetected misstatements, and possibly more work. It does not automatically lead to modification.",
@@ -298,9 +298,9 @@
       "difficulty": "medium",
       "question": "The written representation on uncorrected misstatements states that:",
       "options": [
-        "No representation is needed",
-        "The auditor provides it",
-        "The bank provides it",
+        "No representation is needed because verbal assurances from directors suffice",
+        "The auditor provides it directly to confirm adherence to professional standards",
+        "The bank provides it after reviewing supporting documentation for loans",
         "Management believes the effects are immaterial, with a summary attached"
       ],
       "answer": 3,
@@ -327,9 +327,9 @@
       "question": "A projected misstatement of Rs. 1.2m arises from sampling. The auditor should:",
       "options": [
         "Ask management to examine the population and correct errors, and include the projection in the evaluation",
-        "Ignore it because it is not factual",
-        "Treat it as factual",
-        "Exclude it from the schedule"
+        "Ignore it because it is not factual and reflects merely statistical variance",
+        "Treat it as factual and demand immediate adjustment to general ledger accounts",
+        "Exclude it from the schedule since sample anomalies lack legal standing"
       ],
       "answer": 0,
       "explanation": "Projected misstatements are evaluated, and management should examine the population. They are not ignored or treated as factual.",
@@ -354,10 +354,10 @@
       "difficulty": "hard",
       "question": "Revenue is overstated by Rs. 4m (material) and expenses are overstated by Rs. 3.5m. Management says the net Rs. 0.5m is immaterial. The auditor should:",
       "options": [
-        "Accept that the net effect is immaterial",
-        "Accept offsetting in all cases",
+        "Accept that the net effect is immaterial and sign the clean audit report",
+        "Accept offsetting in all cases to reflect accurate bottom-line profitability",
         "Evaluate each misstatement individually, because offsetting material misstatements is generally inappropriate",
-        "Give an adverse opinion automatically"
+        "Give an adverse opinion automatically without performing further substantive tests"
       ],
       "answer": 2,
       "explanation": "ISA 450 warns against offsetting individually material misstatements. Acceptance hides line-item errors, and an adverse opinion is not automatic.",
@@ -368,10 +368,10 @@
       "difficulty": "hard",
       "question": "Before evaluating uncorrected misstatements, the auditor should:",
       "options": [
-        "Increase materiality to absorb them",
-        "Reassess materiality based on the entity's actual results",
-        "Ignore materiality",
-        "Use last year's materiality"
+        "Increase planning materiality by a proportionate factor to absorb detected variances completely",
+        "Reassess materiality based on the entity's actual financial results as required by ISA 450",
+        "Ignore materiality calculations entirely once substantive testing procedures are completed",
+        "Use last year's established materiality benchmark directly without any performance adjustment"
       ],
       "answer": 1,
       "explanation": "Materiality is reassessed on actual results. It is never raised merely to absorb errors, and last year's figure may be inappropriate.",

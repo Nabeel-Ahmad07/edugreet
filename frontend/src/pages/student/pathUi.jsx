@@ -18,7 +18,7 @@ export function StatusBadge({ status }) {
 export const pct = (v) => (v == null ? '—' : `${Math.round(v * 100)}%`)
 
 export function fmtDay(iso) {
-  return new Date(iso + 'T00:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short' })
+  return new Date(iso + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })
 }
 
 // One multiple-choice question. `result` (after marking) has correct_index and optional explanation.

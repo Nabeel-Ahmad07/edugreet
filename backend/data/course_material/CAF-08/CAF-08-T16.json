@@ -257,12 +257,12 @@
       "question": "Which of the following is an example of an auditor's expert?",
       "options": [
         "A property valuer engaged by the auditor to value the client's land",
-        "The client's chief accountant",
-        "The client's legal department",
-        "An audit junior"
+        "An internal accountant employed by the client to prepare financial records",
+        "A legal advisor retained by the client to handle corporate litigation",
+        "An audit junior assigned by the firm to test operating effectiveness"
       ],
       "answer": 0,
-      "explanation": "An auditor's expert has non-accounting expertise and is used by the auditor. Client staff are not the auditor's experts, and juniors are team members.",
+      "explanation": "An auditor's expert possesses specialized non-accounting expertise and is engaged directly by the auditor. Client staff members and internal legal departments are management resources rather than the auditor's experts, while juniors are internal engagement team members.",
       "section_id": "S5"
     },
     {
@@ -270,13 +270,13 @@
       "difficulty": "easy",
       "question": "In an unmodified opinion, a reference to the work of an auditor's expert is:",
       "options": [
-        "Required",
-        "Always optional",
-        "Not made, unless required by law or regulation",
-        "Required, with the expert's name"
+        "Required in all circumstances to explain the scope modification fully",
+        "Always optional depending on the audit partner's professional judgment",
+        "Not made in the report, unless specifically required by law or regulation",
+        "Required along with the full name and professional credentials of the expert"
       ],
       "answer": 2,
-      "explanation": "ISA 620 prohibits reference in an unmodified report unless law requires it.",
+      "explanation": "ISA 620 strictly prohibits making a reference to the work of an auditor's expert in an unmodified auditor's report unless such disclosure is specifically required by applicable law or regulation.",
       "section_id": "S7"
     },
     {
@@ -284,13 +284,13 @@
       "difficulty": "medium",
       "question": "Which factor is MOST relevant to evaluating the objectivity of an internal audit function?",
       "options": [
-        "The size of the department",
-        "The software it uses",
+        "The total headcount and physical size of the internal audit department",
+        "The specific audit software utilized for data analytics and documentation",
         "Whether it reports to the audit committee or the CFO, and whether its scope is restricted",
-        "The location of its office"
+        "The geographical location of its office relative to the client headquarters"
       ],
       "answer": 2,
-      "explanation": "Reporting lines and scope restrictions show organisational status. Size, software and location are not objectivity factors.",
+      "explanation": "Reporting lines and scope restrictions directly demonstrate the organizational status and objectivity of an internal audit function. Total headcount, software utilized, and office location are operational factors rather than determinants of objectivity.",
       "section_id": "S3"
     },
     {
@@ -299,12 +299,12 @@
       "question": "The external auditor must NOT use internal audit's work for:",
       "options": [
         "Significant judgements in the audit, such as evaluating significant estimates",
-        "Routine, low-risk areas",
-        "Supplementing the auditor's own tests",
-        "Nothing; it can be used for everything"
+        "Routine, low-risk operational areas with standardized testing procedures",
+        "Supplementing the auditor's own substantive analytical testing procedures",
+        "Gathering documentary evidence for standard bank confirmation replies"
       ],
       "answer": 0,
-      "explanation": "Significant judgements remain with the external auditor. Low-risk routine work can be used, subject to evaluation.",
+      "explanation": "Significant judgements and the evaluation of significant accounting estimates must remain exclusively with the external auditor. Low-risk routine work and standard evidence gathering can be used, subject to proper evaluation.",
       "section_id": "S3"
     },
     {
@@ -312,13 +312,13 @@
       "difficulty": "medium",
       "question": "Direct assistance means:",
       "options": [
-        "The internal auditors perform the whole audit",
-        "The internal auditors sign the auditor's report",
-        "The internal audit staff decide materiality",
+        "The internal auditors perform the entire financial statement audit independently",
+        "The internal auditors sign the independent auditor's report alongside the partner",
+        "The internal audit staff determine overall audit strategy and set final materiality",
         "Internal auditors perform audit procedures under the external auditor's direction, supervision and review"
       ],
       "answer": 3,
-      "explanation": "Direct assistance is supervised work by internal auditors. They do not perform the whole audit, sign the report or make significant decisions.",
+      "explanation": "Direct assistance refers specifically to work performed by internal auditors under the direction, supervision, and review of the external auditor. Internal auditors do not perform the whole audit, sign reports, or make overarching decisions.",
       "section_id": "S4"
     },
     {
@@ -354,10 +354,10 @@
       "difficulty": "hard",
       "question": "Internal audit reports to the CFO, who restricts its scope. The external auditor had planned to use its work extensively. The auditor should:",
       "options": [
-        "Use even more of its work",
-        "Ignore the reporting line",
-        "Use it for significant risks",
-        "Recognise that objectivity is impaired, and limit or avoid using its work"
+        "Expand the extent of reliance placed on the internal audit function to compensate for restrictions",
+        "Proceed to use the internal audit work while completely ignoring the reporting line setup",
+        "Apply the internal audit work specifically to areas involving significant risks and estimates",
+        "Recognise that objectivity is impaired by management influence, and limit or avoid using its work"
       ],
       "answer": 3,
       "explanation": "Impaired objectivity means less or no reliance. More reliance, ignoring the issue, or using it for significant risks is inappropriate.",
@@ -382,10 +382,10 @@
       "difficulty": "hard",
       "question": "What is the difference between a management's expert and an auditor's expert?",
       "options": [
-        "There is no difference",
+        "There is no functional difference between them regarding their scope and reporting duties",
         "A management's expert helps the entity prepare the FS; an auditor's expert helps the auditor obtain evidence",
-        "An auditor's expert prepares the FS",
-        "Only a management's expert must be competent"
+        "An auditor's expert is hired exclusively by the entity to prepare the financial statements",
+        "Only a management's expert must be competent while the auditor expert needs no evaluation"
       ],
       "answer": 1,
       "explanation": "They serve different parties for different purposes. Both must be evaluated for competence and objectivity, and auditors' experts do not prepare FS.",

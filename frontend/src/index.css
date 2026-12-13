@@ -30,6 +30,10 @@
   --font-mono: "JetBrains Mono", Consolas, monospace;
 }
 
+html {
+  scrollbar-gutter: stable; /* the page no longer shifts sideways when a scrollbar appears */
+}
+
 body {
   @apply bg-slate-50 text-slate-800 antialiased;
 }
@@ -52,6 +56,23 @@ body {
 .prose-notes th { @apply bg-slate-100 font-semibold text-slate-900; }
 
 /* ---------- public website ---------- */
+/* Browser autofill (it kicks in after a wrong password) paints inputs light grey: keep the dark theme.
+   Each selector has its own rule: one selector a browser does not know (e.g. :-internal-autofill-selected)
+   would make it drop a whole shared rule, which is why the box still turned grey. */
+.site input:-webkit-autofill {
+  -webkit-text-fill-color: var(--color-cream) !important;
+  caret-color: var(--color-cream);
+  -webkit-box-shadow: 0 0 0 1000px #1b1511 inset !important;
+  box-shadow: 0 0 0 1000px #1b1511 inset !important;
+  transition: background-color 99999s ease-out 0s;
+}
+.site input:autofill {
+  -webkit-text-fill-color: var(--color-cream) !important;
+  box-shadow: 0 0 0 1000px #1b1511 inset !important;
+  transition: background-color 99999s ease-out 0s;
+}
+.site input:user-invalid, .site input:invalid { background-color: rgb(20 15 12 / 0.6); }
+.site input { color-scheme: dark; }
 .site {
   @apply min-h-screen bg-ink-950 text-cream;
   background-image:

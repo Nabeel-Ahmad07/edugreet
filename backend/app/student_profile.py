@@ -27,7 +27,8 @@ def _recent_marks(db: Session, user: User, code: str, limit: int = 3) -> list[di
 
 
 def _needs_work(c: dict) -> bool:
-    return c["status"] in ("redo", "revise") or c["practice"]["level"] == "weak"
+    """The shared rule from study_path.chapter_states (dashboard, study path and assistant all use it)."""
+    return bool(c["needs_work"])
 
 
 def course_profile(db: Session, user: User, course) -> dict:
@@ -41,7 +42,9 @@ def course_profile(db: Session, user: User, course) -> dict:
         if p["attempts"]:
             facts.append(f"{p['correct']} of the last {p['attempts']} practice questions right")
         if t["latest"] is not None:
-            facts.append(f"latest chapter test {t['latest']:.0%}")
+            facts.append(f"latest mock exam {t['latest']:.0%}")
+        if c["needs_work"]:
+            facts.append(f"NEEDS WORK: {c['needs_work']}")
         return f"Chapter {c['chapter']} {c['title']}" + (f" ({', '.join(facts)})" if facts else "")
 
     return {
@@ -55,8 +58,10 @@ def course_profile(db: Session, user: User, course) -> dict:
         "chapters_in_progress": [line(c) for c in chapters if c["status"] == "in_progress" and not _needs_work(c)],
         "chapters_not_started": sum(c["status"] == "not_started" for c in chapters),
         "suggested_next_step": o["next_step"]["text"],
-        "plan_this_week": [f"Chapter {i['chapter']} {i['title']}: {i['hours']} h" for i in weeks[0]["items"]]
-        if weeks else [],
+        "plan_this_week": [f"{('Chapter ' + str(i['chapter']) + ' ') if i['chapter'] else ''}{i['title']}: {i['hours']} h"
+                           for i in weeks[0]["items"]] if weeks else [],
+        "chapters_left_out_of_plan_for_lack_of_time": [f"Chapter {c['chapter']} {c['title']}"
+                                                        for c in sched.get("not_covered") or []],
         "recent_marked_answers": [f"{m['topic'] or 'own question'}: {m['score']:g}/{m['out_of']:g}"
                                   for m in _recent_marks(db, user, course.code)],
     }
@@ -85,8 +90,9 @@ def answer_about_student(db: Session, user: User, message: str, history: str, co
         "A question about accounting or auditing itself is NOT about the student, even if it says 'I' or 'my' "
         "(for example 'how do I record my depreciation' or 'how many marks is question 1 in the exam'). Neither is a question about one answer marked in this conversation ('why did I lose marks?').\n"
         "If it is, answer using ONLY the STUDENT RECORD. Never invent a figure. If there is little or no practice "
-        "yet, say so honestly and suggest the next step. Speak to the student as 'you', simple English, under 130 words, "
-        "Markdown bullets allowed. Do not end with a question or an offer. EduGreet offers: chapter notes, practice questions, chapter tests and marking of "
+        "yet, say so honestly and suggest the next step. If any chapter NEEDS WORK, mention it first when the "
+        "student asks what to study or how they are doing. Speak to the student as 'you', simple English, under 130 words, "
+        "Markdown bullets allowed. Do not end with a question or an offer. EduGreet offers: chapter notes, practice questions, chapter mock exams and marking of "
         "written answers.\n"
         'Return JSON {"about_student": true|false, "answer": "..."}.\n\n'
         f"TODAY: {date.today():%A %d %B %Y}\nSTUDENT: {user.full_name.split()[0]}\nSTUDENT RECORD: {records}\n\n"
@@ -111,7 +117,7 @@ def personal_note(c: dict | None, code: str) -> dict | None:
         return None
     p, t = c["practice"], c["test"]
     if t["latest"] is not None and c["status"] in ("redo", "revise"):
-        text = f"You scored {t['latest']:.0%} in your last test on {c['title']}. A little more practice will help."
+        text = f"You scored {t['latest']:.0%} in your last mock exam on {c['title']}. A little more practice will help."
     else:
         text = (f"You got {p['attempts'] - p['correct']} of your last {p['attempts']} practice questions wrong in "
                 f"{c['title']}. Let's fix that.")

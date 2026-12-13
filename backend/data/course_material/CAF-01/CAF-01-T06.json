@@ -245,10 +245,10 @@
       "difficulty": "easy",
       "question": "Which of the following is a cash equivalent?",
       "options": [
-        "Inventory",
-        "Trade receivables",
-        "A deposit maturing within three months of acquisition",
-        "Shares held as a long-term investment"
+        "Finished goods inventory held for regular resale operations",
+        "Trade receivables due from customers under credit terms",
+        "A short-term bank deposit maturing within three months",
+        "Equity shares held as a permanent long-term investment"
       ],
       "answer": 2,
       "explanation": "A short-term, highly liquid deposit maturing within three months is a cash equivalent. Inventory and receivables are working capital, and long-term shares carry value risk.",
@@ -344,9 +344,9 @@
       "question": "A gain on disposal of Rs. 200,000 is included in profit before tax. Under the indirect method:",
       "options": [
         "It is deducted from profit, and the sale proceeds are shown in investing activities",
-        "It is added to profit",
-        "It is shown in financing activities",
-        "It is shown as an operating inflow"
+        "It is added to operating profit, and the total sale value is ignored entirely",
+        "It is shown in financing activities, and the net book value is added back",
+        "It is shown as an operating inflow, and the disposal cost is deducted directly"
       ],
       "answer": 0,
       "explanation": "The gain is not an operating cash flow; the whole proceeds are an investing inflow, so the gain is deducted from profit. Adding it, or putting it in financing or operating, would count it wrongly.",

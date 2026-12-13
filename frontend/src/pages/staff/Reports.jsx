@@ -5,7 +5,7 @@ import { Notice, Tabs } from '../../components/staffUi'
 
 const ABOUT = {
   admissions: 'Leads and applicants by stage, with eligibility outcomes.',
-  exam_prep: 'Questions asked, practice, chapter tests and study plans per student and course.',
+  exam_prep: 'Questions asked, practice, mock exams (latest attempt per chapter, flagged and voided) and study plans per student and course. Withdrawn students are left out.',
   payments: 'Billed, collected and outstanding fees, payment states and reconciliation with Neem.',
 }
 
@@ -198,7 +198,7 @@ function Schedules({ meta, setError, setMsg }) {
                   <td>{s.roles.map((r) => <Badge key={r}>{r}</Badge>)}</td>
                   <td className="text-xs text-slate-500">{s.active ? fmtDate(s.next_run_at) : 'paused'}</td>
                   <td className="space-x-2 whitespace-nowrap pr-4 text-right">
-                    {meta.can_schedule && <button type="button" className="text-xs text-brand-600 hover:underline" onClick={() => call(() => api(`/api/staff/reports/schedules/${s.id}/run`, { method: 'POST' }), (r) => `Report delivered to ${r.recipients} entitled role holder(s).`)}>Run now</button>}
+                    {meta.can_schedule && <button type="button" className="text-xs text-brand-600 hover:underline" onClick={() => call(() => api(`/api/staff/reports/schedules/${s.id}/run`, { method: 'POST' }), (r) => `Report delivered to ${r.recipients} entitled ${r.recipients === 1 ? "person" : "people"}.`)}>Run now</button>}
                     {meta.can_schedule && <button type="button" className="text-xs text-slate-500 hover:underline" onClick={() => call(() => api(`/api/staff/reports/schedules/${s.id}/toggle`, { method: 'POST' }), s.active ? 'Schedule paused.' : 'Schedule resumed.')}>{s.active ? 'Pause' : 'Resume'}</button>}
                   </td>
                 </tr>

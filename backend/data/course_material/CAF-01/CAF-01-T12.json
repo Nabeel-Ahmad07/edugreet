@@ -234,9 +234,9 @@
       "difficulty": "easy",
       "question": "A government grant is recognised when:",
       "options": [
-        "The cash is received, whatever the conditions",
-        "The application is submitted",
-        "The government announces the grant scheme",
+        "The physical cash is fully received by the entity, whatever the specific conditions",
+        "The formal funding application is successfully submitted to the regulatory authority",
+        "The government publicly announces the new grant scheme in the annual budget",
         "There is reasonable assurance that the entity will comply with the conditions and the grant will be received"
       ],
       "answer": 3,
@@ -248,10 +248,10 @@
       "difficulty": "easy",
       "question": "Can a government grant be credited directly to equity?",
       "options": [
-        "Yes, always",
-        "No, it is recognised in profit or loss on a systematic basis",
-        "Only grants related to assets",
-        "Only if the government is a shareholder"
+        "Yes, always credited directly to equity under the established capital approach",
+        "No, it is recognised in profit or loss on a systematic basis over the periods",
+        "Only for grants related to assets transferred directly by the state authority",
+        "Only if the granting government entity acts as a major shareholder of the firm"
       ],
       "answer": 1,
       "explanation": "IAS 20 rejects the capital approach: grants are income recognised in profit or loss over the related periods. Government ownership is outside IAS 20.",
@@ -262,10 +262,10 @@
       "difficulty": "easy",
       "question": "Which presentation methods does IAS 20 allow for grants related to assets?",
       "options": [
-        "Deferred income, or deduction from the carrying amount of the asset",
-        "Revenue immediately",
-        "Share capital",
-        "Other comprehensive income"
+        "Deferred income method, or deduction from the carrying amount of the asset",
+        "Immediate revenue recognition method, or direct credit to retained earnings",
+        "Share capital classification method, or transfer to general reserves directly",
+        "Other comprehensive income method, or separate reserve accumulation account"
       ],
       "answer": 0,
       "explanation": "Both the deferred income and the deduction method are allowed. Immediate revenue, share capital and OCI are not.",
@@ -276,10 +276,10 @@
       "difficulty": "easy",
       "question": "A grant that compensates for expenses already incurred, with no future related costs, is recognised:",
       "options": [
-        "Over 5 years as deferred income",
-        "Directly in equity",
-        "In profit or loss in the period it becomes receivable",
-        "As a deduction from PPE"
+        "Recognised over 5 years as deferred income released to operating profit annually",
+        "Recognised directly in equity as a capital contribution from the state agency",
+        "Recognised in profit or loss in the period it becomes receivable by the entity",
+        "Recognised as a deduction from property, plant and equipment carrying value"
       ],
       "answer": 2,
       "explanation": "With no future costs to match, it is recognised when receivable. Deferral, equity and PPE treatments do not apply.",
@@ -318,9 +318,9 @@
       "difficulty": "medium",
       "question": "For a government loan at a below-market interest rate, the grant benefit is:",
       "options": [
-        "The total interest saved, recognised immediately",
-        "Nil",
-        "The face value of the loan",
+        "The total contractual interest saved over the term, recognised immediately",
+        "Nil because below-market loans are treated strictly as normal borrowings",
+        "The full face value of the loan received upon initial disbursement date",
         "The difference between the cash received and the fair value of the loan"
       ],
       "answer": 3,
@@ -332,10 +332,10 @@
       "difficulty": "medium",
       "question": "The repayment of a government grant is accounted for as:",
       "options": [
-        "A change in accounting estimate, applied prospectively",
-        "A prior period error",
-        "A change in accounting policy",
-        "Nothing; it is ignored"
+        "A change in accounting estimate, applied prospectively against the financial results",
+        "A prior period error requiring retrospective restatement of opening balances",
+        "A change in accounting policy requiring retrospective adjustment of comparatives",
+        "Nothing because it is ignored and written off against general reserves entirely"
       ],
       "answer": 0,
       "explanation": "IAS 20 treats repayment as a change in estimate. It is not an error or a policy change, and it is not ignored.",
@@ -388,10 +388,10 @@
       "difficulty": "hard",
       "question": "Under IAS 20, a non-monetary grant such as land is recognised:",
       "options": [
-        "Always at nil",
-        "Either at fair value, or at a nominal amount",
-        "Directly in equity",
-        "Not at all"
+        "Always at nil as a conservative accounting policy measure",
+        "Either at fair value, or at a nominal amount plus direct costs",
+        "Directly in equity bypassing the statement of profit or loss completely",
+        "Not at all until the entity disposes of the underlying asset"
       ],
       "answer": 1,
       "explanation": "IAS 20 allows fair value (usual) or a nominal amount. Nil, equity or no recognition are not the permitted choices.",

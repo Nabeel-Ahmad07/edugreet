@@ -9,6 +9,7 @@ import json
 import logging
 import re
 import time
+from collections import OrderedDict
 
 import numpy as np
 
@@ -134,11 +135,30 @@ def _call(model: str, fn, rounds: int = 2, max_wait: float = 8.0):
     raise last or RuntimeError(f"All Gemini keys are resting for {model}")
 
 
+_query_cache: "OrderedDict[str, list[float]]" = OrderedDict()  # question text -> vector, saves quota on repeats
+QUERY_CACHE_SIZE = 5000
+
+
 def embed(texts: list[str], is_query: bool = False, background: bool = False) -> tuple[list[list[float]], str]:
     """Returns (vectors, model_name). Vectors are L2-normalised.
-    background=True (indexing) waits out free-tier rate limits; live requests fail fast instead."""
+    background=True (indexing) waits out free-tier rate limits; live requests fail fast instead.
+    A question asked before (tests, demos) reuses its vector instead of calling Gemini again."""
     if not online():
         return [_local_embed(t) for t in texts], LOCAL_EMBED_MODEL
+    if is_query and len(texts) == 1:
+        key = f"{settings.gemini_embed_model}|{texts[0].strip().lower()}"
+        if key in _query_cache:
+            _query_cache.move_to_end(key)
+            return [_query_cache[key]], settings.gemini_embed_model
+        vecs, model = _embed_remote(texts, True, background)
+        _query_cache[key] = vecs[0]
+        if len(_query_cache) > QUERY_CACHE_SIZE:
+            _query_cache.popitem(last=False)
+        return vecs, model
+    return _embed_remote(texts, is_query, background)
+
+
+def _embed_remote(texts: list[str], is_query: bool, background: bool) -> tuple[list[list[float]], str]:
     from google.genai import types
 
     out: list[list[float]] = []

@@ -299,10 +299,10 @@
       "difficulty": "medium",
       "question": "Under the fair value model, an owner-occupied property is transferred to investment property. How is the difference between its carrying amount and fair value at the transfer date treated?",
       "options": [
-        "Always in profit or loss",
-        "Ignored",
-        "Credited to retained earnings",
-        "As an IAS 16 revaluation (an increase goes to OCI unless it reverses an earlier loss)"
+        "Recognized immediately in profit or loss as ordinary operating income",
+        "Ignored at the transfer date until the subsequent disposal of the property",
+        "Credited directly to accumulated retained earnings without affecting income",
+        "Treated as an IAS 16 revaluation where an increase goes to OCI and reverses prior losses"
       ],
       "answer": 3,
       "explanation": "IAS 40 requires IAS 16 revaluation treatment for this transfer. It is not always profit or loss, it is not ignored, and it is not credited directly to retained earnings.",
@@ -341,10 +341,10 @@
       "difficulty": "medium",
       "question": "An entity changes from the cost model to the fair value model for investment property. This is:",
       "options": [
-        "A change in accounting policy, allowed if it gives more relevant information and applied retrospectively",
-        "Never allowed",
-        "A change in accounting estimate",
-        "A prior period error"
+        "A change in accounting policy, permitted if it results in more relevant presentation",
+        "A prohibited transaction because IAS 40 strictly locks entities into the initial model",
+        "A change in accounting estimate handled prospectively without retrospective figures",
+        "A correction of prior period error that requires full restatement of comparatives"
       ],
       "answer": 0,
       "explanation": "Choosing a measurement model is a policy, so changing it is a policy change under IAS 8. It is allowed, and it is not an estimate change or an error.",

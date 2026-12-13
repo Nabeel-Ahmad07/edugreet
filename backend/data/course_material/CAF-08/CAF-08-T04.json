@@ -230,10 +230,10 @@
       "difficulty": "easy",
       "question": "After the first audit, the auditor of a company is normally appointed:",
       "options": [
-        "By the CEO each year",
-        "By the SECP",
-        "By the company's bank",
-        "By the company at each AGM, on the board's recommendation"
+        "Chosen directly by the CEO at the beginning of each financial year",
+        "Appointed directly by the SECP upon receiving a special petition",
+        "Selected exclusively by the company's principal commercial bank",
+        "Appointed by the company at each AGM, on the board's recommendation"
       ],
       "answer": 3,
       "explanation": "The company appoints at each AGM on the board's recommendation. The CEO, SECP and bank do not make routine appointments.",
@@ -329,9 +329,9 @@
       "question": "After appointing an auditor, the company must notify the registrar:",
       "options": [
         "Within 14 days, with the auditor's written consent",
-        "Within 90 days",
-        "There is no filing requirement",
-        "Within one year"
+        "Within 90 days, with the auditor's oral consent",
+        "Within 30 days, without any written consent",
+        "Within 60 days, with the board's written consent"
       ],
       "answer": 0,
       "explanation": "The Act requires notification within 14 days with consent. The other options are wrong.",
@@ -342,9 +342,9 @@
       "difficulty": "hard",
       "question": "An auditor is removed mid-term by special resolution. How is the replacement appointed?",
       "options": [
-        "The board appoints freely within 90 days",
-        "The members appoint only at the next AGM",
-        "The company has no auditor until the year end",
+        "The board appoints freely within 90 days without any oversight",
+        "The members appoint only at the next AGM without board action",
+        "The company has no auditor until the year end by legal default",
         "The board appoints within 30 days, with the SECP's prior approval"
       ],
       "answer": 3,

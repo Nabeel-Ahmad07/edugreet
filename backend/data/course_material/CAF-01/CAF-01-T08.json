@@ -249,10 +249,10 @@
       "difficulty": "easy",
       "question": "Which of the following costs is NOT included in the cost of a new machine?",
       "options": [
-        "Import duty",
-        "Installation costs",
-        "Delivery costs",
-        "Training staff to operate the machine"
+        "Initial import duty charges paid directly to customs",
+        "Professional installation and assembly costs incurred onsite",
+        "Initial delivery and specialized transit insurance expenses",
+        "Comprehensive training costs for staff to operate the asset"
       ],
       "answer": 3,
       "explanation": "Training is not needed to bring the asset to working condition, so it is expensed. Import duty, installation and delivery are directly attributable costs.",
@@ -291,10 +291,10 @@
       "difficulty": "easy",
       "question": "If an entity revalues one building, IAS 16 requires it to revalue:",
       "options": [
-        "Only the items management chooses",
-        "The entire class of assets to which the building belongs",
-        "Only its land",
-        "Only assets that are impaired"
+        "Only the specific items that senior management selects",
+        "The entire class of tangible non-current assets to which the building belongs",
+        "Only its associated land holdings within the same geographical location",
+        "Only assets that have suffered a recognized impairment loss"
       ],
       "answer": 1,
       "explanation": "Revaluation applies to the entire class, to prevent selective revaluation. The other options would allow cherry-picking or confuse revaluation with impairment.",
@@ -333,10 +333,10 @@
       "difficulty": "medium",
       "question": "A revaluation increase on an asset that has never had a revaluation decrease is recognised in:",
       "options": [
-        "Profit or loss",
-        "OCI, accumulated in a revaluation surplus",
-        "Retained earnings directly",
-        "Share premium"
+        "Profit or loss as part of standard operating revenue",
+        "Other comprehensive income, accumulated within a revaluation surplus reserve",
+        "Retained earnings directly without passing through comprehensive income",
+        "Share premium account alongside proceeds from equity issuance"
       ],
       "answer": 1,
       "explanation": "Increases go to OCI and the revaluation surplus. Profit or loss is used only to reverse an earlier decrease charged there. Retained earnings and share premium are wrong.",

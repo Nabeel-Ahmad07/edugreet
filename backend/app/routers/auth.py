@@ -8,7 +8,8 @@ from ..audit import audit
 from ..database import get_db
 from ..integrations import iqsf_client
 from ..models import User, now
-from ..security import create_token, get_current_user, permissions_for, verify_password
+from ..security import (WITHDRAWN_MESSAGE, create_token, get_current_user, permissions_for, student_has_access,
+                        verify_password)
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 
@@ -73,6 +74,9 @@ def student_login(body: StudentLogin, db: Session = Depends(get_db)):
     user, from_cache = iqsf_client.fetch_student(db, sid)
     if not user or not user.is_active:
         raise HTTPException(403, "Your IQSF account is not active")
+    if not student_has_access(user):
+        audit(db, user, "login_failed", "student_portal", "denied", {"reason": "enrolment withdrawn"})
+        raise HTTPException(403, WITHDRAWN_MESSAGE)
     user.last_login_at = now()
     db.commit()
     audit(db, user, "login", "student_portal", detail={"enrollment_from_cache": from_cache})

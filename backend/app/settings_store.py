@@ -19,6 +19,12 @@ DEFINITIONS: dict[str, tuple] = {
                                     "Time after the first follow-up before the second one."),
     "lost_after_hours": (72, "number", "Leads: mark lost after (hours)",
                          "Time after the second follow-up with no reply before the lead is marked lost."),
+    "mock_max_violations": (3, "number", "Mock exams: submit automatically after this many integrity warnings",
+                            "Leaving the exam tab or full screen, copy/paste, right-click or blocked shortcuts each "
+                            "count once. The first is a warning; from the second the attempt is flagged for staff."),
+    "mock_flagged_need_accept": (True, "bool", "Mock exams: flagged attempts count only after staff accept them",
+                                 "When on, a flagged attempt does not change the chapter's status until a staff "
+                                 "member accepts it on the Mock Exams page."),
     "failed_login_alert": (5, "number", "Alert after this many failed sign-ins in 24 hours", "Monitoring alert."),
     "denied_access_alert": (10, "number", "Alert after this many denied actions in 24 hours", "Monitoring alert."),
     "recon_tolerance_pkr": (0, "number", "Reconciliation tolerance (PKR)",

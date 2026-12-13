@@ -1,4 +1,4 @@
-"""Student portal API: dashboard, Exam Assistant, and My Study Path (plan, chapter practice, chapter tests)."""
+"""Student portal API: dashboard, Exam Assistant, and My Study Path (plan, chapter practice, chapter mock exams)."""
 import json
 import queue
 import threading
@@ -11,7 +11,8 @@ from pydantic import BaseModel, Field
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from .. import chat, exam, marking, student_profile, study_path
+from .. import chat, exam, llm, marking, mock, student_profile, study_path
+from .. import questions as qbank
 from ..audit import audit
 from ..database import SessionLocal, get_db
 from ..models import Attempt, ChapterTest, ChatMessage, ChatThread, Course, KnowledgeGap, PracticeQuestion, QueryLog, Topic, User
@@ -40,18 +41,34 @@ def dashboard(user: User = Depends(student), db: Session = Depends(get_db)):
                 "synced_at": e.synced_at.isoformat() if e.synced_at else None}
         if e.status == "active":
             item["summary"] = exam.course_summary(db, user, c)
+            item["summary"]["weak_topics"] = []
             if c.has_material:
                 path = study_path.overview(db, user, c.code)
                 item["path"] = {"next_step": path["next_step"], "progress": path["progress"],
                                 "exam_date": path["settings"]["exam_date"] if path["settings"] else None}
+                # the same "needs work" list the study path and the Exam Assistant use
+                item["summary"]["weak_topics"] = [
+                    {"topic_id": ch["topic_id"], "title": ch["title"], "reason": ch["needs_work"]}
+                    for ch in path["chapters"] if ch["needs_work"]]
         enrolled.append(item)
-    recent = db.scalars(select(QueryLog).where(QueryLog.user_id == user.id)
-                        .order_by(QueryLog.id.desc()).limit(5)).all()
+    # recent questions come from the student's chats, so each one opens its chat
+    rows = db.execute(select(ChatMessage, ChatThread).join(ChatThread, ChatThread.id == ChatMessage.thread_id)
+                      .where(ChatThread.user_id == user.id, ChatMessage.role == "student")
+                      .order_by(ChatMessage.id.desc()).limit(5)).all()
+    recent = []
+    for m, t in rows:
+        reply = db.scalar(select(ChatMessage).where(ChatMessage.thread_id == t.id, ChatMessage.id > m.id,
+                                                    ChatMessage.role == "assistant").order_by(ChatMessage.id).limit(1))
+        meta = (reply.meta or {}) if reply else {}
+        mark = (m.meta or {}).get("kind") == "mark"
+        text = f"Marked answer: {(m.meta or {}).get('question', '')}" if mark else m.content.split("\n")[0]
+        recent.append({"question": text[:200], "thread_id": t.id, "kind": "mark" if mark else "question",
+                       "store": meta.get("answered_from") or meta.get("course_code") or t.course_code,
+                       "confidence": meta.get("confidence"), "at": m.created_at.isoformat()})
     return {
         "student": {"name": user.full_name, "student_id": user.iqsf_student_id},
         "courses": enrolled,
-        "recent_questions": [{"question": q.question, "store": q.store, "confidence": q.confidence,
-                              "at": q.created_at.isoformat()} for q in recent],
+        "recent_questions": recent,
     }
 
 
@@ -62,6 +79,20 @@ class AskBody(BaseModel):
 
 @router.post("/ask")
 def ask(body: AskBody, user: User = Depends(student), db: Session = Depends(get_db)):
+    """One-off question, e.g. "Ask about this chapter". Same rules as the chat: no answers during a mock exam,
+    and requests outside the student's courses are declined without being recorded for staff."""
+    if mock.active_for_user(db, user):
+        raise HTTPException(409, "You have a mock exam in progress. The Exam Assistant is closed until you submit it.")
+    if llm.online():
+        try:
+            kind = chat._understand(body.question, "", student_profile.study_courses(db, user))["kind"]
+        except llm.LLMUnavailable:
+            kind = "course"
+        if kind in ("off_topic", "chat"):
+            return {"answer": chat._off_topic_reply(student_profile.study_courses(db, user)) if kind == "off_topic"
+                    else "Hello! Ask me anything about this chapter.", "level": "n/a", "confidence": None,
+                    "sources": [], "course_code": None, "route_reason": "not a course question",
+                    "removed_claims": [], "mode": "n/a"}
     code, reason = exam.route_question(db, user, body.question, body.course_code)
     if code is None:
         if reason == "no access":
@@ -148,7 +179,10 @@ class MarkBody(BaseModel):
 
 @router.get("/assistant/start")
 def assistant_start(course: str = "auto", user: User = Depends(student), db: Session = Depends(get_db)):
-    return student_profile.start_screen(db, user, None if course == "auto" else course)
+    out = student_profile.start_screen(db, user, None if course == "auto" else course)
+    active = mock.active_for_user(db, user)
+    out["active_mock"] = {"course_code": active.course_code, "topic_id": active.topic_id} if active else None
+    return out
 
 
 @router.get("/courses/{code}/written-questions")
@@ -211,13 +245,20 @@ class PracticeBody(BaseModel):
     generate_new: bool = False
 
 
+def no_mock_running(db: Session, user: User, code: str) -> None:
+    if mock.active_for_user(db, user, code):
+        raise HTTPException(409, f"You have a mock exam in progress in {code}. Practice opens again after you submit it.")
+
+
 @router.post("/practice")
 def practice(body: PracticeBody, user: User = Depends(student), db: Session = Depends(get_db)):
     check_course(db, user, body.course_code)
+    no_mock_running(db, user, body.course_code)
     qs, reason = exam.pick_practice(db, user, body.course_code, body.topic_id, body.count, body.generate_new)
     return {
         "reason": reason,
-        "questions": [{"id": q.id, "question": q.question, "options": q.options, "topic_id": q.topic_id,
+        "questions": [{"id": q.id, "question": qbank.british(q.question), "options": [qbank.british(o) for o in q.options],
+                       "topic_id": q.topic_id,
                        "topic": q.topic.title, "origin": q.origin} for q in qs],
     }
 
@@ -233,12 +274,16 @@ def answer_question(body: AnswerBody, user: User = Depends(student), db: Session
     if not q:
         raise HTTPException(404, "Question not found")
     check_course(db, user, q.course_code)
+    if q.pool == "mock":
+        raise HTTPException(404, "Question not found")
+    no_mock_running(db, user, q.course_code)
     correct = body.chosen_index == q.correct_index
     db.add(Attempt(user_id=user.id, question_id=q.id, topic_id=q.topic_id, course_code=q.course_code,
                    chosen_index=body.chosen_index, is_correct=correct))
     db.commit()
     topic_state = next(t for t in exam.topic_mastery(db, user, q.course_code) if t["topic_id"] == q.topic_id)
-    return {"correct": correct, "correct_index": q.correct_index, "explanation": q.explanation,
+    return {"correct": correct, "correct_index": q.correct_index,
+            "explanation": qbank.british(qbank.explanation_for(q)),
             "topic": topic_state}
 
 
@@ -318,35 +363,101 @@ def get_chapter(code: str, topic_id: int, user: User = Depends(student), db: Ses
     return study_path.chapter_detail(db, user, code, check_topic(db, code, topic_id))
 
 
-@router.post("/path/{code}/chapters/{topic_id}/tests")
-def start_test(code: str, topic_id: int, user: User = Depends(student), db: Session = Depends(get_db)):
+# ---------- Chapter mock exam (rules in mock.py) ----------
+
+def _mock_error(e: mock.MockError):
+    raise HTTPException(e.status, e.detail)
+
+
+def own_attempt(db: Session, user: User, attempt_id: int) -> ChapterTest:
+    t = db.get(ChapterTest, attempt_id)
+    if not t or t.user_id != user.id:
+        raise HTTPException(404, "Exam not found")
+    check_course(db, user, t.course_code)
+    return t
+
+
+class MockStart(BaseModel):
+    accepted_rules: bool = False
+    takeover: bool = False  # continue an open attempt here; the other tab or device stops working
+
+
+@router.post("/path/{code}/chapters/{topic_id}/mock")
+def start_mock(code: str, topic_id: int, body: MockStart, user: User = Depends(student), db: Session = Depends(get_db)):
     check_course(db, user, code)
+    topic = check_topic(db, code, topic_id)
     try:
-        test = study_path.start_test(db, user, code, check_topic(db, code, topic_id))
-    except ValueError as e:
-        raise HTTPException(400, str(e))
-    audit(db, user, "chapter_test_started", code, detail={"topic_id": topic_id, "test_id": test.id})
-    return {
-        "test_id": test.id, "time_limit_sec": test.time_limit_sec, "started_at": test.started_at.isoformat(),
-        "questions": [{"id": q.id, "question": q.question, "options": q.options, "origin": q.origin}
-                      for q in study_path.test_questions(db, test)],
-    }
+        t = mock.start(db, user, topic, body.accepted_rules, body.takeover)
+    except mock.MockError as e:
+        _mock_error(e)
+    audit(db, user, "mock_exam_started", code, detail={"topic_id": topic_id, "attempt": t.id,
+                                                       "takeover": body.takeover})
+    return {"token": t.session_token, **mock.paper(db, t)}
 
 
-class SubmitBody(BaseModel):
-    answers: list[int | None]
+@router.get("/mock/{attempt_id}")
+def get_mock(attempt_id: int, token: str | None = None, user: User = Depends(student), db: Session = Depends(get_db)):
+    """Resume after a refresh (same questions, remaining time), or the review once finished."""
+    t = own_attempt(db, user, attempt_id)
+    mock.expire_due(db, user.id)
+    db.refresh(t)
+    if t.status != "active":
+        return {"finished": True, "result": mock.result(db, t)}
+    if not token or token != t.session_token:
+        return {"finished": False, "elsewhere": True, "id": t.id, "topic_id": t.topic_id,
+                "course_code": t.course_code}
+    mock.log(db, t, "resumed")
+    db.commit()
+    return {"finished": False, "elsewhere": False, "token": token, **mock.paper(db, t)}
 
 
-@router.post("/tests/{test_id}/submit")
-def submit_test(test_id: int, body: SubmitBody, user: User = Depends(student), db: Session = Depends(get_db)):
-    test = db.get(ChapterTest, test_id)
-    if not test or test.user_id != user.id:
-        raise HTTPException(404, "Test not found")
-    check_course(db, user, test.course_code)
+class MockAnswer(BaseModel):
+    token: str
+    n: int = Field(ge=0)
+    choice: int | None = Field(default=None, ge=0, le=5)
+
+
+@router.put("/mock/{attempt_id}/answer")
+def mock_answer(attempt_id: int, body: MockAnswer, user: User = Depends(student), db: Session = Depends(get_db)):
+    t = own_attempt(db, user, attempt_id)
     try:
-        result = study_path.submit_test(db, user, test, body.answers)
-    except ValueError as e:
-        raise HTTPException(400, str(e))
-    audit(db, user, "chapter_test_submitted", test.course_code,
-          detail={"topic_id": test.topic_id, "score": result["score"]})
-    return result
+        return mock.save_answer(db, user, t, body.token, body.n, body.choice)
+    except mock.MockError as e:
+        _mock_error(e)
+
+
+class MockEvent(BaseModel):
+    token: str
+    kind: str = Field(max_length=30)
+    detail: str | None = Field(default=None, max_length=200)
+
+
+@router.post("/mock/{attempt_id}/event")
+def mock_event(attempt_id: int, body: MockEvent, user: User = Depends(student), db: Session = Depends(get_db)):
+    t = own_attempt(db, user, attempt_id)
+    try:
+        out = mock.record_event(db, user, t, body.token, body.kind, body.detail)
+    except mock.MockError as e:
+        _mock_error(e)
+    if out["finished"]:
+        audit(db, user, "mock_exam_auto_submitted", t.course_code,
+              detail={"attempt": t.id, "reason": "integrity limit", "violations": out["violations"]})
+    return out
+
+
+class MockSubmit(BaseModel):
+    token: str | None = None
+
+
+@router.post("/mock/{attempt_id}/submit")
+def submit_mock(attempt_id: int, body: MockSubmit, user: User = Depends(student), db: Session = Depends(get_db)):
+    t = own_attempt(db, user, attempt_id)
+    try:
+        result = mock.submit(db, user, t, body.token)
+    except mock.MockError as e:
+        _mock_error(e)
+    audit(db, user, "mock_exam_submitted", t.course_code,
+          detail={"attempt": t.id, "score": result["score"], "reason": result["submit_reason"],
+                  "flagged": result["flagged"]})
+    state = next(c for c in study_path.chapter_states(db, user, t.course_code) if c["topic_id"] == t.topic_id)
+    return {**result, "chapter": state}

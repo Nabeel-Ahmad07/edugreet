@@ -323,10 +323,10 @@
       "difficulty": "medium",
       "question": "An audit senior was the client's accountant until a year ago and prepared last year's financial statements. Which threat is MOST relevant?",
       "options": [
-        "Familiarity only",
-        "Advocacy",
-        "Intimidation",
-        "Self-review (and familiarity)"
+        "Familiarity threat only due to the recent employment history with the client firm",
+        "Advocacy threat because the senior previously prepared public financial statements",
+        "Intimidation threat arising from pressure by former colleagues at the entity",
+        "Self-review and familiarity threats since she prepared the prior financial figures"
       ],
       "answer": 3,
       "explanation": "Auditing figures she prepared creates a self-review threat, and her former colleagues create familiarity. Advocacy and intimidation are not supported by the facts.",
@@ -365,10 +365,10 @@
       "difficulty": "hard",
       "question": "An audit senior uploads confidential client data to an unapproved AI tool. Which principle is MOST directly breached?",
       "options": [
-        "Professional competence only",
-        "Objectivity",
-        "Integrity only",
-        "Confidentiality (unauthorised disclosure), with professional behaviour and due care also at risk"
+        "Professional competence and due care only, regarding the selection of technology",
+        "Objectivity and independence, concerning the relationship with software vendors",
+        "Integrity and trustworthiness only, regarding the honesty of data handling processes",
+        "Confidentiality through unauthorised disclosure, with professional behaviour also at risk"
       ],
       "answer": 3,
       "explanation": "The upload is an unauthorised disclosure, a direct confidentiality breach. Competence and behaviour are also affected, but confidentiality is the primary breach. Objectivity is not the main issue.",
@@ -393,10 +393,10 @@
       "difficulty": "hard",
       "question": "A question asks you only to 'identify and explain the threats'. Should you also discuss safeguards?",
       "options": [
-        "Yes, always",
+        "Yes, always include safeguards to demonstrate complete knowledge of ethical guidance",
         "No: answer only what is asked, explaining each threat with the facts",
-        "Only for listed clients",
-        "Only if the threat is insignificant"
+        "Only for listed clients because regulatory scrutiny is much higher in those audits",
+        "Only if the threat is insignificant and easily mitigated by standard procedures"
       ],
       "answer": 1,
       "explanation": "Examiners give no marks for safeguards when they are not asked for, and noted this as a common error in Spring 2026. Client type and significance do not change the requirement.",

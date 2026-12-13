@@ -240,10 +240,10 @@
       "difficulty": "easy",
       "question": "ISRE 2400 is used by:",
       "options": [
-        "The entity's internal auditor",
-        "The tax authority",
-        "A practitioner who is not the entity's auditor",
-        "Management"
+        "The certified internal auditor employed by the reporting entity",
+        "The appointed governmental tax authority during a fiscal audit",
+        "A qualified independent practitioner who is not the entity's auditor",
+        "The executive management team responsible for governance"
       ],
       "answer": 2,
       "explanation": "ISRE 2400 applies where the practitioner is not the auditor; ISRE 2410 covers reviews by the entity's auditor.",
@@ -254,10 +254,10 @@
       "difficulty": "medium",
       "question": "Which is a precondition for accepting a review engagement?",
       "options": [
-        "The entity must be listed",
-        "Management must agree to test controls",
-        "Management must acknowledge its responsibilities for the FS and internal control",
-        "The fee must be fixed"
+        "The client entity must be formally listed on a recognized stock exchange",
+        "Executive management must agree to perform comprehensive tests of internal controls",
+        "Management must acknowledge its responsibilities for the financial statements and internal control",
+        "The professional fee arrangement must be fixed in advance before engagement acceptance"
       ],
       "answer": 2,
       "explanation": "Management's acknowledgement of its responsibilities is a precondition. Listing, control testing and fees are not.",
@@ -282,10 +282,10 @@
       "difficulty": "medium",
       "question": "Compared with an audit, a review engagement:",
       "options": [
-        "Gives a higher level of assurance",
-        "Involves tests of controls",
-        "Results in a positive opinion",
-        "Involves procedures that are substantially less in scope"
+        "Gives a significantly higher level of assurance to the intended users",
+        "Involves extensive compliance tests of internal controls across the period",
+        "Results in a positive opinion regarding financial statement presentation",
+        "Involves procedures that are substantially less in scope than an audit"
       ],
       "answer": 3,
       "explanation": "Review procedures are substantially less than an audit; the other options describe audits or are wrong.",
@@ -296,10 +296,10 @@
       "difficulty": "medium",
       "question": "Which inquiry is MOST relevant in a review engagement?",
       "options": [
-        "Asking a bank to confirm balances",
+        "Asking a commercial bank to confirm year-end outstanding loan balances",
         "Asking management about significant, unusual or related party transactions",
-        "Testing the operating effectiveness of controls",
-        "Recalculating depreciation for every asset"
+        "Testing the operating effectiveness of automated application controls",
+        "Recalculating depreciation expense for every fixed asset in the register"
       ],
       "answer": 1,
       "explanation": "Inquiries about unusual and related party transactions are core review procedures (tested in Autumn 2026). The others are audit procedures.",
@@ -352,10 +352,10 @@
       "difficulty": "hard",
       "question": "Which statement about review engagements is TRUE?",
       "options": [
-        "The practitioner tests all material assertions",
+        "The practitioner thoroughly tests all financial statement assertions",
         "The report states that an audit has not been performed and no audit opinion is expressed",
-        "Internal controls must be tested",
-        "Limited assurance means no assurance"
+        "Internal control operating effectiveness must be tested",
+        "Limited assurance provides essentially no assurance to users"
       ],
       "answer": 1,
       "explanation": "The report must state that the review is not an audit. Reviews do not test every assertion or controls, and limited assurance is still meaningful.",

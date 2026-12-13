@@ -267,13 +267,13 @@
       "difficulty": "easy",
       "question": "Which procedure tests the EXISTENCE of PPE?",
       "options": [
-        "Tracing goods received notes to the ledger",
-        "Reviewing after-date invoices",
-        "An analytical review of repairs expense",
-        "Selecting assets from the register and physically inspecting them"
+        "Tracing recorded purchase invoices directly back to goods received notes to ensure proper recording",
+        "Reviewing unpaid after-date supplier invoices to identify unrecorded historical obligations",
+        "Performing an analytical review of monthly repairs and maintenance expense ledger accounts",
+        "Selecting assets from the fixed asset register and physically inspecting them on the factory floor"
       ],
       "answer": 3,
-      "explanation": "Testing from the register to the physical asset tests existence. The other procedures relate to completeness or are not tests of PPE existence.",
+      "explanation": "Testing from the register to the physical asset tests existence. Tracing to the ledger tests completeness, reviewing after-date invoices tests completeness, and analyzing repairs tests valuation or classification.",
       "section_id": "S3"
     },
     {
@@ -281,13 +281,13 @@
       "difficulty": "easy",
       "question": "Recalculation means:",
       "options": [
-        "Checking the mathematical accuracy of documents or records",
-        "Watching a process being performed",
-        "Asking knowledgeable people questions",
-        "Sending letters to third parties"
+        "Checking the mathematical accuracy of underlying documents or accounting records",
+        "Watching an internal control process being performed by client operating personnel",
+        "Asking knowledgeable financial personnel relevant questions about transaction flows",
+        "Sending formal written confirmation letters to independent external third parties"
       ],
       "answer": 0,
-      "explanation": "Recalculation checks arithmetic. The others describe observation, inquiry and confirmation.",
+      "explanation": "Recalculation checks arithmetic. Watching a process describes observation, asking people describes inquiry, and sending letters describes external confirmation.",
       "section_id": "S2"
     },
     {
@@ -295,10 +295,10 @@
       "difficulty": "easy",
       "question": "Substantive procedures consist of:",
       "options": [
-        "Walkthroughs",
-        "Tests of controls",
-        "Tests of details and substantive analytical procedures",
-        "Inquiries only"
+        "Performing detailed walkthroughs to understand the client transaction processing cycle",
+        "Executing operating effectiveness tests of controls over key financial reporting areas",
+        "Performing tests of details on transactions and balances alongside substantive analytics",
+        "Conducting oral inquiries of management personnel without corroborating evidence"
       ],
       "answer": 2,
       "explanation": "Substantive procedures are tests of details and substantive analytics. Walkthroughs and tests of controls deal with controls, and inquiry alone is not enough.",
@@ -309,10 +309,10 @@
       "difficulty": "medium",
       "question": "Which procedure tests the COMPLETENESS of trade payables?",
       "options": [
-        "Selecting balances from the payables ledger and vouching them to invoices",
-        "Confirming only the large balances",
+        "Selecting ledger balances and vouching them to supplier invoices and receiving reports",
+        "Confirming only the largest year end balances directly with major suppliers",
         "Searching for unrecorded liabilities by reviewing after-date payments and invoices",
-        "Recalculating depreciation"
+        "Recalculating annual depreciation expense using the straight-line method"
       ],
       "answer": 2,
       "explanation": "Completeness is tested from outside the ledger, for example after-date payments and invoices. Vouching from the ledger tests existence, confirming only large balances misses small or nil balances, and depreciation is unrelated.",
@@ -351,13 +351,13 @@
       "difficulty": "medium",
       "question": "Which procedure tests the CUT-OFF of sales?",
       "options": [
-        "Confirming receivables",
-        "Selecting dispatch notes just before and after the year end and checking the period in which the sales were recorded",
-        "Inspecting PPE",
-        "Reviewing board minutes"
+        "Confirming accounts receivable balances directly with selected corporate customers",
+        "Selecting dispatch notes just before and after the year end and checking the recording period",
+        "Inspecting physical property, plant and equipment items located at the central warehouse",
+        "Reviewing formal board of directors meeting minutes for authorized credit sales limits"
       ],
       "answer": 1,
-      "explanation": "Testing dispatch notes around the year end checks cut-off. The others test other assertions or areas.",
+      "explanation": "Testing dispatch notes around the year end checks cut-off. Confirming receivables tests existence and rights, inspecting PPE tests existence, and board minutes test various governance assertions.",
       "section_id": "S6"
     },
     {
@@ -365,10 +365,10 @@
       "difficulty": "medium",
       "question": "For a significant risk, ISA 330 requires:",
       "options": [
-        "Substantive procedures specifically responsive to the risk, including tests of details if only a substantive approach is used",
-        "Analytical procedures only",
-        "No further procedures",
-        "Inquiry only"
+        "Substantive procedures specifically responsive to the risk, including tests of details if only substantive",
+        "Performing analytical procedures exclusively without any detailed transactional testing",
+        "Applying no further audit procedures beyond the initial preliminary analytical review",
+        "Conducting inquiry procedures only to obtain management representations about the balance"
       ],
       "answer": 0,
       "explanation": "Significant risks need specifically responsive procedures, including tests of details where no controls are relied on. Analytics, inquiry or nothing are insufficient.",
@@ -379,10 +379,10 @@
       "difficulty": "hard",
       "question": "Production was abnormally low and a machine fault caused unusual wastage. What should the auditor check about inventory cost?",
       "options": [
-        "That all overheads and wastage are included in inventory",
-        "That the wastage is capitalised as PPE",
-        "Nothing, because cost is a management matter",
-        "That overheads are absorbed at normal capacity and abnormal costs (unabsorbed overheads, wastage) are expensed"
+        "Ensure that all production overheads and abnormal wastage costs are fully included in the closing inventory valuation",
+        "Ensure that the abnormal wastage costs are capitalized directly into property, plant and equipment accounts",
+        "Assume that inventory cost valuation is solely a management responsibility requiring no further audit verification",
+        "Ensure that overheads are absorbed at normal capacity and abnormal costs like wastage are expensed"
       ],
       "answer": 3,
       "explanation": "Inventory cost includes overheads at normal capacity only; abnormal costs are expensed. Including everything overstates inventory; capitalising wastage as PPE is wrong; and valuation is an audit matter.",
@@ -393,10 +393,10 @@
       "difficulty": "hard",
       "question": "Which procedures are appropriate for litigation and claims?",
       "options": [
-        "Relying only on management's word",
-        "Writing to the client's customers",
+        "Relying entirely on verbal representations provided by executive management regarding potential liabilities",
+        "Writing directly to the client's major trade customers to confirm existing litigation or claims",
         "Inquiring of management and in-house legal counsel, reviewing minutes and legal expenses, and communicating with external legal counsel",
-        "Ignoring claims that are not recorded"
+        "Ignoring all potential claims that have not yet been formally recorded within the accounting ledger"
       ],
       "answer": 2,
       "explanation": "ISA 501 requires these procedures, including communication with external legal counsel where needed. Relying on management, writing to customers or ignoring unrecorded claims is inadequate.",
@@ -407,10 +407,10 @@
       "difficulty": "hard",
       "question": "A material amount of inventory is held by an independent third-party warehouse. The auditor should:",
       "options": [
-        "Rely on the client's records",
+        "Rely completely on the client's internal inventory records without seeking any third-party confirmation",
         "Request confirmation from the third party, and/or perform inspection or other procedures",
-        "Ignore it, because it is not on the client's premises",
-        "Ask management only"
+        "Completely ignore the inventory because physical custody rests outside the client's primary premises",
+        "Ask executive management only for verbal assurances regarding the safety of stored goods"
       ],
       "answer": 1,
       "explanation": "ISA 501 requires confirmation from the custodian and/or inspection or other procedures. Client records or management's word alone are insufficient, and the inventory cannot be ignored.",

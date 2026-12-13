@@ -13,7 +13,7 @@ from collections import defaultdict
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from . import llm
+from . import llm, questions as qbank
 from .models import Attempt, Chunk, Course, Enrollment, PracticeQuestion, Topic, User
 from .retrieval import engine as rag
 
@@ -33,6 +33,24 @@ def can_access(db: Session, user: User, code: str) -> bool:
 
 
 # ---------- Supervisor routing (FE-2) ----------
+
+def named_course(courses: list[Course], question: str) -> str | None:
+    """A course code written in the question, e.g. "CAF 8" or "caf-01"."""
+    for c in courses:
+        num = int(c.code.split("-")[1])
+        if re.search(rf"\b{c.stage}[\s-]?0?{num}\b", question, re.I):
+            return c.code
+    return None
+
+
+def course_scores(db: Session, user: User, question: str) -> dict[str, float]:
+    """How well each of the student's courses with material matches a question (search confidence)."""
+    out = {}
+    for c in active_courses(db, user):
+        if c.has_material:
+            out[c.code] = rag.search(db, c.code, question, k=3)[1]
+    return out
+
 
 def route_question(db: Session, user: User, question: str, selected: str) -> tuple[str | None, str]:
     """Pick the course store for a question. Returns (course_code, reason)."""
@@ -99,43 +117,10 @@ def course_summary(db: Session, user: User, course: Course) -> dict:
         "coverage": round(len(started) / len(m), 2) if m else 0,
         "accuracy": round(total_correct / total_attempts, 2) if total_attempts else None,
         "attempts": total_attempts,
-        "weak_topics": [t["title"] for t in m if t["status"] == "weak"],
     }
 
 
 # ---------- Practice questions (FE-7) ----------
-
-def _generate_questions(db: Session, course_code: str, topic: Topic, count: int) -> list[PracticeQuestion]:
-    chunks = db.scalars(select(Chunk).where(Chunk.store == course_code, Chunk.topic_id == topic.id)).all()
-    if not chunks:
-        return []
-    chunks = random.sample(chunks, len(chunks))  # a different part of the chapter each time
-    material = "\n\n".join(c.text for c in chunks)[:8000]
-    out = llm.generate_json(
-        f"You write CA (ICAP) exam practice questions for the course {course_code}, topic '{topic.title}'.\n"
-        f"Write {count} multiple-choice questions in the style of professional exam objective questions. "
-        "Use ONLY facts in the MATERIAL. Mix concept questions and short numerical scenarios where the material "
-        "allows. Each question has exactly 4 options and one correct answer. The explanation must say why the "
-        "answer is right, using the material.\n"
-        'Return JSON {"questions": [{"q": "...", "options": ["...","...","...","..."], "answer": 0, '
-        '"explanation": "..."}]}\n\nMATERIAL:\n' + material,
-        temperature=0.7,
-    )
-    saved = []
-    for q in out.get("questions", [])[:count]:
-        opts = q.get("options") or []
-        ans = q.get("answer")
-        if not q.get("q") or len(opts) != 4 or not isinstance(ans, int) or not 0 <= ans < 4:
-            continue  # reject malformed questions
-        pq = PracticeQuestion(course_code=course_code, topic_id=topic.id, question=str(q["q"]),
-                              options=[str(o) for o in opts], correct_index=ans,
-                              explanation=str(q.get("explanation", "")), origin="generated",
-                              source_chunk_ids=[c.id for c in chunks])
-        db.add(pq)
-        saved.append(pq)
-    db.commit()
-    return saved
-
 
 def pick_practice(db: Session, user: User, course_code: str, topic_id: int | None, count: int,
                   generate_new: bool) -> tuple[list[PracticeQuestion], str]:
@@ -157,21 +142,24 @@ def pick_practice(db: Session, user: User, course_code: str, topic_id: int | Non
         for tid in target_ids:
             topic = db.get(Topic, tid)
             try:
-                questions += _generate_questions(db, course_code, topic, per_topic)
+                questions += qbank.generate(db, course_code, topic, per_topic, pool="practice")
             except llm.LLMUnavailable:
                 break
             if len(questions) >= count:
                 break
+    practice_only = PracticeQuestion.pool == "practice"  # mock exam and retired questions are never shown here
     if len(questions) < count:
-        pool = db.scalars(select(PracticeQuestion).where(PracticeQuestion.course_code == course_code,
+        pool = db.scalars(select(PracticeQuestion).where(PracticeQuestion.course_code == course_code, practice_only,
                                                          PracticeQuestion.topic_id.in_(target_ids))).all()
+        pool = [q for q in pool if not qbank.defects(q.question, q.options, q.correct_index, q.explanation)]
         fresh = [q for q in pool if q.id not in answered and q not in questions]
         seen = [q for q in pool if q.id in answered and q not in questions]
         random.shuffle(fresh)
         random.shuffle(seen)
         questions += (fresh + seen)[: count - len(questions)]
     if len(questions) < count and not topic_id:
-        rest = db.scalars(select(PracticeQuestion).where(PracticeQuestion.course_code == course_code)).all()
+        rest = db.scalars(select(PracticeQuestion).where(PracticeQuestion.course_code == course_code,
+                                                         practice_only)).all()
         extra = [q for q in rest if q not in questions]
         random.shuffle(extra)
         questions += extra[: count - len(questions)]

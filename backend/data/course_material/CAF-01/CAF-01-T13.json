@@ -332,10 +332,10 @@
       "difficulty": "medium",
       "question": "At initial recognition, the fair value of a biological asset cannot be measured reliably. How is it measured?",
       "options": [
-        "At nil",
-        "At cost less accumulated depreciation and impairment, until fair value becomes reliable",
-        "It is not recognised",
-        "At net realisable value"
+        "At zero because fair value estimation is impossible without historical market prices",
+        "At cost less accumulated depreciation and accumulated impairment until fair value becomes reliable",
+        "At zero since unrecognized biological assets cannot enter the financial statements until sold",
+        "At net realizable value determined by expected selling costs minus completion expenses"
       ],
       "answer": 1,
       "explanation": "IAS 41's reliability exception uses cost less depreciation and impairment. Nil, non-recognition and NRV are not the rule.",

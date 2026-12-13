@@ -281,10 +281,10 @@
       "difficulty": "easy",
       "question": "An Emphasis of Matter paragraph refers to a matter that is:",
       "options": [
-        "Misstated in the FS",
-        "Not disclosed in the FS",
+        "Materially misstated within the financial statements during the period",
+        "Omitted entirely from the financial statement disclosures and notes",
         "Appropriately disclosed and fundamental to users' understanding",
-        "Causing a disclaimer"
+        "Causing a disclaimer of opinion due to severe evidence limits"
       ],
       "answer": 2,
       "explanation": "An EOM highlights properly disclosed fundamental matters. Undisclosed audit matters go in an OM; misstatements modify the opinion.",
@@ -295,10 +295,10 @@
       "difficulty": "medium",
       "question": "The auditor cannot obtain evidence for a balance whose possible effect is material but not pervasive. The opinion is:",
       "options": [
-        "Adverse",
-        "Disclaimer",
-        "Qualified ('except for the possible effects')",
-        "Unmodified"
+        "Adverse opinion resulting from pervasive financial statement errors",
+        "Disclaimer of opinion due to a total lack of audit evidence",
+        "Qualified opinion phrased as except for the possible effects",
+        "Unmodified opinion because the unresolved issue is totally immaterial"
       ],
       "answer": 2,
       "explanation": "A material, non-pervasive limitation gives a qualified opinion. A disclaimer needs pervasive effects; adverse is for misstatements.",
@@ -309,10 +309,10 @@
       "difficulty": "medium",
       "question": "Which of the following is a pervasive effect?",
       "options": [
-        "One that represents a substantial proportion of the FS",
-        "A misstatement in one receivable",
-        "A trivial error",
-        "A properly disclosed contingency"
+        "One that represents a substantial proportion of the financial statements",
+        "A misstatement confined solely to one individual trade receivable balance",
+        "A trivial error well below the clearly trivial threshold determined",
+        "A properly disclosed contingency related to ongoing legal proceedings"
       ],
       "answer": 0,
       "explanation": "A substantial proportion of the FS is one of the tests of pervasiveness. The others are confined or not misstatements.",
@@ -323,9 +323,9 @@
       "difficulty": "medium",
       "question": "A material uncertainty about going concern is adequately disclosed. The report includes:",
       "options": [
-        "An adverse opinion",
-        "An EOM paragraph",
-        "A disclaimer",
+        "An adverse opinion reflecting a complete failure of the business model",
+        "An emphasis of matter paragraph highlighting the financial difficulty",
+        "A disclaimer of opinion caused by insufficient management forecasts",
         "A separate Material Uncertainty Related to Going Concern section, with an unmodified opinion"
       ],
       "answer": 3,

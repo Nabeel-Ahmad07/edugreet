@@ -14,6 +14,7 @@ STAGES = {
     "lead": ["new", "contacted", "qualified", "lost"],
     "applicant": ["applied", "documents_pending", "eligible", "not_eligible", "dropped"],
     "student": ["enrolled", "completed", "withdrawn"],
+    "guardian": ["unverified", "verified"],
 }
 STAGE_KIND = {s: k for k, ss in STAGES.items() for s in ss}
 STAGE_LABEL = {
@@ -21,13 +22,15 @@ STAGE_LABEL = {
     "applied": "Applied", "documents_pending": "Documents pending", "eligible": "Eligible",
     "not_eligible": "Not eligible", "dropped": "Dropped out", "enrolled": "Enrolled",
     "completed": "Completed", "withdrawn": "Withdrawn",
+    "unverified": "Guardian (not verified)", "verified": "Guardian (verified)",
 }
-DEPARTMENT_FOR = {"lead": "Admissions", "applicant": "Admissions", "student": "Student Support"}
+DEPARTMENT_FOR = {"lead": "Admissions", "applicant": "Admissions", "student": "Student Support",
+                  "guardian": "Student Support"}
 
 # Funnel steps and how far each stage has reached
 FUNNEL = ["Inquiry", "Contacted", "Qualified", "Applied", "Eligible", "Enrolled"]
 RANK = {"new": 0, "contacted": 1, "qualified": 2, "applied": 3, "documents_pending": 3, "not_eligible": 3,
-        "dropped": 3, "eligible": 4, "enrolled": 5, "completed": 5, "withdrawn": 5}
+        "dropped": 3, "eligible": 4, "enrolled": 5, "completed": 5, "withdrawn": 5, "unverified": 0, "verified": 0}
 
 
 def add_event(db: Session, record: Record, kind: str, text: str, actor: str, stage: str | None = None,
@@ -117,6 +120,8 @@ def upsert_student(db: Session, user: User, phone: str | None = None) -> Record:
         rec.user_id, rec.name = user.id, user.full_name
         rec.email = user.email or rec.email
         rec.phone = phone or rec.phone
+        active = [e.course_code for e in user.enrollments if e.status == "active"]
+        rec.course_interest = (active or [e.course_code for e in user.enrollments] or [rec.course_interest])[0]
         if rec.kind == "student" and rec.stage != status and rec.stage != "completed":
             set_stage(db, rec, status, "IQSF sync")
     return rec

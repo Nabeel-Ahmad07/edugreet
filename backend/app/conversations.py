@@ -46,22 +46,26 @@ def open_conversation(db: Session, channel: str, contact: str, department: str, 
     return conv
 
 
-def add_message(db: Session, conv: Conversation, sender: str, text: str, name: str | None = None, at=None):
+def add_message(db: Session, conv: Conversation, sender: str, text: str, name: str | None = None, at=None,
+                meta: dict | None = None):
     at = at or now()
-    db.add(ConversationMessage(conversation_id=conv.id, sender=sender, sender_name=name, text=text, created_at=at))
+    db.add(ConversationMessage(conversation_id=conv.id, sender=sender, sender_name=name, text=text, created_at=at,
+                               meta=meta))
     conv.last_at = at
 
 
 def conv_out(db: Session, c: Conversation, full: bool = False) -> dict:
     msgs = db.scalars(select(ConversationMessage).where(ConversationMessage.conversation_id == c.id)
                       .order_by(ConversationMessage.id)).all()
-    out = {"id": c.id, "channel": c.channel, "simulated": bool(c.simulated), "contact": c.contact, "name": c.contact_name or "Unknown caller",
+    named = c.contact_name and c.contact_name.strip() not in (f"WhatsApp {c.contact}", c.contact, f"Voice {c.contact}")
+    out = {"id": c.id, "channel": c.channel, "simulated": bool(c.simulated), "contact": c.contact,
+           "name": c.contact_name if named else (c.contact or "Unknown caller"), "named": bool(named),
            "record_id": c.record_id, "department": c.department, "topic": c.topic, "status": c.status,
            "duration_sec": c.duration_sec, "started_at": c.started_at.isoformat(), "last_at": c.last_at.isoformat(),
            "messages": len(msgs), "preview": msgs[-1].text[:140] if msgs else ""}
     if full:
         out["transcript"] = [{"id": m.id, "sender": m.sender, "name": m.sender_name, "text": m.text,
-                              "at": m.created_at.isoformat()} for m in msgs]
+                              "at": m.created_at.isoformat(), "meta": m.meta} for m in msgs]
         out["escalations"] = [{"id": e.id, "status": e.status, "reason": e.reason}
                               for e in db.scalars(select(Escalation).where(Escalation.contact == c.contact))
                               if (e.context or {}).get("conversation_id") == c.id]

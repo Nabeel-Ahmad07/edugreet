@@ -299,10 +299,10 @@
       "section_id": "S4",
       "question": "According to the Conceptual Framework, who are the primary users of general purpose financial reports?",
       "options": [
-        "Management and employees of the entity",
+        "Internal management and salaried employees of the reporting entity",
         "Existing and potential investors, lenders and other creditors",
-        "Tax authorities and other regulators",
-        "Customers and suppliers only"
+        "National tax authorities and various other regulatory bodies",
+        "Commercial customers and external suppliers of the entity"
       ],
       "answer": 1,
       "explanation": "The Framework names existing and potential investors, lenders and other creditors as primary users, because they cannot demand information directly. Management can get internal information, so it is not a primary user. Regulators, customers and suppliers may find the reports useful, but the reports are not aimed mainly at them."
@@ -439,9 +439,9 @@
       "section_id": "S7",
       "question": "An item meets the definition of an asset, but its value is so uncertain that any figure would not faithfully represent it. Under the 2018 Conceptual Framework, which statement is correct?",
       "options": [
-        "It must always be recognised because it meets the definition of an asset",
-        "It is recognised only after cash has been received from it",
-        "It must be recognised at fair value even if no reasonable estimate exists",
+        "It must always be recognised immediately because it meets the initial definition of an asset",
+        "It is recognised only after actual cash has been received from it in a completed transaction",
+        "It must be recognised at estimated fair value even if no reasonable measurement basis exists",
         "It may not be recognised, because recognition must give relevant information and a faithful representation"
       ],
       "answer": 3,
@@ -456,10 +456,10 @@
         "Rs. 800,000",
         "Rs. 1,400,000",
         "Rs. 1,160,000",
-        "Rs. 600,000"
+        "Rs. 560,000"
       ],
       "answer": 0,
-      "explanation": "Physical capital to maintain = 2,000 × 2,300 = 4,600,000, so profit = 5,400,000 − 4,600,000 = Rs. 800,000. Rs. 1,400,000 is the nominal money profit. Rs. 1,160,000 is the constant purchasing power profit (5,400,000 − 4,240,000). Rs. 600,000 subtracts the 6% inflation adjustment on top of the physical adjustment, which double counts."
+      "explanation": "Physical capital to maintain = 2,000 × 2,300 = 4,600,000, so profit = 5,400,000 − 4,600,000 = Rs. 800,000. Rs. 1,400,000 is the nominal money profit (5,400,000 − 4,000,000 = 1,400,000). Rs. 1,160,000 is the constant purchasing power profit (4,000,000 × 1.06 = 4,240,000; 5,400,000 − 4,240,000 = 1,160,000). Rs. 560,000 also deducts the general inflation adjustment (4,000,000 × 6% = 240,000) on top of the physical adjustment (800,000 − 240,000 = 560,000), which double counts."
     }
   ],
   "written_questions": [

@@ -195,8 +195,9 @@ def load_course(db: Session, code: str) -> dict:
             add(title, text, url, "study_note", NOTE, topic.id)
             n_docs += 1
         have = set(db.scalars(select(PracticeQuestion.question).where(PracticeQuestion.topic_id == topic.id)))
+        from .questions import defects as qbank_defects
         for q in t["mcqs"]:
-            if q["question"] not in have:
+            if q["question"] not in have and not qbank_defects(q["question"], q["options"], q["answer"], q["explanation"]):
                 db.add(PracticeQuestion(course_code=code, topic_id=topic.id, question=q["question"],
                                         options=q["options"], correct_index=q["answer"],
                                         explanation=q["explanation"], origin="bank"))

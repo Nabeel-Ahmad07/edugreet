@@ -35,6 +35,41 @@ def normalize_phone(raw: str) -> str:
     return "+" + digits
 
 
+def validate_phone(raw: str) -> str:
+    """A Pakistani number (0300-1234567, 3001234567, +92 300 1234567, 042-35761234) or an international one
+    (+44 20 7946 0958). Letters or other symbols are an error, never silently removed. Returns '+<digits>'."""
+    text = (raw or "").strip()
+    if not text:
+        raise ValueError("Enter a phone number")
+    if not re.fullmatch(r"\+?[\d\s()-]+", text):
+        raise ValueError("A phone number can only contain digits, spaces, dashes, brackets and a leading +")
+    digits = re.sub(r"\D", "", text)
+    if text.startswith("+") or digits.startswith("00"):
+        d = digits[2:] if digits.startswith("00") else digits
+        if d.startswith("92"):
+            if not (len(d) == 12 and d[2] == "3") and not (10 <= len(d) <= 12):
+                raise ValueError("A Pakistani number has 10 digits after +92, e.g. +92 300 1234567")
+        elif not 8 <= len(d) <= 15:
+            raise ValueError("An international number has 8 to 15 digits after the +")
+    elif digits.startswith("03"):
+        if len(digits) != 11:
+            raise ValueError("A Pakistani mobile number has 11 digits, e.g. 0300-1234567")
+    elif digits.startswith("3"):
+        if len(digits) != 10:
+            raise ValueError("A Pakistani mobile number has 11 digits, e.g. 0300-1234567")
+    elif digits.startswith("0"):
+        if not 10 <= len(digits) <= 11:
+            raise ValueError("A Pakistani landline has 10 or 11 digits with the area code, e.g. 021-34567890")
+        digits = "92" + digits[1:]
+        return "+" + digits
+    elif digits.startswith("92"):
+        if len(digits) != 12:
+            raise ValueError("A Pakistani number has 10 digits after 92, e.g. 92 300 1234567")
+    else:
+        raise ValueError("Start with 0 for a Pakistani number (0300-1234567) or + and the country code")
+    return normalize_phone(text)
+
+
 @dataclass
 class Contact:
     kind: str  # student | applicant | lead | new
@@ -46,9 +81,18 @@ class Contact:
 
     def out(self) -> dict:
         r = self.record
+        courses = []
+        if r is not None and r.user_id:  # a student: every IQSF enrolment, not only the first
+            from sqlalchemy.orm import object_session
+
+            from .models import User
+            db = object_session(r)
+            u = db.get(User, r.user_id) if db else None
+            courses = [e.course_code for e in sorted(u.enrollments, key=lambda e: e.course_code)
+                       if e.status == "active"] if u else []
         return {"kind": self.kind, "name": self.name, "record_id": r.id if r else None,
                 "stage": r.stage if r else None, "iqsf_student_id": r.iqsf_student_id if r else None,
-                "course_interest": r.course_interest if r else None}
+                "course_interest": r.course_interest if r else None, "courses": courses}
 
 
 def records_with_phone(db: Session, phone: str) -> list[Record]:
@@ -83,10 +127,38 @@ def course_in(db: Session, text: str) -> str | None:
     return None
 
 
-def ensure_record(db: Session, phone: str, text: str, name: str | None, channel: str = "whatsapp") -> tuple[Contact, bool]:
-    """Identifies the sender and creates a lead for a new number. Returns (contact, created)."""
+STUDENT_ID_RE = re.compile(r"\bIQSF[-\s]?(\d{2})[-\s]?(\d{4})\b", re.I)
+
+
+def claimed_student(db: Session, text: str) -> Record | None:
+    """The student record for an IQSF student ID written in a message (a claim, not proof)."""
+    m = STUDENT_ID_RE.search(text or "")
+    if not m:
+        return None
+    return db.scalar(select(Record).where(Record.iqsf_student_id == f"IQSF-{m.group(1)}-{m.group(2)}"))
+
+
+def ensure_record(db: Session, phone: str, text: str, name: str | None, channel: str = "whatsapp",
+                  guardian: bool = False) -> tuple[Contact, bool]:
+    """Identifies the sender and creates a record for a new number: a lead, or a guardian contact when a parent or
+    relative writes about a student (not a lead, no course of interest). Returns (contact, created)."""
     c = identify(db, phone)
     course = course_in(db, text)
+    if c.record is None and guardian:
+        number = normalize_phone(phone)
+        student = claimed_student(db, text)
+        label = f"Guardian of {student.name}" if student else f"Guardian ({CHANNEL_NAME.get(channel, channel)} {number})"
+        rec = Record(kind="guardian", stage="unverified", name=label[:120], phone=number, source=channel,
+                     department="Student Support", linked_record_id=student.id if student else None)
+        db.add(rec)
+        db.flush()
+        about = f" about student {student.iqsf_student_id} ({student.name})" if student else " about a student"
+        add_event(db, rec, "created", f"Guardian contact created from a {CHANNEL_NAME.get(channel, channel)} message"
+                  f"{about}; relationship not verified", "system", "unverified")
+        if student:
+            add_event(db, student, "contact", f"Someone writing from {number} says they are this student's parent or "
+                      "guardian (not verified).", "system")
+        return Contact("guardian", rec), True
     if c.record is None:
         number = normalize_phone(phone)
         rec = Record(kind="lead", stage="new", name=(name or f"WhatsApp {number}")[:120], phone=number,

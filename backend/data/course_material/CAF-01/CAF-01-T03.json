@@ -305,10 +305,10 @@
       "difficulty": "medium",
       "question": "Under the deferral method, a contribution restricted to paying for next year's training programme is:",
       "options": [
-        "Deferred, and recognised as revenue when the related training expenses are incurred",
-        "Recognised as revenue immediately",
-        "Credited directly to an endowment fund",
-        "Presented as share capital"
+        "Deferred upon receipt, and recognised as revenue when the related training expenses are incurred",
+        "Recognised as revenue immediately upon receipt regardless of any future matching training costs",
+        "Credited directly to an endowment fund account until the governing board approves the release",
+        "Presented as part of share capital within equity until the training programme is fully executed"
       ],
       "answer": 0,
       "explanation": "The deferral method matches restricted revenue with the expense it funds. Immediate recognition is how unrestricted contributions are treated. Endowment treatment applies only when the principal must be kept permanently, and NPOs have no share capital.",
@@ -333,10 +333,10 @@
       "difficulty": "medium",
       "question": "Under the deferral method, how is a donation that must be kept permanently as an endowment recorded?",
       "options": [
-        "As revenue in the year received",
-        "As a direct increase in net assets (endowment fund), not revenue",
-        "Deferred and released over 10 years",
-        "As a liability to the donor"
+        "Recognised as revenue in the operating statement during the specific financial year received",
+        "Recorded as a direct increase in net assets under the endowment fund, bypassing the revenue statement",
+        "Deferred initially on the balance sheet and released systematically over a period of 10 years",
+        "Recorded as a long-term liability owed to the donor until the fund is formally liquidated"
       ],
       "answer": 1,
       "explanation": "Endowment contributions are credited directly to net assets, because the principal can never be spent. They are never revenue or deferred income, and there is no obligation to repay the donor.",

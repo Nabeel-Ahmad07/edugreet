@@ -26,7 +26,7 @@ export default function StudyPath() {
     <>
       <PageHeader
         title="My Study Path"
-        subtitle="Your plan, chapter practice and chapter tests in one place. Each course has its own path."
+        subtitle="Your plan, chapter practice and mock exams in one place. Each course has its own path."
       />
 
       {/* course toggle */}
@@ -106,9 +106,9 @@ function PathView({ path, code, courseName, onChange }) {
       <div className="grid gap-4 md:grid-cols-4">
         <Card className="p-4">
           <div className="text-xs font-medium uppercase tracking-wide text-slate-500">Exam</div>
-          <div className="mt-1 text-lg font-semibold text-slate-900">{new Date(path.settings.exam_date).toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' })}</div>
+          <div className="mt-1 text-lg font-semibold text-slate-900">{new Date(path.settings.exam_date + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</div>
           <div className="text-xs text-slate-500">
-            {schedule.days_left > 0 ? `${schedule.days_left} days left` : 'date passed'} · {path.settings.hours_per_week} h/week ·{' '}
+            {schedule.days_left > 0 ? `${schedule.days_left} day${schedule.days_left === 1 ? '' : 's'} left` : 'date passed'} · {path.settings.hours_per_week} h/week ·{' '}
             <button type="button" onClick={() => setStage('setup')} className="text-brand-600 hover:underline">change</button>
           </div>
         </Card>
@@ -120,7 +120,7 @@ function PathView({ path, code, courseName, onChange }) {
           </div>
         </Card>
         <Card className="p-4">
-          <div className="text-xs font-medium uppercase tracking-wide text-slate-500">Average test score</div>
+          <div className="text-xs font-medium uppercase tracking-wide text-slate-500">Average mock exam score</div>
           <div className="mt-1 text-2xl font-semibold text-slate-900">{pct(progress.average_test)}</div>
           <div className="text-xs text-slate-500">latest attempt per chapter</div>
         </Card>
@@ -166,7 +166,7 @@ function PathView({ path, code, courseName, onChange }) {
         <Card className="min-w-0 p-0">
           <div className="border-b border-slate-100 px-5 py-4">
             <div className="font-semibold text-slate-900">Chapters</div>
-            <p className="text-xs text-slate-500">Open any chapter, in any order. Each one has notes, practice and a chapter test.</p>
+            <p className="text-xs text-slate-500">Open any chapter, in any order. Each one has notes, practice and a mock exam.</p>
           </div>
           <ul className="divide-y divide-slate-100">
             {path.chapters.map((c) => (
@@ -177,11 +177,11 @@ function PathView({ path, code, courseName, onChange }) {
                   </span>
                   <div className="min-w-0 flex-1">
                     <div className="truncate font-medium text-slate-900">{c.title}</div>
-                    <div className="truncate text-xs text-slate-500">{c.recommendation}</div>
+                    <div className="truncate text-xs text-slate-500">{c.needs_work ? <span className="font-medium text-rose-600">Needs work: {c.needs_work}. </span> : null}{c.recommendation}</div>
                   </div>
                   <div className="hidden w-28 text-right text-xs text-slate-500 sm:block">
                     <div>practice {pct(c.practice.accuracy)}</div>
-                    <div>test {pct(c.test.latest)}{c.test.attempts > 1 ? ` · ${c.test.attempts} tries` : ''}</div>
+                    <div>mock {pct(c.test.latest)}{c.test.attempts > 1 ? ` · ${c.test.attempts} tries` : ''}</div>
                   </div>
                   <StatusBadge status={c.status} />
                 </Link>
@@ -198,16 +198,25 @@ function PathView({ path, code, courseName, onChange }) {
           ) : (
             <>
               <p className="mt-1 text-xs text-slate-500">
-                Updates itself as you finish chapters and take tests. Finished chapters drop out; weak ones come back in revision.
+                Updates itself as you finish chapters and take mock exams. Finished chapters drop out; weak ones come back in revision.
               </p>
               {schedule.warning && <div className="mt-3 rounded-lg bg-amber-50 px-3 py-2 text-xs text-amber-800">{schedule.warning}</div>}
               {schedule.note && <div className="mt-3 rounded-lg bg-slate-50 px-3 py-2 text-xs text-slate-600">{schedule.note}</div>}
+              {schedule.not_covered?.length > 0 && (
+                <div className="mt-3 rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-xs text-rose-800">
+                  <div className="font-semibold">Not covered in this plan ({schedule.not_covered.reduce((a, c) => a + c.hours_needed, 0).toFixed(1)} h of study):</div>
+                  <ul className="mt-1 list-disc pl-4">
+                    {schedule.not_covered.map((c) => <li key={c.topic_id}>{c.chapter}. {c.title} (about {c.hours_needed} h)</li>)}
+                  </ul>
+                </div>
+              )}
+              <div className="mt-3 text-xs text-slate-500">{schedule.planned_hours} h planned of the {schedule.available_hours} h you have before the exam (nothing on exam day).</div>
               <ol className="mt-4 space-y-3">
                 {schedule.weeks.map((w, i) => (
                   <li key={w.week} className={`rounded-lg border p-3 ${i === 0 ? 'border-brand-300 bg-brand-50/50' : 'border-slate-200'}`}>
                     <div className="flex items-center justify-between text-xs">
                       <span className="font-semibold text-slate-700">
-                        {i === 0 ? 'This week' : `Week ${w.week}`} · from {fmtDay(w.starts)}
+                        {i === 0 ? 'This week' : `Week ${w.week}`} · {w.days === 1 ? fmtDay(w.starts) : `${fmtDay(w.starts)} – ${fmtDay(w.ends)}`}{w.days < 7 ? ` (${w.days} day${w.days === 1 ? '' : 's'})` : ''}
                       </span>
                       <span className="flex items-center gap-2 text-slate-500">
                         {w.phase === 'revision' && <StatusBadge status="revision" />}
@@ -220,7 +229,7 @@ function PathView({ path, code, courseName, onChange }) {
                           <span className="text-slate-700">
                             {it.topic_id ? (
                               <Link to={`/student/path/${code}/${it.topic_id}`} className="hover:text-brand-700 hover:underline">
-                                {it.chapter}. {it.title}{it.continued ? ' (continued)' : ''}
+                                {it.chapter}. {it.title}{it.continued ? ' (continued)' : ''}{it.partial ? ' (part, as time allows)' : ''}
                               </Link>
                             ) : (
                               it.title
@@ -240,8 +249,8 @@ function PathView({ path, code, courseName, onChange }) {
       </div>
 
       <p className="text-xs text-slate-400">
-        How chapters are marked: chapter test {'≥'} 75% = {STATUS.completed.label}; 50–74% = {STATUS.revise.label} (added to revision);
-        below 50% = {STATUS.redo.label}. Your latest test attempt counts.
+        How chapters are marked: mock exam {'≥'} 75% = {STATUS.completed.label}; 50–74% = {STATUS.revise.label} (added to revision);
+        below 50% = {STATUS.redo.label}. Your latest mock exam counts.
       </p>
     </div>
   )
@@ -267,13 +276,13 @@ function PlanSetup({ code, courseName, chapters, settings, error, onGenerate, on
       <h2 className="mt-2 font-serif text-3xl text-slate-900">{code} {courseName}</h2>
       <p className="mt-2 text-sm text-slate-500">
         {chapters.length} chapters · about {Math.round(totalHours)} hours of study. Tell us your exam date and how much time you have each week,
-        and EduGreet will build a week-by-week plan with practice and chapter tests.
+        and EduGreet will build a week-by-week plan with practice and mock exams.
       </p>
 
       <form onSubmit={submit} className="mt-6 space-y-5">
         <Field label="When is your exam?">
           <input type="date" className={`${inputCls} w-56`} min={minDate} value={examDate} onChange={(e) => setExamDate(e.target.value)} required />
-          {days !== null && days >= 7 && <span className="ml-3 text-xs text-slate-500">{days} days · about {Math.ceil(days / 7)} weeks</span>}
+          {days !== null && days >= 7 && <span className="ml-3 text-xs text-slate-500">{days} days · about {Math.ceil(days / 7)} week{Math.ceil(days / 7) === 1 ? '' : 's'}</span>}
         </Field>
         <div>
           <span className="mb-1 block text-sm font-medium text-slate-700">Hours you can study each week</span>

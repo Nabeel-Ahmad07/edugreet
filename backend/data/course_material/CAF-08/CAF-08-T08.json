@@ -240,10 +240,10 @@
       "difficulty": "easy",
       "question": "Audit risk is a function of:",
       "options": [
-        "Inherent risk + control risk",
-        "Inherent risk × control risk × detection risk",
-        "Detection risk only",
-        "Materiality × business risk"
+        "Inherent risk plus control risk combined across all cycles",
+        "Inherent risk multiplied by control risk multiplied by detection risk",
+        "Detection risk only determined during final substantive testing",
+        "Materiality multiplied by business risk assessed at planning"
       ],
       "answer": 1,
       "explanation": "Audit risk combines inherent, control and detection risk. It is not a sum, it is not detection risk alone, and it does not multiply materiality by business risk.",
@@ -282,10 +282,10 @@
       "difficulty": "easy",
       "question": "Risk assessment procedures include:",
       "options": [
-        "External confirmations only",
-        "Re-performance of controls only",
-        "Inquiries, analytical procedures, observation and inspection",
-        "Recalculation of depreciation only"
+        "External confirmations sent strictly to major financial institutions only",
+        "Re-performance of client controls performed during the interim audit",
+        "Inquiries of management, analytical procedures, observation and inspection",
+        "Recalculation of depreciation schedules and fixed asset registers only"
       ],
       "answer": 2,
       "explanation": "ISA 315 requires inquiries, analytical procedures, and observation and inspection. The other options are further procedures or too narrow.",
@@ -296,10 +296,10 @@
       "difficulty": "medium",
       "question": "When the assessed risk of material misstatement is high, the auditor should:",
       "options": [
-        "Increase the acceptable detection risk",
-        "Leave detection risk unchanged",
+        "Increase the acceptable detection risk to maintain overall balance",
+        "Leave detection risk unchanged regardless of the initial assessment",
         "Reduce detection risk by performing more and better substantive procedures",
-        "Ignore detection risk"
+        "Ignore detection risk since it is controlled entirely by the client"
       ],
       "answer": 2,
       "explanation": "Higher ROMM requires lower detection risk, achieved through more extensive and persuasive procedures. Increasing or ignoring detection risk would raise audit risk.",
@@ -338,10 +338,10 @@
       "difficulty": "medium",
       "question": "A new competitor cuts prices sharply, and the client holds large stocks of similar products. Which is the related risk of material misstatement?",
       "options": [
-        "The competitor will win market share",
+        "The competing entity will successfully win total market share",
         "Inventory may be overstated because NRV may fall below cost (valuation)",
-        "The company's share price will fall",
-        "Staff may resign"
+        "The reporting company's public share price will drop sharply",
+        "Key operational staff members may resign from their positions"
       ],
       "answer": 1,
       "explanation": "The financial statement effect is inventory valuation. The other options are business consequences without a direct FS assertion.",
@@ -366,10 +366,10 @@
       "difficulty": "hard",
       "question": "At the year end, a company has breached a loan covenant, making the long-term loan repayable on demand. No waiver was obtained. Which is the MOST relevant risk of material misstatement?",
       "options": [
-        "Impairment of PPE",
-        "Revenue cut-off",
-        "Payroll accuracy",
-        "Classification of the loan (it should be current), with going concern disclosure"
+        "Impairment of property, plant and equipment due to lower expected cash flows and asset underutilization",
+        "Revenue cut-off error involving transactions recorded in the incorrect accounting period near year-end",
+        "Payroll accuracy failure arising from unauthorized overtime payments and incorrect tax deduction rates",
+        "Classification of the loan as current liabilities, alongside appropriate disclosures regarding going concern"
       ],
       "answer": 3,
       "explanation": "The breach affects loan classification and may raise going concern issues. PPE impairment, cut-off and payroll are not supported by these facts.",

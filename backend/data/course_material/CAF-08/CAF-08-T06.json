@@ -283,13 +283,13 @@
       "difficulty": "easy",
       "question": "A common benchmark for materiality in a profit-oriented company with stable profits is:",
       "options": [
-        "The number of employees",
-        "The share price",
-        "Profit before tax from continuing operations",
-        "Dividends paid"
+        "Total headcount of permanent employees including temporary staff",
+        "Market share price determined by daily stock exchange trading",
+        "Profit before tax from continuing operations of the current period",
+        "Total dividends paid to ordinary shareholders during the year"
       ],
       "answer": 2,
-      "explanation": "PBT from continuing operations is a common benchmark. Employees, share price and dividends are not typical benchmarks.",
+      "explanation": "Option A is incorrect because headcount is rarely used as a financial benchmark. Option B is incorrect because market price fluctuates daily and ignores financial performance. Option C is correct because profit before tax from continuing operations represents a stable earnings benchmark. Option D is incorrect because dividend policies fluctuate based on cash management rather than operational earnings.",
       "section_id": "S6"
     },
     {
@@ -312,12 +312,12 @@
       "question": "Which of the following is a preliminary engagement activity?",
       "options": [
         "Evaluating compliance with ethical requirements, including independence",
-        "Sending receivables confirmations",
-        "Attending the inventory count",
-        "Issuing the auditor's report"
+        "Performing substantive analytical procedures on revenue accounts",
+        "Circulating direct positive confirmations for accounts receivable balances",
+        "Attending physical year-end inventory counting procedures at warehouses"
       ],
       "answer": 0,
-      "explanation": "Ethics and independence evaluation is a preliminary activity. Confirmations, counts and reporting happen later.",
+      "explanation": "Option A is correct because assessing independence and ethics is performed at the start. Option B is incorrect because analytical procedures are substantive audit work. Option C is incorrect because sending confirmations is a substantive testing procedure. Option D is incorrect because inventory attendance occurs during substantive testing.",
       "section_id": "S2"
     },
     {
@@ -339,13 +339,13 @@
       "difficulty": "medium",
       "question": "Which of the following is an example of qualitative materiality?",
       "options": [
-        "A large, routine sale correctly recorded",
+        "A large routine sales transaction that is correctly recorded in the ledger",
         "A small misstatement that turns a profit into a loss or causes a covenant breach",
-        "A rounding difference",
-        "A misstatement below the clearly trivial threshold"
+        "A standard rounding difference arising from currency conversion calculations",
+        "A numerical misstatement that falls well below the clearly trivial threshold"
       ],
       "answer": 1,
-      "explanation": "A small misstatement can be material because of its effect (a profit to a loss, or a covenant breach). The other items are not material by nature.",
+      "explanation": "Option A is incorrect because a large recorded transaction represents quantitative rather than qualitative evaluation. Option B is correct because small misstatements can gain qualitative importance due to changing financial positions or breaking debt covenants. Option C is incorrect because standard rounding differences are routine clerical variances. Option D is incorrect because amounts below the trivial threshold are omitted from accumulation.",
       "section_id": "S7"
     },
     {
@@ -381,13 +381,13 @@
       "difficulty": "hard",
       "question": "Which additional matter does the auditor consider in an initial audit engagement?",
       "options": [
-        "Skipping planning because there is no history",
-        "Not needing to understand the entity",
-        "Communication with the predecessor auditor and evidence on opening balances",
-        "Relying on last year's opinion without any work"
+        "Skipping the planning phase entirely because there is no prior audit history",
+        "Dispening with the requirement to obtain an understanding of the entity's operations",
+        "Communication with the predecessor auditor and obtaining evidence on opening balances",
+        "Relying completely on last year's audit opinion without performing any new work"
       ],
       "answer": 2,
-      "explanation": "Initial audits need contact with the predecessor and evidence on opening balances. The other options would weaken the audit.",
+      "explanation": "Option A is incorrect because planning is mandatory for all engagements. Option B is incorrect because understanding the entity is required regardless of tenure. Option C is correct because initial engagements require predecessor communication and opening balance verification. Option D is incorrect because blind reliance on prior opinions violates fundamental auditing standards.",
       "section_id": "S4"
     },
     {

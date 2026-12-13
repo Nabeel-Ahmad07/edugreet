@@ -14,6 +14,8 @@ import Console from './pages/staff/Console'
 import Conversations from './pages/staff/Conversations'
 import Escalations from './pages/staff/Escalations'
 import Gaps from './pages/staff/Gaps'
+import KnowledgeBase from './pages/staff/KnowledgeBase'
+import MockExams from './pages/staff/MockExams'
 import Payments from './pages/staff/Payments'
 import RecordDetail from './pages/staff/RecordDetail'
 import Records from './pages/staff/Records'
@@ -66,6 +68,8 @@ export default function App() {
             <Route path="records/:id" element={<Perm p="records:view"><RecordDetail /></Perm>} />
             <Route path="escalations" element={<Perm p="escalations:view"><Escalations /></Perm>} />
             <Route path="gaps" element={<Perm p="knowledge:view"><Gaps /></Perm>} />
+            <Route path="knowledge" element={<Perm p="knowledge:view"><KnowledgeBase /></Perm>} />
+            <Route path="mock-exams" element={<Perm p="knowledge:view"><MockExams /></Perm>} />
             <Route path="analytics" element={<Perm p="analytics:view"><Analytics /></Perm>} />
             <Route path="reports" element={<Perm p="reports:view"><Reports /></Perm>} />
             <Route path="payments" element={<Perm p="payments:view"><Payments /></Perm>} />

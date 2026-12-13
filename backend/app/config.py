@@ -28,6 +28,12 @@ class Settings(BaseSettings):
     gemini_api_key: str = ""
     gemini_api_key_2: str = ""  # backup keys, used the moment the one before hits its limit
     gemini_api_key_3: str = ""
+    gemini_api_key_4: str = ""
+    gemini_api_key_5: str = ""
+    gemini_api_key_6: str = ""
+    gemini_api_key_7: str = ""
+    gemini_api_key_8: str = ""
+    gemini_api_key_9: str = ""
     gemini_chat_model: str = "gemini-3.5-flash-lite"
     gemini_fallback_model: str = "gemini-3.1-flash-lite"  # used when the main model is busy
     gemini_timeout_seconds: int = 30
@@ -57,7 +63,10 @@ class Settings(BaseSettings):
 
     @property
     def gemini_keys(self) -> list[str]:
-        keys = [k.strip() for k in (self.gemini_api_key, self.gemini_api_key_2, self.gemini_api_key_3)]
+        # Free-tier limits are per Google Cloud project: each key should come from its own project.
+        keys = [k.strip() for k in (self.gemini_api_key, self.gemini_api_key_2, self.gemini_api_key_3,
+                                    self.gemini_api_key_4, self.gemini_api_key_5, self.gemini_api_key_6,
+                                    self.gemini_api_key_7, self.gemini_api_key_8, self.gemini_api_key_9)]
         return list(dict.fromkeys(k for k in keys if k))
 
     def model_post_init(self, _ctx) -> None:

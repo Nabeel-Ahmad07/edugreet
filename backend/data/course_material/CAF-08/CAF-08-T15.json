@@ -219,10 +219,10 @@
       "difficulty": "easy",
       "question": "Which of the following is a general IT control?",
       "options": [
-        "A check digit on customer account numbers",
-        "Restricting system access through unique passwords and user rights",
-        "A range check on hours worked",
-        "Batch totals"
+        "A check digit implemented specifically on customer account numbers to prevent input transposition errors",
+        "Restricting system access through unique passwords and user access rights across the entire IT infrastructure",
+        "A range check applied strictly on weekly hours worked to ensure values remain within realistic operating limits",
+        "Batch totals calculated manually to verify the complete entry of financial transactions into the ledger"
       ],
       "answer": 1,
       "explanation": "Access restriction is a general control over the whole IT environment. Check digits, range checks and batch totals are application controls.",
@@ -233,10 +233,10 @@
       "difficulty": "easy",
       "question": "Which of the following is an application control?",
       "options": [
-        "A backup policy",
-        "An IT strategy document",
-        "A disaster recovery plan",
-        "A validation check that rejects invalid dates"
+        "A comprehensive backup policy designed to secure organizational files against unexpected hardware failure",
+        "An IT strategy document outlining future technology investments and infrastructure development goals",
+        "A formal disaster recovery plan establishing protocols for resuming business operations after a major disruption",
+        "A validation check that automatically rejects invalid dates based on predefined system parameters"
       ],
       "answer": 3,
       "explanation": "Input validation is an application control. Backups, strategy and disaster recovery are general controls or governance.",
@@ -247,10 +247,10 @@
       "difficulty": "easy",
       "question": "Test data is:",
       "options": [
-        "The auditor's dummy transactions processed by the client's system to test its controls",
-        "The client's live data analysed by audit software",
-        "Confirmation letters",
-        "Inventory count records"
+        "The auditor's dummy transactions processed directly by the client's system to test its programmed controls",
+        "The client's historical live data analysed comprehensively by generalized audit software routines",
+        "Confirmation letters dispatched independently to third-party debtors to verify outstanding balances",
+        "Physical inventory count records inspected during the annual stocktake to confirm asset existence"
       ],
       "answer": 0,
       "explanation": "Test data puts dummy transactions through the client's programs. Analysing live data is audit software; letters and counts are not CAATs.",
@@ -261,10 +261,10 @@
       "difficulty": "easy",
       "question": "Audit software is used to:",
       "options": [
-        "Process the auditor's dummy data",
-        "Write programs for the client",
+        "Process the auditor's pre-prepared dummy data to evaluate operational effectiveness of internal controls",
+        "Write customized operational programs for the client to improve routine inventory management efficiency",
         "Interrogate client data files, for example to extract samples, recalculate and identify exceptions",
-        "Replace the audit team"
+        "Replace the audit team entirely by automating all substantive analytical procedures and risk assessments"
       ],
       "answer": 2,
       "explanation": "Audit software interrogates client data. Dummy data is test data; writing client programs would threaten independence; it does not replace auditors.",
@@ -275,10 +275,10 @@
       "difficulty": "medium",
       "question": "A disadvantage of using CAATs is:",
       "options": [
-        "Speed",
-        "Testing whole populations",
-        "Set-up cost, the need for IT expertise and compatibility problems",
-        "Fewer calculation errors"
+        "Enhanced speed of executing routine audit tests compared to traditional manual examination methods",
+        "Testing whole populations of transactions rather than relying solely on smaller selective samples",
+        "High set-up cost, the need for specialist IT expertise and potential software compatibility problems",
+        "Significantly fewer calculation errors committed during complex substantive analytical procedures"
       ],
       "answer": 2,
       "explanation": "Cost, skills and compatibility are drawbacks. Speed, full coverage and accuracy are advantages.",
@@ -289,10 +289,10 @@
       "difficulty": "medium",
       "question": "A risk of using test data in the client's live system is that:",
       "options": [
-        "Dummy transactions may corrupt live files if they are not removed",
-        "There is no risk",
-        "It is too cheap",
-        "It gives too much evidence"
+        "Dummy transactions may inadvertently corrupt live operational files if they are not properly removed",
+        "There is absolutely no risk associated with executing unauthorized test routines in live client environments",
+        "It is generally too cheap to deploy, leading to inadequate budget allocation for substantive testing",
+        "It provides far too much audit evidence, creating an unmanageable volume of documentation to review"
       ],
       "answer": 0,
       "explanation": "Dummy data could remain in live records. The other options are not real risks.",
@@ -303,9 +303,9 @@
       "difficulty": "medium",
       "question": "Program change controls are designed to ensure that:",
       "options": [
-        "Data is backed up",
-        "Inputs are valid",
-        "Users have passwords",
+        "Data is backed up according to schedule to prevent potential loss from system failures",
+        "Inputs are fully validated at the point of entry using predefined validation rules",
+        "Users are assigned individual passwords that must be changed on a regular basis",
         "Changes to programs are authorised, tested and approved before implementation"
       ],
       "answer": 3,
@@ -317,10 +317,10 @@
       "difficulty": "medium",
       "question": "Which of the following is an example of audit data analytics?",
       "options": [
-        "Attending the inventory count",
+        "Attending the physical inventory count to observe the warehouse operations",
         "Matching all invoices to dispatch records to identify unmatched items",
-        "Sending a bank confirmation",
-        "Inquiring of the CFO"
+        "Sending a formal bank confirmation letter to verify outstanding balances",
+        "Inquiring of the CFO regarding the strategic direction of the enterprise"
       ],
       "answer": 1,
       "explanation": "Whole-population matching is data analytics. The others are traditional procedures.",
@@ -331,10 +331,10 @@
       "difficulty": "medium",
       "question": "Before relying on client data extracted for analytics, the auditor should:",
       "options": [
-        "Test the completeness and accuracy of the data and its source",
-        "Do nothing",
-        "Rely on management's assurance",
-        "Assume the data is correct"
+        "Test the completeness and accuracy of the data and its underlying source",
+        "Do nothing further because the extracted data is assumed to be fully secure",
+        "Rely on management assurance that the reports generated are completely error-free",
+        "Assume the data is correct based on the historical stability of the software"
       ],
       "answer": 0,
       "explanation": "Data reliability must be tested (for example by reconciling to the GL). Assuming, or relying on management, is insufficient.",
@@ -345,9 +345,9 @@
       "difficulty": "hard",
       "question": "General IT controls are ineffective because administrators share passwords. What is the effect on the audit?",
       "options": [
-        "The auditor can rely more on automated controls",
-        "There is no effect",
-        "Only payroll is affected",
+        "The auditor can rely more on automated controls due to administrative oversight",
+        "There is no effect on the audit strategy because security is managed separately",
+        "Only payroll is affected since password sharing is restricted to finance staff",
         "The auditor cannot rely on automated application controls and should increase substantive testing"
       ],
       "answer": 3,
@@ -359,10 +359,10 @@
       "difficulty": "hard",
       "question": "A risk of over-reliance on data analytics is that:",
       "options": [
-        "There is none",
-        "It always gives lower assurance",
+        "There is none because modern software algorithms eliminate human error entirely",
+        "It always gives lower assurance than traditional substantive testing procedures",
         "Outputs may be misinterpreted, exceptions still need follow-up, and data quality may be poor",
-        "It is cheaper"
+        "It is cheaper to execute than standard manual sampling and inquiry techniques"
       ],
       "answer": 2,
       "explanation": "Analytics need judgement, follow-up and reliable data. They do not always give lower assurance, and cost is not the risk.",

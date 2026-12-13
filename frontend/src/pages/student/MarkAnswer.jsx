@@ -144,6 +144,16 @@ export function MarkingResult({ m }) {
           )
         })}
       </ul>
+      {m.corrections?.length > 0 && (
+        <div className="rounded-lg border border-rose-200 bg-rose-50 px-4 py-3 text-sm">
+          <div className="font-semibold text-rose-800">Corrections</div>
+          <ul className="mt-1 space-y-1.5 text-rose-900">
+            {m.corrections.map((c, i) => (
+              <li key={i}>You wrote <em>“{c.wrong}”</em>. {c.correct}</li>
+            ))}
+          </ul>
+        </div>
+      )}
       {m.strengths.length > 0 && (
         <div className="text-sm">
           <div className="font-semibold text-slate-900">What you did well</div>

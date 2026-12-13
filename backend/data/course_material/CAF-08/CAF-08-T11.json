@@ -218,10 +218,10 @@
       "difficulty": "easy",
       "question": "A positive confirmation request asks the confirming party to:",
       "options": [
-        "Reply only if it disagrees",
-        "Reply in all cases, agreeing with the information or providing it",
-        "Not reply at all",
-        "Send its reply to the client"
+        "Confirming party must reply only when it strongly disagrees with the balance",
+        "Confirming party must reply in all cases, agreeing with information or providing it",
+        "Confirming party must never reply to avoid creating additional paperwork",
+        "Confirming party must send its completed reply directly to the client company"
       ],
       "answer": 1,
       "explanation": "Positive requests require a reply in every case. Replying only on disagreement is a negative request, and replies must go to the auditor.",
@@ -260,10 +260,10 @@
       "difficulty": "easy",
       "question": "There is no reply to a positive receivables confirmation. An appropriate alternative procedure is to:",
       "options": [
-        "Ignore the balance",
-        "Accept management's word",
-        "Examine after-date cash receipts and signed delivery documents",
-        "Send a negative confirmation instead"
+        "Completely ignore the outstanding balance due to immaterial overall impact",
+        "Accept management's verbal word without gathering further documentary proof",
+        "Examine after-date cash receipts and signed delivery documents for validity",
+        "Send a negative confirmation instead to prompt a quicker customer response"
       ],
       "answer": 2,
       "explanation": "After-date receipts and delivery evidence are standard alternatives. Ignoring the balance, relying on management or switching to a negative request are inadequate.",
@@ -274,10 +274,10 @@
       "difficulty": "medium",
       "question": "A blank (open) confirmation request:",
       "options": [
-        "Shows the balance for the party to agree",
-        "Is not permitted by the ISAs",
-        "Asks the confirming party to fill in the balance, reducing the risk that it agrees without checking",
-        "Is the same as a negative request"
+        "Shows the specific recorded balance for the confirming party to review and agree",
+        "Is strictly prohibited by the ISAs because it creates unnecessary audit confusion",
+        "Asks the confirming party to fill in the balance, reducing the risk of blind agreement",
+        "Is identical in operational design and legal standing to a negative request form"
       ],
       "answer": 2,
       "explanation": "Blank forms ask the party to provide the amount. They are a type of positive request and are allowed.",
@@ -289,9 +289,9 @@
       "question": "Management refuses to let the auditor send a confirmation request. The auditor should FIRST:",
       "options": [
         "Inquire about management's reasons and seek evidence of their validity and reasonableness",
-        "Qualify the opinion",
-        "Resign",
-        "Send the request anyway"
+        "Qualify the opinion immediately on the basis of a severe scope limitation imposed",
+        "Resign from the audit engagement instantly due to a breakdown in client integrity",
+        "Send the confirmation request anyway by overriding the direct instructions given"
       ],
       "answer": 0,
       "explanation": "ISA 505 starts with inquiry and evaluation of the reasons. Modifying the opinion or resigning comes later, and sending against the client's wishes is not the first step.",
@@ -302,9 +302,9 @@
       "difficulty": "medium",
       "question": "A confirmation reply arrives from a personal e-mail account rather than the customer's company domain. The auditor should:",
       "options": [
-        "Treat it as fully reliable",
-        "Ignore it",
-        "Automatically treat it as a non-response",
+        "Treat the email response as fully reliable and reconcile it to the ledger accounts",
+        "Completely ignore the digital communication without performing any follow-up actions",
+        "Automatically treat the reply as a total non-response requiring second requests",
         "Doubt its reliability and verify it with the customer using independently obtained contact details"
       ],
       "answer": 3,
@@ -316,10 +316,10 @@
       "difficulty": "medium",
       "question": "A customer's reply is lower than the recorded balance because a payment was sent on 29 June and received on 2 July (year end 30 June). This is most likely:",
       "options": [
-        "A misstatement",
+        "A systemic unrecorded misstatement requiring an immediate audit adjustment",
         "A timing difference: verify it to the after-date bank statement",
-        "Fraud",
-        "Something to ignore"
+        "A deliberate fraudulent scheme executed by management to inflate revenue figures",
+        "Something minor to ignore during the final analytical review procedures"
       ],
       "answer": 1,
       "explanation": "Cash in transit is a timing difference to be verified. It is not automatically a misstatement or fraud, but it must be checked.",
@@ -330,10 +330,10 @@
       "difficulty": "medium",
       "question": "Negative confirmations may be the only substantive procedure when:",
       "options": [
-        "ROMM is low, there are many small homogeneous balances, controls are effective and very few exceptions are expected",
-        "The risk is high",
-        "There are a few large balances",
-        "Fraud is suspected"
+        "ROMM is assessed as low, populations contain many small homogeneous account balances, internal controls operate effectively and very few confirmation exceptions are expected by management",
+        "ROMM is assessed as high, populations contain many small homogeneous account balances, internal controls operate effectively and very few confirmation exceptions are expected by management",
+        "ROMM is assessed as low, populations contain a few large heterogeneous account balances, internal controls operate effectively and very few confirmation exceptions are expected by management",
+        "ROMM is assessed as low, populations contain many small homogeneous account balances, internal controls are ineffective and very few confirmation exceptions are expected by management"
       ],
       "answer": 0,
       "explanation": "All the ISA 505 conditions must be met. High risk, a few large balances or suspected fraud need positive requests.",
@@ -358,10 +358,10 @@
       "difficulty": "hard",
       "question": "A customer replies that goods invoiced on 28 June were received on 5 July (year end 30 June), and control passes on delivery. The likely effect is:",
       "options": [
-        "A timing difference only",
-        "No issue",
+        "A temporary timing difference only affecting cash flows without ledger impact",
+        "No audit issue because the invoice was processed properly before the period end",
         "Revenue and receivables overstated (cut-off error), and inventory understated",
-        "Payables understated"
+        "Payables understated due to missing liability recognition at the balance sheet date"
       ],
       "answer": 2,
       "explanation": "Control passed after the year end, so the sale belongs to the next period: revenue and receivables are overstated and inventory is understated. It is not just a timing difference.",
@@ -372,10 +372,10 @@
       "difficulty": "hard",
       "question": "A customer denies an invoice of Rs. 150,000 dated just before the year end; materiality is Rs. 5 million. The auditor should:",
       "options": [
-        "Ignore it as immaterial",
+        "Ignore it completely as totally immaterial compared to the overall financial statements",
         "Investigate it as a possible fictitious sale or control weakness, and consider extending procedures",
-        "Write it off without inquiry",
-        "Accept the client's explanation without evidence"
+        "Write it off directly without inquiry because the absolute amount is below threshold",
+        "Accept the client's verbal explanation without requesting supporting audit evidence"
       ],
       "answer": 1,
       "explanation": "Even small exceptions can indicate fraud or control failures, and projected effects may be material. Ignoring, writing off without inquiry, or accepting explanations without evidence is wrong.",

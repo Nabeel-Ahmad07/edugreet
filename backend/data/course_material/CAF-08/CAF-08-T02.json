@@ -240,9 +240,9 @@
       "question": "The terms of an audit engagement are agreed with:",
       "options": [
         "Management and, where appropriate, those charged with governance",
-        "The client's bank",
-        "The SECP",
-        "The client's customers"
+        "The primary lending bank and other financial institutions",
+        "The Securities and Exchange Commission of Pakistan",
+        "The key trading partners and major corporate customers"
       ],
       "answer": 0,
       "explanation": "ISA 210 requires agreement with management and, where appropriate, TCWG. Banks, regulators and customers are not parties to the terms.",
@@ -282,9 +282,9 @@
       "question": "Before accepting an audit, management imposes a scope limitation that the auditor believes would lead to a disclaimer of opinion. The auditor should:",
       "options": [
         "Not accept the engagement, unless required by law or regulation",
-        "Accept and issue a qualified opinion",
-        "Accept and ignore the limitation",
-        "Accept and perform a review instead"
+        "Accept the audit appointment and issue a qualified audit opinion",
+        "Accept the engagement completely and ignore the scope limitation",
+        "Accept the client assignment and perform a limited review instead"
       ],
       "answer": 0,
       "explanation": "ISA 210 says such an engagement should not be accepted as an audit unless law requires it. The other options would lead to an unsupportable audit or a change of engagement type.",
@@ -309,10 +309,10 @@
       "difficulty": "medium",
       "question": "How does an engagement letter help to reduce the expectation gap?",
       "options": [
-        "By setting the audit fee",
+        "By specifying the detailed audit fee calculation and billing schedule",
         "By stating in writing the responsibilities of management and the auditor and the limitations of an audit",
-        "By making the auditor liable for all fraud",
-        "By guaranteeing the accuracy of the financial statements"
+        "By establishing that the auditor becomes legally liable for all undetected fraud",
+        "By providing an absolute guarantee regarding the accuracy of the financial statements"
       ],
       "answer": 1,
       "explanation": "Clear written responsibilities and limitations correct misconceptions. Fees, unlimited liability and guarantees do not.",
@@ -337,9 +337,9 @@
       "difficulty": "hard",
       "question": "The auditor refuses an unjustified request to change the engagement terms, and management will not allow the audit to continue. The auditor should:",
       "options": [
-        "Issue an unmodified opinion",
-        "Issue a review report",
-        "Ignore the matter",
+        "Issue an unmodified audit opinion on the final financial statements",
+        "Issue a standard review report based on analytical procedures",
+        "Ignore the matter and complete the remaining fieldwork procedures",
         "Withdraw where possible and consider any obligation to report the circumstances to others"
       ],
       "answer": 3,
@@ -351,10 +351,10 @@
       "difficulty": "hard",
       "question": "Which of the following is a MANDATORY content of an audit engagement letter under ISA 210?",
       "options": [
-        "Arrangements for planning the audit",
-        "Fees and billing arrangements",
+        "Detailed arrangements concerning the preliminary planning of the audit",
+        "Agreed professional fees and specific billing arrangement schedules",
         "Reference to the expected form and content of reports, with a statement that they may differ",
-        "Agreement on using the internal auditors"
+        "Written agreement regarding the direct assistance of internal auditors"
       ],
       "answer": 2,
       "explanation": "The expected form and content of reports is mandatory. Planning arrangements, fees and use of internal auditors are optional contents.",
@@ -365,10 +365,10 @@
       "difficulty": "hard",
       "question": "Under the Companies Act, 2017, the auditor of a company after its first audit is normally appointed by:",
       "options": [
-        "The chief executive",
+        "The chief executive officer of the registered corporate entity",
         "The members (shareholders) in general meeting",
-        "The SECP alone",
-        "The company's bank"
+        "The Securities and Exchange Commission of Pakistan alone",
+        "The primary commercial bank financing the operations"
       ],
       "answer": 1,
       "explanation": "Members appoint the auditor at the general meeting (the board appoints the first auditor). The CEO and bank do not; the SECP appoints only in specific cases.",

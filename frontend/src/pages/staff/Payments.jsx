@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useState } from 'react'
 import { api } from '../../api'
 import { Badge, Button, Card, Empty, ErrorBox, Field, PageHeader, Spinner, fmtDate, inputCls } from '../../components/ui'
-import { Drawer, FilterBar, Notice, Tabs, fmtDay, label, pkr } from '../../components/staffUi'
+import { DateInput, Drawer, FilterBar, Notice, Tabs, fmtDay, label, pkr, plural } from '../../components/staffUi'
 
 // Payment states are status colours, always shown with their text label.
 const STATE_TONE = { pending: 'amber', successful: 'green', failed: 'red', expired: 'slate', partially_paid: 'blue', refunded: 'brand' }
 const INVOICE_TONE = { paid: 'green', partially_paid: 'blue', unpaid: 'amber', overdue: 'red' }
+const title = (s) => { const t = label(s); return t && t !== '—' ? t[0].toUpperCase() + t.slice(1) : t }
+const NO_INVOICES = 'No invoices yet. IQSF\'s own fee system is not connected to EduGreet, so invoices are created here by Accounts with "New invoice". Payments then arrive from Neem once it is connected.'
 const KIND_TONE = { invoice: 'slate', payment: 'green', adjustment: 'amber', refund: 'brand' }
 const MM_LABEL = { amount: 'Amount differs', status: 'Status differs', missing_in_ledger: 'Missing in ledger', missing_in_neem: 'Missing in Neem' }
 
@@ -24,10 +26,12 @@ export default function Payments() {
   }, [])
   useEffect(refresh, [refresh])
 
+  const [creating, setCreating] = useState(false)
   const ctx = { setError, setMsg, refresh, version, summary, openInvoice: setInvoiceId, openRefund: setRefundFor }
   return (
     <>
-      <PageHeader title="Payments & Reconciliation" subtitle="Invoices, payments, adjustments and refunds from the fee ledger, checked against Neem's transaction records." />
+      <PageHeader title="Payments & Reconciliation" subtitle="Invoices, payments, adjustments and refunds from the fee ledger, checked against Neem's transaction records."
+        actions={summary?.can_create && <Button onClick={() => setCreating(true)}>New invoice</Button>} />
       {summary && (
         <div className="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Tile label="Billed" value={pkr(summary.billed)} />
@@ -50,6 +54,9 @@ export default function Payments() {
       {tab === 'recon' && <Recon {...ctx} />}
       <InvoiceDrawer id={invoiceId} onClose={() => setInvoiceId(null)} {...ctx} />
       <RefundDrawer payment={refundFor} onClose={() => setRefundFor(null)} {...ctx} />
+      <Drawer open={creating} onClose={() => setCreating(false)} title="New invoice" width="max-w-md">
+        {creating && <NewInvoice onDone={(inv) => { setCreating(false); setMsg(`Invoice ${inv.number} created for ${inv.name}.`); refresh(); setInvoiceId(inv.id) }} />}
+      </Drawer>
     </>
   )
 }
@@ -81,12 +88,12 @@ function Invoices({ setError, version, openInvoice }) {
         <Field label="Search"><input className={`${inputCls} w-64`} placeholder="Invoice number, name or description" value={q} onChange={(e) => setQ(e.target.value)} /></Field>
         <Field label="Status">
           <select className={`${inputCls} w-40`} value={status} onChange={(e) => setStatus(e.target.value)}>
-            <option value="">Any</option>{Object.keys(INVOICE_TONE).map((s) => <option key={s} value={s}>{label(s)}</option>)}
+            <option value="">Any</option>{Object.keys(INVOICE_TONE).map((s) => <option key={s} value={s}>{title(s)}</option>)}
           </select>
         </Field>
       </FilterBar>
       <Card className="overflow-x-auto p-0">
-        {!rows ? <div className="p-5"><Spinner label="Loading..." /></div> : !rows.length ? <div className="p-5"><Empty>No invoices.</Empty></div> : (
+        {!rows ? <div className="p-5"><Spinner label="Loading..." /></div> : !rows.length ? <div className="p-5"><Empty>{q || status ? 'No invoices match.' : NO_INVOICES}</Empty></div> : (
           <table className="w-full text-left text-sm">
             <thead className="border-b border-slate-200 text-xs uppercase text-slate-500"><tr><th className="px-4 py-2.5">Invoice</th><th>Name</th><th>For</th><th className="text-right">Billed</th><th className="text-right">Paid</th><th className="text-right">Balance</th><th className="pl-4">Status</th><th className="pr-4">Due</th></tr></thead>
             <tbody className="divide-y divide-slate-100">
@@ -97,7 +104,7 @@ function Invoices({ setError, version, openInvoice }) {
                   <td className="text-right">{pkr(i.billed + i.adjusted)}</td>
                   <td className="text-right">{pkr(i.paid - i.refunded)}</td>
                   <td className="text-right font-medium">{pkr(i.balance)}</td>
-                  <td className="pl-4"><Badge tone={INVOICE_TONE[i.status]}>{label(i.status)}</Badge></td>
+                  <td className="pl-4"><Badge tone={INVOICE_TONE[i.status]}>{title(i.status)}</Badge></td>
                   <td className="pr-4 text-xs text-slate-500">{fmtDay(i.due_date)}</td>
                 </tr>
               ))}
@@ -120,7 +127,7 @@ function PaymentTable({ rows, summary, openInvoice, openRefund }) {
             <td><button type="button" className="font-mono text-xs text-brand-600 hover:underline" onClick={() => openInvoice(p.invoice_id)}>{p.invoice_number}</button></td>
             <td>{p.name}</td>
             <td className="text-right">{pkr(p.amount)}{p.refunded_amount > 0 && <div className="text-xs text-slate-500">refunded {pkr(p.refunded_amount)}</div>}</td>
-            <td className="pl-4"><Badge tone={STATE_TONE[p.state]}>{label(p.state)}</Badge></td>
+            <td className="pl-4"><Badge tone={STATE_TONE[p.state]}>{title(p.state)}</Badge></td>
             <td className="capitalize text-slate-600">{p.method}</td>
             <td className="text-xs text-slate-500">{fmtDay(p.created_at)}</td>
             <td className="pr-4 text-right">
@@ -144,13 +151,13 @@ function PaymentList({ setError, version, summary, openInvoice, openRefund }) {
       <FilterBar>
         <Field label="Payment state">
           <select className={`${inputCls} w-44`} value={state} onChange={(e) => setState(e.target.value)}>
-            <option value="">All states</option>{Object.keys(STATE_TONE).map((s) => <option key={s} value={s}>{label(s)}</option>)}
+            <option value="">All states</option>{Object.keys(STATE_TONE).map((s) => <option key={s} value={s}>{title(s)}</option>)}
           </select>
         </Field>
-        {summary && <div className="flex flex-wrap gap-1.5 pb-1.5">{Object.entries(summary.by_state).map(([s, n]) => <Badge key={s} tone={STATE_TONE[s]}>{label(s)} {n}</Badge>)}</div>}
+        {summary && <div className="flex flex-wrap gap-1.5 pb-1.5">{Object.entries(summary.by_state).map(([s, n]) => <Badge key={s} tone={STATE_TONE[s]}>{title(s)} {n}</Badge>)}</div>}
       </FilterBar>
       <Card className="overflow-x-auto p-0">
-        {!rows ? <div className="p-5"><Spinner label="Loading..." /></div> : !rows.length ? <div className="p-5"><Empty>No payments.</Empty></div> : (
+        {!rows ? <div className="p-5"><Spinner label="Loading..." /></div> : !rows.length ? <div className="p-5"><Empty>No payments yet. Payments appear here when a student pays an invoice through Neem (simulated until the Neem API is connected).</Empty></div> : (
           <PaymentTable rows={rows} summary={summary} openInvoice={openInvoice} openRefund={openRefund} />
         )}
       </Card>
@@ -170,13 +177,13 @@ function Ledger({ setError, version, openInvoice }) {
       <FilterBar>
         <Field label="Entry type">
           <select className={`${inputCls} w-40`} value={kind} onChange={(e) => setKind(e.target.value)}>
-            <option value="">All entries</option>{Object.keys(KIND_TONE).map((k) => <option key={k} value={k}>{label(k)}</option>)}
+            <option value="">All entries</option>{Object.keys(KIND_TONE).map((k) => <option key={k} value={k}>{title(k)}</option>)}
           </select>
         </Field>
         <span className="pb-2 text-xs text-slate-500">Amounts are from the student's side: charges add, payments subtract.</span>
       </FilterBar>
       <Card className="overflow-x-auto p-0">
-        {!rows ? <div className="p-5"><Spinner label="Loading..." /></div> : (
+        {!rows ? <div className="p-5"><Spinner label="Loading..." /></div> : !rows.length ? <div className="p-5"><Empty>The fee ledger is empty. Every invoice, payment, adjustment and refund is written here as it happens.</Empty></div> : (
           <table className="w-full text-left text-sm">
             <thead className="border-b border-slate-200 text-xs uppercase text-slate-500"><tr><th className="px-4 py-2.5">Date</th><th>Type</th><th>Invoice</th><th>Name</th><th className="text-right">Amount</th><th className="pl-4">Reference</th><th>Note</th><th className="pr-4">By</th></tr></thead>
             <tbody className="divide-y divide-slate-100">
@@ -213,7 +220,7 @@ function Recon({ setError, setMsg, refresh, version, summary }) {
     setError(null)
     try {
       const r = await api('/api/staff/payments/reconcile', { method: 'POST' })
-      setMsg(`Reconciliation checked ${r.checked_payments} ledger payments against ${r.checked_neem} Neem transactions: ${r.new_mismatches} new mismatch(es), ${r.open_mismatches} open.`)
+      setMsg(`Reconciliation checked ${plural(r.checked_payments, 'ledger payment')} against ${plural(r.checked_neem, 'Neem transaction')}: ${plural(r.new_mismatches, 'new mismatch', 'new mismatches')}, ${r.open_mismatches} open.`)
       refresh()
     } catch (e) {
       setError(e)
@@ -239,8 +246,16 @@ function Recon({ setError, setMsg, refresh, version, summary }) {
           </select>
         </Field>
         {summary?.can_adjust && <Button onClick={run} disabled={busy}>{busy ? 'Checking...' : 'Run reconciliation now'}</Button>}
+        {summary?.neem && (
+          <span className="pb-2 text-xs text-slate-500">
+            Neem: {summary.neem.connected ? 'connected' : 'not connected (simulated data)'} · last reconciled {summary.neem.last_reconciled ? fmtDate(summary.neem.last_reconciled) : 'never'}
+          </span>
+        )}
       </FilterBar>
-      {!rows ? <Spinner label="Loading..." /> : !rows.length ? <Empty>{status === 'open' ? 'No open mismatches. The ledger and Neem agree.' : 'Nothing reviewed yet.'}</Empty> : (
+      {!rows ? <Spinner label="Loading..." /> : !rows.length ? <Empty>{status !== 'open' ? 'Nothing reviewed yet.'
+        : !summary?.payments && !summary?.neem?.transactions ? 'Nothing to reconcile yet: there are no payments in the ledger and no Neem transactions.'
+        : !summary?.neem?.last_reconciled ? 'Reconciliation has not been run yet. Click "Run reconciliation now".'
+        : `No open mismatches. At the last check (${fmtDate(summary.neem.last_reconciled)}) the ledger and Neem agreed.`}</Empty> : (
         <div className="space-y-3">
           {rows.map((m) => (
             <Card key={m.id}>
@@ -293,7 +308,7 @@ function InvoiceDrawer({ id, onClose, setError, setMsg, refresh, version, summar
         <div className="space-y-5">
           <div className="flex flex-wrap items-center gap-3 text-sm">
             <span className="font-medium text-slate-900">{inv.name}</span><span className="text-slate-500">{inv.description}</span>
-            <Badge tone={INVOICE_TONE[inv.status]}>{label(inv.status)}</Badge><span className="text-xs text-slate-500">due {fmtDay(inv.due_date)}</span>
+            <Badge tone={INVOICE_TONE[inv.status]}>{title(inv.status)}</Badge><span className="text-xs text-slate-500">due {fmtDay(inv.due_date)}</span>
           </div>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
             {[['Billed', inv.billed], ['Adjusted', inv.adjusted], ['Paid', inv.paid], ['Refunded', inv.refunded], ['Balance', inv.balance]].map(([l, v]) => (
@@ -366,5 +381,54 @@ function RefundDrawer({ payment, onClose, setError, setMsg, refresh }) {
         </div>
       )}
     </Drawer>
+  )
+}
+
+/** Accounts creates an invoice for a student or applicant (IQSF's fee system is not connected yet). */
+function NewInvoice({ onDone }) {
+  const [people, setPeople] = useState(null)
+  const [q, setQ] = useState('')
+  const [f, setF] = useState({ record_id: '', description: '', amount: '', due_date: '' })
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState(null)
+  useEffect(() => {
+    const t = setTimeout(() => {
+      api(`/api/staff/records?${new URLSearchParams(q ? { q } : {})}`).then((d) => setPeople(d.items.filter((r) => r.kind === 'student' || r.kind === 'applicant'))).catch(setError)
+    }, 250)
+    return () => clearTimeout(t)
+  }, [q])
+  const amount = Number(f.amount)
+  const why = !f.record_id ? 'Choose who the invoice is for.' : f.description.trim().length < 3 ? 'Describe what it is for.'
+    : !Number.isInteger(amount) || amount <= 0 ? 'Enter the amount in whole rupees.' : !f.due_date ? 'Enter the due date (DD/MM/YYYY).' : null
+  const save = async () => {
+    setBusy(true)
+    setError(null)
+    try {
+      onDone(await api('/api/staff/payments/invoices', { method: 'POST', body: { ...f, record_id: Number(f.record_id), amount } }))
+    } catch (e) {
+      setError(e)
+      setBusy(false)
+    }
+  }
+  return (
+    <div className="space-y-3">
+      <ErrorBox error={error} />
+      <Field label="Student or applicant">
+        <input className={inputCls} placeholder="Search by name or student ID" value={q} onChange={(e) => setQ(e.target.value)} />
+        <select className={`${inputCls} mt-2`} size={5} value={f.record_id} onChange={(e) => setF({ ...f, record_id: e.target.value })}>
+          {(people || []).map((r) => <option key={r.id} value={r.id}>{r.name}{r.student_id ? ` · ${r.student_id}` : ''} ({r.kind})</option>)}
+        </select>
+      </Field>
+      <Field label="For"><input className={inputCls} placeholder="e.g. CAF-01 course fee, Spring 2027" value={f.description} onChange={(e) => setF({ ...f, description: e.target.value })} /></Field>
+      <div className="grid grid-cols-2 gap-3">
+        <Field label="Amount (Rs)"><input className={inputCls} inputMode="numeric" value={f.amount} onChange={(e) => setF({ ...f, amount: e.target.value.replace(/[^\d]/g, '') })} /></Field>
+        <Field label="Due date"><DateInput className={inputCls} value={f.due_date} onChange={(v) => setF({ ...f, due_date: v })} /></Field>
+      </div>
+      <div className="flex items-center gap-3">
+        <Button disabled={busy || !!why} onClick={save}>{busy ? 'Creating...' : 'Create invoice'}</Button>
+        {why && <span className="text-xs text-slate-500">{why}</span>}
+      </div>
+      <p className="text-xs text-slate-500">The invoice is added to the fee ledger and the audit log.</p>
+    </div>
   )
 }

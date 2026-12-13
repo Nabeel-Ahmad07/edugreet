@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { api } from '../../api'
 import { useAuth } from '../../auth'
 import { Badge, Button, Card, Empty, ErrorBox, Field, PageHeader, Spinner, fmtDate, inputCls } from '../../components/ui'
-import { Drawer, Notice, Tabs, label } from '../../components/staffUi'
+import { ConfirmDialog, Drawer, Notice, Tabs, label } from '../../components/staffUi'
 
 const ROLE_TONE = { admin: 'brand', staff: 'blue', student: 'slate' }
 const SEVERITY_TONE = { critical: 'red', warning: 'amber', info: 'blue' }
@@ -48,6 +48,7 @@ function UsersTab({ setError, setMsg, canEdit, canCreate }) {
   const [form, setForm] = useState(EMPTY)
   const [editing, setEditing] = useState(null)
   const [rights, setRights] = useState(null)
+  const [toggling, setToggling] = useState(null)
   const load = useCallback(() => api('/api/admin/users').then(setData).catch(setError), [setError])
   useEffect(() => { load() }, [load])
 
@@ -90,14 +91,15 @@ function UsersTab({ setError, setMsg, canEdit, canCreate }) {
                 <td className="px-4 py-2.5"><div className="font-medium text-slate-900">{u.full_name}</div><div className="font-mono text-xs text-slate-500">{u.username}</div></td>
                 <td><Badge tone={ROLE_TONE[u.role]}>{data.roles[u.role]}</Badge></td>
                 <td>{u.department || '—'}</td>
-                <td>{u.active ? <Badge tone="green">Active</Badge> : <Badge tone="slate">Deactivated</Badge>}</td>
+                <td>{u.status?.startsWith('Withdrawn') ? <Badge tone="amber" title="IQSF lists no active enrolment, so the student portal is closed">Withdrawn</Badge>
+                  : u.active ? <Badge tone="green">Active</Badge> : <Badge tone="slate">Deactivated</Badge>}</td>
                 <td className="text-xs text-slate-500">{fmtDate(u.last_login)}</td>
                 <td className="space-x-3 whitespace-nowrap pr-4 text-right">
                   {canEdit && <button type="button" className="text-xs text-brand-600 hover:underline" onClick={() => openEdit(u)}>Edit</button>}
                   {canEdit && u.id !== me.id && (
                     <button type="button" className={`text-xs hover:underline ${u.active ? 'text-rose-700' : 'text-slate-600'}`}
-                      onClick={() => call(() => api(`/api/admin/users/${u.id}/toggle`, { method: 'POST' }), `${u.username} ${u.active ? 'deactivated' : 're-activated'}.`)}>
-                      {u.active ? 'Deactivate' : 'Activate'}
+                      onClick={() => setToggling(u)}>
+                      {u.active || u.status?.startsWith('Withdrawn') ? 'Deactivate' : 'Activate'}
                     </button>
                   )}
                 </td>
@@ -106,7 +108,13 @@ function UsersTab({ setError, setMsg, canEdit, canCreate }) {
           </tbody>
         </table>
       </Card>
-      <p className="mt-2 text-xs text-slate-500">Students normally sign in with their IQSF account. Student or Applicant accounts created here sign in on the student login with the username as their ID.</p>
+      <ConfirmDialog open={!!toggling} onClose={() => setToggling(null)} danger={toggling?.status !== 'Disabled'}
+        title={toggling?.status === 'Disabled' ? `Activate ${toggling?.full_name}?` : `Deactivate ${toggling?.full_name}?`}
+        confirmLabel={toggling?.status === 'Disabled' ? 'Activate' : 'Deactivate'}
+        onConfirm={() => call(() => api(`/api/admin/users/${toggling.id}/toggle`, { method: 'POST' }), `${toggling.username} ${toggling.status === 'Disabled' ? 're-activated' : 'deactivated'}.`)}>
+        {toggling?.status === 'Disabled' ? 'They can sign in again with their existing password.' : 'They are signed out and can no longer sign in until an administrator activates the account again. This is written to the audit log.'}
+      </ConfirmDialog>
+      <p className="mt-2 text-xs text-slate-500">Withdrawn: IQSF lists no active enrolment for this student, so their portal access is closed automatically; it reopens if IQSF re-enrols them. Students normally sign in with their IQSF account. Student or Applicant accounts created here sign in on the student login with the username as their ID.</p>
 
       <Drawer open={creating} onClose={() => setCreating(false)} title="New user" width="max-w-md">
         <form className="space-y-3" onSubmit={async (e) => {

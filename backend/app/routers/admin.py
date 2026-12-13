@@ -7,7 +7,7 @@ from datetime import date, datetime, timedelta
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
-from sqlalchemy import delete, select
+from sqlalchemy import delete, func, select
 from sqlalchemy.orm import Session
 
 from .. import alerts as alerts_mod
@@ -15,6 +15,8 @@ from .. import settings_store
 from ..audit import audit, verify_chain
 from ..database import get_db
 from ..models import AuditLog, DepartmentAccess, RolePermission, User
+from ..timefmt import PKT
+from ..security import student_has_access
 from ..security import (ACTIONS, ADMIN_LOCKED, DEPARTMENTS, RESOURCES, ROLES, department_access, hash_password,
                         matrix, permissions_for, require)
 
@@ -25,9 +27,12 @@ router = APIRouter(prefix="/api/admin", tags=["admin"])
 
 @router.get("/audit")
 def audit_log(action: str | None = None, actor: str | None = None, outcome: str | None = None,
-              date_from: date | None = None, date_to: date | None = None,
+              date_from: date | None = None, date_to: date | None = None, paged: bool = False,
+              offset: int = 0, limit: int = 50,
               user: User = Depends(require("audit:view")), db: Session = Depends(get_db)):
-    q = select(AuditLog).order_by(AuditLog.id.desc()).limit(500)
+    """Newest first. Dates are days in Pakistan time. With paged=true: {items, total, offset, limit} for the
+    staff screen's pages; without it, the latest 500 rows (older clients and exports)."""
+    q = select(AuditLog)
     if action:
         q = q.where(AuditLog.action == action)
     if actor:
@@ -35,13 +40,21 @@ def audit_log(action: str | None = None, actor: str | None = None, outcome: str 
     if outcome:
         q = q.where(AuditLog.outcome == outcome)
     if date_from:
-        q = q.where(AuditLog.created_at >= datetime.combine(date_from, datetime.min.time()))
+        q = q.where(AuditLog.created_at >= datetime.combine(date_from, datetime.min.time(), tzinfo=PKT))
     if date_to:
-        q = q.where(AuditLog.created_at < datetime.combine(date_to + timedelta(days=1), datetime.min.time()))
-    rows = db.scalars(q).all()
-    return [{"id": r.id, "actor": r.actor_name, "role": r.actor_role, "action": r.action, "resource": r.resource,
-             "outcome": r.outcome, "detail": r.detail, "at": r.created_at.isoformat(), "hash": r.hash[:12]}
-            for r in rows]
+        q = q.where(AuditLog.created_at < datetime.combine(date_to + timedelta(days=1), datetime.min.time(), tzinfo=PKT))
+
+    def row(r):
+        return {"id": r.id, "actor": r.actor_name, "role": r.actor_role, "action": r.action, "resource": r.resource,
+                "outcome": r.outcome, "detail": r.detail, "at": r.created_at.isoformat(), "hash": r.hash[:12]}
+
+    if not paged:
+        return [row(r) for r in db.scalars(q.order_by(AuditLog.id.desc()).limit(500))]
+    total = db.scalar(select(func.count()).select_from(q.subquery()))
+    limit = min(max(limit, 10), 200)
+    offset = max(offset, 0)
+    return {"items": [row(r) for r in db.scalars(q.order_by(AuditLog.id.desc()).offset(offset).limit(limit))],
+            "total": total, "offset": offset, "limit": limit}
 
 
 @router.get("/audit/actions")
@@ -57,8 +70,11 @@ def audit_verify(user: User = Depends(require("audit:view")), db: Session = Depe
 # ---------- Users and roles (FR11.1, FR11.2) ----------
 
 def user_row(u: User) -> dict:
+    withdrawn = u.role == "student" and not student_has_access(u)
     return {"id": u.id, "username": u.username, "full_name": u.full_name, "role": u.role, "email": u.email,
-            "department": u.department, "active": u.is_active, "student_id": u.iqsf_student_id,
+            "department": u.department, "active": u.is_active and not withdrawn, "student_id": u.iqsf_student_id,
+            "status": "Withdrawn (no portal access)" if withdrawn and u.is_active else
+                      "Active" if u.is_active else "Disabled",
             "last_login": u.last_login_at.isoformat() if u.last_login_at else None}
 
 

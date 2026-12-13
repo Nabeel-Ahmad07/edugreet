@@ -1,4 +1,6 @@
 """Payments and reconciliation API (Module 9): ledger, payment states, Neem mismatches, refunds, adjustments."""
+from datetime import date
+
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 from sqlalchemy import or_, select
@@ -8,7 +10,7 @@ from .. import payments as pay
 from .. import settings_store
 from ..audit import audit
 from ..database import get_db
-from ..models import Invoice, LedgerEntry, Payment, ReconMismatch, Record, User, now
+from ..models import Invoice, LedgerEntry, NeemTransaction, Payment, ReconMismatch, Record, SystemSetting, User, now
 from ..security import has, require
 
 router = APIRouter(prefix="/api/staff/payments", tags=["payments"])
@@ -38,7 +40,40 @@ def summary(user: User = Depends(require("payments:view")), db: Session = Depend
     return {"billed": billed, "collected": collected, "outstanding": billed - collected,
             "by_state": {s: sum(p.state == s for p in pays) for s in pay.STATES},
             "open_mismatches": len(db.scalars(select(ReconMismatch.id).where(ReconMismatch.status == "open")).all()),
-            "can_refund": has(db, user, "payments:approve"), "can_adjust": has(db, user, "payments:update")}
+            "invoices": len(invs), "payments": len(pays),
+            "neem": {"connected": False, "mode": "simulated",
+                     "detail": "The Neem API is not connected yet: reconciliation compares the ledger with the "
+                               "simulated Neem transaction table.",
+                     "transactions": len(db.scalars(select(NeemTransaction.txn_id)).all()),
+                     "last_reconciled": (db.get(SystemSetting, "neem_last_reconcile").value or {}).get("v")
+                     if db.get(SystemSetting, "neem_last_reconcile") else None},
+            "can_refund": has(db, user, "payments:approve"), "can_adjust": has(db, user, "payments:update"),
+            "can_create": has(db, user, "payments:update")}
+
+
+class NewInvoice(BaseModel):
+    record_id: int
+    description: str = Field(min_length=3, max_length=200)
+    amount: int = Field(gt=0, le=5_000_000)
+    due_date: date
+
+
+@router.post("/invoices")
+def new_invoice(body: NewInvoice, user: User = Depends(require("payments:update")), db: Session = Depends(get_db)):
+    """Invoices are created in EduGreet by Accounts until IQSF's own fee system is connected."""
+    rec = db.get(Record, body.record_id)
+    if not rec:
+        raise HTTPException(404, "Record not found")
+    if rec.kind not in ("student", "applicant"):
+        raise HTTPException(400, "Invoices are only for students and applicants, not for leads")
+    if body.due_date < date.today():
+        raise HTTPException(422, "The due date cannot be in the past")
+    inv = pay.create_invoice(db, rec, " ".join(body.description.split()), body.amount, body.due_date.isoformat(),
+                             user.username)
+    db.commit()
+    audit(db, user, "invoice_created", f"invoice:{inv.number}",
+          detail={"record": rec.id, "amount": body.amount, "due": body.due_date.isoformat()})
+    return pay.invoice_out(db, inv)
 
 
 @router.get("/invoices")
@@ -83,6 +118,10 @@ def ledger(kind: str | None = None, user: User = Depends(require("payments:view"
 @router.post("/reconcile")
 def run_reconciliation(user: User = Depends(require("payments:update")), db: Session = Depends(get_db)):
     result = pay.reconcile(db, settings_store.get(db, "recon_tolerance_pkr"))
+    row = db.get(SystemSetting, "neem_last_reconcile") or SystemSetting(key="neem_last_reconcile")
+    row.value = {"v": now().isoformat()}
+    db.merge(row)
+    db.commit()
     audit(db, user, "reconciliation_run", "payments", detail=result)
     return result
 
