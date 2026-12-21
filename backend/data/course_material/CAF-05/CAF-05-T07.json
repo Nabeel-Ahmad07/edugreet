@@ -1,0 +1,577 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T07",
+  "order": 7,
+  "section": "A",
+  "title": "Activity-based costing",
+  "standards": [
+    "Activity-based costing"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "A.a.2 (P2/T2): Account for elements of cost to accumulate the cost of product, job or services using absorption, marginal and activity-based costing (ABC part)",
+    "A.a.5 (P1/T1): Apply appropriate technology and techniques to analyze cost behavior and the drivers of costs"
+  ],
+  "summary": "This chapter covers activity-based costing: why volume-based absorption distorts costs, the ABC steps (activities, cost pools, drivers, rates), comparing traditional and ABC costs, the cost hierarchy, advantages and limitations, ABC for selling and distribution costs, and exam technique.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why activity-based costing?",
+      "content": "The syllabus requires students to **accumulate the cost of products, jobs or services using absorption, marginal and activity-based costing** (A.a.2).\n\n**The problem with traditional absorption.** Traditional absorption charges overheads using a **volume-based** rate (machine hours or labour hours). This works when overheads are mainly caused by volume. In modern factories, many overheads are caused by **complexity**: set-ups, inspections, purchase orders, material movements, engineering changes. These costs do not rise with the number of units, but with the number of **batches, orders or products**.\n\n**Effect.** With a volume-based rate:\n\n- **High-volume, simple products** are charged too much overhead (they subsidise others).\n- **Low-volume, complex products** (small batches, many set-ups, special orders) are charged too little.\n\nThis can lead to poor pricing, wrong product-mix decisions and misleading profitability.\n\n**Activity-based costing (ABC)** traces overheads to **activities** first and then to products according to how much of each activity they use.\n\n**When ABC is most useful**\n\n- Overheads are a large part of total cost.\n- Products differ greatly in volume, batch size and complexity.\n- Many overheads are driven by batches, orders or product lines rather than units.\n- Competition makes accurate costs important for pricing.\n\n**Autumn 2026 Q1(vii)** asked about a **limitation** of ABC, and **Q1(ii)** (1.5 marks, one of the two weakest MCQs) tested a set-up cost per batch.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The ABC process",
+      "content": "**Steps in ABC**\n\n1. **Identify the main activities** that cause overheads (machining, set-ups, quality inspection, purchasing, material handling, despatch).\n2. **Collect overheads into cost pools**, one for each activity.\n3. **Select a cost driver** for each pool: the factor that causes the activity's cost to change.\n4. **Calculate a cost driver rate** = cost pool ÷ total quantity of the driver.\n5. **Charge overheads to products** = driver quantity used by the product × driver rate.\n\n**Typical cost drivers**\n\n| Activity | Cost driver |\n|---|---|\n| Machine running costs | Machine hours |\n| Set-ups | Number of set-ups (production runs) |\n| Quality inspection | Number of inspections |\n| Purchasing / ordering | Number of purchase orders |\n| Material handling | Number of material movements |\n| Supervision of labour | Labour hours |\n| Power | Kilowatt-hours |\n| Despatch | Number of deliveries |\n\n**Spring 2025 Q3 (9 marks, 69% pass)** required an ABC overhead rate per labour hour. Examiners said labour supervisors' salaries were shared on production units instead of labour hours; fuel and power on machines or machine hours instead of **kWh**; machine repairs on number of machines instead of machine hours; the ordering department on purchase value instead of **number of orders**; and overheads were divided by labour hours **per unit** instead of total labour hours for each product.\n\n**Batch-level costs.** If set-ups are needed for each batch, the number of set-ups = units produced ÷ batch size.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Comparing traditional and ABC costs",
+      "content": "**Example.** Two products, each using 1 machine hour per unit. Overheads: machine-related Rs. 5,000,000; set-ups Rs. 3,000,000; ordering Rs. 1,200,000; total Rs. 9,200,000.\n\n| | Alpha | Beta | Total |\n|---|---|---|---|\n| Units | 40,000 | 10,000 | 50,000 |\n| Machine hours | 40,000 | 10,000 | 50,000 |\n| Set-ups | 20 | 40 | 60 |\n| Purchase orders | 40 | 80 | 120 |\n\n**Traditional (per machine hour):** Rs. 9,200,000 ÷ 50,000 hours = Rs. 184 per hour → Rs. 184 per unit for both.\n\n**ABC rates:** machine Rs. 100 per hour; set-ups Rs. 50,000 per set-up; orders Rs. 10,000 per order.\n\n| | Alpha | Beta |\n|---|---|---|\n| Machine | Rs. 4,000,000 | Rs. 1,000,000 |\n| Set-ups | Rs. 1,000,000 | Rs. 2,000,000 |\n| Orders | Rs. 400,000 | Rs. 800,000 |\n| Total | Rs. 5,400,000 | Rs. 3,800,000 |\n| **Per unit** | **Rs. 135** | **Rs. 380** |\n\nUnder ABC, the low-volume Beta costs more than twice the traditional figure, because it uses most set-ups and orders. Alpha's cost falls from Rs. 184 to Rs. 135 per unit: under the traditional rate, Alpha was subsidising Beta. A price for Beta based on the traditional cost would have been too low.\n\n**Spring 2024 Q6 (10 marks, 58% pass):** profitability before and after ABC. Examiners said wrong drivers were chosen (delivery costs shared by cost per unit or order size instead of **units sold**; commission by units instead of **sales value**), and some students chose the right drivers but calculated product-wise driver quantities wrongly.",
+      "source_ids": [
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Advantages and limitations of ABC",
+      "content": "**Advantages**\n\n- **More accurate product costs**, especially where products differ in complexity.\n- Better **pricing** and **product-mix** decisions; reveals loss-making products and customers.\n- Shows **what causes costs**, helping managers reduce them (for example fewer set-ups through larger batches).\n- Supports **activity-based management**: eliminating non-value-added activities.\n- Can be extended to selling, distribution and customer costs (**customer profitability analysis**).\n\n**Limitations**\n\n- **Costly and time-consuming** to design and maintain; needs detailed data on many drivers.\n- Choosing activities and drivers involves **judgement**; some costs (factory rent, general management) have no clear driver and are still shared arbitrarily.\n- A single driver may not explain all the costs in a pool.\n- Benefits are small where overheads are low or products are similar.\n- ABC costs are still **historical averages**; for short-term decisions, **relevant costs** are needed, and many ABC costs are fixed in the short term.\n- Staff may resist the change.\n\n**Autumn 2026 Q1(vii)** (1 mark) tested a limitation of ABC.\n\n**Service businesses** (banks, hospitals, telecoms) often have high overheads and varied services, so ABC can be especially useful there.\n\n**Classification of activities (cost hierarchy)**\n\n| Level | Example |\n|---|---|\n| Unit-level | Machine power, direct materials |\n| Batch-level | Set-ups, material handling per batch |\n| Product-level | Product design, maintaining a product specification |\n| Facility-level | Factory rent, plant management |",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "ABC for selling and distribution costs",
+      "content": "ABC is not limited to production overheads. Selling and distribution costs can also be traced to products or customers using drivers.\n\n| Cost | Possible driver |\n|---|---|\n| Delivery | Number of deliveries or units delivered |\n| Sales commission | Sales value |\n| Order processing | Number of customer orders |\n| After-sales service | Number of service calls |\n| Advertising for a product | Specific to the product (direct) |\n\n**Product profitability statement under ABC**\n\n| | Product A | Product B |\n|---|---|---|\n| Sales | Rs. | Rs. |\n| Less: direct material and labour | (Rs.) | (Rs.) |\n| Less: production activity costs | (Rs.) | (Rs.) |\n| Less: selling and distribution activity costs | (Rs.) | (Rs.) |\n| **Product profit** | Rs. | Rs. |\n\n**Caution for decisions.** A product showing an ABC loss should not automatically be dropped. Ask which activity costs would actually **disappear** if the product stopped (avoidable costs). Facility-level costs usually remain. This links to discontinuation decisions (T19).\n\n**Spring 2024 Q6:** examiners noted errors in choosing drivers for delivery and commission (see S3).\n\n**Customer profitability.** Customers who order often in small quantities, need special packaging or many visits may be unprofitable even if they buy at full price. ABC helps negotiate minimum order sizes or charge for extra services.",
+      "source_ids": [
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique for ABC questions",
+      "content": "**Layout**\n\n1. **Driver table**: for each product, the quantity of each driver (machine hours, set-ups, orders, inspections). Compute totals.\n2. **Rate table**: each cost pool ÷ total driver quantity.\n3. **Charge table**: product driver × rate for each pool; total by product.\n4. **Per unit** = product total ÷ units.\n5. **Comparison** with the traditional figure, and comment.\n\n**Checks**\n\n- Total overheads charged to products must equal total overheads in the pools.\n- Use **total** driver quantities for each product (for example total labour hours, not hours per unit; Spring 2025 Q3).\n- For batch-level costs, convert units to batches first.\n\n**Deriving a single rate.** Some questions ask for an ABC-based overhead rate per labour hour for each product: product's total ABC overheads ÷ product's total labour hours.\n\n**Writing comments**\n\n- Explain **why** costs changed: the low-volume product uses more batch- and order-related activities.\n- Link to decisions: pricing, product mix, process improvement.\n\n**Interpreting a change.** If ABC raises a product's cost above its selling price, options include raising the price, increasing batch sizes to cut set-ups, redesigning the product to need fewer inspections, or charging customers for small orders. Only if none works should discontinuation be considered, using avoidable costs.\n\n**Common MCQ angles:** calculating a driver rate; overhead per unit of a product; identifying a suitable driver; advantages or limitations; effect of moving from traditional to ABC on high- versus low-volume products.",
+      "source_ids": [
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Activity-based costing",
+      "definition": "A costing method that traces overheads to activities and then to products using cost drivers."
+    },
+    {
+      "term": "Activity",
+      "definition": "A task or process that consumes resources, such as set-ups or inspections."
+    },
+    {
+      "term": "Cost pool",
+      "definition": "The total overheads collected for one activity."
+    },
+    {
+      "term": "Cost driver",
+      "definition": "The factor that causes the cost of an activity to change."
+    },
+    {
+      "term": "Cost driver rate",
+      "definition": "Cost pool divided by the total quantity of the cost driver."
+    },
+    {
+      "term": "Batch-level activity",
+      "definition": "An activity performed once for each batch, whatever its size."
+    },
+    {
+      "term": "Facility-level cost",
+      "definition": "A cost that sustains the whole facility and has no clear product driver."
+    },
+    {
+      "term": "Activity-based management",
+      "definition": "Using ABC information to improve processes and remove non-value-added activities."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Cost driver rate",
+      "content": "Rate = Cost pool ÷ Total cost driver quantity",
+      "when_to_use": "Each activity."
+    },
+    {
+      "name": "Overheads charged",
+      "content": "Product overheads = Σ (Driver quantity used × Driver rate)",
+      "when_to_use": "Product costs."
+    },
+    {
+      "name": "Batches",
+      "content": "Number of set-ups = Units produced ÷ Batch size",
+      "when_to_use": "Batch-level costs."
+    },
+    {
+      "name": "ABC rate per labour hour",
+      "content": "Rate = Product's total ABC overheads ÷ Product's total labour hours",
+      "when_to_use": "Converting ABC to an hourly rate."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Imran Bottling Limited's set-up costs for 2026 are budgeted at Rs. 2,400,000 for 160 set-ups. Product Fizz is made in batches of 500 bottles, and 20,000 bottles will be produced.\nCalculate the set-up cost charged to Fizz in total and per bottle.",
+      "solution_steps": [
+        "Set-up rate = Rs. 2,400,000 ÷ 160 set-ups = Rs. 15,000 per set-up.",
+        "Batches of Fizz: 20,000 bottles ÷ 500 bottles = 40 batches (40 set-ups).",
+        "Set-up cost charged: 40 set-ups × Rs. 15,000 = Rs. 600,000.",
+        "Per bottle = Rs. 600,000 ÷ 20,000 bottles = Rs. 30 per bottle."
+      ],
+      "final_answer": "Rs. 600,000 in total, or Rs. 30 per bottle.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Javeria Electronics Limited makes Alpha and Beta, each needing 1 machine hour per unit. Data for 2026:\nAlpha 40,000 units, 20 set-ups, 40 purchase orders; Beta 10,000 units, 40 set-ups, 80 purchase orders.\nOverheads: machine-related Rs. 5,000,000; set-ups Rs. 3,000,000; purchasing Rs. 1,200,000.\nCalculate overheads per unit using (a) a single machine-hour rate and (b) ABC.",
+      "solution_steps": [
+        "(a) Total machine hours = 40,000 hours + 10,000 hours = 50,000 hours; rate = Rs. 9,200,000 ÷ 50,000 hours = Rs. 184 per hour, so Rs. 184 per unit for both.",
+        "(b) Rates: machine Rs. 5,000,000 ÷ 50,000 hours = Rs. 100 per hour; set-ups Rs. 3,000,000 ÷ 60 set-ups = Rs. 50,000 per set-up; purchasing Rs. 1,200,000 ÷ 120 orders = Rs. 10,000 per order.",
+        "Alpha: 40,000 hours × Rs. 100 + 20 set-ups × Rs. 50,000 + 40 orders × Rs. 10,000 = Rs. 4,000,000 + Rs. 1,000,000 + Rs. 400,000 = Rs. 5,400,000; per unit Rs. 5,400,000 ÷ 40,000 units = Rs. 135.",
+        "Beta: 10,000 hours × Rs. 100 + 40 set-ups × Rs. 50,000 + 80 orders × Rs. 10,000 = Rs. 1,000,000 + Rs. 2,000,000 + Rs. 800,000 = Rs. 3,800,000; per unit Rs. 3,800,000 ÷ 10,000 units = Rs. 380.",
+        "Check: Rs. 5,400,000 + Rs. 3,800,000 = Rs. 9,200,000 ✓."
+      ],
+      "final_answer": "Traditional Rs. 184 per unit for both; ABC Alpha Rs. 135, Beta Rs. 380.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Faisal Instruments Limited makes three products:\nP: 5,000 units; price Rs. 2,000; direct material Rs. 600; direct labour Rs. 300; 2 machine hours per unit; 10 production runs; 20 inspections; 30 material movements.\nQ: 2,000 units; price Rs. 2,500; material Rs. 700; labour Rs. 400; 1.5 machine hours; 20 runs; 50 inspections; 50 movements.\nR: 500 units; price Rs. 3,000; material Rs. 800; labour Rs. 500; 3 machine hours; 20 runs; 30 inspections; 20 movements.\nOverheads: machining Rs. 4,350,000; set-ups Rs. 2,000,000; inspection Rs. 1,000,000; material handling Rs. 500,000.\nCalculate profit per unit under (a) a single machine-hour rate and (b) ABC, and comment.",
+      "solution_steps": [
+        "Machine hours: P 5,000 units × 2 hours = 10,000 hours; Q 2,000 units × 1.5 hours = 3,000 hours; R 500 units × 3 hours = 1,500 hours; total 14,500 hours. Total overheads Rs. 7,850,000.",
+        "(a) Rate = Rs. 7,850,000 ÷ 14,500 hours = Rs. 541.38 per hour. Cost per unit: P Rs. 900 + 2 hours × Rs. 541.38 = Rs. 1,982.76; Q Rs. 1,100 + Rs. 812.07 = Rs. 1,912.07; R Rs. 1,300 + Rs. 1,624.14 = Rs. 2,924.14. Profit: P Rs. 17.24; Q Rs. 587.93; R Rs. 75.86 per unit.",
+        "(b) Rates: machining Rs. 4,350,000 ÷ 14,500 hours = Rs. 300 per hour; set-ups Rs. 2,000,000 ÷ 50 runs = Rs. 40,000 per run; inspection Rs. 1,000,000 ÷ 100 = Rs. 10,000 each; handling Rs. 500,000 ÷ 100 = Rs. 5,000 per movement.",
+        "P: Rs. 3,000,000 + Rs. 400,000 + Rs. 200,000 + Rs. 150,000 = Rs. 3,750,000 ÷ 5,000 units = Rs. 750; cost Rs. 1,650; profit Rs. 350 per unit.",
+        "Q: Rs. 900,000 + Rs. 800,000 + Rs. 500,000 + Rs. 250,000 = Rs. 2,450,000 ÷ 2,000 units = Rs. 1,225; cost Rs. 2,325; profit Rs. 175 per unit.",
+        "R: Rs. 450,000 + Rs. 800,000 + Rs. 300,000 + Rs. 100,000 = Rs. 1,650,000 ÷ 500 units = Rs. 3,300; cost Rs. 4,600; loss Rs. 1,600 per unit.",
+        "Check: Rs. 3,750,000 + Rs. 2,450,000 + Rs. 1,650,000 = Rs. 7,850,000 ✓.",
+        "Comment: ABC shows R is heavily loss-making because its small volume uses many runs and inspections; P is more profitable than the traditional figure suggested. Before dropping R, managers should check which activity costs would actually be saved and consider repricing or larger batches."
+      ],
+      "final_answer": "ABC profit per unit: P Rs. 350, Q Rs. 175, R loss Rs. 1,600 (traditional: Rs. 17.24, Rs. 587.93, Rs. 75.86).",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using driver quantities per unit instead of totals.",
+      "correct_way": "Multiply by units (or batches) to get each product's total driver quantity."
+    },
+    {
+      "mistake": "Choosing a volume driver for a batch-related cost.",
+      "correct_way": "Set-up costs follow number of set-ups, not machine hours."
+    },
+    {
+      "mistake": "Sharing ordering costs by value of purchases.",
+      "correct_way": "Use the number of orders when the activity is order processing."
+    },
+    {
+      "mistake": "Sharing commission by units sold.",
+      "correct_way": "Commission depends on sales value."
+    },
+    {
+      "mistake": "Not checking that all pools are fully charged.",
+      "correct_way": "Total charged to products must equal total overheads."
+    },
+    {
+      "mistake": "Dropping a product just because ABC shows a loss.",
+      "correct_way": "Consider which activity costs are avoidable."
+    }
+  ],
+  "exam_tips": [
+    "Build the driver table first, then rates, then charges.",
+    "Convert units into batches for batch-level activities.",
+    "Comment on why the cost of each product changed.",
+    "Learn two advantages and two limitations of ABC for MCQs."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under traditional absorption, a low-volume complex product is usually:",
+      "options": [
+        "Overcosted compared with ABC",
+        "Costed the same as under ABC",
+        "Undercosted compared with ABC",
+        "Charged no overheads at all"
+      ],
+      "answer": 2,
+      "explanation": "Volume-based rates spread batch-related costs mainly to high-volume products.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The most suitable cost driver for set-up costs is:",
+      "options": [
+        "Number of set-ups",
+        "Machine hours worked",
+        "Units produced",
+        "Direct labour cost"
+      ],
+      "answer": 0,
+      "explanation": "Set-up costs are incurred per set-up, regardless of the units in the batch.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which is a limitation of activity-based costing?",
+      "options": [
+        "It ignores batch-related costs",
+        "It uses only labour hours",
+        "It cannot be used for services",
+        "It is costly to set up and run"
+      ],
+      "answer": 3,
+      "explanation": "ABC needs detailed data on many activities and drivers, which is expensive.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A cost driver rate is calculated as:",
+      "options": [
+        "Units produced ÷ cost pool",
+        "Cost pool ÷ total driver quantity",
+        "Driver quantity × units produced",
+        "Total overheads ÷ labour hours"
+      ],
+      "answer": 1,
+      "explanation": "Each activity's pool is divided by the total quantity of its driver.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Inspection costs are Rs. 1,800,000 for 240 inspections. A product needing 36 inspections for 9,000 units bears per unit:",
+      "options": [
+        "Rs. 25 per unit",
+        "Rs. 30 per unit",
+        "Rs. 20 per unit",
+        "Rs. 36 per unit"
+      ],
+      "answer": 1,
+      "explanation": "Rate Rs. 7,500 per inspection; 36 × Rs. 7,500 = Rs. 270,000; ÷ 9,000 units = Rs. 30.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Set-up costs are Rs. 20,000 per set-up. A product of 12,000 units made in batches of 400 bears total set-up costs of:",
+      "options": [
+        "Rs. 480,000",
+        "Rs. 400,000",
+        "Rs. 240,000",
+        "Rs. 600,000"
+      ],
+      "answer": 3,
+      "explanation": "Batches = 12,000 units ÷ 400 = 30; 30 set-ups × Rs. 20,000 = Rs. 600,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The most suitable driver for sales commission is:",
+      "options": [
+        "Sales value of each product",
+        "Number of units sold",
+        "Number of deliveries made",
+        "Number of customer orders"
+      ],
+      "answer": 0,
+      "explanation": "Commission is normally a percentage of sales value.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Factory rent and plant management costs are examples of:",
+      "options": [
+        "Unit-level activity costs",
+        "Batch-level activity costs",
+        "Facility-level costs",
+        "Product-level activity costs"
+      ],
+      "answer": 2,
+      "explanation": "They sustain the whole facility and have no clear product driver.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A product's ABC overheads are Rs. 3,600,000 and it uses 24,000 labour hours (3 hours per unit). Its ABC rate per labour hour is:",
+      "options": [
+        "Rs. 1,200,000 per hour",
+        "Rs. 450 per hour",
+        "Rs. 300 per hour",
+        "Rs. 150 per hour"
+      ],
+      "answer": 3,
+      "explanation": "Rs. 3,600,000 ÷ 24,000 total hours = Rs. 150; dividing by 3 hours per unit is wrong.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Moving from a machine-hour rate to ABC, the cost of a high-volume product made in large batches is most likely to:",
+      "options": [
+        "Rise substantially",
+        "Fall somewhat",
+        "Stay exactly the same",
+        "Become zero"
+      ],
+      "answer": 1,
+      "explanation": "It uses few batch-related activities relative to its volume, so it was overcharged before.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "ABC shows a product losing Rs. 500,000, including Rs. 800,000 of facility-level costs that would remain. Dropping it would change profit by:",
+      "options": [
+        "Rs. 300,000 decrease",
+        "Rs. 500,000 increase",
+        "Rs. 800,000 decrease",
+        "Rs. 300,000 increase"
+      ],
+      "answer": 0,
+      "explanation": "Without the product, its Rs. 300,000 contribution after avoidable costs is lost, while the Rs. 800,000 remains.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Ordering costs are Rs. 900,000 for 300 orders. Product M needs 2 orders per batch, with 18,000 units in batches of 1,500. M's ordering cost is:",
+      "options": [
+        "Rs. 36,000",
+        "Rs. 54,000",
+        "Rs. 72,000",
+        "Rs. 108,000"
+      ],
+      "answer": 2,
+      "explanation": "Batches = 12; orders = 24; 24 × Rs. 3,000 = Rs. 72,000.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain why traditional absorption costing may misstate product costs in a modern factory, and how ABC addresses this.",
+      "model_answer": "1. Traditional absorption uses a **volume-based** rate (machine or labour hours).\n2. Many modern overheads (set-ups, inspections, ordering) are caused by **complexity and batches**, not volume.\n3. As a result, **high-volume** products are overcharged and **low-volume, complex** products undercharged.\n4. ABC groups overheads into **activity cost pools** and identifies the **cost driver** of each.\n5. Products are charged according to the activities they actually consume, giving more accurate costs for pricing and product-mix decisions.",
+      "marking_points": [
+        {
+          "point": "Volume basis",
+          "marks": 1
+        },
+        {
+          "point": "Complexity-driven costs",
+          "marks": 1
+        },
+        {
+          "point": "Cross-subsidy",
+          "marks": 1
+        },
+        {
+          "point": "Pools and drivers",
+          "marks": 1
+        },
+        {
+          "point": "Accurate charging",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Sobia Cosmetics Limited makes Cream and Lotion. Data for 2026:\nCream: 30,000 units; 0.5 labour hours per unit; batches of 1,000 units; 2 inspections per batch.\nLotion: 6,000 units; 0.5 labour hours per unit; batches of 200 units; 3 inspections per batch.\nOverheads: labour-related Rs. 1,800,000; set-ups (one per batch) Rs. 1,200,000; inspection Rs. 900,000.\nCalculate the overheads per unit of each product using (a) a labour-hour rate and (b) ABC.",
+      "model_answer": "1. Labour hours: Cream 15,000; Lotion 3,000; total 18,000 hours. Total overheads Rs. 3,900,000.\n2. (a) Rate = Rs. 3,900,000 ÷ 18,000 hours = Rs. 216.67 per hour; per unit = 0.5 hours × Rs. 216.67 = **Rs. 108.33** for both.\n3. (b) Batches: Cream 30,000 units ÷ 1,000 units = 30 batches; Lotion 6,000 units ÷ 200 units = 30 batches; total **60 set-ups**. Inspections: Cream 60; Lotion 90; total **150**.\n4. Rates: labour Rs. 1,800,000 ÷ 18,000 hours = **Rs. 100 per hour**; set-ups Rs. 1,200,000 ÷ 60 = **Rs. 20,000**; inspections Rs. 900,000 ÷ 150 = **Rs. 6,000**.\n5. Cream = 15,000 hours × Rs. 100 + 30 × Rs. 20,000 + 60 × Rs. 6,000 = Rs. 1,500,000 + Rs. 600,000 + Rs. 360,000 = **Rs. 2,460,000**.\n6. Lotion = 3,000 hours × Rs. 100 + 30 × Rs. 20,000 + 90 × Rs. 6,000 = Rs. 300,000 + Rs. 600,000 + Rs. 540,000 = **Rs. 1,440,000** (check: total Rs. 3,900,000 ✓).\n7. Per unit: Cream Rs. 2,460,000 ÷ 30,000 units = **Rs. 82**; Lotion Rs. 1,440,000 ÷ 6,000 units = **Rs. 240**.\n8. Comment: Lotion's small batches and extra inspections make it far costlier than the labour-hour rate suggests.",
+      "marking_points": [
+        {
+          "point": "Labour hours",
+          "marks": 1
+        },
+        {
+          "point": "Traditional rate",
+          "marks": 1
+        },
+        {
+          "point": "Batches and inspections",
+          "marks": 1
+        },
+        {
+          "point": "ABC rates",
+          "marks": 1
+        },
+        {
+          "point": "Cream total",
+          "marks": 1
+        },
+        {
+          "point": "Lotion total and check",
+          "marks": 1
+        },
+        {
+          "point": "Per unit",
+          "marks": 1
+        },
+        {
+          "point": "Comment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Discuss three advantages and three limitations of activity-based costing for a company that makes many products in varied batch sizes.",
+      "model_answer": "1. Advantage: **more accurate costs**, because batch-related costs are charged to the products that cause them.\n2. Advantage: better **pricing and product-mix** decisions, revealing products that are underpriced.\n3. Advantage: shows **cost drivers**, so managers can reduce costs (fewer set-ups, larger batches, fewer inspections).\n4. Limitation: **expensive** to design and maintain, needing data on many activities.\n5. Limitation: some costs (facility-level) still need **arbitrary** apportionment, and driver choice involves judgement.\n6. Limitation: ABC costs are **long-run averages**; for short-term decisions only relevant (avoidable) costs should be used.",
+      "marking_points": [
+        {
+          "point": "Advantage 1",
+          "marks": 1
+        },
+        {
+          "point": "Advantage 2",
+          "marks": 1
+        },
+        {
+          "point": "Advantage 3",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 1",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 2",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 3",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "Why is ABC more accurate than traditional absorption?",
+    "How do I choose a cost driver?",
+    "How do I calculate a cost driver rate?",
+    "How do I handle batch-level costs?",
+    "What are the limitations of ABC?",
+    "Can ABC be used for selling and distribution costs?",
+    "Should a product with an ABC loss be dropped?",
+    "How do I convert ABC overheads into a rate per labour hour?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: set-up cost per batch under ABC (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: a limitation of activity-based costing",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q3",
+      "marks": 9,
+      "what_was_tested": "ABC-based overhead rate per labour hour for products (kWh, machine hours, number of orders, area as drivers); 69% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6",
+      "marks": 10,
+      "what_was_tested": "Product profitability before and after ABC, including delivery and commission drivers; 58% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed."
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T02",
+  "order": 2,
+  "section": "B",
+  "title": "Contract basics: proposal, acceptance and revocation",
+  "standards": [
+    "Contract Act, 1872: sections 1 to 9"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B.1 (P1/T1): Identify essential elements of offer, acceptance and revocation"
+  ],
+  "summary": "This chapter covers sections 1 to 9 of the Contract Act, 1872: the definitions in section 2, when communication of proposals, acceptances and revocations is complete, revocation of proposals and acceptances, the rules for a valid acceptance (absolute, in the prescribed or a reasonable manner, counter-offers), acceptance by conduct, express and implied promises, and a method for timeline scenarios.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Key definitions in section 2",
+      "content": "The Contract Act, 1872 applies across Pakistan and came into force on 1 September 1872 (section 1). Section 1 also preserves trade usages and customs not inconsistent with the Act. The syllabus asks students to **identify essential elements of offer, acceptance and revocation** (B.1).\n\n**Section 2 builds the vocabulary of contract law step by step:**\n\n| Clause | Term | Meaning (summarised) |\n|---|---|---|\n| 2(a) | **Proposal** | One person signifies to another his willingness to do or not do something, with a view to obtaining the other's assent |\n| 2(b) | **Acceptance / promise** | The person to whom the proposal is made signifies assent; the proposal, when accepted, becomes a promise |\n| 2(c) | **Promisor / promisee** | The person making the proposal is the promisor; the person accepting is the promisee |\n| 2(d) | **Consideration** | Something done, abstained from or promised by the promisee or any other person, at the promisor's desire (see T04) |\n| 2(e) | **Agreement** | Every promise and every set of promises forming consideration for each other |\n| 2(f) | **Reciprocal promises** | Promises that form the consideration for each other |\n| 2(g) | **Void agreement** | An agreement not enforceable by law |\n| 2(h) | **Contract** | An agreement enforceable by law |\n| 2(i) | **Voidable contract** | Enforceable at the option of one party but not the other |\n| 2(j) | **Void contract** | A contract that ceases to be enforceable |\n\n**The chain:** proposal + acceptance = promise → promises with consideration = agreement → agreement enforceable by law (section 10) = contract.\n\n**Invitation to offer.** A display of goods, an advertisement or a price list usually invites proposals; it is not itself a proposal, because there is no intention to be bound immediately.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Communication of proposals and acceptances (section 4)",
+      "content": "Section 3 provides that communication, acceptance and revocation happen by any act or omission of the party that has the effect of communicating them. **Section 4** fixes **when** communication is complete:\n\n| What | Complete... |\n|---|---|\n| **Proposal** | When it comes to the **knowledge** of the person to whom it is made |\n| **Acceptance – against the proposer** | When it is **put in the course of transmission** to him, so as to be out of the acceptor's power |\n| **Acceptance – against the acceptor** | When it comes to the **knowledge of the proposer** |\n| **Revocation – against the person revoking** | When it is put in the course of transmission |\n| **Revocation – against the person to whom it is made** | When it comes to his knowledge |\n\n**Example:** on 3 May, Bashir posts an acceptance of Ahmad's proposal; it reaches Ahmad on 5 May.\n\n- Ahmad (proposer) is **bound from 3 May**, when the letter was posted.\n- Bashir (acceptor) is **bound from 5 May**, when the letter reached Ahmad.\n\n**Instantaneous communication** (telephone, video call, chat in real time) is complete when the acceptance is actually heard or received by the proposer, because there is no gap in transmission.\n\n**Electronic communication** such as email is treated in practice like other written communication; questions usually say when a message was sent and read.\n\n**Comment-only session:** **Autumn 2020 Q4** examiners noted that communication of a proposal is complete only when it comes to the knowledge of the person to whom it is made.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Revocation of proposals and acceptances (sections 5 and 6)",
+      "content": "**Section 5:** a **proposal** may be revoked at any time **before the communication of its acceptance is complete as against the proposer**, but not afterwards. An **acceptance** may be revoked at any time **before the communication of the acceptance is complete as against the acceptor**, but not afterwards.\n\nSo, with acceptance by post:\n\n- The proposer can revoke only until the acceptance is **posted**.\n- The acceptor can revoke the acceptance until it **reaches** the proposer (for example, by a faster message).\n\n**Section 6: modes of revoking a proposal**\n\n1. **Notice** of revocation communicated by the proposer to the other party.\n2. **Lapse of time**: the time prescribed in the proposal, or a reasonable time if none is prescribed, passes without acceptance.\n3. **Failure of a condition precedent**: the acceptor fails to fulfil a condition that had to be met before acceptance.\n4. **Death or insanity of the proposer**, if the fact comes to the acceptor's knowledge before acceptance.\n\n**A promise to keep an offer open** is not binding without consideration: the proposer may still revoke before acceptance.\n\n**Examiners' comments**\n\n- **Autumn 2024 Q8(a)** (4 marks, 37% pass) and **Autumn 2023 Q5(c)** (4 marks, 46% pass) asked for situations in which an offer would be revoked.\n- **Autumn 2022 Q10(a)** (5 marks) required when a proposal stands revoked and the time after which it can no longer be revoked.",
+      "source_ids": [
+        "R2",
+        "R12",
+        "R8",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Acceptance must be absolute and in the proper manner (section 7)",
+      "content": "**Section 7:** to convert a proposal into a promise, acceptance must:\n\n1. be **absolute and unqualified**; and\n2. be expressed in some **usual and reasonable manner**, unless the proposal prescribes the manner.\n\n**Counter-offer.** An acceptance that changes the terms (price, quantity, delivery date) is not acceptance; it is a **counter-proposal** that rejects and ends the original proposal. The original offeree cannot later accept the original terms unless the proposer renews them.\n\n**Request for information** (\"Would you accept payment in two instalments?\") is not a counter-offer if it does not reject the offer.\n\n**Prescribed manner not followed.** If the proposal prescribes a manner and the acceptance is not made in that manner, the proposer may, **within a reasonable time** after the acceptance is communicated to him, **insist** that the proposal be accepted in the prescribed manner. If he does not insist, he **accepts the acceptance** and is bound.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q3(b)** (6 marks, 33% pass): students missed that an acceptance not in the prescribed mode lets the proposer insist on that mode within a reasonable time; that a reply at a lower price is a **counter-offer** that ends the original offer; and that a request to keep an offer open is **not an acceptance**, so the offer could be revoked.\n- **Spring 2025 Q8(b):** students did not discuss that the seller could demand acceptance in the prescribed manner or, if it did not, would be bound to deliver.",
+      "source_ids": [
+        "R2",
+        "R20",
+        "R14"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Acceptance by conduct and express or implied promises (sections 8 and 9)",
+      "content": "**Section 8:** performing the **conditions** of a proposal, or accepting any **consideration** offered with a reciprocal promise, is an acceptance of the proposal.\n\n**Examples**\n\n- A reward is advertised for finding a lost laptop. Anyone who finds and returns it, **knowing of the offer**, accepts by performance.\n- A supplier dispatches goods in response to a purchase order: dispatch can be acceptance.\n\n**General and specific offers.** A proposal to the world at large (a general offer) can be accepted by anyone who performs its conditions; a specific offer can be accepted only by the person to whom it is made.\n\n**Section 9:** a promise is **express** if made in words, and **implied** if made otherwise than in words (by conduct). Boarding a bus or using a weighing machine for a fee creates an implied promise to pay.\n\n**Silence** is generally not acceptance: a proposer cannot say \"if I hear nothing by Friday, I will treat it as accepted\" and bind the other party.\n\n**Knowledge of the offer.** Acceptance requires knowledge of the proposal; someone who performs the act without knowing of a reward cannot claim it as a contract.\n\n**Autumn 2025 MCQs (i) and (viii)** (1.5 marks each, (i) among the weakest) tested acceptance of a discounted offer and revocation of an offer letter.",
+      "source_ids": [
+        "R2",
+        "R16"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Applying the rules to scenario questions",
+      "content": "Scenario questions on formation usually give a **timeline** of letters, emails, calls and changes of mind. Work through them in order.\n\n**A five-question method**\n\n1. **Is there a proposal**, or only an invitation to offer?\n2. **Was the proposal still open** when acceptance was made (no revocation, lapse, failed condition, death known)?\n3. **Was the acceptance absolute** and in the prescribed or a reasonable manner?\n4. **When was communication complete** for each party (section 4)?\n5. **Was any revocation made in time** (section 5)?\n\n**Timeline table**\n\n| Date | Event | Effect |\n|---|---|---|\n| | Proposal received | Communication of proposal complete |\n| | Acceptance posted | Proposer bound; proposer can no longer revoke |\n| | Acceptance received | Acceptor bound; acceptor can no longer revoke |\n\n**Spring 2024 Q8(a)** (4 marks) asked students to evaluate a buyer's response that came with a cheque for advance payment; **Autumn 2022 Q5(d)** (4 marks) asked whether correspondence created a contract.\n\n**Conclude clearly**: \"A contract was formed on [date]\" or \"No contract: the reply was a counter-offer.\" Examiners reward a clear conclusion supported by the section relied on.\n\n**Do not** reproduce the whole of section 4 or 6; apply the part that decides the facts.",
+      "source_ids": [
+        "R10",
+        "R6"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Proposal (offer)",
+      "definition": "A signification of willingness to do or abstain from doing something, made to obtain the other's assent."
+    },
+    {
+      "term": "Acceptance",
+      "definition": "The offeree's signification of assent to a proposal, turning it into a promise."
+    },
+    {
+      "term": "Promisor and promisee",
+      "definition": "The person making the proposal and the person accepting it."
+    },
+    {
+      "term": "Agreement",
+      "definition": "Every promise and every set of promises forming consideration for each other."
+    },
+    {
+      "term": "Contract",
+      "definition": "An agreement enforceable by law."
+    },
+    {
+      "term": "Counter-proposal",
+      "definition": "A reply that varies the terms; it rejects the original proposal and is a new proposal."
+    },
+    {
+      "term": "Revocation",
+      "definition": "Withdrawal of a proposal or acceptance before communication is complete as required by section 5."
+    },
+    {
+      "term": "Invitation to offer",
+      "definition": "A statement inviting others to make proposals, such as a price list or advertisement."
+    },
+    {
+      "term": "General offer",
+      "definition": "A proposal made to the public at large, accepted by performing its conditions."
+    },
+    {
+      "term": "Implied promise",
+      "definition": "A promise made otherwise than in words, by conduct."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Communication complete (section 4)",
+      "content": "Proposal: when known to offeree\nAcceptance: v proposer when posted; v acceptor when known to proposer\nRevocation: v revoker when posted; v other when known",
+      "when_to_use": "Timing questions."
+    },
+    {
+      "name": "Revocation deadlines (section 5)",
+      "content": "Proposal: revocable until acceptance is posted\nAcceptance: revocable until it reaches proposer",
+      "when_to_use": "Revocation questions."
+    },
+    {
+      "name": "Modes of revoking a proposal (section 6)",
+      "content": "Notice; lapse of time; failure of condition precedent; death/insanity known before acceptance",
+      "when_to_use": "Listing questions."
+    },
+    {
+      "name": "Acceptance check (section 7)",
+      "content": "Absolute and unqualified? Usual/prescribed manner? If not prescribed manner → proposer may insist within reasonable time",
+      "when_to_use": "Scenario questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "On 2 June, Raza (Lahore) emails Saima (Karachi) offering to sell 200 cartons of tea at Rs. 6,000 per carton. On 4 June Saima posts a letter of acceptance, which reaches Raza on 7 June.\nWhen is communication of the acceptance complete for each party, and until when could Raza revoke his offer?",
+      "solution_steps": [
+        "Communication of the proposal was complete when Saima read it (section 4).",
+        "Against Raza (proposer), acceptance was complete on 4 June, when the letter was posted and out of Saima's power.",
+        "Against Saima (acceptor), acceptance was complete on 7 June, when it reached Raza.",
+        "Raza could revoke only before 4 June (section 5); after posting, the contract binds him for 200 cartons × Rs. 6,000 = Rs. 1,200,000."
+      ],
+      "final_answer": "Raza bound from 4 June; Saima bound from 7 June; Raza could revoke only until 4 June.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Continuing E1, on 5 June Saima changes her mind and sends Raza a text message withdrawing her acceptance, which Raza reads the same day, before the letter arrives.\nIs her withdrawal effective? Would it matter if the text had reached Raza on 8 June?",
+      "solution_steps": [
+        "An acceptance can be revoked before its communication is complete as against the acceptor, that is, before it reaches the proposer (section 5).",
+        "The acceptance letter reached Raza on 7 June; the revocation reached him on 5 June, earlier.",
+        "Revocation is complete against Raza when it comes to his knowledge (section 4): 5 June, before 7 June, so the withdrawal is effective and no contract arises.",
+        "If the text reached Raza on 8 June, after the acceptance letter (7 June), the revocation would be too late and the contract for Rs. 1,200,000 would stand."
+      ],
+      "final_answer": "Effective, because the revocation reached Raza before the acceptance did; it would fail if it arrived after 7 June.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "On 1 July, Hamza Builders offers Iqra Steel to buy 50 tonnes of rebar at Rs. 240,000 per tonne, stating \"accept only by signed letter delivered to our office\". Consider separately:\n(i) Iqra replies by email \"accepted\" on 3 July and Hamza says nothing for two weeks.\n(ii) Iqra replies by signed letter on 3 July \"accepted at Rs. 250,000 per tonne\".\n(iii) Iqra replies on 3 July asking Hamza to keep the offer open until 31 July, and Hamza withdraws the offer on 10 July.",
+      "solution_steps": [
+        "(i) The acceptance was absolute but not in the prescribed manner. Hamza could have insisted, within a reasonable time, on a signed letter (section 7(2)). By staying silent for two weeks, Hamza is taken to accept the email; a contract exists for 50 tonnes × Rs. 240,000 = Rs. 12,000,000.",
+        "(ii) Changing the price makes the reply a counter-proposal, not an acceptance (section 7(1)). Hamza's offer ends; there is a contract only if Hamza accepts Rs. 250,000 per tonne (total Rs. 12,500,000).",
+        "(iii) A request to keep the offer open is not an acceptance. Without consideration for keeping it open, Hamza may revoke before acceptance; notice on 10 July revokes the offer (sections 5 and 6), and Iqra has no claim."
+      ],
+      "final_answer": "(i) Contract for Rs. 12,000,000; (ii) counter-offer, no contract unless Hamza accepts; (iii) offer validly revoked.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating a reply that changes terms as an acceptance.",
+      "correct_way": "A varied reply is a counter-proposal that ends the original offer (section 7)."
+    },
+    {
+      "mistake": "Saying the acceptor is bound when the letter is posted.",
+      "correct_way": "Posting binds the proposer; the acceptor is bound when the proposer receives it."
+    },
+    {
+      "mistake": "Assuming a promise to keep an offer open is binding.",
+      "correct_way": "Without consideration, the proposer may revoke before acceptance."
+    },
+    {
+      "mistake": "Ignoring the proposer's right to insist on the prescribed manner.",
+      "correct_way": "He must insist within a reasonable time, or he is bound by the acceptance."
+    },
+    {
+      "mistake": "Copying the whole of section 4 or 6 into the answer.",
+      "correct_way": "Apply only the rule that decides the facts, with a conclusion."
+    },
+    {
+      "mistake": "Treating silence as acceptance.",
+      "correct_way": "Silence generally does not amount to acceptance."
+    }
+  ],
+  "exam_tips": [
+    "Draw a dated timeline before answering formation scenarios.",
+    "State for each party when communication was complete.",
+    "Check each reply: acceptance, counter-offer or mere enquiry?",
+    "End with a one-line conclusion: contract or no contract, and when."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "An agreement enforceable by law is called:",
+      "options": [
+        "A proposal",
+        "A promise",
+        "A contract",
+        "A void agreement"
+      ],
+      "answer": 2,
+      "explanation": "Section 2(h) defines a contract as an agreement enforceable by law.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Communication of a proposal is complete when:",
+      "options": [
+        "It is posted by the proposer",
+        "It reaches the offeree's knowledge",
+        "The offeree posts a reply",
+        "It is signed by both parties"
+      ],
+      "answer": 1,
+      "explanation": "Section 4: a proposal is communicated when it comes to the knowledge of the offeree.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A price list sent to customers is usually:",
+      "options": [
+        "An invitation to offer",
+        "A binding proposal",
+        "An implied acceptance",
+        "A contingent contract"
+      ],
+      "answer": 0,
+      "explanation": "A price list invites proposals; it is not itself a proposal.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Returning a lost dog in response to a published reward, knowing of it, is:",
+      "options": [
+        "A counter-proposal",
+        "A void agreement",
+        "Mere silence",
+        "Acceptance by performance"
+      ],
+      "answer": 3,
+      "explanation": "Section 8: performing the conditions of a proposal is acceptance.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An acceptance is posted on 10 May and received on 13 May. The proposer is bound from:",
+      "options": [
+        "13 May",
+        "11 May",
+        "The date of signing",
+        "10 May"
+      ],
+      "answer": 3,
+      "explanation": "Against the proposer, acceptance is complete when put in the course of transmission (section 4).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A proposal can be revoked by the proposer until:",
+      "options": [
+        "The acceptance reaches him",
+        "The acceptance is posted",
+        "The contract is performed",
+        "The offeree reads the offer"
+      ],
+      "answer": 1,
+      "explanation": "Section 5: before communication of acceptance is complete against the proposer (posting).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A buyer replies to an offer: \"Accepted, but delivery a week later\". This is:",
+      "options": [
+        "A counter-proposal",
+        "A valid acceptance",
+        "An implied promise",
+        "A revocation by notice"
+      ],
+      "answer": 0,
+      "explanation": "A qualified reply varies the terms and is a counter-proposal (section 7).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which does NOT revoke a proposal under section 6?",
+      "options": [
+        "Lapse of the prescribed time",
+        "Notice from the proposer",
+        "Proposer's death known before acceptance",
+        "Offeree's delay in thanking"
+      ],
+      "answer": 3,
+      "explanation": "Section 6 lists notice, lapse of time, failed condition precedent, and known death or insanity.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Acceptance is made by email though the offer required a signed letter. The proposer:",
+      "options": [
+        "Is never bound by the email",
+        "Must accept the email at once",
+        "May insist on a signed letter",
+        "Can sue the buyer for breach"
+      ],
+      "answer": 2,
+      "explanation": "Section 7(2): the proposer may insist within a reasonable time; otherwise he accepts the acceptance.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Acceptance is posted on 1 March. A revocation of acceptance by phone reaches the proposer on 2 March; the letter arrives on 4 March. The result:",
+      "options": [
+        "Contract formed on 1 March",
+        "Contract formed on 4 March",
+        "Acceptance validly revoked",
+        "Proposal revoked by lapse"
+      ],
+      "answer": 2,
+      "explanation": "The acceptance can be revoked before it reaches the proposer; the call arrived first (section 5).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A person returns a lost wallet without knowing a reward had been announced. Under contract law he:",
+      "options": [
+        "Has no contractual claim",
+        "Accepted by performance",
+        "Made a counter-proposal",
+        "Formed an implied contract"
+      ],
+      "answer": 0,
+      "explanation": "Acceptance requires knowledge of the proposal.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "An offeror promises to keep an offer open for 30 days but receives nothing in return. On day 10 he revokes. The revocation is:",
+      "options": [
+        "Invalid until day 30",
+        "Valid before acceptance",
+        "Valid only by court order",
+        "Invalid as an estoppel"
+      ],
+      "answer": 1,
+      "explanation": "A promise to keep an offer open without consideration does not prevent revocation before acceptance.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State the modes by which a proposal is revoked under the Contract Act, 1872, and the time limit for revoking a proposal and an acceptance.",
+      "model_answer": "1. **Notice** of revocation communicated by the proposer to the other party (section 6).\n2. **Lapse of time** prescribed in the proposal, or a reasonable time if none is prescribed.\n3. **Failure of the acceptor to fulfil a condition precedent** to acceptance.\n4. **Death or insanity of the proposer**, if known to the acceptor before acceptance.\n5. A **proposal** may be revoked until communication of acceptance is complete against the proposer (posting); an **acceptance** until it is complete against the acceptor (receipt) (section 5).",
+      "marking_points": [
+        {
+          "point": "Notice",
+          "marks": 1
+        },
+        {
+          "point": "Lapse of time",
+          "marks": 1
+        },
+        {
+          "point": "Condition precedent",
+          "marks": 1
+        },
+        {
+          "point": "Death or insanity",
+          "marks": 1
+        },
+        {
+          "point": "Time limits",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "On 1 September, Nadeem posts an offer to sell his delivery van to Faisal for Rs. 3,500,000; it reaches Faisal on 3 September. Faisal posts an acceptance on 4 September, which reaches Nadeem on 6 September. On 5 September Nadeem posts a letter revoking the offer, which reaches Faisal on 7 September.\nAdvise whether a contract exists.",
+      "model_answer": "1. Communication of the proposal was complete on **3 September**, when it reached Faisal (section 4).\n2. Communication of acceptance was complete against Nadeem on **4 September**, when Faisal posted it.\n3. A proposal can be revoked only **before** communication of acceptance is complete against the proposer (section 5).\n4. Nadeem's revocation was posted on **5 September**, after Faisal's acceptance was posted.\n5. The revocation is therefore **too late** and has no effect.\n6. A binding contract for the sale of the van at **Rs. 3,500,000** came into existence; Nadeem must perform or face a claim for breach.",
+      "marking_points": [
+        {
+          "point": "Proposal communicated",
+          "marks": 1
+        },
+        {
+          "point": "Acceptance complete v proposer",
+          "marks": 1
+        },
+        {
+          "point": "Section 5 rule",
+          "marks": 1
+        },
+        {
+          "point": "Date of revocation",
+          "marks": 1
+        },
+        {
+          "point": "Revocation late",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Shazia Fabrics offers to sell 10,000 metres of lawn to Komal Boutiques at Rs. 650 per metre, \"offer valid for 5 days; reply by courier\". Advise on each event (consider separately):\n(a) On day 2 Komal replies by courier: \"We accept 8,000 metres only.\"\n(b) On day 3 Komal calls Shazia's manager: \"Can you deliver in two lots?\" and on day 4 sends a courier accepting the full offer.\n(c) On day 7 Komal sends a courier accepting the full offer.",
+      "model_answer": "1. (a) Accepting only part varies the terms, so it is a **counter-proposal**, not an acceptance (section 7(1)).\n2. The original offer is ended; no contract unless Shazia accepts the counter-proposal (8,000 metres × Rs. 650 = Rs. 5,200,000).\n3. (b) The call is a **request for information**, which does not reject the offer.\n4. The day 4 courier is an absolute acceptance in the **prescribed manner** within the 5 days, so a contract exists for 10,000 metres × Rs. 650 = **Rs. 6,500,000**.\n5. (c) The offer lapsed after the **prescribed 5 days** (section 6(2)), so the day 7 reply cannot be an acceptance.\n6. It is at most a new proposal from Komal that Shazia may accept or refuse.",
+      "marking_points": [
+        {
+          "point": "(a) counter-proposal",
+          "marks": 1
+        },
+        {
+          "point": "(a) effect",
+          "marks": 1
+        },
+        {
+          "point": "(b) enquiry",
+          "marks": 1
+        },
+        {
+          "point": "(b) contract formed",
+          "marks": 1
+        },
+        {
+          "point": "(c) lapse",
+          "marks": 1
+        },
+        {
+          "point": "(c) new proposal",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between a proposal and an invitation to offer?",
+    "When is acceptance by post complete?",
+    "Until when can a proposal be revoked?",
+    "Can an acceptance be withdrawn after posting?",
+    "What happens if acceptance isn't made in the prescribed way?",
+    "Is a counter-offer the same as a rejection?",
+    "Can silence ever be acceptance?",
+    "Is a promise to keep an offer open binding?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(b)",
+      "marks": 6,
+      "what_was_tested": "Offer to sell a warehouse: acceptance not in the prescribed mode, reply at a lower price, request to keep the offer open; 33% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: situations in which a proposal to sell a car is terminated",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1(i)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: acceptance of an offer to sell at a discounted price (weak)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1(viii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: offer letter to sell a truck (revocation and communication; weak)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q8(b)",
+      "marks": null,
+      "what_was_tested": "Acceptance not in the prescribed manner: seller may insist or be bound (part of Q8; mark split not extracted)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q8(a)",
+      "marks": 4,
+      "what_was_tested": "Situations in which an offer to sell a farm would be revoked; 37% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: offer to sell footballs",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1(ii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: offer to sell a vintage raft",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q8(a)",
+      "marks": 4,
+      "what_was_tested": "Evaluating a buyer's response to an offer accompanied by an advance cheque",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: time up to which a proposal may be revoked",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q5(c)",
+      "marks": 4,
+      "what_was_tested": "Possible situations in which an offer would be revoked; 46% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q10(a)",
+      "marks": 5,
+      "what_was_tested": "When a proposal stands revoked and the time after which it cannot be revoked; 45% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q5(d)",
+      "marks": 4,
+      "what_was_tested": "Validity of correspondence as acceptance or revocation",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q4",
+      "marks": null,
+      "what_was_tested": "Valid acceptance and when communication of a proposal is complete",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Autumn-2020.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q3(c)",
+      "marks": null,
+      "what_was_tested": "Acceptance of a counter-offer creating a binding contract",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Contract Act, 1872 (Act IX of 1872), text on Pakistan Code (latest amendment cited in the text: 1981)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a50%3D-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The treatment of email and instantaneous communication reflects general legal principles; the Contract Act text does not address electronic communication directly, and no case law was opened.",
+    "Spring 2025 Q8(b) marks: the question's part marks were not separately extracted, so marks are recorded as null.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

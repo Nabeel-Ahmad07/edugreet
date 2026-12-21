@@ -1,0 +1,858 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T01",
+  "order": 1,
+  "section": "A",
+  "title": "Local requirements for preparing financial statements (Companies Act, 2017)",
+  "standards": [
+    "IAS 1",
+    "Companies Act, 2017 ss. 223, 224, 225, 228, 229, 237",
+    "Third, Fourth and Fifth Schedules"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "A.5 (P1/T1): Understand the local requirements of preparing financial statements"
+  ],
+  "summary": "This chapter covers the Companies Act, 2017 rules for company financial statements: section 225 (true and fair view, notified standards, Third Schedule), the Third Schedule classes and their notes, the section 223 timetable and audit rule, consolidated statements and coinciding years (sections 228 and 229), quarterly accounts of listed companies (section 237), and the main Fourth Schedule disclosures, with IAS 1 presentation basics. Law: Companies Act, 2017 as consolidated by the SECP on 18 August 2022; Third Schedule as updated by the SECP on 29 December 2025.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The legal framework for financial statements in Pakistan",
+      "content": "Company financial statements in Pakistan are governed by the **Companies Act, 2017** and by the accounting standards that the **SECP (the Commission)** notifies. The CAF 6 syllabus examines sections **223, 224, 225, 228, 229 and 237** and the **Third, Fourth and Fifth Schedules** (A.5).\n\n**Section 225: contents of financial statements**\n\n- The financial statements must give a **true and fair view** of the company's state of affairs.\n- They must comply with the **financial reporting standards notified by the Commission**.\n- They must follow the requirements of the **Third Schedule** for the company's class.\n- The Commission may **modify** a Schedule's requirements for a company, or **exempt** a company or class of companies where it is in the public interest.\n- Section 225(4): a company that wants to comply **without reservation with IFRS issued by the IASB** is allowed to do so.\n\n**How the pieces fit**\n\n| Source | What it decides |\n|---|---|\n| Section 224 + Third Schedule | Which **class** a company falls in, and so which **framework** and which **disclosure schedule** apply |\n| Fourth Schedule | Extra disclosures for **listed companies and their subsidiaries** |\n| Fifth Schedule | Extra disclosures for **non-listed companies** and their subsidiaries |\n| Notified standards | Recognition and measurement (IFRS, IFRS for SMEs or AFRS for SSEs) |\n\nThe Schedules' disclosures are **in addition to** those required by the standards. Any further information needed so that the disclosures are **not misleading** must also be given.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Third Schedule: classes of company and their framework",
+      "content": "Section 224 lets companies be classified as the **Third Schedule** sets out. The version updated by the SECP on **29 December 2025** gives four classes.\n\n| Class | Main criteria (non-listed unless stated) | Framework | Schedule |\n|---|---|---|---|\n| **Public interest company (PIC)** | **Listed** companies | IFRS | **Fourth** |\n| | Non-listed PICs: public sector companies; certain NBFCs (AMCs, pension fund managers, REIT managers, deposit-taking NBFCs); modarabas; insurers; exchanges, CDC and clearing houses; certain securities brokers; banks, microfinance banks and DFIs; sugar companies | IFRS | Fifth |\n| **Large sized (LSC)** | Paid-up capital **Rs. 200 million or more**, OR turnover **above Rs. 800 million**, OR **750 or more** employees; foreign company with turnover of Rs. 1 billion or more | IFRS | Fifth |\n| **Medium sized (MSC)** | Public: paid-up capital below Rs. 200m, turnover up to Rs. 800m and fewer than 750 employees. Private: paid-up capital above Rs. 10m but below Rs. 200m, turnover above Rs. 150m up to Rs. 800m, or 250–750 employees | **IFRS for SMEs** (may opt for full IFRS) | Fifth |\n| **Small sized (SSC)** | Private company with paid-up capital **up to Rs. 10m**, turnover **not above Rs. 150m** and **not more than 250** employees | **Revised AFRS for SSEs** (may opt for IFRS or IFRS for SMEs) | Fifth |\n\nSection 42/45 not-for-profit companies are large sized if their gross revenue is Rs. 200 million or more, and medium sized below that; they also apply the accounting standards for NPOs.\n\n**Exam point:** a non-listed company is **large** if it meets **any one** large-size test; a private company is **small** only if it meets **all three** small-size tests.",
+      "source_ids": [
+        "R3",
+        "R24"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Third Schedule notes: how classification is applied",
+      "content": "The notes at the end of the Third Schedule are tested often, because they change the answer in borderline cases.\n\n1. **Basis:** classification is based on the **previous year's audited financial statements**, not the draft figures of the current year.\n2. **Changing class:** a company's classification can be changed only when it **does not meet its previous criteria for two consecutive years**. One bad (or good) year is not enough.\n3. **Employees** means the **average** number of persons employed in the year, calculated on a **monthly** basis.\n4. **Subsidiaries of a listed company** follow the **Fourth Schedule**, whatever their size.\n5. **Medium sized** companies may choose to follow full **IFRS** notified by the Commission instead of IFRS for SMEs.\n6. **Small sized** companies may choose **IFRS** or **IFRS for SMEs** instead of the revised AFRS for SSEs.\n\n**Autumn 2026, Question 1:** two MCQs tested these notes. One asked which Schedule applies to a small private company that is a **subsidiary of a listed company** (the Fourth Schedule, because of note 4). The other asked when a large company whose turnover fell below the threshold **for the first time** could be reclassified. The examiners reported that this second MCQ was one of the two weakest in the question.\n\n**Applying the two-year rule:** if a large company falls below the large-size criteria in 2025 only, it stays large for 2026. If it is also below in 2026, it can be reclassified, and the new class is applied based on the audited figures.",
+      "source_ids": [
+        "R3",
+        "R25"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Section 223: laying, timing and audit of financial statements",
+      "content": "**Section 223** sets the timetable and audit rules for annual financial statements.\n\n| Rule | Requirement |\n|---|---|\n| Who lays them | The **board** lays the financial statements before the company in the **annual general meeting** |\n| Deadline | Within **120 days** of the close of the financial year |\n| Extension | Up to **30 days**, for a special reason, by the **Commission** for a listed company and the **registrar** for others |\n| First statements | Laid not later than **16 months** after incorporation; afterwards at least **once in every calendar year** |\n| Length of period | Not more than **one year**, unless the registrar gives special permission |\n| Audit | Audited by the company's auditor, with the auditor's report attached; a **private company with paid-up capital not over Rs. 1 million** (or a higher notified amount) is exempt |\n| Circulation | Audited statements, auditor's report, directors' report (and the chairman's review for a listed company) sent to members at least **21 days** before the meeting, by post or electronically |\n| Listed companies | At the same time, copies to the **Commission, registrar and securities exchange**, and the statements posted on the **company's website** |\n\n**Example:** a company with a 30 June year end must hold its AGM and lay the statements by **28 October** (120 days after 30 June). It must send them to members at least 21 days before that meeting.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Groups and listed companies: sections 228, 229 and 237",
+      "content": "**Section 228: consolidated financial statements**\n\n- A holding company must attach **consolidated financial statements** of the group, presented as those of a **single enterprise**, to its own financial statements.\n- They must meet the disclosure requirements of the relevant Schedule and the notified standards (IFRS 10 and IFRS 3, see T03 and T04).\n- **Exemption:** a private holding company and its subsidiary, where **none** of them has paid-up capital exceeding **Rs. 1 million**.\n- If a subsidiary's financial year ends **more than 90 days before** the holding company's year end, the subsidiary must make an **interim closing** at the holding company's year end and prepare statements for consolidation.\n\n**Section 229: financial year of holding company and subsidiary**\n\n- The board must ensure that the financial years of the holding company and each subsidiary **coincide**, unless there are good reasons against it.\n- The Commission may **extend** the financial year of a group company for this purpose and grant related relaxations.\n\n**Section 237: quarterly financial statements of listed companies**\n\n| Quarter | Deadline |\n|---|---|\n| First and third quarters | Within **30 days** of quarter end |\n| Second quarter | Within **60 days** of quarter end |\n\n- The **cumulative half-year figures** in the second-quarter accounts are subject to a **limited scope review** by the statutory auditors.\n- The quarterly statements are posted on the **company's website** and sent electronically to the Commission, the securities exchange and the registrar.\n- Directors, including the CEO and CFO, who cause a default face a **level 2** penalty on the standard scale.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Fourth Schedule: general disclosures and the statement of financial position",
+      "content": "The **Fourth Schedule** applies to **listed companies and their subsidiaries**. Its disclosures go in the notes unless it says otherwise.\n\n**General information (selected)**\n\n- Location and address of all business units, including plants.\n- Particulars of **immovable fixed assets**, including the location and area of land.\n- **Capacity**, actual production and the reasons for any shortfall.\n- Number of employees at year end and the **average** for the year.\n- Names of **associated companies and related parties** with whom there were transactions, with the basis of the relationship and the percentage held.\n- **Unavailed credit facilities**.\n\n**Separate line items on the face of the statement of financial position**\n\n1. Revaluation surplus on property, plant and equipment\n2. Long-term deposits and prepayments\n3. **Unpaid** dividend\n4. **Unclaimed** dividend\n5. Cash and bank balances\n\nSpring 2026, Q1(v), asked which item is **not** required on the face of the statement; capital work in progress is not on the list.\n\n**Fixed assets**\n\n- Free-hold and leasehold land and buildings shown separately.\n- **Forced sale value** disclosed when PPE or investment property is revalued.\n- Assets bought with company funds but not held in the company's name: the reasons and particulars.\n- **Disposals:** if the aggregate book value of assets sold exceeds **Rs. 5 million**, give for each asset with a book value of **Rs. 500,000 or more**: cost or revalued amount, book value, sale price and mode of disposal, purchaser, gain or loss, and any relationship with the company or its directors.\n\n**Loans and receivables:** loans to directors (purpose, reconciliation), loans to associates and related parties (including the **maximum month-end balance**), and other loans over Rs. 1 million.",
+      "source_ids": [
+        "R2",
+        "R22"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Fourth Schedule: equity, profit or loss items and Shariah disclosures",
+      "content": "**Share capital and reserves**\n\n- **Capital reserves** and **revenue reserves** must be clearly distinguished. Any legal or other restriction on distribution is disclosed.\n- *Capital reserve* includes share premium, reserves created under any law, reserves from a scheme of arrangement, profit before incorporation, and any other reserve not free for distribution.\n- *Revenue reserve* means reserves normally available for distribution, such as general reserves and unappropriated profit.\n- **Issued share capital** is split into shares issued for **cash**, for consideration **other than cash** (property separately from others), as **bonus shares**, and **treasury shares**.\n- A discount on the issue of shares is shown as a **deduction** from share capital.\n\n**Profit or loss items**\n\n- **Trade discounts** and **sales and other taxes** are shown as separate deductions from turnover.\n- **Auditors' remuneration:** fees, expenses and other remuneration for audit services and for other services (with their nature), shown **separately for each joint auditor**.\n- **Donations:** name the donee where a donation to a single party exceeds the **higher of 10% of total donations or Rs. 1 million**. Where a director or their spouse has an interest in the donee, name the director **whatever the amount**.\n- Remuneration of **directors, the chief executive and executives** (fees, managerial remuneration, bonuses, perquisites, retirement benefits), with their numbers. An *executive* is an employee, other than the CEO and directors, whose **basic salary exceeds Rs. 1.2 million** a year.\n\n**Shariah-compliant companies and companies on an Islamic index** disclose, among other items: Islamic-mode financing, Shariah-compliant bank balances and the profit on them, revenue from a Shariah-compliant segment, markup paid on Islamic financing, relationships with Shariah-compliant banks, and any interest paid on conventional loans.\n\n**Past papers:** Spring 2025 Q2 asked for a share capital and reserves note; Spring 2024 Q2 asked for an auditors' remuneration note with joint auditors and Shariah disclosures.",
+      "source_ids": [
+        "R2",
+        "R18",
+        "R14"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "IAS 1 and the Fifth Schedule: presentation basics",
+      "content": "**IAS 1 Presentation of Financial Statements** sets the general features that the Schedules build on.\n\n**A complete set:** statement of financial position; statement of profit or loss and other comprehensive income; statement of changes in equity; statement of cash flows; and notes, with **comparative** information.\n\n**General features**\n\n- **Fair presentation** and compliance with IFRS, with an explicit statement of compliance.\n- **Going concern** basis, unless management intends or has no realistic alternative but to liquidate.\n- **Accrual** basis (except cash flow information).\n- **Materiality and aggregation**: each material class of similar items is shown separately.\n- **No offsetting** of assets and liabilities, or income and expenses, unless a standard requires or permits it.\n- **Consistency** of presentation from year to year.\n\n**Current and non-current classification.** A liability is **current** if it is expected to be settled in the normal operating cycle, held for trading, due within **12 months**, or if the entity **does not have the right** at the reporting date to defer settlement for at least 12 months. Autumn 2023 Q7 tested this; the examiners said students guessed instead of applying these tests.\n\n**Fifth Schedule.** Non-listed companies follow the framework set by the Third Schedule and the **Fifth Schedule**. It has the same structure as the Fourth Schedule (general information, SOFP and profit or loss requirements) but fewer disclosures.\n\n**Exam technique:** when asked for a note under the Companies Act, present a **formal note with figures and comparatives**. Do not list the requirements. Spring 2025 examiners said many students copied out the rules instead of drafting the note.",
+      "source_ids": [
+        "R4",
+        "R2",
+        "R13"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Public interest company (PIC)",
+      "definition": "A listed company, or a non-listed company in a category named in the Third Schedule (such as banks, insurers and public sector companies)."
+    },
+    {
+      "term": "Third Schedule",
+      "definition": "The schedule to the Companies Act, 2017 that classifies companies and sets the framework and disclosure schedule for each class."
+    },
+    {
+      "term": "Fourth Schedule",
+      "definition": "Additional disclosure requirements for listed companies and their subsidiaries."
+    },
+    {
+      "term": "Fifth Schedule",
+      "definition": "Additional disclosure requirements for non-listed companies and their subsidiaries."
+    },
+    {
+      "term": "Capital reserve",
+      "definition": "A reserve not free for distribution, such as share premium or a reserve created under law."
+    },
+    {
+      "term": "Revenue reserve",
+      "definition": "A reserve normally available for distribution, such as a general reserve or unappropriated profit."
+    },
+    {
+      "term": "Executive",
+      "definition": "Under the Fourth Schedule, an employee other than the CEO and directors whose basic salary exceeds Rs. 1.2 million a year."
+    },
+    {
+      "term": "Unclaimed dividend",
+      "definition": "A dividend declared and paid out but not collected by the shareholder; shown separately from unpaid dividend on the face of the SOFP."
+    },
+    {
+      "term": "Limited scope review",
+      "definition": "The review of a listed company's half-year cumulative figures by its statutory auditors under section 237."
+    },
+    {
+      "term": "Interim closing",
+      "definition": "Financial statements prepared by a subsidiary at the holding company's year end when the subsidiary's own year end is more than 90 days earlier."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Donation disclosure threshold",
+      "content": "Threshold = higher of (10% × total donations) and Rs. 1,000,000.\nName every donee above the threshold.\nName any donee in which a director or spouse has an interest, whatever the amount.",
+      "when_to_use": "Fourth Schedule questions on donations."
+    },
+    {
+      "name": "Company classification test",
+      "content": "1. Listed or in a PIC category? → PIC\n2. Non-listed: ANY of paid-up ≥ Rs. 200m, turnover > Rs. 800m, employees ≥ 750 → LSC\n3. Private: ALL of paid-up ≤ Rs. 10m, turnover ≤ Rs. 150m, employees ≤ 250 → SSC\n4. Otherwise → MSC\nThen apply the notes: previous year's audited FS; two consecutive years to change; subsidiary of listed → Fourth Schedule.",
+      "when_to_use": "Deciding framework and schedule."
+    },
+    {
+      "name": "Key Companies Act time limits",
+      "content": "Lay annual FS: within 120 days (+ up to 30 days extension)\nSend to members: at least 21 days before the AGM\nFirst FS: within 16 months of incorporation\nQuarterly FS (listed): 30 days for Q1/Q3; 60 days for Q2\nSubsidiary interim closing: if its year end is > 90 days before the parent's",
+      "when_to_use": "MCQs on timing."
+    },
+    {
+      "name": "Issued share capital note layout",
+      "content": "| Number of shares | | Rs. |\n|---|---|---|\n| X | Issued for cash | X |\n| X | Issued for consideration other than cash (property / others) | X |\n| X | Issued as bonus shares | X |\n| X | Total issued, subscribed and paid-up | X |\nShow authorised capital and comparatives; distinguish capital and revenue reserves.",
+      "when_to_use": "Share capital notes."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each non-listed company and state its framework and schedule (figures from last year's audited financial statements):\n(a) Saffron (Private) Limited: paid-up capital Rs. 8 million, turnover Rs. 140 million, 90 employees.\n(b) Indigo (Private) Limited: paid-up capital Rs. 8 million, turnover Rs. 820 million, 300 employees.\n(c) Olive (Private) Limited: paid-up capital Rs. 50 million, turnover Rs. 400 million, 200 employees.",
+      "solution_steps": [
+        "(a) Private, paid-up ≤ Rs. 10m, turnover ≤ Rs. 150m, employees ≤ 250. All three small-size tests are met → small sized company: revised AFRS for SSEs (or IFRS / IFRS for SMEs by choice), Fifth Schedule.",
+        "(b) Turnover Rs. 820m is above Rs. 800m. One large-size test is enough → large sized company: IFRS, Fifth Schedule.",
+        "(c) Not large (paid-up below 200m, turnover not above 800m, employees below 750) and not small (paid-up above 10m). Paid-up of Rs. 50m is in the 10m–200m range → medium sized company: IFRS for SMEs (may opt for full IFRS), Fifth Schedule.",
+        "Check: none is listed or in a PIC category, and none is said to be a subsidiary of a listed company, so the Fourth Schedule does not apply."
+      ],
+      "final_answer": "(a) Small sized, AFRS for SSEs, Fifth Schedule; (b) large sized, IFRS, Fifth Schedule; (c) medium sized, IFRS for SMEs, Fifth Schedule.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Zarafshan Limited, a listed company, made the following donations in the year ended 30 June 2026 (Rs.):\n- Edhi-type welfare trust: 2,400,000\n- Hospital trust: 1,300,000\n- University endowment: 600,000 (the wife of a director is a trustee)\n- 30 smaller donations totalling: 10,700,000\nWhich donees must be named under the Fourth Schedule?",
+      "solution_steps": [
+        "Total donations = 2,400,000 + 1,300,000 + 600,000 + 10,700,000 = Rs. 15,000,000.",
+        "10% of total donations = Rs. 1,500,000. The threshold is the higher of Rs. 1,500,000 and Rs. 1,000,000 = Rs. 1,500,000.",
+        "Welfare trust: 2,400,000 > 1,500,000 → name the donee.",
+        "Hospital trust: 1,300,000 < 1,500,000 → not named on size grounds (it would be named if the threshold were Rs. 1 million, a common error).",
+        "University endowment: below the threshold, but a director's spouse has an interest → name the donee and the director, with the nature of the interest, whatever the amount.",
+        "Smaller donations: each is below the threshold (assumed none has a director interest) → not named.",
+        "Second check: 15,000,000 × 10% = 1,500,000 ✓."
+      ],
+      "final_answer": "Threshold Rs. 1.5 million. Name the welfare trust (size) and the university endowment (director's interest, with the director's name).",
+      "section_id": "S7"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Kohinoor Textiles Limited (listed, 31 December year end) has authorised capital of 60 million ordinary shares of Rs. 10 each. Its issued capital at 31 December 2025 was 30 million shares: 22 million issued for cash, 3 million issued to acquire land, and 5 million bonus shares. During 2026:\n- 1 May 2026: 4 million shares issued for cash at Rs. 16 each.\n- 1 October 2026: a 10% bonus issue on the shares then in issue, made out of share premium.\nShare premium at 1 January 2026 was Rs. 25 million. Prepare the issued share capital note and the share premium movement for 2026 with comparatives.",
+      "solution_steps": [
+        "Shares in issue before the bonus = 30m + 4m = 34m. Bonus shares = 10% × 34m = 3.4m.",
+        "Closing analysis (shares): cash 22m + 4m = 26m; other than cash (land) 3m; bonus 5m + 3.4m = 8.4m. Total 26 + 3 + 8.4 = 37.4m.",
+        "Amounts at Rs. 10 each: cash Rs. 260m; land Rs. 30m; bonus Rs. 84m; total Rs. 374m. Comparatives 2025: cash Rs. 220m; land Rs. 30m; bonus Rs. 50m; total Rs. 300m.",
+        "Share premium: opening 25m + premium on the cash issue 4m × (16 − 10) = 24m → 49m; less bonus capitalised 3.4m × 10 = 34m → closing Rs. 15m.",
+        "Journal entries: 1 May: Dr Cash 64m; Cr Share capital 40m; Cr Share premium 24m. 1 October: Dr Share premium 34m; Cr Share capital 34m.",
+        "Note presentation: show authorised capital (60m shares, Rs. 600m) for both years, then the issued, subscribed and paid-up table split into cash / other than cash (land) / bonus, with numbers of shares and rupees for 2026 and 2025. Share premium is a capital reserve, disclosed separately from revenue reserves.",
+        "Second check: 374m − 300m = 74m increase = 40m (cash issue) + 34m (bonus) ✓; 37.4m shares × Rs. 10 = Rs. 374m ✓."
+      ],
+      "final_answer": "Issued capital Rs. 374 million (26m cash, 3m land, 8.4m bonus shares) against Rs. 300 million in 2025; share premium falls from Rs. 25 million to Rs. 15 million.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating a one-year fall below the large-size threshold as an immediate reclassification.",
+      "correct_way": "Classification changes only after the company fails its previous criteria for two consecutive years, based on audited figures."
+    },
+    {
+      "mistake": "Applying the Fifth Schedule to a small subsidiary of a listed company.",
+      "correct_way": "Subsidiaries of listed companies follow the Fourth Schedule whatever their size."
+    },
+    {
+      "mistake": "Using Rs. 1 million as the donation threshold in every case.",
+      "correct_way": "Use the higher of 10% of total donations and Rs. 1 million, and name director-linked donees regardless of amount."
+    },
+    {
+      "mistake": "Listing disclosure rules instead of drafting the note.",
+      "correct_way": "Prepare a formal note with figures, headings and comparatives."
+    },
+    {
+      "mistake": "Combining unpaid and unclaimed dividends in trade payables.",
+      "correct_way": "Show unpaid dividend and unclaimed dividend as separate line items on the face of the SOFP."
+    },
+    {
+      "mistake": "Showing audit fees of joint auditors as a single figure.",
+      "correct_way": "Show each joint auditor's remuneration separately."
+    }
+  ],
+  "exam_tips": [
+    "For classification MCQs, check listed / PIC first, then the large-size 'any one' test, then the small-size 'all three' test, then the notes.",
+    "Learn the five separate line items on the face of the SOFP; they appear regularly in MCQs.",
+    "For notes, always show comparatives and both the number of shares and rupee amounts.",
+    "Quote the Act section or Schedule in discussion answers; it earns the reference mark."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under section 225 of the Companies Act, 2017, financial statements must comply with:",
+      "options": [
+        "Only the Fourth Schedule",
+        "The financial reporting standards notified by the Commission and the Third Schedule requirements",
+        "IFRS for SMEs in all cases",
+        "The tax law only"
+      ],
+      "answer": 1,
+      "explanation": "Section 225 requires a true and fair view, compliance with standards notified by the Commission and the Third Schedule requirements for the class. The other options are incomplete or wrong.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which item must be shown as a separate line item on the face of a listed company's statement of financial position under the Fourth Schedule?",
+      "options": [
+        "Capital work in progress",
+        "Stores and spares",
+        "Advances to suppliers",
+        "Unclaimed dividend"
+      ],
+      "answer": 3,
+      "explanation": "Unclaimed dividend is one of the five items listed (with revaluation surplus, long-term deposits and prepayments, unpaid dividend, and cash and bank balances).",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A listed company must lay its annual financial statements before the AGM within what period after year end?",
+      "options": [
+        "120 days",
+        "90 days",
+        "60 days",
+        "180 days"
+      ],
+      "answer": 0,
+      "explanation": "Section 223(2) sets 120 days, extendable by up to 30 days by the Commission for a listed company.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Under section 237, a listed company's second-quarter financial statements must be prepared within:",
+      "options": [
+        "30 days",
+        "45 days",
+        "60 days",
+        "90 days"
+      ],
+      "answer": 2,
+      "explanation": "Second-quarter accounts are due within 60 days; first and third quarters within 30 days.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A private company with paid-up capital of Rs. 5 million, turnover of Rs. 80 million and 40 employees is a subsidiary of a listed company. Which schedule applies?",
+      "options": [
+        "Fifth Schedule, because it is a small sized company",
+        "Fifth Schedule, because it is private",
+        "Fourth Schedule",
+        "No schedule, because it is exempt"
+      ],
+      "answer": 2,
+      "explanation": "Note 4 of the Third Schedule requires subsidiaries of listed companies to follow the Fourth Schedule, whatever their size.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Under the notes to the Third Schedule, a company's classification is determined using:",
+      "options": [
+        "The previous year's audited financial statements",
+        "The current year's budget",
+        "The current year's draft financial statements",
+        "An average of the last three years' figures"
+      ],
+      "answer": 0,
+      "explanation": "Classification is based on the previous year's audited financial statements; a change needs two consecutive years outside the earlier criteria.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Total donations are Rs. 8 million. Above what amount must a single donee be named (ignoring any director interest)?",
+      "options": [
+        "Rs. 800,000",
+        "Rs. 500,000",
+        "Rs. 1,500,000",
+        "Rs. 1,000,000"
+      ],
+      "answer": 3,
+      "explanation": "10% of Rs. 8 million is Rs. 800,000; the threshold is the higher of this and Rs. 1 million, so Rs. 1 million.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A subsidiary's year ends on 31 August and its holding company's on 31 December. Under section 228 the subsidiary must:",
+      "options": [
+        "Change its financial year end immediately to match the parent company without exception",
+        "Make an interim closing at 31 December and prepare statements for consolidation purposes",
+        "Be excluded permanently from consolidation due to the significant reporting date mismatch",
+        "Use its 31 August figures directly without adjustment or consideration of interim dates"
+      ],
+      "answer": 1,
+      "explanation": "The gap is about 122 days, more than 90, so section 228(2) requires an interim closing at the holding company's year end.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Under the Fourth Schedule, which of the following is a capital reserve?",
+      "options": [
+        "Share premium",
+        "General reserve created from profits",
+        "Unappropriated profit",
+        "Dividend equalisation reserve created from profits"
+      ],
+      "answer": 0,
+      "explanation": "Share premium is listed as a capital reserve. Reserves created out of profits are revenue reserves.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A non-listed public company has paid-up capital of Rs. 150 million, turnover of Rs. 700 million and an average of 760 employees. Its class is:",
+      "options": [
+        "Medium sized, because capital and turnover are below the limits",
+        "Small sized",
+        "Public interest company",
+        "Large sized, because one large-size criterion is met"
+      ],
+      "answer": 3,
+      "explanation": "A non-listed company is large if it meets any one test; 760 employees is at least 750. Medium sized needs all three below the limits.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Which statement about section 223 is correct?",
+      "options": [
+        "All private companies are exempt from audit",
+        "The period covered by the statements may be 15 months without permission",
+        "Listed companies must send copies to the Commission, registrar and securities exchange and post the statements on their website",
+        "Statements must be sent to members 7 days before the AGM"
+      ],
+      "answer": 2,
+      "explanation": "Section 223(7) requires this for listed companies. Only small private companies (paid-up ≤ Rs. 1m) are exempt from audit, periods over a year need the registrar's permission, and the notice period is 21 days.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Assets with a total book value of Rs. 6 million were sold. Under the Fourth Schedule, detailed particulars must be given for:",
+      "options": [
+        "Every asset sold",
+        "Each asset with a book value of Rs. 500,000 or more",
+        "Only assets sold to related parties",
+        "No assets, because the total is below Rs. 10 million"
+      ],
+      "answer": 1,
+      "explanation": "The aggregate exceeds Rs. 5 million, so particulars are needed for each asset with a book value of Rs. 500,000 or more.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain how a company's class is determined under the Third Schedule, including the notes on the basis of classification, changes in class and subsidiaries of listed companies.",
+      "model_answer": "1. **Classes:** public interest company (listed companies and named non-listed categories), large sized, medium sized and small sized, each with criteria on paid-up capital, turnover and employees.\n2. **Large sized (non-listed):** meeting **any one** of paid-up capital ≥ Rs. 200m, turnover > Rs. 800m or employees ≥ 750.\n3. **Small sized (private):** meeting **all** of paid-up ≤ Rs. 10m, turnover ≤ Rs. 150m and employees ≤ 250; others are medium sized.\n4. **Basis:** the previous year's **audited** financial statements; employees are the monthly average.\n5. **Change in class:** only when the company does not meet its previous criteria for **two consecutive years**.\n6. **Subsidiaries of listed companies** follow the **Fourth Schedule**; medium and small companies may opt for fuller frameworks.",
+      "marking_points": [
+        {
+          "point": "Classes named",
+          "marks": 1
+        },
+        {
+          "point": "Large-size 'any one' test",
+          "marks": 1
+        },
+        {
+          "point": "Small-size 'all' test",
+          "marks": 1
+        },
+        {
+          "point": "Audited previous-year basis and average employees",
+          "marks": 1
+        },
+        {
+          "point": "Two-consecutive-year rule",
+          "marks": 1
+        },
+        {
+          "point": "Subsidiary of listed and options",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Nur Cement Limited is a listed company audited by two joint auditors, A & Co. and B & Co. Fees for 2026: A & Co. audit fee Rs. 3.0 million, half-year review Rs. 0.6 million, tax advisory Rs. 0.9 million, out-of-pocket expenses Rs. 0.15 million; B & Co. audit fee Rs. 3.0 million, certification work Rs. 0.2 million, out-of-pocket expenses Rs. 0.1 million. For 2025 the totals were A & Co. Rs. 4.1 million and B & Co. Rs. 2.9 million.\nPrepare the note on auditors' remuneration under the Fourth Schedule.",
+      "model_answer": "**Auditors' remuneration (Rs. '000)**\n\n| | A & Co. | B & Co. | 2026 total | 2025 total |\n|---|---|---|---|---|\n| Annual audit fee | 3,000 | 3,000 | 6,000 | |\n| Half-year review | 600 | – | 600 | |\n| Certifications | – | 200 | 200 | |\n| Tax advisory (other services) | 900 | – | 900 | |\n| Out-of-pocket expenses | 150 | 100 | 250 | |\n| **Total** | **4,650** | **3,300** | **7,950** | **7,000** |\n\n1. Joint auditors are shown **separately**.\n2. **Audit fee** is shown separately.\n3. **Other services** are shown with their **nature** (half-year review, certifications, tax advisory).\n4. **Expenses** are shown separately.\n5. Totals are correct: A & Co. 3,000 + 600 + 900 + 150 = 4,650; B & Co. 3,000 + 200 + 100 = 3,300; together 7,950.\n6. **Comparatives** are given (2025: 4,100 + 2,900 = 7,000).",
+      "marking_points": [
+        {
+          "point": "Joint auditors separate",
+          "marks": 1
+        },
+        {
+          "point": "Audit fee line",
+          "marks": 1
+        },
+        {
+          "point": "Other services by nature",
+          "marks": 1
+        },
+        {
+          "point": "Expenses separate",
+          "marks": 1
+        },
+        {
+          "point": "Correct totals",
+          "marks": 1
+        },
+        {
+          "point": "Comparatives",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Explain the requirements of sections 223, 228, 229 and 237 of the Companies Act, 2017 for a listed holding company with one subsidiary whose year end is 31 March, while the holding company's is 30 June.",
+      "model_answer": "1. **s223:** the board lays audited financial statements before the AGM within **120 days** of year end (Commission may extend by up to 30 days for a listed company).\n2. **s223:** statements, auditor's and directors' reports and chairman's review are sent to members at least **21 days** before the AGM; copies go to the Commission, registrar and securities exchange and are posted on the website.\n3. **s228:** the holding company attaches **consolidated financial statements** presented as a single enterprise, meeting the Fourth Schedule and notified IFRS.\n4. **s228:** the subsidiary's year end (31 March) is **91 days** before 30 June, more than 90 days, so the subsidiary must make an **interim closing** at 30 June for consolidation.\n5. **s228:** the auditor of the holding company also reports on the consolidated statements.\n6. **s229:** the board should make the financial years **coincide** unless there are good reasons; the Commission may extend a year to achieve this.\n7. **s237:** quarterly accounts within **30 days** (Q1, Q3) and **60 days** (Q2), posted on the website and sent to the Commission, exchange and registrar.\n8. **s237:** the half-year cumulative figures are subject to a **limited scope review** by the statutory auditors.",
+      "marking_points": [
+        {
+          "point": "120-day rule and extension",
+          "marks": 1
+        },
+        {
+          "point": "Circulation and listed filing",
+          "marks": 1
+        },
+        {
+          "point": "Consolidated FS required",
+          "marks": 1
+        },
+        {
+          "point": "Interim closing with day count",
+          "marks": 1
+        },
+        {
+          "point": "Auditor reports on group FS",
+          "marks": 1
+        },
+        {
+          "point": "Coinciding years (s229)",
+          "marks": 1
+        },
+        {
+          "point": "Quarterly deadlines",
+          "marks": 1
+        },
+        {
+          "point": "Limited scope review",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "How do I know if a company is large, medium or small sized?",
+    "Which schedule applies to a subsidiary of a listed company?",
+    "What items must appear on the face of the statement of financial position under the Fourth Schedule?",
+    "How is the donation disclosure threshold worked out?",
+    "What is the difference between unpaid and unclaimed dividend?",
+    "What are the time limits in section 223?",
+    "When does a subsidiary need an interim closing?",
+    "What must a share capital note show?",
+    "What extra disclosures does a Shariah-compliant company make?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: which schedule applies to a small private company that is a subsidiary of a listed company (Third Schedule note on subsidiaries)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: when a large sized company whose turnover falls below the threshold for the first time can be reclassified (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: item NOT required as a separate line item on the face of the SOFP under the Fourth Schedule",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: donation disclosure under the Companies Act (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: changing a company's financial year end (Companies Act)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q2",
+      "marks": 6,
+      "what_was_tested": "Illustrative notes on share capital and reserves under the Fourth Schedule (shares for cash and other assets, bonus shares, transfer to a non-distributable reserve); 32% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Statement of financial position with notes under IFRSs and the Companies Act, 2017 for a listed company (also IAS 21 and deferred tax adjustments); 14% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q2",
+      "marks": 7,
+      "what_was_tested": "Fourth Schedule: auditors' remuneration note with joint auditors (4) and four additional disclosures for a Shariah-compliant listed company (3); 34% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: item not required as a separate line item on the face of the SOFP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q4",
+      "marks": 6,
+      "what_was_tested": "Note on interest-free loans to directors (Fourth Schedule and related party information); 30% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements about which framework public interest companies must follow (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q7(iii)",
+      "marks": null,
+      "what_was_tested": "Part of a 13-mark question: classification of a liability as current or non-current under IAS 1 (marks for this part not shown separately in my extract)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q5",
+      "marks": 6,
+      "what_was_tested": "List the Fourth Schedule disclosure requirements for fixed assets; 27% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: Companies Act requirement on analysis of expenses in the statement of profit or loss",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements on company classification under the Companies Act",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q3",
+      "marks": 7,
+      "what_was_tested": "Share capital note with comparatives; 27% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: accounting framework and schedule applicable to a company",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q5",
+      "marks": 7,
+      "what_was_tested": "Errors and omissions in a listed company's long-term loans disclosures; 6% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: accounting regulation in Pakistan",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Statement of financial position with Companies Act line items (revaluation surplus and unpaid dividend shown separately) and notes",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Companies Act, 2017 (consolidated version updated 18 August 2022), sections 223-237 and Fourth and Fifth Schedules",
+      "publisher": "SECP",
+      "url": "https://www.secp.gov.pk/document/the-companies-act-2017-updated-18-aug-2022/?wpdmdl=45422",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "Updated Third Schedule to the Companies Act, 2017 (29 December 2025)",
+      "publisher": "SECP",
+      "url": "https://www.secp.gov.pk/document/updated-3rd-schedule-to-the-companies-act-2017-29-12-2025/?wpdmdl=63339",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R24",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R25",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Law version: Companies Act, 2017 as consolidated by the SECP on 18 August 2022 and the Third Schedule as updated on 29 December 2025 (both opened 20 December 2026). Amendments to the Fourth and Fifth Schedules after August 2022 were not checked; the SECP published a consultation paper on Fourth Schedule amendments in May 2024 and its outcome was not checked.",
+    "The Fifth Schedule was only opened at its opening part; the comparison with the Fourth Schedule in S8 is general.",
+    "IAS 1 is the standard named in the syllabus. IFRS 18 is expected to replace IAS 1 for periods from 1 January 2027 (from general knowledge; no source was opened); its effect on CAF 6 examinations from Spring 2027 was not checked.",
+    "Autumn 2023 Q7(iii): the paper's mark split for parts was not extracted, so marks are left null.",
+    "Spring 2021 Q6: the paper is not on ICAP's past-paper page; only the examiners' comments were read.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

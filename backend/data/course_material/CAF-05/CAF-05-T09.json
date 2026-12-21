@@ -1,0 +1,667 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T09",
+  "order": 9,
+  "section": "A",
+  "title": "Marginal and absorption costing",
+  "standards": [
+    "Absorption and marginal costing"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "A.a.2 (P2/T2): Account for elements of cost to accumulate the cost of product, job or services using absorption, marginal and activity-based costing (absorption and marginal parts)",
+    "A.a.4 (P1/T1): Apply appropriate technology and inventory valuation techniques for finished goods inventory in the absorption costing system"
+  ],
+  "summary": "This chapter covers marginal and absorption costing: treatment of fixed production overheads, profit statement formats, why profits differ and how to reconcile them (including changing fixed rates), arguments and assumptions, cost classification, WIP and normal capacity, and exam technique.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Two ways of treating fixed production overheads",
+      "content": "The syllabus requires students to **accumulate costs using absorption and marginal costing** (A.a.2) and to value finished goods inventory under absorption costing (A.a.4).\n\n| | Absorption costing | Marginal costing |\n|---|---|---|\n| Product cost | Direct material, direct labour, variable **and fixed** production overheads | Direct material, direct labour, **variable** production overheads only |\n| Fixed production overheads | Absorbed into units at a predetermined rate; any under/over absorption adjusted | Treated as a **period cost**, charged in full in the period |\n| Inventory valuation | Includes fixed production overhead per unit | Variable production cost only |\n| Key profit measure | Gross profit | **Contribution** (sales − all variable costs) |\n| Required for external financial statements | Yes (IAS 2) | No; used internally for decisions |\n\n**Non-production costs** (administration, selling and distribution) are **never** included in inventory under either method. Variable selling costs (commission, delivery per unit) are deducted in arriving at contribution under marginal costing.\n\n**Example of the difference in inventory value:** variable production cost Rs. 450 per unit and fixed OAR Rs. 200 per unit. Closing inventory of 1,000 units is Rs. 650,000 under absorption costing but Rs. 450,000 under marginal costing. The Rs. 200,000 gap is exactly the fixed overhead deferred to next period.\n\n**Contribution** = sales − variable cost of sales − variable selling costs. Contribution first covers fixed costs; any excess is profit. Contribution per unit is the basis of CVP analysis (T15) and most short-term decisions (T16–T19).\n\n**Autumn 2026 Q1(iv) and (vi)** (1 mark each) tested absorption versus marginal statements.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Preparing the two profit statements",
+      "content": "**Absorption costing statement**\n\n| | Rs. |\n|---|---|\n| Sales | |\n| Opening inventory (at full production cost) | |\n| + Production cost (units produced × full cost per unit) | |\n| − Closing inventory (at full production cost) | |\n| ± Under/(over)-absorbed fixed production overheads | |\n| = Cost of sales | |\n| **Gross profit** | |\n| − Administration, selling and distribution (fixed and variable) | |\n| **Net profit** | |\n\n**Marginal costing statement**\n\n| | Rs. |\n|---|---|\n| Sales | |\n| Variable cost of sales (opening + production − closing, at variable cost) | |\n| − Variable selling costs | |\n| **Contribution** | |\n| − Fixed production overheads (actual) | |\n| − Fixed administration and selling | |\n| **Net profit** | |\n\n**Examiners' comments**\n\n- **Spring 2026 Q7 (13 marks, 41% pass):** no proper statement was prepared; stores and spares were put in raw material instead of overheads; WIP was ignored in equivalent units; **depreciation** and **permanent indirect labour** were treated as variable; fixed manufacturing and selling costs were included in inventory under marginal costing.\n- **Autumn 2024 Q7 (19 marks, 56% pass):** opening stock was ignored; production was taken as equal to sales; variable overheads were not revised for changed labour hours; selling and administration costs were included in closing stock; only fixed selling costs were deducted under absorption costing.",
+      "source_ids": [
+        "R13",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Why profits differ and the reconciliation",
+      "content": "Profits differ only because of the **fixed production overheads carried in inventory** under absorption costing.\n\n| Inventory change | Effect |\n|---|---|\n| Production > sales (inventory **rises**) | Absorption profit **higher**: some fixed overheads are carried forward in closing inventory |\n| Production < sales (inventory **falls**) | Absorption profit **lower**: fixed overheads from earlier periods are released |\n| Production = sales | Same profit (if the fixed rate per unit is unchanged) |\n\n**Reconciliation**\n\nMarginal costing profit\n+ Fixed overhead in closing inventory (closing units × fixed OAR)\n− Fixed overhead in opening inventory (opening units × fixed OAR of the period in which they were made)\n= Absorption costing profit\n\n**Example:** fixed OAR Rs. 200 per unit; inventory rises by 1,000 units. Absorption profit is higher by 1,000 units × Rs. 200 = **Rs. 200,000**.\n\nIf the fixed OAR changed between periods, use the rate attached to each inventory layer.\n\n**Examiners' comments**\n\n- **Autumn 2025 Q8 (17 marks, 54% pass):** lengthy methods; opening stock wrong; indirect labour and other manufacturing costs treated as period costs; closing WIP overlooked or valued at full unit cost though only partly converted; in the reconciliation, the WIP difference was missed and the change in inventories under the **same** method was wrongly used as the reconciling item.\n- **Autumn 2024 Q7(b):** fixed costs in closing and opening inventories were treated the wrong way round.",
+      "source_ids": [
+        "R11",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Arguments for each method",
+      "content": "**Arguments for marginal costing**\n\n- Profit moves with **sales**, not production, which managers find easier to understand.\n- Avoids the temptation to **build inventory** to boost reported profit.\n- **Contribution** information supports short-term decisions (pricing, special orders, limiting factors, make-or-buy).\n- No arbitrary apportionment or under/over-absorption of fixed overheads.\n- Fixed costs are period costs that arise with time, not output.\n\n**Arguments for absorption costing**\n\n- Required for **external reporting** (IAS 2 includes fixed production overheads in inventory based on normal capacity).\n- Recognises that fixed production costs are needed to make goods, so inventories carry a share.\n- In **seasonal** businesses that build inventory ahead of sales, it avoids showing losses in production months.\n- Ensures pricing covers **all** costs in the long run.\n\n**Assumptions of marginal costing** (examined in **Spring 2022 Q8(a)**, where examiners said students described how to compute profit instead of stating assumptions):\n\n- Costs can be split into **fixed** and **variable** elements.\n- Variable cost per unit is **constant** within the relevant range.\n- Fixed costs stay **constant** in total within the relevant range.\n- Selling price per unit is constant.\n- Inventory is valued at variable production cost.\n\n**Spring 2022 Q8(b):** selling and administration costs were included in production cost; absorbed fixed overheads were not removed from opening stock under marginal costing; an increase in fixed overheads was mistaken for under-absorption.",
+      "source_ids": [
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Classifying costs correctly",
+      "content": "Statements are only as good as the cost classification behind them.\n\n| Cost | Usual classification |\n|---|---|\n| Direct material, direct labour paid per unit | Variable production |\n| Depreciation (straight-line) of plant | **Fixed** production |\n| Permanently employed indirect labour, supervisors | **Fixed** production |\n| Power for machines (metered) | Variable production (unless stated) |\n| Stores and spares consumed in the factory | Production overhead (variable or fixed as stated) |\n| Sales commission, delivery per unit | **Variable selling** |\n| Office rent, administration salaries | Fixed administration |\n| Labour on fixed contracts, paid regardless of output | Fixed (Spring 2025 Q1 treated product X's labour as fixed) |\n\n**Semi-variable costs** are split using the high-low method or the split given (T01).\n\n**Spring 2025 Q1:** variable factory overheads were taken at 40% instead of 60%; delivery and commission were treated as fixed though variable; monthly rent and administration were not annualised.\n\n**Work-in-process in statements.** When WIP exists, cost per unit is found using **equivalent units** (T10). Under marginal costing, closing WIP carries only variable production costs; under absorption, fixed production overheads too.\n\n**Changing cost levels.** If unit costs differ between periods, value each inventory layer at the cost of the period in which it was made (FIFO), as in worked example E3.\n\n**Normal capacity.** The fixed OAR is based on **normal** (budgeted) activity. If actual production differs, the difference between absorbed and actual fixed overheads appears as under/over absorption in the absorption statement only.",
+      "source_ids": [
+        "R13",
+        "R9"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique and interpretation",
+      "content": "**Exam approach**\n\n1. Classify every cost as variable/fixed and production/non-production.\n2. Work out units: opening + produced − sold = closing.\n3. Calculate **variable production cost per unit** and **fixed OAR** (budgeted fixed production overheads ÷ normal production).\n4. Prepare the statements in proper format, with headings and subtotals.\n5. Reconcile: the difference must equal the change in fixed overheads held in inventory.\n\n**Short-cut for cost of sales.** Cost of sales under absorption = units sold × full cost per unit + under-absorption (− over-absorption), when costs per unit are unchanged between periods. Autumn 2025 examiners criticised long methods that wasted time.\n\n**Interpreting differences**\n\n- A manager judged on absorption profit can raise profit by **producing more than is sold**. This hides poor sales and ties up cash in inventory. Marginal costing reporting removes this incentive.\n- Over a long period, total profits under both methods are the same, because all fixed costs are eventually expensed.\n\n**Autumn 2020 Q3** combined applied versus budgeted overheads with a marginal-to-absorption profit reconciliation.\n\n**Presenting under-absorption.** In the absorption statement, show under-absorbed fixed overheads as an addition to cost of sales (over-absorption as a deduction), with a short working.\n\n**Link to decisions.** For short-term decisions, use contribution, not absorption profit per unit, because fixed overheads per unit change with volume and are often unavoidable.",
+      "source_ids": [
+        "R11",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Absorption costing",
+      "definition": "A method that includes fixed production overheads in the cost of units and inventory."
+    },
+    {
+      "term": "Marginal costing",
+      "definition": "A method that values units at variable production cost and treats fixed costs as period costs."
+    },
+    {
+      "term": "Contribution",
+      "definition": "Sales less all variable costs; it contributes to fixed costs and profit."
+    },
+    {
+      "term": "Period cost",
+      "definition": "A cost charged in full against profit in the period it is incurred."
+    },
+    {
+      "term": "Product cost",
+      "definition": "A cost included in the value of inventory until the goods are sold."
+    },
+    {
+      "term": "Fixed overhead absorption rate",
+      "definition": "Budgeted fixed production overheads divided by normal production."
+    },
+    {
+      "term": "Normal capacity",
+      "definition": "The production expected on average under normal conditions, used to set the fixed rate."
+    },
+    {
+      "term": "Profit reconciliation",
+      "definition": "A statement explaining the difference between marginal and absorption profits."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Contribution",
+      "content": "Contribution = Sales − Variable production cost of sales − Variable selling costs",
+      "when_to_use": "Marginal statements."
+    },
+    {
+      "name": "Fixed OAR",
+      "content": "Fixed OAR = Budgeted fixed production overheads ÷ Normal production units",
+      "when_to_use": "Absorption cost per unit."
+    },
+    {
+      "name": "Profit difference",
+      "content": "Absorption profit − Marginal profit = (Closing units − Opening units) × Fixed OAR (same rate)",
+      "when_to_use": "Reconciliation."
+    },
+    {
+      "name": "Under/over absorption",
+      "content": "Actual fixed overheads − (Units produced × Fixed OAR)",
+      "when_to_use": "Absorption statement."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Asad Appliances Limited makes one product: price Rs. 1,000; variable production cost Rs. 450 per unit; variable selling cost Rs. 50 per unit; fixed production overheads Rs. 2,000,000 (normal production 10,000 units); fixed administration and selling Rs. 1,200,000. In 2026, 10,000 units were produced and 9,000 sold; no opening inventory.\nPrepare profit under marginal and absorption costing and reconcile.",
+      "solution_steps": [
+        "Fixed OAR = Rs. 2,000,000 ÷ 10,000 units = Rs. 200 per unit; full cost Rs. 650 per unit.",
+        "Marginal: contribution = 9,000 units × (Rs. 1,000 − Rs. 450 − Rs. 50) = Rs. 4,500,000; profit = Rs. 4,500,000 − Rs. 2,000,000 − Rs. 1,200,000 = Rs. 1,300,000.",
+        "Absorption: sales Rs. 9,000,000; cost of sales 9,000 units × Rs. 650 = Rs. 5,850,000 (no under/over absorption); gross profit Rs. 3,150,000.",
+        "Less variable selling 9,000 units × Rs. 50 = Rs. 450,000 and fixed Rs. 1,200,000: net profit Rs. 1,500,000.",
+        "Reconciliation: Rs. 1,300,000 + closing 1,000 units × Rs. 200 = Rs. 1,500,000 ✓."
+      ],
+      "final_answer": "Marginal profit Rs. 1,300,000; absorption profit Rs. 1,500,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Continuing E1, in 2027 Asad Appliances produced 10,000 units and sold 10,500 units (opening 1,000 units). Prices and unit costs were unchanged, but actual fixed production overheads were Rs. 2,100,000 (the OAR stays Rs. 200 per unit).\nPrepare both profit statements and reconcile.",
+      "solution_steps": [
+        "Closing inventory = 1,000 units + 10,000 units − 10,500 units = 500 units.",
+        "Absorbed fixed overheads = 10,000 units × Rs. 200 = Rs. 2,000,000; under-absorbed = Rs. 2,100,000 − Rs. 2,000,000 = Rs. 100,000.",
+        "Absorption: sales Rs. 10,500,000; cost of sales 10,500 units × Rs. 650 = Rs. 6,825,000 + under-absorption Rs. 100,000 = Rs. 6,925,000; gross profit Rs. 3,575,000.",
+        "Less variable selling 10,500 units × Rs. 50 = Rs. 525,000 and fixed Rs. 1,200,000: net profit Rs. 1,850,000.",
+        "Marginal: contribution 10,500 units × Rs. 500 = Rs. 5,250,000; less Rs. 2,100,000 and Rs. 1,200,000: net profit Rs. 1,950,000.",
+        "Reconciliation: Rs. 1,950,000 + closing 500 units × Rs. 200 − opening 1,000 units × Rs. 200 = Rs. 1,950,000 − Rs. 100,000 = Rs. 1,850,000 ✓."
+      ],
+      "final_answer": "Absorption Rs. 1,850,000; marginal Rs. 1,950,000 (inventory fell by 500 units).",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Nabeel Pumps Limited, 2026: opening inventory 2,000 units made in 2025 at variable cost Rs. 480 and fixed overhead Rs. 180 per unit. 2026: production 20,000 units (normal level) at variable production cost Rs. 500 per unit; fixed production overheads Rs. 4,000,000 (actual = budget); sales 19,000 units at Rs. 1,200; variable selling cost 5% of sales; fixed administration and selling Rs. 3,000,000. Inventory uses FIFO.\nPrepare both statements and reconcile.",
+      "solution_steps": [
+        "Fixed OAR 2026 = Rs. 4,000,000 ÷ 20,000 units = Rs. 200 per unit; full cost Rs. 700 per unit. Closing = 2,000 units + 20,000 units − 19,000 units = 3,000 units (all made in 2026).",
+        "Sales = 19,000 units × Rs. 1,200 = Rs. 22,800,000; variable selling = 5% × Rs. 22,800,000 = Rs. 1,140,000.",
+        "Absorption cost of sales = opening 2,000 units × Rs. 660 (Rs. 1,320,000) + production 20,000 units × Rs. 700 (Rs. 14,000,000) − closing 3,000 units × Rs. 700 (Rs. 2,100,000) = Rs. 13,220,000.",
+        "Absorption profit = Rs. 22,800,000 − Rs. 13,220,000 − Rs. 1,140,000 − Rs. 3,000,000 = Rs. 5,440,000.",
+        "Marginal variable cost of sales = 2,000 units × Rs. 480 (Rs. 960,000) + 20,000 units × Rs. 500 (Rs. 10,000,000) − 3,000 units × Rs. 500 (Rs. 1,500,000) = Rs. 9,460,000.",
+        "Contribution = Rs. 22,800,000 − Rs. 9,460,000 − Rs. 1,140,000 = Rs. 12,200,000; profit = Rs. 12,200,000 − Rs. 4,000,000 − Rs. 3,000,000 = Rs. 5,200,000.",
+        "Reconciliation: Rs. 5,200,000 + closing 3,000 units × Rs. 200 (Rs. 600,000) − opening 2,000 units × Rs. 180 (Rs. 360,000) = Rs. 5,440,000 ✓."
+      ],
+      "final_answer": "Absorption Rs. 5,440,000; marginal Rs. 5,200,000; difference Rs. 240,000.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Including fixed production overheads in inventory under marginal costing.",
+      "correct_way": "Marginal inventory carries variable production costs only."
+    },
+    {
+      "mistake": "Including selling or administration costs in inventory.",
+      "correct_way": "Non-production costs are never inventoried."
+    },
+    {
+      "mistake": "Treating depreciation or permanent indirect labour as variable.",
+      "correct_way": "These are usually fixed costs."
+    },
+    {
+      "mistake": "Assuming production equals sales.",
+      "correct_way": "Work out units: opening + produced − sold = closing."
+    },
+    {
+      "mistake": "Reversing the reconciliation signs.",
+      "correct_way": "Add fixed overhead in closing inventory; deduct it in opening inventory."
+    },
+    {
+      "mistake": "Using the same-method inventory change as the reconciling item.",
+      "correct_way": "Reconcile using fixed overheads in inventory (the difference between methods)."
+    }
+  ],
+  "exam_tips": [
+    "Classify each cost before preparing statements.",
+    "Show a units line: opening, produced, sold, closing.",
+    "Present statements with headings and subtotals, not scattered figures.",
+    "Always check the profit difference with the reconciliation."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under marginal costing, fixed production overheads are:",
+      "options": [
+        "Included in inventory valuation",
+        "Charged as a period cost",
+        "Apportioned to selling costs",
+        "Ignored in profit statements"
+      ],
+      "answer": 1,
+      "explanation": "Marginal costing writes off fixed production overheads in the period incurred.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "If production exceeds sales, absorption costing profit compared with marginal costing profit is:",
+      "options": [
+        "Lower than marginal profit",
+        "Equal to marginal profit",
+        "Higher than marginal profit",
+        "Impossible to compare"
+      ],
+      "answer": 2,
+      "explanation": "Some fixed overheads are carried forward in the larger closing inventory.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Contribution equals:",
+      "options": [
+        "Sales less all variable costs",
+        "Sales less cost of goods sold",
+        "Sales less all fixed costs",
+        "Gross profit less expenses"
+      ],
+      "answer": 0,
+      "explanation": "Contribution is sales minus variable production and variable selling costs.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which is an argument in favour of absorption costing?",
+      "options": [
+        "It shows contribution clearly",
+        "It avoids any overhead absorption",
+        "It removes inventory build-up effects",
+        "It is required for financial reports"
+      ],
+      "answer": 3,
+      "explanation": "External financial statements require inventory to include fixed production overheads.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Fixed OAR Rs. 150 per unit; opening inventory 3,000 units; closing 1,800 units. Absorption profit differs from marginal profit by:",
+      "options": [
+        "Rs. 180,000 lower",
+        "Rs. 180,000 higher",
+        "Rs. 270,000 lower",
+        "Rs. 450,000 higher"
+      ],
+      "answer": 0,
+      "explanation": "Inventory falls by 1,200 units × Rs. 150 = Rs. 180,000, so absorption profit is lower.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Variable production cost Rs. 300; fixed OAR Rs. 120; closing inventory 2,500 units. Closing inventory under absorption costing is:",
+      "options": [
+        "Rs. 750,000",
+        "Rs. 300,000",
+        "Rs. 1,050,000",
+        "Rs. 1,200,000"
+      ],
+      "answer": 2,
+      "explanation": "2,500 units × (Rs. 300 + Rs. 120) = Rs. 1,050,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Fixed OAR Rs. 80 per unit; 48,000 units produced; actual fixed overheads Rs. 4,000,000. In the absorption statement there is:",
+      "options": [
+        "Rs. 160,000 over-absorption",
+        "Rs. 160,000 under-absorption",
+        "Rs. 4,000,000 period charge",
+        "No adjustment required at all"
+      ],
+      "answer": 1,
+      "explanation": "Absorbed 48,000 units × Rs. 80 = Rs. 3,840,000; actual is Rs. 160,000 higher, so under-absorbed.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Under marginal costing, a sales commission of 4% of sales is:",
+      "options": [
+        "Included in inventory value",
+        "A fixed selling expense",
+        "Part of production overheads",
+        "Deducted before contribution"
+      ],
+      "answer": 3,
+      "explanation": "Commission varies with sales, so it is a variable selling cost deducted to arrive at contribution.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which is an assumption of marginal costing?",
+      "options": [
+        "Costs split into fixed and variable",
+        "Fixed costs vary with output",
+        "Selling price falls with volume",
+        "Inventory includes all overheads"
+      ],
+      "answer": 0,
+      "explanation": "Marginal costing assumes costs can be divided into fixed and variable elements.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Marginal profit Rs. 2,000,000. Opening inventory 1,000 units at fixed OAR Rs. 90; closing 1,500 units at fixed OAR Rs. 100. Absorption profit is:",
+      "options": [
+        "Rs. 1,940,000",
+        "Rs. 2,060,000",
+        "Rs. 2,150,000",
+        "Rs. 2,050,000"
+      ],
+      "answer": 1,
+      "explanation": "Rs. 2,000,000 + 1,500 units × Rs. 100 − 1,000 units × Rs. 90 = Rs. 2,060,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Over the whole life of a business, total profits under marginal and absorption costing are:",
+      "options": [
+        "Higher under absorption",
+        "Higher under marginal",
+        "Different by opening stock",
+        "The same in total"
+      ],
+      "answer": 3,
+      "explanation": "All fixed costs are eventually expensed, so total profits match over the life of the business.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Straight-line depreciation of factory machines is classified as:",
+      "options": [
+        "Variable production cost",
+        "Fixed selling expense",
+        "Fixed production overhead",
+        "Variable administration cost"
+      ],
+      "answer": 2,
+      "explanation": "It does not change with output and relates to production.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State four assumptions of marginal costing and one advantage of marginal costing for internal reporting.",
+      "model_answer": "1. Total costs can be split into **fixed** and **variable** elements.\n2. **Variable cost per unit** is constant within the relevant range.\n3. **Fixed costs** are constant in total within the relevant range.\n4. **Selling price** per unit is constant at all volumes considered.\n5. Advantage: profit moves with **sales**, so managers cannot raise profit simply by building inventory.",
+      "marking_points": [
+        {
+          "point": "Assumption 1",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 2",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 3",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 4",
+          "marks": 1
+        },
+        {
+          "point": "Advantage",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Huma Bags Limited: selling price Rs. 2,500; direct material Rs. 700; direct labour Rs. 400; variable production overheads Rs. 200 per unit; fixed production overheads budgeted and actual Rs. 6,000,000 for normal production of 12,000 units; delivery Rs. 100 per unit sold; fixed administration Rs. 2,500,000. In 2026: produced 12,000 units; sold 11,000 units; no opening inventory.\nPrepare profit statements under absorption and marginal costing and reconcile.",
+      "model_answer": "1. Variable production cost = Rs. 700 + Rs. 400 + Rs. 200 = **Rs. 1,300**; fixed OAR = Rs. 6,000,000 ÷ 12,000 units = **Rs. 500**; full cost **Rs. 1,800**.\n2. Closing inventory = **1,000 units**.\n3. Absorption: sales 11,000 units × Rs. 2,500 = Rs. 27,500,000; cost of sales 11,000 units × Rs. 1,800 = **Rs. 19,800,000**; gross profit **Rs. 7,700,000**.\n4. Less delivery 11,000 units × Rs. 100 = Rs. 1,100,000 and administration Rs. 2,500,000: net profit **Rs. 4,100,000**.\n5. Marginal: variable cost of sales 11,000 units × Rs. 1,300 = Rs. 14,300,000; delivery Rs. 1,100,000.\n6. Contribution = Rs. 27,500,000 − Rs. 14,300,000 − Rs. 1,100,000 = **Rs. 12,100,000**.\n7. Net profit = Rs. 12,100,000 − Rs. 6,000,000 − Rs. 2,500,000 = **Rs. 3,600,000**.\n8. Reconciliation: Rs. 3,600,000 + 1,000 units × Rs. 500 = **Rs. 4,100,000** ✓.",
+      "marking_points": [
+        {
+          "point": "Unit costs",
+          "marks": 1
+        },
+        {
+          "point": "Closing units",
+          "marks": 1
+        },
+        {
+          "point": "Absorption gross profit",
+          "marks": 1
+        },
+        {
+          "point": "Absorption net profit",
+          "marks": 1
+        },
+        {
+          "point": "Variable costs",
+          "marks": 1
+        },
+        {
+          "point": "Contribution",
+          "marks": 1
+        },
+        {
+          "point": "Marginal net profit",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A divisional manager's bonus is based on absorption costing profit. Explain how this could encourage undesirable behaviour, and how reporting on a marginal costing basis would help.",
+      "model_answer": "1. Under absorption costing, fixed production overheads are carried in **closing inventory**.\n2. Producing **more than is sold** raises closing inventory and defers fixed costs, so reported profit rises even if sales do not.\n3. This may lead to **excess inventory**, higher holding costs, obsolescence and cash tied up.\n4. It can **hide falling sales** from senior management.\n5. Under marginal costing, all fixed costs are charged in the period, so profit depends on **sales volume** only.\n6. Basing the bonus on marginal profit (or contribution) removes the incentive to over-produce and aligns rewards with sales performance.",
+      "marking_points": [
+        {
+          "point": "Fixed cost in inventory",
+          "marks": 1
+        },
+        {
+          "point": "Over-production effect",
+          "marks": 1
+        },
+        {
+          "point": "Costs of excess inventory",
+          "marks": 1
+        },
+        {
+          "point": "Hides poor sales",
+          "marks": 1
+        },
+        {
+          "point": "Marginal profit follows sales",
+          "marks": 1
+        },
+        {
+          "point": "Benefit for bonus",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between marginal and absorption costing?",
+    "Why do profits differ between the two methods?",
+    "How do I prepare the reconciliation?",
+    "Where does under-absorption go in the statements?",
+    "Is depreciation fixed or variable?",
+    "What are the assumptions of marginal costing?",
+    "Which method is required for financial statements?",
+    "How do I treat WIP in marginal costing statements?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: absorption versus marginal costing statements",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: marginal costing statements",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 13,
+      "what_was_tested": "Marginal costing profit and loss with WIP equivalent units and fixed/variable classification; 41% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q8",
+      "marks": 17,
+      "what_was_tested": "Marginal and absorption profit statements (15) and reconciliation (2); 54% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7",
+      "marks": 19,
+      "what_was_tested": "Budgeted marginal and absorption profit statements (17) and reconciliation (2); 56% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q8",
+      "marks": 17,
+      "what_was_tested": "Marginal costing assumptions (4), marginal and absorption profit statements (11) and reconciliation (2); 38% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Applied versus budgeted overheads and marginal-to-absorption profit reconciliation",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Autumn-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Equivalent units with WIP and marginal/absorption profit statements",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2019/CAF-3-CMA-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2019/CAF-3-CMA-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only sessions (Autumn 2020, Autumn 2019): marks are null.",
+    "Reference to IAS 2 reflects general knowledge of the standard; the standard itself was not opened for this file.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

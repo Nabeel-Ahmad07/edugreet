@@ -1,0 +1,513 @@
+{
+  "course_code": "CAF-03",
+  "course_name": "Data, Systems and Risks",
+  "education_scheme": "ICAP Education Scheme 2025 (syllabus effective from Spring 2027)",
+  "syllabus_url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+  "exam_format": {
+    "duration_minutes": 195,
+    "total_marks": 100,
+    "passing_marks": null,
+    "question_types": [
+      "Paper-based exam; all seven questions are compulsory (Spring 2026 and Autumn 2026 CAF 3 papers)",
+      "Section A, Question 1: fifteen multiple-choice questions of one mark each (15 marks)",
+      "Section A, Questions 2-3: structured written questions on data, databases and technologies (about 33-35 marks)",
+      "Section B, Questions 4-7: scenario-based questions applying knowledge to organisations (systems, ERP, cloud, risks, governance)",
+      "Examiners report weakest performance on scenario questions requiring application, and penalise repeated or generic points"
+    ]
+  },
+  "syllabus_sections": [
+    {
+      "section": "A",
+      "title": "Data",
+      "weight_percent": "35-45",
+      "learning_outcomes": [
+        "A.1 (P1/T1): Identify different types of data, their sources, and collection of data",
+        "A.2 (P2/T2): Discuss data governance, classification, and management practices, including data storage, integrity, security, and ethical considerations",
+        "A.3 (P2/T1): Understand the stages of data analytics (descriptive, diagnostic, predictive, and prescriptive) and their applications and implications",
+        "A.4 (P2/T2): Discuss Big Data, its characteristics, implications, and methods of collection and application",
+        "A.5 (P2/T2): Discuss database management, including database normalization, data warehousing, and the concepts of ETL (Extract, Transform, Load)",
+        "A.6 (P1/T1): Understand various database management systems, including Relational Database Management Systems (RDBMS), NoSQL, Object Databases, and Graph Databases"
+      ]
+    },
+    {
+      "section": "B",
+      "title": "Systems",
+      "weight_percent": "30-40",
+      "learning_outcomes": [
+        "B.1 (P2/T2): Describe the fundamental architecture of IT systems within an organization, including hardware, software, and networks",
+        "B.2 (P2/T2): Explain the roles and interactions of various IT system components and their impact on organizational efficiency and effectiveness",
+        "B.3 (P2/T2): Apply Information and Communication Technologies (ICT) to enhance the efficiency and effectiveness of an organization's systems",
+        "B.4 (P2/T2): Analyze the adequacy of systems, processes and controls for collecting, generating, storing, accessing, using, sharing, or reporting data and information",
+        "B.5 (P1/T1): Specify core features and components of ERP systems",
+        "B.6 (P1/T1): Specify the features, types and uses of cloud computing including cloud computing models",
+        "B.7 (P2/T2): Describe the frameworks and best practices for IT governance and management. Recommend on adequacy and improvement of ICT processes and controls including Return on Investment (ROI)",
+        "B.8 (P1/T1): Understand emerging technologies including, artificial intelligence, blockchain technology, fintech and Internet of Things and their potential impact on business systems",
+        "B.9 (P1/T1): Understand how AI techniques, such as machine learning and deep learning enhance data analytics and decision-making",
+        "B.10 (P1/T1): Identify the effect of digital disruption and technology developments on the accountancy profession and business"
+      ]
+    },
+    {
+      "section": "C",
+      "title": "Risks",
+      "weight_percent": "20-30",
+      "learning_outcomes": [
+        "C.1 (P2/T1): Discuss risks associated with IT environments including both physical and digital computing technologies",
+        "C.2 (P2/T2): Discuss cyber and information security risks",
+        "C.3 (P2/T2): Describe the IT General Controls for managing risks related to confidentiality, integrity and availability",
+        "C.4 (P2/T1): Explains how ICT supports the identification, reporting and management of risk in organization"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "CAF-03-T01",
+      "order": 1,
+      "section": "A",
+      "title": "Types, sources and collection of data",
+      "standards": [
+        "Syllabus A.1"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-03-T02",
+      "order": 2,
+      "section": "A",
+      "title": "Data governance and data classification",
+      "standards": [
+        "Syllabus A.2"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-03-T03",
+      "order": 3,
+      "section": "A",
+      "title": "Data storage, integrity, security and ethics",
+      "standards": [
+        "Syllabus A.2"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-03-T04",
+      "order": 4,
+      "section": "A",
+      "title": "Data analytics: stages, cycle and implications",
+      "standards": [
+        "Syllabus A.3"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-03-T05",
+      "order": 5,
+      "section": "A",
+      "title": "Big Data: characteristics, collection, challenges and uses",
+      "standards": [
+        "Syllabus A.4"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-03-T06",
+      "order": 6,
+      "section": "A",
+      "title": "Database management systems: components, architecture and ACID",
+      "standards": [
+        "Syllabus A.5",
+        "Syllabus A.6"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-03-T07",
+      "order": 7,
+      "section": "A",
+      "title": "Normalization, data warehousing and ETL",
+      "standards": [
+        "Syllabus A.5"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-03-T08",
+      "order": 8,
+      "section": "A",
+      "title": "Types of database: relational, NoSQL, object and graph",
+      "standards": [
+        "Syllabus A.6"
+      ],
+      "est_hours": 3
+    },
+    {
+      "topic_id": "CAF-03-T09",
+      "order": 9,
+      "section": "B",
+      "title": "IT architecture: hardware, software and networks",
+      "standards": [
+        "Syllabus B.1"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-03-T10",
+      "order": 10,
+      "section": "B",
+      "title": "System components, design, scalability and availability",
+      "standards": [
+        "Syllabus B.2"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-03-T11",
+      "order": 11,
+      "section": "B",
+      "title": "Applying ICT: automation, intelligent agents, extended reality and edge computing",
+      "standards": [
+        "Syllabus B.3"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-03-T12",
+      "order": 12,
+      "section": "B",
+      "title": "Adequacy of systems, processes and controls over data",
+      "standards": [
+        "Syllabus B.4"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-03-T13",
+      "order": 13,
+      "section": "B",
+      "title": "Enterprise resource planning systems",
+      "standards": [
+        "Syllabus B.5"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-03-T14",
+      "order": 14,
+      "section": "B",
+      "title": "Cloud computing: characteristics, service and deployment models",
+      "standards": [
+        "Syllabus B.6"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-03-T15",
+      "order": 15,
+      "section": "B",
+      "title": "IT governance and management frameworks and ICT return on investment",
+      "standards": [
+        "Syllabus B.7",
+        "COBIT (to the extent of the study text)"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-03-T16",
+      "order": 16,
+      "section": "B",
+      "title": "Emerging technologies: AI, blockchain, fintech and IoT",
+      "standards": [
+        "Syllabus B.8"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-03-T17",
+      "order": 17,
+      "section": "B",
+      "title": "Machine learning and deep learning in analytics",
+      "standards": [
+        "Syllabus B.9"
+      ],
+      "est_hours": 3
+    },
+    {
+      "topic_id": "CAF-03-T18",
+      "order": 18,
+      "section": "B",
+      "title": "Digital disruption and the accountancy profession",
+      "standards": [
+        "Syllabus B.10"
+      ],
+      "est_hours": 3
+    },
+    {
+      "topic_id": "CAF-03-T19",
+      "order": 19,
+      "section": "C",
+      "title": "Risks in IT environments: physical, digital, human and third-party",
+      "standards": [
+        "Syllabus C.1",
+        "ISO 27005 (to the extent of the study text)"
+      ],
+      "est_hours": 8
+    },
+    {
+      "topic_id": "CAF-03-T20",
+      "order": 20,
+      "section": "C",
+      "title": "Cyber and information security risks and defences",
+      "standards": [
+        "Syllabus C.2",
+        "ISO 27001 and 27002; PECA 2016; SECP cyber security guidelines (to the extent of the study text)"
+      ],
+      "est_hours": 10
+    },
+    {
+      "topic_id": "CAF-03-T21",
+      "order": 21,
+      "section": "C",
+      "title": "IT general controls",
+      "standards": [
+        "Syllabus C.3"
+      ],
+      "est_hours": 9
+    },
+    {
+      "topic_id": "CAF-03-T22",
+      "order": 22,
+      "section": "C",
+      "title": "ICT in risk identification, reporting and management",
+      "standards": [
+        "Syllabus C.4"
+      ],
+      "est_hours": 7
+    }
+  ],
+  "past_paper_analysis": [
+    {
+      "topic_id": "CAF-03-T01",
+      "sessions_tested": [
+        "Autumn 2026 Q1(i) (1 mark)",
+        "Autumn 2026 Q2(b) (4 marks)",
+        "Spring 2026 Q1(i) (1 mark)",
+        "Spring 2026 Q3(c) (4 marks)"
+      ],
+      "typical_marks": "4-4 marks for written questions; 1-mark MCQs",
+      "how_it_is_tested": "MCQs on classifying data (ordinal, continuous) and short written parts on structured/semi-structured/unstructured data (4 marks) and data collection considerations and ethics (4 marks). Examiners penalised missing JSON as semi-structured and ignoring privacy and transparency."
+    },
+    {
+      "topic_id": "CAF-03-T02",
+      "sessions_tested": [
+        "Autumn 2026 Q1(ii) (1 mark)",
+        "Spring 2026 Q1(ii) (1 mark)"
+      ],
+      "typical_marks": "1-mark MCQs",
+      "how_it_is_tested": "Tested through 1-mark MCQs on governance levels (tactical) and classification models (sensitivity-based) in 2026."
+    },
+    {
+      "topic_id": "CAF-03-T03",
+      "sessions_tested": [
+        "Autumn 2026 Q2(a) (8 marks)",
+        "Spring 2026 Q3(b) (5 marks)",
+        "Spring 2026 Q4(c) (5 marks)"
+      ],
+      "typical_marks": "5-8 marks for written questions",
+      "how_it_is_tested": "Data integrity types and controls for scenario issues (8 marks, 44% pass), data security practices (5 marks) and backup weaknesses within scenarios. Students wrongly treated all integrity issues as logical and omitted controls."
+    },
+    {
+      "topic_id": "CAF-03-T04",
+      "sessions_tested": [
+        "Autumn 2026 Q1(iii) (1 mark)",
+        "Spring 2026 Q1(iii) (1 mark)",
+        "Spring 2026 Q1(iv) (1 mark)",
+        "Spring 2026 Q1(vi) (1 mark)"
+      ],
+      "typical_marks": "1-mark MCQs",
+      "how_it_is_tested": "MCQs on the four analytics types, the analytics cycle (data cleaning) and implications; no long question in 2026."
+    },
+    {
+      "topic_id": "CAF-03-T05",
+      "sessions_tested": [
+        "Autumn 2026 Q1(iv) (1 mark)",
+        "Autumn 2026 Q5(b) (4 marks)",
+        "Spring 2026 Q1(v) (1 mark)",
+        "Spring 2026 Q2(b) (6 marks)"
+      ],
+      "typical_marks": "4-6 marks for written questions; 1-mark MCQs",
+      "how_it_is_tested": "MCQs on the Vs (velocity, veracity), Big Data challenges with solutions (6 marks, 28% pass) and collection methods (4 marks). Solutions and log files/IoT were commonly omitted."
+    },
+    {
+      "topic_id": "CAF-03-T06",
+      "sessions_tested": [
+        "Autumn 2026 Q1(vi) (1 mark)",
+        "Autumn 2026 Q1(vii) (1 mark)",
+        "Autumn 2026 Q3(a) (6 marks)",
+        "Spring 2026 Q2(a)(i) (6 marks)",
+        "Spring 2026 Q2(a)(ii) (6 marks)"
+      ],
+      "typical_marks": "6-6 marks for written questions; 1-mark MCQs",
+      "how_it_is_tested": "DBMS architecture levels with corrective actions (12 marks), data independence (6 marks, 20% pass), and MCQs on DBMS components and ACID. External and internal levels were often interchanged."
+    },
+    {
+      "topic_id": "CAF-03-T07",
+      "sessions_tested": [
+        "Autumn 2026 Q5(a)(i) (6 marks)",
+        "Autumn 2026 Q5(a)(ii) (4 marks)",
+        "Spring 2026 Q3(a) (6 marks)"
+      ],
+      "typical_marks": "4-6 marks for written questions",
+      "how_it_is_tested": "Normalization concept and 1NF-3NF rules (6 marks), normalizing given tables (6 marks) and ETL stages and importance (4 marks); pass rates around 64%."
+    },
+    {
+      "topic_id": "CAF-03-T08",
+      "sessions_tested": [],
+      "typical_marks": "Not found in the papers reviewed with marks",
+      "how_it_is_tested": "No specific 2026 question identified; expect MCQs or short explanations matching DBMS types to uses."
+    },
+    {
+      "topic_id": "CAF-03-T09",
+      "sessions_tested": [
+        "Spring 2026 Q4(a) (4 marks)",
+        "Spring 2026 Q4(b) (4 marks)"
+      ],
+      "typical_marks": "4-4 marks for written questions",
+      "how_it_is_tested": "System versus application software in a scenario and modular design advantages (4 marks each, Q4 pass rate 18%). Linux was misclassified by many."
+    },
+    {
+      "topic_id": "CAF-03-T10",
+      "sessions_tested": [
+        "Autumn 2026 Q6(a)(i) (5 marks)",
+        "Autumn 2026 Q6(a)(ii) (4 marks)",
+        "Spring 2026 Q4(c) (5 marks)"
+      ],
+      "typical_marks": "4-5 marks for written questions",
+      "how_it_is_tested": "Backup and failover weaknesses (5 marks), and vertical versus horizontal scaling for a ticketing platform (9 marks, 35% pass)."
+    },
+    {
+      "topic_id": "CAF-03-T11",
+      "sessions_tested": [
+        "Autumn 2026 Q1(viii) (1 mark)",
+        "Autumn 2026 Q1(ix) (1 mark)",
+        "Autumn 2026 Q3(b)(i) (5 marks)",
+        "Autumn 2026 Q3(b)(ii) (5 marks)",
+        "Spring 2026 Q5(b) (4 marks)"
+      ],
+      "typical_marks": "4-5 marks for written questions; 1-mark MCQs",
+      "how_it_is_tested": "VR benefits and challenges (4 marks), RPA features (5 marks), intelligent agent types (5 marks, Q3 pass 20%), and MCQs on AR and edge computing."
+    },
+    {
+      "topic_id": "CAF-03-T12",
+      "sessions_tested": [
+        "Autumn 2026 Q7 (6 marks)"
+      ],
+      "typical_marks": "6-6 marks for written questions",
+      "how_it_is_tested": "Scenario question requiring distinct ICT process and control improvements linked to issues (6 marks, 10% pass in Autumn 2026)."
+    },
+    {
+      "topic_id": "CAF-03-T13",
+      "sessions_tested": [
+        "Autumn 2026 Q1(v) (1 mark)",
+        "Spring 2026 Q5(a) (6 marks)"
+      ],
+      "typical_marks": "6-6 marks for written questions; 1-mark MCQs",
+      "how_it_is_tested": "Distinct features of on-premise, cloud and hybrid ERP (6 marks, 32% pass) and an MCQ on ERP statements."
+    },
+    {
+      "topic_id": "CAF-03-T14",
+      "sessions_tested": [
+        "Autumn 2026 Q6(b) (6 marks)",
+        "Spring 2026 Q1(vii) (1 mark)",
+        "Spring 2026 Q1(viii) (1 mark)",
+        "Spring 2026 Q1(ix) (1 mark)"
+      ],
+      "typical_marks": "6-6 marks for written questions; 1-mark MCQs",
+      "how_it_is_tested": "MCQs on IaaS, private cloud and broad network access, and selecting service models for three organisations (6 marks, 35% pass)."
+    },
+    {
+      "topic_id": "CAF-03-T15",
+      "sessions_tested": [
+        "Autumn 2026 Q1(x) (1 mark)",
+        "Autumn 2026 Q3(c) (5 marks)",
+        "Autumn 2026 Q7 (6 marks)",
+        "Spring 2026 Q7 (5 marks)"
+      ],
+      "typical_marks": "5-6 marks for written questions; 1-mark MCQs",
+      "how_it_is_tested": "IT governance best practices linked to weaknesses (5 marks, 15% pass), ROI factors for ERP (5 marks, 20% pass), ICT improvements (6 marks) and an ITIL MCQ."
+    },
+    {
+      "topic_id": "CAF-03-T16",
+      "sessions_tested": [
+        "Spring 2026 Q1(x) (1 mark)",
+        "Spring 2026 Q1(xi) (1 mark)"
+      ],
+      "typical_marks": "1-mark MCQs",
+      "how_it_is_tested": "MCQs on blockchain components and DAG in Spring 2026."
+    },
+    {
+      "topic_id": "CAF-03-T17",
+      "sessions_tested": [
+        "Spring 2026 Q5(c) (5 marks)"
+      ],
+      "typical_marks": "5-5 marks for written questions",
+      "how_it_is_tested": "How neural networks learn (backpropagation) and types of neural networks (5 marks, Q5 pass 32%)."
+    },
+    {
+      "topic_id": "CAF-03-T18",
+      "sessions_tested": [],
+      "typical_marks": "Not found in the papers reviewed with marks",
+      "how_it_is_tested": "No specific 2026 question identified; expect MCQs or short explanations."
+    },
+    {
+      "topic_id": "CAF-03-T19",
+      "sessions_tested": [
+        "Autumn 2026 Q4(a) (6 marks)",
+        "Autumn 2026 Q4(b) (6 marks)",
+        "Autumn 2026 Q4(c) (5 marks)",
+        "Spring 2026 Q6(a) (7 marks)"
+      ],
+      "typical_marks": "5-7 marks for written questions",
+      "how_it_is_tested": "Classifying incidents as digital, human or physical with mitigations (7 marks, 24% pass) and IoT, AI and outsourcing risks with mitigations (17 marks, Q4 pass 25%)."
+    },
+    {
+      "topic_id": "CAF-03-T20",
+      "sessions_tested": [
+        "Autumn 2026 Q1(xiv) (1 mark)",
+        "Spring 2026 Q6(b) (7 marks)",
+        "Spring 2026 Q6(c) (5 marks)"
+      ],
+      "typical_marks": "5-7 marks for written questions; 1-mark MCQs",
+      "how_it_is_tested": "Layered security and proactive defences (7 marks), cyber workforce measures (5 marks) and a social engineering MCQ."
+    },
+    {
+      "topic_id": "CAF-03-T21",
+      "sessions_tested": [
+        "Autumn 2026 Q1(xi) (1 mark)",
+        "Autumn 2026 Q1(xv) (1 mark)",
+        "Spring 2026 Q1(xii) (1 mark)",
+        "Spring 2026 Q1(xiii) (1 mark)",
+        "Spring 2026 Q1(xiv) (1 mark)"
+      ],
+      "typical_marks": "1-mark MCQs",
+      "how_it_is_tested": "Five MCQs across 2026 on ITGC categories (change management, program development, operations, privileged access) and an ITGC statement."
+    },
+    {
+      "topic_id": "CAF-03-T22",
+      "sessions_tested": [
+        "Autumn 2026 Q1(xii) (1 mark)",
+        "Autumn 2026 Q1(xiii) (1 mark)",
+        "Spring 2026 Q1(xv) (1 mark)"
+      ],
+      "typical_marks": "1-mark MCQs",
+      "how_it_is_tested": "MCQs on automated risk scanners and centralised risk repositories."
+    }
+  ],
+  "unverified": [
+    "Passing marks: not stated in the syllabus pages read. The study text, model paper and suggested answers are behind the ICAP student login and were not read.",
+    "Exam format is taken from the Spring 2026 and Autumn 2026 CAF 3 papers (100 marks, 3 hours 15 minutes including 15 minutes' reading time, seven compulsory questions, Q1 of fifteen 1-mark MCQs). It is not confirmed for Spring 2027.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments describe it as the inaugural session. No previous-scheme CAF paper covers this subject, so the analysis uses only the two 2026 sessions. (The previous scheme's CAF-3 was Cost and Management Accounting, which moved to CAF 5.)",
+    "Papers and examiners' comments for Spring and Autumn 2026 were opened by direct file URL on 20 December 2026. Pass rates quoted are for whole questions, from the examiners' comments.",
+    "Topic hours are my own allocation within the syllabus ranges (A 42 h, B 44 h, C 34 h; total 120 h).",
+    "The frameworks and regulations listed in the syllabus (COBIT, ISO 27005, ISO 27001/27002, SBP Enterprise Technology Governance and Risk Management Framework, SECP Guidelines for Cyber Security, PECA 2016, cyber security policy of Pakistan, Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, which was not available; they are described from general knowledge and their texts were not opened. No Act section numbers, tax year or accounting standard are relied on."
+  ]
+}

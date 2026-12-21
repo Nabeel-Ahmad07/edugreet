@@ -1,0 +1,598 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T24",
+  "order": 24,
+  "section": "F",
+  "title": "Directors: eligibility, election, term and removal",
+  "standards": [
+    "Companies Act, 2017: sections 153 to 168"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "F.2 (P2/T2): Discuss the provisions of law relating to directors and chief executive"
+  ],
+  "summary": "This chapter covers sections 153 to 168 of the Companies Act, 2017: ineligibility of directors, minimum numbers and directorship limits, corporate governance framework, first directors and retirement, election by cumulative voting, challenges to elections, term and casual vacancies, fresh elections, removal, nominee and independent directors, consent to act and validity of acts.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Who may be a director (section 153)",
+      "content": "The syllabus asks students to **discuss the provisions of law relating to directors and chief executive** (F.2). This chapter covers sections 153 to 168 of the Companies Act, 2017.\n\n**Section 153 – ineligibility.** A person may not become a director if he:\n\n1. is a **minor**;\n2. is of **unsound mind**;\n3. has **applied to be adjudicated an insolvent** and the application is pending, or is an **undischarged insolvent**;\n4. has been **convicted** of an offence involving **moral turpitude**;\n5. is **debarred** from being a director under the Act;\n6. has been declared by the Court under section 212 to be **lacking fiduciary behaviour** within the preceding **five years**;\n7. does not hold a **National Tax Number** (unless exempted by the Commission); or\n8. is **not a member** of the company.\n\n**Exceptions to the membership requirement:** a person **representing a member that is not a natural person** (for example a company), a **whole-time director** who is an employee, the **chief executive**, or a person **representing a creditor or other special interest** under a contract.\n\n**Listed companies only:** a person declared a **defaulter** of a loan from a financial institution, or engaged in **brokerage business** (or the spouse, sponsor-director or officer of a corporate brokerage house), is also ineligible.\n\n**Spring 2026 Q6(b)** (3 marks, 47% pass for Q6): a non-member may be a director if representing a **member that is not a natural person**, or a **creditor or special interest** under a contract.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Number of directors and directorships (sections 154 to 156)",
+      "content": "**Section 154 – minimum number of directors**\n\n| Company | Minimum |\n|---|---|\n| Single member company | **1** |\n| Other private company | **2** |\n| Public unlisted company | **3** |\n| Listed company | **7** |\n\nPublic interest companies may have to meet higher requirements as specified.\n\n**Section 155 – limit on directorships**\n\n- No person may be a director (including an **alternate director**) of more than the **specified number** of companies at the same time. Directorships of a **listed subsidiary** are not counted.\n- A person who held more than **seven** directorships when the Act commenced had **one year** to comply.\n- A **casual vacancy** on the board of a **listed company** must be filled by the directors **at the earliest but within 90 days**.\n\n**Section 156.** The Commission may provide a framework for **corporate governance** (the Code of Corporate Governance) for companies or classes of companies.\n\n**Casual vacancies generally (section 161(2)).** In any company, the directors may fill a casual vacancy; the new director holds office for the **remainder of the term** of the director he replaces.\n\n**Spring 2026 Q1(xv)** (2 marks) tested a casual vacancy on the death of a director in a public unlisted company.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "First directors and retirement (sections 157 and 158)",
+      "content": "**Section 157 – first directors**\n\n- The **number and names** of the first directors are determined by the **subscribers** to the memorandum, and their particulars are filed with the incorporation documents.\n- Members may **increase** the number by appointing **additional directors** in general meeting.\n- First directors hold office **until the election of directors at the first AGM**.\n\n**Section 158 – retirement**\n\n- All directors **retire** on the date of the **first AGM** (first directors) or on **expiry of their term** under section 161 (later directors).\n- Retiring directors **continue to perform their functions** until their **successors are elected**.\n- The directors must take **immediate steps** to hold the election.\n\n**Example.** Lotus Limited was incorporated on 1 March 2027 with three first directors named by the subscribers. Its first AGM is on 20 June 2028 (within 16 months). The first directors retire at that AGM, but they continue to act until the new directors are elected at that meeting.\n\n**Autumn 2026 Q1(x)** (1 mark) tested statements about the tenure of first directors.",
+      "source_ids": [
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Election by cumulative voting (section 159)",
+      "content": "**Section 159 – procedure**\n\n1. The directors **fix the number** of directors to be elected at least **35 days** before convening the meeting; this may not be changed except with the approval of the general meeting.\n2. The notice of the meeting states the **number to be elected** and the names of **retiring directors**.\n3. A person wishing to contest (including a retiring director) files a **notice of intention** at least **14 days** before the meeting; he may withdraw before the election.\n4. The company sends the list of candidates to members at least **7 days** before the meeting (a listed company also publishes it in English and Urdu newspapers).\n5. Election is by **cumulative voting**: each member has votes equal to **voting shares held × number of directors to be elected**, and may give all his votes to **one candidate** or divide them.\n6. Candidates with the **highest votes** are elected in that order. If the number of candidates does not exceed the number to be elected, they are elected **unopposed**.\n\n**Cumulative voting example.** Seven directors are to be elected; a member holds 100,000 shares, giving 100,000 × 7 = 700,000 votes. He can give all 700,000 to one candidate, which helps minority members secure board representation.\n\n**Autumn 2026 Q1(xi)** (1.5 marks) tested cumulative voting with seven candidates for five seats.",
+      "source_ids": [
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Challenging elections, term and fresh elections (sections 160 to 162)",
+      "content": "**Section 160.** Members holding **10% of voting power** may apply to the **Court within 30 days** of the election to declare the election of all or any directors **invalid** for **material irregularity** in holding the election.\n\n**Section 161 – term**\n\n- A director elected under section 159 or 162 holds office for **three years**, unless he resigns, becomes disqualified, vacates office due to a fresh election, or otherwise ceases to hold office.\n- A **guarantee company without share capital** may provide a shorter term in its articles.\n- **Casual vacancies** may be filled by the directors for the **remainder of the term**.\n\n**Section 162 – fresh election.** A member who, after an election, acquires the **shareholding needed to get himself elected** may require the company to hold a **fresh election** under section 159. The **number of directors** fixed at the previous election may **not be decreased**. A listed company follows the procedure specified by the Commission.\n\n**Required shareholding (illustration).** With 10,000,000 voting shares and 5 directors to be elected, total votes = 50,000,000. A candidate is certain of election with more than 50,000,000 ÷ (5 + 1) votes, i.e. more than about 8,333,334 votes, which needs about 1,666,667 shares (16.7%) voting cumulatively. This formula is a common working method, not wording from the Act.\n\n**Autumn 2021 Q9(a)** (old course, comments only) asked who was eligible to demand a fresh election.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Removal, nominee directors and other rules (sections 163 to 168)",
+      "content": "**Section 163 – removal.** A company may remove a director by **resolution in general meeting**. To protect minority-elected directors, the resolution is **not passed** if the votes **against** it are equal to or more than:\n\n- (a) for directors appointed under sections 157, 161 or 162 or elected **unopposed**: the **total votes** (computed under section 159(5)) **divided by the number of directors**; or\n- (b) for directors elected by cumulative voting: the **minimum votes cast for the election of a director** at the last election.\n\n**Section 164 – nominee directors.** A company may have directors **nominated by creditors** or other **special interests** under contractual arrangements; Government-owned bodies may nominate directors where they have invested or extended credit.\n\n**Section 165.** Sections 158, 159, 161, 162 and 163 do **not apply** to such nominee directors.\n\n**Section 166.** **Independent directors** required by law must be selected from a **databank** maintained by a body notified by the Commission.\n\n**Section 167.** A person must file his **written consent** to act as director.\n\n**Section 168.** Acts of a director are **valid** despite a later-discovered **defect in appointment, disqualification or cessation**; but once the defect is known, he must stop acting.\n\n**Removal example.** Total votes 6,000,000 (computed under section 159(5)); board of 6 elected unopposed. Threshold: 6,000,000 ÷ 6 = 1,000,000. If 1,000,000 or more votes are cast against removal, the director stays.",
+      "source_ids": [
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Ineligible person",
+      "definition": "A person barred from being a director under section 153."
+    },
+    {
+      "term": "Non-member director",
+      "definition": "A director who is not a member, allowed only in listed exceptions."
+    },
+    {
+      "term": "Casual vacancy",
+      "definition": "A vacancy arising between elections, filled by the directors for the remaining term."
+    },
+    {
+      "term": "Cumulative voting",
+      "definition": "Votes equal to shares × directors to be elected, which may be concentrated on one candidate."
+    },
+    {
+      "term": "Fresh election",
+      "definition": "A new election required by a member who acquires enough shares to be elected."
+    },
+    {
+      "term": "Nominee director",
+      "definition": "A director nominated by a creditor or special interest under contract."
+    },
+    {
+      "term": "Independent director",
+      "definition": "A director selected from a notified databank who is independent of management."
+    },
+    {
+      "term": "Alternate director",
+      "definition": "A person acting for a director, counted in the directorship limit."
+    },
+    {
+      "term": "Unopposed election",
+      "definition": "An election where candidates do not exceed the seats."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Minimum directors",
+      "content": "SMC 1; private 2; public unlisted 3; listed 7",
+      "when_to_use": "Section 154."
+    },
+    {
+      "name": "Cumulative votes",
+      "content": "Member's votes = Voting shares × Directors to be elected",
+      "when_to_use": "Section 159."
+    },
+    {
+      "name": "Election timetable",
+      "content": "Number fixed ≥35 days before; candidate notice ≥14 days; list to members ≥7 days",
+      "when_to_use": "Section 159."
+    },
+    {
+      "name": "Removal threshold (unopposed)",
+      "content": "Votes against ≥ Total votes ÷ Number of directors → removal fails",
+      "when_to_use": "Section 163(a)."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Which of these can be appointed directors of Faraz Limited (listed)? (a) Ghazala, 17 years old and a member. (b) Hassan, not a member, representing Indus Holdings Limited, a corporate member. (c) Imtiaz, a member, convicted of fraud two years ago. (d) Javeria, a member, declared a defaulter by a bank.",
+      "solution_steps": [
+        "(a) A minor is ineligible (section 153).",
+        "(b) Hassan is not a member but represents a member that is not a natural person, which is an exception; he can be appointed if otherwise eligible.",
+        "(c) Fraud involves moral turpitude, so Imtiaz is ineligible.",
+        "(d) A declared loan defaulter is ineligible to be a director of a listed company."
+      ],
+      "final_answer": "Only Hassan can be appointed.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Kashmir Foods Limited is electing 5 directors. Total voting shares: 1,000,000. Leena holds 200,000 shares and wants to secure one seat. Six candidates contest. The other members (800,000 shares) spread their votes evenly over five other candidates.\nHow many votes does Leena have and can she secure a seat by voting for herself?",
+      "solution_steps": [
+        "Leena's votes: 200,000 shares × 5 directors = 1,000,000 votes (section 159).",
+        "Other members' votes: 800,000 shares × 5 directors = 4,000,000 votes, spread evenly over five candidates: 4,000,000 ÷ 5 = 800,000 votes each.",
+        "If Leena gives all 1,000,000 votes to herself, she has more than each of the other candidates (800,000 votes).",
+        "The five candidates with the highest votes are elected, so Leena wins a seat (and comes first).",
+        "This shows how cumulative voting helps a 20% holder secure representation."
+      ],
+      "final_answer": "Leena has 1,000,000 votes and is elected by concentrating them on herself.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Mumtaz Limited's board of 7 was elected by cumulative voting; the lowest successful candidate received 2,100,000 votes. Members propose to remove director Nabeel. At the EOGM, 9,500,000 votes are cast for removal and 2,300,000 against. Separately, the company's lender, Orient Bank, has a nominee director whom members also wish to remove.\nAdvise.",
+      "solution_steps": [
+        "A director elected by cumulative voting cannot be removed if the votes against the resolution are equal to or more than the minimum votes cast for a successful candidate at the last election (section 163(b)).",
+        "Minimum votes at the last election: 2,100,000; votes against removal: 2,300,000, which exceeds 2,100,000.",
+        "The resolution is therefore not passed, even though a large majority (9,500,000 votes) supported it.",
+        "Section 163 does not apply to directors nominated by creditors under contract (section 165); Orient Bank's nominee is removed or replaced under the loan agreement, not by members' resolution.",
+        "Members could instead seek a fresh election if a member acquires the requisite shareholding (section 162), or challenge any irregular election within 30 days (section 160)."
+      ],
+      "final_answer": "Nabeel stays (2,300,000 ≥ 2,100,000); the bank's nominee is governed by the contract.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Thinking every director must be a member.",
+      "correct_way": "Representatives of corporate members, whole-time directors, the CEO and creditor nominees are exceptions."
+    },
+    {
+      "mistake": "Using 3 as the minimum for listed companies.",
+      "correct_way": "Listed companies need at least 7 directors."
+    },
+    {
+      "mistake": "Forgetting to multiply shares by seats in cumulative voting.",
+      "correct_way": "Votes = shares × directors to be elected."
+    },
+    {
+      "mistake": "Removing a director by simple majority regardless of votes against.",
+      "correct_way": "Section 163 thresholds can block removal."
+    },
+    {
+      "mistake": "Applying section 163 to nominee directors.",
+      "correct_way": "Section 165 excludes them."
+    },
+    {
+      "mistake": "Missing the 30-day limit to challenge an election.",
+      "correct_way": "Apply to the Court within 30 days."
+    }
+  ],
+  "exam_tips": [
+    "List ineligibility grounds, then check exceptions to the membership rule.",
+    "Show cumulative voting and removal threshold calculations in votes.",
+    "Use the election timetable: 35, 14 and 7 days.",
+    "Distinguish listed and other companies for casual vacancies."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The minimum number of directors of a listed company is:",
+      "options": [
+        "3",
+        "7",
+        "5",
+        "2"
+      ],
+      "answer": 1,
+      "explanation": "Section 154.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A director elected under section 159 holds office for:",
+      "options": [
+        "Three years",
+        "One year",
+        "Five years",
+        "Until removed"
+      ],
+      "answer": 0,
+      "explanation": "Section 161.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which person is ineligible to be a director?",
+      "options": [
+        "A corporate member's representative",
+        "A whole-time employee director",
+        "An undischarged insolvent",
+        "The chief executive"
+      ],
+      "answer": 2,
+      "explanation": "Section 153.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "First directors hold office until:",
+      "options": [
+        "One year after incorporation",
+        "Removed by the registrar",
+        "Three years expire",
+        "Election at the first AGM"
+      ],
+      "answer": 3,
+      "explanation": "Section 157.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A member with 30,000 shares, where 6 directors are to be elected, has:",
+      "options": [
+        "30,000 votes",
+        "180,000 votes",
+        "5,000 votes",
+        "36,000 votes"
+      ],
+      "answer": 1,
+      "explanation": "30,000 × 6 = 180,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A candidate must give notice of intention to contest at least:",
+      "options": [
+        "14 days before the meeting",
+        "7 days before",
+        "21 days before",
+        "35 days before"
+      ],
+      "answer": 0,
+      "explanation": "Section 159.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A casual vacancy on a listed company's board must be filled within:",
+      "options": [
+        "30 days",
+        "60 days",
+        "90 days",
+        "120 days"
+      ],
+      "answer": 2,
+      "explanation": "Section 155(3).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An election may be challenged in Court by members with voting power of at least:",
+      "options": [
+        "5% within 14 days",
+        "25% within 60 days",
+        "51% within 90 days",
+        "10% within 30 days"
+      ],
+      "answer": 3,
+      "explanation": "Section 160.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Sections 158 to 163 do not apply to directors nominated by:",
+      "options": [
+        "Members",
+        "Creditors under contract",
+        "The board",
+        "The chief executive"
+      ],
+      "answer": 1,
+      "explanation": "Section 165.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Total votes 4,200,000; 7 directors elected unopposed. Removal fails if votes against are at least:",
+      "options": [
+        "600,000",
+        "420,000",
+        "700,000",
+        "4,200,000"
+      ],
+      "answer": 0,
+      "explanation": "4,200,000 ÷ 7 = 600,000.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "On a fresh election under section 162, the number of directors:",
+      "options": [
+        "May be reduced by members",
+        "Is fixed by the registrar",
+        "Cannot be decreased",
+        "Must be doubled"
+      ],
+      "answer": 2,
+      "explanation": "Section 162 proviso.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Acts of a director later found disqualified are:",
+      "options": [
+        "Void from the start",
+        "Voidable by members",
+        "Valid only if ratified",
+        "Valid until the defect is known"
+      ],
+      "answer": 3,
+      "explanation": "Section 168.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State five grounds on which a person is ineligible to be appointed a director under section 153.",
+      "model_answer": "1. He is a **minor**.\n2. He is of **unsound mind**.\n3. He is an **undischarged insolvent** or has a pending application to be adjudicated insolvent.\n4. He has been **convicted** of an offence involving **moral turpitude**.\n5. He is **not a member** (subject to exceptions), lacks an **NTN**, or was declared lacking fiduciary behaviour within five years.",
+      "marking_points": [
+        {
+          "point": "Minor",
+          "marks": 1
+        },
+        {
+          "point": "Unsound mind",
+          "marks": 1
+        },
+        {
+          "point": "Insolvent",
+          "marks": 1
+        },
+        {
+          "point": "Moral turpitude",
+          "marks": 1
+        },
+        {
+          "point": "Member/NTN/other",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain the procedure for the election of directors under section 159.",
+      "model_answer": "1. Directors **fix the number** to be elected at least **35 days** before convening the meeting; change needs GM approval.\n2. The notice states the **number** to be elected and the **retiring directors**.\n3. Candidates file **notice of intention** at least **14 days** before the meeting.\n4. The list of candidates is sent to members at least **7 days** before (listed: also in newspapers).\n5. Each member has votes = **shares × directors to be elected**, given to one or divided (**cumulative voting**).\n6. Candidates with **highest votes** are elected; if candidates do not exceed seats, they are elected **unopposed**.",
+      "marking_points": [
+        {
+          "point": "35 days",
+          "marks": 1
+        },
+        {
+          "point": "Notice",
+          "marks": 1
+        },
+        {
+          "point": "14 days",
+          "marks": 1
+        },
+        {
+          "point": "7 days",
+          "marks": 1
+        },
+        {
+          "point": "Cumulative voting",
+          "marks": 1
+        },
+        {
+          "point": "Result",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Pioneer Limited's six directors were elected unopposed. Total votes computed under section 159(5) are 9,000,000. Members propose to remove director Qasim; at the EOGM, 5,800,000 votes are cast for and 1,600,000 against. Advise, and state what would change if Qasim had been elected by cumulative voting with the lowest successful candidate receiving 1,400,000 votes.",
+      "model_answer": "1. A director may be removed by **resolution in general meeting** (section 163).\n2. For directors elected **unopposed**, removal fails if votes against are at least **total votes ÷ number of directors**.\n3. Threshold: 9,000,000 ÷ 6 = **1,500,000 votes**.\n4. Votes against: **1,600,000**, which exceeds 1,500,000, so the resolution **fails** and Qasim remains.\n5. If elected by cumulative voting, the threshold is the **minimum votes cast for a successful candidate**: **1,400,000**.\n6. 1,600,000 votes against still exceed 1,400,000, so the result is the **same**: Qasim stays.",
+      "marking_points": [
+        {
+          "point": "Rule",
+          "marks": 1
+        },
+        {
+          "point": "Unopposed test",
+          "marks": 1
+        },
+        {
+          "point": "Threshold",
+          "marks": 1
+        },
+        {
+          "point": "Result",
+          "marks": 1
+        },
+        {
+          "point": "Cumulative test",
+          "marks": 1
+        },
+        {
+          "point": "Alternative result",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Who can't be a director?",
+    "Does a director have to be a shareholder?",
+    "How many directors must a company have?",
+    "How long does a director stay in office?",
+    "How does cumulative voting work?",
+    "Can a new big shareholder force a fresh election?",
+    "How can members remove a director?",
+    "Can a bank appoint a director to our board?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(x)",
+      "marks": 1,
+      "what_was_tested": "MCQ: first directors' tenure",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(xi)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: election of directors by cumulative voting, seven candidates for five seats",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(b)",
+      "marks": 3,
+      "what_was_tested": "Non-member eligible to be a director (Q6 pass rate 47%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(xv)",
+      "marks": 2,
+      "what_was_tested": "MCQ: casual vacancy on the death of a director in a public unlisted company",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q9(a)",
+      "marks": null,
+      "what_was_tested": "Eligibility to demand a fresh election of the board",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q6(b)",
+      "marks": null,
+      "what_was_tested": "Election of directors",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Companies Act, 2017 (XIX of 2017), consolidated version updated 18 August 2022",
+      "publisher": "SECP",
+      "url": "https://www.secp.gov.pk/document/the-companies-act-2017-updated-18-aug-2022/?wpdmdl=45422",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The specified maximum number of directorships under section 155 was not checked.",
+    "The formula for the shareholding needed to secure a seat is a working method, not part of the Act.",
+    "Autumn 2026 Q1(xv) on alternate directors is not listed because the governing provision was not identified in the syllabus list.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

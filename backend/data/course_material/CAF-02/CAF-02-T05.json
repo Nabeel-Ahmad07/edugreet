@@ -1,0 +1,700 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T05",
+  "order": 5,
+  "section": "B",
+  "title": "Income from salary I: salary, allowances and perquisites",
+  "standards": [
+    "Syllabus B.b.1"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources"
+  ],
+  "summary": "This chapter covers income from salary: what section 12 includes, taxable and exempt allowances, reimbursements, valuation of perquisites (accommodation, vehicles, utilities, assistants, loans and waivers), tax borne by the employer, the tax year 2027 salaried rate table and a full computation format.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What is chargeable as salary",
+      "content": "**Section 12(1)** charges to tax under the head **Salary** any amount received by an employee from any employment, whether of a revenue or capital nature. **Section 12(2)** lists what salary includes:\n\n- pay, wages, **leave pay**, payment in lieu of leave, **overtime**, **bonus**, commission, fees, gratuity or work condition supplements (such as unpleasant or dangerous working conditions);\n- **perquisites** – benefits provided by the employer, valued under section 13;\n- **allowances**, including cost of living, subsistence, rent, utilities, education, entertainment or travel allowance, except an allowance **solely expended in the performance of the employee's duties** (a fixed monthly or percentage allowance does not qualify for this exclusion);\n- **reimbursement** of the employee's own expenditure, except expenditure incurred on behalf of the employer in the performance of duties;\n- amounts received on **joining**, on changes in terms, or on **termination**, including compensation for redundancy and golden handshakes;\n- amounts from **provident or other funds**, to the extent they are not a repayment of the employee's own contributions that were not deductible;\n- amounts for a **restrictive covenant**;\n- **pension or annuity** and amounts under **employee share schemes** (section 14).\n\n**Section 12(5)** – salary includes amounts received from the employer, an **associate** of the employer, or a third party under an arrangement with the employer, and amounts relating to past, present or prospective employment.\n\n**Section 12(4)** – **no deduction** is allowed against salary income. Expenses an employee incurs personally to earn salary are not deductible.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Allowances and reimbursements",
+      "content": "**Allowances** are fixed cash amounts paid in addition to basic salary. They are fully taxable unless a specific exemption applies.\n\n| Item | Treatment |\n|---|---|\n| House rent allowance | Taxable |\n| Utilities allowance | Taxable |\n| Conveyance / fuel allowance (fixed) | Taxable |\n| Entertainment allowance (fixed) | Taxable |\n| Overtime and bonus | Taxable |\n| **Medical allowance** | Exempt up to **10% of basic salary** if the employer does not also provide free medical treatment, hospitalisation or reimbursement (Second Schedule); excess taxable |\n| **Medical reimbursement** or free treatment under terms of employment | Exempt (supported by hospital bills) |\n| Special allowance actually spent on official duties | Not salary |\n\n**Reimbursements.** If the employer reimburses an amount the employee spent **personally** – such as children's school fees, a personal utility bill or club membership – the reimbursement is **taxable**. Reimbursement of **official** expenses (business travel, client entertainment) is not salary.\n\n**Examiners' observations**\n\n- In the old Autumn 2024 paper students applied the 10% medical allowance exemption incorrectly or forgot that it is lost where free hospitalisation is also provided.\n- In the old Autumn 2025 paper reimbursement of a child's school fee was wrongly treated as exempt; it is taxable salary, and the separate education deductible allowance (section 60D) does not exempt it.\n\n**Example.** Basic salary Rs. 2,400,000 and medical allowance Rs. 300,000, with no other medical facility. Exempt = 10% × Rs. 2,400,000 = Rs. 240,000; taxable medical allowance = Rs. 300,000 − Rs. 240,000 = Rs. 60,000.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9",
+        "R13"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Perquisites: accommodation and motor vehicles",
+      "content": "**Perquisites** are non-cash benefits. Section 13 and the Income Tax Rules prescribe their values.\n\n**Accommodation (section 13(12) and Rule 4).** Where an employer provides rent-free accommodation, the amount added to salary is the **higher of**:\n\n- the fair market rent of the accommodation (the rent the employer would have paid); and\n- **45% of basic salary** (or of the minimum of the time scale, where applicable),\n\nless any rent paid by the employee. If the employer pays the employee's own rent or provides a house rent allowance, the amount paid is taxable in full.\n\nThe Spring 2026 and Autumn 2026 examiners stressed the comparison with 45% of basic salary; in the old Spring 2025 paper many students wrongly applied the **lower** of the two amounts.\n\n**Furnished accommodation and maintenance.** Furniture and maintenance paid by the employer are additional benefits; reimbursed maintenance was added to salary in the Spring 2026 marking.\n\n**Motor vehicle (section 13(3) and Rule 5).** Where the employer provides a vehicle:\n\n- used **partly for private and partly for business** purposes: **5%** of the cost to the employer (or of the fair market value at the start of a lease, for leased vehicles);\n- used **only for private** purposes: **10%** of that amount;\n\nreduced by any amount the employee pays for its use. No addition is made for a vehicle used solely for business.\n\n**Example.** A car costing Rs. 8,000,000 is used for both purposes; the employee pays Rs. 100,000 a year. Perquisite = 5% × Rs. 8,000,000 − Rs. 100,000 = Rs. 300,000.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R17",
+        "R15",
+        "R11"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Perquisites: utilities, assistants, loans and waivers",
+      "content": "**Utilities (section 13(6)).** Electricity, gas, water and telephone provided by the employer: **fair market value** less any payment by the employee. Some utilities are partly exempt under the Second Schedule only where specified; otherwise they are taxable.\n\n**Domestic assistants (section 13(5)).** Housekeeper, driver, gardener or other assistant: **total salary paid** to the assistant less any payment by the employee.\n\n**Concessional loans (section 13(7)).** Where the employer gives a loan:\n\n- interest-free: benefit = loan × **benchmark rate**;\n- at a lower rate: benefit = difference between the benchmark rate and the rate charged.\n\nThe benchmark rate rose by 1% a year from 5% in tax year 2003 to a **maximum of 10%**, which applies now. **Loans not exceeding Rs. 1,000,000** are excluded. Under section 13(8), if the employee uses the loan to acquire an **income-producing asset** (for example a property he lets), he is treated as paying profit at the benchmark rate, which is deductible against that income.\n\n**Waivers (section 13(9)).** If the employer waives a loan owed by the employee, the **amount waived** is salary. **Section 13(10)** – an employee's obligation paid by the employer is salary.\n\n**Transfer of property or services (section 13(11)).** Taxable at fair market value less any payment, e.g. a vehicle sold to the employee below market value.\n\n**Example.** Interest-free loan of Rs. 5,000,000 for 4 months: benefit = Rs. 5,000,000 × 10% × 4/12 = Rs. 166,667. Examiners of Autumn 2026 noted that students missed time-apportioning the benefit and the waiver.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R17",
+        "R13"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Tax borne by employer, arrears and the salaried rate table",
+      "content": "**Tax borne by the employer (section 12(3)).** If the employer pays the employee's income tax, that tax is itself salary. The salary must be **grossed up**: tax is computed on salary that includes the tax paid, usually by trial or algebra. The old Autumn 2025 examiners noted that students added the tax once without grossing up.\n\n**Rates for salaried individuals.** An individual whose salary exceeds **75% of taxable income** is taxed at the salaried table in Division I of Part I of the First Schedule. The table substituted by the Finance Act 2026 for **tax year 2027** is:\n\n| Taxable income (Rs.) | Tax |\n|---|---|\n| Up to 600,000 | 0% |\n| 600,001 – 1,200,000 | 1% of amount over 600,000 |\n| 1,200,001 – 2,200,000 | 6,000 + 11% over 1,200,000 |\n| 2,200,001 – 3,200,000 | 116,000 + 20% over 2,200,000 |\n| 3,200,001 – 4,100,000 | 316,000 + 25% over 3,200,000 |\n| 4,100,001 – 5,600,000 | 541,000 + 29% over 4,100,000 |\n| 5,600,001 – 7,000,000 | 976,000 + 32% over 5,600,000 |\n| Above 7,000,000 | 1,424,000 + 35% over 7,000,000 |\n\nICAP's 2026 papers used the **tax year 2026** table, in which the upper bands were 116,000 + 23%, 346,000 + 30% and 616,000 + 35%. Always use the table printed in the paper.\n\n**Surcharge.** A surcharge applies to individuals with taxable income above **Rs. 10 million** (section 4AB); the rate depends on the person and tax year (see T15).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Salary computation format",
+      "content": "A clear layout saves marks.\n\n| Item | Rs. |\n|---|---|\n| Basic salary (months in employment × monthly salary) | X |\n| Taxable allowances | X |\n| Medical allowance in excess of exemption | X |\n| Bonus, overtime, commission | X |\n| Accommodation (higher of FMR and 45% of basic) | X |\n| Vehicle (5% or 10% of cost) less recovery | X |\n| Utilities, assistants, other perquisites | X |\n| Loan benefit and waivers | X |\n| Employer contributions over exemption (T06) | X |\n| **Income from salary** | **X** |\n\n**Steps**\n\n1. Count the **months of employment** in the tax year. In Spring 2026 a director resigned during the year, so salary was for **11 months**, not 12; in Autumn 2026 the employee worked six months.\n2. Include every benefit, even small ones, with a short working.\n3. Identify exempt items and show the exemption calculation.\n4. Separate amounts taxed outside normal salary (for example, golden handshake under averaging, or pension from a former employer).\n\n**Example.** Monthly basic Rs. 400,000 for 11 months gives basic salary of Rs. 4,400,000. Accommodation where fair rent is Rs. 1,800,000: 45% × Rs. 4,400,000 = Rs. 1,980,000, which is higher, so Rs. 1,980,000 is added.\n\nExaminers of the old Autumn 2024 paper found that students excluded pension received from a previous employer without giving a reason; whenever you exclude an item, say why.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R15",
+        "R9"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Worked salary tax computation for tax year 2027",
+      "content": "**Facts.** Nadia works for a company for the full tax year 2027:\n\n- basic salary Rs. 250,000 per month;\n- medical allowance Rs. 25,000 per month (no other medical facility);\n- utilities allowance Rs. 15,000 per month;\n- company car (cost Rs. 6,000,000), used for both business and private purposes;\n- interest-free loan of Rs. 2,000,000 throughout the year.\n\n**Computation**\n\n| Item | Rs. |\n|---|---|\n| Basic salary (Rs. 250,000 × 12) | 3,000,000 |\n| Medical allowance Rs. 300,000 less exempt 10% × Rs. 3,000,000 = Rs. 300,000 | 0 |\n| Utilities allowance (Rs. 15,000 × 12) | 180,000 |\n| Car: 5% × Rs. 6,000,000 | 300,000 |\n| Loan benefit: Rs. 2,000,000 × 10% | 200,000 |\n| **Taxable salary** | **3,680,000** |\n\nSalary is the only income, so the salaried table applies.\n\n**Tax.** Income falls in the band Rs. 3,200,001 – Rs. 4,100,000: Rs. 316,000 + 25% × (Rs. 3,680,000 − Rs. 3,200,000) = Rs. 316,000 + Rs. 120,000 = **Rs. 436,000**.\n\n**Monthly withholding.** The employer must deduct tax from salary each month under the withholding provisions; Rs. 436,000 ÷ 12 = Rs. 36,333 per month approximately.\n\nThis example shows the common pattern of exam questions: identify each benefit, apply its rule, total, then apply the correct rate table.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Salary",
+      "definition": "Any amount received by an employee from employment, including perquisites, allowances and benefits (s12)."
+    },
+    {
+      "term": "Perquisite",
+      "definition": "A non-cash benefit provided by the employer, valued under s13 and the Rules."
+    },
+    {
+      "term": "Allowance",
+      "definition": "A fixed amount paid to an employee in addition to basic salary; taxable unless exempt."
+    },
+    {
+      "term": "Reimbursement",
+      "definition": "Repayment by the employer of the employee's expenditure; taxable unless incurred for the employer."
+    },
+    {
+      "term": "Benchmark rate",
+      "definition": "The rate (now 10%) used to value concessional loans to employees."
+    },
+    {
+      "term": "Fair market rent",
+      "definition": "The rent an accommodation would fetch in the open market."
+    },
+    {
+      "term": "Grossing up",
+      "definition": "Including tax borne by the employer in salary and recomputing tax on the higher amount."
+    },
+    {
+      "term": "Salaried individual",
+      "definition": "An individual whose salary exceeds 75% of taxable income, taxed at the salaried rate table."
+    },
+    {
+      "term": "Associate of employer",
+      "definition": "A person related to the employer whose payments to an employee are treated as salary."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Accommodation perquisite",
+      "content": "Higher of fair market rent and 45% of basic salary, less employee's payment",
+      "when_to_use": "Rent-free housing."
+    },
+    {
+      "name": "Vehicle perquisite",
+      "content": "5% of cost (mixed use) or 10% (private use only), less employee's payment",
+      "when_to_use": "Employer-provided car."
+    },
+    {
+      "name": "Loan benefit",
+      "content": "Loan × (10% − rate charged) × months/12; loans ≤ Rs. 1,000,000 excluded",
+      "when_to_use": "Concessional loans."
+    },
+    {
+      "name": "Medical allowance exemption",
+      "content": "Exempt up to 10% of basic salary if no free treatment/reimbursement also provided",
+      "when_to_use": "Medical allowance."
+    },
+    {
+      "name": "Salaried tax TY2027 (example band)",
+      "content": "Rs. 3.2m-4.1m: Rs. 316,000 + 25% of excess over Rs. 3,200,000",
+      "when_to_use": "Computing tax on salary."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Basic salary Rs. 1,800,000; medical allowance Rs. 240,000; house rent allowance Rs. 720,000; reimbursement of son's school fee Rs. 150,000. No free medical facility. Compute income from salary.",
+      "solution_steps": [
+        "Basic salary: Rs. 1,800,000.",
+        "Medical allowance exempt up to 10% × Rs. 1,800,000 = Rs. 180,000; taxable = Rs. 240,000 − Rs. 180,000 = Rs. 60,000.",
+        "House rent allowance taxable: Rs. 720,000.",
+        "School fee reimbursement is a personal expense: taxable Rs. 150,000.",
+        "Income from salary = Rs. 1,800,000 + Rs. 60,000 + Rs. 720,000 + Rs. 150,000 = Rs. 2,730,000."
+      ],
+      "final_answer": "Income from salary Rs. 2,730,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "For tax year 2027 Faisal (basic salary Rs. 300,000 per month) receives: rent-free furnished house with fair market rent Rs. 1,500,000; employer pays maintenance Rs. 120,000; a car costing Rs. 7,000,000 used privately only, for which Faisal pays Rs. 200,000; a gardener paid Rs. 40,000 per month by the employer. Compute the value of benefits.",
+      "solution_steps": [
+        "Basic salary = Rs. 300,000 × 12 = Rs. 3,600,000; 45% = Rs. 1,620,000, higher than fair rent Rs. 1,500,000, so accommodation = Rs. 1,620,000.",
+        "Maintenance paid by employer: Rs. 120,000.",
+        "Car (private use only): 10% × Rs. 7,000,000 = Rs. 700,000 less Rs. 200,000 paid = Rs. 500,000.",
+        "Gardener: Rs. 40,000 × 12 = Rs. 480,000.",
+        "Total benefits = Rs. 1,620,000 + Rs. 120,000 + Rs. 500,000 + Rs. 480,000 = Rs. 2,720,000."
+      ],
+      "final_answer": "Benefits Rs. 2,720,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Rabia (salaried) joined on 1 July 2026. Basic salary Rs. 450,000 per month. On 1 March 2027 her employer gave her an interest-free loan of Rs. 6,000,000 to buy an apartment, which she let from 1 May 2027 at Rs. 100,000 per month. On 30 June 2027 the employer waived 20% of the loan. Compute income from salary and her deduction against rental income for tax year 2027.",
+      "solution_steps": [
+        "Basic salary = Rs. 450,000 × 12 = Rs. 5,400,000.",
+        "Loan benefit (1 March to 30 June, 4 months) = Rs. 6,000,000 × 10% × 4/12 = Rs. 200,000.",
+        "Waiver = 20% × Rs. 6,000,000 = Rs. 1,200,000.",
+        "Income from salary = Rs. 5,400,000 + Rs. 200,000 + Rs. 1,200,000 = Rs. 6,800,000.",
+        "Section 13(8): the loan was used for an income-producing asset; benchmark profit on it for the period the property earned income (May-June, 2 months) = Rs. 6,000,000 × 10% × 2/12 = Rs. 100,000, deductible against rent of Rs. 100,000 × 2 = Rs. 200,000, subject to the property rules in T07."
+      ],
+      "final_answer": "Income from salary Rs. 6,800,000; deemed profit Rs. 100,000 deductible against rental income (period of letting).",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Taking 12 months' salary when employment was shorter.",
+      "correct_way": "Count months of employment in the tax year (e.g. 11 or 6)."
+    },
+    {
+      "mistake": "Applying the lower of fair rent and 45% of basic for accommodation.",
+      "correct_way": "Use the higher of the two."
+    },
+    {
+      "mistake": "Treating reimbursement of personal expenses as exempt.",
+      "correct_way": "Personal reimbursements, like school fees, are taxable salary."
+    },
+    {
+      "mistake": "Ignoring the Rs. 1,000,000 threshold or time apportionment for loans.",
+      "correct_way": "Exclude loans up to Rs. 1,000,000 and apportion the benefit by months."
+    },
+    {
+      "mistake": "Claiming deductions against salary.",
+      "correct_way": "Section 12(4) allows no deductions against salary income."
+    },
+    {
+      "mistake": "Using the tax year 2026 salaried table for tax year 2027.",
+      "correct_way": "Use the table given in the paper; tax year 2027 bands differ."
+    }
+  ],
+  "exam_tips": [
+    "Show a working line for each perquisite with the rule and arithmetic.",
+    "State exempt items with reasons rather than silently omitting them.",
+    "Check whether salary exceeds 75% of taxable income before choosing the rate table.",
+    "Gross up when the employer bears the tax."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Deductions allowed against salary income are:",
+      "options": [
+        "Nil under section 12(4)",
+        "Actual expenses incurred",
+        "10% of gross salary",
+        "Commuting costs only"
+      ],
+      "answer": 0,
+      "explanation": "No deductions against salary.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Rent-free accommodation is valued at the higher of fair rent and:",
+      "options": [
+        "30% of basic salary",
+        "45% of basic salary",
+        "50% of gross salary",
+        "10% of house cost"
+      ],
+      "answer": 1,
+      "explanation": "Rule 4.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "An employer waives an employee's loan of Rs. 500,000. The waiver is:",
+      "options": [
+        "Exempt from tax",
+        "A capital receipt",
+        "Taxable salary",
+        "Income from other sources"
+      ],
+      "answer": 2,
+      "explanation": "s13(9).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Reimbursement of an employee's personal electricity bill is:",
+      "options": [
+        "Exempt as a utility",
+        "Not salary at all",
+        "Taxable at 50%",
+        "Fully taxable salary"
+      ],
+      "answer": 3,
+      "explanation": "Personal reimbursement.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An interest-free loan of Rs. 900,000 to an employee gives a taxable benefit of:",
+      "options": [
+        "Nil",
+        "Rs. 90,000",
+        "Rs. 45,000",
+        "Rs. 900,000"
+      ],
+      "answer": 0,
+      "explanation": "Loans not exceeding Rs. 1,000,000 are excluded.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A car costing Rs. 5,000,000 used for both business and private use gives a perquisite of:",
+      "options": [
+        "Rs. 500,000",
+        "Rs. 250,000",
+        "Rs. 750,000",
+        "Rs. 100,000"
+      ],
+      "answer": 1,
+      "explanation": "5% × Rs. 5,000,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Basic salary Rs. 2,000,000; medical allowance Rs. 260,000; no other facility. Taxable medical allowance is:",
+      "options": [
+        "Rs. 260,000",
+        "Rs. 200,000",
+        "Rs. 60,000",
+        "Nil"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 260,000 − 10% × Rs. 2,000,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A salaried individual's taxable income is Rs. 2,700,000 in tax year 2027. Tax is:",
+      "options": [
+        "Rs. 156,000",
+        "Rs. 176,000",
+        "Rs. 266,000",
+        "Rs. 216,000"
+      ],
+      "answer": 3,
+      "explanation": "Rs. 116,000 + 20% × Rs. 500,000 = Rs. 216,000.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A fixed monthly entertainment allowance is:",
+      "options": [
+        "Taxable as salary",
+        "Exempt if spent",
+        "Not salary if fixed",
+        "Taxed as other sources"
+      ],
+      "answer": 0,
+      "explanation": "Fixed allowances do not qualify for the duties exclusion.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Salaried rates apply when salary exceeds what proportion of taxable income?",
+      "options": [
+        "50%",
+        "75%",
+        "60%",
+        "90%"
+      ],
+      "answer": 1,
+      "explanation": "First Schedule condition.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "An interest-free loan of Rs. 3,000,000 is outstanding for 6 months. The benefit is:",
+      "options": [
+        "Rs. 300,000",
+        "Rs. 100,000",
+        "Rs. 150,000",
+        "Rs. 200,000"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 3,000,000 × 10% × 6/12.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "If the employer bears the employee's income tax, the tax paid is:",
+      "options": [
+        "Ignored",
+        "A deduction",
+        "Income from other sources",
+        "Salary, requiring gross-up"
+      ],
+      "answer": 3,
+      "explanation": "s12(3).",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "List four items included in salary under section 12 of the Income Tax Ordinance.",
+      "model_answer": "1. Pay, wages, leave pay, overtime, bonus, commission and fees.\n2. Perquisites provided by the employer, valued under section 13.\n3. Allowances, other than those solely spent in performing duties.\n4. Amounts received on termination, such as redundancy compensation or a golden handshake.",
+      "marking_points": [
+        {
+          "point": "Pay and bonus",
+          "marks": 1
+        },
+        {
+          "point": "Perquisites",
+          "marks": 1
+        },
+        {
+          "point": "Allowances",
+          "marks": 1
+        },
+        {
+          "point": "Termination amounts",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Hina is employed throughout tax year 2027 with basic salary Rs. 200,000 per month. She receives: rent-free accommodation (fair rent Rs. 1,200,000); a car costing Rs. 4,000,000 for both private and official use; utilities paid by employer Rs. 180,000; medical allowance Rs. 300,000 and also free hospitalisation. Compute her income from salary.",
+      "model_answer": "Basic salary = Rs. 200,000 × 12 = **Rs. 2,400,000**.\nAccommodation: 45% × Rs. 2,400,000 = Rs. 1,080,000; fair rent Rs. 1,200,000 is higher → **Rs. 1,200,000**.\nCar: 5% × Rs. 4,000,000 = **Rs. 200,000**.\nUtilities at cost to employer: **Rs. 180,000**.\nMedical allowance: fully taxable because free hospitalisation is also provided → **Rs. 300,000**.\nIncome from salary = Rs. 2,400,000 + Rs. 1,200,000 + Rs. 200,000 + Rs. 180,000 + Rs. 300,000 = **Rs. 4,280,000**.",
+      "marking_points": [
+        {
+          "point": "Basic salary",
+          "marks": 1
+        },
+        {
+          "point": "Accommodation – higher of",
+          "marks": 1
+        },
+        {
+          "point": "Car 5%",
+          "marks": 1
+        },
+        {
+          "point": "Utilities",
+          "marks": 1
+        },
+        {
+          "point": "Medical allowance taxable",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Compute the tax for tax year 2027 of a salaried individual whose taxable income is Rs. 4,800,000, using the tax year 2027 salaried table, and explain why the salaried table applies.",
+      "model_answer": "1. The salaried table applies because salary exceeds 75% of taxable income (here it is the only income).\n2. Rs. 4,800,000 falls in the band Rs. 4,100,001 – Rs. 5,600,000.\n3. Tax = Rs. 541,000 + 29% × (Rs. 4,800,000 − Rs. 4,100,000).\n4. 29% × Rs. 700,000 = Rs. 203,000.\n5. Tax = Rs. 541,000 + Rs. 203,000 = **Rs. 744,000**.",
+      "marking_points": [
+        {
+          "point": "Reason for salaried table",
+          "marks": 1
+        },
+        {
+          "point": "Correct band",
+          "marks": 1
+        },
+        {
+          "point": "Formula",
+          "marks": 1
+        },
+        {
+          "point": "Excess tax",
+          "marks": 1
+        },
+        {
+          "point": "Total tax",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Is a fixed conveyance allowance ever exempt?",
+    "How is accommodation valued if the employee pays part of the rent?",
+    "Does the 45% rule apply to a house rent allowance?",
+    "What if the employer leases the car instead of owning it?",
+    "Is free lunch at the workplace a taxable perquisite?",
+    "How do I gross up when the employer pays all the tax?",
+    "Does the loan benefit apply to an advance against salary?",
+    "Which table applies if salary is 70% of taxable income?",
+    "Is the surcharge part of the salaried table?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Salary for six months: redundancy, rent-free accommodation, vehicle, interest-free loan for a let apartment, loan waiver, vehicle bought at book value (Q2 pass rate 68%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Salary of a resigning director: furnished accommodation, maintenance reimbursement, RPF contributions, ESS, notice pay, final settlement (Q2 pass rate 54%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q5(a)",
+      "marks": 7,
+      "what_was_tested": "Salary of a CEO: bonus, school fee reimbursement, interest-free loan waiver, tax borne by employer",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q2(b)",
+      "marks": 7,
+      "what_was_tested": "Salary: medical allowance vs reimbursement, rent paid for employee's own property, ESS of ex-employer, unapproved gratuity",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1",
+      "marks": 7,
+      "what_was_tested": "Salary of a quality control manager: medical allowance, car perquisite with recovery, ESS rights, pension from previous employer (Q1 pass rate 63%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q2(a)",
+      "marks": 5,
+      "what_was_tested": "Taxable income of a retiree: loan waived, laptop at FMV vs WDV, gift of watch",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Salary: free meals on duty and staff discounts (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Salary: medical allowance exemption and company car (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Medical allowance taxable where free hospitalisation provided (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Autumn-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Rule 4 (accommodation: 45% of basic salary or minimum of time scale) and Rule 5 (vehicle: 5% / 10%) of the Income Tax Rules 2002 were not opened; the rules are stated from the section 13 cross-references and the examiners' comments of Spring 2025, Spring 2026 and Autumn 2026.",
+    "The 10% medical allowance exemption is stated from the examiners' comments of Spring 2023 and Autumn 2024; the Second Schedule clause was not re-read in the 2026 text.",
+    "Surcharge rates under section 4AB for tax year 2027 were not extracted.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

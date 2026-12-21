@@ -1,0 +1,790 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T03",
+  "order": 3,
+  "section": "A",
+  "title": "Consolidated statement of financial position (one subsidiary)",
+  "standards": [
+    "IFRS 10",
+    "IFRS 3"
+  ],
+  "est_hours": 14,
+  "learning_outcomes": [
+    "A.1 (P2/T2): Prepare general purpose financial reports including consolidated statements of financial position and consolidated statement of profit or loss and other comprehensive income involving a single subsidiary and associate"
+  ],
+  "summary": "This chapter covers the consolidated statement of financial position for a parent with one subsidiary: control under IFRS 10, measuring consideration (shares at fair value, deferred and contingent consideration, acquisition costs), fair value of net assets, goodwill and NCI (fair value and proportionate methods), bargain purchases, impairment, group reserves, intra-group balances, unrealised profit, dividends and asset transfers. It is one of the highest-mark areas, worth 18-19 marks in most sessions since Autumn 2022.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Groups and control (IFRS 10)",
+      "content": "A **group** is a parent and its subsidiaries. A **subsidiary** is an entity **controlled** by another entity. The parent presents **consolidated financial statements**, as if the group were a single entity (A.1). In Pakistan, section 228 of the Companies Act, 2017 also requires a holding company to attach consolidated statements (T01).\n\n**Control (IFRS 10)** has three elements, and all three must be present:\n\n1. **Power** over the investee: existing rights that give the current ability to direct the **relevant activities** (the activities that significantly affect returns).\n2. **Exposure, or rights, to variable returns** from involvement with the investee (dividends, changes in value, synergies).\n3. **Ability to use its power** to affect the amount of those returns.\n\n**Points to remember**\n\n- Holding **more than half the voting rights** usually gives power, but not always. Rights may be restricted, or another investor may have contractual control.\n- Power can exist with **less than 50%**, for example through an agreement with other shareholders, the right to appoint most of the board, or a large holding when the other shares are widely dispersed.\n- Spring 2023 Q6(viii) asked which elements are **not** part of the definition of control. The examiners said it was one of the two weakest MCQs. Significant influence and joint control belong to associates and joint ventures, not to control.\n\n**Consolidation procedure in outline**\n\n- Combine the parent's and the subsidiary's assets, liabilities, income and expenses **line by line**, in full (100%), even when the parent owns less than 100%.\n- **Eliminate** the parent's investment against its share of the subsidiary's equity at acquisition, which gives **goodwill**.\n- Show the non-owned part as **non-controlling interest (NCI)** within equity.\n- Eliminate **intra-group** balances, transactions and unrealised profits.\n- Use **uniform accounting policies** and the same reporting date.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Measuring the consideration transferred (IFRS 3)",
+      "content": "Goodwill starts with the **consideration transferred**, measured at **fair value at the acquisition date**.\n\n| Element | Measurement |\n|---|---|\n| Cash paid now | Amount paid |\n| **Shares issued** by the parent | Fair value (market price) of the parent's shares at the acquisition date, not their nominal value |\n| **Deferred cash** | **Present value** at acquisition date; the discount **unwinds** through finance cost |\n| **Contingent consideration** | **Fair value** at acquisition date, even if payment is **not probable** |\n\n**After acquisition**\n\n- Deferred consideration: add interest each period (Dr Finance cost; Cr Deferred consideration liability), **time-apportioned** from the acquisition date.\n- Contingent consideration classified as a liability: remeasure to fair value at each reporting date, with changes in **profit or loss**. **Goodwill is not changed.**\n- **Acquisition-related costs** (legal, due diligence and professional fees) are **expensed**, not added to the cost of investment. Share issue costs are deducted from equity.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q8:** students left out contingent consideration because the target was not probable. Its fair value of **Rs. 470 million** should have been included. The later increase to Rs. 545 million had to be charged to profit or loss (Rs. 75 million), not added to consideration.\n- **Autumn 2025 Q9:** shares were valued at Rs. 80 instead of the **fair value of Rs. 70**. The deferred consideration was left out, or its interest was unwound for 12 months instead of the **8 months** since acquisition. The share issue was also missing from consolidated share capital and premium.",
+      "source_ids": [
+        "R2",
+        "R20",
+        "R18"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Net assets of the subsidiary at acquisition",
+      "content": "The subsidiary's **identifiable assets and liabilities** are measured at **fair value** at the acquisition date.\n\n**Fair value adjustments**\n\n- Revalue PPE, inventory and other assets to fair value. The adjustment is a **consolidation adjustment**, not normally recorded in the subsidiary's own books.\n- Depreciate fair value increases on PPE over the **remaining useful life**. Release inventory uplifts to **cost of sales** as the goods are sold.\n- **Intangible assets** that the subsidiary has not recognised (for example a brand, a customer list, or an **in-process research project**) are recognised at fair value if they are identifiable. Autumn 2024 Q1 tested a subsidiary's research project, which had to be included at fair value in net assets.\n- A **contingent liability** of the subsidiary is recognised at fair value if it is a **present obligation** whose fair value can be measured reliably, even if an outflow is not probable. **Contingent assets** are **not** recognised.\n\n**Uniform accounting policies.** If the subsidiary uses a different policy (for example the cost model where the group uses revaluation), adjust its figures to the group policy. Spring 2023 Q8: students did not adjust the subsidiary's revaluation surplus to make policies uniform.\n\n**Pre-acquisition reserves.** The subsidiary's retained earnings and other reserves at the acquisition date are part of the net assets acquired. They are **not** group reserves.\n\n**Net assets working (W2)**\n\n| | At acquisition | At reporting date |\n|---|---|---|\n| Share capital | X | X |\n| Retained earnings | X | X |\n| Fair value adjustments (net of extra depreciation) | X | X |\n| Unrealised profit (if subsidiary is seller) | – | (X) |\n| **Total** | **A** | **B** |\n\n**Post-acquisition change** = B − A.",
+      "source_ids": [
+        "R2",
+        "R10",
+        "R14"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Goodwill, non-controlling interest and bargain purchases",
+      "content": "**Goodwill** = Consideration transferred + NCI at acquisition − Fair value of identifiable net assets.\n\n**Two ways to measure NCI at acquisition (chosen for each acquisition)**\n\n| Method | NCI at acquisition | Goodwill recognised |\n|---|---|---|\n| **Fair value** (full goodwill) | Fair value of NCI shares (often market price × number of shares) | Parent's and NCI's goodwill |\n| **Proportionate share** | NCI % × fair value of identifiable net assets | Parent's goodwill only |\n\nSpring 2024 Q8: students did not see that NCI had to be the **balancing figure** in the goodwill working when the question gave goodwill and asked for NCI.\n\n**NCI at the reporting date** = NCI at acquisition + NCI % × post-acquisition change in net assets − NCI share of goodwill impairment (fair value method only).\n\n**Goodwill impairment**\n\n- Goodwill is **not amortised**. It is tested for impairment **every year**.\n- **Proportionate method:** the whole impairment reduces group retained earnings.\n- **Fair value method:** the impairment is shared between the parent and NCI in their **ownership proportions**. Autumn 2025 and Spring 2020 examiners said students charged it all to group retained earnings.\n\n**Bargain purchase.** If net assets exceed consideration plus NCI, first **reassess** the figures. Any remaining excess is a **gain in profit or loss** on the acquisition date, so it ends up in group retained earnings. Autumn 2026 Q8: students showed a **Rs. 197 million** bargain purchase gain as negative goodwill in assets. It should have been a gain in profit or loss.\n\n**Presentation:** goodwill is a non-current asset; NCI is a separate line in **equity**, not a liability.",
+      "source_ids": [
+        "R2",
+        "R20",
+        "R12"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Group reserves and the standard workings",
+      "content": "A consolidated statement of financial position is built from five standard workings.\n\n| Working | Content |\n|---|---|\n| **W1 Group structure** | Parent %, NCI %, acquisition date, months since acquisition |\n| **W2 Net assets of subsidiary** | At acquisition and at reporting date (see S3) |\n| **W3 Goodwill** | Consideration + NCI − net assets at acquisition − impairment |\n| **W4 NCI** | NCI at acquisition + share of post-acquisition change − share of impairment |\n| **W5 Group retained earnings** | Parent's retained earnings ± parent's adjustments + parent % × subsidiary's post-acquisition change − goodwill impairment (parent share) + share of associate's post-acquisition profit |\n\n**Adjustments in W5 for the parent's own items**\n\n- Unrealised profit where the **parent** is the seller (deduct in full).\n- Acquisition costs wrongly capitalised as part of the investment (expense them).\n- Unwinding of deferred consideration and changes in contingent consideration.\n- Fair value gains on the parent's other investments not yet recorded (if FVTPL; FVOCI gains go to a separate reserve).\n\n**Other reserves** (revaluation surplus, FVOCI reserve) are consolidated the same way. Include only the **parent's share of post-acquisition movements** in the subsidiary's reserves. Pre-acquisition amounts form part of net assets at acquisition.\n\n**Mid-year acquisitions.** Profits accrue evenly unless stated, so the subsidiary's retained earnings at acquisition = opening retained earnings + profit for the months **before** acquisition. Autumn 2025 Q9 and Spring 2024 Q8 both turned on correct time-apportionment.\n\n**Checking your answer:** the consolidated statement must balance. If it does not, check that the full investment has been cancelled, that intra-group balances net to zero and that unrealised profit is deducted on both sides.",
+      "source_ids": [
+        "R2",
+        "R17"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Intra-group balances, unrealised profit and dividends",
+      "content": "**Intra-group balances.** Cancel receivables and payables between group companies. If they disagree because of **cash or goods in transit**, first record the item in transit in the **receiving** company's books (add to cash or inventory), then cancel.\n\n**Unrealised profit (URP) in inventory**\n\n- URP = profit margin on intra-group sales × **goods still held** by the buying group company at the year end.\n- Use the margin on the **intra-group** transaction, not the seller's normal margin on external sales (Spring 2025 examiners).\n- **Mark-up on cost** of 25% means profit = 25/125 of the selling price; **margin on sales** of 20% means profit = 20% of the selling price.\n- Adjustment: **Cr Inventory** (reduce the asset) and Dr retained earnings of the **seller**.\n- **Parent sells:** deduct the whole URP from group retained earnings.\n- **Subsidiary sells:** deduct URP in W2 at the reporting date, so it is shared between the group and NCI.\n- **Post-acquisition sales only.** Autumn 2026 Q8: only the three months of sales after acquisition were relevant.\n\n**Dividends**\n\n- A dividend **declared** by the subsidiary before the year end is a liability in its books.\n- The parent's share is a receivable in the parent's books. Cancel the intra-group part.\n- The **NCI's share** stays as a liability (dividend payable to NCI) in the consolidated SOFP.\n- Autumn 2026 Q8: the subsidiary had **not recorded** a declared dividend of **Rs. 275 million**. Its retained earnings and liabilities needed adjusting; **Rs. 192.5 million** was cancelled against the parent's receivable, leaving **Rs. 82.5 million** payable to NCI.\n\n**Other intra-group items:** loans and interest, management fees and transfers of non-current assets (S7) are also eliminated.",
+      "source_ids": [
+        "R2",
+        "R20",
+        "R16"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Transfers of assets, other investments and property within the group",
+      "content": "**Intra-group transfer of PPE**\n\n- If one group company sells PPE to another at a profit, the group must show the asset at its **original carrying amount** to the group.\n- Unrealised profit at the reporting date = profit on transfer − **extra depreciation** charged by the buyer since the transfer.\n- Adjustment: Dr retained earnings of the seller; Cr PPE with the net unrealised amount.\n\n**Example:** the parent sells a machine with a carrying amount of Rs. 40 million to its subsidiary for Rs. 50 million on 1 January. The remaining life is 5 years. At 31 December, URP = 10 − (10 ÷ 5) = Rs. 8 million, deducted from PPE and from group retained earnings (the parent was the seller).\n\n**Property rented within the group.** A building that the parent rents to its subsidiary may be **investment property** in the parent's own statements. In the consolidated statements it is **owner-occupied** by the group, so it is PPE. Autumn 2022 Q7: students kept it as investment property.\n\n**Investment in the subsidiary and other investments**\n\n- Remove the parent's investment in the subsidiary; it is replaced by goodwill and the subsidiary's net assets.\n- Show the parent's **other investments** separately. Spring 2023 Q8: students left them out. Recognise any **fair value change** the parent has not recorded, through profit or loss or OCI according to their classification (Autumn 2026 Q8: FVOCI investments up by 10%).\n- An **associate** is shown at **equity-method carrying amount** (T05).\n\n**Liabilities to remember:** deferred and contingent consideration, dividends payable to NCI, and fair value adjustments for contingent liabilities recognised at acquisition.",
+      "source_ids": [
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "id": "S8",
+      "heading": "Presentation and examiners' warnings",
+      "content": "**Layout of a consolidated statement of financial position**\n\n- **Non-current assets:** goodwill; PPE (parent + subsidiary + fair value adjustments − URP on transfers); intangibles; investment in associate; other investments.\n- **Current assets:** inventories (− URP); receivables (− intra-group); cash (+ cash in transit).\n- **Equity attributable to owners of the parent:** share capital and premium (parent only, plus any new shares issued for the acquisition); other reserves; retained earnings (W5).\n- **Non-controlling interest** (W4).\n- **Liabilities:** parent + subsidiary − intra-group + deferred and contingent consideration + NCI dividends.\n\n**Pass rates on consolidated SOFP questions**\n\n| Session | Question | Marks | Pass rate |\n|---|---|---|---|\n| Autumn 2026 | Q8 | 19 | 42% |\n| Autumn 2025 | Q9 | 19 | 55% |\n| Spring 2024 | Q8 | 18 | 51% |\n| Spring 2023 | Q8 | 18 | 57% |\n| Autumn 2022 | Q7 | 18 | 47% |\n\n**Recurring errors**\n\n1. Leaving out contingent or deferred consideration, or not unwinding the discount for the correct number of months.\n2. Valuing shares issued at nominal value or at the wrong price.\n3. Charging all goodwill impairment to the parent under the fair value NCI method.\n4. Treating a bargain purchase as negative goodwill.\n5. URP calculated on all intra-group sales instead of post-acquisition goods still held, or deducted from the wrong party.\n6. Ignoring subsidiary dividends declared but not recorded.\n7. Leaving out the parent's other investments.\n\n**Technique:** set out W1–W5 neatly with references. The examiners award marks for each working, even if the final figure is wrong.",
+      "source_ids": [
+        "R20",
+        "R18",
+        "R12"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Control",
+      "definition": "Power over an investee, exposure or rights to variable returns, and the ability to use the power to affect those returns."
+    },
+    {
+      "term": "Subsidiary",
+      "definition": "An entity controlled by another entity (the parent)."
+    },
+    {
+      "term": "Non-controlling interest (NCI)",
+      "definition": "Equity in a subsidiary not attributable, directly or indirectly, to the parent."
+    },
+    {
+      "term": "Goodwill",
+      "definition": "Consideration plus NCI less the fair value of identifiable net assets acquired; tested for impairment each year."
+    },
+    {
+      "term": "Bargain purchase",
+      "definition": "When net assets acquired exceed consideration plus NCI; the excess (after reassessment) is a gain in profit or loss."
+    },
+    {
+      "term": "Contingent consideration",
+      "definition": "An obligation to pay more consideration if future events occur; recognised at fair value at acquisition."
+    },
+    {
+      "term": "Acquisition date",
+      "definition": "The date on which the acquirer obtains control of the acquiree."
+    },
+    {
+      "term": "Unrealised profit",
+      "definition": "Profit on intra-group transactions not yet realised by sale outside the group."
+    },
+    {
+      "term": "Pre-acquisition reserves",
+      "definition": "A subsidiary's reserves at the acquisition date; part of net assets acquired, not group reserves."
+    },
+    {
+      "term": "Fair value adjustment",
+      "definition": "The difference between the fair value and the carrying amount of a subsidiary's assets or liabilities at acquisition."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Goodwill (W3)",
+      "content": "Consideration (cash + FV of shares + PV of deferred + FV of contingent)\n+ NCI at acquisition (FV or % × net assets)\n− Fair value of identifiable net assets at acquisition\n= Goodwill (negative → bargain purchase gain in P/L)\n− Impairment to date",
+      "when_to_use": "Every consolidation question."
+    },
+    {
+      "name": "NCI (W4)",
+      "content": "NCI at acquisition\n+ NCI % × post-acquisition change in net assets (W2)\n− NCI % × goodwill impairment (fair value method only)",
+      "when_to_use": "Consolidated SOFP."
+    },
+    {
+      "name": "Group retained earnings (W5)",
+      "content": "Parent's RE\n± parent's own adjustments (URP when parent sells, unwinding, contingent consideration changes, acquisition costs)\n+ Parent % × subsidiary's post-acquisition change\n− Parent's share of goodwill impairment\n+ Share of associate's post-acquisition profit (− URP)",
+      "when_to_use": "Consolidated SOFP."
+    },
+    {
+      "name": "Unrealised profit",
+      "content": "Mark-up on cost m%: URP = goods held × m ÷ (100 + m)\nMargin on sales g%: URP = goods held × g%\nPPE transfer: URP = profit on transfer − extra depreciation since transfer",
+      "when_to_use": "Intra-group trading and transfers."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Pine Limited acquired 75% of Cedar Limited for Rs. 900 million cash. At acquisition, Cedar's identifiable net assets had a fair value of Rs. 1,000 million. The fair value of the NCI shares was Rs. 280 million.\nCalculate goodwill using (a) the proportionate share method and (b) the fair value method.",
+      "solution_steps": [
+        "(a) NCI = 25% × 1,000 = 250. Goodwill = 900 + 250 − 1,000 = Rs. 150 million.",
+        "(b) NCI = 280 (fair value). Goodwill = 900 + 280 − 1,000 = Rs. 180 million.",
+        "Difference = 180 − 150 = 30 = NCI's goodwill (280 − 250).",
+        "Second check: under (a) goodwill = parent's cost 900 − 75% × 1,000 = 150 ✓."
+      ],
+      "final_answer": "(a) Rs. 150 million; (b) Rs. 180 million. The Rs. 30 million difference is the goodwill attributable to NCI.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Statements of financial position at 31 December 2026 (Rs. million):\nParent Limited (P): PPE 1,200; investment in S 640; inventory 300; receivables 250; cash 60 | share capital 1,000; retained earnings 900; liabilities 550.\nSub Limited (S): PPE 500; inventory 200; receivables 180; cash 40 | share capital 300; retained earnings 420; liabilities 200.\nP acquired 80% of S on 1 January 2025 for Rs. 640 million, when S's retained earnings were Rs. 250 million and its land was worth Rs. 50 million more than its carrying amount (still held). NCI is measured at the proportionate share. In 2026 S sold goods to P for Rs. 60 million at a 25% mark-up on cost; P still holds half. P owes S Rs. 15 million at year end. No impairment.\nPrepare the consolidated statement of financial position.",
+      "solution_steps": [
+        "W2 net assets of S: at acquisition 300 + 250 + 50 = 600; at reporting date 300 + 420 + 50 − URP 6 = 764. URP = 30 × 25/125 = 6. Post-acquisition change = 164.",
+        "W3 goodwill: 640 + 20% × 600 (120) − 600 = Rs. 160 million.",
+        "W4 NCI: 120 + 20% × 164 = 152.8 (check: 20% × 764 = 152.8 ✓).",
+        "W5 group retained earnings: 900 + 80% × 164 = 900 + 131.2 = 1,031.2.",
+        "Assets: goodwill 160; PPE 1,200 + 500 + 50 = 1,750; inventory 300 + 200 − 6 = 494; receivables 250 + 180 − 15 = 415; cash 60 + 40 = 100. Total = 2,919.",
+        "Equity and liabilities: share capital 1,000; retained earnings 1,031.2; NCI 152.8; liabilities 550 + 200 − 15 = 735. Total = 2,919.",
+        "Consolidation entries in outline: Dr Land 50 (FV adjustment); Dr Retained earnings (S) 6, Cr Inventory 6 (URP); Dr Payables 15, Cr Receivables 15.",
+        "Second check: totals agree at Rs. 2,919 million ✓."
+      ],
+      "final_answer": "Consolidated SOFP total Rs. 2,919 million: goodwill 160, group retained earnings 1,031.2, NCI 152.8.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "On 1 April 2026, Hill Limited acquired 75% of Vale Limited. Consideration: (i) 6 million Hill shares (nominal Rs. 10, fair value Rs. 50 each); (ii) Rs. 121 million payable on 1 April 2027 (discount rate 10% a year); (iii) contingent consideration with a fair value of Rs. 40 million at acquisition and Rs. 55 million at 31 December 2026. Legal fees of Rs. 5 million were paid and debited to Hill's investment account, which is the only entry Hill has made. Vale's identifiable net assets at acquisition had a book value of Rs. 370 million; PPE was worth Rs. 30 million more than book value (remaining life 5 years). NCI was measured at its fair value of Rs. 120 million. Vale's profit for 2026 was Rs. 80 million, accruing evenly. Goodwill is impaired by Rs. 20 million at 31 December 2026. Hill's retained earnings at that date (before any adjustments) were Rs. 1,500 million.\nGive Hill's journal entries for the consideration, and calculate goodwill, NCI, group retained earnings and the consideration liabilities at 31 December 2026.",
+      "solution_steps": [
+        "Deferred consideration at acquisition = 121 ÷ 1.10 = Rs. 110 million.",
+        "Journal (Hill): Dr Investment in Vale 450; Cr Share capital 60 (6m × 10); Cr Share premium 240 (6m × 40); Cr Deferred consideration 110; Cr Contingent consideration 40. Also Dr Retained earnings (expense) 5; Cr Investment 5, to remove the legal fees from the investment.",
+        "Net assets at acquisition = 370 + 30 = 400. Goodwill = 300 + 110 + 40 + 120 − 400 = Rs. 170 million; after impairment 170 − 20 = Rs. 150 million.",
+        "Post-acquisition profit (9 months): 80 × 9/12 = 60, less extra depreciation 30 ÷ 5 × 9/12 = 4.5 → 55.5.",
+        "Unwinding: 110 × 10% × 9/12 = 8.25 → deferred consideration liability 118.25. Contingent consideration remeasured to 55: increase of 15 charged to profit or loss.",
+        "NCI = 120 + 25% × 55.5 − 25% × 20 = 120 + 13.875 − 5 = Rs. 128.875 million.",
+        "Group retained earnings = 1,500 − 5 (legal fees) − 8.25 (unwinding) − 15 (contingent increase) + 75% × 55.5 (41.625) − 75% × 20 (15) = Rs. 1,498.375 million.",
+        "Second check: 118.25 = 110 × 1.075 ✓; 1,500 − 5 − 8.25 − 15 + 41.625 − 15 = 1,498.375 ✓."
+      ],
+      "final_answer": "Goodwill Rs. 150 million (170 less 20 impairment); NCI Rs. 128.875 million; group retained earnings Rs. 1,498.375 million; deferred consideration Rs. 118.25 million and contingent consideration Rs. 55 million.",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Omitting contingent consideration because payment is not probable.",
+      "correct_way": "Recognise it at acquisition-date fair value; later changes go to profit or loss, not goodwill."
+    },
+    {
+      "mistake": "Adding acquisition costs to the cost of investment.",
+      "correct_way": "Expense legal and professional fees in profit or loss."
+    },
+    {
+      "mistake": "Recording shares issued at nominal value.",
+      "correct_way": "Use the fair value of the parent's shares at the acquisition date, split between share capital and share premium."
+    },
+    {
+      "mistake": "Charging all goodwill impairment to the parent when NCI is at fair value.",
+      "correct_way": "Share the impairment between the parent and NCI in their ownership proportions."
+    },
+    {
+      "mistake": "Showing a bargain purchase as negative goodwill in assets.",
+      "correct_way": "Reassess, then recognise the excess as a gain in profit or loss."
+    },
+    {
+      "mistake": "Calculating URP on all intra-group sales.",
+      "correct_way": "Use only goods still held at year end, sold after acquisition, at the intra-group margin."
+    },
+    {
+      "mistake": "Ignoring a subsidiary's declared but unrecorded dividend.",
+      "correct_way": "Record it; cancel the parent's share and show the NCI share as a liability."
+    }
+  ],
+  "exam_tips": [
+    "Start with W1 (structure and dates); most errors come from wrong percentages or months.",
+    "Keep a separate list of the parent's own adjustments for W5 (unwinding, contingent changes, acquisition costs).",
+    "When NCI is at fair value, remember the NCI share of impairment.",
+    "Check that the statement balances before moving on; it catches missed double entries."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is NOT one of the three elements of control under IFRS 10?",
+      "options": [
+        "Power over the investee's relevant activities",
+        "Significant influence over financial policies",
+        "Exposure or rights to variable returns",
+        "Ability to use power to affect returns"
+      ],
+      "answer": 1,
+      "explanation": "Significant influence is the test for an associate (IAS 28). The other three are the elements of control.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Legal and due diligence fees incurred on acquiring a subsidiary are:",
+      "options": [
+        "Added to goodwill",
+        "Deducted from share premium",
+        "Capitalised as an intangible asset",
+        "Expensed in profit or loss"
+      ],
+      "answer": 3,
+      "explanation": "IFRS 3 requires acquisition-related costs to be expensed. Only share issue costs go to equity.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Under the proportionate share method, NCI at acquisition is measured as:",
+      "options": [
+        "NCI % × fair value of the subsidiary's identifiable net assets",
+        "NCI % × market value of the total issued share capital",
+        "NCI % × book value of the subsidiary's net assets",
+        "NCI % × total consideration transferred by the parent"
+      ],
+      "answer": 0,
+      "explanation": "The proportionate method uses the NCI share of the fair value of identifiable net assets.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "In the consolidated statement of financial position, NCI is presented:",
+      "options": [
+        "Within non-current liabilities, below borrowings",
+        "As a deduction from goodwill within assets",
+        "Within equity, separately from parent's equity",
+        "Within current liabilities, as an amount payable"
+      ],
+      "answer": 2,
+      "explanation": "IFRS 10 requires NCI to be presented in equity, separately from equity attributable to owners of the parent.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A subsidiary sold goods to its parent for Rs. 50 million at a 25% mark-up on cost. The parent holds 40% of them at year end. The URP is:",
+      "options": [
+        "Rs. 5.0 million",
+        "Rs. 4.0 million",
+        "Rs. 2.5 million",
+        "Rs. 10.0 million"
+      ],
+      "answer": 1,
+      "explanation": "Goods held = 50 × 40% = 20; URP = 20 × 25/125 = 4. Rs. 5 million wrongly applies 25% to the selling price.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Contingent consideration was measured at Rs. 30 million at acquisition and Rs. 38 million at the next year end. The Rs. 8 million increase is:",
+      "options": [
+        "Charged to profit or loss",
+        "Added to goodwill",
+        "Charged to other comprehensive income",
+        "Ignored until paid"
+      ],
+      "answer": 0,
+      "explanation": "Remeasurement of contingent consideration classified as a liability goes to profit or loss; goodwill is fixed at acquisition.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Consideration is Rs. 500 million, NCI at fair value Rs. 150 million, and identifiable net assets Rs. 600 million. Goodwill is later impaired by Rs. 20 million. With an 80% parent holding, how much impairment reduces group retained earnings?",
+      "options": [
+        "Rs. 20 million",
+        "Rs. 4 million",
+        "Nil",
+        "Rs. 16 million"
+      ],
+      "answer": 3,
+      "explanation": "Under the fair value method the impairment is shared 80:20, so 16 reduces group retained earnings and 4 reduces NCI.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Deferred consideration of Rs. 110 million (present value) was recognised on 1 May. With a 9% discount rate, the finance cost to 31 December is:",
+      "options": [
+        "Rs. 9.9 million",
+        "Rs. 6.6 million",
+        "Rs. 8.25 million",
+        "Rs. 4.95 million"
+      ],
+      "answer": 1,
+      "explanation": "Unwinding runs from acquisition: 110 × 9% × 8/12 = 6.6. A full year (9.9) is a common error.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A parent rents a building to its subsidiary. In the parent's separate statements it is investment property. In the consolidated statements it is:",
+      "options": [
+        "Property, plant and equipment",
+        "Investment property",
+        "Inventory",
+        "A finance lease receivable"
+      ],
+      "answer": 0,
+      "explanation": "From the group's view the building is owner-occupied, so it is PPE.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Consideration Rs. 400 million; NCI (proportionate, 30%) on identifiable net assets of Rs. 650 million. The consolidated statements show:",
+      "options": [
+        "Goodwill of Rs. 55 million",
+        "Negative goodwill of Rs. 55 million in non-current assets",
+        "A gain of Rs. 55 million in profit or loss after reassessment",
+        "No entry"
+      ],
+      "answer": 2,
+      "explanation": "NCI = 30% × 650 = 195; 400 + 195 − 650 = −55, a bargain purchase recognised as a gain in profit or loss after reassessment.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A parent sold a machine (carrying amount Rs. 60 million) to its 80% subsidiary for Rs. 80 million on 1 July 2026. Remaining life 4 years. The URP to remove from PPE at 31 December 2026 is:",
+      "options": [
+        "Rs. 20.0 million",
+        "Rs. 16.0 million",
+        "Rs. 15.0 million",
+        "Rs. 17.5 million"
+      ],
+      "answer": 3,
+      "explanation": "Profit on the sale = 80 − 60 = 20; extra depreciation = 20 ÷ 4 × 6/12 = 2.5; URP = 20 − 2.5 = 17.5, all charged to group retained earnings as the parent sold.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A subsidiary (parent owns 70%) declared a dividend of Rs. 100 million before year end but has not recorded it. The parent has recorded its receivable. In the consolidated SOFP, the dividend liability shown is:",
+      "options": [
+        "Rs. 100 million total dividend liability due to outside parties",
+        "Nil because all intra-group balances must be fully eliminated",
+        "Rs. 30 million payable to NCI after intra-group elimination",
+        "Rs. 70 million payable only to the parent company shareholders"
+      ],
+      "answer": 2,
+      "explanation": "Record the dividend in the subsidiary, cancel the parent's 70 against its receivable, and leave 30 payable to NCI.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the three elements of control under IFRS 10 and give an example of control with less than 50% of the voting rights.",
+      "model_answer": "1. **Power:** existing rights giving the current ability to direct the relevant activities (those that significantly affect returns).\n2. **Exposure or rights to variable returns:** returns that can vary with the investee's performance, such as dividends or changes in value.\n3. **Link between power and returns:** the ability to use the power to affect the investor's returns.\n4. All three elements must be present; control is reassessed when facts change.\n5. **Example:** an investor holds 45%, and the remaining shares are spread among thousands of small holders who do not act together; or an agreement with other shareholders gives the investor the right to appoint most of the board. Either can give power and control.",
+      "marking_points": [
+        {
+          "point": "Power",
+          "marks": 1
+        },
+        {
+          "point": "Variable returns",
+          "marks": 1
+        },
+        {
+          "point": "Link between power and returns",
+          "marks": 1
+        },
+        {
+          "point": "All three needed / reassessment",
+          "marks": 1
+        },
+        {
+          "point": "Valid example below 50%",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "On 1 July 2026, Rose Limited acquired 90% of Lily Limited for: Rs. 200 million cash; Rs. 133.1 million payable on 1 July 2028; and contingent consideration with a fair value of Rs. 25 million (payment judged not probable). Professional fees were Rs. 4 million. The discount rate is 10% a year.\nExplain how each element is accounted for in Rose's consolidated statements for the year ended 31 December 2026, with amounts.",
+      "model_answer": "1. **Cash** Rs. 200 million is part of consideration.\n2. **Deferred consideration** is measured at present value: 133.1 ÷ 1.10² = **Rs. 110 million**, included in consideration.\n3. Its discount unwinds: 110 × 10% × 6/12 = **Rs. 5.5 million** finance cost; liability at year end Rs. 115.5 million.\n4. **Contingent consideration** is included at fair value of **Rs. 25 million**, even though payment is not probable.\n5. Later changes in its fair value go to **profit or loss**; goodwill is not adjusted.\n6. **Professional fees** of Rs. 4 million are **expensed**, not added to consideration. Total consideration = 200 + 110 + 25 = **Rs. 335 million**.",
+      "marking_points": [
+        {
+          "point": "Cash",
+          "marks": 1
+        },
+        {
+          "point": "PV of deferred Rs. 110m",
+          "marks": 1
+        },
+        {
+          "point": "Unwinding Rs. 5.5m",
+          "marks": 1
+        },
+        {
+          "point": "Contingent at FV Rs. 25m",
+          "marks": 1
+        },
+        {
+          "point": "Subsequent changes to P/L",
+          "marks": 1
+        },
+        {
+          "point": "Fees expensed and total Rs. 335m",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 9,
+      "difficulty": "hard",
+      "question": "Statements at 31 December 2026 (Rs. million): Ash Limited retained earnings 2,000; Birch Limited share capital 400, retained earnings 650. Ash acquired 60% of Birch on 1 January 2025 for Rs. 700 million, when Birch's retained earnings were Rs. 300 million. At acquisition, Birch's building was worth Rs. 100 million more than book value (remaining life 20 years). NCI fair value at acquisition: Rs. 420 million. Goodwill impairment to date: Rs. 50 million. At year end, Ash holds goods bought from Birch for Rs. 36 million (Birch's mark-up 20% on cost).\nCalculate goodwill, NCI and consolidated retained earnings at 31 December 2026.",
+      "model_answer": "1. Net assets at acquisition = 400 + 300 + 100 = **800**.\n2. Goodwill = 700 + 420 − 800 = **320**; less impairment 50 = **270**.\n3. Extra depreciation for two years = 100 ÷ 20 × 2 = **10**.\n4. URP = 36 × 20/120 = **6** (Birch is the seller, so shared with NCI).\n5. Net assets at reporting date = 400 + 650 + 100 − 10 − 6 = **1,134**; post-acquisition change = 1,134 − 800 = **334**.\n6. NCI = 420 + 40% × 334 − 40% × 50 = 420 + 133.6 − 20 = **533.6**.\n7. Group retained earnings = 2,000 + 60% × 334 (200.4) − 60% × 50 (30) = **2,170.4**.\n8. Check: 60% × 334 = 200.4 ✓; 40% × 334 = 133.6 ✓.\n9. Presentation: goodwill 270 in non-current assets; NCI 533.6 within equity.",
+      "marking_points": [
+        {
+          "point": "Net assets at acquisition",
+          "marks": 1
+        },
+        {
+          "point": "Goodwill and impairment",
+          "marks": 1
+        },
+        {
+          "point": "Extra depreciation",
+          "marks": 1
+        },
+        {
+          "point": "URP",
+          "marks": 1
+        },
+        {
+          "point": "Post-acquisition change",
+          "marks": 1
+        },
+        {
+          "point": "NCI with impairment share",
+          "marks": 1
+        },
+        {
+          "point": "Group retained earnings",
+          "marks": 1
+        },
+        {
+          "point": "Arithmetic check",
+          "marks": 1
+        },
+        {
+          "point": "Presentation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "How do I know if a company is a subsidiary?",
+    "What's the difference between the fair value and proportionate methods for NCI?",
+    "How is contingent consideration treated?",
+    "Why are acquisition costs expensed?",
+    "How do I calculate unrealised profit with a mark-up?",
+    "Who bears the URP when the subsidiary is the seller?",
+    "How is goodwill impairment split when NCI is at fair value?",
+    "What is a bargain purchase?",
+    "How do I treat a dividend declared by the subsidiary but not recorded?",
+    "What happens to property the parent rents to its subsidiary?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 19,
+      "what_was_tested": "Consolidated SOFP with a subsidiary and an associate: contingent consideration (Rs. 470m rising to Rs. 545m), bargain purchase gain (Rs. 197m), post-acquisition URP, unrecorded subsidiary dividend, associate URP on machine, FVOCI investments; 42% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q9",
+      "marks": 19,
+      "what_was_tested": "Consolidated SOFP: subsidiary's investment property at fair value, deferred consideration unwound for 8 months, shares at fair value Rs. 70, goodwill impairment shared with NCI, URP; 55% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: subsidiary's internal research project expensed by the subsidiary, treatment on consolidation",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1",
+      "marks": 10,
+      "what_was_tested": "Consolidated extracts: subsidiary's software amortised for 9 months, research project included at fair value in net assets at acquisition, training cost expensed; 61% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Respond to a new CEO's questions on consolidation principles; 70% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6(i)",
+      "marks": 2,
+      "what_was_tested": "MCQ on a parent with a 75% subsidiary",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7(i)",
+      "marks": null,
+      "what_was_tested": "Part of a 16-mark IAS 37/IAS 10 question: contingent consideration in a business combination must be at fair value under IFRS 3, not IAS 37 (part marks not extracted)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Consolidated SOFP: deferred consideration unwound for 9 months, other investments, NCI as balancing figure in goodwill, associate share of total comprehensive income; 51% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Consolidated SOFP: other investments, share premium adjustment, uniform policies for revaluation surplus, NCI at proportionate share; 57% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: elements NOT included in the definition of control (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q7",
+      "marks": 18,
+      "what_was_tested": "Consolidated SOFP: property rented to subsidiary treated as PPE, increase in contingent consideration charged to reserves, URP from inventories; 47% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q5",
+      "marks": null,
+      "what_was_tested": "Consolidated SOFP: land grant at fair value, shares issued at Rs. 25, goodwill impairment allocated to NCI, associate initially at cost",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Consolidation: contingent consideration payable within a year not discounted and updated to Rs. 115m, fair value adjustment on inventory, URP, goodwill impairment and NCI",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Consolidation with associate: URP, contingent liability recognised at acquisition, NCI share of profit",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "The Companies Act, 2017 (consolidated version updated 18 August 2022), sections 223-237 and Fourth and Fifth Schedules",
+      "publisher": "SECP",
+      "url": "https://www.secp.gov.pk/document/the-companies-act-2017-updated-18-aug-2022/?wpdmdl=45422",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Deferred tax on fair value adjustments is left out because the syllabus excludes business combinations from the IAS 12 outcome (B.1).",
+    "Autumn 2024 Q6(i) marks: the paper shows (02) for MCQ (i); taken from the paper's mark tokens.",
+    "Autumn 2024 Q7(i) and comment-only sessions (Autumn 2021, Spring 2020, Autumn 2019): part marks were not extracted, so marks are null.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

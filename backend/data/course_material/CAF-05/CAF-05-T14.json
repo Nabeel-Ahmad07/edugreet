@@ -1,0 +1,692 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T14",
+  "order": 14,
+  "section": "B",
+  "title": "Mix and yield, sales variances and operating statements",
+  "standards": [
+    "Variance analysis"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.c.2 (P1/T2): Analyze different variances (mix, yield, sales variances, operating statements and interpretation)"
+  ],
+  "summary": "This chapter covers sales price and volume variances (absorption and marginal), material mix and yield variances, operating statements reconciling budgeted and actual profit, interpretation and critical analysis of variances, planning and operational variances, and an exam approach for comprehensive variance questions.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Sales variances",
+      "content": "Sales variances explain how actual sales differ from budget. They complete the reconciliation of budgeted and actual profit. The syllabus requires students to **analyse different variances** (B.c.2).\n\n**Sales price variance** = (Actual price − Standard price) × Actual units sold.\n\n**Sales volume variance** = (Actual units sold − Budgeted units sold) × Standard margin per unit, where the margin is:\n\n- **standard profit per unit** under absorption costing (sales volume **profit** variance);\n- **standard contribution per unit** under marginal costing (sales volume **contribution** variance).\n\n**Example:** budget 10,000 units at Rs. 2,000; standard cost Rs. 1,400 (standard profit Rs. 600; standard contribution Rs. 900). Actual 10,500 units at Rs. 1,950.\n\n- Price: (Rs. 1,950 − Rs. 2,000) × 10,500 units = **Rs. 525,000 A**.\n- Volume (absorption): 500 units × Rs. 600 = **Rs. 300,000 F**.\n- Volume (marginal): 500 units × Rs. 900 = **Rs. 450,000 F**.\n\n**Interdependence:** a price cut (price A) may lead to higher volume (volume F).\n\n**Examiners' comments**\n\n- **Autumn 2026 Q3:** contribution per unit was used instead of **standard profit** per unit for the sales volume profit variance; **actual** figures were used instead of standard ones; standard material and labour costs per unit were not built from standard quantities × standard prices.\n- **Autumn 2022 Q8:** the sales volume variance was calculated using the **selling price** instead of standard contribution (marginal costing was required).",
+      "source_ids": [
+        "R1",
+        "R18",
+        "R4"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Material mix and yield variances",
+      "content": "When two or more materials are combined in a standard mix and can be substituted, the **usage variance** splits into **mix** and **yield**.\n\n**Mix variance** = Σ (Actual total input in **standard mix** − Actual quantity of each material) × Standard price of that material.\n\n**Yield variance** = (Actual output − Standard output from actual input) × Standard cost per unit of **output**.\n(Equivalently: (Standard input for actual output − Actual total input) × Standard average price per kg of input.)\n\n**Example:** standard mix 60 kg of A at Rs. 200 and 40 kg of B at Rs. 500 → 90 kg of output; standard cost Rs. 32,000 per 100 kg input (Rs. 355.56 per kg output). Actual: A 3,300 kg, B 1,900 kg (5,200 kg in total); output 4,500 kg.\n\n- Standard mix of actual input: A 3,120 kg, B 2,080 kg.\n- Mix = (3,120 − 3,300) kg × Rs. 200 + (2,080 − 1,900) kg × Rs. 500 = Rs. 36,000 A + Rs. 90,000 F = **Rs. 54,000 F**.\n- Expected output from 5,200 kg = 4,680 kg; yield = (4,500 − 4,680) kg × Rs. 355.56 = **Rs. 64,000 A**.\n- Usage = Rs. 54,000 F + Rs. 64,000 A = **Rs. 10,000 A** ✓.\n\n**Interpretation:** using more of the cheaper material gives a favourable mix but may lower yield or quality.\n\n**Examiners' comments**\n\n- **Spring 2026 Q9 and Spring 2025 Q9:** the **usage** variance was calculated instead of the **yield** variance (some calculated both, earning no extra marks but losing time).\n- **Spring 2025 Q9(a):** actual quantities were not correctly split into the standard mix when computing the mix variance.",
+      "source_ids": [
+        "R16",
+        "R14"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Operating statements",
+      "content": "An **operating statement** reconciles **budgeted profit** to **actual profit** using variances.\n\n**Absorption costing layout**\n\n| | Rs. |\n|---|---|\n| Budgeted profit (budgeted units × standard profit) | |\n| Sales volume profit variance | ± |\n| **Standard profit on actual sales** | |\n| Sales price variance | ± |\n| Cost variances (F / A columns): material price, usage (mix, yield); labour rate, idle time, efficiency; VOH expenditure, efficiency; FOH expenditure, volume (efficiency, capacity) | ± |\n| **Actual profit** | |\n\n**Marginal costing layout:** start from budgeted **contribution**; use the sales volume **contribution** variance; show budgeted fixed costs and the fixed overhead **expenditure** variance only (no volume variance).\n\n**Checks**\n\n- Actual profit in the statement must equal actual sales − actual costs.\n- Favourable variances are added; adverse are deducted.\n\n**Spring 2024 Q9 (15 marks, 53% pass):** covered sales price and volume with cost variances; examiners noted students often failed to state whether variances were favourable or adverse, or stated them wrongly.\n\n**Presentation tip.** Use two columns, F and A, for the cost variances, total each column, and show the net figure before arriving at actual profit. This makes it easy for the marker to follow and to award method marks.\n\n**Inventory and production differences.** If production differs from sales and inventory is held at standard, cost variances relate to **production**, while sales variances relate to **sales**. Fixed overhead volume variance arises from production levels.",
+      "source_ids": [
+        "R10",
+        "R12"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Interpreting variances",
+      "content": "Calculating variances is only half the task; managers need to understand **why** they arose and whether action is needed.\n\n**Questions to ask**\n\n- Is the variance **controllable** by the manager concerned?\n- Is it caused by a poor **standard** (outdated, ideal) rather than performance?\n- Are variances **related**? (Cheaper material → price F, usage A, labour efficiency A.)\n- Is a **favourable** variance really good? (Lower quality, deferred maintenance, cut training.)\n- Is it **one-off** or a trend?\n\n**Critical analysis of favourable variances.** **Spring 2023 Q3 (8 marks, 1% pass):** students were asked to analyse critically why a finance director might not welcome favourable variances. Examiners said they described the **causes** of favourable variances instead of analysing whether they were truly beneficial.\n\nPoints such an analysis could make:\n\n- A favourable material price may come from **lower quality**, causing rejects, customer complaints and future costs.\n- Favourable labour rate from using **less skilled staff** may lower efficiency and quality.\n- Favourable fixed overhead expenditure may reflect **cut maintenance or training**, storing up problems.\n- Favourable sales volume achieved through **price cuts** may lower total profit.\n- Standards may be **too loose**, so favourable variances hide weak performance.\n\n**Spring 2020 Q1** asked for a **holistic** evaluation after calculating variances: linking variances together rather than commenting on each in isolation.",
+      "source_ids": [
+        "R6",
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Planning and operational issues",
+      "content": "Some variances arise because the **standard itself** was wrong after events changed (for example a worldwide price rise). Splitting such variances helps fair performance evaluation:\n\n- **Planning variance:** original standard vs revised (realistic) standard; not controllable by operational managers.\n- **Operational variance:** revised standard vs actual; reflects managers' performance.\n\n**Example:** standard price Rs. 250 per kg; market price for the period rose to Rs. 270 per kg; buyer paid Rs. 265 per kg for 10,000 kg.\n\n- Planning: (Rs. 250 − Rs. 270) × 10,000 kg = Rs. 200,000 A (uncontrollable).\n- Operational: (Rs. 270 − Rs. 265) × 10,000 kg = Rs. 50,000 F (the buyer did well).\n- Total price variance: Rs. 150,000 A.\n\n**Behavioural aspects of variance reporting**\n\n- Managers should be held responsible only for **controllable** variances.\n- Reports should be **timely** and clearly explained.\n- Over-emphasis on cost variances can damage **quality**, **delivery** and **staff morale**; non-financial measures complement variance analysis.\n- Participation in setting standards improves acceptance.\n\n**Standard costing in modern environments.** With automation, labour variances matter less, while material, quality and overhead variances matter more. Standards should be reviewed regularly, especially with high inflation.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam approach for comprehensive variance questions",
+      "content": "**Order of work**\n\n1. Build the **standard cost card** (and standard profit or contribution per unit).\n2. List actual data: units produced and sold, quantities, hours paid and worked, costs.\n3. Calculate **standard quantities and hours for actual output**.\n4. Compute variances group by group, labelling each **F** or **A**.\n5. Reconcile each group to its total variance.\n6. Prepare the **operating statement** if required.\n7. Write brief, linked comments.\n\n**Columnar method (reduces sign errors)**\n\n| AQ × AP | AQ × SP | SQ × SP |\n|---|---|---|\n| Actual cost | Actual quantity at standard price | Standard cost of actual output |\n| ← price → | ← usage → | |\n\nFor mix and yield, insert a column \"actual total input in standard mix × SP\" between AQ × SP and SQ × SP.\n\n**Examiners' comments**\n\n- **Spring 2025 Q9:** usage computed instead of yield; mix bifurcation wrong; VOH expenditure variance using total overhead rate.\n- **Autumn 2023 Q6:** VOH efficiency variance used the **actual** VOH rate instead of the standard rate.\n\n**Sales mix variances.** Where a company sells several products, the sales volume variance can be split into **sales mix** and **sales quantity** parts in the same way as material mix and yield; read the requirement carefully before splitting.\n\n**Time management.** Compute only what is required; unrequired variances score nothing (Spring 2026 Q9 examiners noted labour variances calculated though not required).",
+      "source_ids": [
+        "R14",
+        "R8"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Sales price variance",
+      "definition": "Difference between actual and standard selling price, times actual units sold."
+    },
+    {
+      "term": "Sales volume variance",
+      "definition": "Difference between actual and budgeted units sold, at standard profit or contribution per unit."
+    },
+    {
+      "term": "Mix variance",
+      "definition": "The effect of using materials in a proportion different from the standard mix."
+    },
+    {
+      "term": "Yield variance",
+      "definition": "The effect of actual output differing from the output expected from the actual input."
+    },
+    {
+      "term": "Operating statement",
+      "definition": "A statement reconciling budgeted profit to actual profit using variances."
+    },
+    {
+      "term": "Planning variance",
+      "definition": "The difference caused by an unrealistic original standard."
+    },
+    {
+      "term": "Operational variance",
+      "definition": "The difference between the revised standard and actual results."
+    },
+    {
+      "term": "Controllable variance",
+      "definition": "A variance that a manager can influence."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Sales variances",
+      "content": "Price = (AP − SP) × Actual units sold\nVolume = (Actual − Budgeted units) × Standard profit (or contribution) per unit",
+      "when_to_use": "Sales variances."
+    },
+    {
+      "name": "Mix variance",
+      "content": "Mix = Σ (Actual total input in standard mix − Actual quantity) × SP",
+      "when_to_use": "Mix variance."
+    },
+    {
+      "name": "Yield variance",
+      "content": "Yield = (Actual output − Standard output from actual input) × Standard cost per unit of output",
+      "when_to_use": "Yield variance."
+    },
+    {
+      "name": "Reconciliation",
+      "content": "Actual profit = Budgeted profit ± Sales volume ± Sales price ± Cost variances",
+      "when_to_use": "Operating statement."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Usama Traders Limited budgeted sales of 10,000 units at Rs. 2,000 each; standard cost Rs. 1,400 per unit, of which Rs. 300 is fixed production overhead. Actual sales were 10,500 units at Rs. 1,950 each.\nCalculate the sales price variance and the sales volume variance under absorption and marginal costing.",
+      "solution_steps": [
+        "Sales price variance = (Rs. 1,950 − Rs. 2,000) × 10,500 units = Rs. 525,000 A.",
+        "Standard profit per unit = Rs. 2,000 − Rs. 1,400 = Rs. 600; sales volume profit variance = (10,500 units − 10,000 units) × Rs. 600 = Rs. 300,000 F.",
+        "Standard contribution per unit = Rs. 2,000 − (Rs. 1,400 − Rs. 300) = Rs. 900; sales volume contribution variance = 500 units × Rs. 900 = Rs. 450,000 F.",
+        "Comment: the price cut appears to have increased volume, but the net effect on profit is adverse (Rs. 525,000 A against Rs. 300,000 F under absorption)."
+      ],
+      "final_answer": "Price Rs. 525,000 A; volume Rs. 300,000 F (absorption) or Rs. 450,000 F (marginal).",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Bilquis Foods Limited mixes ingredients A (Rs. 200 per kg) and B (Rs. 500 per kg) in the standard ratio 60:40; 100 kg of input should give 90 kg of output. In June 2026, it used 3,300 kg of A and 1,900 kg of B, producing 4,500 kg.\nCalculate the material mix, yield and usage variances.",
+      "solution_steps": [
+        "Standard cost of 100 kg input = 60 kg × Rs. 200 + 40 kg × Rs. 500 = Rs. 32,000; per kg of output = Rs. 32,000 ÷ 90 kg = Rs. 355.56.",
+        "Actual input = 5,200 kg; in standard mix: A 3,120 kg; B 2,080 kg.",
+        "Mix variance = (3,120 kg − 3,300 kg) × Rs. 200 + (2,080 kg − 1,900 kg) × Rs. 500 = Rs. 36,000 A + Rs. 90,000 F = Rs. 54,000 F.",
+        "Expected output = 5,200 kg × 90% = 4,680 kg; yield variance = (4,500 kg − 4,680 kg) × Rs. 355.56 = Rs. 64,000 A.",
+        "Standard input for actual output = 4,500 kg ÷ 0.9 = 5,000 kg (A 3,000 kg; B 2,000 kg); usage = (3,000 kg − 3,300 kg) × Rs. 200 + (2,000 kg − 1,900 kg) × Rs. 500 = Rs. 10,000 A.",
+        "Check: Rs. 54,000 F + Rs. 64,000 A = Rs. 10,000 A ✓."
+      ],
+      "final_answer": "Mix Rs. 54,000 F; yield Rs. 64,000 A; usage Rs. 10,000 A.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Daniyal Industries Limited (absorption costing). Budget: 6,000 units at Rs. 3,000. Standard cost per unit: material 5 kg at Rs. 200; labour 2 hours at Rs. 300; variable overheads Rs. 100 per hour; fixed overheads Rs. 250 per hour (budget Rs. 3,000,000 for 12,000 hours). Actual: 5,800 units made and sold at Rs. 3,050; material 29,500 kg for Rs. 6,047,500; labour 11,900 hours for Rs. 3,451,000; variable overheads Rs. 1,250,000; fixed overheads Rs. 3,100,000.\nPrepare an operating statement.",
+      "solution_steps": [
+        "Standard cost Rs. 2,300; standard profit Rs. 700; budgeted profit 6,000 units × Rs. 700 = Rs. 4,200,000. Sales volume = (5,800 − 6,000) units × Rs. 700 = Rs. 140,000 A. Sales price = Rs. 50 × 5,800 units = Rs. 290,000 F.",
+        "Material price = 29,500 kg × Rs. 200 − Rs. 6,047,500 = Rs. 147,500 A; usage = (29,000 kg − 29,500 kg) × Rs. 200 = Rs. 100,000 A.",
+        "Labour rate = 11,900 hours × Rs. 300 − Rs. 3,451,000 = Rs. 119,000 F; efficiency = (11,600 hours − 11,900 hours) × Rs. 300 = Rs. 90,000 A.",
+        "VOH expenditure = 11,900 hours × Rs. 100 − Rs. 1,250,000 = Rs. 60,000 A; efficiency = 300 hours × Rs. 100 = Rs. 30,000 A.",
+        "FOH expenditure = Rs. 3,000,000 − Rs. 3,100,000 = Rs. 100,000 A; volume = (11,600 hours − 12,000 hours) × Rs. 250 = Rs. 100,000 A (efficiency Rs. 75,000 A; capacity Rs. 25,000 A).",
+        "Actual profit = Rs. 4,200,000 − Rs. 140,000 + Rs. 290,000 − Rs. 147,500 − Rs. 100,000 + Rs. 119,000 − Rs. 90,000 − Rs. 60,000 − Rs. 30,000 − Rs. 100,000 − Rs. 100,000 = Rs. 3,841,500.",
+        "Check: sales 5,800 units × Rs. 3,050 = Rs. 17,690,000 less actual costs Rs. 13,848,500 = Rs. 3,841,500 ✓."
+      ],
+      "final_answer": "Actual profit Rs. 3,841,500, reconciled from budget Rs. 4,200,000.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using contribution for the sales volume variance under absorption costing.",
+      "correct_way": "Use standard profit per unit under absorption; contribution under marginal."
+    },
+    {
+      "mistake": "Using actual price or cost in the sales volume variance.",
+      "correct_way": "Volume variances use standard margins."
+    },
+    {
+      "mistake": "Calculating usage when yield is asked.",
+      "correct_way": "Compute mix and yield as required; do not add unrequired variances."
+    },
+    {
+      "mistake": "Splitting actual input in the actual mix for the mix variance.",
+      "correct_way": "Restate actual total input in the standard mix."
+    },
+    {
+      "mistake": "Leaving out F or A in the operating statement.",
+      "correct_way": "Show favourable and adverse columns clearly."
+    },
+    {
+      "mistake": "Describing causes when critical analysis is asked.",
+      "correct_way": "Evaluate whether favourable variances are truly beneficial."
+    }
+  ],
+  "exam_tips": [
+    "Start the operating statement with budgeted profit and end with actual profit.",
+    "Use the columnar method for mix and yield.",
+    "Link related variances when commenting.",
+    "Check actual profit independently from actual sales and costs."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under absorption costing, the sales volume variance is valued at:",
+      "options": [
+        "Standard contribution per unit",
+        "Standard selling price",
+        "Standard profit per unit",
+        "Actual profit per unit"
+      ],
+      "answer": 2,
+      "explanation": "Absorption costing uses standard profit per unit.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A favourable material mix variance means:",
+      "options": [
+        "Output was higher than expected",
+        "Prices paid were below standard",
+        "More of the cheaper inputs were used",
+        "Less material was used overall"
+      ],
+      "answer": 2,
+      "explanation": "Using more cheaper material than the standard mix lowers the cost of the input mix.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "An operating statement reconciles:",
+      "options": [
+        "Budgeted cost to standard cost",
+        "Budgeted to actual profit",
+        "Cash to profit for a period",
+        "Opening to closing inventory"
+      ],
+      "answer": 1,
+      "explanation": "It explains the difference between budgeted and actual profit with variances.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A planning variance arises because:",
+      "options": [
+        "Workers were inefficient",
+        "Prices were negotiated well",
+        "Sales staff missed targets",
+        "The original standard was unrealistic"
+      ],
+      "answer": 3,
+      "explanation": "Planning variances compare original and revised standards.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Standard price Rs. 1,500; actual price Rs. 1,560; 4,000 units sold. The sales price variance is:",
+      "options": [
+        "Rs. 240,000 adverse",
+        "Rs. 240,000 favourable",
+        "Rs. 6,240,000 favourable",
+        "Rs. 60,000 favourable"
+      ],
+      "answer": 1,
+      "explanation": "(Rs. 1,560 − Rs. 1,500) × 4,000 units = Rs. 240,000 F.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Budget 8,000 units; actual 7,600; standard contribution Rs. 500; standard profit Rs. 200. Under marginal costing the volume variance is:",
+      "options": [
+        "Rs. 80,000 adverse",
+        "Rs. 200,000 favourable",
+        "Rs. 120,000 adverse",
+        "Rs. 200,000 adverse"
+      ],
+      "answer": 3,
+      "explanation": "400 units × Rs. 500 contribution = Rs. 200,000 A.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Standard 100 kg input gives 80 kg output at Rs. 24,000. Actual input 5,000 kg gave 3,900 kg. The yield variance is:",
+      "options": [
+        "Rs. 30,000 adverse",
+        "Rs. 30,000 favourable",
+        "Rs. 24,000 adverse",
+        "Rs. 37,500 adverse"
+      ],
+      "answer": 0,
+      "explanation": "Expected 4,000 kg; shortfall 100 kg × Rs. 300 per kg output = Rs. 30,000 A.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Standard mix X:Y = 70:30 at Rs. 100 and Rs. 300. Actual: X 1,500 kg, Y 500 kg. The mix variance is:",
+      "options": [
+        "Rs. 20,000 adverse",
+        "Rs. 20,000 favourable",
+        "Rs. 40,000 favourable",
+        "Rs. 40,000 adverse"
+      ],
+      "answer": 1,
+      "explanation": "Standard mix X 1,400 kg, Y 600 kg: (1,400 − 1,500) kg × Rs. 100 + (600 − 500) kg × Rs. 300 = Rs. 10,000 A + Rs. 30,000 F = Rs. 20,000 F.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A favourable labour rate variance from hiring less skilled staff is most likely to be linked with:",
+      "options": [
+        "Favourable labour efficiency",
+        "Favourable material usage",
+        "Adverse labour efficiency",
+        "Favourable sales volume"
+      ],
+      "answer": 2,
+      "explanation": "Less skilled staff are usually slower and waste more.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Standard price Rs. 400; revised market price Rs. 440; actual Rs. 430 for 5,000 kg. The operational price variance is:",
+      "options": [
+        "Rs. 150,000 adverse",
+        "Rs. 200,000 adverse",
+        "Rs. 50,000 adverse",
+        "Rs. 50,000 favourable"
+      ],
+      "answer": 3,
+      "explanation": "(Rs. 440 − Rs. 430) × 5,000 kg = Rs. 50,000 F.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Under marginal costing, which variance does NOT appear in the operating statement?",
+      "options": [
+        "Fixed overhead volume",
+        "Fixed overhead expenditure",
+        "Sales volume contribution",
+        "Variable overhead efficiency"
+      ],
+      "answer": 0,
+      "explanation": "Fixed overheads are not absorbed, so there is no volume variance.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which is the strongest reason to question a large favourable fixed overhead expenditure variance?",
+      "options": [
+        "Maintenance may have been cut",
+        "It may be a planning error",
+        "Sales volume may have risen",
+        "Labour rates may have fallen"
+      ],
+      "answer": 0,
+      "explanation": "Cutting maintenance or training saves money now but may raise future costs.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "A production manager reports favourable material price and labour rate variances. Explain why these may not indicate good performance.",
+      "model_answer": "1. A favourable **material price** variance may result from buying **lower-quality** material.\n2. Lower-quality material can cause **adverse usage**, more rejects and customer complaints.\n3. A favourable **labour rate** variance may arise from using **less skilled** workers.\n4. Less skilled workers may be slower (**adverse efficiency**) and make more mistakes.\n5. Variances should be assessed **together**; the standards themselves may also be loose.",
+      "marking_points": [
+        {
+          "point": "Price cause",
+          "marks": 1
+        },
+        {
+          "point": "Price consequence",
+          "marks": 1
+        },
+        {
+          "point": "Rate cause",
+          "marks": 1
+        },
+        {
+          "point": "Rate consequence",
+          "marks": 1
+        },
+        {
+          "point": "Linked view",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Nida Paints Limited: standard mix per 1,000 litres of input: base 700 litres at Rs. 150 per litre; pigment 300 litres at Rs. 450 per litre; standard output 950 litres. In March 2026: base 7,600 litres; pigment 2,400 litres; output 9,300 litres.\nCalculate material mix, yield and usage variances.",
+      "model_answer": "1. Standard cost of 1,000 litres input = 700 × Rs. 150 + 300 × Rs. 450 = Rs. 105,000 + Rs. 135,000 = **Rs. 240,000**.\n2. Standard cost per litre of output = Rs. 240,000 ÷ 950 litres = **Rs. 252.63**.\n3. Actual input 10,000 litres in standard mix: base 7,000 litres; pigment 3,000 litres.\n4. Mix = (7,000 − 7,600) litres × Rs. 150 + (3,000 − 2,400) litres × Rs. 450 = Rs. 90,000 A + Rs. 270,000 F = **Rs. 180,000 F**.\n5. Expected output = 10,000 litres × 95% = **9,500 litres**.\n6. Yield = (9,300 − 9,500) litres × Rs. 252.63 = **Rs. 50,526 A**.\n7. Usage = Rs. 180,000 F + Rs. 50,526 A = **Rs. 129,474 F**.\n8. Comment: using less pigment saved cost but reduced output, and may affect paint quality.",
+      "marking_points": [
+        {
+          "point": "Standard cost",
+          "marks": 1
+        },
+        {
+          "point": "Cost per litre output",
+          "marks": 1
+        },
+        {
+          "point": "Standard mix",
+          "marks": 1
+        },
+        {
+          "point": "Mix variance",
+          "marks": 1
+        },
+        {
+          "point": "Expected output",
+          "marks": 1
+        },
+        {
+          "point": "Yield variance",
+          "marks": 1
+        },
+        {
+          "point": "Usage",
+          "marks": 1
+        },
+        {
+          "point": "Comment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Haris Engineering Limited uses marginal costing. Budget: 4,000 units at Rs. 5,000; standard variable cost Rs. 3,200 per unit; fixed overheads Rs. 4,500,000. Actual: 4,200 units sold at Rs. 4,900; variable cost variances: material Rs. 95,000 A, labour Rs. 40,000 F, variable overheads Rs. 15,000 A; fixed overheads Rs. 4,650,000.\nPrepare an operating statement reconciling budgeted to actual profit.",
+      "model_answer": "1. Budgeted contribution = 4,000 units × Rs. 1,800 = **Rs. 7,200,000**; budgeted profit = Rs. 7,200,000 − Rs. 4,500,000 = **Rs. 2,700,000**.\n2. Sales volume contribution variance = 200 units × Rs. 1,800 = **Rs. 360,000 F**.\n3. Sales price variance = (Rs. 4,900 − Rs. 5,000) × 4,200 units = **Rs. 420,000 A**.\n4. Variable cost variances net = Rs. 95,000 A + Rs. 40,000 F + Rs. 15,000 A = **Rs. 70,000 A**.\n5. Fixed overhead expenditure = Rs. 4,500,000 − Rs. 4,650,000 = **Rs. 150,000 A**.\n6. Actual profit = Rs. 2,700,000 + Rs. 360,000 − Rs. 420,000 − Rs. 70,000 − Rs. 150,000 = **Rs. 2,420,000**.\n7. Check: actual contribution = 4,200 units × (Rs. 4,900 − Rs. 3,200) − Rs. 70,000 = Rs. 7,070,000; less Rs. 4,650,000 = Rs. 2,420,000 ✓.",
+      "marking_points": [
+        {
+          "point": "Budgeted profit",
+          "marks": 1
+        },
+        {
+          "point": "Volume",
+          "marks": 1
+        },
+        {
+          "point": "Price",
+          "marks": 1
+        },
+        {
+          "point": "Variable cost variances",
+          "marks": 1
+        },
+        {
+          "point": "FOH expenditure",
+          "marks": 1
+        },
+        {
+          "point": "Actual profit",
+          "marks": 1
+        },
+        {
+          "point": "Check",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "How do I calculate sales volume variance under absorption and marginal costing?",
+    "What's the difference between mix and yield variances?",
+    "How do I prepare an operating statement?",
+    "Why might favourable variances be a problem?",
+    "What are planning and operational variances?",
+    "Which variances appear under marginal costing?",
+    "How do I use the columnar method?",
+    "How should I write comments on variances?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3",
+      "marks": 10,
+      "what_was_tested": "Working back variances including the sales volume profit variance; 46% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Material price, mix and yield variances with overhead variances; 34% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q9",
+      "marks": 17,
+      "what_was_tested": "Material price/mix/yield with labour, VOH and FOH variances; 38% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Sales price and volume variances with material, labour, FOH and VOH variances; 53% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6",
+      "marks": 10,
+      "what_was_tested": "Material price and yield, labour, VOH and FOH variances; 52% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Critical analysis of favourable variances reported by management; 1% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q8",
+      "marks": 19,
+      "what_was_tested": "Standard marginal budgeted profit and sales volume and cost variances; 32% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Variances including idle time and FOH expenditure, with holistic evaluation of performance",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Planning and operational variances are included as an interpretation aid; their direct examinability at CAF 5 was not confirmed from an opened source.",
+    "Comment-only session (Spring 2020): marks are null.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

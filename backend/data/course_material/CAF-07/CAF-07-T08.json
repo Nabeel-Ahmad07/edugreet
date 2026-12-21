@@ -1,0 +1,566 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T08",
+  "order": 8,
+  "section": "B",
+  "title": "Sources of finance: debt, equity and Islamic finance",
+  "standards": [
+    "Syllabus B.1"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "B.1 (P1/T1): Discuss various sources of finance including debt, equity and Islamic finance"
+  ],
+  "summary": "This chapter covers sources of finance: short, medium and long-term finance, equity methods including rights issues and TERP, debt forms including convertibles and covenants, Islamic finance principles and contracts (Mudarabah, Musharakah, Murabaha, Ijarah, Salam, Istisna, Sukuk), and how to compare and select finance.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Overview of sources of finance",
+      "content": "Organisations need finance for working capital, asset purchases, expansion and acquisitions. Sources can be grouped by **term** and **type**.\n\n**By term**\n\n- **Short-term** (under one year): trade credit, bank overdrafts and running finance, short-term loans, factoring and invoice discounting, commercial paper.\n- **Medium-term** (one to five years): term loans, leasing, hire purchase.\n- **Long-term** (over five years): equity, long-term loans, bonds/TFCs (term finance certificates), sukuk.\n\n**By type**\n\n| Type | Holders' position | Cost to company | Risk to company |\n|---|---|---|---|\n| **Equity** | Owners; residual claim; voting rights | Highest required return; dividends not tax-deductible | Low – no compulsory payments |\n| **Preference shares** | Fixed dividend before ordinary shareholders | Moderate; dividends not tax-deductible | Moderate |\n| **Debt** | Creditors; fixed interest and repayment; often secured | Lower; interest tax-deductible | High – compulsory payments, covenants |\n| **Islamic finance** | Partnership, trade or lease based; no interest | Profit or rent based | Depends on structure |\n\n**Matching principle.** Long-term assets should be financed with long-term funds, and fluctuating working capital with short-term funds, to avoid refinancing risk.\n\n**Choosing finance – key factors**\n\n- Cost (after tax) and effect on WACC (T09).\n- Risk: gearing, covenants, ability to service payments.\n- Control: issuing shares to new investors dilutes control.\n- Availability: market conditions, company size, security available.\n- Flexibility and maturity matching.\n- Shariah compliance requirements of owners or customers.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Equity finance",
+      "content": "**Methods of raising equity**\n\n- **Retained earnings** – the most common source; no issue costs, no dilution, but reduces dividends.\n- **Rights issue** – new shares offered to existing shareholders in proportion to holdings, usually at a **discount** to market price. Preserves control if shareholders take up rights.\n- **Public offer / IPO** – shares sold to the public, often when listing; high issue costs, wide ownership.\n- **Placing** – shares sold to selected institutional investors; cheaper and quicker than a public offer.\n- **Private equity and venture capital** – for unlisted, high-growth companies, often with board representation.\n\n**Rights issue mechanics**\n\n- Number of new shares = existing shares ÷ ratio. Example: a 1-for-4 issue on 80 million shares gives **20 million** new shares (Spring 2026 point).\n- Issue price includes **nominal value plus premium** – Rs. 10 nominal plus Rs. 40 premium gives **Rs. 50**, not Rs. 40.\n- **Theoretical ex-rights price (TERP)**: (market value before issue + cash raised) ÷ total shares after issue.\n\n**Worked TERP.** 4 shares at Rs. 100 plus 1 new share at Rs. 75: TERP = (4 × Rs. 100 + Rs. 75) ÷ 5 = **Rs. 95**. The Autumn 2026 examiners noted that the **ex-rights price** (Rs. 93 in that question) should be used in the cost of equity, not the rights price or the pre-issue price.\n\n**Advantages of equity:** no fixed payments, lowers gearing, permanent capital. **Disadvantages:** expensive, dividends not tax-deductible, possible dilution, issue costs.",
+      "source_ids": [
+        "R1",
+        "R5",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Debt finance",
+      "content": "**Forms of debt**\n\n- **Term loans** from banks – fixed or variable (KIBOR-linked) rates, secured on assets, with covenants.\n- **Overdraft / running finance** – flexible short-term facility, repayable on demand.\n- **Bonds / Term Finance Certificates (TFCs)** – tradable debt securities issued to investors, redeemable at par or a premium.\n- **Convertible bonds** – debt that holders may convert into a fixed number of shares; lower coupon because of the conversion option.\n- **Leasing** – use of an asset in return for rentals (finance and operating leases).\n- **Preference shares** – legally equity but behave like fixed-return finance; dividends not tax-deductible (old Spring 2022 examiners noted students wrongly applying tax relief).\n\n**Advantages of debt**\n\n- Cheaper than equity because lenders take less risk.\n- **Interest is tax-deductible**, lowering the after-tax cost.\n- No dilution of control.\n\n**Disadvantages**\n\n- Fixed obligations increase **financial risk**; default can lead to insolvency.\n- **Covenants** restrict dividends, further borrowing or asset sales.\n- Security may be required.\n- High gearing raises the cost of equity as shareholders demand compensation.\n\n**Choosing between new shares and convertible bonds (old Autumn 2022 Q9(c))** – factors include current gearing and covenants, effect on EPS and control, market conditions and share price, cost and tax effects, likelihood of conversion, and the company's cash flow stability.\n\n**Example.** A company with stable cash flows and low gearing may prefer debt to benefit from tax relief; a company with volatile earnings and high gearing should prefer equity.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Islamic finance: principles",
+      "content": "**Islamic finance** follows Shariah principles:\n\n- **Prohibition of riba** (interest) – money cannot earn a predetermined return simply for lending.\n- **Prohibition of gharar** (excessive uncertainty) and **maysir** (gambling/speculation).\n- **Asset backing** – transactions must relate to real assets or trade.\n- **Risk sharing** – returns are linked to the performance of the underlying business or asset.\n- **Ethical investment** – no financing of prohibited activities (alcohol, gambling and similar).\n\n**Late payment penalties.** Charging a late payment penalty and recognising it as **income** is **not permissible**, because any amount collected in excess of the outstanding debt is regarded as **riba**. Contracts may require the late payer to pay a charity undertaking, which the bank must **give to charity**, not keep. The Spring 2026 MCQ on an Ijarah late-payment penalty tested this.\n\n**Main contract families**\n\n| Category | Contracts | Nature |\n|---|---|---|\n| Partnership (equity-like) | **Mudarabah**, **Musharakah**, Diminishing Musharakah | Profit and loss sharing |\n| Trade-based (debt-like) | **Murabaha**, **Salam**, **Istisna** | Sale with deferred payment or advance payment |\n| Lease-based | **Ijarah** | Rental for use of an asset |\n| Securities | **Sukuk** | Certificates of ownership in assets or ventures |\n\nIslamic finance is widely available in Pakistan through Islamic banks and Islamic windows of conventional banks, and the government issues sovereign sukuk.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Islamic finance contracts in detail",
+      "content": "**Mudarabah** – a partnership in which one party (**rabb-ul-maal**) provides capital and the other (**mudarib**) provides management and expertise.\n\n- **Profit** is shared in a **pre-agreed ratio**.\n- **Loss** from normal business risk is borne **entirely by the capital provider (rabb-ul-maal)**; the mudarib loses only the value of his effort. If loss results from the mudarib's **negligence or misconduct**, the mudarib bears it. (Spring 2026 MCQ.)\n\n**Musharakah** – a joint venture where all partners contribute capital (and may manage). Profit is shared by agreed ratio; **loss is shared in proportion to capital contribution**. **Diminishing Musharakah** – the client gradually buys the bank's share, often used for house and asset financing.\n\n**Murabaha** – cost-plus sale: the bank buys an asset and sells it to the client at cost plus a disclosed **profit margin**, payable in instalments. The price, once fixed, cannot increase for late payment. Common for raw material and inventory finance.\n\n**Ijarah** – the bank buys an asset and leases it to the client for rentals. Ownership risks stay with the bank (major maintenance, insurance). **Ijarah muntahia bittamleek** ends with transfer of ownership through a separate promise.\n\n**Salam** – advance payment for goods to be delivered later (used in agriculture). **Istisna** – order to manufacture or construct an asset, with payment in stages.\n\n**Sukuk** – certificates representing proportionate ownership of underlying assets, usufruct or ventures; returns come from asset income, not interest.\n\n**Example.** A textile mill needing cotton could use **Murabaha** (bank buys cotton, sells at cost plus 12% margin over six months); to buy a machine it could use **Ijarah** or **Diminishing Musharakah**.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Comparing and selecting sources of finance",
+      "content": "**Comparison table**\n\n| Feature | Ordinary shares | Bank loan | Bonds/TFC | Sukuk/Islamic |\n|---|---|---|---|---|\n| Return | Dividends (discretionary) | Interest (fixed/variable) | Coupon | Profit/rent from assets |\n| Tax treatment | Not deductible | Deductible | Deductible | Profit/rent generally deductible as an expense |\n| Control | May dilute | No dilution | No dilution | No dilution (except Musharakah partnership rights) |\n| Risk to company | Low | High | High | Varies |\n| Issue cost | High (public issue) | Low | Moderate | Moderate to high |\n\n**Decision framework**\n\n1. **Amount and purpose** – small working capital needs vs large long-term investment.\n2. **Cost** – after-tax cost and effect on WACC; compare options numerically (T09).\n3. **Risk** – gearing, interest cover, covenants.\n4. **Control** – owners' willingness to dilute.\n5. **Market conditions** – share price levels, interest rates, investor appetite.\n6. **Shariah preference** – owners or customers may require Islamic finance.\n7. **Maturity matching** – term of finance vs life of asset.\n\n**Example.** A listed beverage company needs Rs. 1,000 million for a new plant with a 15-year life. Options: rights issue or 10-year TFCs. If gearing is low and cash flows stable, TFCs are cheaper after tax and preserve control; if the share price is high and gearing already near covenant limits, a rights issue is safer. CAF 7 exam questions (Spring 2026 Q6, Autumn 2026 Q9) ask students to support the choice with WACC or cost of equity calculations.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Rights issue",
+      "definition": "Offer of new shares to existing shareholders in proportion to their holdings."
+    },
+    {
+      "term": "TERP",
+      "definition": "Theoretical ex-rights price after a rights issue."
+    },
+    {
+      "term": "Convertible bond",
+      "definition": "Debt that holders may convert into shares on specified terms."
+    },
+    {
+      "term": "Covenant",
+      "definition": "Condition in a loan agreement restricting the borrower's actions."
+    },
+    {
+      "term": "Riba",
+      "definition": "Interest or any predetermined excess over a loan amount, prohibited in Islam."
+    },
+    {
+      "term": "Mudarabah",
+      "definition": "Partnership where one provides capital and the other management; capital provider bears normal losses."
+    },
+    {
+      "term": "Musharakah",
+      "definition": "Joint venture with profit by agreed ratio and loss by capital contribution."
+    },
+    {
+      "term": "Murabaha",
+      "definition": "Cost-plus sale with deferred payment."
+    },
+    {
+      "term": "Ijarah",
+      "definition": "Islamic lease of an asset for rentals."
+    },
+    {
+      "term": "Sukuk",
+      "definition": "Certificates of ownership in underlying assets with asset-based returns."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "New rights shares",
+      "content": "Existing shares ÷ rights ratio (e.g. 1-for-4: ÷ 4)",
+      "when_to_use": "Rights issues."
+    },
+    {
+      "name": "Rights issue price",
+      "content": "Nominal value + premium",
+      "when_to_use": "When price is given in parts."
+    },
+    {
+      "name": "TERP",
+      "content": "(Market value of existing shares + cash raised) ÷ total shares after issue",
+      "when_to_use": "Ex-rights price."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A company with 60 million shares at Rs. 120 makes a 1-for-3 rights issue at Rs. 10 nominal plus Rs. 70 premium. Compute new shares, issue price and cash raised.",
+      "solution_steps": [
+        "New shares = 60 million ÷ 3 = 20 million shares.",
+        "Issue price = Rs. 10 + Rs. 70 = Rs. 80 per share.",
+        "Cash raised = 20 million × Rs. 80 = Rs. 1,600 million."
+      ],
+      "final_answer": "20 million shares at Rs. 80, raising Rs. 1,600 million.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Using E1, compute the theoretical ex-rights price.",
+      "solution_steps": [
+        "Value before issue = 60 million × Rs. 120 = Rs. 7,200 million.",
+        "Add cash raised Rs. 1,600 million → Rs. 8,800 million.",
+        "Shares after issue = 60 million + 20 million = 80 million.",
+        "TERP = Rs. 8,800 million ÷ 80 million = Rs. 110 per share."
+      ],
+      "final_answer": "TERP Rs. 110 per share.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "An investor provides Rs. 10 million to a trader under Mudarabah with profit sharing 60:40 (investor:trader). Year 1 profit is Rs. 2 million; Year 2 has a loss of Rs. 1.5 million from a market downturn (no negligence). Show the distribution in each year.",
+      "solution_steps": [
+        "Year 1: investor's share = 60% × Rs. 2 million = Rs. 1.2 million; trader's share = 40% × Rs. 2 million = Rs. 0.8 million.",
+        "Year 2: loss of Rs. 1.5 million from normal business risk is borne entirely by the investor (rabb-ul-maal).",
+        "Investor's capital reduces to Rs. 10 million − Rs. 1.5 million = Rs. 8.5 million (assuming Year 1 profit was distributed); the trader receives nothing and loses his effort.",
+        "If the loss had resulted from the trader's negligence, the trader would bear it."
+      ],
+      "final_answer": "Profit shared 60:40; normal loss of Rs. 1.5 million borne by the investor.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using the premium alone as the rights issue price.",
+      "correct_way": "Issue price is nominal value plus premium."
+    },
+    {
+      "mistake": "Treating preference dividends as tax-deductible.",
+      "correct_way": "Preference dividends are paid from post-tax profit."
+    },
+    {
+      "mistake": "Saying Mudarabah losses are shared by profit ratio.",
+      "correct_way": "Normal losses fall on the capital provider; Musharakah losses follow capital contribution."
+    },
+    {
+      "mistake": "Allowing Islamic banks to keep late-payment penalties as income.",
+      "correct_way": "Excess over debt is riba; it must go to charity."
+    },
+    {
+      "mistake": "Ignoring control and risk when choosing finance.",
+      "correct_way": "Consider cost, risk, control, availability and matching."
+    }
+  ],
+  "exam_tips": [
+    "Show rights issue workings: number, price, cash, TERP.",
+    "State loss-sharing rules precisely for each Islamic contract.",
+    "Support finance choices with numbers (WACC) and qualitative factors.",
+    "Use maturity matching to justify short or long-term finance."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Islamic finance prohibits:",
+      "options": [
+        "Riba",
+        "Profit sharing",
+        "Leasing",
+        "Trade"
+      ],
+      "answer": 0,
+      "explanation": "Principle.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A 1-for-5 rights issue on 100 million shares creates:",
+      "options": [
+        "10 million shares",
+        "20 million shares",
+        "50 million shares",
+        "5 million shares"
+      ],
+      "answer": 1,
+      "explanation": "100 ÷ 5.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Interest on debt is attractive because it is:",
+      "options": [
+        "Paid only if profits arise",
+        "Paid in shares",
+        "Tax-deductible",
+        "Optional"
+      ],
+      "answer": 2,
+      "explanation": "Tax shield.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A cost-plus sale with deferred payment is:",
+      "options": [
+        "Ijarah",
+        "Mudarabah",
+        "Musharakah",
+        "Murabaha"
+      ],
+      "answer": 3,
+      "explanation": "Definition.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "In Mudarabah, a loss from normal business risk is borne by:",
+      "options": [
+        "The rabb-ul-maal only",
+        "The mudarib only",
+        "Both equally",
+        "Both by profit ratio"
+      ],
+      "answer": 0,
+      "explanation": "Spring 2026 MCQ theme.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "An Islamic bank recording a late-payment penalty on Ijarah as income is:",
+      "options": [
+        "Permissible if agreed",
+        "Not permissible, as excess is riba",
+        "Permissible if small",
+        "Permissible once rent is due"
+      ],
+      "answer": 1,
+      "explanation": "Spring 2026 MCQ theme.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "4 shares at Rs. 90 plus 1 new share at Rs. 65. The TERP is:",
+      "options": [
+        "Rs. 77.50",
+        "Rs. 90.00",
+        "Rs. 85.00",
+        "Rs. 82.50"
+      ],
+      "answer": 2,
+      "explanation": "(360 + 65) ÷ 5.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "In Musharakah, losses are shared:",
+      "options": [
+        "Equally always",
+        "By the manager only",
+        "By profit ratio",
+        "In proportion to capital"
+      ],
+      "answer": 3,
+      "explanation": "Rule.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Financing a long-life plant with an overdraft breaches the:",
+      "options": [
+        "Matching principle",
+        "Going concern principle",
+        "Prudence concept",
+        "Accruals concept"
+      ],
+      "answer": 0,
+      "explanation": "Maturity matching.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Convertible bonds usually carry a lower coupon than straight bonds because:",
+      "options": [
+        "They are unsecured",
+        "Holders value the conversion option",
+        "Interest is not deductible",
+        "They never mature"
+      ],
+      "answer": 1,
+      "explanation": "Option value.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A company near its gearing covenant limit with a high share price should generally prefer:",
+      "options": [
+        "More bank borrowing",
+        "Bonds with higher coupons",
+        "Equity finance",
+        "Overdraft finance"
+      ],
+      "answer": 2,
+      "explanation": "Risk.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Under Ijarah, major maintenance and ownership risk generally rest with:",
+      "options": [
+        "The lessee",
+        "The government",
+        "The insurer only",
+        "The lessor (bank)"
+      ],
+      "answer": 3,
+      "explanation": "Ownership risk.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Compare equity and debt finance from the company's perspective.",
+      "model_answer": "1. Equity has no compulsory payments; debt requires fixed interest and repayment.\n2. Debt interest is tax-deductible; dividends are not.\n3. Equity may dilute control; debt does not.\n4. Debt increases financial risk and may impose covenants; equity reduces gearing.",
+      "marking_points": [
+        {
+          "point": "Payments",
+          "marks": 1
+        },
+        {
+          "point": "Tax",
+          "marks": 1
+        },
+        {
+          "point": "Control",
+          "marks": 1
+        },
+        {
+          "point": "Risk",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain Mudarabah, Musharakah, Murabaha, Ijarah and Sukuk.",
+      "model_answer": "1. Mudarabah: capital from one party, management from the other; profit by agreed ratio; normal loss borne by capital provider.\n2. Musharakah: all partners contribute capital; profit by agreed ratio; loss by capital proportion.\n3. Murabaha: bank sells asset at cost plus disclosed margin with deferred payment.\n4. Ijarah: bank leases asset for rentals and keeps ownership risks.\n5. Sukuk: certificates of ownership in assets with asset-based returns.",
+      "marking_points": [
+        {
+          "point": "Mudarabah",
+          "marks": 1
+        },
+        {
+          "point": "Musharakah",
+          "marks": 1
+        },
+        {
+          "point": "Murabaha",
+          "marks": 1
+        },
+        {
+          "point": "Ijarah",
+          "marks": 1
+        },
+        {
+          "point": "Sukuk",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A listed company needs Rs. 500 million for expansion. Discuss factors in choosing between a rights issue and convertible bonds.",
+      "model_answer": "1. Cost: bonds have tax-deductible interest; equity is costlier.\n2. Risk: bonds increase gearing and fixed payments until conversion.\n3. Control: rights issue maintains control if taken up; conversion later dilutes.\n4. Market conditions: high share price favours equity; investor appetite for bonds.\n5. EPS effect: bonds may raise EPS until conversion; equity dilutes immediately.\n6. Covenants and cash flow stability determine debt capacity.",
+      "marking_points": [
+        {
+          "point": "Cost",
+          "marks": 1
+        },
+        {
+          "point": "Risk",
+          "marks": 1
+        },
+        {
+          "point": "Control",
+          "marks": 1
+        },
+        {
+          "point": "Market",
+          "marks": 1
+        },
+        {
+          "point": "EPS",
+          "marks": 1
+        },
+        {
+          "point": "Covenants",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Why is a rights issue priced at a discount?",
+    "Is retained earnings free finance?",
+    "How do sukuk differ from conventional bonds?",
+    "Can an Islamic bank charge for late payment at all?",
+    "What is Diminishing Musharakah used for?",
+    "Are preference shares debt or equity?",
+    "What covenants do banks usually impose?",
+    "When is leasing better than buying?",
+    "How does gearing affect the cost of equity?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q9",
+      "marks": 8,
+      "what_was_tested": "Choosing between rights issue and debt using the dividend growth model; ex-rights price (Q9 pass rate 63%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: Shariah view of a late-payment penalty under Ijarah",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: who bears normal business loss in Mudarabah",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(b)",
+      "marks": 8,
+      "what_was_tested": "Choosing a financing option for an investment; rights issue mechanics (Q6 pass rate 77%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q9(c)",
+      "marks": 4,
+      "what_was_tested": "Factors before choosing new shares or convertible bonds",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Islamic finance rules are stated from general Shariah finance principles; SBP Shariah standards and AAOIFI standards were not opened.",
+    "Tax deductibility of Islamic finance profit/rent is stated generally; Pakistani tax law on specific Islamic modes was not checked.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

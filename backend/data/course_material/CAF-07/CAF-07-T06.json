@@ -1,0 +1,538 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T06",
+  "order": 6,
+  "section": "A",
+  "title": "Business models and the value chain",
+  "standards": [
+    "Syllabus A.b.2"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "A.b.2 (P2/T2): Analyze an organization's business model, including its value chain"
+  ],
+  "summary": "This chapter covers business models (elements and types), Porter's value chain with correct classification of primary and support activities, operating cycle analysis and option evaluation, using the value chain for cost leadership and differentiation, and exam technique for value chain questions.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Business models",
+      "content": "A **business model** explains **how an organisation creates, delivers and captures value**. It answers: who are the customers, what value do we offer, how do we deliver it, and how do we make money?\n\n**Core elements (business model canvas view)**\n\n| Element | Question |\n|---|---|\n| Customer segments | Whom do we serve? |\n| Value proposition | What problem do we solve or need do we meet? |\n| Channels | How do we reach and deliver to customers? |\n| Customer relationships | How do we acquire and keep customers? |\n| Revenue streams | How and how much do customers pay? |\n| Key resources | What assets are essential? |\n| Key activities | What must we do well? |\n| Key partners | Who helps us (suppliers, alliances)? |\n| Cost structure | What are the main costs? |\n\n**Common business model types**\n\n- **Manufacturer / product sales** – make and sell goods.\n- **Retailer / distributor** – buy and resell with a margin.\n- **Subscription** – recurring fees (software, streaming).\n- **Platform / marketplace** – connect buyers and sellers, earn commissions (ride-hailing, food delivery).\n- **Freemium** – free basic service, paid premium features.\n- **Razor and blade** – cheap base product, profits from consumables.\n- **Licensing / franchising** – earn fees for use of brand or know-how.\n\n**Analysing a business model** means checking the **fit** among elements: does the value proposition match customer needs, are channels and costs consistent with the price point, and are key resources and competences in place?\n\n**Example.** A ride-hailing app owns no cars; its value proposition is convenient, tracked rides; revenue is commission per trip; key resources are the app, data and driver network.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Porter's value chain",
+      "content": "**Porter's value chain** breaks an organisation into activities that create value for customers. Margin is the difference between the value customers pay for and the cost of performing the activities.\n\n**Primary activities** (directly create and deliver the product):\n\n1. **Inbound logistics** – receiving, inspecting, storing and issuing inputs (raw materials) to production.\n2. **Operations** – converting inputs into finished products: manufacturing, assembly, testing and quality processes before completion.\n3. **Outbound logistics** – storing finished goods, preparing dispatch, delivering to customers.\n4. **Marketing and sales** – advertising, pricing, sales force, channel management.\n5. **Service** – installation, repairs, warranties, after-sales support.\n\n**Support activities** (support the primary activities):\n\n- **Firm infrastructure** – management, finance, legal, planning.\n- **Human resource management** – recruitment, training, rewards.\n- **Technology development** – R&D, IT, process improvement.\n- **Procurement** – purchasing inputs (the buying function, not physical handling).\n\n**Old Autumn 2022 lesson.** Students named the five primary elements but did not **explain** them or relate activities from the scenario; for a value-addition recommendation they did not say **where in the chain** the activity sat.\n\n**Linkages.** Value is also created by linking activities – for example procurement of better materials reducing defects in operations and service costs.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Classifying activities correctly",
+      "content": "Spring 2026 Q4 (21% pass rate) tested classification of a manufacturer's activities under primary value chain categories. Examiners noted two common errors:\n\n- **Safety certification before completion** belongs to **operations**, because it occurs before the product is finished – not outbound logistics.\n- **Issuing materials from central stores to production** belongs to **inbound logistics**, because it precedes manufacturing – not operations.\n\n**Classification guide**\n\n| Activity | Category | Reason |\n|---|---|---|\n| Receiving and inspecting raw materials | Inbound logistics | Before production |\n| Storing raw materials and issuing to production | Inbound logistics | Handling inputs |\n| Machining, assembly, sealing, testing during production | Operations | Transformation |\n| Final quality certification as part of completing the product | Operations | Before finished goods exist |\n| Warehousing finished goods, dispatch documents, delivery | Outbound logistics | After completion |\n| Advertising, pricing, dealer management | Marketing and sales | Generating demand |\n| Installation, warranty repairs | Service | After sale |\n| Choosing suppliers and negotiating prices | Procurement (support) | Buying function |\n\n**Tip.** Ask: does the activity happen **before** production (inbound), **during or to complete** production (operations), or **after** production and before or at delivery (outbound)?\n\n**Example.** A furniture maker's activities: timber received and dried (inbound), cutting and polishing (operations), packing finished pieces and delivery (outbound), showroom sales (marketing and sales), assembly at customer's home (service).",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Operating cycle analysis and process improvement",
+      "content": "The value chain can be used to analyse **time** as well as cost. The **operating cycle** in a production context is the elapsed time from receipt of materials to dispatch of finished goods; reducing **non-value-adding waiting time** improves cash flow and customer service.\n\n**Worked example (own figures).** A fan manufacturer's cycle:\n\n| Step | Days | Value chain |\n|---|---|---|\n| Inspection of materials | 3 | Inbound logistics |\n| Wait for issue from stores | 2 | Inbound logistics |\n| Production processing | 10 | Operations |\n| Queue at painting station | 2 | Operations |\n| Final testing | 1 | Operations |\n| Packing and dispatch documents | 2 | Outbound logistics |\n| **Total** | **20** | |\n\n**Improvement options**\n\n1. Issue materials immediately after inspection – saves **2 days**, low cost (policy change), some extra stores workload.\n2. Buy a second painting machine – saves **2 days**, high capital cost and installation disruption.\n3. Prepare dispatch documents during testing – saves up to **1 day**, almost no cost.\n\n**Evaluation criteria.** When management wants the **most economical and least disruptive** solution, compare **days saved, cost and disruption** for **each** option. Spring 2026 examiners penalised students who assessed only one option before recommending – marks were allocated for analysing every option.\n\n**Recommendation (this example).** Option 1 gives the largest saving at low cost; Option 3 can be added cheaply; Option 2 is costly and disruptive for the same 2-day saving.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Using the value chain for competitive advantage",
+      "content": "The value chain helps identify where an organisation can achieve **cost leadership** or **differentiation**.\n\n**Cost leadership** – reduce costs in activities:\n\n- Inbound: bulk buying, just-in-time deliveries, supplier integration.\n- Operations: automation, lean production, waste reduction.\n- Outbound: route optimisation, shared warehousing.\n- Marketing: digital channels instead of costly media.\n\n**Differentiation** – add value customers will pay for:\n\n- Inbound: higher-quality materials.\n- Operations: superior design, customisation.\n- Outbound: fast, reliable, tracked delivery.\n- Marketing: strong brand, expert advice.\n- Service: extended warranty, home installation.\n\n**Value-addition recommendation (old Autumn 2022 pattern).** A computer parts retailer losing customers to online sellers could add **on-site installation and technical support** – a **service** activity – or a **click-and-collect** option – **outbound logistics** and **marketing and sales**. The answer must state the activity's **position in the primary value chain**.\n\n**Value system.** An organisation's chain connects with suppliers' and customers' chains. Improvements may come from collaboration – for example vendor-managed inventory with suppliers, or joint forecasting with major customers.\n\n**Outsourcing decisions.** Activities that are not core competences (for example outbound transport) may be outsourced to specialists, while core activities are kept in-house. Before outsourcing, management should compare the cost of in-house performance with the supplier's price, assess the risk to quality and control, and consider whether the activity supports the firm's chosen basis of competition.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Analysing business models and value chains in the exam",
+      "content": "**Typical requirements**\n\n- Identify or classify value chain activities (4 to 10 marks).\n- Recommend improvements or a value-adding activity, with reasons.\n- Evaluate options (time, cost, disruption).\n- Analyse a business model's elements and sustainability.\n\n**Answering approach**\n\n1. **Map** the scenario's activities into a table under each primary activity, with a one-line explanation.\n2. **Identify** bottlenecks, waste and weak links.\n3. **Evaluate every option** against the stated criteria (for example economy and least disruption).\n4. **Recommend** clearly and justify.\n\n**Integrated example.** An online grocery business model: customers are busy urban households; value proposition is next-day delivery of fresh food; channels are an app and website; revenue is product margin plus delivery fee; key activities are sourcing, warehouse picking and last-mile delivery.\n\n- Inbound logistics: daily purchases from wholesale markets – risk of quality variation.\n- Operations: picking and packing in a dark store.\n- Outbound logistics: own delivery riders – major cost.\n- Marketing: app promotions.\n- Service: refunds for damaged items.\n\n**Weakness identified:** delivery cost per order is high. **Options:** minimum order value, delivery slots to batch routes, partnering with a courier. Each should be evaluated for cost and effect on customer value before recommending.\n\n**Key message.** Marks come from **application**: classification with reasons and evaluation of options using scenario facts.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Business model",
+      "definition": "How an organisation creates, delivers and captures value."
+    },
+    {
+      "term": "Value proposition",
+      "definition": "The benefit or solution offered to customers."
+    },
+    {
+      "term": "Value chain",
+      "definition": "Porter's model of activities that create value and margin."
+    },
+    {
+      "term": "Inbound logistics",
+      "definition": "Receiving, storing and issuing inputs to production."
+    },
+    {
+      "term": "Operations",
+      "definition": "Transforming inputs into finished products, including processes before completion."
+    },
+    {
+      "term": "Outbound logistics",
+      "definition": "Storing and distributing finished products to customers."
+    },
+    {
+      "term": "Support activities",
+      "definition": "Infrastructure, HRM, technology development and procurement."
+    },
+    {
+      "term": "Linkages",
+      "definition": "Connections between activities that create additional value."
+    },
+    {
+      "term": "Value system",
+      "definition": "The linked value chains of suppliers, the organisation and customers."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Value chain classification",
+      "content": "Before production: inbound; transformation and completion: operations; after completion: outbound; demand creation: marketing & sales; after sale: service",
+      "when_to_use": "Classification questions."
+    },
+    {
+      "name": "Option evaluation",
+      "content": "For each option: days or cost saved, cost incurred, disruption → recommendation",
+      "when_to_use": "Process improvement questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify for a water-heater manufacturer: (a) inspection of incoming steel; (b) welding and sealing tanks; (c) final pressure-safety certification before units are declared finished; (d) loading trucks for dealers; (e) repairs under warranty.",
+      "solution_steps": [
+        "(a) Inbound logistics – before production.",
+        "(b) Operations – transformation.",
+        "(c) Operations – part of completing the product.",
+        "(d) Outbound logistics – after completion.",
+        "(e) Service – after sale."
+      ],
+      "final_answer": "(a) inbound; (b) and (c) operations; (d) outbound; (e) service.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Describe the business model of a subscription software company selling accounting software to SMEs.",
+      "solution_steps": [
+        "Customer segment: small and medium businesses.",
+        "Value proposition: easy cloud accounting without IT staff.",
+        "Channels: online sign-up and partner accountants.",
+        "Revenue: monthly subscription per user.",
+        "Key resources: software platform and data centres; costs mainly development and hosting."
+      ],
+      "final_answer": "Recurring revenue model built on a cloud platform serving SMEs.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A bicycle maker's cycle is 25 days, including a 3-day wait for materials after inspection and a 4-day queue at the painting line. Options: (i) change stores policy so materials issue same day (cost Rs. 0.5 million a year in extra staff), saving 3 days; (ii) add a painting booth (cost Rs. 12 million plus two weeks' installation shutdown), saving 3 days; (iii) overlap dispatch paperwork with final checks (negligible cost), saving 1 day. Management wants the most economical, least disruptive solution. Recommend.",
+      "solution_steps": [
+        "Option (i): 3 days saved for Rs. 0.5 million a year; little disruption.",
+        "Option (ii): 3 days saved but Rs. 12 million capital and a two-week shutdown – most disruptive.",
+        "Option (iii): 1 day saved at negligible cost and no disruption.",
+        "Recommendation: implement (i), which achieves the largest saving economically, and add (iii) as a quick win; reject (ii)."
+      ],
+      "final_answer": "Adopt option (i), supplemented by (iii); reject (ii).",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Placing pre-completion certification under outbound logistics.",
+      "correct_way": "If it occurs before the product is complete, it is operations."
+    },
+    {
+      "mistake": "Placing issue of materials from stores under operations.",
+      "correct_way": "Handling inputs before production is inbound logistics."
+    },
+    {
+      "mistake": "Evaluating only one option before recommending.",
+      "correct_way": "Analyse each option against the criteria."
+    },
+    {
+      "mistake": "Naming value chain elements without explaining or linking them to the scenario.",
+      "correct_way": "Explain each element and map scenario activities."
+    },
+    {
+      "mistake": "Confusing procurement (buying) with inbound logistics (handling).",
+      "correct_way": "Procurement is a support activity."
+    }
+  ],
+  "exam_tips": [
+    "Use a table: activity, category, reason.",
+    "State the position of any recommended activity in the chain.",
+    "Quantify days saved, costs and disruption for each option.",
+    "Link value chain improvements to cost leadership or differentiation."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Receiving and storing raw materials is part of:",
+      "options": [
+        "Inbound logistics",
+        "Operations",
+        "Outbound logistics",
+        "Service"
+      ],
+      "answer": 0,
+      "explanation": "Primary activity.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which is a support activity?",
+      "options": [
+        "Operations",
+        "Procurement",
+        "Service",
+        "Outbound logistics"
+      ],
+      "answer": 1,
+      "explanation": "Support.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A platform earning commission by connecting drivers and riders is a:",
+      "options": [
+        "Razor and blade model",
+        "Licensing model",
+        "Marketplace model",
+        "Manufacturing model"
+      ],
+      "answer": 2,
+      "explanation": "Platform.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "After-sales repair under warranty belongs to:",
+      "options": [
+        "Operations",
+        "Inbound logistics",
+        "Procurement",
+        "Service"
+      ],
+      "answer": 3,
+      "explanation": "Primary.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Safety certification performed before a product is completed is classified as:",
+      "options": [
+        "Operations",
+        "Outbound logistics",
+        "Service",
+        "Inbound logistics"
+      ],
+      "answer": 0,
+      "explanation": "Spring 2026 comment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Issuing cleared materials from central stores to production is:",
+      "options": [
+        "Operations",
+        "Inbound logistics",
+        "Procurement",
+        "Outbound logistics"
+      ],
+      "answer": 1,
+      "explanation": "Spring 2026 comment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Offering home installation to differentiate is an improvement in:",
+      "options": [
+        "Procurement",
+        "Inbound logistics",
+        "Service",
+        "Firm infrastructure"
+      ],
+      "answer": 2,
+      "explanation": "Service.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The element describing how a business makes money is:",
+      "options": [
+        "Key partners",
+        "Channels",
+        "Value proposition",
+        "Revenue streams"
+      ],
+      "answer": 3,
+      "explanation": "Canvas.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Removing waiting time between steps mainly improves:",
+      "options": [
+        "The operating cycle",
+        "Brand loyalty only",
+        "Tax liability",
+        "Share capital"
+      ],
+      "answer": 0,
+      "explanation": "Cycle time.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "When management wants the least disruptive solution, the best option is usually one that:",
+      "options": [
+        "Needs a long shutdown",
+        "Changes procedures at low cost",
+        "Requires major capital",
+        "Saves the fewest days"
+      ],
+      "answer": 1,
+      "explanation": "Criteria.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Vendor-managed inventory with suppliers improves value through:",
+      "options": [
+        "Outbound marketing",
+        "Service warranties",
+        "The value system linkage",
+        "Firm infrastructure only"
+      ],
+      "answer": 2,
+      "explanation": "Linkages.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Negotiating prices with suppliers is part of:",
+      "options": [
+        "Inbound logistics",
+        "Operations",
+        "Marketing and sales",
+        "Procurement"
+      ],
+      "answer": 3,
+      "explanation": "Support activity.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the five primary activities of Porter's value chain.",
+      "model_answer": "1. Inbound logistics: receiving, storing and issuing inputs.\n2. Operations: converting inputs into finished products.\n3. Outbound logistics: storing and distributing finished goods.\n4. Marketing and sales: creating demand and selling.\n5. Service: support after the sale.",
+      "marking_points": [
+        {
+          "point": "Inbound",
+          "marks": 1
+        },
+        {
+          "point": "Operations",
+          "marks": 1
+        },
+        {
+          "point": "Outbound",
+          "marks": 1
+        },
+        {
+          "point": "Marketing",
+          "marks": 1
+        },
+        {
+          "point": "Service",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "A shoe manufacturer: leather received and tested; leather issued from stores; cutting and stitching; final quality inspection before boxing; dispatch to retailers. Classify each activity with reasons.",
+      "model_answer": "1. Leather received and tested; leather issued from stores – inbound logistics (before production).\n2. Cutting and stitching – operations (transformation).\n3. Final quality inspection before boxing – operations (completing the product).\n4. Dispatch to retailers – outbound logistics (after completion).",
+      "marking_points": [
+        {
+          "point": "Inbound",
+          "marks": 1
+        },
+        {
+          "point": "Operations 1",
+          "marks": 1
+        },
+        {
+          "point": "Operations 2",
+          "marks": 1
+        },
+        {
+          "point": "Outbound",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A computer accessories retailer is losing customers to online sellers. Recommend two value-adding activities, state their place in the value chain and explain the benefits.",
+      "model_answer": "1. Activity 1: on-site installation and technical support.\n2. Position: service.\n3. Benefit: differentiates from online sellers who cannot install; builds loyalty.\n4. Activity 2: same-day click-and-collect and local delivery.\n5. Position: outbound logistics and marketing and sales.\n6. Benefit: combines online convenience with immediate availability.",
+      "marking_points": [
+        {
+          "point": "Activity 1",
+          "marks": 1
+        },
+        {
+          "point": "Position 1",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 1",
+          "marks": 1
+        },
+        {
+          "point": "Activity 2",
+          "marks": 1
+        },
+        {
+          "point": "Position 2",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Is quality control always operations?",
+    "Where does packaging go in the value chain?",
+    "What is the difference between procurement and inbound logistics?",
+    "Can a service company use the value chain?",
+    "How is a business model different from a strategy?",
+    "What makes a business model sustainable?",
+    "How do I quantify operating cycle savings?",
+    "Is IT a support activity or part of operations?",
+    "What is the value system?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(a)",
+      "marks": 4,
+      "what_was_tested": "Identify primary value chain activities of a water-heater manufacturer (Q4 pass rate 21%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(b)",
+      "marks": 7,
+      "what_was_tested": "Recommend the best option to improve the operating cycle (Q4 pass rate 21%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q4(a)",
+      "marks": 10,
+      "what_was_tested": "Primary value chain analysis of a computer store chain",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q4(b)",
+      "marks": 3,
+      "what_was_tested": "Recommend a value addition activity and its position in the chain",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "The business model canvas elements follow common practice; the syllabus names 'business model' without prescribing a specific framework.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

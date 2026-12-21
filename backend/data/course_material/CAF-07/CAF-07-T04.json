@@ -1,0 +1,712 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T04",
+  "order": 4,
+  "section": "A",
+  "title": "Competitive environment: Porter's Five Forces, strategic groups and product life cycle",
+  "standards": [
+    "Syllabus A.a.4"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "A.a.4 (P2/T2): Analyze impacts of competitive environment on a business organization"
+  ],
+  "summary": "This chapter covers the competitive environment: Porter's Five Forces and how to analyse and conclude on each force, the effect of environmental changes on the forces, strategic group mapping and segmentation, and the product life cycle with costs and marketing strategies per stage.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Porter's Five Forces: purpose and structure",
+      "content": "**Porter's Five Forces** analyses the **competitive environment** of an industry to explain its **profit potential**. The stronger the forces, the lower the industry's long-run profitability; the weaker the forces, the higher the potential margins.\n\n**The five forces**\n\n1. **Threat of new entrants**\n2. **Bargaining power of suppliers**\n3. **Bargaining power of buyers (customers)**\n4. **Threat of substitute products or services**\n5. **Competitive rivalry** among existing firms\n\n**How to use it**\n\n- Analyse each force separately and classify its intensity as **high or low** (or medium).\n- Support the classification with **several facts** from the scenario – the Autumn 2026 examiners noted that students gave only one explanation per force and ignored other relevant information.\n- Draw an overall conclusion on industry attractiveness and on the firm's position.\n- Identify the **key driver** – the factor whose change would most alter the forces. In Autumn 2026 the key driver was a **35% import tariff**, whose removal would weaken several forces at once.\n\n**Five forces and margins.** A firm reporting above-average margins usually operates where most forces are weak: high entry barriers, fragmented suppliers, many small customers, few substitutes and limited price rivalry.\n\n**Scope.** The model applies to an **industry** (or segment), not to a single firm's internal strengths; internal issues belong to SWOT and the value chain.",
+      "source_ids": [
+        "R1",
+        "R15"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Threat of new entrants and substitutes",
+      "content": "**Threat of new entrants** depends on **barriers to entry**:\n\n- **Economies of scale** – newcomers face higher unit costs.\n- **Capital requirements** – large investment in plant, technology or networks.\n- **Access to distribution channels** – existing firms control shelf space or dealers.\n- **Brand loyalty and switching costs** of customers.\n- **Government policy and regulation** – licences, tariffs, import bans, standards.\n- **Know-how, patents and experience curve** advantages.\n- **Expected retaliation** by incumbents (price wars).\n\nHigh barriers → **low** threat of entry.\n\n**Threat of substitutes** arises from products in **other industries** that satisfy the same need (for example video calls substituting business travel, solar panels substituting grid electricity).\n\nFactors:\n\n- **Relative price-performance** of the substitute.\n- **Switching costs** for customers.\n- **Customer propensity** to switch.\n\n**Substitutes vs competitors.** Rival brands of the same product are **competitors** (rivalry), not substitutes. Old Autumn 2023 examiners noted students treating long-distance commuting options as substitutes for short-distance micro-mobility, wrongly concluding the substitute threat was high – the substitute must meet the **same need**.\n\n**Example.** For a local steel bar producer protected by a 35% import tariff and needing huge capital investment, the threat of entry is **low**. Substitute materials (timber, aluminium) are not practical for construction-grade reinforcement, so the threat of substitutes is **low**.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Supplier and buyer power",
+      "content": "**Bargaining power of suppliers** is high when:\n\n- suppliers are **few and concentrated** relative to buyers;\n- the input is **critical or differentiated**;\n- **switching costs** are high;\n- suppliers could **integrate forward** into the industry;\n- the industry is not an important customer for the suppliers.\n\nIt is low when suppliers are fragmented, inputs are standard and the buyer can **switch freely** (an Autumn 2026 point: SRML could switch suppliers easily).\n\n**Bargaining power of buyers** is high when:\n\n- buyers are **few, large or concentrated**, or buy in large volumes;\n- products are **undifferentiated**, so buyers can **switch easily**;\n- switching costs are low;\n- buyers can integrate backward;\n- buyers are price-sensitive and well informed.\n\nThe Spring 2026 MCQ described customers who could easily switch suppliers and similar products with intense price competition; the most significant force was **bargaining power of customers**.\n\n**Who is the supplier?** Old Spring 2022 examiners noted students treating sellers of automobiles as suppliers; suppliers provide **inputs to** the industry (for example parts suppliers to car assemblers), while buyers purchase the industry's output.\n\n**Example.** A cement plant buys coal from a few large importers (supplier power **high**) and sells to thousands of small builders and dealers (buyer power **low**, unless large developers dominate demand). Long-term supply agreements with customers can further lower buyer power.",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R13"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Competitive rivalry and overall assessment",
+      "content": "**Rivalry among existing competitors** is intense when:\n\n- there are **many competitors of similar size**;\n- **industry growth is slow**, so firms fight for share;\n- **fixed costs are high** and variable costs low, encouraging price cuts to fill capacity;\n- **excess capacity** exists;\n- products are **undifferentiated**, with low switching costs;\n- **exit barriers** are high (specialised assets, obligations).\n\nThe Spring 2026 MCQ (high fixed costs, low variable costs, undifferentiated products, excess capacity) pointed to **intensified rivalry**.\n\nRivalry is lower where a firm is a dominant leader, products are differentiated, demand is growing or firms have **long-term supply agreements** with customers (an Autumn 2026 example).\n\n**Overall assessment format**\n\n| Force | Intensity | Reasons from scenario |\n|---|---|---|\n| New entrants | Low | Tariff, high capital, scale |\n| Supplier power | Low | Fragmented suppliers; free switching |\n| Buyer power | Low | Long-term contracts; no import alternative |\n| Substitutes | Low | No practical alternative material |\n| Rivalry | Low | Market leader; limited price competition |\n\n**Conclusion:** weak forces explain above-average margins.\n\n**Old Autumn 2024 lesson.** The question required **three factors per force** and an explanation of how each affected the force's strength. Students who just listed factors or concluded from a single force lost marks. When choosing between segments, use the five forces to show why one segment has more favourable conditions.",
+      "source_ids": [
+        "R1",
+        "R9",
+        "R13"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Changes in the environment and the five forces",
+      "content": "Exam questions often ask how a **change** (for example lifting an import ban, a new technology, or deregulation) would alter the forces.\n\n**Example: lifting an import ban on automobiles** (old Spring 2022 Q5)\n\n| Force | Effect |\n|---|---|\n| New entrants | **Strengthens** – foreign brands can enter through imports |\n| Buyer power | **Strengthens** – customers gain choice and bargaining power |\n| Rivalry | **Strengthens** – more competitors and price competition |\n| Supplier power | Local parts suppliers may lose bargaining power if assemblers reduce local production |\n| Substitutes | Imported cars are **competitors**, not substitutes; substitutes (public transport, motorcycles) are largely unchanged |\n\nExaminers noted students treating imported cars as substitutes and discussing generic factors instead of the **specific change**.\n\n**Autumn 2026 key factor.** The **35% import tariff** protected SteelMax. Its removal would increase threat of entry (imports), raise buyer power (alternative sources) and intensify rivalry – weakening the overall position. Identifying the **single factor affecting several forces** earned the marks.\n\n**Approach**\n\n1. Identify the change.\n2. For each force, state whether it strengthens or weakens and why.\n3. Conclude on the impact on industry profitability and on the firm.\n4. Recommend responses (differentiation, cost reduction, long-term contracts, lobbying).",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R15"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Strategic groups and market segments",
+      "content": "**Strategic groups** are clusters of firms within an industry that follow **similar strategies** along key dimensions – for example price level, quality, geographic scope, distribution channel or product range.\n\n**Strategic group mapping**\n\n- Choose two important strategic dimensions (for example price and breadth of services).\n- Plot competitors on a chart; firms close together form a group.\n- Rivalry is usually strongest **within** a group.\n- **Mobility barriers** make it hard to move between groups.\n- **Gaps** on the map may show unserved opportunities.\n\nThe Autumn 2026 MCQ described a consultant mapping private education providers on two strategic dimensions – this is **strategic group mapping**.\n\n**Market segmentation** divides customers into groups with similar needs (age, income, location, lifestyle, usage). Firms choose **target segments** that fit their capabilities and brand.\n\n**Old Autumn 2023 lesson.** A premium men's clothing brand targeting ages 18 to 40 considered three segments; all were unsuitable because they were either cost-conscious (not brand-conscious) or outside the target age range. Students suggested irrelevant segments such as children's or ladies' clothing. Segment choices must fit the **brand positioning and target customer**.\n\n**Example.** On a map of private schools by fee level and number of campuses, low-fee chains cluster in one group, elite single-campus schools in another. A new entrant might target the gap of mid-fee schools with strong digital learning.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "The product life cycle",
+      "content": "The **product life cycle (PLC)** describes the stages a product passes through.\n\n| Stage | Sales | Profit | Typical costs | Marketing strategy |\n|---|---|---|---|---|\n| **Introduction** | Low, slow growth | Losses | R&D, launch advertising, high unit cost | Build awareness; skimming or penetration pricing; early adopters |\n| **Growth** | Rapid rise | Rising | Capacity expansion, distribution | Build brand preference, widen distribution, new features |\n| **Maturity** | Peaks, slows | High then stable | Defensive marketing, cost control | Differentiate, promotions, defend share, find new uses |\n| **Decline** | Falling | Falling | Inventory, support for old models | Harvest, reduce costs, niche focus or withdraw |\n\n**Recognising stages from a scenario.** The Autumn 2026 MCQ described a premium foldable phone launched two years earlier with five new competitors entering – signs of the **growth** stage. Old Autumn 2025 examiners noted students described all four stages generically instead of **identifying the events** in the scenario; old Autumn 2022 examiners noted products confused between introduction and growth.\n\n**Costs other than marketing.** Introduction: R&D and setup; growth: production capacity; maturity: product modifications and price competition; decline: disposal of stock and redundancy costs.\n\n**Limitations.** Stages are hard to identify in advance; managers' actions can extend the cycle; not all products follow the pattern.",
+      "source_ids": [
+        "R1",
+        "R11",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Five Forces",
+      "definition": "Porter's model of competitive pressures determining industry profitability."
+    },
+    {
+      "term": "Barriers to entry",
+      "definition": "Factors that make it difficult for new firms to enter an industry."
+    },
+    {
+      "term": "Substitute",
+      "definition": "A product from another industry that meets the same customer need."
+    },
+    {
+      "term": "Supplier power",
+      "definition": "Ability of input providers to raise prices or reduce quality."
+    },
+    {
+      "term": "Buyer power",
+      "definition": "Ability of customers to force down prices or demand more."
+    },
+    {
+      "term": "Competitive rivalry",
+      "definition": "Intensity of competition among existing firms."
+    },
+    {
+      "term": "Strategic group",
+      "definition": "Firms in an industry following similar strategies."
+    },
+    {
+      "term": "Product life cycle",
+      "definition": "Stages of introduction, growth, maturity and decline."
+    },
+    {
+      "term": "Market segment",
+      "definition": "Group of customers with similar needs or characteristics."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Five forces answer format",
+      "content": "Force → intensity (High/Low) → several scenario reasons → overall conclusion",
+      "when_to_use": "Porter questions."
+    },
+    {
+      "name": "Change analysis",
+      "content": "Change → effect on each force (strengthen/weaken) → impact on profitability → response",
+      "when_to_use": "Environmental change questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify the force mainly described: (a) only two firms supply a critical chemical; (b) customers can buy similar products from many sellers and switch easily; (c) huge capital and licences are needed to start.",
+      "solution_steps": [
+        "(a) Few suppliers of a critical input – high supplier power.",
+        "(b) Easy switching between similar products – high buyer power.",
+        "(c) High capital and licences – high barriers, so low threat of new entrants."
+      ],
+      "final_answer": "(a) supplier power high; (b) buyer power high; (c) entry threat low.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A firm launched a smart-watch 18 months ago. Sales are rising fast, three rivals have launched similar watches, and the firm is expanding production. Identify the PLC stage, two costs and a marketing strategy.",
+      "solution_steps": [
+        "Stage: growth – rapid sales increase and new competitors entering.",
+        "Costs: capacity expansion and widening distribution.",
+        "Strategy: build brand preference, add features and extend distribution before maturity."
+      ],
+      "final_answer": "Growth stage; capacity and distribution costs; brand-building strategy.",
+      "section_id": "S7"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A local dairy industry is protected by a ban on imported milk powder. The government plans to replace the ban with a 10% tariff. Analyse the effect on each force.",
+      "solution_steps": [
+        "New entrants: imports become possible, so threat rises (tariff only partly protects).",
+        "Buyer power: retailers and food processors gain alternatives – rises.",
+        "Rivalry: more brands compete on price – intensifies.",
+        "Supplier power (farmers): local processors may buy less local milk – farmers' power falls.",
+        "Substitutes: plant-based drinks unaffected; imported powder is a competitor, not a substitute.",
+        "Conclusion: industry profitability likely falls; firms should cut costs, differentiate and secure contracts."
+      ],
+      "final_answer": "Most forces strengthen; profitability falls; respond with cost and differentiation strategies.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Giving one reason per force.",
+      "correct_way": "Use all relevant scenario facts for each force."
+    },
+    {
+      "mistake": "Treating rival brands or imports of the same product as substitutes.",
+      "correct_way": "Substitutes meet the same need from a different product/industry."
+    },
+    {
+      "mistake": "Confusing sellers of the product with suppliers.",
+      "correct_way": "Suppliers provide inputs to the industry."
+    },
+    {
+      "mistake": "Listing generic factors instead of analysing the specific change.",
+      "correct_way": "Explain how the stated change affects each force."
+    },
+    {
+      "mistake": "Describing all PLC stages instead of identifying the scenario's stage.",
+      "correct_way": "Identify the stage from facts and link costs and strategies."
+    }
+  ],
+  "exam_tips": [
+    "Classify intensity explicitly as High or Low for each force.",
+    "End with the key factor that most affects the industry's forces.",
+    "For PLC, quote the scenario facts that signal the stage.",
+    "Keep segments consistent with brand positioning."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Customers who can easily switch between similar products indicate high:",
+      "options": [
+        "Bargaining power of buyers",
+        "Bargaining power of suppliers",
+        "Threat of substitutes",
+        "Threat of new entrants"
+      ],
+      "answer": 0,
+      "explanation": "Spring 2026 MCQ theme.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "High fixed costs, excess capacity and undifferentiated products intensify:",
+      "options": [
+        "Supplier power",
+        "Competitive rivalry",
+        "Threat of substitutes",
+        "Barriers to entry"
+      ],
+      "answer": 1,
+      "explanation": "Rivalry.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Rapid sales growth with new competitors entering suggests the:",
+      "options": [
+        "Introduction stage",
+        "Maturity stage",
+        "Growth stage",
+        "Decline stage"
+      ],
+      "answer": 2,
+      "explanation": "PLC.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Plotting competitors on two strategic dimensions is called:",
+      "options": [
+        "Value chain analysis",
+        "SWOT analysis",
+        "BCG analysis",
+        "Strategic group mapping"
+      ],
+      "answer": 3,
+      "explanation": "Autumn 2026 MCQ theme.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which is a barrier to entry?",
+      "options": [
+        "Strong economies of scale",
+        "Many small competitors",
+        "Low capital needs",
+        "No regulation"
+      ],
+      "answer": 0,
+      "explanation": "Barrier.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Video conferencing replacing business travel is an example of:",
+      "options": [
+        "Buyer power",
+        "A substitute",
+        "Supplier power",
+        "Rivalry"
+      ],
+      "answer": 1,
+      "explanation": "Same need.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Supplier power is low when:",
+      "options": [
+        "Inputs are unique",
+        "Suppliers are few",
+        "Buyers can switch freely",
+        "Suppliers can integrate forward"
+      ],
+      "answer": 2,
+      "explanation": "Free switching.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Removing a protective import tariff is most likely to:",
+      "options": [
+        "Reduce rivalry",
+        "Reduce buyer power",
+        "Raise entry barriers",
+        "Increase threat of entry"
+      ],
+      "answer": 3,
+      "explanation": "Imports enter.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A harvesting strategy is typical in the:",
+      "options": [
+        "Decline stage",
+        "Introduction stage",
+        "Growth stage",
+        "Launch phase"
+      ],
+      "answer": 0,
+      "explanation": "PLC.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Long-term supply agreements with customers mainly reduce:",
+      "options": [
+        "Supplier power",
+        "Rivalry and buyer power",
+        "Barriers to entry",
+        "Substitutes"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 point.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Above-average industry margins are usually explained by:",
+      "options": [
+        "Strong buyer power",
+        "Many substitutes",
+        "Weak competitive forces",
+        "Low entry barriers"
+      ],
+      "answer": 2,
+      "explanation": "Five forces logic.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Barriers preventing firms moving from one strategic group to another are called:",
+      "options": [
+        "Exit barriers",
+        "Switching costs",
+        "Entry tariffs",
+        "Mobility barriers"
+      ],
+      "answer": 3,
+      "explanation": "Definition.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "List Porter's five forces and give one factor that makes each force strong.",
+      "model_answer": "1. New entrants: low economies of scale.\n2. Supplier power: few suppliers of a critical input.\n3. Buyer power: large concentrated buyers.\n4. Substitutes: cheaper alternative meeting the same need.\n5. Rivalry: many similar competitors in a slow-growth market.",
+      "marking_points": [
+        {
+          "point": "Entrants",
+          "marks": 1
+        },
+        {
+          "point": "Suppliers",
+          "marks": 1
+        },
+        {
+          "point": "Buyers",
+          "marks": 1
+        },
+        {
+          "point": "Substitutes",
+          "marks": 1
+        },
+        {
+          "point": "Rivalry",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "A cement producer operates in a market with five large plants, high fixed costs, low growth, standard products, coal bought from a few importers, and thousands of small dealers as customers. Analyse the five forces.",
+      "model_answer": "1. New entrants: low threat – large capital and scale required.\n2. Supplier power: high – few coal importers.\n3. Buyer power: low – fragmented small dealers.\n4. Substitutes: low – few alternatives for construction.\n5. Rivalry: high – similar firms, high fixed costs, low growth, standard products.\n6. Overall: moderate profitability; cost control and supply security matter.",
+      "marking_points": [
+        {
+          "point": "Entrants",
+          "marks": 1
+        },
+        {
+          "point": "Suppliers",
+          "marks": 1
+        },
+        {
+          "point": "Buyers",
+          "marks": 1
+        },
+        {
+          "point": "Substitutes",
+          "marks": 1
+        },
+        {
+          "point": "Rivalry",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the stages of the product life cycle and, for each, one cost and one marketing strategy.",
+      "model_answer": "1. Introduction: R&D/launch cost; build awareness with skimming or penetration pricing.\n2. Growth: capacity expansion cost; build brand preference and distribution.\n3. Maturity: defensive promotion cost; differentiate and defend share.\n4. Decline: stock clearance cost; harvest or withdraw.\n5. Stages should be identified from scenario facts.\n6. Managers can extend the cycle through modifications or new uses.",
+      "marking_points": [
+        {
+          "point": "Introduction",
+          "marks": 1
+        },
+        {
+          "point": "Growth",
+          "marks": 1
+        },
+        {
+          "point": "Maturity",
+          "marks": 1
+        },
+        {
+          "point": "Decline",
+          "marks": 1
+        },
+        {
+          "point": "Identification",
+          "marks": 1
+        },
+        {
+          "point": "Extension",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Is government a sixth force?",
+    "How many points per force are expected?",
+    "Are imported products substitutes?",
+    "Can a force be medium rather than high or low?",
+    "How do strategic groups differ from segments?",
+    "How do I identify the PLC stage in a case?",
+    "Can marketing extend a product's maturity stage?",
+    "What are exit barriers?",
+    "How does the five forces model link to SWOT?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2(a)",
+      "marks": 10,
+      "what_was_tested": "Porter's Five Forces with intensity for a dominant steel producer (Q2 pass rate 59%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2(b)",
+      "marks": 3,
+      "what_was_tested": "Reasons for above-average margins and key factor (import tariff) (Q2 pass rate 59%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": null,
+      "what_was_tested": "MCQ: strategic group mapping (individual MCQ marks not confirmed)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iv)",
+      "marks": null,
+      "what_was_tested": "MCQ: product life cycle stage of a foldable phone (among weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: most significant competitive force – buyer power",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: force intensified by high fixed costs and excess capacity",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q4(a)",
+      "marks": 3,
+      "what_was_tested": "Identify PLC stages from scenario (Q4 pass rate 39%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q4(b)",
+      "marks": 7,
+      "what_was_tested": "Costs and marketing strategies per PLC stage (Q4 pass rate 39%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q4(a)",
+      "marks": 3,
+      "what_was_tested": "Most viable segment using five forces (Q4 pass rate 23%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q4(b)",
+      "marks": 11,
+      "what_was_tested": "Three factors per force and their effect (Q4 pass rate 23%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q4",
+      "marks": 9,
+      "what_was_tested": "Five forces analysis of a micro-mobility industry (Q4 pass rate 83%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(a)",
+      "marks": 3,
+      "what_was_tested": "Suitability of segments for a premium clothing brand (Q6 pass rate 15%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(b)",
+      "marks": 2,
+      "what_was_tested": "Recommend a new segment (Q6 pass rate 15%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q5(a)",
+      "marks": 6,
+      "what_was_tested": "Identify PLC stage of four products",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q5(b)",
+      "marks": 7,
+      "what_was_tested": "Costs and promotion strategies by product",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Impact of lifting an import ban on the five forces (Q5 pass rate 49%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Autumn 2022 pass rates are not quoted because the column order in that report was ambiguous; the Autumn 2022 marks for Q5(b) combine 3 + 4 marks.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

@@ -1,0 +1,548 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T20",
+  "order": 20,
+  "section": "C",
+  "title": "Cyber and information security risks and defences",
+  "standards": [
+    "Syllabus C.2",
+    "ISO 27001 and 27002; PECA 2016; SECP cyber security guidelines (to the extent of the study text)"
+  ],
+  "est_hours": 10,
+  "learning_outcomes": [
+    "C.2 (P2/T2): Discuss cyber and information security risks"
+  ],
+  "summary": "This chapter covers information and cyber security and the CIA triad, common cyber threats, layered security, proactive defences, the cyber security workforce challenge and organisational measures, and ISO 27001/27002 and Pakistan's legal and regulatory framework.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Cyber security and information security",
+      "content": "The syllabus asks students to **discuss cyber and information security risks** (C.2). It lists ISO 27001 and 27002, the SECP Guidelines for Cyber Security, the Prevention of Electronic Crimes Act 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002 as references, examined to the extent of the study text.\n\n**Information security** protects information in **all forms** (digital and paper) from unauthorised access, use, disclosure, alteration and destruction.\n\n**Cyber security** is the part of information security concerned with protecting **systems, networks, devices and data from digital attacks**.\n\n**The CIA triad** – core objectives of security:\n\n| Objective | Meaning | Example of breach |\n|---|---|---|\n| **Confidentiality** | Information disclosed only to authorised people | Customer data leaked on social media |\n| **Integrity** | Information accurate and not altered improperly | Hacker changes bank account details for supplier payments |\n| **Availability** | Systems and data accessible when needed | DDoS attack takes internet banking offline |\n\nRelated principles include **authentication** (verifying identity), **authorisation** (granting rights), **non-repudiation** (users cannot deny actions) and **accountability**.\n\n**Why cyber risk is rising**\n\n- more digital channels and remote working;\n- cloud, IoT and third-party connections;\n- organised criminal groups and ransomware-as-a-service;\n- valuable personal and financial data;\n- shortage of cyber security professionals.\n\n**Consequences of cyber incidents:** financial loss, operational disruption, regulatory penalties, legal claims, loss of customer trust and reputational damage.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Common cyber threats",
+      "content": "| Threat | Description |\n|---|---|\n| **Malware** | Malicious software such as viruses, worms, trojans and spyware |\n| **Ransomware** | Malware that encrypts data and demands payment for its release; may also steal data |\n| **Phishing** | Fraudulent emails or messages tricking users into revealing data or clicking malicious links; **spear phishing** targets specific people; **smishing** uses SMS; **vishing** uses voice calls |\n| **Social engineering** | Manipulating people psychologically – for example impersonating a senior executive by phone to obtain passwords |\n| **Business email compromise** | Fake or hijacked executive or supplier emails requesting payments |\n| **Denial of service / DDoS** | Overwhelming systems with traffic to make them unavailable |\n| **Insider threats** | Employees or contractors misusing access, intentionally or carelessly |\n| **Data breaches** | Unauthorised access to and disclosure of sensitive data |\n| **Man-in-the-middle** | Intercepting communications, often on insecure Wi-Fi |\n| **SQL injection and web attacks** | Exploiting weaknesses in web applications to access databases |\n| **Zero-day exploits** | Attacks on vulnerabilities unknown to the vendor |\n| **Credential attacks** | Password guessing, credential stuffing using leaked passwords |\n| **Advanced persistent threats** | Long-term, stealthy intrusions by skilled groups |\n\n**Autumn 2026 Q1(xiv)** (1 mark): an attacker **impersonating the CFO by phone** to persuade an employee to disclose network credentials illustrates **social engineering**. Data breaches, ransomware and insider threats were the distractors.\n\n**Distinguishing tip.** Focus on **how** the attack works: tricking people (social engineering/phishing), flooding systems (DDoS), encrypting data (ransomware), or misuse by trusted people (insider).",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Layered security (defence in depth)",
+      "content": "**Layered security (defence in depth)** uses **multiple independent layers of controls**, so that **if one layer is compromised, the other layers continue to protect** critical assets. No single control is relied on.\n\n**Typical security layers**\n\n1. **Physical security:** controlled access to buildings and data centres.\n2. **Perimeter / network security:** firewalls, intrusion detection and prevention systems (IDS/IPS), DDoS protection, network segmentation, secure VPNs.\n3. **Endpoint security:** antivirus and endpoint detection and response (EDR) on laptops, servers and mobiles; device encryption; patching.\n4. **Application security:** secure coding, web application firewalls, testing, input validation.\n5. **Data security:** encryption at rest and in transit, data loss prevention, masking, backups.\n6. **Identity and access management:** MFA, least privilege, privileged access management.\n7. **Human layer:** security awareness training, phishing simulations, clear policies.\n8. **Monitoring and response:** logging, SIEM, security operations centre, incident response plans.\n\n**Zero trust** complements layering: never trust any user or device by default; verify continuously.\n\n**Example (own).** A phishing email bypasses the email filter (layer 1 fails). The employee has been trained and reports it (human layer). Even if credentials were entered, MFA blocks the login (identity layer), and SIEM flags the attempt (monitoring layer).\n\n**Spring 2026 Q6(b)** (7 marks, 24% pass for Q6): describe layered security, explain two layers, and three proactive defences for a bank. The examiners noted that students did not state that **each layer works independently** so the others still protect assets if one is compromised.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Proactive security defences",
+      "content": "**Reactive** security responds after incidents; **proactive** security aims to **prevent incidents and detect threats early**.\n\n**Proactive defences**\n\n1. **Threat intelligence:** gathering information about current threats, attacker techniques and indicators of compromise, and using it to strengthen defences.\n2. **Real-time monitoring:** continuous monitoring of networks, systems and user behaviour through **SIEM** and a **security operations centre (SOC)**, raising alerts immediately.\n3. **Frequent risk assessments:** regularly identifying and evaluating new threats and vulnerabilities.\n4. **Vulnerability scanning and patch management:** finding and fixing weaknesses before they are exploited.\n5. **Penetration testing and red teaming:** simulated attacks to find gaps.\n6. **Threat hunting:** actively searching for hidden attackers in the network.\n7. **User and Entity Behaviour Analytics (UEBA):** detecting abnormal behaviour such as unusual logins or data downloads.\n8. **Security awareness and phishing simulations.**\n9. **Secure configuration and hardening** of systems.\n10. **Incident response planning and exercises** before incidents occur.\n\n**Spring 2026 Q6(b):** the examiners expected proactive defences such as **threat intelligence, real-time monitoring and frequent risk assessments**.\n\n**Linking defences to the bank incidents (own analysis)**\n\n- Phishing: email security, domain authentication, awareness campaigns.\n- Insider credential sharing: UEBA and privileged access monitoring.\n- DDoS: DDoS mitigation services and traffic monitoring.\n- Stolen laptops: encryption and mobile device management.\n\n**Answer tip.** Name a defence, explain what it does, and say how it prevents future incidents.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Cyber security workforce and organisational measures",
+      "content": "**The cyber security skills shortage** means many organisations cannot recruit enough analysts, engineers and incident responders, even with attractive salaries.\n\n**Practical measures to address the workforce challenge**\n\n1. **Upskill internal talent:** train existing IT and operations staff in cyber security through courses and certifications.\n2. **Inclusive hiring strategies:** widen the talent pool (graduates from varied disciplines, women, career changers), focusing on aptitude rather than narrow experience requirements.\n3. **Collaborate with government, universities and training bodies** to develop programmes that grow the talent pool, including internships and apprenticeships.\n4. **Outsource or co-source** to managed security service providers (MSSPs) or a SOC-as-a-service while building internal capability.\n5. **Automation and AI** in security operations to reduce manual workload.\n6. **Retention strategies:** career paths, recognition, flexible work and continuous learning.\n7. **Mentoring and knowledge sharing** within teams.\n\n**Spring 2026 Q6(c)** (5 marks): a bank could not fill cyber security roles despite attractive packages. Students had to explain five practical measures. The examiners noted that students missed **upskilling internal talent**, **inclusive hiring** and **collaboration with government and educational bodies**.\n\n**Organisational security measures**\n\n- board oversight of cyber risk and a **chief information security officer (CISO)**;\n- **information security policy** and standards;\n- **security awareness** culture;\n- **incident response and business continuity** plans;\n- **third-party security** management;\n- compliance with regulatory guidance (for regulated entities in Pakistan, SBP and SECP requirements).",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Standards and laws: ISO 27001/27002 and Pakistan's framework",
+      "content": "**ISO/IEC 27001** sets requirements for an **information security management system (ISMS)**: a systematic approach to managing sensitive information through **risk assessment, policies, controls and continual improvement** (often described with a plan-do-check-act cycle). Organisations can be **certified** against it.\n\n**ISO/IEC 27002** gives **guidance on information security controls** that organisations can select to treat risks. Its current version groups controls into **organisational, people, physical and technological** themes.\n\n**ISO/IEC 27005** provides guidance on **information security risk management** (chapter 19).\n\n**Pakistan's legal and regulatory framework** (listed in the syllabus; examined to the extent of the study text)\n\n- **Prevention of Electronic Crimes Act, 2016 (PECA):** criminalises offences such as **unauthorised access** to information systems and data, **interference** with systems or data, electronic fraud and forgery, identity misuse and offences against critical infrastructure, and provides for investigation of electronic crimes.\n- **Electronic Transactions Ordinance, 2002 (ETO):** gives **legal recognition to electronic documents, records and signatures**, supporting e-commerce and electronic transactions.\n- **National cyber security policy:** sets the government's approach to protecting national cyber space and critical infrastructure.\n- **SECP Guidelines for Cyber Security:** expectations for regulated entities on governance, risk management, controls and incident reporting.\n- **SBP Enterprise Technology Governance and Risk Management Framework:** requirements for banks and financial institutions on technology governance, information security and cyber risk.\n\n**Why they matter.** Laws deter and punish cybercrime and give legal certainty to electronic business; standards and regulatory frameworks give organisations structured ways to manage security and demonstrate compliance.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Information security",
+      "definition": "Protection of information in all forms from unauthorised access, change or destruction."
+    },
+    {
+      "term": "Cyber security",
+      "definition": "Protection of systems, networks and data from digital attacks."
+    },
+    {
+      "term": "CIA triad",
+      "definition": "Confidentiality, integrity and availability."
+    },
+    {
+      "term": "Social engineering",
+      "definition": "Manipulating people into revealing information or taking unsafe actions."
+    },
+    {
+      "term": "Ransomware",
+      "definition": "Malware that encrypts data and demands payment."
+    },
+    {
+      "term": "Layered security",
+      "definition": "Multiple independent controls so others protect assets if one fails."
+    },
+    {
+      "term": "SIEM",
+      "definition": "Security information and event management: central log collection and real-time alerting."
+    },
+    {
+      "term": "Threat intelligence",
+      "definition": "Information about current threats used to strengthen defences."
+    },
+    {
+      "term": "ISO/IEC 27001",
+      "definition": "Standard for an information security management system."
+    },
+    {
+      "term": "PECA 2016",
+      "definition": "Pakistan's Prevention of Electronic Crimes Act."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "CIA triad",
+      "content": "Confidentiality (who sees), Integrity (accuracy), Availability (access when needed)",
+      "when_to_use": "Classifying security breaches."
+    },
+    {
+      "name": "Security layers",
+      "content": "Physical → perimeter/network → endpoint → application → data → identity → human → monitoring",
+      "when_to_use": "Layered security answers."
+    },
+    {
+      "name": "Proactive defences",
+      "content": "Threat intelligence, real-time monitoring, risk assessments, vulnerability management, penetration testing, UEBA",
+      "when_to_use": "Prevention questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the threat: (a) staff receive emails pretending to be from IT asking them to 'verify' passwords; (b) company files are encrypted with a ransom note; (c) the website goes offline after floods of traffic from thousands of computers; (d) a caller pretending to be the CEO asks a clerk to transfer funds urgently.",
+      "solution_steps": [
+        "(a) Fraudulent emails tricking users: phishing.",
+        "(b) Encryption of files with ransom demand: ransomware.",
+        "(c) Traffic floods from many sources: DDoS attack.",
+        "(d) Impersonation by phone to manipulate an employee: social engineering (vishing)."
+      ],
+      "final_answer": "(a) phishing; (b) ransomware; (c) DDoS; (d) social engineering.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Explain how layered security could protect an insurance company's customer database from an external attacker.",
+      "solution_steps": [
+        "Perimeter layer: firewalls and IDS/IPS block or alert on suspicious traffic reaching the network.",
+        "Identity layer: MFA and least privilege stop an attacker using stolen passwords to access the database.",
+        "Endpoint layer: EDR on servers detects malicious software attempting to run.",
+        "Data layer: encryption at rest means stolen database files cannot be read; data loss prevention blocks bulk transfers.",
+        "Monitoring layer: SIEM correlates alerts across layers for rapid response. Because each layer works independently, failure of one does not expose the database."
+      ],
+      "final_answer": "Independent perimeter, identity, endpoint, data and monitoring layers protect the database even if one fails.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A large bank cannot recruit enough cyber analysts despite high salaries and has suffered rising phishing and insider incidents. Recommend five workforce measures and three proactive defences.",
+      "solution_steps": [
+        "Workforce 1: upskill internal IT and operations staff through certified cyber training.",
+        "Workforce 2: adopt inclusive hiring, recruiting graduates from varied backgrounds based on aptitude.",
+        "Workforce 3: partner with universities, government and training bodies for internships and talent programmes; Workforce 4: use a managed security service provider for 24/7 monitoring while building capacity; Workforce 5: improve retention through career paths and continuous learning.",
+        "Proactive defence 1: threat intelligence to anticipate phishing campaigns targeting banks.",
+        "Proactive defence 2: real-time monitoring with SIEM and UEBA to detect insider misuse; Proactive defence 3: frequent risk assessments and phishing simulations."
+      ],
+      "final_answer": "Upskilling, inclusive hiring, partnerships, managed services and retention; threat intelligence, real-time monitoring/UEBA and frequent assessments.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Describing layered security without layer independence.",
+      "correct_way": "Explain that other layers protect assets if one fails."
+    },
+    {
+      "mistake": "Listing reactive measures as proactive defences.",
+      "correct_way": "Proactive defences prevent or detect early: threat intelligence, monitoring, assessments."
+    },
+    {
+      "mistake": "Confusing social engineering with insider threats.",
+      "correct_way": "Social engineering manipulates people; insiders misuse their own access."
+    },
+    {
+      "mistake": "Recommending only higher salaries for skills shortages.",
+      "correct_way": "Include upskilling, inclusive hiring and partnerships."
+    },
+    {
+      "mistake": "Treating ISO 27001 and 27002 as the same.",
+      "correct_way": "27001 sets ISMS requirements; 27002 gives control guidance."
+    },
+    {
+      "mistake": "Overstating legal details of PECA or ETO.",
+      "correct_way": "Describe their purpose; detail is limited to the study text."
+    }
+  ],
+  "exam_tips": [
+    "Classify breaches using the CIA triad.",
+    "Describe how an attack works to identify its type.",
+    "For layered security, name layers and stress independence.",
+    "Give distinct proactive defences, each with its preventive effect."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "An attacker impersonating the CFO by phone to obtain passwords is:",
+      "options": [
+        "Ransomware",
+        "Social engineering",
+        "A data breach",
+        "An insider threat"
+      ],
+      "answer": 1,
+      "explanation": "Manipulating people.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A DDoS attack mainly affects:",
+      "options": [
+        "Availability",
+        "Confidentiality",
+        "Integrity",
+        "Non-repudiation"
+      ],
+      "answer": 0,
+      "explanation": "Service unavailable.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Malware that encrypts files and demands payment is:",
+      "options": [
+        "Spyware",
+        "Adware",
+        "Ransomware",
+        "A worm only"
+      ],
+      "answer": 2,
+      "explanation": "Ransomware.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The standard setting requirements for an ISMS is:",
+      "options": [
+        "ISO 9001",
+        "ISO 14001",
+        "ISO 27005",
+        "ISO 27001"
+      ],
+      "answer": 3,
+      "explanation": "ISO 27001.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "The key idea of layered security is that:",
+      "options": [
+        "One strong firewall is enough",
+        "Independent layers still protect if one fails",
+        "Only users are responsible",
+        "Encryption replaces all controls"
+      ],
+      "answer": 1,
+      "explanation": "Defence in depth.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Gathering information about current attacker techniques is:",
+      "options": [
+        "Threat intelligence",
+        "Data masking",
+        "Normalization",
+        "Load balancing"
+      ],
+      "answer": 0,
+      "explanation": "Proactive defence.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Central collection and correlation of security logs with alerts is:",
+      "options": [
+        "ETL",
+        "RAID",
+        "SIEM",
+        "OLAP"
+      ],
+      "answer": 2,
+      "explanation": "SIEM.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The law giving legal recognition to electronic signatures in Pakistan is the:",
+      "options": [
+        "Companies Act, 2017",
+        "PECA, 2016",
+        "AML Act, 2010",
+        "ET Ordinance, 2002"
+      ],
+      "answer": 3,
+      "explanation": "ETO 2002.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Training existing IT staff in cyber security addresses skills shortages through:",
+      "options": [
+        "Outsourcing",
+        "Upskilling internal talent",
+        "Inclusive hiring",
+        "Downsizing"
+      ],
+      "answer": 1,
+      "explanation": "Upskilling.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A hacker altering supplier bank details breaches:",
+      "options": [
+        "Integrity",
+        "Availability",
+        "Confidentiality only",
+        "Scalability"
+      ],
+      "answer": 0,
+      "explanation": "Improper alteration.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Guidance on selecting information security controls is provided by:",
+      "options": [
+        "ISO 27001",
+        "ISO 27005",
+        "ISO 27002",
+        "COBIT DSS"
+      ],
+      "answer": 2,
+      "explanation": "ISO 27002.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Simulated attacks to find security gaps are:",
+      "options": [
+        "Threat hunting only",
+        "Data cleansing",
+        "Phishing",
+        "Penetration testing"
+      ],
+      "answer": 3,
+      "explanation": "Pen testing.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 7,
+      "difficulty": "easy",
+      "question": "Describe the layered security approach, explain two security layers, and three proactive defences.",
+      "model_answer": "1. **Layered security** uses multiple independent controls so that if one layer is compromised, **other layers continue to protect** assets.\n2. **Network/perimeter layer:** firewalls, IDS/IPS and segmentation filter and detect malicious traffic.\n3. **Identity and access layer:** MFA and least privilege prevent misuse of stolen credentials.\n4. **Threat intelligence:** using current threat information to strengthen defences.\n5. **Real-time monitoring:** SIEM and SOC detect suspicious activity immediately.\n6. **Frequent risk assessments:** regularly identifying new threats and vulnerabilities.\n7. Together these reduce both the likelihood and impact of incidents.",
+      "marking_points": [
+        {
+          "point": "Concept",
+          "marks": 1
+        },
+        {
+          "point": "Layer 1",
+          "marks": 1
+        },
+        {
+          "point": "Layer 2",
+          "marks": 1
+        },
+        {
+          "point": "Defence 1",
+          "marks": 1
+        },
+        {
+          "point": "Defence 2",
+          "marks": 1
+        },
+        {
+          "point": "Defence 3",
+          "marks": 1
+        },
+        {
+          "point": "Overall",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain five practical measures an organisation can adopt to address a shortage of cyber security professionals.",
+      "model_answer": "1. **Upskill internal talent** through training and certifications.\n2. **Inclusive hiring** to widen the talent pool based on aptitude.\n3. **Collaborate with government and educational bodies** on programmes, internships and apprenticeships.\n4. **Use managed security service providers** for monitoring while building in-house capability.\n5. **Automate security operations and improve retention** through career paths and continuous learning.",
+      "marking_points": [
+        {
+          "point": "Upskill",
+          "marks": 1
+        },
+        {
+          "point": "Inclusive hiring",
+          "marks": 1
+        },
+        {
+          "point": "Collaboration",
+          "marks": 1
+        },
+        {
+          "point": "Managed services",
+          "marks": 1
+        },
+        {
+          "point": "Automation/retention",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 4,
+      "difficulty": "hard",
+      "question": "Explain the purpose of ISO/IEC 27001, ISO/IEC 27002, the Prevention of Electronic Crimes Act 2016 and the Electronic Transactions Ordinance 2002.",
+      "model_answer": "1. **ISO/IEC 27001** sets requirements for an **information security management system** based on risk assessment and continual improvement.\n2. **ISO/IEC 27002** gives **guidance on security controls** grouped into organisational, people, physical and technological themes.\n3. **PECA 2016** criminalises electronic crimes such as **unauthorised access** and **interference** with systems or data and supports their investigation.\n4. **ETO 2002** gives **legal recognition to electronic documents, records and signatures**.",
+      "marking_points": [
+        {
+          "point": "ISO 27001",
+          "marks": 1
+        },
+        {
+          "point": "ISO 27002",
+          "marks": 1
+        },
+        {
+          "point": "PECA",
+          "marks": 1
+        },
+        {
+          "point": "ETO",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between cyber security and information security?",
+    "What is the CIA triad?",
+    "How do I tell phishing from social engineering?",
+    "What is layered security?",
+    "What are proactive security defences?",
+    "How can a company deal with a cyber skills shortage?",
+    "What are ISO 27001 and 27002?",
+    "What do PECA and the Electronic Transactions Ordinance cover?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(xiv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: impersonating the CFO by phone to obtain credentials (social engineering)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(b)",
+      "marks": 7,
+      "what_was_tested": "Layered security approach, two layers and three proactive defences for a bank (Q6 pass rate 24%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(c)",
+      "marks": 5,
+      "what_was_tested": "Five practical measures to address a cyber security workforce shortage",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "PECA 2016, the Electronic Transactions Ordinance 2002, the national cyber security policy, SECP cyber security guidelines and the SBP framework are described in general terms from general knowledge; their texts were not opened and no section numbers are relied on.",
+    "ISO/IEC 27001 and 27002 are described from general knowledge of their current versions; the standards were not opened.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

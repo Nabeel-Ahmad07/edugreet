@@ -1,0 +1,704 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T05",
+  "order": 5,
+  "section": "A",
+  "title": "Overheads: allocation, apportionment and absorption rates",
+  "standards": [
+    "Production and service department costs",
+    "Predetermined overhead rates"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "A.c.1 (P2/T2): Analyze costs of production and service departments for allocation and apportionment of production costs",
+    "A.c.2 (P2/T2): Calculate predetermined factory overheads rate",
+    "A.a.2 (P2/T2): Account for elements of cost to accumulate the cost of product, job or services using absorption, marginal and activity-based costing (absorption part)"
+  ],
+  "summary": "This chapter covers production overheads: allocation, primary apportionment bases, re-apportionment of service departments (direct, step-down, repeated distribution and simultaneous equations), predetermined absorption rates and bases, departmental versus blanket rates, and building a full production cost per unit.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Production overheads and the absorption process",
+      "content": "**Production overheads** are indirect production costs: indirect materials, indirect labour (supervisors, maintenance staff, store-keepers) and indirect expenses (factory rent, power, depreciation of machines, insurance).\n\nThe syllabus asks students to **analyse costs of production and service departments for allocation and apportionment** (A.c.1) and to **calculate predetermined factory overhead rates** (A.c.2).\n\n**The three stages of absorption costing**\n\n| Stage | Meaning |\n|---|---|\n| **Allocation** | Charging a whole cost to one cost centre that alone caused it (for example, wages of the assembly supervisor to Assembly) |\n| **Apportionment** | Sharing a cost that benefits several cost centres on a fair basis (for example, factory rent by floor area) |\n| **Absorption** | Charging the overheads of each production department to units, using a predetermined rate |\n\n**Production and service departments**\n\n- **Production departments** work directly on products (machining, assembly, finishing).\n- **Service departments** support production (maintenance, stores, canteen, quality control). Their costs are **re-apportioned** to production departments, because products pass only through production departments.\n\n**Why predetermined rates?** Actual overheads are known only after the period ends and vary from month to month; production volumes also fluctuate. A **predetermined overhead absorption rate (OAR)**, based on budgets, lets costs be charged to jobs as work happens, supports pricing and smooths seasonal effects. The difference between absorbed and actual overheads is **under- or over-absorption** (T06).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Primary apportionment: choosing bases",
+      "content": "**Common apportionment bases**\n\n| Overhead | Typical basis |\n|---|---|\n| Rent, rates, building insurance, building repairs | Floor area |\n| Heating and lighting | Floor area or volume |\n| Depreciation and insurance of machinery | Cost or carrying amount of machines |\n| Machine repairs and maintenance | Machine hours |\n| Power for machines | Kilowatt-hours (kWh rating × hours run) |\n| Supervision, canteen, personnel costs | Number of employees or labour hours |\n| Stores and purchasing costs | Number of requisitions or orders, or value of material issued |\n\n**Rules**\n\n- Use the **total** of the driver in each department (for example total machine hours worked), not the figure per unit of product.\n- When machines run for different hours, electricity = kWh rating × hours worked.\n- Choose the basis that best reflects **benefit received** or **cause**.\n\n**Examiners' comments**\n\n- **Spring 2026 Q5:** electricity and machine depreciation were shared on machine hours **per unit** instead of the total machine hours in each department.\n- **Autumn 2024 Q1 (15% pass):** electricity was shared on kWh without allowing for each machine's working hours; other overheads were shared on machine hours or operators per machine instead of total operator hours per machine.\n- **Spring 2025 Q3:** fuel and power were shared on number of machines or machine hours instead of energy used; machine repairs on number of machines instead of machine hours.\n- **Spring 2022 Q5:** fuel was shared on machine hours instead of **weighted** machine hours.",
+      "source_ids": [
+        "R1",
+        "R14",
+        "R12"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Secondary apportionment: direct and step methods",
+      "content": "After primary apportionment, service department totals are re-apportioned to production departments.\n\n**Direct method:** service costs go **only to production departments**, ignoring any services that service departments give each other. Simple but less accurate.\n\n**Step-down (sequential) method:** service departments are closed one at a time. The first (usually the one serving most other departments) is shared among all remaining departments, including the other service department; then the second is shared among production departments only. Partly recognises inter-service work.\n\n**Repeated distribution method:** service costs are passed back and forth according to the percentages until the amounts left are negligible. Gives the same answer as simultaneous equations.\n\n**Example (direct method):** after primary apportionment, Machining Rs. 4.2 million, Assembly Rs. 2.3 million, Stores Rs. 0.8 million. Stores serves Machining 60% and Assembly 40%.\n\n- Machining: Rs. 4.2 million + 60% × Rs. 0.8 million = Rs. 4.68 million.\n- Assembly: Rs. 2.3 million + 40% × Rs. 0.8 million = Rs. 2.62 million.\n- Check: Rs. 4.68 million + Rs. 2.62 million = Rs. 7.3 million total ✓.\n\n**Spring 2024 Q2 (7 marks, 86% pass):** factory overhead rates using the repeated distribution method. Examiners said common overheads were not allocated, or were given only to production departments, and some students calculated one combined rate instead of a rate for each production department.\n\n**Always check** that the total after re-apportionment equals the total overheads before it.",
+      "source_ids": [
+        "R1",
+        "R10"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Reciprocal services: simultaneous equations",
+      "content": "When two service departments serve each other, the **simultaneous equation (algebraic) method** finds each department's total cost including its share of the other.\n\n**Method**\n\n1. Let X and Y be the total costs of the two service departments after receiving each other's services.\n2. X = X's own overheads + (X's share of Y) × Y.\n3. Y = Y's own overheads + (Y's share of X) × X.\n4. Solve, then share X and Y to production departments using their percentages.\n\n**Example:** Maintenance (X) has Rs. 1,200,000; Stores (Y) Rs. 800,000. Maintenance serves P1 50%, P2 30%, Stores 20%. Stores serves P1 40%, P2 40%, Maintenance 20%.\n\n- X = Rs. 1,200,000 + 0.2Y; Y = Rs. 800,000 + 0.2X.\n- X = Rs. 1,200,000 + 0.2 × (Rs. 800,000 + 0.2X) → 0.96X = Rs. 1,360,000 → **X = Rs. 1,416,667**.\n- Y = Rs. 800,000 + 0.2 × Rs. 1,416,667 = **Rs. 1,083,333**.\n- P1 receives 50% × X + 40% × Y = Rs. 708,333 + Rs. 433,333 = Rs. 1,141,667; P2 receives Rs. 425,000 + Rs. 433,333 = Rs. 858,333. Total Rs. 2,000,000 ✓.\n\n**Examiners' comments**\n\n- **Spring 2026 Q5 (9 marks, 65% pass):** incorrect equations were formed, and some students used repeated distribution although the question said the company uses simultaneous equations.\n- **Spring 2023 Q9 (16 marks, 72% pass):** incorrect equations; raw material and direct labour left out of product cost.\n- **Spring 2022 Q5:** repeated distribution was used instead of simultaneous equations.\n- **Autumn 2026 Q1(v)** (2.5 marks) tested service department re-apportionment in an MCQ.",
+      "source_ids": [
+        "R16",
+        "R8",
+        "R4"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Predetermined absorption rates and bases",
+      "content": "**OAR = Budgeted overheads of the production department ÷ Budgeted level of the absorption basis**\n\n**Absorption bases**\n\n| Basis | Suitable when |\n|---|---|\n| **Machine hours** | Department is machine-intensive (machining, moulding) |\n| **Direct labour hours** | Department is labour-intensive (assembly, finishing) |\n| Units produced | Only one standard product is made |\n| % of direct labour cost | Labour rates are similar; simple but distorted by rate differences |\n| % of prime cost or material cost | Rarely appropriate; overheads seldom relate to material value |\n\n**Departmental vs blanket rates.** A single factory-wide (**blanket**) rate is acceptable only if all products spend similar proportions of time in each department. Otherwise **departmental rates** give more accurate product costs.\n\n**Example:** Machining overheads Rs. 4.68 million, 20,000 budgeted machine hours → Rs. 234 per machine hour. Assembly Rs. 2.62 million, 26,200 labour hours → Rs. 100 per labour hour. A product taking 3 machine hours and 2 labour hours absorbs 3 hours × Rs. 234 + 2 hours × Rs. 100 = **Rs. 902 per unit**.\n\n**Examiners' comments**\n\n- **Autumn 2022 Q4 (8 marks, 35% pass):** students explained cost **allocation** bases or ABC instead of **absorption** bases; when a new machine was added, the overheads and hours of the two existing machines were left out, so the department's revised OAR was wrong.\n- **Spring 2022 Q5:** OARs were found by dividing department costs by total machine and labour hours of the whole factory.",
+      "source_ids": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Cost per unit and presentation",
+      "content": "**Building a full production cost per unit**\n\n| Element | Source |\n|---|---|\n| Direct material | Quantity per unit × price |\n| Direct labour | Hours per unit × rate |\n| Production overheads | Hours per unit × OAR for each department |\n| **Full production cost** | Total |\n\n**Presentation tips**\n\n- Use an **overhead analysis sheet**: rows for each overhead, columns for each department, a basis column, and a total column that agrees with the overhead total.\n- Show service department re-apportionment below the primary totals.\n- Show the OAR calculation for each production department separately.\n\n**Examiners' comments**\n\n- **Spring 2023 Q9:** raw material and direct labour costs were ignored in the production cost of products; opening and closing units in process were mishandled when working out units produced.\n- **Spring 2021 Q5:** department costs were not allocated to the two products, and under- or over-absorption was found by comparing total department costs with the products' absorbed overheads.\n\n**Technology.** ERP systems apportion overheads automatically using stored drivers (floor area, headcount, meter readings) and post absorbed overheads as jobs are recorded. Accountants must review the bases regularly: when production methods change (for example new automated machines), the old bases may misstate costs.\n\n**Link to ABC (T07).** Traditional absorption uses one volume-based rate per department. Where many overheads are driven by batches, orders or set-ups, ABC may give more accurate costs.",
+      "source_ids": [
+        "R8",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Allocation",
+      "definition": "Charging a whole overhead to the single cost centre that caused it."
+    },
+    {
+      "term": "Apportionment",
+      "definition": "Sharing an overhead among cost centres on a fair basis."
+    },
+    {
+      "term": "Absorption",
+      "definition": "Charging production department overheads to units using a predetermined rate."
+    },
+    {
+      "term": "Service department",
+      "definition": "A department that supports production departments rather than working on products."
+    },
+    {
+      "term": "Re-apportionment",
+      "definition": "Sharing service department costs among production departments."
+    },
+    {
+      "term": "Reciprocal services",
+      "definition": "Services that two or more service departments provide to each other."
+    },
+    {
+      "term": "Overhead absorption rate (OAR)",
+      "definition": "Budgeted overheads divided by the budgeted level of the absorption basis."
+    },
+    {
+      "term": "Blanket rate",
+      "definition": "A single overhead absorption rate used for the whole factory."
+    },
+    {
+      "term": "Direct method",
+      "definition": "Re-apportions service costs only to production departments."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Apportionment",
+      "content": "Department share = Total overhead × Department's basis ÷ Total basis",
+      "when_to_use": "Primary apportionment."
+    },
+    {
+      "name": "Simultaneous equations",
+      "content": "X = Own costs of X + b% × Y\nY = Own costs of Y + a% × X",
+      "when_to_use": "Reciprocal service departments."
+    },
+    {
+      "name": "Overhead absorption rate",
+      "content": "OAR = Budgeted department overheads ÷ Budgeted hours (or units)",
+      "when_to_use": "Predetermined rates."
+    },
+    {
+      "name": "Overheads per unit",
+      "content": "Overheads per unit = Σ (Hours per unit in department × Department OAR)",
+      "when_to_use": "Full production cost."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Waleed Plastics Limited budgets factory overheads of Rs. 12,000,000 for 2026, with 40,000 machine hours and 60,000 direct labour hours. Production is mainly machine-based.\n(a) Calculate the OAR on each basis and choose the more suitable one.\n(b) Calculate the overheads absorbed by a batch using 120 machine hours and 90 labour hours.",
+      "solution_steps": [
+        "(a) Machine-hour rate = Rs. 12,000,000 ÷ 40,000 hours = Rs. 300 per machine hour.",
+        "Labour-hour rate = Rs. 12,000,000 ÷ 60,000 hours = Rs. 200 per labour hour.",
+        "Production is machine-based, so the machine-hour rate better reflects how overheads are caused.",
+        "(b) Absorbed overheads = 120 machine hours × Rs. 300 = Rs. 36,000 (on a labour-hour basis it would be 90 hours × Rs. 200 = Rs. 18,000)."
+      ],
+      "final_answer": "Use Rs. 300 per machine hour; the batch absorbs Rs. 36,000.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Hassan Packaging Limited has two production departments (Cutting and Printing) and one service department (Stores). Budgeted overheads for 2026:\nRent Rs. 3,000,000; machine depreciation Rs. 1,500,000; supervision Rs. 1,200,000; power Rs. 800,000; indirect materials (allocated) Cutting Rs. 400,000, Printing Rs. 300,000, Stores Rs. 100,000.\nData (Cutting / Printing / Stores): floor area 6,000 / 3,000 / 1,000 sq ft; machine cost Rs. 6 million / Rs. 3 million / Rs. 1 million; employees 30 / 20 / 10; kWh 50,000 / 25,000 / 5,000. Stores serves Cutting 60% and Printing 40%.\nBudgeted hours: Cutting 20,000 machine hours; Printing 26,200 labour hours.\nCalculate the OAR for each production department.",
+      "solution_steps": [
+        "Rent by area (6:3:1): Cutting Rs. 1,800,000; Printing Rs. 900,000; Stores Rs. 300,000.",
+        "Depreciation by machine cost (6:3:1): Rs. 900,000; Rs. 450,000; Rs. 150,000.",
+        "Supervision by employees (3:2:1): Rs. 600,000; Rs. 400,000; Rs. 200,000.",
+        "Power by kWh (10:5:1): Rs. 500,000; Rs. 250,000; Rs. 50,000.",
+        "Totals with indirect materials: Cutting Rs. 4,200,000; Printing Rs. 2,300,000; Stores Rs. 800,000 (sum Rs. 7,300,000 ✓).",
+        "Re-apportion Stores: Cutting + Rs. 480,000 = Rs. 4,680,000; Printing + Rs. 320,000 = Rs. 2,620,000.",
+        "OAR Cutting = Rs. 4,680,000 ÷ 20,000 machine hours = Rs. 234 per machine hour.",
+        "OAR Printing = Rs. 2,620,000 ÷ 26,200 labour hours = Rs. 100 per labour hour."
+      ],
+      "final_answer": "Cutting Rs. 234 per machine hour; Printing Rs. 100 per labour hour.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "After primary apportionment, Ghazi Pharma Limited's overheads are: Mixing (P1) Rs. 5,000,000; Packing (P2) Rs. 4,000,000; Maintenance (X) Rs. 1,200,000; Stores (Y) Rs. 800,000.\nMaintenance serves P1 50%, P2 30% and Stores 20%. Stores serves P1 40%, P2 40% and Maintenance 20%.\nBudgeted hours: P1 30,000 machine hours; P2 25,000 labour hours.\nUsing simultaneous equations, calculate total overheads and the OAR of each production department.",
+      "solution_steps": [
+        "Equations: X = Rs. 1,200,000 + 0.2Y; Y = Rs. 800,000 + 0.2X.",
+        "Substitute: X = Rs. 1,200,000 + 0.2 × (Rs. 800,000 + 0.2X) = Rs. 1,360,000 + 0.04X; 0.96X = Rs. 1,360,000; X = Rs. 1,416,667.",
+        "Y = Rs. 800,000 + 0.2 × Rs. 1,416,667 = Rs. 1,083,333.",
+        "P1 receives 0.5 × Rs. 1,416,667 + 0.4 × Rs. 1,083,333 = Rs. 708,333 + Rs. 433,333 = Rs. 1,141,667.",
+        "P2 receives 0.3 × Rs. 1,416,667 + 0.4 × Rs. 1,083,333 = Rs. 425,000 + Rs. 433,333 = Rs. 858,333.",
+        "Check: Rs. 1,141,667 + Rs. 858,333 = Rs. 2,000,000, equal to service costs Rs. 1,200,000 + Rs. 800,000 ✓.",
+        "P1 total = Rs. 6,141,667; OAR = Rs. 6,141,667 ÷ 30,000 machine hours = Rs. 204.72 per machine hour.",
+        "P2 total = Rs. 4,858,333; OAR = Rs. 4,858,333 ÷ 25,000 labour hours = Rs. 194.33 per labour hour."
+      ],
+      "final_answer": "Mixing Rs. 204.72 per machine hour; Packing Rs. 194.33 per labour hour.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Apportioning on the driver per unit of product.",
+      "correct_way": "Use the total driver in each department (for example total machine hours worked)."
+    },
+    {
+      "mistake": "Ignoring different running hours when sharing electricity.",
+      "correct_way": "Use kWh rating × hours worked for each machine."
+    },
+    {
+      "mistake": "Using repeated distribution when the question requires simultaneous equations.",
+      "correct_way": "Follow the method the question specifies."
+    },
+    {
+      "mistake": "Forming equations that ignore the reciprocal share.",
+      "correct_way": "Each service department's total includes its share of the other."
+    },
+    {
+      "mistake": "Using a single factory rate when products use departments differently.",
+      "correct_way": "Calculate a separate OAR for each production department."
+    },
+    {
+      "mistake": "Forgetting to check totals after apportionment.",
+      "correct_way": "Total overheads must be the same before and after re-apportionment."
+    }
+  ],
+  "exam_tips": [
+    "Lay out an overhead analysis sheet with a basis column and a check total.",
+    "Write the apportionment ratio (for example 6:3:1) before calculating.",
+    "Round only the final OAR, not the intermediate X and Y values.",
+    "State the absorption basis you chose and why."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Charging the whole salary of the assembly supervisor to the Assembly department is called:",
+      "options": [
+        "Overhead apportionment",
+        "Overhead allocation",
+        "Overhead absorption",
+        "Re-apportionment"
+      ],
+      "answer": 1,
+      "explanation": "A cost caused wholly by one cost centre is allocated to it.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The most suitable basis for apportioning factory rent is:",
+      "options": [
+        "Number of employees",
+        "Machine hours worked",
+        "Floor area occupied",
+        "Value of materials"
+      ],
+      "answer": 2,
+      "explanation": "Rent relates to space, so floor area is the fair basis.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A highly automated department should normally absorb overheads using:",
+      "options": [
+        "Machine hours",
+        "Direct labour hours",
+        "Material cost",
+        "Prime cost percentage"
+      ],
+      "answer": 0,
+      "explanation": "Overheads in machine-intensive departments are driven mainly by machine time.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The direct method of re-apportionment:",
+      "options": [
+        "Uses simultaneous equations",
+        "Repeats until amounts are nil",
+        "Closes departments one by one",
+        "Ignores inter-service work"
+      ],
+      "answer": 3,
+      "explanation": "Service costs go straight to production departments, ignoring services between service departments.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Power of Rs. 900,000 is shared by kWh. Machine A is rated 10 kW and runs 2,000 hours; machine B is rated 20 kW and runs 500 hours. A's share is:",
+      "options": [
+        "Rs. 300,000",
+        "Rs. 450,000",
+        "Rs. 600,000",
+        "Rs. 675,000"
+      ],
+      "answer": 2,
+      "explanation": "kWh: A 20,000, B 10,000; A's share = Rs. 900,000 × 2/3 = Rs. 600,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "X = Rs. 520,000 + 0.25Y and Y = Rs. 200,000 + 0.2X. The total cost of X to re-apportion is:",
+      "options": [
+        "Rs. 570,000",
+        "Rs. 600,000",
+        "Rs. 650,000",
+        "Rs. 520,000"
+      ],
+      "answer": 1,
+      "explanation": "X = Rs. 520,000 + 0.25 × (Rs. 200,000 + 0.2X); 0.95X = Rs. 570,000; X = Rs. 600,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Budgeted overheads are Rs. 7,500,000 and budgeted labour hours 50,000. A job taking 36 labour hours absorbs:",
+      "options": [
+        "Rs. 5,400",
+        "Rs. 5,200",
+        "Rs. 5,000",
+        "Rs. 5,600"
+      ],
+      "answer": 0,
+      "explanation": "OAR = Rs. 150 per hour; 36 hours × Rs. 150 = Rs. 5,400.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "After primary apportionment, a service department has Rs. 900,000, shared 70:30 by production departments P and Q. P's total rises by:",
+      "options": [
+        "Rs. 270,000",
+        "Rs. 900,000",
+        "Rs. 450,000",
+        "Rs. 630,000"
+      ],
+      "answer": 3,
+      "explanation": "70% × Rs. 900,000 = Rs. 630,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A blanket overhead rate is acceptable when:",
+      "options": [
+        "Products use departments similarly",
+        "Departments have different bases",
+        "Service costs are very large",
+        "Overheads change each month"
+      ],
+      "answer": 0,
+      "explanation": "If all products spend similar proportions of time in each department, one rate gives similar costs.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Which method gives the same result as simultaneous equations?",
+      "options": [
+        "The direct method of sharing",
+        "The step-down method of sharing",
+        "The repeated distribution method",
+        "A single blanket overhead rate"
+      ],
+      "answer": 2,
+      "explanation": "Repeated distribution, carried to a negligible balance, fully recognises reciprocal services.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Department overheads Rs. 2,400,000 for 8,000 machine hours. A new machine adds Rs. 900,000 and 2,000 hours. The revised OAR is:",
+      "options": [
+        "Rs. 450 per hour",
+        "Rs. 330 per hour",
+        "Rs. 300 per hour",
+        "Rs. 375 per hour"
+      ],
+      "answer": 1,
+      "explanation": "(Rs. 2,400,000 + Rs. 900,000) ÷ (8,000 hours + 2,000 hours) = Rs. 330 per hour; using only the new machine would wrongly give Rs. 450.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Machine repairs of Rs. 480,000 should be apportioned between two departments on the basis that best reflects wear from use. The first has 3 machines and 6,000 machine hours in total; the second has 5 machines and 2,000 machine hours in total. The first department's share is:",
+      "options": [
+        "Rs. 180,000",
+        "Rs. 240,000",
+        "Rs. 300,000",
+        "Rs. 360,000"
+      ],
+      "answer": 3,
+      "explanation": "By machine hours: Rs. 480,000 × 6,000 ÷ 8,000 = Rs. 360,000; by number of machines it would wrongly be Rs. 180,000.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Distinguish between allocation, apportionment and absorption of overheads, and explain why predetermined absorption rates are used.",
+      "model_answer": "1. **Allocation:** charging a whole overhead to the single cost centre that caused it.\n2. **Apportionment:** sharing an overhead that benefits several cost centres on a fair basis such as floor area or machine hours.\n3. **Absorption:** charging production department overheads to units using a rate per hour or per unit.\n4. Predetermined rates let costs be charged to jobs **as production happens**, for pricing and inventory valuation, without waiting for actual totals.\n5. They also **smooth** seasonal changes in overheads and output; differences are dealt with as under- or over-absorption.",
+      "marking_points": [
+        {
+          "point": "Allocation",
+          "marks": 1
+        },
+        {
+          "point": "Apportionment",
+          "marks": 1
+        },
+        {
+          "point": "Absorption",
+          "marks": 1
+        },
+        {
+          "point": "Timeliness",
+          "marks": 1
+        },
+        {
+          "point": "Smoothing",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Ayesha Foods Limited has production departments Cooking and Packing and service departments Maintenance and Quality Control (QC). Overheads after primary apportionment: Cooking Rs. 3,600,000; Packing Rs. 2,400,000; Maintenance Rs. 900,000; QC Rs. 600,000.\nMaintenance serves Cooking 50%, Packing 30% and QC 20%. QC serves Cooking 60% and Packing 40% (none to Maintenance).\nBudgeted hours: Cooking 24,000 machine hours; Packing 16,000 labour hours.\nUsing the step-down method (Maintenance first), calculate the OAR for each production department.",
+      "model_answer": "1. Maintenance first, shared to all other departments: Cooking 50% × Rs. 900,000 = **Rs. 450,000**.\n2. Packing 30% × Rs. 900,000 = **Rs. 270,000**; QC 20% × Rs. 900,000 = **Rs. 180,000**.\n3. QC total = Rs. 600,000 + Rs. 180,000 = **Rs. 780,000**.\n4. QC shared: Cooking 60% × Rs. 780,000 = **Rs. 468,000**; Packing 40% × Rs. 780,000 = **Rs. 312,000**.\n5. Cooking total = Rs. 3,600,000 + Rs. 450,000 + Rs. 468,000 = **Rs. 4,518,000**.\n6. Packing total = Rs. 2,400,000 + Rs. 270,000 + Rs. 312,000 = **Rs. 2,982,000** (check: Rs. 4,518,000 + Rs. 2,982,000 = Rs. 7,500,000 ✓).\n7. OAR Cooking = Rs. 4,518,000 ÷ 24,000 machine hours = **Rs. 188.25 per machine hour**.\n8. OAR Packing = Rs. 2,982,000 ÷ 16,000 labour hours = **Rs. 186.38 per labour hour**.",
+      "marking_points": [
+        {
+          "point": "Maintenance to Cooking",
+          "marks": 1
+        },
+        {
+          "point": "Maintenance to Packing and QC",
+          "marks": 1
+        },
+        {
+          "point": "QC total",
+          "marks": 1
+        },
+        {
+          "point": "QC shared",
+          "marks": 1
+        },
+        {
+          "point": "Cooking total",
+          "marks": 1
+        },
+        {
+          "point": "Packing total and check",
+          "marks": 1
+        },
+        {
+          "point": "Cooking OAR",
+          "marks": 1
+        },
+        {
+          "point": "Packing OAR",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Bashir Auto Parts Limited: after primary apportionment, Pressing Rs. 6,000,000; Welding Rs. 4,500,000; Tool Room (T) Rs. 1,500,000; Power House (H) Rs. 1,000,000.\nTool Room serves Pressing 60%, Welding 30% and Power House 10%. Power House serves Pressing 50%, Welding 30% and Tool Room 20%.\nCalculate the total overheads of Pressing and Welding using simultaneous equations.",
+      "model_answer": "1. Equations: **T = Rs. 1,500,000 + 0.2H**; **H = Rs. 1,000,000 + 0.1T**.\n2. T = Rs. 1,500,000 + 0.2 × (Rs. 1,000,000 + 0.1T) = Rs. 1,700,000 + 0.02T; 0.98T = Rs. 1,700,000.\n3. **T = Rs. 1,734,694**.\n4. **H = Rs. 1,000,000 + Rs. 173,469 = Rs. 1,173,469**.\n5. Pressing receives 0.6 × Rs. 1,734,694 + 0.5 × Rs. 1,173,469 = Rs. 1,040,816 + Rs. 586,735 = Rs. 1,627,551; total **Rs. 7,627,551**.\n6. Welding receives 0.3 × Rs. 1,734,694 + 0.3 × Rs. 1,173,469 = Rs. 520,408 + Rs. 352,041 = Rs. 872,449; total **Rs. 5,372,449**.\n7. Check: Rs. 1,627,551 + Rs. 872,449 = Rs. 2,500,000 = Rs. 1,500,000 + Rs. 1,000,000 ✓.",
+      "marking_points": [
+        {
+          "point": "Equations",
+          "marks": 1
+        },
+        {
+          "point": "Substitution",
+          "marks": 1
+        },
+        {
+          "point": "T",
+          "marks": 1
+        },
+        {
+          "point": "H",
+          "marks": 1
+        },
+        {
+          "point": "Pressing",
+          "marks": 1
+        },
+        {
+          "point": "Welding",
+          "marks": 1
+        },
+        {
+          "point": "Check",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between allocation and apportionment?",
+    "Which basis should I use for each overhead?",
+    "How do I re-apportion service department costs?",
+    "How do simultaneous equations work for service departments?",
+    "When should I use machine hours instead of labour hours?",
+    "Why are departmental rates better than a blanket rate?",
+    "How do I calculate overheads per unit?",
+    "How do I deal with machines that run different hours?",
+    "What happens if a new machine is added to a department?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(v)",
+      "marks": 2.5,
+      "what_was_tested": "MCQ: re-apportionment of service department costs",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5",
+      "marks": 9,
+      "what_was_tested": "Overhead allocation and apportionment with simultaneous-equation re-apportionment of service departments; 65% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Overhead rate per machine hour for three machines (electricity by kWh and hours; other overheads by operator hours); 15% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q2",
+      "marks": 7,
+      "what_was_tested": "Departmental overhead rates using the repeated distribution method, including common overheads; 86% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q9",
+      "marks": 16,
+      "what_was_tested": "Overhead allocation and apportionment with service departments and cost per unit of products; 72% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Bases for absorbing factory overheads and their selection (2) and revised overhead rate after adding a machine (6); 35% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Departmental overhead absorption rates with service departments (weighted machine hours, simultaneous equations); 77% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q5",
+      "marks": null,
+      "what_was_tested": "Overhead allocation to two products and under/over absorbed overheads",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only session (Spring 2021): marks are null.",
+    "Equation results are rounded to the nearest rupee; totals are checked against unrounded figures.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

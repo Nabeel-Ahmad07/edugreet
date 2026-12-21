@@ -1,0 +1,769 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T07",
+  "order": 7,
+  "section": "B",
+  "title": "Performance: time, reciprocal promises, impossibility and discharge",
+  "standards": [
+    "Contract Act, 1872: sections 46 to 67"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B.4 (P2/T2): Apply provisions governing the performance of contracts (sections 46 to 67)"
+  ],
+  "summary": "This chapter covers sections 46 to 67 of the Contract Act, 1872: time and place of performance, reciprocal promises, failure to perform at a fixed time, impossibility (initial and supervening), appropriation of payments, novation, remission and rescission, restoration of benefits and the grounds on which a party may rescind.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Time and place of performance (sections 46 to 50)",
+      "content": "The syllabus asks students to **apply provisions governing the performance of contracts** (B.4).\n\n| Section | Situation | Rule |\n|---|---|---|\n| **46** | No application by promisee needed and **no time specified** | Perform within a **reasonable time** (a question of fact) |\n| **47** | Time specified, no application needed | Perform on that day **during usual business hours** and at the place where the promise ought to be performed |\n| **48** | Promisor to perform on a certain day **when the promisee applies** | Promisee must apply at a **proper place** and within **usual business hours** |\n| **49** | No application needed and **no place fixed** | Promisor must **apply to the promisee to appoint a reasonable place** and perform there |\n| **50** | Promisee prescribes or sanctions a manner or time | Performance in that manner and at that time is valid (for example, payment by cheque or bank transfer if the creditor agrees) |\n\n**Example:** a contract requires delivery of 200 drums on 15 May with no time of day stated. Delivery at 7 p.m. after the buyer's office has closed is not proper performance under section 47.\n\n**Examiners' comments**\n\n- **Autumn 2023 Q5(a)** (3 marks, 46% pass): advising on the time and place of delivery where the contract was silent.\n- **Autumn 2022 Q10(b)** (4 marks, 45% pass): rules on time and place where neither is specified.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R12",
+        "R8"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Reciprocal promises (sections 51 to 54, 57 and 58)",
+      "content": "**Section 51:** when promises are to be performed **simultaneously**, a promisor need not perform unless the promisee is **ready and willing** to perform his reciprocal promise.\n\n**Section 52:** reciprocal promises are performed in the **order fixed by the contract**; if no order is fixed, in the order the **nature of the transaction** requires.\n\n**Section 53:** if one party **prevents** the other from performing, the contract becomes **voidable at the option of the party prevented**, who may also claim compensation.\n\n**Section 54:** where one promise cannot be performed (or its performance claimed) until the other has been performed, and the party who should perform first **fails**, he cannot claim performance of the reciprocal promise and must compensate the other.\n\n**Section 57 (legal and illegal promises):** where persons promise to do certain things that are legal and, further, other things that are illegal, the first set is a valid contract and the second a void agreement.\n\n**Section 58 (alternative promises):** if one branch of an alternative promise is illegal, only the **legal branch** can be enforced.\n\n**Examiners' comments**\n\n- **Autumn 2025 Q6(b)** (4 marks, 69% pass): students listed rules such as simultaneous performance, order of performance and prevention without explaining them.\n- **Autumn 2026 Q4(a)** (5 marks, 48% pass): students missed that **prevention** by one party makes the contract voidable at the option of the party prevented.",
+      "source_ids": [
+        "R2",
+        "R18",
+        "R20"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Failure to perform at a fixed time (section 55)",
+      "content": "**Section 55** deals with promises to be performed at or before a **specified time**.\n\n| Situation | Effect |\n|---|---|\n| **Time is of the essence** and the promisor fails to perform in time | The contract (or the unperformed part) becomes **voidable at the option of the promisee** |\n| **Time is not of the essence** | The contract does **not** become voidable, but the promisee may claim **compensation** for loss caused by the delay |\n| Promisee **accepts late performance** where the contract was voidable | He cannot claim compensation for the delay **unless he gives notice** of his intention to do so **at the time of acceptance** |\n\n**Is time of the essence?** It depends on the parties' intention: express words (\"time is of the essence\"), the nature of the contract (perishable goods, event-linked delivery, seasonal goods), or circumstances known to both parties at the time of contracting.\n\n**Examiners' comments**\n\n- **Spring 2025 Q7(b)** (5 marks, 55% pass): students addressed only the case where time was essential and ignored the case where it was not.\n- **Spring 2025 Q8(d):** students wrongly concluded that time was not of the essence; because it was, the buyer could accept late delivery and claim compensation only with notice, or reject the delivery.\n- **Autumn 2026 Q3(a)** (6 marks, 33% pass): students did not see that time was of the essence for a system needed for a dated demonstration, or that if the delay was caused by the buyer, the supplier could rescind and claim compensation.",
+      "source_ids": [
+        "R2",
+        "R16",
+        "R20"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Impossibility of performance (section 56)",
+      "content": "**Section 56** has three parts:\n\n1. **Initial impossibility:** an agreement to do an act **impossible in itself** is **void**.\n2. **Supervening impossibility (frustration):** a contract to do an act which, **after the contract is made**, becomes **impossible**, or (by reason of an event the promisor could not prevent) **unlawful**, becomes **void** when the act becomes impossible or unlawful.\n3. **Compensation:** where the promisor **knew, or with reasonable diligence might have known**, that the act was impossible or unlawful and the promisee did not know, the promisor must **compensate** the promisee for loss from non-performance.\n\n**Common grounds of supervening impossibility**\n\n- **Destruction** of the subject matter (a hall burns down before a booked event).\n- **Death or incapacity** where personal performance is required.\n- **Change of law** making performance unlawful (an import ban).\n- **Outbreak of war** affecting performance.\n- Non-occurrence of an event that is the **basis** of the contract.\n\n**Not grounds of impossibility:** mere **difficulty**, higher cost, strikes or shortages that only make performance more expensive, failure of one of several sources of supply, or default of a third party the promisor relied on.\n\n**Consequence:** the contract becomes void; any advantage received must be **restored** (section 65).\n\n**Examiners' comments**\n\n- **Spring 2023 Q8(c)** (3 marks) asked for the acceptable grounds of supervening impossibility.\n- **Spring 2022 Q5** (15 marks, 29% pass) contained five short scenarios on impossibility and performance.",
+      "source_ids": [
+        "R2",
+        "R10",
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Appropriation of payments (sections 59 to 61)",
+      "content": "When a debtor owes **several distinct debts** to the same creditor and makes a payment not enough to clear them all, sections 59 to 61 decide which debt is reduced.\n\n| Section | Situation | Rule |\n|---|---|---|\n| **59** | Debtor **indicates** (expressly or by circumstances) which debt is paid | Payment applied to that debt |\n| **60** | Debtor **does not indicate** | Creditor may apply it to **any lawful debt** actually due, even a **time-barred** debt |\n| **61** | **Neither** party appropriates | Applied to debts **in order of time**, whether or not time-barred; if debts are of **equal standing**, applied **proportionately** |\n\n**Implied indication.** Circumstances can show the debtor's intention, for example a payment of exactly the amount of one invoice, or a cheque sent with a specific invoice number.\n\n**Example:** a retailer owes a supplier invoices of Rs. 200,000 (January), Rs. 300,000 (March) and Rs. 300,000 (April, same date as another order of Rs. 300,000). It pays Rs. 400,000 without instructions, and the supplier does not appropriate. Under section 61 the payment clears the January invoice (Rs. 200,000) and Rs. 200,000 of the March invoice.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q4(b)** (4 marks, 48% pass): students did not mention that, where neither party appropriates, payment goes to debts in order of time and, if equal standing, proportionately.\n- **Autumn 2025 Q8(c)** (4 marks): the same point was missed.\n- **Autumn 2021 Q3(b)** (comment-only): payments carried an **implied intimation** of which debt was being settled.",
+      "source_ids": [
+        "R2",
+        "R20",
+        "R18"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Contracts that need not be performed (sections 62 to 67)",
+      "content": "| Section | Rule |\n|---|---|\n| **62 – Novation, rescission, alteration** | If the parties agree to substitute a **new contract**, or to **rescind** or **alter** it, the original contract **need not be performed** |\n| **63 – Remission** | The promisee may **dispense with or remit** performance wholly or in part, **extend time**, or accept **any satisfaction** he thinks fit (for example, accepting a lesser sum in full settlement) |\n| **64 – Rescission of voidable contract** | The party rescinding need not perform; if he has received a benefit, he must **restore** it |\n| **65 – Void agreements** | When an agreement is discovered to be void, or a contract becomes void, a person who received an advantage must **restore it or compensate** |\n| **66 – Communicating rescission** | Rescission of a voidable contract is communicated or revoked in the same way as a proposal |\n| **67 – Neglect to afford facilities** | If the promisee neglects or refuses to give the promisor **reasonable facilities** for performance, the promisor is excused for any resulting non-performance |\n\n**When can a party rescind?** Drawing together several sections (as **Autumn 2026 Q4(a)** required):\n\n- consent caused by coercion, undue influence, fraud or misrepresentation (sections 19 and 19A);\n- the other party refuses to perform wholly (section 39);\n- the other party **prevents** performance of reciprocal promises (section 53);\n- the other party fails to perform at a fixed time where **time is of the essence** (section 55).\n\n**Comment-only session:** **Spring 2020 Q2** included a promise to withdraw a case and the meaning of assignment of contracts.",
+      "source_ids": [
+        "R2",
+        "R20"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Reciprocal promises",
+      "definition": "Promises that form the consideration for each other."
+    },
+    {
+      "term": "Time of the essence",
+      "definition": "A term or circumstance making timely performance vital, so delay makes the contract voidable."
+    },
+    {
+      "term": "Supervening impossibility",
+      "definition": "An event after contracting that makes performance impossible or unlawful, making the contract void."
+    },
+    {
+      "term": "Appropriation of payments",
+      "definition": "Deciding which of several debts a payment discharges."
+    },
+    {
+      "term": "Novation",
+      "definition": "Substitution of a new contract for the original one."
+    },
+    {
+      "term": "Remission",
+      "definition": "The promisee's acceptance of less than full performance, or extension of time."
+    },
+    {
+      "term": "Rescission",
+      "definition": "Cancellation of a contract by a party entitled to avoid it."
+    },
+    {
+      "term": "Prevention of performance",
+      "definition": "Conduct of one party that stops the other from performing; the contract becomes voidable."
+    },
+    {
+      "term": "Reasonable time",
+      "definition": "The time a prudent person would take in the circumstances; a question of fact."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Section 55",
+      "content": "Time essential + delay → voidable by promisee\nTime not essential → compensation only\nAccepts late performance → compensation only if notice given at acceptance",
+      "when_to_use": "Delay questions."
+    },
+    {
+      "name": "Section 56",
+      "content": "Initially impossible → void\nLater impossible/unlawful → void from then\nPromisor knew, promisee didn't → compensation",
+      "when_to_use": "Impossibility."
+    },
+    {
+      "name": "Appropriation (ss59-61)",
+      "content": "Debtor indicates → that debt\nDebtor silent → creditor chooses (even time-barred)\nNeither → order of time; equal standing → proportionately",
+      "when_to_use": "Payment allocation."
+    },
+    {
+      "name": "Rescission grounds",
+      "content": "Defective consent; refusal to perform wholly; prevention; time-essential default",
+      "when_to_use": "When can a party rescind?"
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Zubair owes Waseem three debts: Rs. 120,000 (due 1 January), Rs. 180,000 (due 1 March) and Rs. 250,000 (due 1 May). He sends Rs. 180,000 with a note \"for the March invoice\".\nHow is the payment applied? What if he had sent no note and Waseem made no choice?",
+      "solution_steps": [
+        "With the note, Zubair has expressly indicated the debt, so the payment discharges the March invoice of Rs. 180,000 (section 59).",
+        "Without any indication by either party, section 61 applies: payments go to debts in order of time.",
+        "The January debt of Rs. 120,000 is cleared first, leaving Rs. 180,000 − Rs. 120,000 = Rs. 60,000 to reduce the March debt to Rs. 120,000."
+      ],
+      "final_answer": "With the note: March invoice cleared. Without: January cleared and March reduced by Rs. 60,000.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Kiran orders 5,000 printed banners from a printer for Rs. 750,000, for an exhibition on 10 March; the order states the date and its purpose. The printer delivers on 14 March. Kiran accepts the banners without comment and later claims Rs. 200,000 for loss.\nAdvise Kiran. Would the answer differ if she had told the printer on 14 March that she was accepting but would claim compensation?",
+      "solution_steps": [
+        "Delivery was for a dated exhibition known to both, so time was of the essence (section 55).",
+        "On delay, the contract became voidable at Kiran's option: she could reject the banners.",
+        "By accepting late performance without notice, Kiran cannot claim compensation for the delay (section 55, third paragraph); her Rs. 200,000 claim fails, and she must pay Rs. 750,000.",
+        "If she had given notice at the time of acceptance, she could claim compensation for the loss caused (up to Rs. 200,000 if proved)."
+      ],
+      "final_answer": "No compensation without notice at acceptance; with notice she could claim the proved loss.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Consider separately:\n(a) A caterer agrees to serve a wedding banquet at a hall for Rs. 1,500,000; the hall burns down two days before.\n(b) An importer agrees to supply a chemical for Rs. 4,000,000; the government later bans its import.\n(c) A builder agrees to build a house for Rs. 8,000,000; steel prices rise by 40%, and he says the contract is impossible.\n(d) A seller agrees to sell a plot he already knew had been acquired by the government, while the buyer did not know.",
+      "solution_steps": [
+        "(a) Destruction of the venue on which performance depended is supervening impossibility: the contract becomes void (section 56), and any advance must be returned (section 65).",
+        "(b) A later change in law makes performance unlawful by an event the promisor could not prevent: void from the date of the ban (section 56).",
+        "(c) A rise in cost makes performance harder, not impossible: the builder remains bound to build for Rs. 8,000,000.",
+        "(d) Selling a plot already acquired was impossible when made: the agreement is void; because the seller knew and the buyer did not, the seller must compensate the buyer for loss (section 56).",
+        "In each void case, advantages received are restored under section 65."
+      ],
+      "final_answer": "(a) and (b) void by supervening impossibility; (c) still binding; (d) void with compensation payable by the seller.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Discussing only the case where time is of the essence.",
+      "correct_way": "Also explain the position where time is not essential (compensation only)."
+    },
+    {
+      "mistake": "Claiming compensation after accepting late performance silently.",
+      "correct_way": "Notice must be given at the time of acceptance (section 55)."
+    },
+    {
+      "mistake": "Treating increased cost or difficulty as impossibility.",
+      "correct_way": "Only true impossibility or unlawfulness frustrates the contract."
+    },
+    {
+      "mistake": "Ignoring appropriation in order of time when neither party chooses.",
+      "correct_way": "Apply section 61: order of time; proportionately if equal standing."
+    },
+    {
+      "mistake": "Listing reciprocal promise rules without explanation.",
+      "correct_way": "Explain each rule briefly with its effect."
+    },
+    {
+      "mistake": "Forgetting restoration of benefits when a contract becomes void.",
+      "correct_way": "Apply section 65."
+    }
+  ],
+  "exam_tips": [
+    "Decide first whether time was of the essence and say why.",
+    "For appropriation, check sections 59, 60 and 61 in that order.",
+    "Distinguish impossibility from mere hardship with a clear reason.",
+    "Gather all rescission grounds when asked a general question."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Where no time is specified for performance and no application is needed, performance must be:",
+      "options": [
+        "Within a reasonable time",
+        "Immediately on signing",
+        "Within thirty days",
+        "At the promisee's demand"
+      ],
+      "answer": 0,
+      "explanation": "Section 46 requires performance within a reasonable time.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A contract becomes void because performance later becomes impossible. This is:",
+      "options": [
+        "Supervening impossibility",
+        "Remission",
+        "Novation",
+        "Appropriation"
+      ],
+      "answer": 0,
+      "explanation": "Section 56 second paragraph covers supervening impossibility.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Substituting a new contract for the original one is called:",
+      "options": [
+        "Rescission",
+        "Remission",
+        "Novation",
+        "Ratification"
+      ],
+      "answer": 2,
+      "explanation": "Section 62 covers novation.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "If one party prevents the other from performing reciprocal promises, the contract becomes:",
+      "options": [
+        "Void automatically",
+        "Valid but unenforceable",
+        "Illegal",
+        "Voidable by the party prevented"
+      ],
+      "answer": 3,
+      "explanation": "Section 53 makes it voidable at the option of the party prevented.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Time is not of the essence and the supplier delivers late. The buyer may:",
+      "options": [
+        "Rescind at once",
+        "Claim compensation for delay",
+        "Refuse to pay anything",
+        "Treat it as void"
+      ],
+      "answer": 1,
+      "explanation": "Section 55: the contract is not voidable, but compensation may be claimed.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A debtor pays without indicating the debt and the creditor does not appropriate. Payment is applied:",
+      "options": [
+        "To the largest debt",
+        "To the latest debt",
+        "In order of time",
+        "Equally to all debts"
+      ],
+      "answer": 2,
+      "explanation": "Section 61: in order of time.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A debtor gives no indication. The creditor may apply the payment to:",
+      "options": [
+        "Any lawful debt due, even time-barred",
+        "Only debts not time-barred",
+        "Only the oldest debt",
+        "Only debts under Rs. 100,000"
+      ],
+      "answer": 0,
+      "explanation": "Section 60 allows any lawful debt actually due, including time-barred debts.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A rise of 30% in raw material prices makes a supply contract unprofitable. The contract is:",
+      "options": [
+        "Void for impossibility",
+        "Voidable by the supplier",
+        "Automatically suspended",
+        "Still binding"
+      ],
+      "answer": 3,
+      "explanation": "Increased cost is not impossibility under section 56.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A creditor agrees to accept Rs. 600,000 in full settlement of Rs. 800,000. Under section 63 this is:",
+      "options": [
+        "Void without consideration",
+        "Valid remission",
+        "A wagering agreement",
+        "Voidable by the debtor"
+      ],
+      "answer": 1,
+      "explanation": "Section 63 allows the promisee to accept any satisfaction he thinks fit.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Time is of the essence; the buyer accepts late delivery and, at that time, notifies a claim. The buyer:",
+      "options": [
+        "Loses the claim",
+        "Must rescind instead",
+        "Can claim compensation",
+        "Can claim only half"
+      ],
+      "answer": 2,
+      "explanation": "Section 55: compensation is possible if notice is given at acceptance.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A seller knowingly agrees to sell goods that no longer exist; the buyer is unaware. The seller must:",
+      "options": [
+        "Perform anyway",
+        "Compensate the buyer's loss",
+        "Pay a fixed penalty",
+        "Nothing; the deal is void"
+      ],
+      "answer": 1,
+      "explanation": "Section 56 third paragraph: compensation where the promisor knew of the impossibility.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A promise includes one legal and one illegal set of acts that can be separated. The result:",
+      "options": [
+        "Wholly void agreement",
+        "Wholly valid contract",
+        "Voidable at either option",
+        "Legal part valid; illegal part void"
+      ],
+      "answer": 3,
+      "explanation": "Section 57 treats the legal promises as a contract and the illegal ones as a void agreement.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the rules regarding the performance of reciprocal promises under the Contract Act, 1872.",
+      "model_answer": "1. **Simultaneous promises (section 51):** a promisor need not perform unless the promisee is **ready and willing** to perform his part.\n2. **Order of performance (section 52):** as **fixed by the contract**, or as the **nature of the transaction** requires.\n3. **Prevention (section 53):** if one party prevents the other from performing, the contract becomes **voidable at the option of the party prevented**, who may claim compensation.\n4. **Default in the first promise (section 54):** a party who must perform first and fails **cannot claim** the reciprocal performance and must compensate the other.\n5. **Legal and illegal promises (sections 57 and 58):** separable legal promises are enforceable; the illegal part is void; in alternative promises only the legal branch is enforced.",
+      "marking_points": [
+        {
+          "point": "Section 51",
+          "marks": 1
+        },
+        {
+          "point": "Section 52",
+          "marks": 1
+        },
+        {
+          "point": "Section 53",
+          "marks": 1
+        },
+        {
+          "point": "Section 54",
+          "marks": 1
+        },
+        {
+          "point": "Sections 57-58",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Fresh Farms agrees to supply 2,000 kg of mangoes to Zest Juices by 1 July for Rs. 800,000, to be processed for an export order shipping on 5 July. The mangoes arrive on 6 July.\nAdvise Zest Juices (a) if it rejects the mangoes, (b) if it accepts them silently, and (c) if it accepts them stating that it will claim its losses. What would the position be if time had not been of the essence?",
+      "model_answer": "1. Mangoes for a dated export shipment, with the purpose known, are **perishable and time-critical**: time is of the essence (section 55).\n2. (a) Fresh Farms' delay makes the contract **voidable**; Zest may **reject** and claim compensation for loss from non-performance (section 75), paying nothing for the mangoes.\n3. (b) If Zest accepts silently, it must pay **Rs. 800,000** and **cannot claim compensation** for the delay.\n4. (c) If it gives notice **at the time of acceptance**, it may claim compensation for proved losses from the delay.\n5. If time were **not of the essence**, the contract would **not be voidable**: Zest would have to accept the mangoes.\n6. It could still claim **compensation** for loss caused by the delay.",
+      "marking_points": [
+        {
+          "point": "Time essential",
+          "marks": 1
+        },
+        {
+          "point": "(a) rescind",
+          "marks": 1
+        },
+        {
+          "point": "(b) silent acceptance",
+          "marks": 1
+        },
+        {
+          "point": "(c) notice",
+          "marks": 1
+        },
+        {
+          "point": "Not essential: not voidable",
+          "marks": 1
+        },
+        {
+          "point": "Compensation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Saqib owes Tanveer Traders four invoices: Rs. 150,000 (dated 10 January, now time-barred), Rs. 200,000 (5 March), Rs. 200,000 (5 March) and Rs. 350,000 (20 April). He pays Rs. 300,000.\nExplain how the payment is applied if (a) Saqib states it is for the April invoice; (b) Saqib says nothing and Tanveer applies it to the time-barred invoice first; (c) neither says anything.",
+      "model_answer": "1. (a) Saqib has **indicated** the debt, so the Rs. 300,000 reduces the April invoice to Rs. 350,000 − Rs. 300,000 = **Rs. 50,000** (section 59).\n2. (b) Saqib gave no indication, so Tanveer may apply it to **any lawful debt due, even a time-barred one** (section 60).\n3. The time-barred invoice of Rs. 150,000 is cleared, and the remaining Rs. 150,000 can be applied as Tanveer chooses (for example, to a March invoice).\n4. (c) **Neither** appropriates: payment applies to debts **in order of time** (section 61), including time-barred debts.\n5. The January invoice of Rs. 150,000 is cleared first, leaving Rs. 150,000.\n6. The two March invoices are of **equal standing**, so Rs. 150,000 is applied **proportionately**: Rs. 75,000 to each, leaving Rs. 125,000 on each.",
+      "marking_points": [
+        {
+          "point": "(a) indication",
+          "marks": 1
+        },
+        {
+          "point": "(b) creditor's choice",
+          "marks": 1
+        },
+        {
+          "point": "(b) application",
+          "marks": 1
+        },
+        {
+          "point": "(c) order of time",
+          "marks": 1
+        },
+        {
+          "point": "(c) January cleared",
+          "marks": 1
+        },
+        {
+          "point": "(c) proportionate",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "When must a promise be performed if no time is stated?",
+    "What happens when time is of the essence and performance is late?",
+    "Can a buyer claim compensation after accepting late goods?",
+    "What counts as supervening impossibility?",
+    "Is a big rise in costs enough to frustrate a contract?",
+    "How are payments appropriated between several debts?",
+    "What is the difference between novation and remission?",
+    "When can a party rescind a contract?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(a)",
+      "marks": 6,
+      "what_was_tested": "Delay in delivering a surgical system needed for a dated demonstration: time of the essence, rescission and compensation; 33% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(a)",
+      "marks": 5,
+      "what_was_tested": "Circumstances in which a party may rescind a contract; 48% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(b)",
+      "marks": 4,
+      "what_was_tested": "Rules for appropriation of payments to several debts",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q8(a)",
+      "marks": 6,
+      "what_was_tested": "Customer's remedies where time was or was not of the essence; 56% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q8(c)",
+      "marks": 4,
+      "what_was_tested": "Application of payments to outstanding invoices",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(b)",
+      "marks": 4,
+      "what_was_tested": "Four rules on performance of reciprocal promises; 69% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7(b)",
+      "marks": 5,
+      "what_was_tested": "Effect of failing to perform at the agreed time; 55% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1(x)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: appropriation of payments for three honey supplies",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7(c)",
+      "marks": 3,
+      "what_was_tested": "How a payment should be adjusted between invoices; 18% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q9(a)",
+      "marks": 4,
+      "what_was_tested": "Application of cheques to outstanding invoices",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q5(a)",
+      "marks": 3,
+      "what_was_tested": "Time and place of delivery where not specified",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(a)",
+      "marks": 4,
+      "what_was_tested": "Four rules on performance of reciprocal promises",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q8(c)",
+      "marks": 3,
+      "what_was_tested": "Acceptable grounds of supervening impossibility",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q8",
+      "marks": 5,
+      "what_was_tested": "Adjusting cheque proceeds against receivables (appropriation); 27% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q10(b)",
+      "marks": 4,
+      "what_was_tested": "Time and place for performance where neither is specified",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q5",
+      "marks": 15,
+      "what_was_tested": "Five scenarios on performance and impossibility; 29% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Reciprocal promises and payments with implied intimation of settlement",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q3(d)",
+      "marks": null,
+      "what_was_tested": "Conditions in which a contract becomes impossible to perform",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Contract Act, 1872 (Act IX of 1872), text on Pakistan Code (latest amendment cited in the text: 1981)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a50%3D-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Examples of what does or does not amount to supervening impossibility (cost increases, strikes, war) come from general legal principles and case law that were not opened.",
+    "Pass rates quoted are for the whole question as reported by the examiners.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

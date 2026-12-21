@@ -1,0 +1,729 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T13",
+  "order": 13,
+  "section": "B",
+  "title": "Standard costing: cost variances",
+  "standards": [
+    "Standard rates",
+    "Variance analysis"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "B.c.1 (P2/T2): Compute standard rates of material, labor and factory overhead",
+    "B.c.2 (P1/T2): Analyze different variances (cost variances)"
+  ],
+  "summary": "This chapter covers standard costing and cost variances: types and setting of standards, material price and usage, labour rate, idle time and efficiency, variable overhead expenditure and efficiency, fixed overhead expenditure, efficiency and capacity, working backwards, ledger treatment and investigation.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Standard costing and setting standards",
+      "content": "A **standard cost** is a predetermined cost per unit, built from standard quantities and standard prices of material, labour and overheads. The syllabus requires students to **compute standard rates of material, labour and factory overhead** (B.c.1) and to **analyse different variances** (B.c.2).\n\n**Standard cost card (example)**\n\n| Element | Quantity | Price | Rs. per unit |\n|---|---|---|---|\n| Material | 4 kg | Rs. 250 per kg | 1,000 |\n| Labour | 3 hours | Rs. 400 per hour | 1,200 |\n| Variable overheads | 3 hours | Rs. 200 per hour | 600 |\n| Fixed overheads | 3 hours | Rs. 300 per hour | 900 |\n| **Standard cost** | | | **3,700** |\n\n**Types of standard**\n\n| Type | Meaning | Effect |\n|---|---|---|\n| **Ideal** | Perfect conditions, no waste or idle time | Rarely achieved; adverse variances demotivate |\n| **Attainable** | Efficient operation with normal allowances for waste, breakdowns and rest | Motivating; most widely recommended |\n| **Current** | Based on current conditions | Little incentive to improve |\n| **Basic** | Unchanged over long periods | Shows trends but becomes outdated |\n\n**Setting standards:** material quantities from engineering specifications (with normal wastage), prices from purchasing (expected inflation), labour times from work study (allowing for learning), rates from payroll agreements, overhead rates from budgets and normal capacity.\n\n**Uses:** budgeting, inventory valuation, pricing, and **control by variance analysis** (management by exception).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Material variances",
+      "content": "**Material price variance** = (Standard price − Actual price) × Actual quantity **purchased** (if inventory is held at standard) or **used** (if the question says so).\n\n**Material usage variance** = (Standard quantity for actual output − Actual quantity used) × Standard price.\n\nA positive result is **favourable (F)**; negative is **adverse (A)**.\n\n**Example:** standard 4 kg at Rs. 250 per kg. Output 5,000 units. Bought and used 20,800 kg for Rs. 5,096,000 (Rs. 245 per kg).\n\n- Price: (Rs. 250 − Rs. 245) × 20,800 kg = **Rs. 104,000 F**.\n- Usage: (5,000 units × 4 kg − 20,800 kg) × Rs. 250 = (20,000 kg − 20,800 kg) × Rs. 250 = **Rs. 200,000 A**.\n- Total: actual Rs. 5,096,000 vs standard 5,000 units × Rs. 1,000 = Rs. 5,000,000 → Rs. 96,000 A ✓.\n\n**Possible causes**\n\n| Variance | Favourable | Adverse |\n|---|---|---|\n| Price | Bulk discounts, cheaper supplier, lower quality | Price rises, urgent purchases, better quality |\n| Usage | Better quality material, skilled workers | Poor material, waste, theft, inexperienced staff |\n\n**Interdependence:** cheaper, lower-quality material (price F) may cause more waste (usage A).\n\n**Examiners' comments**\n\n- **Autumn 2023 Q6 (10 marks, 52% pass):** material price variance was calculated on material **consumed** instead of **purchased**; many did not state F or A.\n- **Spring 2026 Q9:** price variance was calculated on quantities purchased when the question required otherwise, and per unit of product rather than per kg of each material.",
+      "source_ids": [
+        "R10",
+        "R18"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Labour variances and idle time",
+      "content": "**Labour rate variance** = (Standard rate − Actual rate) × Actual hours **paid**.\n\n**Idle time variance** = Idle hours × Standard rate (always adverse, unless idle time is budgeted).\n\n**Labour efficiency variance** = (Standard hours for actual output − Actual hours **worked**) × Standard rate.\n\n**Example:** standard 2 hours at Rs. 500. Output 5,800 units. Paid 12,400 hours for Rs. 6,324,000; 400 hours idle; worked 12,000 hours.\n\n- Rate: 12,400 hours × Rs. 500 − Rs. 6,324,000 = Rs. 6,200,000 − Rs. 6,324,000 = **Rs. 124,000 A**.\n- Idle time: 400 hours × Rs. 500 = **Rs. 200,000 A**.\n- Efficiency: (5,800 units × 2 hours − 12,000 hours) × Rs. 500 = (11,600 − 12,000) hours × Rs. 500 = **Rs. 200,000 A**.\n\n**Causes**\n\n- Rate A: pay rises, overtime premium, more skilled grade used. Rate F: less skilled staff.\n- Efficiency F: skilled staff, better material, learning. Efficiency A: poor supervision, poor material, machine problems, inexperienced staff.\n- Idle time: breakdowns, material shortages, poor scheduling, lack of orders.\n\n**Examiners' comments**\n\n- **Spring 2024 Q9 (15 marks, 53% pass):** standard cost per kg was found by dividing total cost by units, ignoring that each unit needed 10 kg and 2 hours; actual quantities were found by dividing actual cost by **standard** price; students assumed actual hours equalled allowed hours.\n- **Spring 2025 Q9(b):** actual hours and standard hours for actual production were calculated wrongly.\n- **Autumn 2022 Q8:** labour rate variance used allowable instead of actual hours.",
+      "source_ids": [
+        "R12",
+        "R14"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Variable and fixed overhead variances",
+      "content": "**Variable overheads** (absorbed per labour hour)\n\n- **Expenditure** = (Actual hours worked × Standard rate) − Actual variable overheads.\n- **Efficiency** = (Standard hours for actual output − Actual hours worked) × Standard variable rate.\n\n**Fixed overheads** (absorption costing)\n\n- **Expenditure** = Budgeted fixed overheads − Actual fixed overheads.\n- **Volume** = (Standard hours for actual output − Budgeted hours) × Standard fixed rate, split into:\n  - **Efficiency** = (Standard hours for actual output − Actual hours) × Fixed rate;\n  - **Capacity** = (Actual hours − Budgeted hours) × Fixed rate.\n\n**Example:** fixed overheads budgeted Rs. 3,780,000 for 12,600 standard hours → Rs. 300 per hour. Actual Rs. 3,700,000; actual hours worked 12,000; standard hours for actual output 11,600.\n\n- Expenditure: Rs. 3,780,000 − Rs. 3,700,000 = **Rs. 80,000 F**.\n- Efficiency: (11,600 − 12,000) hours × Rs. 300 = **Rs. 120,000 A**.\n- Capacity: (12,000 − 12,600) hours × Rs. 300 = **Rs. 180,000 A**.\n- Volume total **Rs. 300,000 A**.\n\n**Under marginal costing**, there is no fixed overhead volume variance; only the expenditure variance.\n\n**Examiners' comments**\n\n- **Spring 2025 Q9(c–d):** variable overhead expenditure variance used the **total** overhead rate instead of the variable rate; fixed overhead expenditure compared actual with **standard** (absorbed) instead of **budgeted** expenditure.\n- **Autumn 2019 Q4** distinguished fixed overhead efficiency from capacity variances.",
+      "source_ids": [
+        "R14",
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Working backwards from variances",
+      "content": "Questions often give variances and some actual data and ask for missing standards or actual figures. Rearrange the formulas.\n\n**Useful rearrangements**\n\n| Find | From |\n|---|---|\n| Standard price | (Actual cost ± price variance) ÷ actual quantity (add F, deduct A) |\n| Actual price | Standard price − F variance per kg (or + A variance per kg) |\n| Standard quantity for output | Actual quantity ± usage variance ÷ standard price |\n| Standard quantity per unit | Standard quantity for output ÷ units produced |\n| Standard rate per hour | (Actual wages ± rate variance) ÷ actual hours paid |\n| Standard hours for output | Actual hours ± efficiency variance ÷ standard rate |\n\n**Example:** actual purchase 42,000 kg for Rs. 8,736,000; price variance Rs. 336,000 F. Standard price = (Rs. 8,736,000 + Rs. 336,000) ÷ 42,000 kg = **Rs. 216 per kg**.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q3 (10 marks, 46% pass):** a **favourable** price variance was **added** to the standard price instead of deducted when deriving actual price; the standard variable overhead rate per hour was treated as the cost per unit without multiplying by standard hours per unit.\n- **Autumn 2025 Q6 (8 marks, 53% pass):** wrong formulas; total standard quantity was found but not the standard usage **per unit**; total standard variable overheads were found but not the standard **rate per hour**.\n- **Spring 2022 Q6 (8 marks, 43% pass):** an adverse fixed overhead expenditure variance was treated as favourable; material **used** was taken as material **purchased**.",
+      "source_ids": [
+        "R20",
+        "R16",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Recording and investigating variances",
+      "content": "**Standard costing in the ledger**\n\n- Inventory held at **standard**: price variances arise on **purchase**.\n- WIP is debited with **standard quantity × standard price** for actual output; differences go to variance accounts.\n- Adverse variances are debits; favourable variances are credits; all are closed to profit or loss at the period end.\n\n**Purchase returns.** When material is returned, the price variance relates to the quantity **kept**; **Autumn 2021 Q3** included purchase returns in a price variance question.\n\n**When to investigate a variance**\n\n- **Size:** absolute amount or percentage of standard (for example over 5%).\n- **Trend:** small variances growing over several periods.\n- **Controllability:** can the manager do anything about it?\n- **Cost versus benefit** of investigating.\n- **Favourable variances** also deserve review: they may signal poor quality, loose standards or future problems.\n\n**Spring 2020 Q1** required variances including idle time and fixed overhead expenditure, followed by a holistic evaluation of performance.\n\n**Limitations of standard costing**\n\n- Less useful in fast-changing, customised or automated environments.\n- Standards become outdated quickly with inflation.\n- Focus on cost may harm quality or delivery.\n- Variances are reported after the event.\n\n**Always state F or A** next to every variance; examiners repeatedly deduct marks when this is missing (Autumn 2023, Spring 2024).",
+      "source_ids": [
+        "R4",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Standard cost",
+      "definition": "A predetermined cost per unit based on standard quantities and prices."
+    },
+    {
+      "term": "Attainable standard",
+      "definition": "A standard achievable with efficient operation and normal allowances."
+    },
+    {
+      "term": "Ideal standard",
+      "definition": "A standard that assumes perfect conditions."
+    },
+    {
+      "term": "Material price variance",
+      "definition": "The difference between standard and actual price, times actual quantity."
+    },
+    {
+      "term": "Material usage variance",
+      "definition": "The difference between standard and actual quantity for actual output, at standard price."
+    },
+    {
+      "term": "Labour efficiency variance",
+      "definition": "The difference between standard and actual hours worked, at standard rate."
+    },
+    {
+      "term": "Idle time variance",
+      "definition": "Idle hours paid, valued at the standard rate."
+    },
+    {
+      "term": "Fixed overhead volume variance",
+      "definition": "The difference between standard hours for actual output and budgeted hours, at the fixed rate."
+    },
+    {
+      "term": "Fixed overhead capacity variance",
+      "definition": "The difference between actual and budgeted hours, at the fixed rate."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Material",
+      "content": "Price = (SP − AP) × AQ\nUsage = (SQ − AQ) × SP",
+      "when_to_use": "Material variances."
+    },
+    {
+      "name": "Labour",
+      "content": "Rate = (SR − AR) × Hours paid\nIdle = Idle hours × SR\nEfficiency = (SH − Hours worked) × SR",
+      "when_to_use": "Labour variances."
+    },
+    {
+      "name": "Variable overheads",
+      "content": "Expenditure = Hours worked × SVR − Actual VOH\nEfficiency = (SH − Hours worked) × SVR",
+      "when_to_use": "VOH variances."
+    },
+    {
+      "name": "Fixed overheads",
+      "content": "Expenditure = Budgeted − Actual\nEfficiency = (SH − AH) × FR\nCapacity = (AH − BH) × FR",
+      "when_to_use": "FOH variances (absorption costing)."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Sabir Footwear Limited's standards per pair: material 4 kg at Rs. 250 per kg; labour 3 hours at Rs. 400 per hour. In May 2026, 5,000 pairs were made using 20,800 kg bought for Rs. 5,096,000, and 15,600 hours paid and worked for Rs. 6,396,000.\nCalculate material price and usage, and labour rate and efficiency variances.",
+      "solution_steps": [
+        "Actual price = Rs. 5,096,000 ÷ 20,800 kg = Rs. 245 per kg; price variance = (Rs. 250 − Rs. 245) × 20,800 kg = Rs. 104,000 F.",
+        "Standard quantity = 5,000 pairs × 4 kg = 20,000 kg; usage variance = (20,000 kg − 20,800 kg) × Rs. 250 = Rs. 200,000 A.",
+        "Actual rate = Rs. 6,396,000 ÷ 15,600 hours = Rs. 410 per hour; rate variance = (Rs. 400 − Rs. 410) × 15,600 hours = Rs. 156,000 A.",
+        "Standard hours = 5,000 pairs × 3 hours = 15,000 hours; efficiency variance = (15,000 hours − 15,600 hours) × Rs. 400 = Rs. 240,000 A.",
+        "Check labour: standard Rs. 6,000,000 vs actual Rs. 6,396,000 = Rs. 396,000 A = Rs. 156,000 A + Rs. 240,000 A ✓."
+      ],
+      "final_answer": "Material: price Rs. 104,000 F, usage Rs. 200,000 A. Labour: rate Rs. 156,000 A, efficiency Rs. 240,000 A.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Qasim Plastics Limited: standard 2 labour hours per unit at Rs. 500; variable overheads Rs. 200 per hour; fixed overheads budgeted Rs. 3,780,000 for 6,300 units. Actual: 5,800 units; 12,400 hours paid for Rs. 6,324,000, including 400 idle hours; variable overheads Rs. 2,460,000; fixed overheads Rs. 3,700,000.\nCalculate labour, variable overhead and fixed overhead variances.",
+      "solution_steps": [
+        "Standard hours for output = 5,800 units × 2 hours = 11,600 hours; hours worked = 12,400 hours − 400 hours = 12,000 hours; budgeted hours = 6,300 units × 2 hours = 12,600 hours.",
+        "Labour rate = 12,400 hours × Rs. 500 − Rs. 6,324,000 = Rs. 124,000 A; idle time = 400 hours × Rs. 500 = Rs. 200,000 A; efficiency = (11,600 hours − 12,000 hours) × Rs. 500 = Rs. 200,000 A.",
+        "VOH expenditure = 12,000 hours × Rs. 200 − Rs. 2,460,000 = Rs. 60,000 A; VOH efficiency = (11,600 hours − 12,000 hours) × Rs. 200 = Rs. 80,000 A.",
+        "Fixed rate = Rs. 3,780,000 ÷ 12,600 hours = Rs. 300 per hour; expenditure = Rs. 3,780,000 − Rs. 3,700,000 = Rs. 80,000 F.",
+        "FOH efficiency = (11,600 hours − 12,000 hours) × Rs. 300 = Rs. 120,000 A; capacity = (12,000 hours − 12,600 hours) × Rs. 300 = Rs. 180,000 A; volume Rs. 300,000 A.",
+        "Check FOH: absorbed 11,600 hours × Rs. 300 = Rs. 3,480,000 vs actual Rs. 3,700,000 = Rs. 220,000 under-absorbed = Rs. 80,000 F + Rs. 300,000 A ✓."
+      ],
+      "final_answer": "Labour Rs. 524,000 A in total; VOH Rs. 140,000 A; FOH Rs. 220,000 A.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Tahir Metals Limited lost its standard cost card. For June 2026: material purchased 42,000 kg costing Rs. 8,736,000 (price variance Rs. 336,000 F); material actually used 40,500 kg (usage variance Rs. 108,000 A; the unused material stays in inventory at standard price); labour 25,000 hours paid and worked for Rs. 4,425,000 (rate variance Rs. 75,000 F; efficiency variance Rs. 180,000 A). Material standard is 5 kg per unit.\nFind the standard price, units produced, standard rate and standard hours per unit.",
+      "solution_steps": [
+        "Standard price = (Rs. 8,736,000 + Rs. 336,000) ÷ 42,000 kg = Rs. 9,072,000 ÷ 42,000 kg = Rs. 216 per kg (actual Rs. 208 per kg).",
+        "Usage variance in kg = Rs. 108,000 ÷ Rs. 216 = 500 kg adverse; standard quantity = 40,500 kg − 500 kg = 40,000 kg.",
+        "Units produced = 40,000 kg ÷ 5 kg = 8,000 units.",
+        "Standard rate = (Rs. 4,425,000 + Rs. 75,000) ÷ 25,000 hours = Rs. 180 per hour (actual Rs. 177 per hour).",
+        "Efficiency variance in hours = Rs. 180,000 ÷ Rs. 180 = 1,000 hours adverse; standard hours = 25,000 hours − 1,000 hours = 24,000 hours.",
+        "Standard hours per unit = 24,000 hours ÷ 8,000 units = 3 hours.",
+        "Standard prime cost per unit = 5 kg × Rs. 216 + 3 hours × Rs. 180 = Rs. 1,080 + Rs. 540 = Rs. 1,620."
+      ],
+      "final_answer": "Standard price Rs. 216 per kg; 8,000 units; rate Rs. 180 per hour; 3 hours per unit.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Calculating the price variance on quantity used when inventory is held at standard.",
+      "correct_way": "Use quantity purchased unless the question says otherwise."
+    },
+    {
+      "mistake": "Using actual hours paid for efficiency when there is idle time.",
+      "correct_way": "Efficiency uses hours worked; rate uses hours paid."
+    },
+    {
+      "mistake": "Using the total overhead rate for variable overhead expenditure.",
+      "correct_way": "Use the variable rate only."
+    },
+    {
+      "mistake": "Comparing actual fixed overheads with absorbed overheads for expenditure.",
+      "correct_way": "Expenditure compares budgeted with actual."
+    },
+    {
+      "mistake": "Adding a favourable price variance to find actual price.",
+      "correct_way": "Actual price = standard price − favourable variance per unit."
+    },
+    {
+      "mistake": "Not stating F or A.",
+      "correct_way": "Label every variance favourable or adverse."
+    }
+  ],
+  "exam_tips": [
+    "Write SQ and SH for actual output first; most variances use them.",
+    "Use a columnar method (AQ × AP, AQ × SP, SQ × SP) to avoid sign errors.",
+    "Reconcile each group of variances to the total variance.",
+    "Label every variance F or A."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A standard that allows for normal waste and breakdowns is:",
+      "options": [
+        "An ideal standard",
+        "An attainable standard",
+        "A basic standard",
+        "A historical standard"
+      ],
+      "answer": 1,
+      "explanation": "Attainable standards include normal allowances and are achievable with effort.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The material usage variance is valued at:",
+      "options": [
+        "Actual price",
+        "Average price",
+        "Replacement price",
+        "Standard price"
+      ],
+      "answer": 3,
+      "explanation": "Usage variances measure quantity differences at standard price.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "An idle time variance is normally:",
+      "options": [
+        "Always favourable",
+        "Valued at actual rate",
+        "Adverse at standard rate",
+        "Part of rate variance"
+      ],
+      "answer": 2,
+      "explanation": "Paid idle hours are valued at the standard rate and are adverse.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which reason most justifies investigating a variance?",
+      "options": [
+        "Its size is significant",
+        "It is favourable only",
+        "It arose last year",
+        "It relates to sales"
+      ],
+      "answer": 0,
+      "explanation": "Significant variances (by amount, percentage or trend) merit investigation.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Standard price Rs. 120 per kg; 8,000 kg bought for Rs. 1,000,000. The price variance is:",
+      "options": [
+        "Rs. 40,000 favourable",
+        "Rs. 40,000 adverse",
+        "Rs. 4,000 adverse",
+        "Rs. 960,000 standard"
+      ],
+      "answer": 1,
+      "explanation": "Standard Rs. 960,000 vs actual Rs. 1,000,000: Rs. 40,000 adverse.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Standard 1.5 hours per unit at Rs. 600; output 4,000 units; hours worked 5,800. The efficiency variance is:",
+      "options": [
+        "Rs. 120,000 adverse",
+        "Rs. 180,000 favourable",
+        "Rs. 120,000 favourable",
+        "Rs. 180,000 adverse"
+      ],
+      "answer": 2,
+      "explanation": "SH 6,000 hours − 5,800 hours = 200 hours × Rs. 600 = Rs. 120,000 F.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Budgeted fixed overheads Rs. 5,000,000; actual Rs. 5,250,000. The expenditure variance is:",
+      "options": [
+        "Rs. 250,000 favourable",
+        "Rs. 5,250,000 adverse",
+        "Rs. 500,000 adverse",
+        "Rs. 250,000 adverse"
+      ],
+      "answer": 3,
+      "explanation": "Actual exceeds budget by Rs. 250,000: adverse.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Fixed rate Rs. 200 per hour; budgeted hours 10,000; actual hours 10,400. The capacity variance is:",
+      "options": [
+        "Rs. 80,000 favourable",
+        "Rs. 80,000 adverse",
+        "Rs. 40,000 favourable",
+        "Rs. 400,000 favourable"
+      ],
+      "answer": 0,
+      "explanation": "(10,400 − 10,000) hours × Rs. 200 = Rs. 80,000 F.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Actual hours worked 9,000; standard variable rate Rs. 150; actual VOH Rs. 1,395,000. The VOH expenditure variance is:",
+      "options": [
+        "Rs. 45,000 adverse",
+        "Rs. 45,000 favourable",
+        "Rs. 1,350,000 adverse",
+        "Rs. 105,000 favourable"
+      ],
+      "answer": 0,
+      "explanation": "Allowed 9,000 hours × Rs. 150 = Rs. 1,350,000; actual Rs. 1,395,000 is Rs. 45,000 higher, so adverse.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Actual price Rs. 340 per kg; price variance Rs. 90,000 F on 9,000 kg. The standard price is:",
+      "options": [
+        "Rs. 330 per kg",
+        "Rs. 340 per kg",
+        "Rs. 310 per kg",
+        "Rs. 350 per kg"
+      ],
+      "answer": 3,
+      "explanation": "F variance of Rs. 10 per kg means standard is Rs. 10 above actual: Rs. 350.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Hours worked 18,500; efficiency variance Rs. 300,000 A at Rs. 600 per hour; output 6,000 units. Standard hours per unit are:",
+      "options": [
+        "2.0 hours per unit",
+        "3.0 hours per unit",
+        "3.5 hours per unit",
+        "3.25 hours per unit"
+      ],
+      "answer": 1,
+      "explanation": "Variance = 500 hours A; SH = 18,500 − 500 = 18,000 hours ÷ 6,000 units = 3 hours.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A buyer switches to cheaper, lower-grade material. The most likely variances are:",
+      "options": [
+        "Price A and usage F",
+        "Price F and usage F",
+        "Price F and usage A",
+        "Price A and usage A"
+      ],
+      "answer": 2,
+      "explanation": "Cheaper material gives a favourable price variance but more waste.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain ideal and attainable standards and why attainable standards are usually preferred.",
+      "model_answer": "1. **Ideal standards** assume perfect conditions: no waste, idle time or breakdowns.\n2. They are rarely achieved, so variances are almost always **adverse**.\n3. **Attainable standards** assume efficient working with **normal allowances** for waste, breaks and machine downtime.\n4. They are challenging but achievable, so they **motivate** staff.\n5. Variances from attainable standards are more **meaningful** for control and budgeting.",
+      "marking_points": [
+        {
+          "point": "Ideal",
+          "marks": 1
+        },
+        {
+          "point": "Ideal effect",
+          "marks": 1
+        },
+        {
+          "point": "Attainable",
+          "marks": 1
+        },
+        {
+          "point": "Motivation",
+          "marks": 1
+        },
+        {
+          "point": "Control use",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Nasir Garments Limited: standard per shirt 1.6 metres of fabric at Rs. 300 per metre; 0.5 labour hours at Rs. 480 per hour; variable overheads Rs. 160 per labour hour. In July 2026, 12,000 shirts were made. Fabric bought and used 19,800 metres for Rs. 5,742,000. Labour paid 6,400 hours for Rs. 3,136,000, of which 200 hours were idle. Variable overheads were Rs. 1,000,000.\nCalculate all material, labour and variable overhead variances.",
+      "model_answer": "1. Material price = 19,800 metres × Rs. 300 − Rs. 5,742,000 = Rs. 5,940,000 − Rs. 5,742,000 = **Rs. 198,000 F**.\n2. Material usage = (12,000 shirts × 1.6 metres − 19,800 metres) × Rs. 300 = (19,200 − 19,800) metres × Rs. 300 = **Rs. 180,000 A**.\n3. Labour rate = 6,400 hours × Rs. 480 − Rs. 3,136,000 = Rs. 3,072,000 − Rs. 3,136,000 = **Rs. 64,000 A**.\n4. Idle time = 200 hours × Rs. 480 = **Rs. 96,000 A**.\n5. Standard hours = 12,000 shirts × 0.5 hours = 6,000 hours; hours worked = 6,200 hours.\n6. Labour efficiency = (6,000 − 6,200) hours × Rs. 480 = **Rs. 96,000 A**.\n7. VOH expenditure = 6,200 hours × Rs. 160 − Rs. 1,000,000 = Rs. 992,000 − Rs. 1,000,000 = **Rs. 8,000 A**.\n8. VOH efficiency = (6,000 − 6,200) hours × Rs. 160 = **Rs. 32,000 A**.",
+      "marking_points": [
+        {
+          "point": "Price",
+          "marks": 1
+        },
+        {
+          "point": "Usage",
+          "marks": 1
+        },
+        {
+          "point": "Rate",
+          "marks": 1
+        },
+        {
+          "point": "Idle",
+          "marks": 1
+        },
+        {
+          "point": "Hours",
+          "marks": 1
+        },
+        {
+          "point": "Efficiency",
+          "marks": 1
+        },
+        {
+          "point": "VOH expenditure",
+          "marks": 1
+        },
+        {
+          "point": "VOH efficiency",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Rabia Chemicals Limited: standard material per unit is 3 kg. In August 2026, 15,000 kg were purchased for Rs. 2,700,000 and fully used. Material price variance Rs. 150,000 F; material usage variance Rs. 57,000 A. Labour: 10,000 hours worked and paid for Rs. 2,500,000; rate variance Rs. 100,000 A; efficiency variance Rs. 48,000 A.\nCalculate: standard price per kg, units produced, standard rate per hour, standard hours per unit.",
+      "model_answer": "1. Standard price = (Rs. 2,700,000 + Rs. 150,000) ÷ 15,000 kg = **Rs. 190 per kg**.\n2. Usage variance in kg = Rs. 57,000 ÷ Rs. 190 = **300 kg A**; standard quantity = 15,000 kg − 300 kg = 14,700 kg.\n3. Units produced = 14,700 kg ÷ 3 kg = **4,900 units**.\n4. Standard rate = (Rs. 2,500,000 − Rs. 100,000) ÷ 10,000 hours = **Rs. 240 per hour**.\n5. Efficiency variance in hours = Rs. 48,000 ÷ Rs. 240 = **200 hours A**; standard hours = 10,000 hours − 200 hours = 9,800 hours.\n6. Standard hours per unit = 9,800 hours ÷ 4,900 units = **2 hours per unit**.",
+      "marking_points": [
+        {
+          "point": "Standard price",
+          "marks": 1
+        },
+        {
+          "point": "Usage in kg",
+          "marks": 1
+        },
+        {
+          "point": "Units",
+          "marks": 1
+        },
+        {
+          "point": "Standard rate",
+          "marks": 1
+        },
+        {
+          "point": "Standard hours",
+          "marks": 1
+        },
+        {
+          "point": "Hours per unit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between ideal and attainable standards?",
+    "Should the price variance be on quantity purchased or used?",
+    "How do I treat idle time in labour variances?",
+    "How do I calculate fixed overhead efficiency and capacity variances?",
+    "How do I find a standard price from a variance?",
+    "Why might a favourable variance be bad news?",
+    "When should a variance be investigated?",
+    "How are variances recorded in the ledger?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3",
+      "marks": 10,
+      "what_was_tested": "Working back from variances: standard and actual material price, standard hours allowed, standard VOH per unit and sales volume profit variance; 46% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Material price/mix/yield (6), VOH expenditure/efficiency (4) and FOH expenditure/efficiency/capacity (5); 34% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6",
+      "marks": 8,
+      "what_was_tested": "Working back standard costs from variances (standard price, usage per unit, rate, time, VOH rate); 53% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q9",
+      "marks": 17,
+      "what_was_tested": "Material price/mix/yield (6), labour rate/efficiency (3), VOH (3) and FOH expenditure/efficiency/capacity (5); 38% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Sales price/volume, material, labour, FOH spending/volume and VOH variances; 53% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6",
+      "marks": 10,
+      "what_was_tested": "Material price/yield, labour rate/efficiency, VOH and FOH expenditure variances; 52% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q8",
+      "marks": 19,
+      "what_was_tested": "Standard marginal budgeted profit (5) and sales volume, material, labour, FOH expenditure and VOH variances (14); 32% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6",
+      "marks": 8,
+      "what_was_tested": "Working back from variances: material purchased, budgeted units, material used, labour hours; 43% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Equivalent units and variances (purchase returns in the price variance)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Variances including idle time and fixed overhead expenditure, with holistic evaluation",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Spring-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q4",
+      "marks": null,
+      "what_was_tested": "Fixed overhead efficiency versus capacity variances and projected hours",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2019/CAF-3-CMA-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2019/CAF-3-CMA-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only sessions (Autumn 2021, Spring 2020, Autumn 2019): marks are null.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

@@ -1,0 +1,590 @@
+{
+  "course_code": "CAF-07",
+  "course_name": "Business Insights and Analysis",
+  "education_scheme": "ICAP Education Scheme 2025 (syllabus effective from Spring 2027)",
+  "syllabus_url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+  "exam_format": {
+    "duration_minutes": 195,
+    "total_marks": 100,
+    "passing_marks": null,
+    "question_types": [
+      "Paper-based exam of 3 hours 15 minutes including 15 minutes reading time; all nine questions compulsory (Spring and Autumn 2026 CAF 7 papers)",
+      "Section A, Question 1: multiple-choice questions worth 1 to 2 marks each, 10 marks in total",
+      "Questions 2-5: managerial analysis, ethics and sustainability scenario questions (6-13 marks each)",
+      "Section B, Questions 6-9: financial questions – cost of capital/financing, hedging, budgeting or working capital, and a 15-mark NPV question"
+    ]
+  },
+  "syllabus_sections": [
+    {
+      "section": "A",
+      "title": "Managerial Analysis",
+      "weight_percent": "30-40",
+      "learning_outcomes": [
+        "A.a.1 (P2/T2): Analyze impacts of political, legal and social environment on a business organization",
+        "A.a.2 (P2/T2): Analyze technological disruption and opportunities for a business organization",
+        "A.a.3 (P2/T2): Analyze impacts of economic environment on a business organization",
+        "A.a.4 (P2/T2): Analyze impacts of competitive environment on a business organization",
+        "A.b.1 (P2/T2): Analyze the internal environment of an organization",
+        "A.b.2 (P2/T2): Analyze an organization's business model, including its value chain",
+        "A.c.1 (P2/T2): Analyze a business situation using ethical-decision making models"
+      ]
+    },
+    {
+      "section": "B",
+      "title": "Risk Management",
+      "weight_percent": "20-30",
+      "learning_outcomes": [
+        "B.1 (P1/T1): Discuss various sources of finance including debt, equity and Islamic finance",
+        "B.2 (P2/T2): Compute Cost of equity, cost of debt and the weighted average cost of capital",
+        "B.3 (P2/T2): Analyze capital asset's sensitivity to systematic risk, expected return of market and risk-free assets",
+        "B.4 (P2/T2): Apply risk management techniques including financial risk management on business entities"
+      ]
+    },
+    {
+      "section": "C",
+      "title": "Financial Analysis",
+      "weight_percent": "25-30",
+      "learning_outcomes": [
+        "C.1 (P2/T2): Prepare data and information and apply appropriate technology and techniques to support management decision making, including setting metrics and targets to prepare budget using external and internal analysis and quantitative techniques",
+        "C.2 (P2/T2): Analyze an organization's cash flow and working capital requirements, including debtors and creditors management",
+        "C.3 (P2/T2): Compute NPV, IRR and Payback for a given project"
+      ]
+    },
+    {
+      "section": "D",
+      "title": "Introduction to Sustainability",
+      "weight_percent": "10-15",
+      "learning_outcomes": [
+        "D.1 (P1/T1): Understand key sustainability concepts including recognition of key stakeholders in sustainability",
+        "D.2 (P1/T1): Understand three pillars of sustainability and their inter-connection",
+        "D.3 (P1/T1): Understand measures of sustainability and examine the role of environmental, social and governance (ESG) factors in measuring corporate sustainability"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "CAF-07-T01",
+      "order": 1,
+      "section": "A",
+      "title": "External analysis I: PESTEL - political, legal and social environment",
+      "standards": [
+        "Syllabus A.a.1"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-07-T02",
+      "order": 2,
+      "section": "A",
+      "title": "External analysis II: technological disruption and opportunities",
+      "standards": [
+        "Syllabus A.a.2"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-07-T03",
+      "order": 3,
+      "section": "A",
+      "title": "External analysis III: the economic environment",
+      "standards": [
+        "Syllabus A.a.3"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-07-T04",
+      "order": 4,
+      "section": "A",
+      "title": "Competitive environment: Porter's Five Forces, strategic groups and product life cycle",
+      "standards": [
+        "Syllabus A.a.4"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-07-T05",
+      "order": 5,
+      "section": "A",
+      "title": "Internal analysis: resources, competences, SWOT and the BCG matrix",
+      "standards": [
+        "Syllabus A.b.1"
+      ],
+      "est_hours": 8
+    },
+    {
+      "topic_id": "CAF-07-T06",
+      "order": 6,
+      "section": "A",
+      "title": "Business models and the value chain",
+      "standards": [
+        "Syllabus A.b.2"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-07-T07",
+      "order": 7,
+      "section": "A",
+      "title": "Ethical decision-making models: Tucker and AAA",
+      "standards": [
+        "Syllabus A.c.1"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-07-T08",
+      "order": 8,
+      "section": "B",
+      "title": "Sources of finance: debt, equity and Islamic finance",
+      "standards": [
+        "Syllabus B.1"
+      ],
+      "est_hours": 8
+    },
+    {
+      "topic_id": "CAF-07-T09",
+      "order": 9,
+      "section": "B",
+      "title": "Cost of equity, cost of debt and WACC",
+      "standards": [
+        "Syllabus B.2"
+      ],
+      "est_hours": 9
+    },
+    {
+      "topic_id": "CAF-07-T10",
+      "order": 10,
+      "section": "B",
+      "title": "Systematic risk and the Capital Asset Pricing Model",
+      "standards": [
+        "Syllabus B.3"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-07-T11",
+      "order": 11,
+      "section": "B",
+      "title": "Risk management framework and ISO 31000",
+      "standards": [
+        "Syllabus B.4"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-07-T12",
+      "order": 12,
+      "section": "B",
+      "title": "Interest rate risk: forward rate agreements, futures and options",
+      "standards": [
+        "Syllabus B.4"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-07-T13",
+      "order": 13,
+      "section": "B",
+      "title": "Foreign exchange risk: forwards, money market hedge, futures and options",
+      "standards": [
+        "Syllabus B.4"
+      ],
+      "est_hours": 9
+    },
+    {
+      "topic_id": "CAF-07-T14",
+      "order": 14,
+      "section": "B",
+      "title": "Commodity and security forwards and futures",
+      "standards": [
+        "Syllabus B.4"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-07-T15",
+      "order": 15,
+      "section": "C",
+      "title": "Budgeting, targets and quantitative techniques",
+      "standards": [
+        "Syllabus C.1"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-07-T16",
+      "order": 16,
+      "section": "C",
+      "title": "Working capital and cash flow: operating cycle, inventory and cash",
+      "standards": [
+        "Syllabus C.2"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-07-T17",
+      "order": 17,
+      "section": "C",
+      "title": "Receivables and payables management",
+      "standards": [
+        "Syllabus C.2"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-07-T18",
+      "order": 18,
+      "section": "C",
+      "title": "Investment appraisal: NPV, IRR and payback",
+      "standards": [
+        "Syllabus C.3"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-07-T19",
+      "order": 19,
+      "section": "C",
+      "title": "Capital rationing and asset replacement cycles",
+      "standards": [
+        "Syllabus C.3"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-07-T20",
+      "order": 20,
+      "section": "D",
+      "title": "Sustainability concepts and stakeholders",
+      "standards": [
+        "Syllabus D.1"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-07-T21",
+      "order": 21,
+      "section": "D",
+      "title": "The three pillars of sustainability and their interconnection",
+      "standards": [
+        "Syllabus D.2"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-07-T22",
+      "order": 22,
+      "section": "D",
+      "title": "Measuring sustainability: ESG factors, indicators and reporting",
+      "standards": [
+        "Syllabus D.3"
+      ],
+      "est_hours": 5
+    }
+  ],
+  "past_paper_analysis": [
+    {
+      "topic_id": "CAF-07-T01",
+      "sessions_tested": [
+        "Spring 2026 Q1(iv) (1 mark)",
+        "Spring 2025 Q4(a) (7 marks)",
+        "Spring 2024 Q3(a) (8 marks)",
+        "Spring 2023 Q6 (10 marks)",
+        "Autumn 2022 Q2 (8 marks)"
+      ],
+      "typical_marks": "7-10 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "PESTEL analyses of an industry (7-10 marks) and MCQs on classifying political vs legal factors; examiners want all six factors, industry-level points and impacts."
+    },
+    {
+      "topic_id": "CAF-07-T02",
+      "sessions_tested": [
+        "Autumn 2026 Q1(iii) (marks not available)",
+        "Spring 2026 Q1(i) (1 mark)",
+        "Spring 2025 Q1(i) (1 mark)",
+        "Spring 2025 Q4(c) (2 marks)",
+        "Autumn 2024 Q2 (6 marks)",
+        "Autumn 2024 Q5 (6 marks)",
+        "Spring 2024 Q2(a) (4 marks)",
+        "Spring 2024 Q2(b) (4 marks)",
+        "Spring 2023 Q3(a) (5 marks)",
+        "Spring 2023 Q3(b) (3 marks)"
+      ],
+      "typical_marks": "3-6 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Disruptive vs incremental technology classification with reasons, technology benefits for decision-making, and organisational responses (outsourcing, de-layering) in 3-8 mark parts plus MCQs."
+    },
+    {
+      "topic_id": "CAF-07-T03",
+      "sessions_tested": [
+        "Autumn 2026 Q1(vii) (marks not available)"
+      ],
+      "typical_marks": "Not found in the papers reviewed with marks",
+      "how_it_is_tested": "Mainly MCQs (e.g. yield curve) and economic points within scenarios; no standalone question found."
+    },
+    {
+      "topic_id": "CAF-07-T04",
+      "sessions_tested": [
+        "Autumn 2026 Q2(a) (10 marks)",
+        "Autumn 2026 Q2(b) (3 marks)",
+        "Autumn 2026 Q1(i) (marks not available)",
+        "Autumn 2026 Q1(iv) (marks not available)",
+        "Spring 2026 Q1(ii) (1 mark)",
+        "Spring 2026 Q1(v) (1 mark)",
+        "Autumn 2025 Q4(a) (3 marks)",
+        "Autumn 2025 Q4(b) (7 marks)",
+        "Autumn 2024 Q4(a) (3 marks)",
+        "Autumn 2024 Q4(b) (11 marks)",
+        "Autumn 2023 Q4 (9 marks)",
+        "Autumn 2023 Q6(a) (3 marks)",
+        "Autumn 2023 Q6(b) (2 marks)",
+        "Autumn 2022 Q5(a) (6 marks)",
+        "Autumn 2022 Q5(b) (7 marks)",
+        "Spring 2022 Q5 (8 marks)"
+      ],
+      "typical_marks": "3-11 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Five forces with intensity and several reasons per force (9-13 marks), impact of changes such as tariffs or import bans, PLC stages and strategies (3-10 marks), strategic group MCQs."
+    },
+    {
+      "topic_id": "CAF-07-T05",
+      "sessions_tested": [
+        "Autumn 2026 Q3(a) (3 marks)",
+        "Autumn 2026 Q3(b) (4 marks)",
+        "Autumn 2026 Q3(c) (3 marks)",
+        "Spring 2026 Q3(a) (7 marks)",
+        "Spring 2026 Q3(b) (3 marks)",
+        "Spring 2026 Q1(vi) (1 mark)",
+        "Spring 2026 Q1(viii) (1 mark)",
+        "Autumn 2025 Q2(a) (8 marks)",
+        "Spring 2025 Q4(b) (6 marks)",
+        "Spring 2025 Q1(ii) (1 mark)",
+        "Spring 2024 Q3(b) (6 marks)",
+        "Spring 2024 Q4 (10 marks)",
+        "Autumn 2023 Q2(a) (6 marks)",
+        "Autumn 2023 Q2(b) (4 marks)",
+        "Spring 2023 Q2 (10 marks)",
+        "Spring 2022 Q2(a) (5 marks)",
+        "Spring 2022 Q2(b) (5 marks)"
+      ],
+      "typical_marks": "3-10 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "SWOT (6-7 marks) with strengths linked to threats (3-4 marks), resources/competences (8-10 marks) and BCG classification, strategies and limitations (3-10 marks)."
+    },
+    {
+      "topic_id": "CAF-07-T06",
+      "sessions_tested": [
+        "Spring 2026 Q4(a) (4 marks)",
+        "Spring 2026 Q4(b) (7 marks)",
+        "Autumn 2022 Q4(a) (10 marks)",
+        "Autumn 2022 Q4(b) (3 marks)"
+      ],
+      "typical_marks": "3-10 marks for written questions",
+      "how_it_is_tested": "Classifying primary value chain activities (4-10 marks) and evaluating options to improve the operating cycle or add value (3-7 marks)."
+    },
+    {
+      "topic_id": "CAF-07-T07",
+      "sessions_tested": [
+        "Autumn 2026 Q5 (10 marks)",
+        "Spring 2026 Q5 (6 marks)",
+        "Autumn 2025 Q3 (6 marks)",
+        "Spring 2025 Q3 (10 marks)",
+        "Autumn 2024 Q3 (6 marks)",
+        "Spring 2024 Q5 (4 marks)",
+        "Autumn 2023 Q3 (6 marks)",
+        "Autumn 2022 Q3 (6 marks)"
+      ],
+      "typical_marks": "4-10 marks for written questions",
+      "how_it_is_tested": "An ethics model question every paper: Tucker (6 marks) or AAA steps (10 marks); examiners want each heading applied and a clear recommendation."
+    },
+    {
+      "topic_id": "CAF-07-T08",
+      "sessions_tested": [
+        "Autumn 2026 Q9 (8 marks)",
+        "Spring 2026 Q1(iii) (1 mark)",
+        "Spring 2026 Q1(vii) (1 mark)",
+        "Spring 2026 Q6(b) (8 marks)",
+        "Autumn 2022 Q9(c) (4 marks)"
+      ],
+      "typical_marks": "4-8 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "MCQs on Islamic finance (Ijarah penalties, Mudarabah losses) and financing choices embedded in WACC questions; rights issue mechanics."
+    },
+    {
+      "topic_id": "CAF-07-T09",
+      "sessions_tested": [
+        "Autumn 2026 Q9 (8 marks)",
+        "Autumn 2026 Q1(ii) (marks not available)",
+        "Spring 2026 Q6(a) (5 marks)",
+        "Spring 2026 Q6(b) (8 marks)",
+        "Autumn 2025 Q7(a) (7 marks)",
+        "Autumn 2025 Q7(b) (6 marks)",
+        "Spring 2025 Q7(a) (7 marks)",
+        "Spring 2025 Q7(b) (7 marks)",
+        "Autumn 2024 Q8 (12 marks)",
+        "Spring 2024 Q7 (12 marks)",
+        "Autumn 2023 Q8 (11 marks)",
+        "Spring 2023 Q10(a) (7 marks)",
+        "Spring 2023 Q10(b) (5 marks)",
+        "Autumn 2022 Q9(a) (5 marks)",
+        "Autumn 2022 Q9(b) (6 marks)",
+        "Spring 2022 Q6 (10 marks)"
+      ],
+      "typical_marks": "5-12 marks for written questions",
+      "how_it_is_tested": "A WACC or dividend growth model question in nearly every paper (8-14 marks): cum-div adjustments, market values, revised WACC for financing options."
+    },
+    {
+      "topic_id": "CAF-07-T10",
+      "sessions_tested": [
+        "Autumn 2026 Q1(v) (marks not available)",
+        "Autumn 2026 Q1(vi) (marks not available)",
+        "Spring 2023 Q10(a) (7 marks)",
+        "Spring 2022 Q6 (10 marks)"
+      ],
+      "typical_marks": "7-10 marks for written questions",
+      "how_it_is_tested": "MCQs on beta and diversification; CAPM within WACC questions."
+    },
+    {
+      "topic_id": "CAF-07-T11",
+      "sessions_tested": [
+        "Autumn 2026 Q6(a) (5 marks)",
+        "Autumn 2024 Q7(a) (marks not available)",
+        "Spring 2023 Q9(a) (marks not available)"
+      ],
+      "typical_marks": "5-5 marks for written questions",
+      "how_it_is_tested": "Identifying financial risks and assessing suitability of risk measures (5 marks), benefits of risk management; ISO 31000 concepts."
+    },
+    {
+      "topic_id": "CAF-07-T12",
+      "sessions_tested": [
+        "Autumn 2026 Q6(a) (5 marks)",
+        "Spring 2026 Q1(ix) (2 marks)",
+        "Spring 2025 Q5(a) (5 marks)",
+        "Spring 2024 Q8(a) (4 marks)"
+      ],
+      "typical_marks": "4-5 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "FRA settlement MCQs (2 marks) and interest rate option exercise and effective rate (4-5 marks)."
+    },
+    {
+      "topic_id": "CAF-07-T13",
+      "sessions_tested": [
+        "Autumn 2026 Q6(b) (5 marks)",
+        "Spring 2026 Q7 (9 marks)",
+        "Autumn 2025 Q6 (12 marks)",
+        "Spring 2025 Q5(b) (5 marks)",
+        "Autumn 2024 Q7(b) (6 marks)",
+        "Spring 2024 Q8(b) (4 marks)",
+        "Spring 2023 Q9(b) (6 marks)",
+        "Autumn 2022 Q8 (6 marks)",
+        "Spring 2022 Q7 (9 marks)"
+      ],
+      "typical_marks": "4-12 marks for written questions",
+      "how_it_is_tested": "A currency hedging question most sessions (5-12 marks): forwards, money market hedges, options (put vs call) and no-hedge comparison by effective rates."
+    },
+    {
+      "topic_id": "CAF-07-T14",
+      "sessions_tested": [
+        "Autumn 2023 Q9(a) (5 marks)",
+        "Autumn 2023 Q9(b) (3 marks)"
+      ],
+      "typical_marks": "3-5 marks for written questions",
+      "how_it_is_tested": "Commodity futures vs forward outcomes and recommendation (8 marks in old Autumn 2023)."
+    },
+    {
+      "topic_id": "CAF-07-T15",
+      "sessions_tested": [
+        "Autumn 2026 Q7 (14 marks)",
+        "Spring 2025 Q8 (15 marks)",
+        "Spring 2024 Q6 (13 marks)",
+        "Spring 2023 Q5(a) (4 marks)",
+        "Spring 2023 Q5(b) (2 marks)",
+        "Autumn 2022 Q7 (12 marks)",
+        "Spring 2022 Q9(a) (2 marks)",
+        "Spring 2022 Q9(b) (7 marks)"
+      ],
+      "typical_marks": "4-15 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Budgeted profit statements with limiting factors (12-15 marks) and occasional regression or hypothesis questions."
+    },
+    {
+      "topic_id": "CAF-07-T16",
+      "sessions_tested": [
+        "Spring 2026 Q9 (15 marks)",
+        "Autumn 2025 Q5 (15 marks)",
+        "Autumn 2025 Q1(x) (2 marks)",
+        "Autumn 2024 Q6 (16 marks)",
+        "Autumn 2023 Q7 (13 marks)",
+        "Spring 2023 Q8(a) (3 marks)",
+        "Spring 2023 Q8(b) (6 marks)",
+        "Spring 2022 Q8(a) (3 marks)",
+        "Spring 2022 Q8(b) (4 marks)",
+        "Spring 2022 Q8(c) (3 marks)"
+      ],
+      "typical_marks": "3-16 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Working capital requirement or cash budget questions (13-16 marks) with very low pass rates (2-5%); cash operating cycle parts."
+    },
+    {
+      "topic_id": "CAF-07-T17",
+      "sessions_tested": [
+        "Spring 2026 Q9 (15 marks)"
+      ],
+      "typical_marks": "15-15 marks for written questions",
+      "how_it_is_tested": "Receivables and payables appear inside working capital requirement questions (credit sales only; payables exclusions)."
+    },
+    {
+      "topic_id": "CAF-07-T18",
+      "sessions_tested": [
+        "Autumn 2026 Q8 (15 marks)",
+        "Spring 2026 Q8 (15 marks)",
+        "Autumn 2025 Q8 (17 marks)",
+        "Spring 2025 Q6 (15 marks)",
+        "Autumn 2024 Q9 (15 marks)",
+        "Spring 2024 Q9 (16 marks)",
+        "Autumn 2023 Q10 (17 marks)",
+        "Spring 2023 Q7 (15 marks)",
+        "Autumn 2022 Q6 (12 marks)",
+        "Spring 2022 Q10 (15 marks)"
+      ],
+      "typical_marks": "12-17 marks for written questions",
+      "how_it_is_tested": "A 15-17 mark NPV question every paper: sunk costs, capacity caps, commitments, growth timing, tax and inflation; occasional IRR."
+    },
+    {
+      "topic_id": "CAF-07-T19",
+      "sessions_tested": [],
+      "typical_marks": "Not found in the papers reviewed with marks",
+      "how_it_is_tested": "Not tested in the papers reviewed; listed in the syllabus knowledge (capital rationing, asset replacement cycle)."
+    },
+    {
+      "topic_id": "CAF-07-T20",
+      "sessions_tested": [
+        "Spring 2026 Q2(c) (3 marks)"
+      ],
+      "typical_marks": "3-3 marks for written questions",
+      "how_it_is_tested": "Importance of sustainability and framework alignment (3 marks) within ESG scenario questions."
+    },
+    {
+      "topic_id": "CAF-07-T21",
+      "sessions_tested": [
+        "Autumn 2026 Q4(b) (6 marks)"
+      ],
+      "typical_marks": "6-6 marks for written questions",
+      "how_it_is_tested": "Pillar indicators with distinct positive and negative examples (6 marks)."
+    },
+    {
+      "topic_id": "CAF-07-T22",
+      "sessions_tested": [
+        "Autumn 2026 Q4(a) (4 marks)",
+        "Autumn 2026 Q4(b) (6 marks)",
+        "Spring 2026 Q2(a) (4 marks)",
+        "Spring 2026 Q2(b) (4 marks)",
+        "Spring 2026 Q2(c) (3 marks)",
+        "Spring 2025 Q3 (10 marks)"
+      ],
+      "typical_marks": "3-10 marks for written questions",
+      "how_it_is_tested": "ESG classification, greenwashing assessment and sustainability reporting benefits (4 marks each), plus AAA application to sustainability claims in the old course."
+    }
+  ],
+  "unverified": [
+    "Passing marks are not stated in the syllabus pages read. The study text, model paper and suggested answers are behind the ICAP student login and were not read.",
+    "Exam format is taken from the Spring 2026 and Autumn 2026 CAF 7 Business Insights and Analysis papers; it is not confirmed for Spring 2027. Individual marks for some Autumn 2026 MCQs could not be extracted (Q1 totals 10 marks).",
+    "Older papers are from the previous scheme's CAF-6 Managerial and Financial Analysis (Spring 2022 to Autumn 2025 papers and examiners' comments opened). Old CAF-7 on ICAP's site is Company Law and is unrelated. Old-course questions on IT controls, information systems, encryption and the ICAP Code of Ethics are outside the CAF 7 syllabus and were left out.",
+    "Pass rates quoted are for whole questions from the examiners' comments; Autumn 2022 pass rates are not quoted because the column order was ambiguous.",
+    "Topic hours are my own allocation within the syllabus ranges (A 42 h, B 50 h, C 30 h, D 13 h; total 135 h).",
+    "No law or tax year applies. Models and frameworks (ISO 31000, GRI, IFRS S1/S2, Tucker, AAA) are described from general professional knowledge; their source documents were not opened."
+  ]
+}

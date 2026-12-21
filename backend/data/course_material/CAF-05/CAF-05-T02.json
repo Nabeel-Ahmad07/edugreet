@@ -1,0 +1,674 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T02",
+  "order": 2,
+  "section": "A",
+  "title": "Material costs and inventory valuation",
+  "standards": [
+    "FIFO, weighted average, lower of cost and NRV"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "A.b.1 (P2/T2): Apply appropriate technology and inventory valuation and measurement techniques for raw material inventory",
+    "A.a.4 (P1/T1): Apply appropriate technology and inventory valuation techniques for finished goods inventory in the absorption costing system"
+  ],
+  "summary": "This chapter covers material costing: cost of purchases and consignment cost apportionment, FIFO and weighted average (perpetual and periodic), returns, stores records, losses and journal entries, lower of cost and NRV for finished goods, revising inventory after corrections, and material controls and technology. Inventory valuation questions have had very low pass rates (7-25%) in several sessions.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Cost of material purchases",
+      "content": "The syllabus asks students to apply inventory valuation and measurement techniques to **raw material** (A.b.1).\n\n**Cost of purchase** includes everything needed to bring the material to its present location and condition:\n\n| Included | Excluded |\n|---|---|\n| Purchase price less **trade discounts** and rebates | **Cash (settlement) discounts** received are often treated as finance income in cost accounting questions; under IAS 2 they are normally deducted from the cost of purchase. Follow the treatment the question gives |\n| **Import duties** and non-refundable taxes | Refundable sales tax (input tax) |\n| **Freight inward**, insurance in transit, clearing and handling charges | Storage after the goods arrive (unless needed before a further production stage) |\n| | Abnormal losses in transit |\n\n**Apportioning common costs of a consignment.** When several materials arrive together, common costs are shared on a sensible basis: freight and clearing on **weight or volume**, insurance and duties on **value**. **Spring 2026 Q1(vi)** (one of the weakest MCQs) tested apportioning import costs between two products.\n\n**Normal and abnormal losses on receipt**\n\n- A **normal** loss in transit (for example evaporation) is spread over the good units received, raising the cost per kilogram.\n- An **abnormal** loss is written off to profit or loss (net of any insurance claim).\n\n**Spring 2025 Q8:** students deducted insurance in transit from the shipment value, ignored a transit loss and a shortage, and treated the sale proceeds of damaged material as a loss instead of the difference between cost and net realisable value.\n\n**Receipt documents:** purchase requisition → purchase order → goods received note → supplier invoice. The goods received note confirms quantity and condition before the invoice is approved.",
+      "source_ids": [
+        "R1",
+        "R10"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Pricing issues: FIFO and weighted average",
+      "content": "When material is bought at different prices, issues to production must be priced using a cost formula. CAF 5 refers to **FIFO** and **weighted average**.\n\n**FIFO (first in, first out)**\n\n- Issues are priced at the cost of the **oldest** units first.\n- Closing inventory is valued at the **most recent** prices.\n- In times of rising prices, FIFO gives a **lower** cost of issues and a **higher** closing inventory than weighted average.\n\n**Weighted average cost (WAVCO)**\n\n- **Perpetual (moving) average:** a new average is calculated after **each receipt**; issues are priced at the current average.\n- **Periodic average:** one average is calculated for the whole period (opening cost + purchases) ÷ (opening units + units purchased).\n\n**Perpetual inventory system:** records are updated with every receipt and issue, so the balance is always known. Spring 2025 Q8 and Spring 2021 Q4 used a perpetual system with the weighted average method.\n\n**Returns**\n\n- **Returns to suppliers** are removed at their **purchase price**.\n- **Returns from production** to the store are brought back at the **price at which they were issued**, then included in the next average (Spring 2025 Q8: 1,000 kg of excess material returned and later reissued).\n\n**Autumn 2025 Q4:** students added or deducted transport costs directly from closing inventory instead of revising the year's costs and recalculating the weighted average; some switched to FIFO although the company used weighted average.\n\n**Choice of method** affects profit and inventory values but not total cash flow. The method must be applied **consistently**.",
+      "source_ids": [
+        "R1",
+        "R12"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Stores records, losses and journal entries",
+      "content": "**Stores ledger (bin) records** show for each item: receipts, issues and balance, in quantity and value. A **physical count** is compared with the records.\n\n**Discrepancies**\n\n| Cause | Treatment |\n|---|---|\n| Normal loss (evaporation, breaking bulk) | Charged to production overheads |\n| Abnormal loss (theft, damage, fire) | Written off to profit or loss |\n| Recording errors | Corrected in the records |\n| Damaged items | Written down to **net realisable value**; the loss is cost − NRV |\n\n**Journal entries for materials (integrated or cost ledger)**\n\n| Event | Debit | Credit |\n|---|---|---|\n| Purchase on credit | Raw material inventory | Payables |\n| Issue of direct material | Work-in-process (by job or process) | Raw material inventory |\n| Issue of indirect material | Factory overhead control | Raw material inventory |\n| Return from production | Raw material inventory | Work-in-process |\n| Abnormal loss | Profit and loss (loss) | Raw material inventory |\n| Insurance claim admitted | Insurance claim receivable | Profit and loss (loss) |\n| Material transferred between warehouses | No entry for consumption; at most a location transfer | – |\n\n**Examiners' comments**\n\n- **Spring 2025 Q8(b):** the insurance-in-transit account was debited instead of raw material; WIP was debited instead of raw material for a return; a transfer to another warehouse had been recorded as consumption and needed correcting; the loss on damaged material was recorded at NRV instead of cost less NRV.\n- **Spring 2021 Q4:** entries for sales and receivables were prepared although only inventory entries were required, and the weighted average rates were wrong.\n- **Autumn 2026 Q2:** in job costing, students debited \"Raw material – Job 101\" instead of \"Work-in-process – Job 101\".",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Finished goods: lower of cost and net realisable value",
+      "content": "Inventories of finished goods (and raw materials) are measured at the **lower of cost and net realisable value (NRV)** (A.a.4; knowledge reference 1).\n\n**NRV** = estimated selling price − estimated costs to complete − estimated costs to sell (for example commission, packing, delivery).\n\n**Rules**\n\n- Compare cost and NRV **item by item** (or for groups of similar items), not in total.\n- Use **current** selling prices at the reporting date and information about conditions at that date, not last year's prices.\n- If an item can be sold in two ways (for example as it is, or after repair), NRV is the **higher** of the two net amounts.\n- **Raw materials** are not written down below cost if the finished goods they go into will be sold at or above cost.\n- The write-down is an expense, usually in cost of sales.\n\n**Cost of finished goods under absorption costing** includes direct costs and production overheads (fixed overheads based on **normal capacity**). Selling, distribution and administration costs are **excluded**.\n\n**Examiners' comments**\n\n- **Spring 2026 Q6 (9 marks, 25% pass):** last year's selling prices were used for NRV; units sold and variable selling cost were wrong; NRV with and without repair was not compared; the price of unrepaired goods was used for the repaired option.\n- **Spring 2024 Q5 (10 marks, 16% pass):** NRV of damaged units was taken as 80% of **cost** instead of 80% of the **selling price**; the cost per unit of closing finished goods was not revised after correcting the cost of goods manufactured.\n- **Spring 2026 Q7:** fixed costs and selling costs were included in inventory under **marginal** costing, where only variable production costs belong.",
+      "source_ids": [
+        "R1",
+        "R14",
+        "R8"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Recalculating inventory after adjustments",
+      "content": "Several past questions give **draft** inventory figures and a list of errors or new information, and ask for **revised** closing inventory.\n\n**A reliable approach**\n\n1. **Raw materials:** correct purchases (discounts, transport, returns, losses) and recalculate the cost per unit using the company's method (FIFO or weighted average).\n2. **Cost of goods manufactured:** correct raw material consumed, direct labour and overheads (if overheads are absorbed as a percentage of labour, a change in labour changes overheads too).\n3. **Cost per unit of finished goods:** revised cost of goods manufactured ÷ units produced (finished goods units, not raw material units).\n4. **Closing inventory:** units × revised cost per unit, then compare with NRV item by item.\n\n**Examiners' comments**\n\n- **Autumn 2025 Q4 (10 marks, 12% pass):** transport cost was deducted from purchases instead of added; when labour cost of product F fell by 5%, the related overheads (absorbed at 60% of labour) were not reduced; the reduction was taken as 5% of the whole production cost, which also included material.\n- **Spring 2024 Q5:** a discount was added or subtracted directly from inventory instead of recalculating purchases and material consumed; direct labour reclassified as indirect was ignored even though indirect labour is shared between products.\n- **Autumn 2023 Q4 (9 marks, 7% pass):** revised closing raw material inventory and cost of material consumed after adjustments.\n\n**Presentation:** show a short table for each product: original figure, adjustment, revised figure. Workings with labels earn method marks even if a figure is wrong.",
+      "source_ids": [
+        "R12",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Using technology and controls for material",
+      "content": "The syllabus refers to **appropriate technology** for inventory valuation. In practice, inventory is managed in **ERP or inventory software** that:\n\n- updates perpetual records automatically from goods received notes and material requisitions;\n- applies the chosen cost formula (FIFO or weighted average) to each issue;\n- produces reorder alerts based on re-order levels (T21) and EOQ (T20);\n- uses barcodes or RFID to reduce counting errors.\n\n**Material control objectives**\n\n1. Buy the right quality and quantity at the right price.\n2. Hold enough to avoid stock-outs, but not so much that holding costs and obsolescence rise.\n3. Prevent theft, damage and waste.\n4. Record receipts, issues and balances accurately.\n\n**Controls**\n\n- Authorised **purchase requisitions** and **purchase orders**.\n- **Goods received notes** checked against orders.\n- Issues only against authorised **material requisitions**.\n- Regular **physical counts** (periodic or continuous stock-taking) and investigation of differences.\n- **Segregation of duties** between ordering, receiving, storing and recording.\n\n**Inventory turnover and ageing.** Slow-moving and obsolete items should be identified (for example using ageing reports) so that they can be written down to NRV. A high **inventory holding period** (inventory ÷ cost of sales × 365 days) may indicate overstocking.\n\n**Exam link:** questions often combine inventory valuation with EOQ, safety stock or process costing, so a sound grasp of costing receipts and issues is needed throughout the paper.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Cost of purchase",
+      "definition": "Purchase price less trade discounts, plus import duties, non-refundable taxes, freight and handling."
+    },
+    {
+      "term": "FIFO",
+      "definition": "A cost formula that prices issues at the oldest costs first, leaving recent costs in closing inventory."
+    },
+    {
+      "term": "Weighted average cost",
+      "definition": "A cost formula that prices issues at the average cost of units available."
+    },
+    {
+      "term": "Perpetual inventory system",
+      "definition": "A system that updates inventory records after every receipt and issue."
+    },
+    {
+      "term": "Net realisable value",
+      "definition": "Estimated selling price less estimated costs to complete and to sell."
+    },
+    {
+      "term": "Normal loss",
+      "definition": "An expected loss inherent in handling or storage; absorbed into the cost of good units or overheads."
+    },
+    {
+      "term": "Abnormal loss",
+      "definition": "A loss above the normal level; written off to profit or loss."
+    },
+    {
+      "term": "Goods received note",
+      "definition": "A document recording the quantity and condition of goods received."
+    },
+    {
+      "term": "Material requisition",
+      "definition": "An authorised request for material to be issued from stores."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Perpetual weighted average",
+      "content": "New average = (Value of balance + Value of receipt) ÷ (Units of balance + Units received)\nIssue value = Units issued × Current average",
+      "when_to_use": "Stores ledger questions."
+    },
+    {
+      "name": "Periodic weighted average",
+      "content": "Average = (Opening value + Purchases value) ÷ (Opening units + Units purchased)",
+      "when_to_use": "Simple periodic valuation."
+    },
+    {
+      "name": "Net realisable value",
+      "content": "NRV = Selling price − Costs to complete − Costs to sell\nInventory = Lower of cost and NRV (item by item)",
+      "when_to_use": "Valuing finished goods."
+    },
+    {
+      "name": "Normal loss on receipt",
+      "content": "Cost per good unit = Total cost of consignment ÷ Good units received",
+      "when_to_use": "Spreading normal transit losses."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Raw material R of Fazal Industries Limited in January 2026: opening 2,000 kg at Rs. 500 per kg; 5 Jan bought 3,000 kg at Rs. 520 per kg; 10 Jan issued 4,000 kg; 18 Jan bought 2,500 kg at Rs. 540 per kg; 25 Jan issued 2,000 kg.\nValue the issues and closing inventory using (a) FIFO and (b) perpetual weighted average.",
+      "solution_steps": [
+        "(a) FIFO, 10 Jan issue: 2,000 kg × Rs. 500 + 2,000 kg × Rs. 520 = Rs. 1,000,000 + Rs. 1,040,000 = Rs. 2,040,000; balance 1,000 kg at Rs. 520.",
+        "FIFO, 25 Jan issue: 1,000 kg × Rs. 520 + 1,000 kg × Rs. 540 = Rs. 520,000 + Rs. 540,000 = Rs. 1,060,000.",
+        "FIFO closing inventory: 1,500 kg × Rs. 540 = Rs. 810,000.",
+        "(b) Weighted average after 5 Jan: (Rs. 1,000,000 + Rs. 1,560,000) ÷ 5,000 kg = Rs. 512 per kg. 10 Jan issue: 4,000 kg × Rs. 512 = Rs. 2,048,000; balance 1,000 kg, Rs. 512,000.",
+        "After 18 Jan: (Rs. 512,000 + Rs. 1,350,000) ÷ 3,500 kg = Rs. 532 per kg. 25 Jan issue: 2,000 kg × Rs. 532 = Rs. 1,064,000.",
+        "Weighted average closing inventory: 1,500 kg × Rs. 532 = Rs. 798,000.",
+        "Check: total cost available Rs. 1,000,000 + Rs. 1,560,000 + Rs. 1,350,000 = Rs. 3,910,000; FIFO Rs. 2,040,000 + Rs. 1,060,000 + Rs. 810,000 = Rs. 3,910,000 ✓; WAVCO Rs. 2,048,000 + Rs. 1,064,000 + Rs. 798,000 = Rs. 3,910,000 ✓."
+      ],
+      "final_answer": "FIFO: issues Rs. 3,100,000, closing Rs. 810,000. Weighted average: issues Rs. 3,112,000, closing Rs. 798,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Ijaz Chemicals Limited imported two materials in one consignment: P, 10,000 kg, invoice value Rs. 6,000,000; Q, 5,000 kg, invoice value Rs. 4,000,000. Other costs: freight Rs. 600,000 (share by weight); insurance in transit Rs. 150,000 (share by value); customs duty 10% of invoice value; clearing charges Rs. 90,000 (share by weight). A normal evaporation loss of 2% of P occurred in transit.\nCalculate the cost per kg of P and Q.",
+      "solution_steps": [
+        "Freight by weight (10,000 kg : 5,000 kg): P Rs. 400,000; Q Rs. 200,000.",
+        "Insurance by value (Rs. 6,000,000 : Rs. 4,000,000): P Rs. 90,000; Q Rs. 60,000.",
+        "Customs duty at 10%: P Rs. 600,000; Q Rs. 400,000. Clearing by weight: P Rs. 60,000; Q Rs. 30,000.",
+        "Total cost of P = Rs. 6,000,000 + Rs. 400,000 + Rs. 90,000 + Rs. 600,000 + Rs. 60,000 = Rs. 7,150,000. Good kg = 10,000 kg × 98% = 9,800 kg.",
+        "Cost per kg of P = Rs. 7,150,000 ÷ 9,800 kg = Rs. 729.59 per kg (the normal loss is spread over the good units).",
+        "Total cost of Q = Rs. 4,000,000 + Rs. 200,000 + Rs. 60,000 + Rs. 400,000 + Rs. 30,000 = Rs. 4,690,000; cost per kg = Rs. 4,690,000 ÷ 5,000 kg = Rs. 938 per kg.",
+        "Check: total costs Rs. 7,150,000 + Rs. 4,690,000 = Rs. 11,840,000 = invoices Rs. 10,000,000 + other costs Rs. 1,840,000 ✓."
+      ],
+      "final_answer": "P costs Rs. 729.59 per kg and Q Rs. 938 per kg.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "At 30 June 2026 Javed Electronics Limited holds:\nA: 1,000 units, cost Rs. 2,000 each; selling price Rs. 2,600 each; selling costs 5% of price.\nB: 500 units, cost Rs. 4,500 each; can be sold for Rs. 4,800 each after a modification costing Rs. 400 each, with selling costs of Rs. 150 each.\nC: 800 units, cost Rs. 1,200 each; obsolete; a scrap dealer will buy them for Rs. 700 each, collecting them at no cost.\nCalculate the closing inventory and the write-down, and give the journal entry.",
+      "solution_steps": [
+        "A: NRV = Rs. 2,600 × 95% = Rs. 2,470 per unit, above cost Rs. 2,000 → value at cost: 1,000 units × Rs. 2,000 = Rs. 2,000,000.",
+        "B: NRV = Rs. 4,800 − Rs. 400 − Rs. 150 = Rs. 4,250 per unit, below cost Rs. 4,500 → 500 units × Rs. 4,250 = Rs. 2,125,000; write-down 500 units × Rs. 250 = Rs. 125,000.",
+        "C: NRV = Rs. 700 per unit → 800 units × Rs. 700 = Rs. 560,000; write-down 800 units × Rs. 500 = Rs. 400,000.",
+        "Closing inventory = Rs. 2,000,000 + Rs. 2,125,000 + Rs. 560,000 = Rs. 4,685,000.",
+        "Total write-down = Rs. 125,000 + Rs. 400,000 = Rs. 525,000 (the surplus on A cannot offset losses on B and C: comparison is item by item).",
+        "Journal: Dr Cost of sales (inventory write-down) Rs. 525,000; Cr Finished goods inventory Rs. 525,000.",
+        "Check: total cost Rs. 2,000,000 + Rs. 2,250,000 + Rs. 960,000 = Rs. 5,210,000; less Rs. 525,000 = Rs. 4,685,000 ✓."
+      ],
+      "final_answer": "Closing inventory Rs. 4,685,000 after a write-down of Rs. 525,000.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using last year's selling prices to calculate NRV.",
+      "correct_way": "Use current selling prices and conditions at the reporting date."
+    },
+    {
+      "mistake": "Comparing total cost with total NRV.",
+      "correct_way": "Compare cost and NRV item by item."
+    },
+    {
+      "mistake": "Recording the loss on damaged material at its NRV.",
+      "correct_way": "The loss is cost minus NRV."
+    },
+    {
+      "mistake": "Adjusting closing inventory directly for purchase corrections.",
+      "correct_way": "Correct purchases and consumption, then recalculate the cost per unit."
+    },
+    {
+      "mistake": "Switching cost formula in the middle of a question.",
+      "correct_way": "Use the method the company applies (FIFO or weighted average) consistently."
+    },
+    {
+      "mistake": "Debiting raw material accounts when material is issued to jobs.",
+      "correct_way": "Debit work-in-process (by job) and credit raw material inventory."
+    }
+  ],
+  "exam_tips": [
+    "Keep a running stores ledger table (date, receipts, issues, balance in units and rupees).",
+    "For consignments, apportion each common cost on its own basis and add them up per material.",
+    "Show NRV per unit and cost per unit side by side for each item.",
+    "Check that issues plus closing inventory equal total cost available."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which cost is included in the cost of purchasing raw material?",
+      "options": [
+        "Refundable sales tax paid",
+        "Freight inward to the factory",
+        "Cash discount received",
+        "Storage after production"
+      ],
+      "answer": 1,
+      "explanation": "Freight inward is needed to bring the material to the factory; refundable tax and cash discounts are excluded.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "In times of rising prices, FIFO compared with weighted average gives:",
+      "options": [
+        "Higher issue cost and higher closing inventory",
+        "Lower issue cost and lower closing inventory",
+        "Higher issue cost and lower closing inventory",
+        "Lower issue cost and higher closing inventory"
+      ],
+      "answer": 3,
+      "explanation": "FIFO charges older, cheaper costs to issues and leaves newer, dearer costs in inventory.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Net realisable value is:",
+      "options": [
+        "Selling price less costs to complete and sell",
+        "Cost plus a normal profit margin",
+        "Replacement cost at the year end",
+        "Selling price less the original cost"
+      ],
+      "answer": 0,
+      "explanation": "NRV deducts estimated costs to complete and to sell from the selling price.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Issuing direct material to a job is recorded by debiting:",
+      "options": [
+        "Raw material inventory",
+        "Factory overhead control",
+        "Work-in-process for the job",
+        "Cost of goods sold"
+      ],
+      "answer": 2,
+      "explanation": "Direct material issued is charged to work-in-process for that job; raw material inventory is credited.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Opening 1,000 kg at Rs. 300 per kg; bought 3,000 kg at Rs. 340 per kg; then issued 2,000 kg. Under perpetual weighted average, the issue is valued at:",
+      "options": [
+        "Rs. 660,000",
+        "Rs. 680,000",
+        "Rs. 640,000",
+        "Rs. 600,000"
+      ],
+      "answer": 0,
+      "explanation": "Average = (Rs. 300,000 + Rs. 1,020,000) ÷ 4,000 kg = Rs. 330 per kg; 2,000 kg × Rs. 330 = Rs. 660,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Damaged goods cost Rs. 900 each and can be sold for Rs. 1,000 each after repairs of Rs. 250 each, or for Rs. 650 each as they are. The value per unit is:",
+      "options": [
+        "Rs. 900 per unit",
+        "Rs. 650 per unit",
+        "Rs. 1,000 per unit",
+        "Rs. 750 per unit"
+      ],
+      "answer": 3,
+      "explanation": "NRV after repair Rs. 750 exceeds NRV as is Rs. 650; Rs. 750 is below cost Rs. 900, so value at Rs. 750.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Freight of Rs. 300,000 is shared between material X (6,000 kg, Rs. 2 million) and Y (4,000 kg, Rs. 3 million) by weight. X's share is:",
+      "options": [
+        "Rs. 120,000",
+        "Rs. 150,000",
+        "Rs. 180,000",
+        "Rs. 200,000"
+      ],
+      "answer": 2,
+      "explanation": "By weight: Rs. 300,000 × 6,000 kg ÷ 10,000 kg = Rs. 180,000; by value it would be Rs. 120,000.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Material costing Rs. 800,000 was destroyed in a fire; the insurer admitted a claim of Rs. 600,000. The amount charged to profit or loss is:",
+      "options": [
+        "Rs. 800,000",
+        "Rs. 200,000",
+        "Rs. 600,000",
+        "Nil"
+      ],
+      "answer": 1,
+      "explanation": "Abnormal loss net of the claim: Rs. 800,000 − Rs. 600,000 = Rs. 200,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Excess material returned from production to the store is recorded at:",
+      "options": [
+        "The price at which it was issued",
+        "The latest purchase price",
+        "Net realisable value",
+        "Zero, as it is waste"
+      ],
+      "answer": 0,
+      "explanation": "Returns from production come back at their issue price, then join the next average.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Raw material costing Rs. 500 per kg now costs Rs. 450 per kg to replace. The finished product using it will sell above its total cost. Raw material should be valued at:",
+      "options": [
+        "Rs. 450 per kg",
+        "Rs. 475 per kg",
+        "Rs. 400 per kg",
+        "Rs. 500 per kg"
+      ],
+      "answer": 3,
+      "explanation": "Raw materials are not written down if the finished goods will be sold at or above cost.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Overheads are absorbed at 60% of direct labour. Direct labour of a product is reduced by Rs. 200,000. Production cost falls by:",
+      "options": [
+        "Rs. 200,000",
+        "Rs. 320,000",
+        "Rs. 120,000",
+        "Rs. 80,000"
+      ],
+      "answer": 1,
+      "explanation": "Labour falls by Rs. 200,000 and absorbed overheads by Rs. 120,000, a total of Rs. 320,000.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A consignment of 5,000 kg costing Rs. 2,450,000 in total suffers a normal transit loss of 2%. The cost per good kg is:",
+      "options": [
+        "Rs. 490 per kg",
+        "Rs. 480 per kg",
+        "Rs. 500 per kg",
+        "Rs. 510 per kg"
+      ],
+      "answer": 2,
+      "explanation": "Good kg = 4,900 kg; Rs. 2,450,000 ÷ 4,900 kg = Rs. 500 per kg.",
+      "section_id": "S1"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the FIFO and weighted average methods of pricing material issues, and their effect on profit when prices are rising.",
+      "model_answer": "1. **FIFO:** issues are priced at the earliest purchase costs; closing inventory reflects the latest costs.\n2. **Weighted average:** issues are priced at the average cost of units available, recalculated after each receipt (perpetual) or once per period (periodic).\n3. With rising prices, FIFO charges **lower** costs to production, so profit is **higher** and closing inventory **higher**.\n4. Weighted average smooths price changes, giving issue costs and inventory values between the oldest and newest prices.\n5. The method chosen should be applied **consistently**; it changes profit timing but not total cash flows.",
+      "marking_points": [
+        {
+          "point": "FIFO",
+          "marks": 1
+        },
+        {
+          "point": "Weighted average",
+          "marks": 1
+        },
+        {
+          "point": "FIFO effect",
+          "marks": 1
+        },
+        {
+          "point": "Average effect",
+          "marks": 1
+        },
+        {
+          "point": "Consistency",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Kamran Steel Limited uses perpetual weighted average. Material M at 1 March 2026: 4,000 kg at Rs. 250 per kg. During March: 6 Mar bought 6,000 kg at Rs. 270 per kg; 12 Mar issued 7,000 kg to production; 15 Mar 500 kg of the 12 March issue returned to store unused; 20 Mar bought 5,000 kg at Rs. 280 per kg; 28 Mar issued 6,000 kg. A count on 31 March found 2,350 kg; the difference is an abnormal loss.\nPrepare the stores ledger values and journal entries for the return, issues and loss.",
+      "model_answer": "1. After 6 Mar: (4,000 kg × Rs. 250 + 6,000 kg × Rs. 270) = Rs. 2,620,000 for 10,000 kg → **Rs. 262 per kg**.\n2. 12 Mar issue: 7,000 kg × Rs. 262 = **Rs. 1,834,000**; balance 3,000 kg, Rs. 786,000.\n3. 15 Mar return at issue price: 500 kg × Rs. 262 = Rs. 131,000; balance 3,500 kg, Rs. 917,000 (still Rs. 262 per kg).\n4. After 20 Mar: Rs. 917,000 + 5,000 kg × Rs. 280 (Rs. 1,400,000) = Rs. 2,317,000 for 8,500 kg → **Rs. 272.59 per kg**.\n5. 28 Mar issue: 6,000 kg × Rs. 272.59 = **Rs. 1,635,529**; balance 2,500 kg, Rs. 681,471.\n6. Abnormal loss: 2,500 kg − 2,350 kg = 150 kg × Rs. 272.59 = **Rs. 40,888**; closing 2,350 kg, Rs. 640,583.\n7. Journals: Dr WIP Rs. 1,834,000, Cr Raw material Rs. 1,834,000; Dr Raw material Rs. 131,000, Cr WIP Rs. 131,000; Dr WIP Rs. 1,635,529, Cr Raw material Rs. 1,635,529.\n8. Dr Profit and loss (abnormal loss) Rs. 40,888; Cr Raw material Rs. 40,888.",
+      "marking_points": [
+        {
+          "point": "First average",
+          "marks": 1
+        },
+        {
+          "point": "12 Mar issue",
+          "marks": 1
+        },
+        {
+          "point": "Return at issue price",
+          "marks": 1
+        },
+        {
+          "point": "Second average",
+          "marks": 1
+        },
+        {
+          "point": "28 Mar issue",
+          "marks": 1
+        },
+        {
+          "point": "Abnormal loss",
+          "marks": 1
+        },
+        {
+          "point": "Issue and return journals",
+          "marks": 1
+        },
+        {
+          "point": "Loss journal",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Bilal Industries Limited's draft records for 2026 show: units produced 20,000; units sold 17,000; no opening finished goods; cost of goods manufactured Rs. 30,000,000, including direct labour Rs. 8,000,000 and overheads absorbed at 50% of direct labour. Corrections needed: (i) a trade discount of Rs. 600,000 on raw material purchases was not recorded (all the material was consumed in production); (ii) Rs. 400,000 of supervisor wages was wrongly charged as direct labour (supervisors are part of the actual overheads, which are not changed by this correction). Closing finished goods can be sold for Rs. 1,600 each with selling costs of 10%.\nCalculate the corrected closing finished goods inventory.",
+      "model_answer": "1. Correction (i): material consumed falls by **Rs. 600,000**.\n2. Correction (ii): direct labour falls by **Rs. 400,000**, so absorbed overheads (50% of labour) fall by **Rs. 200,000**.\n3. Corrected COGM = Rs. 30,000,000 − Rs. 600,000 − Rs. 400,000 − Rs. 200,000 = **Rs. 28,800,000**.\n4. Cost per unit = Rs. 28,800,000 ÷ 20,000 units = **Rs. 1,440 per unit**.\n5. Closing units = 20,000 units − 17,000 units = **3,000 units**.\n6. NRV = Rs. 1,600 × 90% = **Rs. 1,440 per unit**, equal to cost, so no write-down.\n7. Closing finished goods = 3,000 units × Rs. 1,440 = **Rs. 4,320,000**.",
+      "marking_points": [
+        {
+          "point": "Discount correction",
+          "marks": 1
+        },
+        {
+          "point": "Labour and overhead effect",
+          "marks": 1
+        },
+        {
+          "point": "Corrected COGM",
+          "marks": 1
+        },
+        {
+          "point": "Cost per unit",
+          "marks": 1
+        },
+        {
+          "point": "Closing units",
+          "marks": 1
+        },
+        {
+          "point": "NRV comparison",
+          "marks": 1
+        },
+        {
+          "point": "Closing inventory",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What costs are included when material is purchased?",
+    "How do I share freight and duty between materials in one consignment?",
+    "What's the difference between FIFO and weighted average?",
+    "How are returns from production valued?",
+    "How do I treat normal and abnormal losses of material?",
+    "How is net realisable value calculated?",
+    "Do I compare cost and NRV in total or item by item?",
+    "What journal entries are made when material is issued?",
+    "How do I revise closing inventory after corrections?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vi)",
+      "marks": 2,
+      "what_was_tested": "MCQ: apportioning the costs of an imported consignment between two products (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6",
+      "marks": 9,
+      "what_was_tested": "Closing inventory of two products at the lower of cost and NRV, including damaged units with a repair option; 25% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q4",
+      "marks": 10,
+      "what_was_tested": "Revised closing inventories under weighted average after adjustments (transport cost, 5% labour reduction with linked overheads); 12% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Revised weighted average stores schedule for a month (transit loss, insurance, returns, shortage, transfer, damaged material) (11) and correcting journal entries (7); 33% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q5",
+      "marks": 10,
+      "what_was_tested": "Corrected closing finished goods inventory (discounts, direct vs indirect labour, NRV of damaged units at 80% of selling price); 16% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q4",
+      "marks": 9,
+      "what_was_tested": "Closing raw material inventory and raw material consumed after adjustments; 7% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "Value of closing finished goods for a new business; 15% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q4",
+      "marks": null,
+      "what_was_tested": "Inventory journal entries under a perpetual weighted average system",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Treatment of cash discounts as finance income follows common practice; ICAP questions may specify a different treatment, which should then be followed.",
+    "W2 rounds the weighted average rate to two decimal places; totals are based on unrounded figures.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

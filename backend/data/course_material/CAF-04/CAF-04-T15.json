@@ -1,0 +1,693 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T15",
+  "order": 15,
+  "section": "C",
+  "title": "Anti-money laundering and arbitration",
+  "standards": [
+    "Anti-Money Laundering Act, 2010: sections 2(xiv), 3 and 4",
+    "Arbitration Act, 1940: sections 2(a), 2(d), 3 to 5, 13 and 21"
+  ],
+  "est_hours": 2,
+  "learning_outcomes": [
+    "C.5 (P1/T3): Explain basic concepts in laws related to Anti-money laundering and Arbitration"
+  ],
+  "summary": "This chapter covers the Anti-Money Laundering Act, 2010 (financial institution, the offence of money laundering and its punishment) and the Arbitration Act, 1940 (arbitration agreement, legal representative, implied First Schedule provisions, appointment by third parties, irrevocable authority, powers of arbitrators and reference in pending suits).",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Purpose of the anti-money laundering law",
+      "content": "The syllabus asks students to **explain basic concepts in laws related to anti-money laundering and arbitration** (C.5). For anti-money laundering, only **sections 2(xiv), 3 and 4** of the Anti-Money Laundering Act, 2010 are listed.\n\n**What is money laundering?** It is the process of making the proceeds of crime look legitimate. It is usually described in three stages:\n\n1. **Placement** – illegal cash enters the financial system (for example, many small deposits);\n2. **Layering** – the funds are moved through transactions to hide their origin (transfers, purchases of securities, shell entities);\n3. **Integration** – the \"clean\" money is used in the normal economy (property, businesses).\n\nThese stages are a widely used description rather than wording of the Act.\n\n**Why businesses need to know.** Financial institutions, accountants and traders can become involved without realising it. The Act makes it an offence not only to launder but also to **help**, **conceal** or **hold** proceeds of crime, and it allows knowledge to be **inferred from circumstances**. Penalties are severe and apply to **legal persons** and their **officers**.\n\nThe Act's version used here is the Pakistan Code text \"updated till 2.9.2022\".",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Financial institution (section 2(xiv))",
+      "content": "**Section 2(xiv)** defines a **financial institution** broadly. It includes any person carrying on, among other activities:\n\n- **accepting deposits** and other repayable funds from the public;\n- **lending** in any form;\n- **financial leasing**;\n- **money or value transfer**;\n- **issuing and managing means of payment** (cards, cheques, travellers' cheques, electronic money);\n- **financial guarantees and commitments**;\n- **trading** in money market instruments, foreign exchange, securities, commodity futures and similar instruments.\n\n**Why it matters.** Financial institutions carry obligations under the wider Act (customer due diligence, record keeping and reporting suspicious transactions; these are outside the listed sections). The definition is **activity-based**: a business is covered because of what it does, not because of its name or licence.\n\n**Examples**\n\n- A microfinance company lending to small traders: **lending** – a financial institution.\n- A money exchange company transferring funds abroad for customers: **money or value transfer** and **foreign exchange** – a financial institution.\n- A grocery store: none of the listed activities – not a financial institution.\n\n**Autumn 2023 Q8(a)** (6 marks, 46% pass for Q8) asked students to explain the meaning of \"financial institution\" under the Act.",
+      "source_ids": [
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "The offence of money laundering (section 3)",
+      "content": "**Section 3.** A person commits money laundering if he:\n\n- **(a)** **acquires, converts, possesses, uses or transfers** property, **knowing or having reason to believe** that it is **proceeds of crime**;\n- **(b)** **conceals or disguises** the true nature, origin, location, disposition, movement or ownership of such property;\n- **(c)** **holds or possesses on behalf of any other person** any such property; or\n- **(d)** **participates in, associates, conspires to commit, attempts to commit, aids, abets, facilitates, or counsels** the commission of these acts.\n\n**Explanation I.** Knowledge, intent or purpose may be **inferred from factual circumstances**, in line with the Qanun-e-Shahadat Order, 1984.\n\n**Explanation II** (added in 2015). Conviction for the **predicate offence** (the crime producing the proceeds) is **not required** for a money-laundering conviction.\n\n**Spring 2026 Q2(b)** (4 marks, 36% pass for Q2): examiners expected the full list in clause (d) – participating, associating, conspiring, attempting, aiding, abetting, facilitating and counselling.\n\n**Autumn 2026 Q1(v)** (1.5 marks) used an investment adviser receiving funds from drug trafficking.",
+      "source_ids": [
+        "R2",
+        "R15",
+        "R17"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Punishment (section 4)",
+      "content": "**Section 4.** Whoever commits money laundering is punishable with:\n\n| Offender | Punishment |\n|---|---|\n| Individual | **Rigorous imprisonment of 1 to 10 years** and a **fine up to Rs. 25 million**, and **forfeiture** of property involved |\n| Legal person (company etc.) | **Fine up to Rs. 100 million** (and forfeiture) |\n| Directors, officers, employees of a legal person | Punishable as individuals where found guilty |\n\nThe punishment of the legal person does not protect the individuals: directors, officers and employees who are found guilty are also punished.\n\n**Example.** A company's finance director knowingly routes Rs. 40 million of smuggling proceeds through the company's bank accounts as fake sales. The company may be fined up to Rs. 100 million, and the director faces 1 to 10 years' rigorous imprisonment and a fine of up to Rs. 25 million, plus forfeiture of the property.\n\n**Spring 2022 Q7(a)** (5 marks, 55% pass for Q7, old course) asked when a person is liable for money laundering and the consequences.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Arbitration agreements (Arbitration Act sections 2(a), 2(d), 3 and 21)",
+      "content": "For arbitration, the listed sections of the Arbitration Act, 1940 are **2(a), 2(d), 3 to 5, 13 and 21**. The Pakistan Code text is marked \"under review\".\n\n**Section 2(a) – arbitration agreement.** A **written** agreement to submit **present or future differences** to arbitration, **whether an arbitrator is named or not**.\n\n- An oral agreement is not an arbitration agreement under the Act.\n- It can cover future disputes (a clause in a supply contract) or an existing dispute.\n\n**Section 2(d) – legal representative.** A person who in law represents a deceased person's estate, including anyone who **intermeddles** with the estate and, where a party acts in a representative character, the person on whom the estate devolves.\n\n**Section 3 – implied provisions.** Unless the agreement shows a different intention, it is deemed to include the provisions of the **First Schedule** (standard rules on matters such as the arbitrators and the award).\n\n**Section 21 – reference in a pending suit.** Where a suit is pending, the parties **interested** may, **before judgment**, apply **in writing** to the Court for an order of reference to arbitration.\n\n**Link to the Contract Act.** Section 28 of the Contract Act voids agreements restraining legal proceedings but saves agreements to refer disputes to arbitration.\n\n**Autumn 2025 Q3(a)** (4 marks, 60% pass for Q3) asked about an arbitration agreement and the powers of an umpire.",
+      "source_ids": [
+        "R3",
+        "R13"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Appointment, authority and powers (sections 4, 5 and 13)",
+      "content": "**Section 4.** The parties may agree that the arbitrator or umpire shall be **appointed by a person designated** in the agreement (a third party, such as a trade association's chairman).\n\n**Section 5.** The authority of an appointed arbitrator or umpire is **irrevocable except with the leave of the Court**, unless the agreement shows a contrary intention. A party cannot simply withdraw because he expects to lose.\n\n**Section 13 – powers of arbitrators.** Unless the agreement says otherwise, arbitrators or the umpire may:\n\n1. **administer oaths** to the parties and witnesses;\n2. **state a special case** for the Court's opinion on a question of law;\n3. make the **award conditional or in the alternative**;\n4. **correct** any **clerical mistake** or error arising from an **accidental slip or omission** in the award;\n5. **administer interrogatories** to the parties.\n\n**Example.** An award states the amount payable as Rs. 4,500,000 in figures but Rs. 45,000,000 in words, clearly a slip. The arbitrator may correct it under section 13.\n\n**Examiners and papers**\n\n- **Autumn 2025 Q3(a)**: the examiners highlighted that an umpire may **correct clerical mistakes**.\n- **Autumn 2022 Q6(c)** (4 marks, 39% pass for Q6, old course) and **Autumn 2023 Q8(b)** (4 marks) asked for four powers of an arbitrator.",
+      "source_ids": [
+        "R3",
+        "R13",
+        "R7"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Answering AML and arbitration questions",
+      "content": "**Anti-money laundering scenarios**\n\n1. Identify the **property** and whether it is, or could reasonably be believed to be, **proceeds of crime**.\n2. Match the person's conduct to a clause of **section 3**: dealing (a), concealing (b), holding for another (c) or assisting (d).\n3. Consider **knowledge**: can it be inferred from facts such as cash with no explained source, nominee owners or split payments?\n4. Note that a **predicate conviction is not needed**.\n5. State the **section 4** consequences for each individual and for any company involved.\n6. If asked whether an entity is a **financial institution**, link its activities to section 2(xiv).\n\n**Arbitration scenarios**\n\n1. Is there a **written** agreement covering the dispute (section 2(a))?\n2. Who appointed the arbitrator, and was that allowed (section 4)?\n3. Is anyone trying to **revoke** authority without the Court's leave (section 5)?\n4. Which **powers** does the arbitrator need (section 13)?\n5. Is a suit already **pending**, so that the parties may apply in writing before judgment (section 21)?\n\n**Presentation.** In Spring 2026 the examiners noted that many students selected more than one option for single-response MCQs; read MCQ instructions carefully. In written answers, give each point its section reference and a short conclusion.\n\n**Old-course coverage.** Old CAF-4 papers also examined the Competition Act, 2010, the Prevention of Electronic Crimes Act, 2016 and the Payment Systems and Electronic Fund Transfers Act, 2007. These are not in the CAF 4 Business Law Dynamics syllabus, so their questions are not used here.",
+      "source_ids": [
+        "R2",
+        "R3",
+        "R15"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Money laundering",
+      "definition": "Dealing with, concealing, holding or assisting with proceeds of crime as described in section 3."
+    },
+    {
+      "term": "Proceeds of crime",
+      "definition": "Property derived from a predicate offence."
+    },
+    {
+      "term": "Predicate offence",
+      "definition": "The underlying crime that produces the proceeds; conviction for it is not required."
+    },
+    {
+      "term": "Financial institution",
+      "definition": "A person carrying on activities such as deposit-taking, lending, money transfer or trading in financial instruments."
+    },
+    {
+      "term": "Forfeiture",
+      "definition": "Confiscation of property involved in money laundering."
+    },
+    {
+      "term": "Arbitration agreement",
+      "definition": "A written agreement to refer present or future differences to arbitration."
+    },
+    {
+      "term": "Umpire",
+      "definition": "A person who decides where arbitrators disagree."
+    },
+    {
+      "term": "Special case",
+      "definition": "A question of law referred by the arbitrator to the Court for its opinion."
+    },
+    {
+      "term": "Legal representative",
+      "definition": "A person representing a deceased's estate, including an intermeddler."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Section 3 acts",
+      "content": "(a) acquire/convert/possess/use/transfer; (b) conceal/disguise; (c) hold for another; (d) participate/associate/conspire/attempt/aid/abet/facilitate/counsel",
+      "when_to_use": "Identifying the offence."
+    },
+    {
+      "name": "Section 4 penalties",
+      "content": "Individual: 1-10 years RI + fine up to Rs. 25m + forfeiture; legal person: fine up to Rs. 100m",
+      "when_to_use": "Consequences."
+    },
+    {
+      "name": "Section 13 powers",
+      "content": "Oath; special case; conditional/alternative award; correct clerical slips; interrogatories",
+      "when_to_use": "Arbitrator powers."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Which of these businesses are financial institutions under section 2(xiv)? (a) A leasing company leasing vehicles under finance leases. (b) An exchange company transferring customers' money abroad. (c) A furniture shop selling on its own instalment terms only to its customers. (d) A brokerage house trading shares for clients.",
+      "solution_steps": [
+        "(a) Financial leasing is a listed activity: a financial institution.",
+        "(b) Money or value transfer and foreign exchange are listed activities: a financial institution.",
+        "(c) Selling its own goods on instalments is ordinary trade credit rather than a lending business; it is unlikely to be a financial institution, though the definition is activity-based and would cover it if it lent money as a business.",
+        "(d) Trading in securities for clients is a listed activity: a financial institution."
+      ],
+      "final_answer": "(a), (b) and (d) are financial institutions; (c) is unlikely to be.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Fahim, an estate agent, helps a client buy a flat for Rs. 60 million in cash, paid through Fahim's own account in ten instalments. Fahim noticed the client could not explain the source of the cash and asked that the flat be registered in his driver's name. The client has not yet been convicted of any crime.\nHas Fahim committed money laundering?",
+      "solution_steps": [
+        "Section 3(d) covers anyone who aids, abets or facilitates the acquisition, use or concealment of proceeds of crime.",
+        "Routing Rs. 60 million in cash through his own account in instalments and registering the flat in a driver's name helped to conceal the ownership and origin of the funds (section 3(b) and (d)).",
+        "Knowledge or reason to believe can be inferred from circumstances such as an unexplained source of cash and an unusual nominee (Explanation I).",
+        "The client's lack of conviction is no defence: conviction for the predicate offence is not required (Explanation II).",
+        "If convicted, Fahim faces 1 to 10 years' rigorous imprisonment, a fine of up to Rs. 25 million and forfeiture (section 4)."
+      ],
+      "final_answer": "Fahim is likely to have committed money laundering by facilitating concealment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A supply contract between Gul Ltd and Hamid Traders says disputes will be referred to an arbitrator appointed by the chairman of a chamber of commerce. A dispute arises; the chairman appoints Ijaz. Halfway through, Hamid Traders writes to Ijaz revoking his authority. Ijaz's eventual award orders payment of Rs. 3,600,000 but mistakenly names \"Hamid Textiles\". A separate dispute between the same parties is already in court.\nAdvise Gul Ltd.",
+      "solution_steps": [
+        "The clause is a written agreement to refer future differences, so it is an arbitration agreement (section 2(a)); appointment by a designated third party is permitted (section 4).",
+        "Ijaz's authority is irrevocable except with the leave of the Court (section 5); Hamid Traders' letter alone does not end his authority.",
+        "Naming 'Hamid Textiles' is a clerical mistake that the arbitrator may correct under section 13, so the award of Rs. 3,600,000 can be corrected to name Hamid Traders.",
+        "For the dispute already in court, the parties may, before judgment, apply in writing for an order of reference to arbitration (section 21).",
+        "Unless the agreement says otherwise, the First Schedule provisions are implied (section 3)."
+      ],
+      "final_answer": "Arbitration continues; the award can be corrected; the court dispute may be referred by joint written application before judgment.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Thinking only the person who commits the crime launders money.",
+      "correct_way": "Helpers, holders and those who conceal are also caught (section 3)."
+    },
+    {
+      "mistake": "Requiring a conviction for the predicate offence.",
+      "correct_way": "Not required (Explanation II)."
+    },
+    {
+      "mistake": "Quoting wrong penalty limits.",
+      "correct_way": "1-10 years; Rs. 25 million for individuals; Rs. 100 million for legal persons."
+    },
+    {
+      "mistake": "Treating an oral arbitration agreement as valid under the Act.",
+      "correct_way": "It must be in writing (section 2(a))."
+    },
+    {
+      "mistake": "Saying a party can withdraw an arbitrator at will.",
+      "correct_way": "Authority is irrevocable without the Court's leave (section 5)."
+    },
+    {
+      "mistake": "Listing the full clause (d) incompletely.",
+      "correct_way": "Give all eight forms of participation."
+    }
+  ],
+  "exam_tips": [
+    "For AML scenarios, link the facts to a specific clause of section 3.",
+    "State both individual and legal-person penalties.",
+    "Give four distinct powers when asked for powers of arbitrators.",
+    "Mention the 'in writing' requirement whenever an arbitration agreement is discussed."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The maximum fine for a legal person convicted of money laundering is:",
+      "options": [
+        "Rs. 25 million",
+        "Rs. 100 million",
+        "Rs. 10 million",
+        "Rs. 50 million"
+      ],
+      "answer": 1,
+      "explanation": "Section 4.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "An arbitration agreement under section 2(a) must be:",
+      "options": [
+        "In writing",
+        "Registered with court",
+        "Signed by a lawyer",
+        "Oral or written"
+      ],
+      "answer": 0,
+      "explanation": "Section 2(a).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The imprisonment range for money laundering by an individual is:",
+      "options": [
+        "6 months to 5 years",
+        "2 to 7 years",
+        "1 to 10 years",
+        "5 to 14 years"
+      ],
+      "answer": 2,
+      "explanation": "Section 4.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which is a power of an arbitrator under section 13?",
+      "options": [
+        "Imposing imprisonment",
+        "Changing the law",
+        "Ignoring the agreement",
+        "Administering oaths"
+      ],
+      "answer": 3,
+      "explanation": "Section 13.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Conviction for the predicate offence before a money-laundering conviction is:",
+      "options": [
+        "Always required",
+        "Not required",
+        "Required for companies",
+        "Required above Rs. 25 million"
+      ],
+      "answer": 1,
+      "explanation": "Explanation II to section 3.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Holding proceeds of crime on behalf of another person is:",
+      "options": [
+        "Money laundering",
+        "Lawful if unpaid",
+        "Only a civil wrong",
+        "An offence only abroad"
+      ],
+      "answer": 0,
+      "explanation": "Section 3(c).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which activity makes a business a financial institution?",
+      "options": [
+        "Selling groceries",
+        "Manufacturing cement",
+        "Money or value transfer",
+        "Running a school"
+      ],
+      "answer": 2,
+      "explanation": "Section 2(xiv).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An appointed arbitrator's authority may be revoked:",
+      "options": [
+        "By either party at will",
+        "By the arbitrator's employer",
+        "After the award",
+        "Only with leave of the Court"
+      ],
+      "answer": 3,
+      "explanation": "Section 5.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Parties to a pending suit may apply for reference to arbitration:",
+      "options": [
+        "Before judgment, in writing",
+        "Only after an appeal",
+        "Orally at any time",
+        "Only with the registrar"
+      ],
+      "answer": 0,
+      "explanation": "Section 21.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A person's knowledge that property is proceeds of crime may be:",
+      "options": [
+        "Proved only by confession",
+        "Inferred from circumstances",
+        "Presumed in every case",
+        "Ignored for companies"
+      ],
+      "answer": 1,
+      "explanation": "Explanation I to section 3.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "An award states Rs. 45 million in words but Rs. 4.5 million in figures by a slip. The arbitrator may:",
+      "options": [
+        "Do nothing",
+        "Refer it to the police",
+        "Correct the clerical error",
+        "Start the case again"
+      ],
+      "answer": 2,
+      "explanation": "Section 13.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Under section 3 of the Arbitration Act, the First Schedule provisions apply:",
+      "options": [
+        "Only if expressly copied",
+        "Only to court references",
+        "Only to umpires",
+        "Unless a different intention appears"
+      ],
+      "answer": 3,
+      "explanation": "Section 3.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "State four powers of arbitrators under section 13 of the Arbitration Act, 1940.",
+      "model_answer": "1. To **administer oaths** to the parties and witnesses.\n2. To **state a special case** for the opinion of the Court on a question of law.\n3. To make the **award conditional or in the alternative**.\n4. To **correct clerical mistakes** or errors from accidental slips or omissions in the award (also: to administer interrogatories).",
+      "marking_points": [
+        {
+          "point": "Oaths",
+          "marks": 1
+        },
+        {
+          "point": "Special case",
+          "marks": 1
+        },
+        {
+          "point": "Conditional award",
+          "marks": 1
+        },
+        {
+          "point": "Correct slips",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain when a person commits the offence of money laundering under section 3 of the Anti-Money Laundering Act, 2010, and state the punishment under section 4.",
+      "model_answer": "1. He **acquires, converts, possesses, uses or transfers** property knowing or having reason to believe it is proceeds of crime.\n2. He **conceals or disguises** its nature, origin, location, disposition, movement or ownership, or **holds or possesses it for another**.\n3. He **participates in, associates, conspires, attempts, aids, abets, facilitates or counsels** such acts.\n4. Knowledge may be **inferred from circumstances**, and conviction for the **predicate offence is not required**.\n5. An individual faces **1 to 10 years' rigorous imprisonment**, a fine up to **Rs. 25 million** and **forfeiture**.\n6. A **legal person** faces a fine up to **Rs. 100 million**; its directors, officers and employees found guilty are also punishable.",
+      "marking_points": [
+        {
+          "point": "Clause (a)",
+          "marks": 1
+        },
+        {
+          "point": "Clauses (b)-(c)",
+          "marks": 1
+        },
+        {
+          "point": "Clause (d)",
+          "marks": 1
+        },
+        {
+          "point": "Explanations",
+          "marks": 1
+        },
+        {
+          "point": "Individual penalty",
+          "marks": 1
+        },
+        {
+          "point": "Legal person",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Jalal and Kinza agree orally to refer any dispute over their joint venture to Laeeq. Later, a written contract between Kinza and Mubeen includes a clause referring future disputes to an arbitrator named by a bar association president, who appoints Nabeel. Mubeen dies and his son takes over the business; the son wants to stop the arbitration and go to court.\nAdvise on both arrangements.",
+      "model_answer": "1. An arbitration agreement must be a **written** agreement to submit present or future differences (section 2(a)).\n2. Jalal and Kinza's **oral** agreement is not an arbitration agreement under the Act.\n3. Kinza and Mubeen's written clause covering future disputes is a valid arbitration agreement, and appointment by a designated third party is allowed (section 4).\n4. Mubeen's son, as the person on whom the estate devolves, is a **legal representative** (section 2(d)) and is bound by the agreement.\n5. Nabeel's authority is **irrevocable except with the leave of the Court** (section 5), so the son cannot simply end the arbitration.\n6. Unless excluded, the First Schedule provisions apply (section 3).",
+      "marking_points": [
+        {
+          "point": "Writing rule",
+          "marks": 1
+        },
+        {
+          "point": "Oral agreement",
+          "marks": 1
+        },
+        {
+          "point": "Valid clause and appointment",
+          "marks": 1
+        },
+        {
+          "point": "Legal representative",
+          "marks": 1
+        },
+        {
+          "point": "Irrevocable",
+          "marks": 1
+        },
+        {
+          "point": "First Schedule",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What exactly counts as money laundering under the Act?",
+    "Can someone who only helps be guilty of money laundering?",
+    "What are the penalties for money laundering?",
+    "Which businesses are financial institutions?",
+    "Does the main criminal need to be convicted first?",
+    "Does an arbitration agreement have to be written?",
+    "Can I cancel an arbitrator's appointment?",
+    "What powers does an arbitrator have?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: void agreements, including the arbitration exception",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: arbitration agreement statements",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(v)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: investment adviser receiving drug proceeds",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2(b)",
+      "marks": 4,
+      "what_was_tested": "When a person commits the offence of money laundering (Q2 pass rate 36%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q3(a)",
+      "marks": 4,
+      "what_was_tested": "Arbitration agreement and three powers of an umpire (Q3 pass rate 60%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: which is not money laundering",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q8(a)",
+      "marks": 6,
+      "what_was_tested": "Meaning of 'financial institution' (Q8 pass rate 46%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q8(b)",
+      "marks": 4,
+      "what_was_tested": "Four powers of an arbitrator",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6(c)",
+      "marks": 4,
+      "what_was_tested": "Four powers of an arbitrator (Q6 pass rate 39%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q7(a)",
+      "marks": 5,
+      "what_was_tested": "When liable for money laundering and consequences (Q7 pass rate 55%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Anti-Money Laundering Act, 2010 (Act VII of 2010), text on Pakistan Code, updated till 2 September 2022",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npaplq-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "The Arbitration Act, 1940 (Act X of 1940), text on Pakistan Code (marked 'under review'; latest amendment cited: 1981)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-cJab-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The three stages of money laundering (placement, layering, integration) are general knowledge and not wording of the Act.",
+    "The list of activities in section 2(xiv) is summarised; the full clause has more items.",
+    "The Arbitration Act text on Pakistan Code is marked 'under review'; section 2(d) wording is summarised.",
+    "Old-course questions on the Competition Act, PECA and the Payment Systems Act are outside the syllabus and not listed.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content."
+  ]
+}

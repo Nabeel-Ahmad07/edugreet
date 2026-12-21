@@ -1,0 +1,685 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T21",
+  "order": 21,
+  "section": "C",
+  "title": "Safety stock and re-order levels",
+  "standards": [
+    "Safety stock and re-order level"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "C.g.1 (P2/T2): Calculate safety stock and re-order levels"
+  ],
+  "summary": "This chapter covers safety stock and re-order levels: lead time and stock-out costs, control levels (re-order, safety, minimum, maximum), risk-based levels, optimal safety stock using expected costs, delays in days and orders, comparing re-order level options, non-financial consequences and exam technique.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why safety stock is needed",
+      "content": "The EOQ model assumes demand and lead time are certain. In reality, **usage varies** and **deliveries are delayed**. If inventory runs out, the business suffers a **stock-out**. The syllabus requires students to **calculate safety stock and re-order levels** (C.g.1).\n\n**Key terms**\n\n- **Lead time:** the time between **placing** an order and **receiving** the goods.\n- **Re-order level (ROL):** the inventory level at which a new order is placed.\n- **Safety (buffer) stock:** inventory held above expected lead-time usage to protect against higher usage or longer lead times.\n- **Stock-out cost:** the cost of running out: lost contribution on lost sales, emergency purchases at higher prices, idle production, penalties, loss of goodwill.\n\n**Autumn 2022 Q2 (8 marks, 39% pass):** examiners said some students explained lead time wrongly (as the moment a new order is placed, or the time between consecutive orders); others explained \"stock-out\" instead of **stock-out cost**; levels were calculated without explaining **why** they matter.\n\n**Trade-off:** more safety stock → higher **holding costs** but fewer stock-outs; less safety stock → lower holding costs but more stock-out costs. The optimal safety stock minimises the **total** of the two.\n\n**Spring 2026 Q1(iii)** (1 mark) tested that holding safety stock increases holding cost.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Inventory control levels",
+      "content": "**Formulas (to avoid stock-outs entirely)**\n\n| Level | Formula |\n|---|---|\n| **Re-order level** | Maximum usage × Maximum lead time |\n| **Safety stock** | Re-order level − (Average usage × Average lead time) |\n| **Minimum level** | Re-order level − (Average usage × Average lead time) |\n| **Maximum level** | Re-order level + Re-order quantity − (Minimum usage × Minimum lead time) |\n| **Average inventory** | Safety stock + Re-order quantity ÷ 2 (approximately) |\n\n**Example:** daily usage 300–500 units (average 400); lead time 5–9 days (average 7); re-order quantity (EOQ) 6,000 units.\n\n- ROL = 500 units × 9 days = **4,500 units**.\n- Safety stock = 4,500 − 400 × 7 = **1,700 units**.\n- Maximum level = 4,500 + 6,000 − 300 × 5 = **9,000 units**.\n\n**Risk-based levels.** If management accepts some risk of stock-outs, the ROL is based on the usage and lead time that will not be exceeded at that **risk level** (for example 95% of the time).\n\n**Autumn 2024 Q6 (9 marks, 5% pass):** safety stock, re-order level and maximum level at 10% and 5% stock-out risk. Examiners said the **maximum lead time at each risk level** was not calculated; minimum and maximum daily demand were not worked out (average was used instead); students did not see that levels change with the **risk** accepted; the wrong formula was used for maximum level.",
+      "source_ids": [
+        "R11"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Optimal safety stock using expected costs",
+      "content": "When lead-time demand follows a probability distribution, evaluate each possible safety stock level:\n\n**Total cost = Holding cost of safety stock + Expected stock-out cost**\n\n- Holding cost = safety stock × holding cost per unit per year.\n- Expected stock-out cost per year = Σ (shortage units × probability) × cost per unit short × **number of orders per year** (+ any cost per stock-out occasion × probability × orders).\n\n**Example:** lead-time demand: 1,500 (0.10), 2,000 (0.15), 2,500 (0.50), 3,000 (0.15), 3,500 (0.10); average 2,500 units. 10 orders a year; stock-out cost Rs. 60 per unit short; holding cost Rs. 80 per unit a year.\n\n| Safety stock | Expected shortage per order | Stock-out cost a year | Holding cost | Total |\n|---|---|---|---|---|\n| 0 | 500 × 0.15 + 1,000 × 0.10 = 175 units | 175 × 10 × Rs. 60 = Rs. 105,000 | Nil | Rs. 105,000 |\n| 500 | 500 × 0.10 = 50 units | Rs. 30,000 | Rs. 40,000 | **Rs. 70,000** |\n| 1,000 | Nil | Nil | Rs. 80,000 | Rs. 80,000 |\n\nBest: **500 units** of safety stock (re-order level 3,000 units).\n\n**Examiners' comments**\n\n- **Spring 2025 Q5 (9 marks, 14% pass):** total quantity required was not calculated; the number of orders and the number of orders delayed were wrong; contribution per unit (used as stock-out cost) ignored some costs; holding costs were mis-scaled (Rs. 800 instead of Rs. 800,000).\n- **Spring 2023 Q2 (9 marks, 6% pass):** many left it unattempted; only **safety stock units** were used instead of the units actually **short** during the delay period.",
+      "source_ids": [
+        "R13",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Delays expressed in days and orders",
+      "content": "Some questions describe delays in **days** (for example, some orders arrive one or two days late) rather than as a demand distribution.\n\n**Approach**\n\n1. Daily usage = annual requirement ÷ working days (use kg per unit of product if needed).\n2. Number of orders a year and how many are delayed (for example **every 6th order**, not 6 orders).\n3. Shortage per delayed order = days of delay not covered by safety stock × daily usage.\n4. Stock-out cost = shortage × cost per unit (lost contribution or extra purchase cost).\n5. Holding cost of safety stock = safety stock (days × daily usage) × holding cost per unit.\n6. Compare total costs for each option.\n\n**Examiners' comments**\n\n- **Autumn 2025 Q2 (9 marks, 5% pass):** students assumed 6 and 5 orders would be delayed instead of **every 6th and 5th** order; daily consumption ignored kg of material per unit of product; unnecessary options were evaluated; **overlapping** delays were ignored; safety stock was taken as consumption × number of delayed orders.\n- **Autumn 2023 Q1 (8 marks, 5% pass):** the existing option was ignored; daily stock-out cost used the supplier's full price; holding cost of safety stock was ignored; students did not see that holding **one day's** safety stock still leaves a risk if the delay is **two days**.\n\n**Stock-out cost based on alternative supply.** If the shortfall is bought from another supplier, stock-out cost per unit = extra price paid (not the full price), plus any extra delivery.",
+      "source_ids": [
+        "R15",
+        "R9"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Re-order level options and stock-out costs",
+      "content": "**Comparing re-order levels**\n\nEach possible ROL implies a safety stock (ROL − average lead-time usage). Higher ROL → more safety stock → fewer shortages.\n\n**Spring 2022 Q1 (8 marks, 32% pass):** comparing a re-order level based on average lead-time demand with a higher level. Examiners said average demand and the number of orders were computed wrongly; wrong re-order levels were used for stock-out units and safety stock; **annual** holding cost of all inventory was computed instead of the holding cost of the **safety stock**.\n\n**Types of stock-out cost**\n\n| Situation | Cost per unit short |\n|---|---|\n| Customer waits (back order) | Extra handling, possible discount |\n| Sale lost | Lost contribution |\n| Emergency purchase | Extra price and delivery cost |\n| Production stops | Idle labour and lost contribution |\n| Penalty clause | Penalty amount |\n\n**Choosing between back orders and lost sales.** If customers will wait, stock-out cost may be small (extra handling); if they buy elsewhere, it equals lost contribution and possibly future sales. The safety stock decision is therefore very sensitive to how customers react.\n\n**Non-financial consequences** of not holding safety stock (**Spring 2023 Q4**, 5 marks, 22% pass): beyond lost customers and goodwill, examiners expected points such as reduced **operational efficiency**, increased **supply chain risk**, and **stress on employees** dealing with shortages.",
+      "source_ids": [
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique and links",
+      "content": "**Checklist**\n\n- Convert annual demand to **daily** or **per-lead-time** usage correctly (including kg per unit).\n- Count orders per year = annual demand ÷ order quantity.\n- Identify the shortage in **units** for each scenario, then multiply by probability and number of orders.\n- Holding cost applies to safety stock held **all year**.\n- Compare total cost (holding + expected stock-out) for each option, including the **current** policy.\n- Give a recommendation and non-financial points.\n\n**Links with EOQ (T20).** Safety stock does not change the EOQ, but it adds to average inventory and holding cost: total holding = (EOQ ÷ 2 + safety stock) × Ch.\n\n**Links with budgeting and risk.** Higher uncertainty in demand or supply (for example imported materials with customs delays) justifies more safety stock; reliable local suppliers justify less.\n\n**Spring 2026 Q1(iii)** tested the effect of safety stock on holding cost.\n\n**Reviewing levels.** Levels should be recalculated when usage patterns, suppliers or lead times change; ERP systems can update re-order levels automatically from recent usage data.\n\n**Presentation table**\n\n| Option | Safety stock | Holding cost | Expected shortage units a year | Stock-out cost | Total |\n|---|---|---|---|---|---|\n\n**MCQ angles:** re-order level formula; safety stock from given data; maximum level; expected stock-out units; effect of a higher ROL on holding and stock-out costs.",
+      "source_ids": [
+        "R17"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Safety stock",
+      "definition": "Inventory held above expected lead-time usage to protect against stock-outs."
+    },
+    {
+      "term": "Re-order level",
+      "definition": "The inventory level at which a new order is placed."
+    },
+    {
+      "term": "Lead time",
+      "definition": "The time between placing an order and receiving the goods."
+    },
+    {
+      "term": "Stock-out",
+      "definition": "Running out of inventory when it is needed."
+    },
+    {
+      "term": "Stock-out cost",
+      "definition": "The cost of running out, such as lost contribution or emergency purchase costs."
+    },
+    {
+      "term": "Maximum inventory level",
+      "definition": "The level above which inventory should not normally rise."
+    },
+    {
+      "term": "Minimum inventory level",
+      "definition": "A warning level below which inventory should not normally fall."
+    },
+    {
+      "term": "Expected value",
+      "definition": "The probability-weighted average of possible outcomes."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Control levels",
+      "content": "ROL = Max usage × Max lead time\nSafety stock = ROL − Avg usage × Avg lead time\nMax level = ROL + ROQ − Min usage × Min lead time",
+      "when_to_use": "Certainty-based levels."
+    },
+    {
+      "name": "Expected stock-out cost",
+      "content": "Annual = Σ (Shortage × Probability) × Cost per unit short × Orders per year",
+      "when_to_use": "Probability-based safety stock."
+    },
+    {
+      "name": "Holding cost of safety stock",
+      "content": "Safety stock × Holding cost per unit per year",
+      "when_to_use": "All safety stock questions."
+    },
+    {
+      "name": "Total cost",
+      "content": "Total = Holding cost of safety stock + Expected stock-out cost",
+      "when_to_use": "Choosing safety stock."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Iqbal Pharma Limited uses between 300 and 500 units of a chemical a day (average 400 units). Lead time is 5 to 9 days (average 7 days). The re-order quantity is 6,000 units.\nCalculate the re-order level, safety stock and maximum level.",
+      "solution_steps": [
+        "Re-order level = 500 units × 9 days = 4,500 units.",
+        "Average lead-time usage = 400 units × 7 days = 2,800 units; safety stock = 4,500 units − 2,800 units = 1,700 units.",
+        "Maximum level = 4,500 units + 6,000 units − 300 units × 5 days = 9,000 units.",
+        "Average inventory ≈ 1,700 units + 6,000 units ÷ 2 = 4,700 units."
+      ],
+      "final_answer": "ROL 4,500 units; safety stock 1,700 units; maximum 9,000 units.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Wahid Paper Limited orders 10 times a year. Demand during the lead time is: 1,500 units (10%), 2,000 (15%), 2,500 (50%), 3,000 (15%), 3,500 (10%). Each unit short costs Rs. 60; holding cost is Rs. 80 per unit a year.\nFind the optimal safety stock (0, 500 or 1,000 units).",
+      "solution_steps": [
+        "Average lead-time demand = 1,500 × 0.10 + 2,000 × 0.15 + 2,500 × 0.50 + 3,000 × 0.15 + 3,500 × 0.10 = 2,500 units.",
+        "Safety stock 0 (ROL 2,500 units): expected shortage = 500 units × 0.15 + 1,000 units × 0.10 = 175 units per order; annual cost = 175 units × 10 orders × Rs. 60 = Rs. 105,000.",
+        "Safety stock 500 units (ROL 3,000 units): expected shortage = 500 units × 0.10 = 50 units per order; stock-out cost = 50 units × 10 orders × Rs. 60 = Rs. 30,000; holding 500 units × Rs. 80 = Rs. 40,000; total Rs. 70,000.",
+        "Safety stock 1,000 units (ROL 3,500 units): no shortage; holding 1,000 units × Rs. 80 = Rs. 80,000.",
+        "Optimal safety stock = 500 units (total Rs. 70,000)."
+      ],
+      "final_answer": "Hold 500 units of safety stock (re-order at 3,000 units).",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Sultan Electronics Limited uses 200 units of a part a day and places 12 orders a year. Lead time is 10 days (probability 0.6), 12 days (0.3) or 15 days (0.1). A stock-out loses contribution of Rs. 150 per unit short and also costs Rs. 5,000 per stock-out occasion in emergency arrangements. Holding cost is Rs. 30 per unit a year.\nEvaluate safety stocks of 0, 400 and 1,000 units.",
+      "solution_steps": [
+        "Lead-time usage: 10 days → 2,000 units; 12 days → 2,400 units; 15 days → 3,000 units. ROL with nil safety stock = 2,000 units (most likely lead time).",
+        "Safety stock 0: shortages 400 units (p 0.3) and 1,000 units (p 0.1); expected units per order = 120 units + 100 units = 220 units; annual units = 220 units × 12 orders = 2,640 units × Rs. 150 = Rs. 396,000; occasions = 0.4 × 12 orders = 4.8 × Rs. 5,000 = Rs. 24,000; total Rs. 420,000.",
+        "Safety stock 400 units: shortage 600 units only at 15 days (p 0.1); units = 60 units × 12 orders = 720 units × Rs. 150 = Rs. 108,000; occasions 1.2 × Rs. 5,000 = Rs. 6,000; holding 400 units × Rs. 30 = Rs. 12,000; total Rs. 126,000.",
+        "Safety stock 1,000 units: no stock-outs; holding 1,000 units × Rs. 30 = Rs. 30,000.",
+        "Recommendation: hold 1,000 units (re-order level 3,000 units), saving Rs. 96,000 a year compared with 400 units.",
+        "Non-financial: avoiding stock-outs also protects customer goodwill and production schedules."
+      ],
+      "final_answer": "Hold 1,000 units of safety stock (total Rs. 30,000 a year).",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using safety stock units as the shortage.",
+      "correct_way": "Shortage = demand in the delay period not covered by safety stock."
+    },
+    {
+      "mistake": "Treating 'every 6th order delayed' as 6 orders delayed.",
+      "correct_way": "Divide the number of orders by 6."
+    },
+    {
+      "mistake": "Ignoring holding cost of safety stock.",
+      "correct_way": "Safety stock is held all year and costs Ch per unit."
+    },
+    {
+      "mistake": "Using the full supplier price as the stock-out cost when buying elsewhere.",
+      "correct_way": "Use only the extra cost incurred."
+    },
+    {
+      "mistake": "Using average usage for the re-order level when no stock-outs are allowed.",
+      "correct_way": "ROL = maximum usage × maximum lead time."
+    },
+    {
+      "mistake": "Explaining stock-out instead of stock-out cost.",
+      "correct_way": "Describe the financial consequences of running out."
+    }
+  ],
+  "exam_tips": [
+    "Build a table of options with holding and stock-out costs.",
+    "Multiply expected shortage per order by orders per year.",
+    "Check daily usage includes material per unit of product.",
+    "Finish with a recommendation and non-financial points."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Lead time is the period between:",
+      "options": [
+        "Placing and receiving an order",
+        "Two consecutive orders",
+        "Receiving and using goods",
+        "Paying and receiving an invoice"
+      ],
+      "answer": 0,
+      "explanation": "Lead time runs from placing the order to receiving the goods.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Maximum usage 600 units a day; maximum lead time 8 days. The re-order level is:",
+      "options": [
+        "4,000 units",
+        "4,800 units",
+        "3,600 units",
+        "600 units"
+      ],
+      "answer": 1,
+      "explanation": "600 units × 8 days = 4,800 units.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Increasing safety stock will:",
+      "options": [
+        "Reduce holding costs",
+        "Increase stock-out costs",
+        "Increase holding costs",
+        "Reduce the EOQ"
+      ],
+      "answer": 2,
+      "explanation": "More inventory held means higher holding costs.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "If a lost sale results from a stock-out, the cost per unit short is usually:",
+      "options": [
+        "The selling price",
+        "The purchase price",
+        "The holding cost",
+        "The lost contribution"
+      ],
+      "answer": 3,
+      "explanation": "Profit falls by the contribution forgone.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "ROL 5,000 units; average usage 450 units a day; average lead time 8 days. Safety stock is:",
+      "options": [
+        "1,400 units",
+        "1,600 units",
+        "3,600 units",
+        "5,000 units"
+      ],
+      "answer": 0,
+      "explanation": "5,000 units − 450 units × 8 days = 1,400 units.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "ROL 4,000; ROQ 7,000; minimum usage 200 a day; minimum lead time 6 days. The maximum level is:",
+      "options": [
+        "11,000 units",
+        "8,600 units",
+        "9,800 units",
+        "10,200 units"
+      ],
+      "answer": 2,
+      "explanation": "4,000 + 7,000 − 200 × 6 = 9,800 units.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Expected shortage 40 units per order; 15 orders a year; stock-out cost Rs. 120 per unit. Annual expected stock-out cost is:",
+      "options": [
+        "Rs. 4,800",
+        "Rs. 72,000",
+        "Rs. 18,000",
+        "Rs. 60,000"
+      ],
+      "answer": 1,
+      "explanation": "40 units × 15 orders × Rs. 120 = Rs. 72,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "There are 30 orders a year and every 5th order is delayed. The number of delayed orders is:",
+      "options": [
+        "5 orders",
+        "25 orders",
+        "30 orders",
+        "6 orders"
+      ],
+      "answer": 3,
+      "explanation": "30 orders ÷ 5 = 6 delayed orders.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Daily production 400 units, each using 2.5 kg. Daily material usage is:",
+      "options": [
+        "1,000 kg",
+        "160 kg",
+        "400 kg",
+        "2,500 kg"
+      ],
+      "answer": 0,
+      "explanation": "400 units × 2.5 kg = 1,000 kg.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Safety stock 600 units costs Rs. 48,000 a year to hold; it cuts expected stock-out cost from Rs. 90,000 to Rs. 30,000. Holding it changes total cost by:",
+      "options": [
+        "Rs. 60,000 decrease",
+        "Rs. 12,000 decrease",
+        "Rs. 48,000 increase",
+        "Rs. 42,000 decrease"
+      ],
+      "answer": 1,
+      "explanation": "Saving Rs. 60,000 − holding Rs. 48,000 = Rs. 12,000 lower total cost.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Shortfall bought from another supplier at Rs. 540 instead of Rs. 500. The stock-out cost per unit is:",
+      "options": [
+        "Rs. 540 per unit",
+        "Rs. 500 per unit",
+        "Rs. 1,040 per unit",
+        "Rs. 40 per unit"
+      ],
+      "answer": 3,
+      "explanation": "Only the extra Rs. 40 is caused by the stock-out.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Management accepts a 5% stock-out risk. The re-order level should be based on:",
+      "options": [
+        "Average usage and average lead time",
+        "Minimum usage and lead time",
+        "Usage not exceeded 95% of the time",
+        "Maximum usage ever recorded"
+      ],
+      "answer": 2,
+      "explanation": "Accepting 5% risk means covering usage up to the 95th percentile.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain lead time, re-order level, safety stock and stock-out cost, and the trade-off in deciding safety stock.",
+      "model_answer": "1. **Lead time:** the time between placing an order and receiving the goods.\n2. **Re-order level:** the inventory level at which a new order is placed.\n3. **Safety stock:** inventory held above expected lead-time usage to cover higher usage or delays.\n4. **Stock-out cost:** the financial effect of running out (lost contribution, emergency buying, idle production).\n5. **Trade-off:** more safety stock raises holding costs but lowers stock-out costs; the optimum minimises their total.",
+      "marking_points": [
+        {
+          "point": "Lead time",
+          "marks": 1
+        },
+        {
+          "point": "ROL",
+          "marks": 1
+        },
+        {
+          "point": "Safety stock",
+          "marks": 1
+        },
+        {
+          "point": "Stock-out cost",
+          "marks": 1
+        },
+        {
+          "point": "Trade-off",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Bushra Textiles Limited uses dye at the following daily rates: minimum 120 kg, average 160 kg, maximum 200 kg. Lead time: minimum 4 days, average 6 days, maximum 10 days. Annual usage is 48,000 kg; cost per order Rs. 15,000; holding cost Rs. 100 per kg a year.\nCalculate EOQ, re-order level, safety stock, maximum level, and total annual holding cost.",
+      "model_answer": "1. EOQ = √(2 × Rs. 15,000 × 48,000 kg ÷ Rs. 100) = √14,400,000 = **3,795 kg**.\n2. Re-order level = 200 kg × 10 days = **2,000 kg**.\n3. Average lead-time usage = 160 kg × 6 days = **960 kg**.\n4. Safety stock = 2,000 kg − 960 kg = **1,040 kg**.\n5. Maximum level = 2,000 kg + 3,795 kg − 120 kg × 4 days = **5,315 kg**.\n6. Average inventory = 1,040 kg + 3,795 kg ÷ 2 = **2,937 kg**.\n7. Holding cost of safety stock = 1,040 kg × Rs. 100 = **Rs. 104,000**.\n8. Total holding cost = 2,937 kg × Rs. 100 = **Rs. 293,737** (cycle stock Rs. 189,737 + safety stock Rs. 104,000).",
+      "marking_points": [
+        {
+          "point": "EOQ",
+          "marks": 1
+        },
+        {
+          "point": "ROL",
+          "marks": 1
+        },
+        {
+          "point": "Avg lead-time usage",
+          "marks": 1
+        },
+        {
+          "point": "Safety stock",
+          "marks": 1
+        },
+        {
+          "point": "Maximum level",
+          "marks": 1
+        },
+        {
+          "point": "Average inventory",
+          "marks": 1
+        },
+        {
+          "point": "Safety stock holding",
+          "marks": 1
+        },
+        {
+          "point": "Total holding",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Adeel Foods Limited places 20 orders of flour a year. Flour used during the lead time varies: 1,100 kg (probability 0.2), 1,500 kg (0.5), 1,700 kg (0.2) and 1,900 kg (0.1). If flour runs out, production stops and the company loses contribution of Rs. 90 per kg of flour not available. Holding cost is Rs. 40 per kg a year.\nCompare re-order levels of 1,500 kg, 1,700 kg and 1,900 kg.",
+      "model_answer": "1. Average lead-time usage = 1,100 × 0.2 + 1,500 × 0.5 + 1,700 × 0.2 + 1,900 × 0.1 = **1,500 kg**, so safety stocks are 0 kg, 200 kg and 400 kg.\n2. ROL 1,500 kg: expected shortage = 200 kg × 0.2 + 400 kg × 0.1 = 80 kg per order; annual 80 kg × 20 orders × Rs. 90 = **Rs. 144,000**.\n3. ROL 1,700 kg: expected shortage = 200 kg × 0.1 = 20 kg per order; stock-out cost 20 kg × 20 orders × Rs. 90 = **Rs. 36,000**.\n4. ROL 1,700 kg holding = 200 kg × Rs. 40 = Rs. 8,000; total **Rs. 44,000**.\n5. ROL 1,900 kg: no shortage; holding 400 kg × Rs. 40 = **Rs. 16,000**.\n6. Recommend a re-order level of **1,900 kg** (lowest total cost, Rs. 128,000 a year cheaper than 1,500 kg).\n7. Non-financial: uninterrupted production protects customer orders and staff productivity.",
+      "marking_points": [
+        {
+          "point": "Average usage",
+          "marks": 1
+        },
+        {
+          "point": "ROL 1,500",
+          "marks": 1
+        },
+        {
+          "point": "ROL 1,700 stock-out",
+          "marks": 1
+        },
+        {
+          "point": "ROL 1,700 total",
+          "marks": 1
+        },
+        {
+          "point": "ROL 1,900",
+          "marks": 1
+        },
+        {
+          "point": "Recommendation",
+          "marks": 1
+        },
+        {
+          "point": "Non-financial",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between safety stock and re-order level?",
+    "How do I calculate the re-order level?",
+    "How do I find the optimal safety stock with probabilities?",
+    "How do I handle 'every nth order is delayed'?",
+    "What counts as a stock-out cost?",
+    "How does safety stock affect holding cost?",
+    "How do levels change with the risk management accepts?",
+    "What non-financial consequences of stock-outs should I mention?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: effect of safety stock on holding cost",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q2",
+      "marks": 9,
+      "what_was_tested": "Impact of additional safety stock on profitability (every 6th/5th order delayed, daily consumption from kg per unit); 5% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q5",
+      "marks": 9,
+      "what_was_tested": "Optimal safety stock with stock-out cost from lost contribution, probability of delays and holding cost; 14% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6",
+      "marks": 9,
+      "what_was_tested": "Safety stock, re-order level and maximum level at 10% and 5% stock-out risk; 5% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Whether to keep safety stock (delayed deliveries, stock-out cost per day, holding cost); 5% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q2",
+      "marks": 9,
+      "what_was_tested": "Whether to increase safety stock (stock-out cost versus holding cost); 6% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q4",
+      "marks": 5,
+      "what_was_tested": "Non-financial consequences of not maintaining safety stock; 22% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Explain lead time and stock-out cost (3); re-order, maximum and safety stock levels with reasons (5); 39% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Re-order level options (average lead-time demand versus a higher level) cost comparison; 32% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "W2 rounds EOQ to 3,795 kg; holding costs use the unrounded EOQ (3,794.73 kg).",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed."
+  ]
+}

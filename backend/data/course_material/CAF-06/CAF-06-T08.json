@@ -1,0 +1,793 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T08",
+  "order": 8,
+  "section": "B",
+  "title": "Revenue from contracts with customers",
+  "standards": [
+    "IFRS 15"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "B.2 (P2/T2): Apply the principles and concepts of recognition, measurement, presentation and disclosure of revenue from contracts"
+  ],
+  "summary": "This chapter covers IFRS 15: the five-step model, combining and modifying contracts, distinct performance obligations, transaction price (variable consideration, rights of return, financing components, non-cash consideration, consideration payable to customers), allocation by stand-alone selling price, material rights, satisfaction over time or at a point in time, contract balances and journal entries. Revenue questions have very low pass rates: 3% in Spring 2026 and 8% in Autumn 2026.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The five-step model and identifying the contract",
+      "content": "IFRS 15 *Revenue from Contracts with Customers* requires an entity to recognise revenue to show the transfer of promised goods or services to customers, at the amount of consideration it expects to be entitled to (B.2).\n\n**The five steps**\n\n1. **Identify the contract** with the customer.\n2. **Identify the performance obligations** (promises to transfer distinct goods or services).\n3. **Determine the transaction price**.\n4. **Allocate** the transaction price to the performance obligations.\n5. **Recognise revenue** when (or as) each performance obligation is **satisfied**.\n\n**Step 1: a contract exists when all of these are met**\n\n- The parties have **approved** the contract and are committed to it.\n- Each party's **rights** can be identified.\n- The **payment terms** can be identified.\n- The contract has **commercial substance**.\n- **Collection** of the consideration is **probable**.\n\n**Combining contracts.** Two or more contracts with the same customer, entered into at or near the same time, are combined if they were negotiated as a **package** with a single commercial objective, if the price of one depends on the other, or if the goods or services form a single performance obligation. Autumn 2026 Q9(a) combined two contracts for products and two-year support, priced together; the customer said it would not have signed either alone.\n\n**Contract modifications** (a change in scope or price) are a separate contract if they add distinct goods at their stand-alone price. Otherwise they are accounted for prospectively or as part of the existing contract. Autumn 2022 Q8: students did not calculate the **new transaction price** after a modification.\n\n**Contract costs.** Incremental costs of obtaining a contract (such as sales commission) are capitalised if expected to be recovered. A practical expedient allows them to be expensed if the amortisation period would be one year or less.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Identifying performance obligations",
+      "content": "A **performance obligation** is a promise to transfer either a **distinct** good or service (or bundle), or a **series** of substantially the same distinct goods or services transferred in the same pattern.\n\n**A good or service is distinct if both are met**\n\n1. **Capable of being distinct:** the customer can benefit from it on its own or with readily available resources (for example, it is sold separately).\n2. **Distinct within the context of the contract:** the promise is separately identifiable. It is **not** distinct in context if the entity integrates it with other items into a combined output, if it significantly modifies another item, or if the items are highly interdependent.\n\n**Common performance obligations**\n\n| Promise | Usually |\n|---|---|\n| Equipment and standard installation that others could do | Two performance obligations |\n| Equipment and complex customisation that changes it significantly | One performance obligation |\n| Product and an **extended (service-type) warranty** | Two (the service warranty is separate) |\n| Product and a standard **assurance warranty** | One (warranty is an IAS 37 provision) |\n| **Maintenance or support** services over time | Separate obligation, satisfied over time |\n| **Customer option** to buy extra goods at a discount it would not otherwise get | A **material right**, a separate obligation |\n\n**Autumn 2022 Q8:** students did not see that **maintenance** was a distinct performance obligation needing an allocation of the price; they also recognised 80% of revenue for a software upgrade that had not been delivered.\n\n**Material right vs general promotion.** An option is a material right only if it gives the customer a discount **beyond** what is available to other customers. **Autumn 2026 Q9(c):** a service-kit option at Rs. 12,000 against a stand-alone price of Rs. 20,000 was a material right. A 5% voucher offered to **all** customers was a general promotion, with **no** allocation.",
+      "source_ids": [
+        "R2",
+        "R6",
+        "R16"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Determining the transaction price",
+      "content": "The **transaction price** is the consideration the entity expects to be entitled to, excluding amounts collected for third parties (such as sales tax).\n\n**Variable consideration** (discounts, rebates, refunds, bonuses, penalties, price adjustments based on customer satisfaction)\n\n- Estimate using the **expected value** (many similar contracts) or the **most likely amount** (two possible outcomes).\n- **Constraint:** include variable consideration only to the extent that it is **highly probable** that a significant reversal of revenue will not occur.\n\n**Right of return**\n\n- Recognise revenue only for goods **not expected** to be returned.\n- Recognise a **refund liability** for the expected returns and an **asset** (right to recover goods) at the former carrying amount less recovery costs, reducing cost of sales.\n- **Spring 2026 Q4:** students did not see that a 90-day right of return creates **variable consideration**; many wrongly said no revenue could be recognised until the return period ended.\n\n**Significant financing component**\n\n- If payment timing gives a significant benefit of financing, adjust the price for the **time value of money**. Revenue is the **cash selling price**; interest is recognised separately.\n- **Practical expedient:** no adjustment if the period between transfer and payment is **one year or less**.\n- Spring 2026 Q4 (3% pass): students did not separate short credit periods from credit periods **over one year**, and left out the practical expedient.\n\n**Non-cash consideration** is measured at **fair value at contract inception**. Later changes in the fair value caused by its form (for example share price changes) are **not** revenue. Spring 2024 Q5: shares received were wrongly measured, and a later fall in their value was taken to revenue.\n\n**Consideration payable to a customer** (for example a payment for shelf space) **reduces** the transaction price, unless it is for a distinct good or service from the customer.",
+      "source_ids": [
+        "R2",
+        "R20",
+        "R12"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Consideration payable to customers, discounts and allocation",
+      "content": "**Consideration payable to a customer**\n\n- A payment to a customer that does not buy a **distinct** good or service is a **reduction of revenue**.\n- It is recognised as revenue is recognised, or when the payment is promised, whichever is **later**.\n- **Autumn 2026 Q9(b):** a non-refundable Rs. 5 million payment to a retailer for 12 months of shelf-space positioning only secured access to shelves, so it was not a distinct service. Students treated it as an expense or reduced revenue by the full amount at once. Only the part relating to the year's sales should have reduced revenue (**Rs. 2.25 million**).\n- **Spring 2024 Q5:** a Rs. 2 million payment for shelving changes reduced revenue, giving Rs. 5.4 million instead of Rs. 6 million.\n\n**Step 4: allocation**\n\n- Allocate the transaction price to each performance obligation in proportion to its **stand-alone selling price (SSP)**.\n- If the SSP is not observable, estimate it: adjusted market assessment, expected cost plus margin, or (in limited cases) the residual approach.\n- A **discount** is allocated proportionately to all obligations, unless observable evidence shows that it relates to only some of them.\n- **Variable consideration** relating entirely to one obligation is allocated to that obligation.\n\n**Example:** a package of product (SSP 30) and two-year support (SSP 10) sold for 36. Allocation: product 36 × 30/40 = 27; support 36 × 10/40 = 9. Autumn 2026 Q9(a) used these figures: only Rs. 27 million was product revenue on delivery. The Rs. 9 million for support was a **contract liability**, recognised as the support was provided.\n\n**Spring 2023 Q3:** revenue allocated to a discount voucher used a stand-alone price of Rs. 5 million instead of the correct Rs. 4 million, which allows for the probability of redemption.",
+      "source_ids": [
+        "R2",
+        "R22",
+        "R8"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Satisfying performance obligations: over time or at a point in time",
+      "content": "A performance obligation is satisfied when **control** of the good or service passes to the customer.\n\n**Over time** if **any one** of these is met:\n\n1. The customer **simultaneously receives and consumes** the benefits as the entity performs (for example cleaning, payroll processing, support services).\n2. The entity's work **creates or enhances an asset the customer controls** as it is created (for example construction on the customer's land).\n3. The entity's work does **not create an asset with an alternative use**, and the entity has an **enforceable right to payment for work completed to date**.\n\nOtherwise the obligation is satisfied at a **point in time**.\n\n**Indicators of control passing (point in time):** present right to payment; legal title; physical possession; significant risks and rewards; customer acceptance.\n\n**Measuring progress over time**\n\n- **Output methods** (surveys of work done, milestones, units delivered).\n- **Input methods** (costs incurred relative to total expected costs, labour hours).\n\n**Examiners' comments**\n\n- **Autumn 2023 Q3:** administrative support services were wrongly treated as revenue at a point in time; they are consumed as provided, so over time. In a villa contract, the right to payment and the treatment on termination decided the answer.\n- **Spring 2023 Q3:** for ship construction, the consideration had already been received, but students treated it as deferred consideration.\n- **Autumn 2024 Q9:** installation revenue was recognised on 30 June 2024 instead of **1 April 2024**, when the installation was completed.\n- **Spring 2025 Q6(vi)** asked which contract needs revenue over time.\n\n**Bill-and-hold, consignment and agency** arrangements need care: revenue follows control. An **agent** recognises only its commission.",
+      "source_ids": [
+        "R2",
+        "R10",
+        "R8"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Presentation, contract balances and journal entries",
+      "content": "**Contract balances**\n\n| Balance | When |\n|---|---|\n| **Receivable** | Unconditional right to consideration (only the passage of time is needed) |\n| **Contract asset** | Right to consideration conditional on something other than time (for example further performance) |\n| **Contract liability** | Consideration received (or due) before the entity transfers goods or services |\n| **Refund liability** | Consideration expected to be refunded (for example expected returns) |\n\n**Typical journal entries**\n\n- Cash received in advance: Dr Cash; Cr Contract liability.\n- Revenue as the service is provided: Dr Contract liability; Cr Revenue.\n- Goods delivered on credit: Dr Receivable; Cr Revenue.\n- Expected returns: Dr Revenue; Cr Refund liability. Dr Right to recover goods (asset); Cr Cost of sales.\n- Financing component (customer pays later): Dr Receivable; Cr Interest income, as time passes.\n\n**Disclosure:** disaggregation of revenue, contract balances, performance obligations, significant judgements, and the transaction price allocated to remaining obligations.\n\n**How revenue questions are set.** Most recent questions ask for an **explanation plus date-wise journal entries**. The examiners repeatedly penalise answers with journals but no explanation:\n\n| Session | Question | Marks | Pass rate |\n|---|---|---|---|\n| Autumn 2026 | Q9 | 18 | 8% |\n| Spring 2026 | Q4 | 9 | 3% |\n| Autumn 2025 | Q7 | 16 | 24% |\n| Autumn 2024 | Q9 | 16 | 63% |\n\n**Autumn 2026 Q9:** students confused **contract inception** or the **receipt of cash** with satisfaction of the performance obligation. Revenue arises when control transfers, not when the contract is signed or paid.",
+      "source_ids": [
+        "R2",
+        "R22",
+        "R14"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Performance obligation",
+      "definition": "A promise to transfer a distinct good or service, or a series of substantially the same distinct goods or services."
+    },
+    {
+      "term": "Transaction price",
+      "definition": "The consideration an entity expects to be entitled to for transferring promised goods or services."
+    },
+    {
+      "term": "Stand-alone selling price",
+      "definition": "The price at which an entity would sell a promised good or service separately to a customer."
+    },
+    {
+      "term": "Variable consideration",
+      "definition": "Consideration that can change because of discounts, rebates, refunds, bonuses, penalties and similar items."
+    },
+    {
+      "term": "Constraint",
+      "definition": "Variable consideration is included only to the extent a significant revenue reversal is highly probable not to occur."
+    },
+    {
+      "term": "Significant financing component",
+      "definition": "A benefit of financing provided by payment timing; the price is adjusted for the time value of money."
+    },
+    {
+      "term": "Material right",
+      "definition": "An option that gives the customer a discount it would not receive without the contract; a separate performance obligation."
+    },
+    {
+      "term": "Contract liability",
+      "definition": "An obligation to transfer goods or services for which consideration has been received or is due."
+    },
+    {
+      "term": "Contract asset",
+      "definition": "A right to consideration conditional on something other than the passage of time."
+    },
+    {
+      "term": "Consideration payable to a customer",
+      "definition": "Amounts paid or payable to a customer; a reduction of revenue unless for a distinct good or service."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Allocation by relative SSP",
+      "content": "Allocated price = Transaction price × SSP of item ÷ Total SSPs",
+      "when_to_use": "Bundled contracts."
+    },
+    {
+      "name": "Right of return",
+      "content": "Revenue = Sales × (1 − expected return %)\nRefund liability = Sales × expected return %\nRight to recover goods = Cost × expected return % (less recovery costs)",
+      "when_to_use": "Sales with return rights."
+    },
+    {
+      "name": "Financing component",
+      "content": "Revenue = cash selling price (or PV of payment at the discount rate)\nInterest = Opening receivable × rate × time",
+      "when_to_use": "Credit periods over one year."
+    },
+    {
+      "name": "Material right value",
+      "content": "Discount per unit × units expected to be bought = value of option (SSP of the right)",
+      "when_to_use": "Customer options."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "On 1 October 2026 Mehran Limited sold a machine together with two years of support to a customer for Rs. 50 million, paid in full on that date. Stand-alone selling prices: machine Rs. 45 million; two-year support Rs. 15 million (provided evenly). Control of the machine passed on 1 October 2026. Year end 31 December.\nAllocate the price and give the 2026 journal entries.",
+      "solution_steps": [
+        "Total SSP = 45 + 15 = 60. Machine = 50 × 45/60 = 37.5; support = 50 × 15/60 = 12.5.",
+        "1 October: Dr Cash 50; Cr Revenue (machine) 37.5; Cr Contract liability (support) 12.5.",
+        "Support revenue for 3 of 24 months = 12.5 × 3/24 = 1.5625.",
+        "31 December: Dr Contract liability 1.5625; Cr Revenue (support) 1.5625.",
+        "Closing contract liability = 12.5 − 1.5625 = 10.9375 (current portion 12.5 × 12/24 = 6.25; non-current 4.6875).",
+        "Second check: revenue 37.5 + 1.5625 + liability 10.9375 = 50 ✓."
+      ],
+      "final_answer": "Revenue 2026 Rs. 39.06 million (machine 37.5 + support 1.5625); contract liability Rs. 10.94 million.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Noor Appliances Limited, year end 31 December 2026:\n(a) On 1 December sold 1,000 units at Rs. 50,000 each for cash, with a 60-day right of return for a full refund. It expects 4% to be returned. Each unit cost Rs. 30,000; returned units can be resold at a profit.\n(b) On 1 January 2026 sold equipment for Rs. 12.1 million payable on 31 December 2027. The cash selling price was Rs. 10 million (implied rate 10% a year). Cost Rs. 7 million.\nExplain the treatment and give the 2026 journal entries.",
+      "solution_steps": [
+        "(a) The right of return makes part of the consideration variable. Revenue = 50m × 96% = 48m; refund liability 2m.",
+        "Journals: Dr Cash 50; Cr Revenue 48; Cr Refund liability 2. Cost: Dr Cost of sales 28.8; Dr Right to recover returned goods 1.2; Cr Inventory 30.",
+        "(b) Payment is due two years after transfer, more than one year, so there is a significant financing component. Revenue = cash selling price 10m on 1 January.",
+        "Journals: Dr Receivable 10; Cr Revenue 10. Dr Cost of sales 7; Cr Inventory 7. 31 December: Dr Receivable 1.0; Cr Interest income 1.0 (10 × 10%).",
+        "Receivable at year end = 11.0; in 2027 interest 1.1 brings it to 12.1 when paid.",
+        "Second check: 10 × 1.1² = 12.1 ✓; 48 + 2 = 50 ✓."
+      ],
+      "final_answer": "(a) Revenue Rs. 48 million, refund liability Rs. 2 million, asset Rs. 1.2 million; (b) revenue Rs. 10 million on delivery and interest income Rs. 1 million in 2026.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Qadir Engineering Limited, year end 31 December 2026:\n(a) On 1 October sold a machine (stand-alone price Rs. 60 million) for Rs. 60 million cash. The customer may also buy up to 2,000 spare kits within 12 months at Rs. 6,000 each (stand-alone price Rs. 10,000 each); Qadir expects 75% of the option to be exercised. By 31 December the customer had bought 600 kits. All new customers receive a 5% discount voucher for one future purchase.\n(b) On 1 July paid a retailer a non-refundable Rs. 3 million for 12 months of premium shelf space (no distinct service). Sales to the retailer: Rs. 60 million in July–December 2026; Rs. 90 million expected in January–June 2027.\nExplain the accounting and give the journal entries for 2026.",
+      "solution_steps": [
+        "(a) The kit option gives a Rs. 4,000 discount per kit beyond what other customers get → a material right. Value = 2,000 × 4,000 × 75% = Rs. 6 million.",
+        "The 5% voucher is a general promotion offered to all customers → not a performance obligation; no allocation.",
+        "Allocation of Rs. 60 million: machine 60 × 60/66 = 54.545; option 60 × 6/66 = 5.455.",
+        "1 October: Dr Cash 60; Cr Revenue 54.545; Cr Contract liability 5.455.",
+        "Kits bought: 600 of the expected 1,500 (2,000 × 75%). Release 5.455 × 600/1,500 = 2.182: Dr Contract liability 2.182; Cr Revenue 2.182, plus kit sales Dr Cash 3.6; Cr Revenue 3.6 (600 × 6,000).",
+        "(b) The payment is consideration payable to a customer → reduces revenue as the related sales are recognised. Expected sales over the 12 months = 60 + 90 = 150.",
+        "1 July: Dr Prepayment (asset) 3; Cr Cash 3. 2026: Dr Revenue 1.2 (3 × 60/150); Cr Prepayment 1.2. Closing prepayment 1.8.",
+        "Second check: 54.545 + 5.455 = 60 ✓; 1.2 + 1.8 = 3 ✓."
+      ],
+      "final_answer": "(a) Machine revenue Rs. 54.55 million and a material right of Rs. 5.45 million (Rs. 2.18 million released in 2026); voucher ignored. (b) Revenue reduced by Rs. 1.2 million in 2026; Rs. 1.8 million carried forward.",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Recognising revenue when the contract is signed or cash is received.",
+      "correct_way": "Recognise revenue when control of each performance obligation transfers."
+    },
+    {
+      "mistake": "Ignoring a right of return, or deferring all revenue until the return period ends.",
+      "correct_way": "Treat expected returns as variable consideration: revenue for goods not expected back, plus a refund liability."
+    },
+    {
+      "mistake": "Missing a financing component for credit over one year.",
+      "correct_way": "Adjust to the cash price and recognise interest; use the practical expedient only for one year or less."
+    },
+    {
+      "mistake": "Treating a payment to a customer as an expense.",
+      "correct_way": "Reduce revenue unless the payment is for a distinct good or service; spread it with the related sales."
+    },
+    {
+      "mistake": "Allocating revenue to a general promotional voucher.",
+      "correct_way": "Only options giving a discount beyond what others receive (material rights) get an allocation."
+    },
+    {
+      "mistake": "Giving journal entries without explanations.",
+      "correct_way": "Explain each step of the model and why, then give dated journals."
+    }
+  ],
+  "exam_tips": [
+    "Write the five steps as headings in discussion answers.",
+    "Date every journal entry; some mark schemes give no marks for undated entries.",
+    "Check whether a credit period exceeds one year before adjusting for financing.",
+    "Compute SSP-based allocations in a small table."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which is the correct order of the IFRS 15 five-step model?",
+      "options": [
+        "Identify contract → identify performance obligations → determine price → allocate → recognise",
+        "Determine price → identify contract → allocate → recognise → identify obligations",
+        "Identify obligations → identify contract → recognise → determine price → allocate",
+        "Recognise → allocate → determine price → identify obligations → identify contract"
+      ],
+      "answer": 0,
+      "explanation": "The standard sets out the five steps in this order.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Payroll processing services provided monthly over a year are:",
+      "options": [
+        "Recognised at the end of the year",
+        "Recognised over time",
+        "Recognised when cash is received",
+        "Recognised at contract signing"
+      ],
+      "answer": 1,
+      "explanation": "The customer receives and consumes the benefit as the work is done, so revenue is over time.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Cash received from a customer before goods are delivered is recorded as:",
+      "options": [
+        "Revenue",
+        "A contract asset",
+        "A receivable",
+        "A contract liability"
+      ],
+      "answer": 3,
+      "explanation": "Consideration received before performance is a contract liability.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Under the practical expedient, a financing component need not be adjusted for if the period between transfer and payment is:",
+      "options": [
+        "More than two years",
+        "Exactly 18 months",
+        "One year or less",
+        "Any period"
+      ],
+      "answer": 2,
+      "explanation": "The expedient applies when the period is expected to be one year or less.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A product (SSP 70) and a service (SSP 30) are sold together for 80. The amount allocated to the service is:",
+      "options": [
+        "24",
+        "30",
+        "10",
+        "56"
+      ],
+      "answer": 0,
+      "explanation": "80 × 30/100 = 24; the product gets 56.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Goods costing Rs. 6 million were sold for Rs. 10 million with a right of return; 5% are expected to be returned. Revenue recognised is:",
+      "options": [
+        "Rs. 10.0 million",
+        "Rs. 9.5 million",
+        "Rs. 5.7 million",
+        "Nil until the return period ends"
+      ],
+      "answer": 1,
+      "explanation": "Revenue excludes expected returns: 10 × 95% = 9.5, with a refund liability of 0.5.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A payment of Rs. 2 million to a customer for promotional shelf space, with no distinct service received, is:",
+      "options": [
+        "A marketing expense",
+        "An intangible asset amortised over 10 years",
+        "Ignored",
+        "A reduction of the transaction price"
+      ],
+      "answer": 3,
+      "explanation": "Consideration payable to a customer reduces revenue unless it is for a distinct good or service.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A customer pays with shares worth Rs. 5 million at contract inception; at year end they are worth Rs. 4.2 million. Revenue is:",
+      "options": [
+        "Rs. 4.2 million",
+        "Rs. 4.6 million",
+        "Rs. 5.0 million",
+        "Nil"
+      ],
+      "answer": 2,
+      "explanation": "Non-cash consideration is measured at fair value at contract inception; later changes from its form are not revenue.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A standard assurance warranty that the product will work as specified is:",
+      "options": [
+        "Accounted for as a provision under IAS 37 because it only guarantees the product meets agreed specifications",
+        "A separate performance obligation under IFRS 15 because assurance is transferred progressively to the buyer",
+        "Revenue deferred until expiry of the coverage period because control of the service remains with the seller",
+        "Ignored for financial reporting purposes until a formal customer claim is received and processed fully"
+      ],
+      "answer": 0,
+      "explanation": "Assurance warranties are not a separate service; they are provisions. Service-type warranties are separate obligations.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A builder constructs a specialised asset with no alternative use and has an enforceable right to payment for work done to date. Revenue is recognised:",
+      "options": [
+        "On completion only",
+        "Over time",
+        "When cash is received",
+        "At contract inception"
+      ],
+      "answer": 1,
+      "explanation": "The third over-time criterion is met.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Equipment is sold on 1 January for Rs. 13.31 million payable after three years; the cash price is Rs. 10 million (10%). Interest income in year 1 is:",
+      "options": [
+        "Rs. 3.31 million",
+        "Rs. 1.331 million",
+        "Nil",
+        "Rs. 1.0 million"
+      ],
+      "answer": 3,
+      "explanation": "Revenue is the cash price of 10; interest 10 × 10% = 1.0 in year 1.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A customer buying a machine gets an option to buy parts at 40% below their stand-alone price for one year; other customers get no such discount. The option is:",
+      "options": [
+        "A marketing promotion with no accounting effect because it relates to future expected sales volume",
+        "Variable consideration estimated at contract inception using the expected value method for parts",
+        "A material right and a separate performance obligation because it provides a distinct pricing discount",
+        "A financing component reflecting the time value of money over the one-year discount period"
+      ],
+      "answer": 2,
+      "explanation": "A discount the customer would not otherwise receive is a material right; part of the price is allocated to it.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the three criteria under which a performance obligation is satisfied over time, with an example of each.",
+      "model_answer": "1. **Simultaneous receipt and consumption:** the customer receives and consumes the benefit as the entity performs.\n2. Example: cleaning, security or payroll services.\n3. **Customer-controlled asset:** the entity's work creates or enhances an asset that the customer controls as it is created or enhanced.\n4. Example: a building constructed on the customer's land.\n5. **No alternative use and right to payment:** the asset has no alternative use to the entity and the entity has an enforceable right to payment for work completed to date.\n6. Example: a specialised machine built to the customer's design with payment due for work done if the contract is cancelled.",
+      "marking_points": [
+        {
+          "point": "Criterion 1",
+          "marks": 1
+        },
+        {
+          "point": "Example 1",
+          "marks": 1
+        },
+        {
+          "point": "Criterion 2",
+          "marks": 1
+        },
+        {
+          "point": "Example 2",
+          "marks": 1
+        },
+        {
+          "point": "Criterion 3",
+          "marks": 1
+        },
+        {
+          "point": "Example 3",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 9,
+      "difficulty": "medium",
+      "question": "Rafiq Electronics Limited is considering two sales incentives for 2027:\n(i) Corporate customers may pay three years after delivery, at a price 21% higher than the normal cash price.\n(ii) Distributors will receive a 5% rebate on all their purchases in the year if their total purchases exceed Rs. 50 million.\nDiscuss how each incentive would affect the recognition and measurement of revenue under IFRS 15.",
+      "model_answer": "**(i) Three-year deferred payment**\n1. The long payment period gives the customer a **financing benefit**, so a **significant financing component** is likely.\n2. The **practical expedient** is not available because the period between transfer and payment exceeds **one year**.\n3. Revenue is measured at the **cash selling price** (or the present value of the payment at a rate reflecting the customer's credit risk).\n4. The 21% excess is recognised as **interest income** over the three years using the effective interest method, not as revenue on delivery.\n5. Revenue for the goods is still recognised when **control** passes, normally on delivery.\n\n**(ii) Volume rebate**\n6. The rebate makes the consideration **variable**, because the price depends on future purchases.\n7. Estimate it using the **most likely amount** (a single threshold) or the expected value, based on each distributor's expected purchases.\n8. Include variable consideration only to the extent a significant reversal is **highly probable** not to occur (the **constraint**); recognise a **refund liability** for rebates expected to be paid, reducing revenue as sales are made.\n9. **Reassess** the estimate at each reporting date; if a distributor becomes likely to exceed Rs. 50 million, reduce revenue for all its purchases to date.",
+      "marking_points": [
+        {
+          "point": "Financing benefit identified",
+          "marks": 1
+        },
+        {
+          "point": "Expedient not available",
+          "marks": 1
+        },
+        {
+          "point": "Cash selling price",
+          "marks": 1
+        },
+        {
+          "point": "Interest income over three years",
+          "marks": 1
+        },
+        {
+          "point": "Revenue on control",
+          "marks": 1
+        },
+        {
+          "point": "Variable consideration",
+          "marks": 1
+        },
+        {
+          "point": "Estimation method",
+          "marks": 1
+        },
+        {
+          "point": "Constraint and refund liability",
+          "marks": 1
+        },
+        {
+          "point": "Reassessment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "On 1 November 2026 Sadiq Limited signed two contracts with the same customer as a single package: Contract A, 2,000 units of product for Rs. 22 million; Contract B, one year of technical support for Rs. 2 million. Stand-alone prices: units Rs. 18 million, support Rs. 6 million. The two contracts were negotiated together, and the support price was offered only because the customer bought the units. On 1 December 2026 control of the units passed, support started, and the customer paid Rs. 24 million. Year end 31 December.\nExplain the accounting and give date-wise journal entries.",
+      "model_answer": "1. The contracts were negotiated as a **package** with the same customer at the same time, so they are **combined** into one contract.\n2. Two **performance obligations**: the units (point in time) and support (over time); support could be bought separately, so it is distinct.\n3. Transaction price = 22 + 2 = **24**; allocate by SSP (total 24): units 24 × 18/24 = **18**; support 24 × 6/24 = **6**.\n4. **1 November:** no entry; signing a contract is not performance.\n5. **1 December:** Dr Cash 24; Cr Revenue (units) 18; Cr Contract liability (support) 6.\n6. **31 December:** one month of support: 6 × 1/12 = **0.5**; Dr Contract liability 0.5; Cr Revenue 0.5.\n7. Revenue 2026 = **18.5**; contract liability **5.5** (all current).",
+      "marking_points": [
+        {
+          "point": "Contracts combined",
+          "marks": 1
+        },
+        {
+          "point": "Two obligations",
+          "marks": 1
+        },
+        {
+          "point": "Allocation",
+          "marks": 1
+        },
+        {
+          "point": "No entry on signing",
+          "marks": 1
+        },
+        {
+          "point": "1 December entry",
+          "marks": 1
+        },
+        {
+          "point": "Support revenue 0.5",
+          "marks": 1
+        },
+        {
+          "point": "Totals",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "When is a good or service 'distinct'?",
+    "How do I allocate the price in a bundle?",
+    "How do I treat a right of return?",
+    "When do I need to adjust for a financing component?",
+    "How is a payment to a customer for shelf space treated?",
+    "What's the difference between a material right and a general discount voucher?",
+    "When is revenue recognised over time?",
+    "What's the difference between a contract asset and a receivable?",
+    "How do I account for non-cash consideration?",
+    "Are warranties separate performance obligations?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q9",
+      "marks": 18,
+      "what_was_tested": "Explain and journalise three transactions: combined contracts with product and support (7), shelf-space payment as consideration payable to a customer (5), material right option versus general voucher (6); 8% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4",
+      "marks": 9,
+      "what_was_tested": "Discuss revenue implications of extended interest-free credit (significant financing component, practical expedient) and a 90-day right of return (variable consideration); 3% pass, 51% scored nil",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q7",
+      "marks": 16,
+      "what_was_tested": "Explain and journalise contracts for a machine with optional installation (transaction price Rs. 20m, not Rs. 24.2m); 24% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: contract requiring revenue over time",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: factor NOT relevant to whether a good or service is distinct",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(x)",
+      "marks": 1,
+      "what_was_tested": "MCQ: price adjustments based on customer satisfaction ratings",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Within a tax question: deferred tax on a customer contract with a financing component (see T07); 31% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q9",
+      "marks": 16,
+      "what_was_tested": "Explain and journalise water treatment hardware, installation and hosting contracts (installation revenue on 1 April 2024); 63% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Non-cash consideration (shares at fair value at inception; later fall not revenue) and consideration payable to a customer (Rs. 2m shelving payment; revenue Rs. 5.4m); 46% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Over time or point in time for three contracts (administrative services, villa construction with termination terms, software development); 39% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q3",
+      "marks": 9,
+      "what_was_tested": "Ship construction journals: consideration received in advance, receivable Rs. 100m, discount voucher allocation using SSP Rs. 4m; 45% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: when two or more contracts with the same customer are combined",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q8",
+      "marks": 16,
+      "what_was_tested": "Journals for contract modification (new transaction price) and maintenance as a distinct performance obligation; 13% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q2",
+      "marks": 9,
+      "what_was_tested": "Analyse a CFO's proposed revenue treatment of a machine contract (7) and the CFO's breach of professional competence and due care (2); 10% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: contract to implement a system for a client",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Spring 2024 Q6(i) is listed under Leases (CAF-06-T13), because it tests a dealer lease.",
+    "Autumn 2025 Q7: the transaction price figures (Rs. 20m vs Rs. 24.2m) are from the examiners' comments; the full scenario was not extracted.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own."
+  ]
+}

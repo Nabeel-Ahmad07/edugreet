@@ -1,0 +1,645 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T17",
+  "order": 17,
+  "section": "C",
+  "title": "Assessments, audit and record retention",
+  "standards": [
+    "Syllabus C.a.5",
+    "Syllabus C.a.6"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "C.a.5 (P2/T2): Explain the provisions of law relating to various types of assessment",
+    "C.a.6 (P2/T2): Discuss the provisions of law relating to audit of income tax affairs of a person and retention period of records"
+  ],
+  "summary": "This chapter covers income tax assessments – deemed assessment under section 120, best judgment under section 121, amendment and further amendment under section 122 with time limits, provisional assessment under section 122C – together with audit under section 177, special audit panels, and record-keeping and retention under section 174.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Universal self-assessment: section 120",
+      "content": "Pakistan follows **universal self-assessment**. Under **section 120**, where a person files a **complete return** of income, the Commissioner is taken to have made an assessment of taxable income and tax due equal to what the return shows. The return is **treated as an assessment order** issued on the day it is filed.\n\n**Complete return.** A return is complete if it is in the prescribed form, contains the required information, is signed, and is accompanied by the prescribed documents (wealth statement and proof of tax). If the return is **incomplete**, the Commissioner issues a notice informing the taxpayer of the deficiencies and giving an opportunity to rectify them within a specified time. If the deficiencies are not removed, the return is treated as invalid as if it had never been filed.\n\n**Revised returns.** A revised return under section 114(6) is also treated as an assessment order (section 122(3)).\n\n**Why it matters.** Because the filed return is a deemed assessment, the time limits for amending it run from the end of the **financial year** in which it was filed.\n\n**Spring 2026 Q3(b)** gave a tax year 2019 return and amendment orders issued in May 2025 and February 2026. Examiners expected students to say that the original return was a **deemed assessment order**, and then apply the time limits for amendment and further amendment (S3).\n\n**Example.** A return for tax year 2025 filed on 28 September 2025 is treated as an assessment order dated 28 September 2025, issued in the financial year ending 30 June 2026.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Best judgment assessment: section 121",
+      "content": "**Section 121** lets the Commissioner make a **best judgment assessment** where a person:\n\n- **fails to furnish a return** when required by notice under section 114(4) or a return on discontinuance under section 117;\n- fails to furnish a statement required under section 115 or 165;\n- fails to produce **accounts, documents and records** required by the Commissioner, or required for audit; or\n- fails to comply with a notice in specified circumstances.\n\n**How.** On the basis of available information or material and to the best of the Commissioner's judgment, the Commissioner determines taxable income and tax due, issuing an assessment order stating the taxable income, tax due, amounts paid and time and place of payment.\n\n**Time limit.** A best judgment assessment is generally made within the period specified in the law (linked to the end of the tax year or the date of the failure).\n\n**Safeguards.** The Commissioner should issue a show-cause notice and consider any reply. The taxpayer may appeal to the Commissioner (Appeals) under section 127.\n\n**Old papers.** The old Spring 2025 paper asked about the consequences of not filing a sales tax return (the ST equivalent is section 11), and the old Autumn 2022 examiners asked for instances when a best judgment assessment may be made; students listed only non-filing and missed the failure to produce records.\n\n**Example.** Ahsan, a trader, ignores a notice to file his tax year 2025 return. The Commissioner uses withholding data, bank deposits and utility bills to estimate taxable income of Rs. 6,000,000 and issues a best judgment assessment.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Amendment of assessments: section 122",
+      "content": "**Section 122(1)** lets the Commissioner **amend** an assessment (deemed under section 120 or made under section 121) by making alterations or additions considered necessary.\n\n**Time limits**\n\n- Amendment: within **five years from the end of the financial year** in which the Commissioner issued, or is treated as having issued, the assessment order.\n- **Further amendment** (section 122(4)): within the later of five years from the end of the financial year in which the original order was issued, and **one year** from the end of the financial year in which the amended order was issued.\n\n**Grounds (section 122(5)).** Amendment requires **definite information** (from audit or otherwise) that:\n\n- income has escaped assessment;\n- total income has been under-assessed or assessed at too low a rate;\n- the assessment is excessive relief or refund; or\n- an amount has been misclassified.\n\n**Procedure (section 122(9)).** Before amending, the Commissioner must provide a **show-cause notice** and an opportunity of being heard.\n\n**Spring 2026 application.** Tax year 2019 return filed on time (deemed order in financial year 2019-20, ending 30 June 2020).\n\n- Amendment allowed up to **30 June 2025** (five years) – an order in May 2025 was valid.\n- Further amendment: later of 30 June 2025 and one year after the end of the financial year of the amended order (30 June 2025 + 1 year = **30 June 2026**) – an order in February 2026 was valid.\n\nExaminers reported a pass rate of 17% for Q3, mainly due to these limitation dates.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Provisional and other assessments",
+      "content": "**Provisional assessment (section 122C).** Where the Commissioner has **impounded or found concealed assets** (for example during a raid or search) and the taxpayer has not declared them, a **provisional assessment** may be made in respect of the concealed asset, even though complete information is not yet available.\n\n- It is issued on the basis of the value of the concealed asset.\n- It is treated as a final assessment unless the taxpayer files a return (or revised return) within a specified time; if a return is filed, the Commissioner finalises the assessment taking it into account.\n- Autumn 2026 Q3(b) tested this: examiners noted students did not mention that the order could be issued despite incomplete information, or how it is finalised. The pass rate was 11%.\n\n**Assessment of persons about to leave Pakistan or deceased persons.** Special provisions allow assessment of legal representatives (liability limited to the estate – old Spring 2019 examiners) and of persons leaving Pakistan.\n\n**Agreed assessment.** Certain agreed assessments (as provided in the law) let taxpayers agree a settlement with the department in specified cases; the Autumn 2026 MCQ on agreed assessment eligibility was among the weakest-answered.\n\n**Rectification (section 221).** Mistakes apparent from the record can be rectified within a time limit.\n\n**Summary of assessment types**\n\n| Type | Section | Trigger |\n|---|---|---|\n| Deemed | 120 | Complete return filed |\n| Best judgment | 121 | Non-filing/non-compliance |\n| Amended | 122 | Definite information |\n| Provisional | 122C | Concealed assets found |",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Audit of income tax affairs: section 177",
+      "content": "**Section 177** empowers the Commissioner to **audit** a person's income tax affairs.\n\n**Selection**\n\n- The Commissioner may call for records and documents, including books of accounts, to determine whether income declared is correct, after recording reasons (in some cases).\n- The **FBR** may select persons for audit through **computer ballot**, randomly or parametrically (section 214C), and such persons are audited by the Commissioner.\n- A person is generally not selected for audit more than once in a specified period, except in particular circumstances.\n\n**Procedure**\n\n- Notice for production of records and explanations.\n- Audit conducted by the Commissioner or an officer, or by a **special audit panel** (section 177(11)) of chartered accountants, cost and management accountants or officers, appointed by the FBR.\n- After audit, the Commissioner may amend the assessment under section 122 after giving a show-cause notice and hearing.\n\n**Confidentiality.** The details of selection are confidential, consistent with the transparency pillar (T03); the Spring 2026 MCQ addressed this point.\n\n**Old Autumn 2019** examiners asked about special audit panels; students confused them with ordinary audits.\n\n**Example.** The FBR's parametric ballot selects Hafsa's tax year 2025 return. The Commissioner issues a notice asking for bank statements and purchase invoices. Unsupported expenses of Rs. 800,000 are found; after a show-cause notice, the assessment is amended under section 122.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Records and retention: section 174",
+      "content": "**Section 174** requires every taxpayer to keep **accounts, documents and records** needed to compute tax correctly, as prescribed by the Income Tax Rules.\n\n**Typical records (Rules)**\n\n- for businesses: cash book, ledger, purchase and sales records with invoices, stock records, bank statements, asset registers;\n- for professionals: daily records of receipts with client names, appointment diaries, fee receipts;\n- for salaried persons: salary certificates and withholding certificates;\n- for property owners: rent agreements and receipts.\n\n**Retention period.** Records must be kept for **six years after the end of the tax year** to which they relate. If proceedings (assessment, appeal, revision or reference) are pending, records must be kept until the final decision.\n\n**Consequences of not keeping records**\n\n- the Commissioner may disregard the accounts and make a best judgment assessment;\n- penalties under the penalty provisions;\n- loss of deductions that cannot be substantiated.\n\n**Electronic records.** Records may be kept electronically if they can be produced in readable form.\n\n**Comparison with sales tax.** Sales tax records must also be retained for six years after the end of the tax period (section 24 STA, T23).\n\n**Example.** A trader's records for tax year 2021 must be kept until 30 June 2027 (six years after 30 June 2021). If an appeal for tax year 2021 is pending in 2027, they must be kept until it is finally decided.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Answering assessment and audit questions",
+      "content": "Administration questions had low pass rates in 2026 (Spring Q3 17%; Autumn Q3 11%). Examiners noted that students wrote general answers without the **specific provisions and dates**.\n\n**Approach**\n\n1. **Identify the assessment type** – deemed (s120), best judgment (s121), amended (s122) or provisional (s122C).\n2. **State the time limit** and compute the actual date from the financial year end.\n3. **Check grounds and procedure** – definite information, show-cause notice and hearing.\n4. **Conclude** on validity.\n5. **State remedies** – appeal to the Commissioner (Appeals), then Appellate Tribunal, and recovery implications (T18).\n\n**Date technique**\n\n| Return filed | Financial year | Five-year limit |\n|---|---|---|\n| 25 Sep 2020 | 2020-21 (ends 30 Jun 2021) | 30 Jun 2026 |\n| 15 Dec 2022 | 2022-23 (ends 30 Jun 2023) | 30 Jun 2028 |\n| 30 Sep 2025 | 2025-26 (ends 30 Jun 2026) | 30 Jun 2031 |\n\n**Example.** A tax year 2020 return filed on 25 September 2020 is amended on 10 May 2026 and further amended on 15 March 2027.\n\n- First amendment: within 30 June 2026 – valid.\n- Further amendment: later of 30 June 2026 and 30 June 2027 (one year after the financial year ending 30 June 2026 in which the amendment was made) = 30 June 2027 – the 15 March 2027 order is valid.\n\nWrite dates in full and show the financial year.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Deemed assessment",
+      "definition": "A complete return treated as an assessment order (s120)."
+    },
+    {
+      "term": "Best judgment assessment",
+      "definition": "Assessment made by the Commissioner on available information where the person fails to comply (s121)."
+    },
+    {
+      "term": "Amendment",
+      "definition": "Alteration of an assessment by the Commissioner on definite information (s122)."
+    },
+    {
+      "term": "Definite information",
+      "definition": "Concrete information showing income escaped or was under-assessed."
+    },
+    {
+      "term": "Provisional assessment",
+      "definition": "Assessment on concealed assets before complete information is available (s122C)."
+    },
+    {
+      "term": "Audit",
+      "definition": "Examination of a person's tax affairs under s177."
+    },
+    {
+      "term": "Special audit panel",
+      "definition": "Panel appointed by the FBR to audit a person's affairs (s177(11))."
+    },
+    {
+      "term": "Retention period",
+      "definition": "Six years after the end of the tax year, or until proceedings end (s174)."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Amendment time limit",
+      "content": "5 years from end of financial year in which the assessment was issued/deemed issued",
+      "when_to_use": "s122(2)."
+    },
+    {
+      "name": "Further amendment limit",
+      "content": "Later of the 5-year limit and 1 year from end of FY of the amended order",
+      "when_to_use": "s122(4)."
+    },
+    {
+      "name": "Record retention",
+      "content": "6 years after end of tax year, or until final decision of pending proceedings",
+      "when_to_use": "s174."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Ali files his tax year 2026 return on 29 September 2026. State the date of the deemed assessment order and the last date for amendment.",
+      "solution_steps": [
+        "The complete return is treated as an assessment order dated 29 September 2026 (s120).",
+        "It falls in the financial year 1 July 2026 – 30 June 2027.",
+        "Amendment limit = five years from 30 June 2027 = 30 June 2032."
+      ],
+      "final_answer": "Deemed order 29 September 2026; amendment possible up to 30 June 2032.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A tax year 2021 return was filed on 20 October 2021. The Commissioner amended it on 1 June 2026 and wants to amend again in April 2027. Advise on validity.",
+      "solution_steps": [
+        "Return filed in FY 2021-22 (ends 30 June 2022); five-year limit = 30 June 2027.",
+        "Amendment on 1 June 2026 is within the limit – valid (subject to definite information and hearing).",
+        "Further amendment: later of 30 June 2027 and one year from end of FY 2025-26 of the amended order (30 June 2026 + 1 year = 30 June 2027) = 30 June 2027.",
+        "April 2027 is within that limit – valid if procedure is followed."
+      ],
+      "final_answer": "Both amendments are within time limits.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "During a raid, officers find a property worth Rs. 50 million owned by Zubair, not declared in his wealth statement. Explain the assessment options and Zubair's response.",
+      "solution_steps": [
+        "The Commissioner may issue a provisional assessment under s122C in respect of the concealed asset, even though full information is not available.",
+        "The provisional order treats the asset's value (as determined) as income for the relevant tax year.",
+        "If Zubair files a return or revised return within the specified time, the Commissioner finalises the assessment after considering it; otherwise the provisional order becomes final.",
+        "Zubair may explain the source of funds and appeal against the final order to the Commissioner (Appeals).",
+        "The Commissioner may also amend earlier assessments under s122 on definite information, within time limits."
+      ],
+      "final_answer": "Provisional assessment under s122C, finalised after any return; remedies by explanation and appeal.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Counting five years from the tax year end rather than the financial year in which the order was issued.",
+      "correct_way": "Use the financial year of issue of the (deemed) assessment order."
+    },
+    {
+      "mistake": "Forgetting the one-year rule for further amendments.",
+      "correct_way": "Further amendment is allowed until the later of the two limits."
+    },
+    {
+      "mistake": "Saying an amendment can be made without a hearing.",
+      "correct_way": "A show-cause notice and opportunity to be heard are required."
+    },
+    {
+      "mistake": "Limiting best judgment to non-filing only.",
+      "correct_way": "It also applies to failure to produce records or statements."
+    },
+    {
+      "mistake": "Saying records need only be kept for five years.",
+      "correct_way": "Keep them for six years after the tax year or until proceedings end."
+    }
+  ],
+  "exam_tips": [
+    "Draw a short timeline with financial year ends for limitation questions.",
+    "Quote the section number with each assessment type.",
+    "Mention procedural safeguards (notice, hearing, reasons).",
+    "End with remedies available to the taxpayer."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A complete return filed by a taxpayer is treated as:",
+      "options": [
+        "An assessment order",
+        "A best judgment order",
+        "A provisional order",
+        "An audit report"
+      ],
+      "answer": 0,
+      "explanation": "s120.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Income tax records must be kept for:",
+      "options": [
+        "Five years after tax year",
+        "Six years after tax year",
+        "Three years after tax year",
+        "Ten years after tax year"
+      ],
+      "answer": 1,
+      "explanation": "s174.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A best judgment assessment is made under section:",
+      "options": [
+        "120",
+        "122",
+        "121",
+        "177"
+      ],
+      "answer": 2,
+      "explanation": "s121.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Selection for audit by computer ballot is made by:",
+      "options": [
+        "The taxpayer's auditor",
+        "The Commissioner (Appeals)",
+        "The High Court",
+        "The FBR"
+      ],
+      "answer": 3,
+      "explanation": "s214C.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An assessment deemed issued on 30 September 2022 can be amended until:",
+      "options": [
+        "30 June 2028",
+        "30 September 2027",
+        "30 June 2027",
+        "30 June 2032"
+      ],
+      "answer": 0,
+      "explanation": "FY ends 30 June 2023 + 5.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Amendment under section 122 requires:",
+      "options": [
+        "Taxpayer's consent",
+        "Definite information",
+        "Approval of the High Court",
+        "A new return"
+      ],
+      "answer": 1,
+      "explanation": "s122(5).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A provisional assessment on concealed assets is made under section:",
+      "options": [
+        "121",
+        "122(9)",
+        "122C",
+        "120(1A)"
+      ],
+      "answer": 2,
+      "explanation": "s122C.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Failure to produce records requested for audit may lead to:",
+      "options": [
+        "Deemed assessment",
+        "Provisional assessment",
+        "Automatic refund",
+        "Best judgment assessment"
+      ],
+      "answer": 3,
+      "explanation": "s121.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A special audit panel is appointed by:",
+      "options": [
+        "The FBR",
+        "The taxpayer",
+        "The Commissioner (Appeals)",
+        "The Tribunal"
+      ],
+      "answer": 0,
+      "explanation": "s177(11).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Original deemed order in FY ending 30 June 2021; amended in FY ending 30 June 2026. Further amendment limit is:",
+      "options": [
+        "30 June 2026",
+        "30 June 2027",
+        "30 June 2031",
+        "30 June 2028"
+      ],
+      "answer": 1,
+      "explanation": "Later of 2026 and 2027.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Records of tax year 2020 under a pending appeal in 2027 must be kept:",
+      "options": [
+        "Until 30 June 2026",
+        "Until 30 June 2027",
+        "Until the appeal is finally decided",
+        "Until the next audit"
+      ],
+      "answer": 2,
+      "explanation": "s174.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "If deficiencies in an incomplete return are not removed, the return is:",
+      "options": [
+        "Treated as complete",
+        "Assessed provisionally",
+        "Sent for audit",
+        "Treated as invalid"
+      ],
+      "answer": 3,
+      "explanation": "s120.",
+      "section_id": "S1"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Briefly explain four types of income tax assessment.",
+      "model_answer": "1. Deemed assessment (s120): a complete return is treated as an assessment order.\n2. Best judgment assessment (s121): made where the person fails to file or produce records.\n3. Amended assessment (s122): Commissioner amends on definite information within time limits.\n4. Provisional assessment (s122C): made on concealed assets before complete information is available.",
+      "marking_points": [
+        {
+          "point": "Deemed",
+          "marks": 1
+        },
+        {
+          "point": "Best judgment",
+          "marks": 1
+        },
+        {
+          "point": "Amended",
+          "marks": 1
+        },
+        {
+          "point": "Provisional",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A tax year 2019 return was filed on 25 September 2019. The Commissioner amended it on 20 May 2025 and further amended it on 10 February 2026. Discuss validity.",
+      "model_answer": "1. The return is a deemed assessment order issued in FY 2019-20 (ending 30 June 2020).\n2. Amendment is allowed within five years from 30 June 2020, i.e. up to 30 June 2025.\n3. The 20 May 2025 amendment is within time – valid (subject to procedure).\n4. Further amendment allowed until the later of 30 June 2025 and one year after 30 June 2025 = 30 June 2026.\n5. The 10 February 2026 order is within time – valid, if definite information and hearing requirements are met.",
+      "marking_points": [
+        {
+          "point": "Deemed order FY",
+          "marks": 1
+        },
+        {
+          "point": "Five-year limit",
+          "marks": 1
+        },
+        {
+          "point": "First valid",
+          "marks": 1
+        },
+        {
+          "point": "Further limit",
+          "marks": 1
+        },
+        {
+          "point": "Second valid",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the provisions relating to audit of income tax affairs and retention of records.",
+      "model_answer": "1. The Commissioner may call for records and audit a person's affairs (s177).\n2. The FBR may select persons through random or parametric computer ballot (s214C).\n3. Audit may be conducted by officers or a special audit panel appointed by the FBR.\n4. After audit, amendment requires a show-cause notice and hearing under s122.\n5. Records must be kept as prescribed (s174).\n6. Retention: six years after the end of the tax year, or until pending proceedings are finally decided.",
+      "marking_points": [
+        {
+          "point": "Commissioner audit",
+          "marks": 1
+        },
+        {
+          "point": "Ballot",
+          "marks": 1
+        },
+        {
+          "point": "Panel",
+          "marks": 1
+        },
+        {
+          "point": "Amendment procedure",
+          "marks": 1
+        },
+        {
+          "point": "Records",
+          "marks": 1
+        },
+        {
+          "point": "Retention",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Can the Commissioner amend an assessment more than twice?",
+    "What counts as definite information?",
+    "Does filing a revised return restart the five-year period?",
+    "Can I refuse a special audit panel?",
+    "How often can a person be selected for audit?",
+    "What if records are destroyed in a fire?",
+    "Is a best judgment assessment appealable?",
+    "What happens to a provisional assessment if I file a return?",
+    "Can the department amend for a refund in my favour?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(b)",
+      "marks": 4,
+      "what_was_tested": "Provisional assessment under s122C on impounded undisclosed assets (Q3 pass rate 11%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: agreed assessment eligibility (among weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(b)(i)",
+      "marks": 2,
+      "what_was_tested": "Validity of amended assessments for tax year 2019 (time limits) (Q3 pass rate 17%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(b)(ii)",
+      "marks": 4,
+      "what_was_tested": "Remedies against further amended assessment and recovery (Q3 pass rate 17%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q3(a)(i)",
+      "marks": 3,
+      "what_was_tested": "FBR enforcement powers for non-filers (Income Tax General Order) (Q3 pass rate 12%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q5(c)",
+      "marks": null,
+      "what_was_tested": "Time frames for original and amended assessments (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q5(a)(i)",
+      "marks": null,
+      "what_was_tested": "Instances of best judgment assessment (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q4(a)",
+      "marks": null,
+      "what_was_tested": "Records and special audit panel (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Sections 120, 121, 122C, 174, 177 and 214C were not re-read in the 2026 text; only the five-year limit of s122 was extracted. Other details are summarised from general understanding and examiners' comments.",
+    "The one-year further amendment rule is stated from the Spring 2026 examiners' comments.",
+    "The 'agreed assessment' provision referred to in the Autumn 2026 MCQ was not identified in the statute text.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

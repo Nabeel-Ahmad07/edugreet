@@ -1,0 +1,740 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T05",
+  "order": 5,
+  "section": "A",
+  "title": "Internal analysis: resources, competences, SWOT and the BCG matrix",
+  "standards": [
+    "Syllabus A.b.1"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "A.b.1 (P2/T2): Analyze the internal environment of an organization"
+  ],
+  "summary": "This chapter covers internal analysis: resources and competences at threshold and unique/core levels, sustainable competitive advantage, SWOT and TOWS (including linking strengths to threats), critical success factors, and the BCG matrix with strategies and limitations.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Resources and competences",
+      "content": "**Internal analysis** examines what an organisation **has** and what it **does well**, to identify strengths and weaknesses relative to competitors.\n\n**Resources** are the assets an organisation has or can access:\n\n- **Physical** – buildings, machinery, vehicles, locations.\n- **Financial** – cash, borrowing capacity, investors.\n- **Human** – skills, knowledge, experience of people.\n- **Intellectual / intangible** – brands, patents, databases, reputation, relationships.\n\n**Competences** are the **activities and processes** through which resources are deployed effectively – how well the organisation uses its resources (for example fast product development, efficient logistics, excellent customer service).\n\n**Two levels of each**\n\n| | Threshold (needed to compete) | Unique / core (needed to outperform) |\n|---|---|---|\n| **Resources** | **Threshold resources** – what every competitor needs (e.g. a licence, standard machinery, a website) | **Unique resources** – valuable and hard to imitate (e.g. a patent, prime location, exclusive supply contract, powerful brand) |\n| **Competences** | **Threshold competences** – activities performed to an acceptable industry standard | **Core competences** – activities performed better than rivals, valued by customers and hard to copy |\n\n**Examiners' points.** Old Autumn 2025 and Spring 2024 examiners reported that students mixed resources with competences and gave examples belonging to the other type. Remember: a resource is **something the firm has**; a competence is **something the firm does**.",
+      "source_ids": [
+        "R1",
+        "R13",
+        "R9"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Sustaining competitive advantage",
+      "content": "**Sustainable core competences** remain a source of advantage over time. Their characteristics:\n\n- **Valuable** – customers care about the benefit.\n- **Rare** – not widely possessed by competitors.\n- **Robust / inimitable** – difficult to copy because they depend on complex linkages, culture, tacit knowledge or history.\n- **Non-substitutable** – no alternative way to deliver the same value.\n- **Durable** – do not become obsolete quickly.\n\nOld Autumn 2025 examiners noted that students interpreted 'sustainable' in an **environmental** sense; here it means **durable and hard to imitate**.\n\n**Loss of uniqueness.** Unique resources can become **threshold** resources when competitors gain access. The Spring 2026 MCQ example: a **patent expiring**, allowing competitors to legally use the same process, turns a unique resource into a threshold one. Other examples: a technology becoming standard, an exclusive contract ending.\n\n**Example.** A cold-chain logistics company:\n\n- Threshold resources: refrigerated trucks, drug-transport licence.\n- Unique resources: in-house real-time tracking system, long-term contracts with major hospitals.\n- Threshold competence: on-time delivery to standard.\n- Core competence: reliable temperature compliance and real-time visibility valued by pharmaceutical clients.\n\nIf rivals adopt similar tracking software, the system becomes a threshold resource and the firm must build new sources of advantage (for example analytics or service quality).",
+      "source_ids": [
+        "R1",
+        "R13",
+        "R15"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "SWOT analysis",
+      "content": "**SWOT** summarises internal and external analysis:\n\n| | Helpful | Harmful |\n|---|---|---|\n| **Internal** (controllable, present) | **Strengths** | **Weaknesses** |\n| **External** (environment) | **Opportunities** | **Threats** |\n\n**Sources**\n\n- Strengths and weaknesses come from resources, competences, value chain and financial performance (T05, T06).\n- Opportunities and threats come from PESTEL, Porter and market analysis (T01-T04).\n\n**Rules for good SWOT answers**\n\n1. **Classify correctly** – the most common error in Spring 2026, Spring 2025, Spring 2024 and Autumn 2023 was confusing internal and external items (for example listing an external threat as a weakness).\n2. **Use scenario facts**, not generic points.\n3. **Explain briefly** why each item matters – Autumn 2023 examiners noted that factors were listed without discussion.\n4. **Do not repeat** the same point under several headings.\n\n**Example (cold-chain logistics firm)**\n\n| Strengths | Weaknesses |\n|---|---|\n| GPS and temperature-monitored fleet; in-house tracking system; reputation for compliance | High fuel and maintenance costs; dependence on a few large clients; shortage of trained technicians slowing expansion |\n| **Opportunities** | **Threats** |\n| Stricter drug-storage regulations; government health and vaccine programmes | Rising fuel prices; new low-cost competitors; stricter penalties for compliance failures |",
+      "source_ids": [
+        "R1",
+        "R15",
+        "R11",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Using strengths against threats and other strategic links",
+      "content": "A SWOT becomes useful when it drives strategy. The **TOWS** approach matches items:\n\n| | Strengths | Weaknesses |\n|---|---|---|\n| **Opportunities** | **SO** – use strengths to exploit opportunities | **WO** – overcome weaknesses to exploit opportunities |\n| **Threats** | **ST** – use strengths to counter threats | **WT** – minimise weaknesses and avoid threats |\n\n**Strengths versus threats** has been examined repeatedly (Spring 2026 Q3(b), old Autumn 2023 Q2(b)). Examiners criticised students who proposed **generic or out-of-scenario measures** (such as switching to electric vehicles to address fuel costs) instead of **linking each threat to a specific strength**.\n\n**Worked ST links (cold-chain firm)**\n\n| Threat | Strength used | How |\n|---|---|---|\n| New low-cost providers | Reputation and compliance record | Compete on reliability and certification, not price; secure long-term contracts |\n| Stricter penalties | Temperature monitoring and tracking system | Demonstrate compliance with real-time data; market this to clients |\n| Rising fuel prices | GPS tracking | Optimise routes to reduce fuel consumption; use data to price contracts |\n\n**Critical success factors (CSFs).** CSFs are the few areas in which an organisation must perform well to succeed (for example on-time delivery, product quality). Old Spring 2023 asked for Johnson and Scholes' **six-step approach** to using CSFs: identify CSFs, identify underlying competences, ensure competences are robust, set KPIs, set targets and monitor competitors. Examiners noted the steps were out of order and not related to the scenario.",
+      "source_ids": [
+        "R1",
+        "R15",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "The BCG matrix",
+      "content": "The **Boston Consulting Group (BCG) matrix** classifies a firm's products or business units by:\n\n- **Market growth rate** (vertical axis) – high or low, using a cut-off (often 10%).\n- **Relative market share** (horizontal axis) – the unit's share divided by the share of the **largest competitor**; above 1 means market leadership.\n\n| Quadrant | Share | Growth | Cash | Typical strategy |\n|---|---|---|---|---|\n| **Star** | High | High | Uses and generates large cash | **Build/hold** – invest to maintain leadership |\n| **Cash cow** | High | Low | Generates surplus cash | **Hold/harvest** – maintain position with **minimal investment** |\n| **Question mark** | Low | High | Needs cash | **Build selectively or divest** – invest only where share can be won |\n| **Dog** | Low | Low | Low cash | **Divest or harvest**, unless strategic reasons justify keeping |\n\n**Worked classification.** A product in a market growing at 18% (above 10%) holds 30% share while the largest competitor holds 25%. Relative share = 30% ÷ 25% = **1.2** (leader). High growth and high share → **Star** (Spring 2026 MCQ).\n\n**Examiners' points.** Old Spring 2022 examiners noted students ignored the given cut-off and misclassified products that were neither leaders nor in high-growth markets; both were **Dogs**. Old Spring 2025 MCQ asked for the definition of a Question Mark: **low share in a high-growth market**.\n\n**Portfolio logic.** Cash from cash cows funds stars and selected question marks; a balanced portfolio needs products at different stages.",
+      "source_ids": [
+        "R1",
+        "R15",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "BCG strategies and limitations",
+      "content": "**Recommended strategies (Autumn 2026 points)**\n\n- **Cash cow**: maintain position with **minimal investment** and use surplus cash elsewhere – examiners criticised students who recommended further heavy investment.\n- **Question mark**: explain **what would justify investment** – for example evidence that share can be increased profitably, a clear differentiation or market trend; otherwise divest.\n- **Star**: invest to defend share as the market grows.\n- **Dog**: divest or harvest unless there are good reasons to keep.\n\n**Limitations of the BCG matrix**\n\n- Uses only **two variables**; ignores profitability, synergy and competitive dynamics.\n- High market share does not always mean high profits.\n- Defining the **market** is subjective; small changes alter the classification.\n- Ignores **interdependencies** – a dog may support sales of other products.\n- Ignores **brand and emotional value**.\n- **Temporary factors** can distort share or growth.\n\n**Applying limitations (Autumn 2026)**\n\n- A 'Dog' with **strong emotional brand association** (Snap Corn) may support the whole brand; divestment could harm the company.\n- A 'Star' whose share came from a **six-month promotional price campaign** (Spice Pop) reflects stimulated demand rather than sustainable preference, so heavy investment may not be justified.\n\n**Old Spring 2022 lesson.** Use criticisms **relevant to the scenario**, not long general lists, and avoid repeating part (a) strategies.",
+      "source_ids": [
+        "R1",
+        "R17",
+        "R3"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Bringing internal analysis together",
+      "content": "Internal analysis questions reward a structured, evidence-based approach that ends in a clear judgement.\n\n**Practical checklist**\n\n1. **Resources audit** – list physical, financial, human and intangible resources from the scenario; mark which are threshold and which are unique.\n2. **Competence review** – identify what the organisation does particularly well or poorly; mark core competences and threshold competences.\n3. **Performance evidence** – margins, growth, customer retention and market share support claims of strength or weakness.\n4. **Comparison** – strengths and weaknesses are **relative to competitors**; a good factory is not a strength if every rival has one.\n5. **Portfolio view** – where several products exist, use the BCG matrix to judge cash generation and investment needs.\n6. **Summary** – bring findings into SWOT and then into TOWS strategies.\n\n**Example of relative judgement.** A dairy company owns refrigerated trucks. If all major competitors also run refrigerated fleets, the trucks are a **threshold resource**, not a strength. Its exclusive contracts with 3,000 village milk collectors, which rivals cannot easily replicate, are a **unique resource** and a genuine strength.\n\n**Linking to the value chain.** The value chain (T06) helps locate strengths and weaknesses in specific activities – for example strong outbound logistics but weak procurement.\n\n**Common exam pattern.** CAF 7 often pairs an internal analysis requirement (SWOT, resources and competences, BCG) with a follow-up that asks for a recommendation. The second part carries marks only if it **uses** the analysis from the first part, as the Spring 2026 and Autumn 2026 examiners emphasised.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Threshold resources",
+      "definition": "Resources every competitor needs to operate in a market."
+    },
+    {
+      "term": "Unique resources",
+      "definition": "Valuable resources that competitors cannot easily obtain or imitate."
+    },
+    {
+      "term": "Threshold competences",
+      "definition": "Activities performed to the minimum standard needed to compete."
+    },
+    {
+      "term": "Core competences",
+      "definition": "Activities performed better than rivals, valued by customers and hard to copy."
+    },
+    {
+      "term": "SWOT",
+      "definition": "Summary of internal strengths and weaknesses and external opportunities and threats."
+    },
+    {
+      "term": "TOWS matrix",
+      "definition": "Framework matching SWOT elements to generate SO, ST, WO and WT strategies."
+    },
+    {
+      "term": "Critical success factors",
+      "definition": "Areas where an organisation must perform well to succeed."
+    },
+    {
+      "term": "BCG matrix",
+      "definition": "Portfolio tool classifying products by market growth and relative share."
+    },
+    {
+      "term": "Relative market share",
+      "definition": "A product's market share divided by that of the largest competitor."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Relative market share",
+      "content": "Own market share ÷ largest competitor's share (>1 = leader)",
+      "when_to_use": "BCG classification."
+    },
+    {
+      "name": "BCG quadrants",
+      "content": "High share/high growth: Star; high/low: Cash cow; low/high: Question mark; low/low: Dog",
+      "when_to_use": "Portfolio analysis."
+    },
+    {
+      "name": "SWOT classification",
+      "content": "Internal & positive: S; internal & negative: W; external & positive: O; external & negative: T",
+      "when_to_use": "SWOT questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify as threshold resource, unique resource, threshold competence or core competence for a bank: (a) a banking licence; (b) a patented fraud-detection algorithm; (c) processing transactions accurately; (d) approving SME loans in 24 hours, much faster than rivals.",
+      "solution_steps": [
+        "(a) Every bank needs a licence – threshold resource.",
+        "(b) Patented and hard to copy – unique resource.",
+        "(c) Industry-standard activity – threshold competence.",
+        "(d) Activity done better than rivals and valued by customers – core competence."
+      ],
+      "final_answer": "(a) threshold resource; (b) unique resource; (c) threshold competence; (d) core competence.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Classify products using a 10% growth cut-off: P (growth 15%, share 12%, largest rival 30%); Q (growth 4%, share 35%, largest rival 20%); R (growth 3%, share 8%, largest rival 25%); S (growth 20%, share 40%, largest rival 22%).",
+      "solution_steps": [
+        "P: relative share 12% ÷ 30% = 0.4 times (low); growth high → Question mark.",
+        "Q: 35% ÷ 20% = 1.75 times (high); growth low → Cash cow.",
+        "R: 8% ÷ 25% = 0.32 times (low); growth low → Dog.",
+        "S: 40% ÷ 22% = 1.82 times (high); growth high → Star."
+      ],
+      "final_answer": "P question mark; Q cash cow; R dog; S star.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A private hospital's SWOT shows strengths: renowned cardiac surgeons, modern equipment, strong brand; threats: a new government hospital offering free basic care, rising import costs of medical supplies, new competitor chains. Link each threat to a strength.",
+      "solution_steps": [
+        "Free government care: use the strong brand and renowned surgeons to focus on complex cardiac care that public hospitals cannot easily match.",
+        "Rising supply costs: use modern equipment's efficiency (shorter procedures, higher throughput) to spread costs.",
+        "Competitor chains: use the surgeons' reputation and brand to secure referrals and corporate contracts."
+      ],
+      "final_answer": "Each threat countered by a specific existing strength.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Mixing resources and competences.",
+      "correct_way": "Resources are what the firm has; competences are what it does."
+    },
+    {
+      "mistake": "Listing external threats as weaknesses.",
+      "correct_way": "Weaknesses are internal; threats are external."
+    },
+    {
+      "mistake": "Proposing generic measures to counter threats.",
+      "correct_way": "Link each threat to a specific strength from the scenario."
+    },
+    {
+      "mistake": "Recommending heavy investment in cash cows.",
+      "correct_way": "Maintain with minimal investment and use surplus cash elsewhere."
+    },
+    {
+      "mistake": "Ignoring the given BCG cut-off or relative share.",
+      "correct_way": "Apply the stated cut-off and compare with the largest competitor."
+    },
+    {
+      "mistake": "Reading 'sustainable competence' as environmental.",
+      "correct_way": "It means durable and hard to imitate."
+    }
+  ],
+  "exam_tips": [
+    "Write SWOT in a four-box table with brief explanations.",
+    "Show relative market share calculations for BCG.",
+    "For limitations, use scenario facts (brand value, temporary promotions).",
+    "For ST questions, use a three-column table: threat, strength, how."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A product with high share in a low-growth market is a:",
+      "options": [
+        "Cash cow",
+        "Star",
+        "Question mark",
+        "Dog"
+      ],
+      "answer": 0,
+      "explanation": "BCG.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Activities performed better than competitors and valued by customers are:",
+      "options": [
+        "Threshold resources",
+        "Core competences",
+        "Threshold competences",
+        "Physical resources"
+      ],
+      "answer": 1,
+      "explanation": "Definition.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Rising raw material prices in the market are, in SWOT, a:",
+      "options": [
+        "Strength",
+        "Weakness",
+        "Threat",
+        "Opportunity"
+      ],
+      "answer": 2,
+      "explanation": "External negative.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A 'Question Mark' has:",
+      "options": [
+        "High share, high growth",
+        "High share, low growth",
+        "Low share, low growth",
+        "Low share, high growth"
+      ],
+      "answer": 3,
+      "explanation": "Old Spring 2025 MCQ theme.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A patent expiring so rivals can copy the process turns a unique resource into a:",
+      "options": [
+        "Threshold resource",
+        "Core competence",
+        "Cash cow",
+        "Critical success factor"
+      ],
+      "answer": 0,
+      "explanation": "Spring 2026 MCQ theme.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Growth 18%, own share 30%, largest rival 25%, cut-off 10%. The product is a:",
+      "options": [
+        "Cash cow",
+        "Star",
+        "Question mark",
+        "Dog"
+      ],
+      "answer": 1,
+      "explanation": "Relative share 1.2.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The recommended strategy for a cash cow is to:",
+      "options": [
+        "Invest heavily to grow",
+        "Divest immediately",
+        "Maintain with minimal investment",
+        "Cut prices sharply"
+      ],
+      "answer": 2,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Using a strong reputation to counter a new low-cost entrant is an:",
+      "options": [
+        "SO strategy",
+        "WO strategy",
+        "WT strategy",
+        "ST strategy"
+      ],
+      "answer": 3,
+      "explanation": "TOWS.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A sustainable core competence is one that is:",
+      "options": [
+        "Hard to imitate and durable",
+        "Environmentally friendly",
+        "Cheap to acquire",
+        "Available to all rivals"
+      ],
+      "answer": 0,
+      "explanation": "Old Autumn 2025 comment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A star built only on a short promotional price campaign suggests that:",
+      "options": [
+        "Heavy investment is clearly justified",
+        "Its share may not be sustainable",
+        "It is really a cash cow",
+        "It should be divested at once"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 point.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A key limitation of the BCG matrix is that it:",
+      "options": [
+        "Uses too many variables",
+        "Measures profitability directly",
+        "Ignores links between products",
+        "Applies only to services"
+      ],
+      "answer": 2,
+      "explanation": "Interdependencies.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "The first step in Johnson and Scholes' approach to CSFs is to:",
+      "options": [
+        "Set targets",
+        "Monitor competitors",
+        "Set KPIs",
+        "Identify the CSFs"
+      ],
+      "answer": 3,
+      "explanation": "Six-step order.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain threshold resources, unique resources, threshold competences and core competences with an example of each for a restaurant chain.",
+      "model_answer": "1. Threshold resources: needed to compete – e.g. kitchens and food licence.\n2. Unique resources: hard to imitate – e.g. secret recipe or prime locations.\n3. Threshold competences: standard activities – e.g. hygienic food preparation.\n4. Core competences: superior activities – e.g. consistent fast service across outlets valued by customers.",
+      "marking_points": [
+        {
+          "point": "Threshold resources",
+          "marks": 1
+        },
+        {
+          "point": "Unique resources",
+          "marks": 1
+        },
+        {
+          "point": "Threshold competences",
+          "marks": 1
+        },
+        {
+          "point": "Core competences",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "A courier company has a nationwide network, strong brand and modern sorting hub, but old delivery vans and weak IT. E-commerce is growing, fuel prices are rising and a foreign courier is entering. Prepare a SWOT and link two strengths to threats.",
+      "model_answer": "1. Strengths: nationwide network; strong brand; modern sorting hub.\n2. Weaknesses: old delivery vans; weak IT.\n3. Opportunities: growth of e-commerce deliveries.\n4. Threats: rising fuel prices; foreign competitor.\n5. Network and hub vs foreign entrant: offer wider coverage and faster sorting than the newcomer.\n6. Brand vs foreign entrant: use trust to secure contracts with major online sellers.",
+      "marking_points": [
+        {
+          "point": "Strengths",
+          "marks": 1
+        },
+        {
+          "point": "Weaknesses",
+          "marks": 1
+        },
+        {
+          "point": "Opportunities",
+          "marks": 1
+        },
+        {
+          "point": "Threats",
+          "marks": 1
+        },
+        {
+          "point": "Link 1",
+          "marks": 1
+        },
+        {
+          "point": "Link 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the BCG matrix, the strategy for each quadrant and three limitations.",
+      "model_answer": "1. The matrix classifies products by market growth and relative market share.\n2. Stars: invest to hold leadership; cash cows: maintain with minimal investment.\n3. Question marks: invest selectively where share can be won, else divest; dogs: divest or harvest.\n4. Limitation: only two variables, ignoring profitability.\n5. Limitation: ignores interdependencies and brand value.\n6. Limitation: market definition is subjective and temporary factors distort results.",
+      "marking_points": [
+        {
+          "point": "Axes",
+          "marks": 1
+        },
+        {
+          "point": "Star/cow",
+          "marks": 1
+        },
+        {
+          "point": "QM/dog",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 1",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 2",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 3",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Can something be both a resource and a competence?",
+    "How many points per SWOT box are expected?",
+    "What growth cut-off should I use if none is given?",
+    "Is a skilled workforce a resource or a competence?",
+    "Should I calculate relative market share every time?",
+    "How is TOWS different from SWOT?",
+    "Can a dog product be worth keeping?",
+    "What makes a competence hard to imitate?",
+    "How do CSFs relate to KPIs?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(a)",
+      "marks": 3,
+      "what_was_tested": "Classify products in BCG quadrants (Q3 pass rate 55%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(b)",
+      "marks": 4,
+      "what_was_tested": "Strategy for each quadrant (Q3 pass rate 55%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(c)",
+      "marks": 3,
+      "what_was_tested": "Two products where BCG strategy may not apply (Q3 pass rate 55%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(a)",
+      "marks": 7,
+      "what_was_tested": "SWOT analysis of a cold-chain logistics firm (Q3 pass rate 89%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(b)",
+      "marks": 3,
+      "what_was_tested": "Use strengths to address each threat (Q3 pass rate 89%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: BCG classification using relative share and 10% cut-off",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: unique resource becoming a threshold resource",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q2(a)",
+      "marks": 8,
+      "what_was_tested": "Threshold and unique resources; threshold and core competences (Q2 pass rate 32%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4(b)",
+      "marks": 6,
+      "what_was_tested": "SWOT analysis of an automobile manufacturer (Q4 pass rate 36%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: definition of a Question Mark",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q3(b)",
+      "marks": 6,
+      "what_was_tested": "SWOT analysis for an EV company (Q3 pass rate 16%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q4",
+      "marks": 10,
+      "what_was_tested": "Threshold/unique resources and threshold/core competences (Q4 pass rate 45%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q2(a)",
+      "marks": 6,
+      "what_was_tested": "SWOT analysis (Q2 pass rate 13%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q2(b)",
+      "marks": 4,
+      "what_was_tested": "Tackling threats using strengths (Q2 pass rate 13%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Johnson and Scholes six-step approach to CSFs (Q2 pass rate 37%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q2(a)",
+      "marks": 5,
+      "what_was_tested": "BCG quadrants and strategies (Q2 pass rate 13%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q2(b)",
+      "marks": 5,
+      "what_was_tested": "Relevant criticism of BCG and future strategies (Q2 pass rate 13%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "The 'sustainable core competence' characteristics follow common strategy texts (value, rarity, robustness, non-substitutability); ICAP's study text wording was not checked.",
+    "Autumn 2025 Q2(b) (two marks each for two parts) is listed under Q2(a) context only; its precise split was not verified.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

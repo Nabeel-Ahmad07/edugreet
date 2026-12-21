@@ -1,0 +1,728 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T10",
+  "order": 10,
+  "section": "B",
+  "title": "Process costing",
+  "standards": [
+    "Process costing"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "B.a.1 (P2/T2): Analyze and account for the flow of cost in the process costing system",
+    "B.a.2 (P2/T1): Analyze and account for normal and abnormal loss, abnormal gain and cost of rework in process costing",
+    "B.a.3 (P2/T2): Apply appropriate technology and inventory valuation techniques on work in process and finished goods in process costing system"
+  ],
+  "summary": "This chapter covers process costing: flow of costs and process accounts, normal loss, abnormal loss and gain, equivalent units, weighted average and FIFO, transferred-in costs, disposal costs and rework, journal entries and a step-by-step exam approach.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Process costing and the flow of costs",
+      "content": "**Process costing** is used where identical units are produced continuously through a series of processes: chemicals, cement, sugar, textiles, beverages, oil refining. Costs are collected **by process** for a period and averaged over the units produced.\n\nThe syllabus requires students to **analyse and account for the flow of cost in process costing** (B.a.1), **normal and abnormal loss, abnormal gain and rework** (B.a.2) and to **value WIP and finished goods** (B.a.3).\n\n**Flow of costs**\n\n- Process 1 costs (materials, labour, overheads) → output transferred to Process 2 as **transferred-in cost** (treated like a material added at the start).\n- Process 2 adds further materials and conversion costs → output to finished goods.\n\n**Process account layout**\n\n| Debit (inputs) | Units | Rs. | Credit (outputs) | Units | Rs. |\n|---|---|---|---|---|---|\n| Opening WIP | | | Normal loss (at scrap value) | | |\n| Materials / transferred in | | | Output to next process / FG | | |\n| Labour | | | Abnormal loss | | |\n| Overheads | | | Closing WIP | | |\n| Abnormal gain | | | | | |\n\nUnits and rupees must balance on both sides.\n\n**Conversion cost** = direct labour + production overheads; they are usually added evenly through the process, while materials are often added at the start.\n\n**Spring 2026 Q1(ii)** tested the entry for an abnormal loss (debit profit or loss, credit WIP/process).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Normal loss, abnormal loss and abnormal gain",
+      "content": "**Normal loss** is the expected loss (evaporation, waste) and is borne by good output. It is valued at its **scrap value** (or nil); scrap proceeds reduce the process cost.\n\n**Cost per unit of expected output**\n\nCost per unit = (Total process costs − Scrap value of normal loss) ÷ (Input − Normal loss)\n\n**Abnormal loss** = actual loss − normal loss. It is valued at the **same cost per unit as good output** and transferred to an abnormal loss account; its scrap proceeds reduce the amount charged to profit or loss.\n\n**Abnormal gain** = normal loss − actual loss (fewer units lost than expected). Valued at the full cost per unit (debited to the process), less the scrap value forgone on the normal loss that did not occur.\n\n**Example:** input 10,000 kg costing Rs. 5,880,000; normal loss 10% with scrap Rs. 120 per kg; output 8,700 kg.\n\n- Normal loss 1,000 kg, scrap Rs. 120,000; expected output 9,000 kg.\n- Cost per kg = (Rs. 5,880,000 − Rs. 120,000) ÷ 9,000 kg = Rs. 640 per kg.\n- Abnormal loss 300 kg × Rs. 640 = Rs. 192,000; less scrap 300 kg × Rs. 120 = Rs. 36,000; charged to profit or loss Rs. 156,000.\n\n**Examiners' comments**\n\n- **Spring 2021 Q1:** normal loss was calculated on input without deducting closing WIP; abnormal gain was **added** instead of deducted in equivalent units; scrap value of normal loss was not deducted from costs; entries for normal loss and abnormal gain were wrong.\n- **Spring 2023 Q8 (20 marks, 81% pass):** normal loss percentage was applied to input instead of output, as specified in that question; abnormal loss was mishandled in equivalent units.",
+      "source_ids": [
+        "R3",
+        "R10"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Equivalent units and WIP",
+      "content": "When there is WIP, partly finished units are converted into **equivalent units (EU)**: units × percentage complete for each cost element.\n\n**Example:** 3,000 units in closing WIP, materials 100% added, conversion 50% complete → 3,000 EU of materials and 1,500 EU of conversion.\n\n**Statement of equivalent units**\n\n| | Total units | Materials EU | Conversion EU |\n|---|---|---|---|\n| Completed and transferred | | | |\n| Abnormal loss (at its degree of completion) | | | |\n| Closing WIP | | | |\n| Less: abnormal gain | | | |\n| **Total EU** | | | |\n\n**Losses and completion.** If losses are detected on **inspection at the end**, abnormal loss units are 100% complete. If at a mid-point, they carry that degree of completion. Normal loss units get **zero** EU (their cost is spread over good units).\n\n**Examiners' comments**\n\n- **Spring 2025 Q2 (8 marks, 66% pass):** the material component of opening WIP was left out of material EU; abnormal loss of material was wrongly included; units transferred from department A were treated as units **produced** in department B.\n- **Autumn 2025 Q9 (17 marks, 61% pass):** normal loss used the wrong number of inspected units; wrong percentages in EU; the department A column was ignored for department B; the weighted average method was used though **FIFO** was required.\n- **Autumn 2025 Q8:** closing WIP was valued at the full cost per completed unit though it was only 40% converted.",
+      "source_ids": [
+        "R16",
+        "R18"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Weighted average and FIFO",
+      "content": "**Weighted average (WA)**\n\n- Opening WIP costs are **added** to current costs.\n- EU = completed units + closing WIP EU (+ abnormal loss EU).\n- Cost per EU = (opening WIP cost + current cost) ÷ EU.\n\n**FIFO**\n\n- Opening WIP is completed first; its brought-forward cost stays with it.\n- EU = work to **complete opening WIP** + units started and finished + closing WIP EU (+ abnormal loss EU).\n- Cost per EU = **current period costs only** ÷ EU.\n- Cost of completed units = opening WIP cost + cost to complete it + started-and-finished units × cost per EU.\n\n**Comparison**\n\n| | Weighted average | FIFO |\n|---|---|---|\n| Opening WIP cost | Merged with current costs | Kept separate |\n| Cost per EU | Blend of periods | Current period only |\n| Usefulness | Simpler | Better for judging current efficiency |\n\n**Examiners' comments**\n\n- **Spring 2024 Q8 (15 marks, 77% pass):** normal loss units were included in EU; abnormal gain and loss units were wrong; FIFO was used instead of weighted average; the cost transferred from department A was ignored; the **cost of disposing** of rejected units was deducted as if it were sales proceeds instead of added to cost.\n- **Spring 2023 Q8(b):** FIFO was ignored; scrap proceeds of normal loss were omitted; transferred-in cost from department A was ignored.",
+      "source_ids": [
+        "R14",
+        "R10"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Accounting entries, rework and disposal costs",
+      "content": "**Journal entries**\n\n| Event | Debit | Credit |\n|---|---|---|\n| Costs added | Process account | Materials / Wages / Overheads |\n| Normal loss at scrap value | Scrap (or normal loss) account | Process account |\n| Abnormal loss at full cost | Abnormal loss account | Process account |\n| Scrap value of abnormal loss | Scrap account | Abnormal loss account |\n| Net abnormal loss written off | Profit and loss | Abnormal loss account |\n| Abnormal gain at full cost | Process account | Abnormal gain account |\n| Scrap forgone on abnormal gain | Abnormal gain account | Scrap account |\n| Net abnormal gain | Abnormal gain account | Profit and loss |\n| Transfer to next process / FG | Next process / Finished goods | Process account |\n\n**Disposal costs.** If lost units must be **paid** to dispose of (for example chemical waste), the disposal cost of normal loss is **added** to the process cost, not deducted. **Autumn 2023 Q9(b)** and **Spring 2024 Q8** examiners criticised treating disposal costs as revenue.\n\n**Rework.** Units that fail inspection but can be corrected:\n\n- Normal rework cost → added to the process (spread over good output).\n- Abnormal rework cost → written off to profit or loss.\n\n**Examiners' comments**\n\n- **Autumn 2023 Q9 (16 marks, 34% pass):** normal loss was given a cost instead of nil value; costs were allocated to normal loss units when valuing abnormal loss.\n- **Autumn 2022 Q7:** normal loss was calculated without deducting closing WIP from input; abnormal gain was added in EU; the credit entry for abnormal gain in scrap and profit or loss accounts was missed.",
+      "source_ids": [
+        "R12",
+        "R8"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam approach and multi-process questions",
+      "content": "**Six-step approach**\n\n1. **Quantity schedule:** inputs (opening WIP + started/transferred in) = outputs (completed + normal loss + abnormal loss + closing WIP − abnormal gain).\n2. **Normal loss:** apply the percentage to the base the question specifies (input, input less closing WIP, or units passing inspection).\n3. **Equivalent units** for each cost element (transferred-in, materials, conversion).\n4. **Costs:** opening WIP (WA) or current only (FIFO); deduct scrap of normal loss from the element it relates to (usually materials or transferred-in).\n5. **Cost per EU** for each element.\n6. **Valuation:** completed output, abnormal loss/gain, closing WIP; check the total equals costs to account for.\n\n**Two-department questions.** Department B's \"transferred-in\" column is 100% complete for all its units. Department B's started units equal the units **transferred from A**, not units produced by B.\n\n**Examiners' comments**\n\n- **Spring 2022 Q9 (14 marks, 73% pass):** EU for process I were not computed; cost transferred from process I was added to material cost per unit; normal loss wrong; cost of opening WIP left out of finished goods.\n- **Spring 2025 Q2:** units transferred from department A were treated as produced in B.\n\n**Technology.** ERP process-manufacturing modules record inputs, yields and WIP stages, and calculate EU and process costs automatically; accountants check completion percentages and loss data.",
+      "source_ids": [
+        "R6",
+        "R16"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Process costing",
+      "definition": "A costing method for continuous production of identical units, with costs averaged per process."
+    },
+    {
+      "term": "Normal loss",
+      "definition": "The expected loss in a process, borne by good output and valued at scrap value."
+    },
+    {
+      "term": "Abnormal loss",
+      "definition": "Loss above the normal level, valued at full cost per unit and written off."
+    },
+    {
+      "term": "Abnormal gain",
+      "definition": "Loss below the normal level, valued at full cost per unit and credited to profit."
+    },
+    {
+      "term": "Equivalent units",
+      "definition": "Partly complete units expressed as the number of fully complete units of work."
+    },
+    {
+      "term": "Conversion cost",
+      "definition": "Direct labour plus production overheads."
+    },
+    {
+      "term": "Transferred-in cost",
+      "definition": "The cost of units received from a previous process, treated as fully complete."
+    },
+    {
+      "term": "Weighted average method",
+      "definition": "Combines opening WIP cost with current costs to find cost per equivalent unit."
+    },
+    {
+      "term": "FIFO method",
+      "definition": "Uses current-period costs only and completes opening WIP first."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Cost per unit with normal loss",
+      "content": "Cost per unit = (Process costs − Scrap value of normal loss) ÷ (Input − Normal loss)",
+      "when_to_use": "Processes without WIP."
+    },
+    {
+      "name": "Abnormal loss/gain",
+      "content": "Abnormal loss = Actual loss − Normal loss\nAbnormal gain = Normal loss − Actual loss",
+      "when_to_use": "Quantity schedule."
+    },
+    {
+      "name": "Weighted average",
+      "content": "Cost per EU = (Opening WIP cost + Current cost) ÷ (Completed + Closing WIP EU + Abnormal EU)",
+      "when_to_use": "WA method."
+    },
+    {
+      "name": "FIFO",
+      "content": "Cost per EU = Current cost ÷ (Opening WIP to complete + Started and finished + Closing WIP EU + Abnormal EU)",
+      "when_to_use": "FIFO method."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Process A of Shahid Chemicals Limited received 10,000 kg of material costing Rs. 4,000,000; conversion costs were Rs. 1,880,000. Normal loss is 10% of input, sold as scrap at Rs. 120 per kg. Output was 8,700 kg.\nCalculate the cost per kg, the value of output and the abnormal loss, and show the net charge to profit or loss.",
+      "solution_steps": [
+        "Normal loss = 10% × 10,000 kg = 1,000 kg; scrap value = 1,000 kg × Rs. 120 = Rs. 120,000.",
+        "Expected output = 10,000 kg − 1,000 kg = 9,000 kg; abnormal loss = 9,000 kg − 8,700 kg = 300 kg.",
+        "Cost per kg = (Rs. 5,880,000 − Rs. 120,000) ÷ 9,000 kg = Rs. 640 per kg.",
+        "Output = 8,700 kg × Rs. 640 = Rs. 5,568,000; abnormal loss = 300 kg × Rs. 640 = Rs. 192,000.",
+        "Check: Rs. 5,568,000 + Rs. 192,000 + Rs. 120,000 = Rs. 5,880,000 ✓.",
+        "Net charge to profit or loss = Rs. 192,000 − scrap 300 kg × Rs. 120 (Rs. 36,000) = Rs. 156,000."
+      ],
+      "final_answer": "Cost Rs. 640 per kg; output Rs. 5,568,000; net abnormal loss Rs. 156,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Process X of Kamal Textiles Limited, March 2026 (weighted average):\nOpening WIP 2,000 units (materials 100%, conversion 40%): materials Rs. 600,000; conversion Rs. 180,000.\nStarted 18,000 units: materials Rs. 5,700,000; conversion Rs. 3,705,000.\nCompleted 17,000 units; closing WIP 3,000 units (materials 100%, conversion 50%). No losses.\nCalculate the cost of completed units and closing WIP.",
+      "solution_steps": [
+        "EU: materials 17,000 units + 3,000 units = 20,000 EU; conversion 17,000 units + 1,500 units = 18,500 EU.",
+        "Materials cost = Rs. 600,000 + Rs. 5,700,000 = Rs. 6,300,000; per EU Rs. 6,300,000 ÷ 20,000 EU = Rs. 315.",
+        "Conversion cost = Rs. 180,000 + Rs. 3,705,000 = Rs. 3,885,000; per EU Rs. 3,885,000 ÷ 18,500 EU = Rs. 210.",
+        "Completed = 17,000 units × Rs. 525 = Rs. 8,925,000.",
+        "Closing WIP = 3,000 EU × Rs. 315 + 1,500 EU × Rs. 210 = Rs. 945,000 + Rs. 315,000 = Rs. 1,260,000.",
+        "Check: Rs. 8,925,000 + Rs. 1,260,000 = Rs. 10,185,000 = total costs Rs. 780,000 + Rs. 9,405,000 ✓."
+      ],
+      "final_answer": "Completed Rs. 8,925,000; closing WIP Rs. 1,260,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Process 2 of Bano Foods Limited uses FIFO. Losses are found on inspection at the end; normal loss is 5% of units passing inspection and is sold at Rs. 100 per unit (credited to transferred-in cost).\nOpening WIP 1,000 units (transferred-in 100%, conversion 60%): Rs. 900,000.\nTransferred in from Process 1: 9,000 units at Rs. 6,045,000. Conversion costs added: Rs. 3,230,000.\nGood output 8,000 units; closing WIP 1,500 units (conversion 40%).\nPrepare the EU statement and value completed output, abnormal loss and closing WIP.",
+      "solution_steps": [
+        "Units: 1,000 units + 9,000 units = 10,000 units; lost = 10,000 − 8,000 − 1,500 = 500 units. Passing inspection = 8,000 + 500 = 8,500 units; normal loss = 5% × 8,500 = 425 units; abnormal loss = 75 units.",
+        "Transferred-in EU (FIFO): started and finished 7,000 units + abnormal 75 units + closing 1,500 units = 8,575 EU.",
+        "Conversion EU: complete opening 1,000 units × 40% = 400 + 7,000 + 75 + closing 1,500 units × 40% = 600 EU; total 8,075 EU.",
+        "Transferred-in cost = Rs. 6,045,000 − scrap 425 units × Rs. 100 (Rs. 42,500) = Rs. 6,002,500; per EU Rs. 6,002,500 ÷ 8,575 EU = Rs. 700.",
+        "Conversion per EU = Rs. 3,230,000 ÷ 8,075 EU = Rs. 400; full cost per unit Rs. 1,100.",
+        "Completed = Rs. 900,000 + 400 EU × Rs. 400 + 7,000 units × Rs. 1,100 = Rs. 900,000 + Rs. 160,000 + Rs. 7,700,000 = Rs. 8,760,000.",
+        "Abnormal loss = 75 units × Rs. 1,100 = Rs. 82,500 (net of scrap 75 units × Rs. 100: Rs. 75,000 to profit or loss). Closing WIP = 1,500 EU × Rs. 700 + 600 EU × Rs. 400 = Rs. 1,290,000.",
+        "Check: Rs. 8,760,000 + Rs. 82,500 + Rs. 1,290,000 + Rs. 42,500 = Rs. 10,175,000 = Rs. 900,000 + Rs. 6,045,000 + Rs. 3,230,000 ✓."
+      ],
+      "final_answer": "Completed Rs. 8,760,000; abnormal loss Rs. 82,500; closing WIP Rs. 1,290,000.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Applying the normal loss percentage to the wrong base.",
+      "correct_way": "Use exactly the base the question specifies (input, input less closing WIP, or units inspected)."
+    },
+    {
+      "mistake": "Giving normal loss units equivalent units.",
+      "correct_way": "Normal loss carries no EU; its cost is spread over good units."
+    },
+    {
+      "mistake": "Adding abnormal gain units in the EU statement.",
+      "correct_way": "Abnormal gain is deducted."
+    },
+    {
+      "mistake": "Treating disposal costs as scrap income.",
+      "correct_way": "Disposal costs of normal loss are added to the process cost."
+    },
+    {
+      "mistake": "Ignoring transferred-in cost in the second process.",
+      "correct_way": "Include a transferred-in column, 100% complete."
+    },
+    {
+      "mistake": "Using weighted average when FIFO is required (or vice versa).",
+      "correct_way": "Follow the method stated in the question."
+    }
+  ],
+  "exam_tips": [
+    "Always balance the quantity schedule before costing.",
+    "Use separate columns for transferred-in, materials and conversion.",
+    "Deduct scrap of normal loss from the element it relates to.",
+    "Finish with a check that all costs are accounted for."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Process costing is most suitable for:",
+      "options": [
+        "A cement manufacturer",
+        "A firm of architects",
+        "A custom yacht builder",
+        "A wedding caterer"
+      ],
+      "answer": 0,
+      "explanation": "Continuous production of identical units suits process costing.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Normal loss in a process is valued at:",
+      "options": [
+        "Full cost per unit",
+        "Its scrap value or nil",
+        "Average selling price",
+        "Replacement cost"
+      ],
+      "answer": 1,
+      "explanation": "Normal loss is credited at scrap value; its cost is borne by good output.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "An abnormal loss is recorded by debiting:",
+      "options": [
+        "The process account",
+        "Finished goods inventory",
+        "Abnormal loss account",
+        "Normal loss account"
+      ],
+      "answer": 2,
+      "explanation": "Abnormal loss is credited to the process and debited to an abnormal loss account.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Closing WIP of 4,000 units is 30% complete for conversion. Conversion EU are:",
+      "options": [
+        "4,000 EU",
+        "2,800 EU",
+        "1,300 EU",
+        "1,200 EU"
+      ],
+      "answer": 3,
+      "explanation": "4,000 units × 30% = 1,200 EU.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Input 5,000 kg costing Rs. 2,450,000; normal loss 4% with no scrap value; output 4,900 kg. The result is an abnormal:",
+      "options": [
+        "Gain of 100 kg",
+        "Loss of 100 kg",
+        "Loss of 200 kg",
+        "Gain of 200 kg"
+      ],
+      "answer": 0,
+      "explanation": "Normal loss 200 kg; expected output 4,800 kg; actual 4,900 kg is 100 kg more, an abnormal gain.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Costs Rs. 3,000,000; input 6,000 kg; normal loss 10% sold at Rs. 50 per kg. Cost per kg of expected output is:",
+      "options": [
+        "Rs. 500 per kg",
+        "Rs. 550 per kg",
+        "Rs. 450 per kg",
+        "Rs. 539 per kg"
+      ],
+      "answer": 1,
+      "explanation": "Normal loss 600 kg, scrap Rs. 30,000; (Rs. 3,000,000 − Rs. 30,000) ÷ 5,400 kg = Rs. 550 per kg.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Under FIFO, the cost per equivalent unit is based on:",
+      "options": [
+        "Opening WIP plus current costs",
+        "Standard costs for the period",
+        "Last period's costs only",
+        "Current period costs only"
+      ],
+      "answer": 3,
+      "explanation": "FIFO keeps opening WIP cost separate and uses current costs for current work.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Opening WIP 2,000 units 30% converted; started and finished 10,000; closing WIP 1,000 units 60% converted. FIFO conversion EU are:",
+      "options": [
+        "12,000 EU",
+        "12,600 EU",
+        "13,000 EU",
+        "11,600 EU"
+      ],
+      "answer": 0,
+      "explanation": "1,400 + 10,000 + 600 = 12,000 EU.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Disposal costs of Rs. 20 per unit for normal loss units should be:",
+      "options": [
+        "Deducted from process costs",
+        "Credited to profit or loss",
+        "Added to process costs",
+        "Ignored in the account"
+      ],
+      "answer": 2,
+      "explanation": "Paying to dispose of normal loss increases the cost borne by good output.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Cost per unit Rs. 800; abnormal gain 150 units; scrap value Rs. 60 per unit. The net credit to profit or loss is:",
+      "options": [
+        "Rs. 129,000",
+        "Rs. 120,000",
+        "Rs. 111,000",
+        "Rs. 9,000"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 120,000 less scrap forgone Rs. 9,000 = Rs. 111,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "In department B, units received from department A should be treated as:",
+      "options": [
+        "Units produced in department A",
+        "Units started in department B",
+        "Units of normal loss in A",
+        "Closing WIP of department A"
+      ],
+      "answer": 1,
+      "explanation": "Transferred-in units are B's input (started) units; they are not B's production.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Losses are detected at the end of a process. Abnormal loss units carry conversion EU of:",
+      "options": [
+        "0% of conversion",
+        "50% of conversion",
+        "Same as closing WIP",
+        "100% of conversion"
+      ],
+      "answer": 3,
+      "explanation": "Units reaching end-of-process inspection are fully converted.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain normal loss, abnormal loss and abnormal gain, and how each is valued in a process account.",
+      "model_answer": "1. **Normal loss** is the expected loss inherent in the process; it is valued at **scrap value** (or nil).\n2. Its cost is **borne by good output**, raising the cost per good unit.\n3. **Abnormal loss** is actual loss above normal; it is valued at the **full cost per unit** of good output and written off (net of scrap).\n4. **Abnormal gain** arises when actual loss is less than normal; it is valued at **full cost per unit**.\n5. The net gain (after deducting scrap income forgone) is credited to **profit or loss**.",
+      "marking_points": [
+        {
+          "point": "Normal loss defined",
+          "marks": 1
+        },
+        {
+          "point": "Borne by output",
+          "marks": 1
+        },
+        {
+          "point": "Abnormal loss",
+          "marks": 1
+        },
+        {
+          "point": "Abnormal gain",
+          "marks": 1
+        },
+        {
+          "point": "Net gain treatment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Process B of Kashif Polymers Limited, June 2026: input 20,000 kg costing Rs. 6,400,000; labour Rs. 1,800,000; overheads Rs. 1,240,000. Normal loss is 6% of input, sold at Rs. 40 per kg. Output was 19,000 kg. There is no WIP.\n(a) Calculate the cost per kg and the abnormal gain or loss.\n(b) Prepare the abnormal gain or loss account.",
+      "model_answer": "1. Total cost = Rs. 6,400,000 + Rs. 1,800,000 + Rs. 1,240,000 = **Rs. 9,440,000**.\n2. Normal loss = 6% × 20,000 kg = **1,200 kg**; scrap value = 1,200 kg × Rs. 40 = **Rs. 48,000**.\n3. Expected output = **18,800 kg**; actual 19,000 kg, so **abnormal gain 200 kg**.\n4. Cost per kg = (Rs. 9,440,000 − Rs. 48,000) ÷ 18,800 kg = **Rs. 499.57 per kg**.\n5. Abnormal gain value = 200 kg × Rs. 499.57 = **Rs. 99,915** (debit process, credit abnormal gain).\n6. Output = 19,000 kg × Rs. 499.57 = Rs. 9,491,915; check: Rs. 9,491,915 + Rs. 48,000 − Rs. 99,915 = Rs. 9,440,000 ✓.\n7. Scrap forgone = 200 kg × Rs. 40 = **Rs. 8,000** (debit abnormal gain, credit scrap).\n8. Net credit to profit or loss = Rs. 99,915 − Rs. 8,000 = **Rs. 91,915**.",
+      "marking_points": [
+        {
+          "point": "Total cost",
+          "marks": 1
+        },
+        {
+          "point": "Normal loss and scrap",
+          "marks": 1
+        },
+        {
+          "point": "Abnormal gain units",
+          "marks": 1
+        },
+        {
+          "point": "Cost per kg",
+          "marks": 1
+        },
+        {
+          "point": "Gain value",
+          "marks": 1
+        },
+        {
+          "point": "Output and check",
+          "marks": 1
+        },
+        {
+          "point": "Scrap forgone",
+          "marks": 1
+        },
+        {
+          "point": "Net to P&L",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Process Y of Rizwan Paints Limited uses weighted average. Opening WIP 4,000 litres (materials 100%, conversion 50%): materials Rs. 1,600,000; conversion Rs. 500,000. Added: 36,000 litres of materials Rs. 14,400,000; conversion Rs. 7,620,000. Losses are detected at the end; normal loss is 5% of litres passing inspection (no scrap value). Completed good output 34,200 litres; closing WIP 4,000 litres (materials 100%, conversion 25%).\nCalculate the cost of good output, abnormal loss and closing WIP.",
+      "model_answer": "1. Total input is 40,000 litres; lost = 40,000 litres − 34,200 litres − 4,000 litres = **1,800 litres**; passing inspection = 36,000 litres; normal loss = 5% × 36,000 = **1,800 litres**; abnormal loss **nil**.\n2. Materials EU = 34,200 EU + 4,000 EU = **38,200 EU**; conversion EU = 34,200 EU + 1,000 EU = **35,200 EU**.\n3. Materials cost = Rs. 1,600,000 + Rs. 14,400,000 = Rs. 16,000,000; per EU Rs. 16,000,000 ÷ 38,200 EU = **Rs. 418.85**.\n4. Conversion cost = Rs. 500,000 + Rs. 7,620,000 = Rs. 8,120,000; per EU Rs. 8,120,000 ÷ 35,200 EU = **Rs. 230.68**.\n5. Good output = 34,200 litres × Rs. 649.53 = **Rs. 22,213,926**.\n6. Closing WIP = 4,000 EU × Rs. 418.85 + 1,000 EU × Rs. 230.68 = Rs. 1,675,393 + Rs. 230,682 = **Rs. 1,906,074**.\n7. Check: Rs. 22,213,926 + Rs. 1,906,074 ≈ Rs. 24,120,000 total costs ✓ (difference is rounding).",
+      "marking_points": [
+        {
+          "point": "Loss analysis",
+          "marks": 1
+        },
+        {
+          "point": "EU",
+          "marks": 1
+        },
+        {
+          "point": "Materials per EU",
+          "marks": 1
+        },
+        {
+          "point": "Conversion per EU",
+          "marks": 1
+        },
+        {
+          "point": "Good output",
+          "marks": 1
+        },
+        {
+          "point": "Closing WIP",
+          "marks": 1
+        },
+        {
+          "point": "Check",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "When should process costing be used?",
+    "How do I calculate normal loss and abnormal loss?",
+    "How is abnormal gain valued?",
+    "What are equivalent units?",
+    "What's the difference between FIFO and weighted average in process costing?",
+    "How do I treat units transferred from a previous process?",
+    "How are disposal costs of lost units treated?",
+    "What journal entries record abnormal losses and gains?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: journal entry for an abnormal loss (debit profit or loss, credit WIP)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q9",
+      "marks": 17,
+      "what_was_tested": "Equivalent units for two departments (11) and cost of finished goods using FIFO (6); 61% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Equivalent units under FIFO and weighted average for department B with transferred-in units and abnormal loss; 66% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q8",
+      "marks": 15,
+      "what_was_tested": "Process costing equivalent units (7); finished goods, closing inventory and abnormal gain/loss (8); 77% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q9",
+      "marks": 16,
+      "what_was_tested": "Process accounts for processes 1 and 2 with WIP, by-product and disposal costs (11+5); 34% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q8",
+      "marks": 20,
+      "what_was_tested": "Two-department process costing: equivalent units (10); finished goods, WIP and abnormal loss/gain (10); 81% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q9",
+      "marks": 14,
+      "what_was_tested": "Process II quantity and equivalent production schedules (6); finished goods, WIP and abnormal gain/loss (8); 73% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Equivalent production units (with variances)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Process costing with normal loss on input less closing WIP, abnormal gain in EPU, scrap value and entries",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Equivalent units with WIP feeding profit statements",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2019/CAF-3-CMA-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2019/CAF-3-CMA-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only sessions (Spring 2021, Autumn 2021, Autumn 2019): marks are null.",
+    "W2 and W3 round cost per unit to two decimals; totals use unrounded figures.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

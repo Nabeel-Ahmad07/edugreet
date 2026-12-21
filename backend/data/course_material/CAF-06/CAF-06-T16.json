@@ -1,0 +1,793 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T16",
+  "order": 16,
+  "section": "C",
+  "title": "Events after the reporting period",
+  "standards": [
+    "IAS 10"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "C.5 (P2/T1): Apply the principles and concepts for recognition, measurement and disclosure of adjusting and non-adjusting events after the reporting period"
+  ],
+  "summary": "This chapter covers IAS 10: the period between the reporting date and authorisation, adjusting and non-adjusting events with examples, the going concern exception, dividends and share issues after the year end (including the EPS link), interaction with IAS 37, IAS 2, IFRS 9 and IAS 12, and the disclosures required. It is usually examined inside IAS 37 discussion questions and in MCQs.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The period covered and the two types of event",
+      "content": "IAS 10 *Events after the Reporting Period* sets out when an entity should **adjust** its financial statements for events after the reporting date, and what it should **disclose** (C.5).\n\n**Events after the reporting period** are events, favourable or unfavourable, that occur **between the end of the reporting period and the date the financial statements are authorised for issue**.\n\n**The authorisation date** is usually the date the **board approves** the statements for issue. Approval by shareholders at the AGM comes later and does not change the authorisation date. Events after the authorisation date are outside IAS 10.\n\n**Two types of event**\n\n| Type | Meaning | Treatment |\n|---|---|---|\n| **Adjusting events** | Provide **evidence of conditions that existed at the end of the reporting period** | **Adjust** the amounts recognised (or recognise items not previously recognised) |\n| **Non-adjusting events** | Indicate **conditions that arose after** the reporting period | **Do not adjust**; **disclose** if material |\n\n**The key question:** did the condition **exist at the year end**? The event after the year end may only give **better information** about it. If so, adjust.\n\n**Using the 'today's date' in questions.** Many IAS 37 and IAS 10 questions state \"today's date\" (for example 25 August 2026 for a 30 June 2026 year end). Any information available up to that date (assuming the statements are not yet authorised) is used. **Autumn 2025 Q5(a):** students ignored the fact that events in point (ii) happened in **August 2025**, after the authorisation date of **31 July 2025**, so they were not relevant to part (a).\n\n**Disclosure of the date.** The entity discloses the **date the statements were authorised** for issue and **who gave the authorisation**. If the owners or others can amend the statements after issue, that fact is disclosed too.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Adjusting events",
+      "content": "**Examples of adjusting events**\n\n1. **Settlement of a court case** after the year end that confirms the entity had a present obligation at the year end: adjust the provision, or recognise one.\n2. Information after the year end showing that an **asset was impaired** at the year end:\n   - **bankruptcy of a customer** after the year end usually confirms the receivable was credit-impaired at the year end;\n   - **sale of inventory** after the year end **below cost** gives evidence of its **net realisable value** at the year end.\n3. The determination after the year end of the **cost of assets bought**, or the **proceeds of assets sold**, before the year end.\n4. The determination after the year end of **profit-sharing or bonus payments** if there was a present obligation at the year end.\n5. Discovery of **fraud or errors** showing the statements are incorrect.\n\n**Examiners' comments**\n\n- **Spring 2026 Q7(i):** the revised best estimate of **Rs. 22 million**, known before authorisation, had to be used for the year-end provision. It gave better evidence about a condition (the dispute) existing at year end.\n- **Spring 2024 Q9(iv):** the provision had to be based on correspondence of **29 February 2024** (after the year end, before authorisation).\n- **Spring 2023 Q6(x)** and **Spring 2022 Q6(v)** asked students to pick adjusting and non-adjusting events from lists.\n\n**Going concern exception.** If, after the year end, management decides to **liquidate** the entity or stop trading, or has no realistic alternative but to do so, the statements must **not** be prepared on a going concern basis. A deterioration in results and financial position after the year end may indicate this. This is effectively adjusting: it changes the basis of preparation.",
+      "source_ids": [
+        "R2",
+        "R23",
+        "R15"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Non-adjusting events",
+      "content": "**Examples of non-adjusting events** (conditions arising **after** the year end)\n\n1. A **decline in the market value of investments** between the year end and authorisation (the fall reflects conditions after the year end).\n2. **Destruction** of a major asset by **fire or flood** after the year end.\n3. A **major business combination** or disposal of a major subsidiary after the year end.\n4. **Announcing a plan to discontinue** an operation, or announcing or starting a major **restructuring**.\n5. Major **purchases** of assets, or government **expropriation**.\n6. Major **share transactions** (issues, buy-backs) after the year end.\n7. Abnormally large changes in **asset prices or foreign exchange rates** after the year end.\n8. Changes in **tax rates or laws** enacted or announced after the year end that affect current and deferred tax (deferred tax at the year end uses rates enacted or substantively enacted **at** the year end).\n9. Entering into significant **commitments or contingent liabilities**, for example significant guarantees.\n10. Starting major **litigation** arising solely from events after the year end.\n\n**Disclosure for each material non-adjusting event:** the **nature** of the event, and an **estimate of its financial effect**, or a statement that an estimate cannot be made.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q6(iii):** no constructive obligation for a closure existed at year end, but students wrongly concluded that **no disclosure** was needed. Its communication to employees after the year end was a **material non-adjusting event** requiring disclosure.\n- **Spring 2026 Q7(iii):** a **warranty extension announced in February 2026** was treated as adjusting. It was **non-adjusting**: only disclosure, if material.\n- **Autumn 2021 Q8(i):** an **additional penalty** was concluded to be adjusting when it was not.",
+      "source_ids": [
+        "R2",
+        "R25",
+        "R23"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Dividends and share issues after the reporting period",
+      "content": "**Dividends**\n\n- Dividends to ordinary shareholders **declared after** the reporting period are **not** a liability at the year end, because there is no present obligation at that date.\n- They are **disclosed** in the notes.\n- **Spring 2025 Q6(ii)** (one of the two weakest MCQs) listed items not recognised in the statements, including dividends proposed or declared after the year end but before authorisation.\n\n**Dividends declared before the year end** are a liability at the year end (for a subsidiary's dividend declared but unrecorded, see T03 and Autumn 2026 Q8).\n\n**Bonus and share issues**\n\n- A share issue, rights issue or bonus issue after the year end is a **non-adjusting** event for the statement of financial position: share capital at the year end is not changed.\n- **EPS is different.** If the number of shares changes because of a **bonus issue, share split or consolidation after the year end but before authorisation**, basic and diluted EPS for **all periods presented** are calculated on the **new** number of shares (IAS 33). **Autumn 2026 Q4:** students left out a bonus issue made after the year end; it had to be included retrospectively in EPS.\n- A share issue for cash after the year end does not change EPS, but is disclosed if material.\n\n**Example:** year end 31 December 2026; statements authorised on 10 March 2027.\n\n| Event | Date | Treatment |\n|---|---|---|\n| Final dividend of Rs. 5 per share declared | 20 February 2027 | Disclose; no liability |\n| 1-for-5 bonus issue | 15 February 2027 | Share capital unchanged at 31 December; EPS restated for all periods |\n| Rights issue at market price | 25 March 2027 | After authorisation; outside IAS 10 |",
+      "source_ids": [
+        "R2",
+        "R19",
+        "R25"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Applying IAS 10 with other standards",
+      "content": "IAS 10 is usually tested **together with** IAS 37, IAS 2, IFRS 9, IAS 12 and IAS 33 in discussion questions.\n\n| Situation after year end | Link | Treatment |\n|---|---|---|\n| Court decision confirms an obligation at year end | IAS 37 | Adjust: recognise or remeasure the provision |\n| New information on a claim filed before year end | IAS 37 | Adjust the estimate (best estimate at year end) |\n| Customer goes bankrupt | IFRS 9 | Adjust the loss allowance if the difficulty existed at year end |\n| Inventory sold below cost | IAS 2 | Adjust to NRV at year end |\n| Patent infringement discovered after year end, design defect existing at year end | IAS 37 / IAS 2 | Adjust if it confirms a condition at year end (Autumn 2025 Q5) |\n| Restructuring announced after year end | IAS 37 | Non-adjusting: no provision, disclose |\n| Fire destroys a warehouse | IAS 16 | Non-adjusting: disclose; consider going concern |\n| Tax rate change enacted after year end | IAS 12 | Non-adjusting: disclose effect |\n| Bonus issue after year end | IAS 33 | Restate EPS |\n\n**Autumn 2025 Q5 (8 marks):** a patent claim was received **before** the year end. In July (before authorisation) the internal team thought losing was 30% likely; in August (after authorisation) external advice said losing was likely. The examiners stressed: use only information available before the authorisation date for part (a); discuss inventory valuation of the affected product; and do not provide for employee terminations planned after the year end.\n\n**Autumn 2019 Q7(iii):** the need for an **NRV adjustment** on closing inventory was not discussed, and the cost to fulfil a contract was miscalculated.\n\n**Approach:** for each event, (1) date it, (2) decide whether the condition existed at year end, (3) state adjusting or non-adjusting, (4) give the accounting and amounts, (5) state disclosures.",
+      "source_ids": [
+        "R2",
+        "R21",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Disclosure and exam technique",
+      "content": "**Required disclosures under IAS 10**\n\n1. The **date of authorisation** for issue and **who** authorised it; whether anyone can amend the statements after issue.\n2. **Updating disclosures** about conditions at the year end: if information received after the year end relates to conditions existing at the year end, update the disclosures (for example, about a contingent liability) even if no amounts change.\n3. For **material non-adjusting events**: the **nature** of the event and an **estimate of the financial effect** (or a statement that no estimate can be made).\n\n**Writing a strong answer**\n\n- Start each point with the **date** of the event and the **year end**.\n- Use the language of the standard: \"provides evidence of conditions that existed at the reporting date\" or \"indicates conditions that arose after the reporting date\".\n- Give the **amount** of any adjustment and the **journal entry** where asked.\n- For non-adjusting events, write the disclosure: nature and estimated effect.\n\n**Examiners' repeated criticism.** Students know the broad conclusion but do not **explain the basis** for it (Spring 2026 Q7). Spring 2025 Q7: many showed familiarity with the principles but did not communicate them in a structured way, did not apply them to the facts and did not refer to the standards. **Spring 2020 Q8:** students quoted text from the standards without applying it, writing \"if it is an adjusting event, it should be adjusted\" instead of reaching their own conclusion.\n\n**Testing level:** C.5 is a **T1** outcome (up to 8 marks per topic per attempt), but IAS 10 often appears inside larger IAS 37 questions (13–16 marks) and in MCQs.",
+      "source_ids": [
+        "R2",
+        "R19",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Events after the reporting period",
+      "definition": "Events between the end of the reporting period and the date the financial statements are authorised for issue."
+    },
+    {
+      "term": "Adjusting event",
+      "definition": "An event that provides evidence of conditions that existed at the end of the reporting period."
+    },
+    {
+      "term": "Non-adjusting event",
+      "definition": "An event that indicates conditions that arose after the reporting period."
+    },
+    {
+      "term": "Date of authorisation",
+      "definition": "The date the financial statements are approved for issue, usually by the board."
+    },
+    {
+      "term": "Going concern exception",
+      "definition": "If management decides after the year end to liquidate or stop trading, the going concern basis is not used."
+    },
+    {
+      "term": "Updating disclosures",
+      "definition": "Revising disclosures for new information about conditions that existed at the reporting date."
+    },
+    {
+      "term": "Net realisable value",
+      "definition": "Estimated selling price less estimated costs to complete and sell; evidenced by sales after the year end."
+    },
+    {
+      "term": "Dividends declared after year end",
+      "definition": "Not a liability at the year end; disclosed in the notes."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Decision test",
+      "content": "Did the condition exist at the reporting date?\nYes → adjusting: change amounts\nNo → non-adjusting: disclose nature and estimated effect if material\nGoing concern no longer appropriate → change basis",
+      "when_to_use": "Every IAS 10 question."
+    },
+    {
+      "name": "Period covered",
+      "content": "Reporting date → date of authorisation by the board (not the AGM)",
+      "when_to_use": "Deciding whether IAS 10 applies."
+    },
+    {
+      "name": "Common adjusting events",
+      "content": "Court settlement of existing case • customer bankruptcy • inventory sold below cost • final cost/proceeds of assets • bonus determination • fraud or error discovered",
+      "when_to_use": "Quick recall."
+    },
+    {
+      "name": "Common non-adjusting events",
+      "content": "Fall in investment values • fire/flood • business combination • restructuring announcement • share issues • large FX moves • new tax rates • dividends declared",
+      "when_to_use": "Quick recall."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Mubarak Limited's year end is 31 December 2026; its statements will be authorised on 15 March 2027. Classify each event: (a) on 20 January 2027 a major customer owing Rs. 8 million at year end went into liquidation; (b) on 5 February 2027 a fire destroyed a warehouse; (c) on 1 March 2027 the board declared a final dividend; (d) on 25 March 2027 the company issued new shares.",
+      "solution_steps": [
+        "(a) Adjusting: the customer's financial difficulty existed at year end; increase the loss allowance on the receivable.",
+        "(b) Non-adjusting: the fire happened after year end; disclose the nature and estimated loss if material, and consider going concern.",
+        "(c) Non-adjusting: no obligation at year end; disclose the dividend, no liability.",
+        "(d) After the authorisation date (15 March 2027), so outside IAS 10; no adjustment or IAS 10 disclosure."
+      ],
+      "final_answer": "(a) Adjusting; (b) non-adjusting, disclose; (c) non-adjusting, disclose dividend; (d) outside the IAS 10 period.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Nasir Garments Limited (year end 30 June 2026; authorised 15 September 2026):\n(i) Inventory of a fashion line costing Rs. 18 million was sold in August 2026 for Rs. 14 million, with selling costs of Rs. 1 million. The goods were already out of fashion at 30 June.\n(ii) A receivable of Rs. 6 million at 30 June (loss allowance Rs. 0.3 million) was settled in August for Rs. 2.4 million as the customer had been in financial difficulty since May 2026.\n(iii) On 10 July 2026 the market value of an equity investment at FVTPL fell from Rs. 25 million (30 June) to Rs. 19 million.\nExplain the treatment and give any adjusting journals.",
+      "solution_steps": [
+        "(i) Adjusting: the sale gives evidence of NRV at year end. NRV = 14 − 1 = 13; cost 18 → write down 5. Journal: Dr Cost of sales 5; Cr Inventory 5.",
+        "(ii) Adjusting: the difficulty existed at year end. Expected loss = 6 − 2.4 = 3.6; existing allowance 0.3 → increase 3.3. Journal: Dr Impairment loss 3.3; Cr Loss allowance 3.3.",
+        "(iii) Non-adjusting: the fall reflects conditions after year end. Keep the investment at 25 (fair value at 30 June); disclose the fall of 6 if material.",
+        "Effect on 2026 profit: −5 − 3.3 = −8.3.",
+        "Second check: inventory 18 − 5 = 13 = NRV ✓; receivable 6 − 3.6 = 2.4 = amount received ✓."
+      ],
+      "final_answer": "Adjust inventory down by Rs. 5m and increase the loss allowance by Rs. 3.3m (profit reduced by Rs. 8.3m); disclose the Rs. 6m fall in the investment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Today is 20 February 2027. Qureshi Chemicals Limited's statements for the year ended 31 December 2026 will be authorised on 28 February 2027. Discuss:\n(i) On 10 January 2027 the company found that an accountant had overstated December 2026 sales by Rs. 12 million through fictitious invoices.\n(ii) On 1 February 2027 the government enacted a cut in the corporate tax rate from 30% to 28% for 2027 onwards. Net taxable temporary differences at year end are Rs. 200 million.\n(iii) On 5 February 2027 a court ruled against the company in a case brought in 2025; damages are Rs. 18 million. At year end the company had disclosed a contingent liability, believing loss was only possible.\n(iv) On 15 February 2027 the board declared a dividend of Rs. 40 million and approved a 1-for-4 bonus issue to be made on 25 February 2027. Basic EPS was calculated as Rs. 10.",
+      "solution_steps": [
+        "(i) Adjusting: discovery of fraud showing the statements are wrong. Reverse the fictitious sales: Dr Revenue 12; Cr Receivables 12. Consider other controls and related tax.",
+        "(ii) Non-adjusting: the rate was enacted after year end. Measure deferred tax at 30% (DTL 60). Disclose the change and its estimated effect: 200 × 2% = Rs. 4 million reduction in the DTL in 2027.",
+        "(iii) Adjusting: the ruling confirms a present obligation from a past event (the dispute existed at year end). Recognise a provision: Dr Legal expense 18; Cr Provision 18, and remove the contingent liability disclosure.",
+        "(iv) Dividend: non-adjusting; disclose Rs. 40 million, no liability. Bonus issue: share capital at 31 December unchanged, but it happens before authorisation, so EPS for 2026 and the comparative is restated on the increased number of shares: 10 ÷ 1.25 = Rs. 8.",
+        "Overall profit effect: −12 (revenue) − 18 (provision) = −30 before tax effects."
+      ],
+      "final_answer": "(i) Adjust (reverse Rs. 12m sales); (ii) disclose the rate change (Rs. 4m effect), keep 30%; (iii) recognise an Rs. 18m provision; (iv) disclose the dividend; restate EPS to Rs. 8 for the bonus issue.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating every event after the year end as adjusting.",
+      "correct_way": "Adjust only for evidence of conditions that existed at the reporting date."
+    },
+    {
+      "mistake": "Recognising dividends declared after year end as liabilities.",
+      "correct_way": "Disclose them; there was no obligation at year end."
+    },
+    {
+      "mistake": "Concluding no disclosure is needed when no provision is made.",
+      "correct_way": "Material non-adjusting events must be disclosed (nature and estimated effect)."
+    },
+    {
+      "mistake": "Using information that arose after the authorisation date.",
+      "correct_way": "Only events up to the authorisation date are considered."
+    },
+    {
+      "mistake": "Measuring deferred tax at a rate enacted after year end.",
+      "correct_way": "Use rates enacted or substantively enacted at the year end; disclose later changes."
+    },
+    {
+      "mistake": "Ignoring a bonus issue after year end in EPS.",
+      "correct_way": "Restate EPS for all periods presented if it occurs before authorisation."
+    }
+  ],
+  "exam_tips": [
+    "Put the year end and authorisation date at the top of your answer.",
+    "Use the standard's phrases: 'evidence of conditions that existed' or 'conditions arising after'.",
+    "Give amounts and journals for adjusting events, and the disclosure wording for non-adjusting ones.",
+    "Always consider the going concern exception for very large post-year-end losses."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "IAS 10 covers events between the reporting date and:",
+      "options": [
+        "The date of the annual general meeting",
+        "The date the statements are authorised for issue",
+        "The date on which the next quarter ends",
+        "The date the company's tax return is filed"
+      ],
+      "answer": 1,
+      "explanation": "The period ends on the date of authorisation, normally by the board.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which is an adjusting event?",
+      "options": [
+        "A catastrophic fire destroying a major production factory after the reporting period",
+        "A sudden and sustained fall in equity share market prices after the reporting period",
+        "Bankruptcy after year end of a customer that was in difficulty at year end",
+        "The successful public issue of new ordinary shares after the reporting period"
+      ],
+      "answer": 2,
+      "explanation": "The bankruptcy provides evidence about a receivable at year end.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A dividend declared after the year end but before authorisation is:",
+      "options": [
+        "Disclosed in the notes",
+        "Recognised as a liability",
+        "Deducted from retained earnings at year end",
+        "Ignored"
+      ],
+      "answer": 0,
+      "explanation": "There is no present obligation at year end, so it is only disclosed.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A major acquisition of another company after the year end is:",
+      "options": [
+        "An adjusting event requiring immediate recognition in the current financial statements",
+        "An event completely outside the scope and application guidance of IAS 10",
+        "A valid reason to restate all comparative financial statements for prior periods",
+        "A non-adjusting event requiring appropriate disclosure if deemed significant"
+      ],
+      "answer": 3,
+      "explanation": "It reflects conditions after the year end; disclose nature and effect.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Inventory costing Rs. 10 million at year end is sold after year end for Rs. 8.5 million with selling costs of Rs. 0.5 million. The year-end inventory should be:",
+      "options": [
+        "Rs. 8.0 million",
+        "Rs. 10.0 million",
+        "Rs. 8.5 million",
+        "Rs. 9.5 million"
+      ],
+      "answer": 0,
+      "explanation": "Adjusting event: NRV = 8.5 − 0.5 = 8.0, below cost.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A warranty extension for products already sold is announced two months after the year end. It is:",
+      "options": [
+        "Adjusting, so increase the warranty provision",
+        "Non-adjusting; disclose if material",
+        "A change in accounting policy",
+        "A correction of an error"
+      ],
+      "answer": 1,
+      "explanation": "The decision was made after year end, so it is non-adjusting (Spring 2026 Q7(iii)).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A board decided before year end to close a division but announced it only after year end. At year end the entity should:",
+      "options": [
+        "Recognise a restructuring provision",
+        "Adjust the asset values to nil",
+        "Disclose the closure as a non-adjusting event, with no provision",
+        "Ignore it"
+      ],
+      "answer": 2,
+      "explanation": "No constructive obligation at year end; the later announcement is a non-adjusting event to disclose.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A new tax rate is enacted two weeks after the year end. Deferred tax at year end is measured at:",
+      "options": [
+        "The newly enacted tax rate applicable to future temporary differences",
+        "The rate enacted or substantively enacted at year end, with disclosure of the change",
+        "The arithmetic average of the old rate and the newly enacted rate",
+        "Nil until the new tax rate officially applies to the upcoming financial period"
+      ],
+      "answer": 1,
+      "explanation": "Rates enacted after year end are a non-adjusting event.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "After year end, management decides to liquidate the company. The financial statements should:",
+      "options": [
+        "Still use the going concern basis, with disclosure",
+        "Be prepared on the going concern basis next year only",
+        "Show the decision only in the directors' report",
+        "Not be prepared on a going concern basis"
+      ],
+      "answer": 3,
+      "explanation": "IAS 10 does not allow the going concern basis if liquidation is intended.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A 1-for-1 bonus issue is made after year end but before authorisation. Which statement is correct?",
+      "options": [
+        "EPS for all periods presented is based on the new number of shares",
+        "Share capital reported at year end is increased by the bonus issue",
+        "Neither share capital nor the reported earnings per share is affected",
+        "Only next year's earnings per share calculation is affected by the issue"
+      ],
+      "answer": 0,
+      "explanation": "Share capital is unchanged at year end, but IAS 33 requires EPS to be restated.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A court case begun in 2025 is decided against the entity after year end. At year end the entity had disclosed a contingent liability. The correct treatment is to:",
+      "options": [
+        "Maintain the existing note disclosure only without recording any financial adjustment",
+        "Defer the recognition of the financial loss and process it inside the following accounting period",
+        "Recognise a provision at year end, because the ruling confirms an obligation that existed",
+        "Treat it as a non-adjusting event due to the final verdict being delivered after year end"
+      ],
+      "answer": 2,
+      "explanation": "The ruling is evidence of a present obligation at year end: an adjusting event.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which is a non-adjusting event?",
+      "options": [
+        "Discovery of a fraud that overstated year-end receivables",
+        "Determination after year end of a bonus the entity was obliged to pay at year end",
+        "Receipt of final invoice for an asset bought before year end",
+        "A significant guarantee given after year end"
+      ],
+      "answer": 3,
+      "explanation": "Entering into significant commitments or guarantees after year end reflects new conditions.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Distinguish between adjusting and non-adjusting events after the reporting period, giving two examples of each and the required treatment.",
+      "model_answer": "1. **Adjusting events** provide evidence of conditions that **existed at the reporting date**.\n2. Treatment: **adjust** the amounts in the financial statements.\n3. Examples: settlement of a court case that existed at year end; bankruptcy of a customer in difficulty at year end; sale of inventory below cost (NRV evidence); discovery of fraud or error.\n4. **Non-adjusting events** indicate conditions that **arose after** the reporting date.\n5. Treatment: **do not adjust**; disclose the nature and estimated financial effect if material.\n6. Examples: fire or flood after year end; fall in market value of investments; major acquisition; dividends declared after year end.",
+      "marking_points": [
+        {
+          "point": "Adjusting definition",
+          "marks": 1
+        },
+        {
+          "point": "Adjusting treatment",
+          "marks": 1
+        },
+        {
+          "point": "Adjusting examples",
+          "marks": 1
+        },
+        {
+          "point": "Non-adjusting definition",
+          "marks": 1
+        },
+        {
+          "point": "Non-adjusting treatment",
+          "marks": 1
+        },
+        {
+          "point": "Non-adjusting examples",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Today is 20 August 2026. Ravi Motors Limited's statements for the year ended 30 June 2026 will be authorised on 31 August 2026. Discuss each matter:\n(i) On 15 July 2026 a dealer who owed Rs. 9 million at year end was declared bankrupt; its problems began in April 2026. Recovery is expected to be 20%.\n(ii) On 1 August 2026 floods damaged inventory costing Rs. 15 million, all bought in July 2026.\n(iii) On 12 August 2026 the company agreed to pay Rs. 7 million to settle a supplier's claim made in March 2026; at year end it had recognised a provision of Rs. 10 million.\n(iv) On 18 August 2026 the board proposed a final dividend of Rs. 25 million.",
+      "model_answer": "**(i)** 1. Adjusting: the dealer's difficulty existed at year end.\n2. Expected loss = 9 × 80% = **Rs. 7.2 million**; increase the loss allowance (less any existing allowance).\n\n**(ii)** 3. Non-adjusting: the floods occurred after year end and the inventory was bought after year end.\n4. Disclose the nature and estimated loss of **Rs. 15 million** (less insurance), if material; consider going concern if severe.\n\n**(iii)** 5. Adjusting: the settlement gives evidence of the obligation at year end.\n6. Reduce the provision from 10 to **7**: Dr Provision 3; Cr Expense 3.\n\n**(iv)** 7. Non-adjusting: no obligation at 30 June.\n8. **Disclose** the proposed dividend of Rs. 25 million; no liability.",
+      "marking_points": [
+        {
+          "point": "(i) Adjusting",
+          "marks": 1
+        },
+        {
+          "point": "(i) Amount",
+          "marks": 1
+        },
+        {
+          "point": "(ii) Non-adjusting",
+          "marks": 1
+        },
+        {
+          "point": "(ii) Disclosure",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Adjusting",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Adjustment",
+          "marks": 1
+        },
+        {
+          "point": "(iv) Non-adjusting",
+          "marks": 1
+        },
+        {
+          "point": "(iv) Disclosure",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the disclosure requirements of IAS 10, including the going concern exception and updating disclosures.",
+      "model_answer": "1. Disclose the **date of authorisation** for issue and **who** authorised it.\n2. If owners or others can **amend** the statements after issue, disclose that fact.\n3. **Updating disclosures:** information received after year end about conditions that existed at year end is used to update related disclosures (for example a contingent liability), even if amounts are unchanged.\n4. For each **material non-adjusting event**, disclose its **nature**.\n5. Also disclose an **estimate of its financial effect**, or a statement that it cannot be estimated.\n6. **Going concern:** if management decides after year end to liquidate or stop trading, or has no realistic alternative, the statements are not prepared on a going concern basis, with disclosure of the basis used.",
+      "marking_points": [
+        {
+          "point": "Authorisation date and who",
+          "marks": 1
+        },
+        {
+          "point": "Power to amend",
+          "marks": 1
+        },
+        {
+          "point": "Updating disclosures",
+          "marks": 1
+        },
+        {
+          "point": "Nature of non-adjusting events",
+          "marks": 1
+        },
+        {
+          "point": "Financial effect",
+          "marks": 1
+        },
+        {
+          "point": "Going concern exception",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "How do I tell an adjusting event from a non-adjusting event?",
+    "What date does the IAS 10 period end on?",
+    "Are dividends declared after the year end a liability?",
+    "Is a fall in share prices after year end adjusting?",
+    "What if a customer goes bankrupt after the year end?",
+    "Does a bonus issue after year end affect EPS?",
+    "What if management decides to liquidate after the year end?",
+    "What do I disclose for a non-adjusting event?",
+    "How do I use 'today's date' in a question?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6",
+      "marks": 8,
+      "what_was_tested": "Includes a closure communicated after year end: no provision, but disclosure as a material non-adjusting event (see T15); 42% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Includes a bonus issue after the reporting date requiring retrospective EPS restatement (see T06); 63% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "Revised best estimate known before authorisation (adjusting) and a warranty extension announced in February 2026 (non-adjusting) (see T15); 35% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Patent infringement claim: events after the reporting date before and after the authorisation date (31 July 2025); termination plan after year end; inventory valuation; 47% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: items not recognised in the statements, including dividends declared after year end (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "Factory accident matters discussed in the context of IFRSs including events after the reporting period (today's date 28 February 2025) (see T15); 52% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7",
+      "marks": 16,
+      "what_was_tested": "Discuss matters under relevant IFRSs at today's date of 1 September 2024 (IAS 10, IAS 37, IFRS 3); 23% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Provision based on correspondence dated after year end (29 February 2024), today's date 1 March 2024 (see T15); 12% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q7",
+      "marks": 13,
+      "what_was_tested": "Effect of matters on statements with today's date 1 September 2023; 54% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(x)",
+      "marks": 1,
+      "what_was_tested": "MCQ: choose two adjusting events",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Comment on management's views with today's date 31 August 2022 (IAS 21 advance; onerous contract); 37% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(v)",
+      "marks": 2,
+      "what_was_tested": "MCQ: choose two non-adjusting events",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q8",
+      "marks": null,
+      "what_was_tested": "Additional penalty wrongly concluded to be adjusting; rework cost; avoidable modification cost",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q8",
+      "marks": null,
+      "what_was_tested": "IAS 10 discussion; students quoted the standard without forming a conclusion",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q7",
+      "marks": null,
+      "what_was_tested": "NRV adjustment for closing inventory and onerous contract cost",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R24",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R25",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Spring 2022 Q6(v) carried 2 marks according to the paper's mark tokens.",
+    "Comment-only sessions (Autumn 2019 to Autumn 2021): marks are null.",
+    "IAS 2 and IAS 16 are not in the CAF 6 knowledge list; they are mentioned only as links in IAS 10 scenarios.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

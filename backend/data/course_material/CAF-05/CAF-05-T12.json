@@ -1,0 +1,554 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T12",
+  "order": 12,
+  "section": "B",
+  "title": "Target costing",
+  "standards": [
+    "Target costing"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "B.b.1 (P1/T2): Apply the target costing tools to given scenarios"
+  ],
+  "summary": "This chapter covers target costing: comparison with cost-plus, the process, estimating cost per good unit (rejects, idle labour, specific fixed costs), closing the cost gap through value engineering and other methods, kaizen costing, benefits and problems, and exam layout.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What target costing is",
+      "content": "**Target costing** starts from the **price the market will pay** and works backwards to the cost the company must achieve:\n\n**Target cost = Target selling price − Target profit**\n\nThe syllabus requires students to **apply target costing tools to given scenarios** (B.b.1).\n\n**Traditional cost-plus versus target costing**\n\n| Cost-plus | Target costing |\n|---|---|\n| Cost → add markup → price | Market price → deduct profit → allowable cost |\n| Cost is taken as given | Cost must be managed down to the target |\n| Applied after design | Applied **before** and during design |\n| Internal focus | Market and customer focus |\n\n**Why target costing?** Most of a product's costs (often said to be the large majority) are **committed at the design stage**, through choice of materials, number of parts and production method. Once production starts, there is little room to cut costs. Target costing forces cost reduction into the design stage.\n\n**Where it is used:** competitive markets with short product lives where price is set by the market: electronics, cars, consumer goods, household appliances.\n\n**Margin versus markup**\n\n- Target profit 20% of **price**: target cost = price × 80%.\n- Target markup 20% on **cost**: target cost = price ÷ 1.20.\n\nReading which one the question gives is essential.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The target costing process",
+      "content": "**Steps**\n\n1. **Market research:** identify the features customers want and the price they will pay (target price), considering competitors.\n2. **Set the target profit** (based on the company's required return or margin).\n3. **Calculate the target cost** = target price − target profit.\n4. **Estimate the current cost** of the proposed design.\n5. **Find the cost gap** = estimated cost − target cost.\n6. **Close the gap** through value engineering, process improvements and supplier negotiations.\n7. If the gap cannot be closed, **redesign, reprice, or drop** the product.\n8. After launch, continue reducing cost (**kaizen costing**).\n\n**Cross-functional teams.** Target costing involves design engineers, production, purchasing, marketing and accountants together, and often suppliers.\n\n**Cost gap example:** target price Rs. 5,000; required margin 20% of price → target cost Rs. 4,000. Estimated cost Rs. 4,350 → **cost gap Rs. 350 per unit**.\n\n**Value engineering** examines each component and function: Can a part be removed? Can a cheaper material do the job? Can components be standardised across products? Can assembly be simplified?\n\n**Value analysis** applies similar thinking to existing products.\n\n**Functional analysis:** customers pay for **functions** (for example \"keeps food cold\"), not parts; resources are directed to functions customers value most.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Estimating the product cost",
+      "content": "The **estimated cost** must include every cost the new product will cause per unit.\n\n**Components**\n\n| Cost | Points to watch |\n|---|---|\n| Direct material | Quantity per good unit, allowing for **wastage and rejects** |\n| Direct labour | Hours per unit × rate; include **learning effects** if relevant |\n| Variable overheads | Usually per labour or machine hour |\n| Product-specific fixed costs | Spread over expected volume (design, tooling, marketing) |\n| Idle labour | Only the **extra** cost caused, if workers are paid anyway |\n\n**Rejected units.** If 4% of units are rejected at the end of production, each good unit carries the cost of 1 ÷ 0.96 units. Material, labour and variable overheads per good unit all rise.\n\n**Autumn 2024 Q4 (10 marks, 31% pass):** a cost gap for a new product. Examiners said:\n\n- raw material cost did not include the cost incurred on **rejected units**;\n- idle labour was costed at 90% of the normal rate, although the company already paid 90% to idle workers, so the **relevant** cost was only the extra **10%**;\n- idle hours were taken as 12.5% of hours **used** instead of 12.5% of total hours **available**;\n- **fixed overheads** were included in the net increase in profit.\n\n**Relevant versus full cost.** For a launch decision, use costs that change because of the product. Some companies use full cost for target costing to make sure long-run prices cover all costs; read the question.",
+      "source_ids": [
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Closing the cost gap",
+      "content": "**Methods of closing the gap**\n\n1. **Value engineering / redesign:** fewer components, standard parts, simpler assembly.\n2. **Cheaper materials or suppliers:** negotiate prices, longer contracts, local sourcing; involve suppliers in design.\n3. **Reduce waste and rejects:** better quality control, staff training.\n4. **Improve labour efficiency:** better methods, automation, learning curve gains.\n5. **Reduce overheads:** fewer set-ups, shared facilities, outsourcing non-core activities.\n6. **Remove features** customers do not value.\n7. **Increase volume** to spread fixed costs (if the market allows).\n\n**Things that do not close a cost gap:** raising the price above what the market accepts, or simply cutting the target profit, both defeat the purpose.\n\n**Spring 2022 Q2 (7 marks, 35% pass):** part (a) required target profit and target cost where the target margin of 14% applied to the company's **two** products together; most examinees ignored the second product's sales and variable costs. In part (b), many discussed ways of **increasing sales revenue**, which was irrelevant to closing a **cost** gap.\n\n**Supplier involvement.** Bringing key suppliers into design early lets them suggest cheaper components or packaging and commit to prices in return for volume.\n\n**Kaizen costing** sets continuous small reduction targets after launch (for example 2% a year), sustaining competitiveness as prices fall over the product's life.",
+      "source_ids": [
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Benefits and problems",
+      "content": "**Benefits**\n\n- **Customer focus:** product features and price reflect market needs.\n- **Early cost control:** costs are tackled when most are committed (design).\n- **Teamwork:** encourages cooperation between departments and with suppliers.\n- **Faster launch** of products that are profitable from the start.\n- Supports **competitive pricing** and market share.\n\n**Problems**\n\n- Needs accurate **market information** on price and features.\n- **Cost estimates** for new designs are uncertain.\n- Pressure to meet targets may cause **quality cuts** or demotivate staff if targets are unachievable.\n- Long design phases may **delay launch**.\n- Difficult where products are unique or prices are not set by the market.\n- Requires cooperation from **suppliers**, who may resist price pressure.\n\n**Illustration of functional analysis.** For a mobile phone, customers may value battery life and camera quality highly but care little about the casing material. Spending can shift from an expensive metal casing to a better battery without lowering the price customers will pay.\n\n**Target costing in services.** Services (banking products, mobile packages, hospital procedures) can also use target costing, though costs are harder to trace because most are overheads and labour.\n\n**Links**\n\n- **Learning curve (T04):** labour cost per unit falls with volume; target costs may be met later in the product's life.\n- **ABC (T07):** identifies activities driving cost, useful in value engineering.\n- **Relevant costing (T16):** the incremental cost of launching the product.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique",
+      "content": "**Layout for a cost-gap question**\n\n| Step | Working |\n|---|---|\n| 1 | Target price per unit (from market data) |\n| 2 | Target profit (margin on price or markup on cost) |\n| 3 | Target cost = 1 − 2 |\n| 4 | Estimated cost per **good** unit: material, labour, overheads, specific fixed costs |\n| 5 | Cost gap = 4 − 3 (or \"no gap\" if negative) |\n| 6 | Suggestions to close the gap, tied to the scenario |\n\n**Checks**\n\n- Have rejects or wastage been included?\n- Are only **relevant** idle-labour costs included?\n- Have general fixed overheads been excluded where the question asks for incremental profit?\n- Is the target profit calculated on the right base (one product or all products)?\n\n**Writing suggestions.** Make each suggestion specific to the facts given: \"replace imported casing with a locally moulded part\" scores better than \"reduce material cost\".\n\n**Worked judgement.** Suppose the gap is Rs. 350 per unit and the team finds savings of Rs. 300. The company could accept a slightly lower margin for the launch period if learning effects or kaizen savings are expected to close the rest within a year; otherwise it should redesign further. Either way, the decision should be explicit, not hidden by optimistic estimates.\n\n**MCQ angles:** calculating target cost with margin or markup; cost gap; per good unit with rejects; identifying a valid method to close a gap; distinguishing target costing from cost-plus; kaizen costing.",
+      "source_ids": [
+        "R5",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Target cost",
+      "definition": "Target selling price less target profit; the maximum cost the product may have."
+    },
+    {
+      "term": "Target price",
+      "definition": "The price customers are expected to pay, based on market research."
+    },
+    {
+      "term": "Cost gap",
+      "definition": "Estimated cost minus target cost."
+    },
+    {
+      "term": "Value engineering",
+      "definition": "Redesigning a product to reduce cost without reducing the value to customers."
+    },
+    {
+      "term": "Value analysis",
+      "definition": "Examining existing products to remove unnecessary cost."
+    },
+    {
+      "term": "Functional analysis",
+      "definition": "Analysing the functions a product provides and what customers will pay for each."
+    },
+    {
+      "term": "Kaizen costing",
+      "definition": "Continuous small cost reductions after a product is launched."
+    },
+    {
+      "term": "Cost-plus pricing",
+      "definition": "Setting a price by adding a markup to cost."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Target cost",
+      "content": "Target cost = Target price − Target profit\nMargin: Target cost = Price × (1 − margin %)\nMarkup: Target cost = Price ÷ (1 + markup %)",
+      "when_to_use": "All target costing questions."
+    },
+    {
+      "name": "Cost gap",
+      "content": "Cost gap = Estimated cost − Target cost",
+      "when_to_use": "Gap analysis."
+    },
+    {
+      "name": "Cost per good unit",
+      "content": "Cost per good unit = Cost per unit made ÷ (1 − reject %)",
+      "when_to_use": "Rejects at end of production."
+    },
+    {
+      "name": "Relevant idle labour",
+      "content": "Relevant cost = Hours × Rate × (1 − proportion already paid when idle)",
+      "when_to_use": "Using idle workers."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Nauman Electronics Limited plans a smart kettle. Research shows customers will pay Rs. 5,000. The company requires a profit of 20% of the selling price. The current design is estimated to cost Rs. 4,350.\nCalculate the target cost and the cost gap. What would the target cost be if the requirement were a 20% markup on cost?",
+      "solution_steps": [
+        "Target profit = 20% × Rs. 5,000 = Rs. 1,000; target cost = Rs. 5,000 − Rs. 1,000 = Rs. 4,000.",
+        "Cost gap = Rs. 4,350 − Rs. 4,000 = Rs. 350 per unit.",
+        "With a 20% markup on cost: target cost = Rs. 5,000 ÷ 1.20 = Rs. 4,166.67; gap = Rs. 4,350 − Rs. 4,166.67 = Rs. 183.33 per unit."
+      ],
+      "final_answer": "Target cost Rs. 4,000; gap Rs. 350 (Rs. 183.33 on a markup basis).",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Fawad Home Appliances Limited's new iron has a target price of Rs. 3,200 and a target margin of 25% on price. Estimated data per unit made: material Rs. 1,200; labour 2 hours at Rs. 500 per hour; variable overheads Rs. 150 per labour hour. 4% of units made are rejected at final inspection and have no value. Product-specific fixed costs are Rs. 3,000,000 a year for 20,000 good units.\nCalculate the estimated cost per good unit and the cost gap.",
+      "solution_steps": [
+        "Target cost = Rs. 3,200 × 75% = Rs. 2,400 per unit.",
+        "Material per good unit = Rs. 1,200 ÷ 0.96 = Rs. 1,250.",
+        "Labour per good unit = 2 hours × Rs. 500 ÷ 0.96 = Rs. 1,041.67.",
+        "Variable overheads per good unit = 2 hours × Rs. 150 ÷ 0.96 = Rs. 312.50.",
+        "Fixed per good unit = Rs. 3,000,000 ÷ 20,000 units = Rs. 150.",
+        "Estimated cost = Rs. 1,250 + Rs. 1,041.67 + Rs. 312.50 + Rs. 150 = Rs. 2,754.17 per unit.",
+        "Cost gap = Rs. 2,754.17 − Rs. 2,400 = Rs. 354.17 per unit (about Rs. 7.08 million a year on 20,000 units)."
+      ],
+      "final_answer": "Estimated cost Rs. 2,754.17; gap Rs. 354.17 per unit.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Continuing E2, the team proposes: (i) a local supplier will supply material at Rs. 1,100 per unit made; (ii) a redesign cuts labour time by 20%; (iii) better quality control reduces rejects to 2%. Fixed costs are unchanged.\nCalculate the revised cost per good unit, state whether the gap is closed, and give the revised margin.",
+      "solution_steps": [
+        "Labour hours per unit made = 2 hours × 80% = 1.6 hours.",
+        "Material per good unit = Rs. 1,100 ÷ 0.98 = Rs. 1,122.45.",
+        "Labour per good unit = 1.6 hours × Rs. 500 ÷ 0.98 = Rs. 816.33.",
+        "Variable overheads per good unit = 1.6 hours × Rs. 150 ÷ 0.98 = Rs. 244.90.",
+        "Fixed per good unit = Rs. 150 (unchanged).",
+        "Revised cost = Rs. 1,122.45 + Rs. 816.33 + Rs. 244.90 + Rs. 150 = Rs. 2,333.68 per unit, below the target of Rs. 2,400: gap closed with Rs. 66.32 to spare.",
+        "Revised margin = (Rs. 3,200 − Rs. 2,333.68) ÷ Rs. 3,200 = 27.07% of price.",
+        "Caution: quality and supplier reliability must be confirmed before relying on these savings."
+      ],
+      "final_answer": "Revised cost Rs. 2,333.68; gap closed; margin 27.07%.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Confusing margin on price with markup on cost.",
+      "correct_way": "Margin: price × (1 − m); markup: price ÷ (1 + m)."
+    },
+    {
+      "mistake": "Ignoring rejected units in the estimated cost.",
+      "correct_way": "Divide costs per unit made by the good-unit proportion."
+    },
+    {
+      "mistake": "Charging full idle-labour cost when workers are already paid.",
+      "correct_way": "Include only the extra cost actually caused."
+    },
+    {
+      "mistake": "Suggesting price increases or sales growth to close a cost gap.",
+      "correct_way": "Suggest ways to reduce cost."
+    },
+    {
+      "mistake": "Including general fixed overheads in incremental profit.",
+      "correct_way": "Include only costs that change because of the product."
+    },
+    {
+      "mistake": "Giving generic suggestions.",
+      "correct_way": "Tie suggestions to the scenario's facts."
+    }
+  ],
+  "exam_tips": [
+    "Write the target cost formula with the right margin basis first.",
+    "Show the estimated cost per good unit line by line.",
+    "State the gap clearly, per unit and in total.",
+    "Give specific, scenario-based ideas to close the gap."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Target cost is calculated as:",
+      "options": [
+        "Estimated cost plus a markup",
+        "Target price minus target profit",
+        "Standard cost minus variances",
+        "Market price plus selling costs"
+      ],
+      "answer": 1,
+      "explanation": "Target costing works back from the market price.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Value engineering aims to:",
+      "options": [
+        "Raise prices to market levels",
+        "Increase the number of features",
+        "Cut cost without losing value",
+        "Allocate overheads more fairly"
+      ],
+      "answer": 2,
+      "explanation": "Value engineering redesigns products to remove cost customers do not value.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Target price Rs. 8,000; required margin 25% of price. The target cost is:",
+      "options": [
+        "Rs. 6,000",
+        "Rs. 6,400",
+        "Rs. 10,000",
+        "Rs. 2,000"
+      ],
+      "answer": 0,
+      "explanation": "Rs. 8,000 × 75% = Rs. 6,000.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Continuous small cost reductions after a product's launch are known as:",
+      "options": [
+        "Value analysis",
+        "Activity-based costing",
+        "Cost-plus pricing",
+        "Kaizen costing"
+      ],
+      "answer": 3,
+      "explanation": "Kaizen costing targets ongoing reductions after launch.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Target price Rs. 6,000; required markup 20% on cost. The target cost is:",
+      "options": [
+        "Rs. 4,800",
+        "Rs. 5,000",
+        "Rs. 7,200",
+        "Rs. 5,200"
+      ],
+      "answer": 1,
+      "explanation": "Rs. 6,000 ÷ 1.20 = Rs. 5,000.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Cost per unit made is Rs. 1,940 and 3% of units are rejected with no value. Cost per good unit is:",
+      "options": [
+        "Rs. 1,881.80",
+        "Rs. 1,998.20",
+        "Rs. 2,000.00",
+        "Rs. 1,940.00"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 1,940 ÷ 0.97 = Rs. 2,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Idle workers are paid 80% of normal pay. Using 1,000 idle hours at Rs. 400 per hour on a new product has a relevant cost of:",
+      "options": [
+        "Rs. 400,000",
+        "Rs. 320,000",
+        "Rs. 240,000",
+        "Rs. 80,000"
+      ],
+      "answer": 3,
+      "explanation": "Only the extra 20% is incremental: 1,000 hours × Rs. 400 × 20% = Rs. 80,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Target cost Rs. 2,700; estimated cost Rs. 2,950. The cost gap is:",
+      "options": [
+        "Rs. 250 per unit",
+        "Rs. 2,700 per unit",
+        "Rs. 5,650 per unit",
+        "Rs. 295 per unit"
+      ],
+      "answer": 0,
+      "explanation": "Rs. 2,950 − Rs. 2,700 = Rs. 250.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which action does NOT close a cost gap?",
+      "options": [
+        "Using standard components",
+        "Raising price above market",
+        "Negotiating with suppliers",
+        "Reducing rejected units"
+      ],
+      "answer": 1,
+      "explanation": "The price is set by the market; raising it does not reduce cost.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Target costing is least suitable where:",
+      "options": [
+        "Markets are very competitive",
+        "Product lives are short",
+        "Products are unique and unpriced",
+        "Many costs fall in design"
+      ],
+      "answer": 2,
+      "explanation": "Without a market price there is no basis for a target price.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Labour of 1.5 hours per unit made at Rs. 600; 5% of units are rejected. Labour cost per good unit is:",
+      "options": [
+        "Rs. 900.00",
+        "Rs. 855.00",
+        "Rs. 945.00",
+        "Rs. 947.37"
+      ],
+      "answer": 3,
+      "explanation": "Rs. 900 ÷ 0.95 = Rs. 947.37; Rs. 945 wrongly adds 5% instead.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Most product costs are committed at which stage?",
+      "options": [
+        "Design of the product",
+        "Production of the product",
+        "Selling of the product",
+        "After-sales service"
+      ],
+      "answer": 0,
+      "explanation": "Design choices fix most later costs, which is why target costing acts early.",
+      "section_id": "S1"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Describe the steps in target costing.",
+      "model_answer": "1. Research the market to find the **target price** customers will pay for the desired features.\n2. Decide the **target profit** (margin or markup).\n3. Calculate the **target cost** = target price − target profit.\n4. Estimate the **current cost** of the proposed design.\n5. Identify the **cost gap** and close it through value engineering, supplier negotiation and process improvements.\n6. If the gap cannot be closed, redesign or abandon the product; after launch, continue reducing cost through **kaizen costing**.",
+      "marking_points": [
+        {
+          "point": "Target price",
+          "marks": 1
+        },
+        {
+          "point": "Target profit",
+          "marks": 1
+        },
+        {
+          "point": "Target cost",
+          "marks": 1
+        },
+        {
+          "point": "Estimated cost",
+          "marks": 1
+        },
+        {
+          "point": "Close gap",
+          "marks": 1
+        },
+        {
+          "point": "Abandon/kaizen",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Shazia Furniture Limited plans an office chair. Market price Rs. 18,000; required margin 20% of price. Estimated per chair made: fabric and frame Rs. 7,500; labour 4 hours at Rs. 700; variable overheads Rs. 250 per labour hour; 5% of chairs made are rejected (no value). Specific fixed costs: design and tooling Rs. 12,000,000 over expected sales of 8,000 good chairs. The labour will come from a department where 4,000 hours are idle and paid in full (more hours will need new workers at Rs. 700).\nCalculate the target cost, the estimated relevant cost per good chair, and the cost gap.",
+      "model_answer": "1. Target cost = Rs. 18,000 × 80% = **Rs. 14,400**.\n2. Chairs to make: 8,000 chairs ÷ 0.95 = **8,421 chairs**; labour hours: 8,421 chairs × 4 hours = **33,684 hours**.\n3. Material: 8,421 chairs × Rs. 7,500 = Rs. 63,157,895; per good chair = Rs. 7,500 ÷ 0.95 = **Rs. 7,894.74**.\n4. Labour: idle 4,000 hours cost nothing extra; paid hours = 29,684 hours × Rs. 700 = **Rs. 20,778,947**; per good chair **Rs. 2,597.37**.\n5. Variable overheads = 33,684 hours × Rs. 250 = Rs. 8,421,053; per good chair **Rs. 1,052.63**.\n6. Fixed = Rs. 12,000,000 ÷ 8,000 chairs = **Rs. 1,500**.\n7. Estimated relevant cost = Rs. 7,894.74 + Rs. 2,597.37 + Rs. 1,052.63 + Rs. 1,500 = **Rs. 13,044.74**.\n8. No cost gap: estimated cost is **Rs. 1,355.26 below** the target cost.",
+      "marking_points": [
+        {
+          "point": "Target cost",
+          "marks": 1
+        },
+        {
+          "point": "Units and hours",
+          "marks": 1
+        },
+        {
+          "point": "Material",
+          "marks": 1
+        },
+        {
+          "point": "Relevant labour",
+          "marks": 1
+        },
+        {
+          "point": "Overheads",
+          "marks": 1
+        },
+        {
+          "point": "Fixed",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        },
+        {
+          "point": "Gap conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Discuss three benefits and three problems of introducing target costing in a consumer electronics company.",
+      "model_answer": "1. Benefit: **customer focus**; features and price match what the market will pay.\n2. Benefit: **costs controlled at design**, when most are committed, rather than after launch.\n3. Benefit: **teamwork** between design, production, purchasing, marketing, accounting and suppliers.\n4. Problem: requires reliable **market and cost estimates**, which are uncertain for new technology.\n5. Problem: pressure to hit targets may lead to **quality cuts** or demotivation if targets are unrealistic.\n6. Problem: lengthy design iterations may **delay launch** in a fast-moving market.",
+      "marking_points": [
+        {
+          "point": "Benefit 1",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 2",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 3",
+          "marks": 1
+        },
+        {
+          "point": "Problem 1",
+          "marks": 1
+        },
+        {
+          "point": "Problem 2",
+          "marks": 1
+        },
+        {
+          "point": "Problem 3",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What is target costing?",
+    "How do I calculate the target cost with a margin or a markup?",
+    "What is a cost gap?",
+    "How can a company close a cost gap?",
+    "How do rejected units affect the estimated cost?",
+    "How do I treat idle labour in target costing?",
+    "What is value engineering?",
+    "What is kaizen costing?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q4",
+      "marks": 10,
+      "what_was_tested": "Target costing: cost gap for a new product with rejected units and partly paid idle labour; 31% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q2",
+      "marks": 7,
+      "what_was_tested": "Target costing: target profit and cost gap for a two-product company (3) and methods to close the gap (4); 35% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The statement that most costs are committed at the design stage is general knowledge; no source quantifying it was opened.",
+    "W2 rounds chairs to make to 8,421 for hours; per-chair figures use unrounded division.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed."
+  ]
+}

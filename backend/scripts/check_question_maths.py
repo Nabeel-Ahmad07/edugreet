@@ -26,7 +26,7 @@ from app.database import SessionLocal, upgrade_schema  # noqa: E402
 from app.models import PracticeQuestion  # noqa: E402
 from app.questions import check_arithmetic  # noqa: E402
 
-CODES = ("CAF-01", "CAF-08")
+CODES = [a for a in sys.argv[1:] if not a.startswith("--")] or material.course_codes()
 
 
 def recompute() -> list[str]:

@@ -1,0 +1,662 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T07",
+  "order": 7,
+  "section": "B",
+  "title": "Income from property",
+  "standards": [
+    "Syllabus B.b.1"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources"
+  ],
+  "summary": "This chapter covers income from property: what rent includes and excludes, fair market rent, deductions under section 15A (repairs allowance, collection cap and others), non-adjustable amounts under section 16, joint ownership, open plots, change of use from business and a full computation.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What is chargeable as income from property",
+      "content": "**Section 15** charges **rent received or receivable** by a person for a tax year from the lease of **land or a building** (immovable property) under the head **Income from Property**.\n\n**Included as rent**\n\n- any amount received as consideration for the use or occupation of land or a building, or the right to use it;\n- a **forfeited deposit** paid under a contract for the sale of land or a building;\n- **non-adjustable amounts** received in relation to the lease, spread under section 16 (S4);\n- any amount the tenant pays on behalf of the owner (for example the owner's property tax).\n\n**Excluded from this head**\n\n- rent from a building let **together with plant and machinery** – taxed as Income from Other Sources (section 39);\n- amounts charged for **amenities, utilities or services** connected with renting (electricity, security, maintenance) – Income from Other Sources (section 15(3A));\n- rent from property that is part of a business's stock or business assets used in the business – taxed under business income where the letting is the business.\n\n**Received or receivable.** Rent is taxed on an accrual basis for the period of letting in the tax year, even if not collected, subject to the deduction for irrecoverable rent.\n\n**Example.** A house let at Rs. 150,000 per month for the whole tax year gives rent chargeable of Rs. 150,000 × 12 = Rs. 1,800,000. If the tenant also pays Rs. 20,000 per month for security services provided by the owner, Rs. 240,000 is income from other sources, not rent.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Fair market rent and deemed rent",
+      "content": "Where the rent charged is **below the fair market rent**, section 15 treats the **fair market rent** as the rent chargeable for the period the property is let. This prevents owners from shifting income by charging nominal rent to relatives or associates.\n\n**Exception.** The rule does not apply where the fair market rent is **already included in the tenant's salary** as an accommodation perquisite (for example, an employer that rents a house from an owner and gives it to an employee).\n\n**Fair market rent and deposits.** A large refundable deposit can depress rent. Examiners of the old Autumn 2025 paper expected the fair rent comparison to consider the **fair value of the deposit** as well as cash rent.\n\n**Old Autumn 2024 point.** Rent chargeable was the **higher of actual rent and fair market rent**, and the examiners noted that some students taxed only the actual amount.\n\n**Example.** Tariq lets a flat to his brother at Rs. 40,000 per month for 12 months; the fair market rent is Rs. 90,000 per month.\n\n- Actual rent = Rs. 40,000 × 12 = Rs. 480,000.\n- Fair market rent = Rs. 90,000 × 12 = Rs. 1,080,000.\n- Rent chargeable = **Rs. 1,080,000**.\n\n**Vacant periods.** Only the period for which the property is actually let is considered. A house vacant for three months and let for nine months is taxed on nine months' rent.\n\n**Self-occupied property** is not taxed under this head.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Deductions against rent: section 15A",
+      "content": "Under the normal regime, **section 15A** allows these deductions against rent chargeable:\n\n1. **Repairs allowance** – **one-fifth (20%) of the rent chargeable**, as a fixed allowance. Actual repair costs are **not** deductible in addition. The allowance applies to **buildings** only; examiners of the old Autumn 2025 and Spring 2025 papers noted it is not available against rent of an **open plot** or land.\n2. **Insurance premium** paid to insure the building against risk of damage or destruction.\n3. **Local rates and taxes** (for example property tax) and **ground rent** paid.\n4. **Profit (interest) on money borrowed** to acquire, construct, renovate, extend or reconstruct the property.\n5. Amounts paid under **profit-sharing / rent-sharing** arrangements with banks or HBFC to finance the property.\n6. **Administration and rent collection** expenditure, **not exceeding 4%** of rent chargeable (examiners: lower of actual and 4%).\n7. **Legal services** to acquire the property or defend title, or in a suit for recovery of rent.\n8. **Irrecoverable rent**, where conditions are met (tenant vacated or legal steps taken, and the rent was previously taxed).\n\n**Non-deductible items**\n\n- actual repairs (replaced by the 20% allowance);\n- depreciation of the building;\n- personal expenses of the owner;\n- repayment of the loan principal.\n\n**Example.** Rent chargeable Rs. 1,200,000; property tax Rs. 30,000; collection charges Rs. 60,000.\n\n- Repairs allowance = 1/5 × Rs. 1,200,000 = Rs. 240,000.\n- Collection charges limited to 4% × Rs. 1,200,000 = Rs. 48,000 (actual Rs. 60,000 is higher).\n- Income from property = Rs. 1,200,000 − Rs. 240,000 − Rs. 30,000 − Rs. 48,000 = **Rs. 882,000**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11",
+        "R9"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Non-adjustable amounts: section 16",
+      "content": "A landlord may receive an amount that is **not adjustable against rent** – for example a non-refundable premium or a deposit that will never be refunded or adjusted. **Section 16** spreads such an amount:\n\n> The non-adjustable amount is treated as rent chargeable in the **tax year it is received and the following nine tax years**, in **equal proportions** (one-tenth each year).\n\n**Refund before ten years.** If the amount is refunded before the end of the ten-year period, **no further amount** is taxed for the remaining years.\n\n**New tenant.** If the property is let again and a new non-adjustable amount is received, the new amount is reduced by the portion of the earlier amount not yet charged before spreading.\n\n**Adjustable deposits** (refunded or set off against rent) are **not** income at all.\n\n**Example.** On 1 January 2027 Saleem lets a house and receives a non-adjustable amount of Rs. 1,500,000 plus monthly rent of Rs. 100,000.\n\n- Tax year 2027 rent: Rs. 100,000 × 6 = Rs. 600,000.\n- Non-adjustable amount: Rs. 1,500,000 ÷ 10 = Rs. 150,000 each year for tax years 2027 to 2036.\n- Rent chargeable for tax year 2027 = Rs. 600,000 + Rs. 150,000 = Rs. 750,000.\n- Repairs allowance = 1/5 × Rs. 750,000 = Rs. 150,000.\n\nAutumn 2026 and the old Autumn 2025 paper tested this spreading; the Autumn 2026 examiners noted that students taxed the full amount in one year or omitted it from the repairs allowance base.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R15",
+        "R11"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Property owned jointly, by AOPs and rent from plots",
+      "content": "**Joint ownership.** Where co-owners own a property in defined shares, each co-owner is taxed on **his share** of rent less his share of deductions. The property is not treated as an AOP merely because it is jointly owned. The Spring 2026 examiners noted that a member's share of rent from **jointly owned property** must be taxed in the member's hands, not as income of the AOP.\n\n**Rent from land (open plot).** Rent from leasing an open plot is income from property, but the **repairs allowance does not apply** because there is no building. Expenses like levelling the land are generally capital. Non-adjustable amounts received for a plot are still spread over ten years.\n\nThe Autumn 2026 MCQ on leasing an open plot tested the rent chargeable including the non-adjustable deposit and the allowable deductions; examiners listed it among the weakest-answered MCQs.\n\n**Advance rent.** Rent received in advance for future years is chargeable in the tax years to which it relates (on an accrual basis), not all in the year received. In the old Autumn 2025 paper, two years' advance rent for an open plot had to be split between the years.\n\n**Employer renting from employee.** Rent paid by an employer to an employee for the employee's own property, which the employee continues to occupy, was treated in the old Spring 2025 paper as **salary** (a benefit) rather than property income; analyse the substance.\n\n**Property of a deceased person** is taxed in the hands of the legal representative.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R15"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Change of use and interaction with business income",
+      "content": "**Building used in business and then let.** In Spring 2026 a sole proprietor stopped using office premises for business and let them out. Examiners expected:\n\n- the cessation of business use is treated as a **disposal** of the depreciable asset (section 22/75), with consideration equal to its fair market value; for immovable property, where FMV exceeds cost, the consideration is limited so that no business gain arises beyond cost (the examiners described FMV being treated as the cost of the property going forward);\n- from that date, rent is **income from property**, with the **repairs allowance** and other section 15A deductions;\n- no further **depreciation** is claimed on the let building.\n\n**Building let as part of a business.** If letting property is itself the person's business (for example, a company whose business is renting shops), the treatment can differ; for individuals in CAF 2 questions, rent of land and buildings is normally income from property.\n\n**Building let with machinery.** A factory let **with plant** is taxed as income from other sources, and expenditure (including depreciation on the machinery) is deductible under section 40.\n\n**Losses.** A loss under Income from Property can arise where deductions (for example heavy interest) exceed rent. Set-off and carry forward rules are in T14.\n\n**Example.** A doctor converts his clinic into a rented shop on 1 January 2027 at Rs. 200,000 per month. Rent chargeable for tax year 2027 = Rs. 200,000 × 6 = Rs. 1,200,000; repairs allowance = Rs. 240,000; depreciation on the clinic stops from 1 January 2027.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Full income from property computation",
+      "content": "**Facts (tax year 2027).** Mehwish owns:\n\n1. A house let from 1 July 2026 at Rs. 120,000 per month. Property tax Rs. 25,000; insurance Rs. 15,000; interest on a bank loan used to build the house Rs. 180,000; actual repairs Rs. 70,000; collection costs Rs. 80,000.\n2. An open plot let from 1 October 2026 at Rs. 50,000 per month, with a non-adjustable amount of Rs. 400,000 received on 1 October 2026.\n\n**House**\n\n| Item | Rs. |\n|---|---|\n| Rent: Rs. 120,000 × 12 | 1,440,000 |\n| Repairs allowance: 1/5 × Rs. 1,440,000 | (288,000) |\n| Property tax | (25,000) |\n| Insurance | (15,000) |\n| Interest on construction loan | (180,000) |\n| Collection: lower of Rs. 80,000 and 4% × Rs. 1,440,000 = Rs. 57,600 | (57,600) |\n| Actual repairs | Not allowed |\n| **Income from house** | **874,400** |\n\n**Plot**\n\n| Item | Rs. |\n|---|---|\n| Rent: Rs. 50,000 × 9 | 450,000 |\n| Non-adjustable amount: Rs. 400,000 ÷ 10 | 40,000 |\n| Repairs allowance | Not available (land) |\n| **Income from plot** | **490,000** |\n\n**Total income from property** = Rs. 874,400 + Rs. 490,000 = **Rs. 1,364,400**, included in taxable income under the normal regime.\n\n**Checklist:** months let; fair rent test; non-adjustable amounts; building or land; 20% allowance; 4% collection cap; interest only on loans for the property.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Rent",
+      "definition": "Amount received for the use or occupation of land or a building (s15)."
+    },
+    {
+      "term": "Fair market rent",
+      "definition": "Rent the property would fetch in the open market; used if actual rent is lower."
+    },
+    {
+      "term": "Repairs allowance",
+      "definition": "Fixed deduction of one-fifth of rent chargeable for buildings (s15A)."
+    },
+    {
+      "term": "Non-adjustable amount",
+      "definition": "Amount received in relation to a lease that is not adjustable against rent; spread over 10 years (s16)."
+    },
+    {
+      "term": "Forfeited deposit",
+      "definition": "Deposit under a sale contract kept by the seller when the sale fails; taxed as rent."
+    },
+    {
+      "term": "Irrecoverable rent",
+      "definition": "Rent previously taxed that cannot be recovered; deductible if conditions are met."
+    },
+    {
+      "term": "Rent collection charges",
+      "definition": "Administration costs of collecting rent, deductible up to 4% of rent."
+    },
+    {
+      "term": "Amenities charges",
+      "definition": "Amounts for utilities or services provided with property; income from other sources."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Income from property",
+      "content": "Rent chargeable (higher of actual and FMR) + 1/10 of non-adjustable amounts − 1/5 repairs (buildings) − allowable section 15A deductions",
+      "when_to_use": "Every property computation."
+    },
+    {
+      "name": "Section 16 spread",
+      "content": "Non-adjustable amount ÷ 10, in year of receipt and next 9 years",
+      "when_to_use": "Non-refundable deposits and premiums."
+    },
+    {
+      "name": "Collection charges",
+      "content": "Lower of actual and 4% of rent chargeable",
+      "when_to_use": "Rent collection costs."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Rent of a shop for tax year 2027 is Rs. 960,000. The owner paid property tax Rs. 20,000 and actual repairs Rs. 100,000. Compute income from property.",
+      "solution_steps": [
+        "Repairs allowance = 1/5 × Rs. 960,000 = Rs. 192,000; actual repairs are not deductible.",
+        "Property tax = Rs. 20,000.",
+        "Income from property = Rs. 960,000 − Rs. 192,000 − Rs. 20,000 = Rs. 748,000."
+      ],
+      "final_answer": "Income from property Rs. 748,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "On 1 April 2027 Danish let his building and received: a refundable security deposit Rs. 300,000 (adjustable against final rent); a non-adjustable amount Rs. 900,000; monthly rent Rs. 80,000. Compute rent chargeable and income from property for tax year 2027, assuming no other expenses.",
+      "solution_steps": [
+        "Refundable/adjustable deposit is not income.",
+        "Rent for April-June = Rs. 80,000 × 3 = Rs. 240,000.",
+        "Non-adjustable amount spread: Rs. 900,000 ÷ 10 = Rs. 90,000.",
+        "Rent chargeable = Rs. 240,000 + Rs. 90,000 = Rs. 330,000.",
+        "Repairs allowance = 1/5 × Rs. 330,000 = Rs. 66,000; income from property = Rs. 330,000 − Rs. 66,000 = Rs. 264,000."
+      ],
+      "final_answer": "Rent chargeable Rs. 330,000; income from property Rs. 264,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Faiza lets a flat to her cousin from 1 September 2026 at Rs. 50,000 per month; fair market rent is Rs. 85,000 per month. She provides security and lift maintenance for Rs. 10,000 per month. She paid interest of Rs. 300,000 on a loan used to buy the flat (for the whole year) and insurance Rs. 12,000. Collection costs Rs. 25,000. Compute income from property and other sources for tax year 2027.",
+      "solution_steps": [
+        "Months let = September to June = 10 months.",
+        "Rent chargeable at fair market rent (higher than actual): Rs. 85,000 × 10 = Rs. 850,000.",
+        "Amenities Rs. 10,000 × 10 = Rs. 100,000: income from other sources.",
+        "Deductions: repairs 1/5 × Rs. 850,000 = Rs. 170,000; interest Rs. 300,000; insurance Rs. 12,000; collection lower of Rs. 25,000 and 4% × Rs. 850,000 = Rs. 34,000, so Rs. 25,000.",
+        "Income from property = Rs. 850,000 − Rs. 170,000 − Rs. 300,000 − Rs. 12,000 − Rs. 25,000 = Rs. 343,000."
+      ],
+      "final_answer": "Income from property Rs. 343,000; income from other sources Rs. 100,000 (before any expenses on the amenities).",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Deducting actual repairs in addition to the 20% allowance.",
+      "correct_way": "Only the one-fifth allowance is deductible."
+    },
+    {
+      "mistake": "Allowing the repairs allowance on rent of an open plot.",
+      "correct_way": "It applies to buildings only."
+    },
+    {
+      "mistake": "Taxing the whole non-adjustable amount in the year received.",
+      "correct_way": "Spread it equally over 10 years under s16."
+    },
+    {
+      "mistake": "Taxing refundable security deposits.",
+      "correct_way": "Adjustable or refundable deposits are not income."
+    },
+    {
+      "mistake": "Treating amenities charges as rent.",
+      "correct_way": "They are income from other sources under s15(3A)."
+    },
+    {
+      "mistake": "Ignoring fair market rent where rent is charged to a relative below market.",
+      "correct_way": "Tax the fair market rent unless it is already in the tenant's salary."
+    }
+  ],
+  "exam_tips": [
+    "Count months let carefully; rent is taxed only for the letting period.",
+    "Show the repairs allowance on the total rent chargeable including the 1/10 non-adjustable amount.",
+    "State reasons for excluded items (actual repairs, principal repayments, depreciation).",
+    "Separate property income from other sources items such as amenities and machinery rent."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The repairs allowance on rent of a building is:",
+      "options": [
+        "One-fifth of rent chargeable",
+        "Actual repairs incurred",
+        "One-tenth of rent",
+        "4% of rent"
+      ],
+      "answer": 0,
+      "explanation": "s15A.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A non-adjustable amount received under a lease is taxed:",
+      "options": [
+        "Entirely in the year received",
+        "Equally over ten tax years",
+        "When the lease ends",
+        "Never, as it is capital"
+      ],
+      "answer": 1,
+      "explanation": "s16.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Rent from a building let together with machinery is taxed as:",
+      "options": [
+        "Income from property",
+        "Capital gains",
+        "Income from other sources",
+        "Salary"
+      ],
+      "answer": 2,
+      "explanation": "s39.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which item is NOT deductible against rent?",
+      "options": [
+        "Property tax",
+        "Insurance premium",
+        "Interest on construction loan",
+        "Depreciation of the building"
+      ],
+      "answer": 3,
+      "explanation": "No depreciation under this head.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Rent Rs. 1,000,000; collection costs Rs. 55,000. Deductible collection costs are:",
+      "options": [
+        "Rs. 40,000",
+        "Rs. 55,000",
+        "Rs. 50,000",
+        "Nil"
+      ],
+      "answer": 0,
+      "explanation": "4% cap.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Actual rent Rs. 600,000 to a relative; fair rent Rs. 900,000. Rent chargeable is:",
+      "options": [
+        "Rs. 600,000",
+        "Rs. 900,000",
+        "Rs. 750,000",
+        "Rs. 300,000"
+      ],
+      "answer": 1,
+      "explanation": "Fair market rent applies.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The repairs allowance on rent of an open plot is:",
+      "options": [
+        "One-fifth of rent",
+        "One-tenth of rent",
+        "Not available",
+        "Actual cost of levelling"
+      ],
+      "answer": 2,
+      "explanation": "Buildings only.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Charges received for security services provided to a tenant are:",
+      "options": [
+        "Rent chargeable",
+        "Exempt",
+        "Capital receipts",
+        "Income from other sources"
+      ],
+      "answer": 3,
+      "explanation": "s15(3A).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A non-adjustable amount of Rs. 700,000 received in tax year 2027 adds what to rent that year?",
+      "options": [
+        "Rs. 70,000",
+        "Rs. 140,000",
+        "Rs. 700,000",
+        "Rs. 350,000"
+      ],
+      "answer": 0,
+      "explanation": "1/10.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A non-adjustable amount is refunded in year 4. Amounts for years 5 to 10 are:",
+      "options": [
+        "Taxed in year 4",
+        "Not taxed",
+        "Deducted from rent",
+        "Taxed in year 10"
+      ],
+      "answer": 1,
+      "explanation": "No further allocation after refund.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "When a building used in business is let out, depreciation on it:",
+      "options": [
+        "Continues at 10%",
+        "Continues at 15%",
+        "Stops from the change of use",
+        "Is deducted from rent"
+      ],
+      "answer": 2,
+      "explanation": "Income from property has no depreciation.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Rent Rs. 1,440,000, interest Rs. 180,000, property tax Rs. 25,000. Income from property is:",
+      "options": [
+        "Rs. 1,235,000",
+        "Rs. 1,152,000",
+        "Rs. 1,047,000",
+        "Rs. 947,000"
+      ],
+      "answer": 3,
+      "explanation": "Rs. 1,440,000 − Rs. 288,000 − Rs. 180,000 − Rs. 25,000.",
+      "section_id": "S7"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "List four deductions allowed against rent chargeable under section 15A.",
+      "model_answer": "1. Repairs allowance of one-fifth of rent chargeable (buildings).\n2. Insurance premium for the building.\n3. Local rates, taxes and ground rent.\n4. Interest on money borrowed to acquire, construct or renovate the property.",
+      "marking_points": [
+        {
+          "point": "Repairs allowance",
+          "marks": 1
+        },
+        {
+          "point": "Insurance",
+          "marks": 1
+        },
+        {
+          "point": "Rates and taxes",
+          "marks": 1
+        },
+        {
+          "point": "Interest on loan",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "On 1 January 2027 Hamza lets a building at Rs. 90,000 per month and receives a non-adjustable amount of Rs. 1,200,000. He pays property tax Rs. 18,000 and actual repairs Rs. 40,000. Compute income from property for tax year 2027.",
+      "model_answer": "Rent (6 months): Rs. 90,000 × 6 = **Rs. 540,000**.\nNon-adjustable amount: Rs. 1,200,000 ÷ 10 = **Rs. 120,000**.\nRent chargeable = **Rs. 660,000**.\nRepairs allowance: 1/5 × Rs. 660,000 = **Rs. 132,000** (actual repairs not deductible).\nIncome from property = Rs. 660,000 − Rs. 132,000 − Rs. 18,000 = **Rs. 510,000**.",
+      "marking_points": [
+        {
+          "point": "Rent for 6 months",
+          "marks": 1
+        },
+        {
+          "point": "1/10 of non-adjustable amount",
+          "marks": 1
+        },
+        {
+          "point": "Repairs allowance",
+          "marks": 1
+        },
+        {
+          "point": "Actual repairs disallowed",
+          "marks": 1
+        },
+        {
+          "point": "Income from property",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the tax consequences when a sole proprietor stops using an office building in business and lets it out, and compute income from property where rent is Rs. 150,000 per month from 1 March 2027 and property tax is Rs. 10,000.",
+      "model_answer": "1. Ceasing business use is treated as a disposal of the depreciable building; any gain or loss is computed under business rules, and for immovable property the gain is limited to cost.\n2. Depreciation stops from the date of change.\n3. Rent from that date is income from property.\n4. Rent for March-June = Rs. 150,000 × 4 = Rs. 600,000.\n5. Repairs allowance = 1/5 × Rs. 600,000 = Rs. 120,000.\n6. Income from property = Rs. 600,000 − Rs. 120,000 − Rs. 10,000 = Rs. 470,000.",
+      "marking_points": [
+        {
+          "point": "Disposal on cessation",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation stops",
+          "marks": 1
+        },
+        {
+          "point": "Rent under property head",
+          "marks": 1
+        },
+        {
+          "point": "Rent amount",
+          "marks": 1
+        },
+        {
+          "point": "Repairs allowance",
+          "marks": 1
+        },
+        {
+          "point": "Income",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Is rent received in advance for two years taxed in the year received?",
+    "Can I deduct the principal repayment of my housing loan?",
+    "Is a forfeited deposit under a sale agreement taxed as rent or capital gain?",
+    "What if the tenant never pays rent?",
+    "Is property income of individuals taxed at slab rates?",
+    "How is rent of a shop let with furniture treated?",
+    "Who pays tax on property owned jointly by brothers?",
+    "Does the fair market rent rule apply if I let my house free to my parents?",
+    "Can collection charges exceed 4% if I hire an agent?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(viii)",
+      "marks": 2,
+      "what_was_tested": "MCQ: lease of an open plot – rent including non-adjustable deposit and deductions (among weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(i)",
+      "marks": 5,
+      "what_was_tested": "Office premises changed from business use to rent: deductions and income (Q4 pass rate 8%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(b)",
+      "marks": 7,
+      "what_was_tested": "AOP members' share of rent from jointly owned property (Q6 pass rate 37%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q2(a)",
+      "marks": 11,
+      "what_was_tested": "Income from property: advance rent, non-adjustable deposit, flat let below fair rent, open plot rent, collection charges (Q2 pass rate 39%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q4(a)",
+      "marks": 10,
+      "what_was_tested": "Property rent higher of actual and fair rent, repairs allowance, collection charges, property tax and interest (Q4 pass rate 45%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "Non-adjustable deposit, security and electricity charges (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q3(b)",
+      "marks": null,
+      "what_was_tested": "Forfeited deposit taxable as rent (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q2(a)",
+      "marks": null,
+      "what_was_tested": "Rent accrual and non-adjustable deposit (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The 2026 text of s15A beyond clause (h) (legal services, irrecoverable rent conditions) was not read in full; those deductions are described generally.",
+    "This chapter assumes rent of individuals is taxed under the normal regime with section 15A deductions, consistent with the 2025-2026 examiners' comments; the First Schedule was not checked for any separate rental rate table for tax year 2027.",
+    "The Spring 2026 treatment of immovable property on change of use is paraphrased from the examiners' comments, which were brief.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

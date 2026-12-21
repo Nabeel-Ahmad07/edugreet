@@ -1,0 +1,663 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T15",
+  "order": 15,
+  "section": "B",
+  "title": "Computing taxable income and tax: rates, final and normal tax, foreign-source income",
+  "standards": [
+    "Syllabus B.b.1",
+    "Syllabus B.b.2"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources",
+    "B.b.2 (P2/T2): Apply the provisions relating to carry forward, deductible allowances, set-off of losses, tax credit and tax exemptions / concessions"
+  ],
+  "summary": "This chapter brings the income tax computation together: normal versus final and separate taxation, tax year 2027 rate tables and the salary test, foreign-source salary exemption and foreign tax credit, minors' income and surcharge, withholding and advance tax, and a full computation format with an integrated example.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Normal tax regime and separate taxation",
+      "content": "Income of an individual or AOP is taxed under one of two broad approaches.\n\n**Normal tax regime (NTR).** Income is added to taxable income and taxed at the **slab rates** in Division I of Part I of the First Schedule. Tax deducted at source on such income is **adjustable** – it is credited against the final liability. Examples: salary, business income, income from property, normal-regime capital gains.\n\n**Final or separate taxation.** Some income is taxed **separately** at a fixed rate, either:\n\n- as a **final tax** where the withholding at source discharges the liability (for example dividends, prizes, certain profit on debt, certain supplies or exports where the law makes the deduction final); or\n- as a **separate block** where the person computes tax at a fixed rate in the return (capital gains on securities under section 37A and on immovable property under section 37(1A), pension above Rs. 10 million).\n\n**Consequences of final/separate taxation**\n\n- The income is **not added** to taxable income for slab rates.\n- No deductions are allowed against it.\n- Tax withheld cannot be refunded if it exceeds what would be payable at slab rates.\n- The income is still declared in the return and wealth statement.\n\nThe old Autumn 2019 examiners noted that students did not apply the final tax provisions correctly; the old Autumn 2022 examiners required knowledge of final tax rules.\n\n**Exam technique.** Before computing, classify every item as NTR, final or separate block. Autumn 2026 examiners noted that interest and gains in that question were NTR, not final – the paper's facts decide.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Rate tables for tax year 2027",
+      "content": "**Non-salaried individuals and AOPs (Division I, Part I)**\n\n| Taxable income (Rs.) | Tax |\n|---|---|\n| Up to 600,000 | 0% |\n| 600,001 – 1,200,000 | 15% of excess over 600,000 |\n| 1,200,001 – 1,600,000 | 90,000 + 20% over 1,200,000 |\n| 1,600,001 – 3,200,000 | 170,000 + 30% over 1,600,000 |\n| 3,200,001 – 5,600,000 | 650,000 + 40% over 3,200,000 |\n| Above 5,600,000 | 1,610,000 + 45% over 5,600,000 |\n\n**Salaried individuals** (salary more than 75% of taxable income) use the separate salaried table substituted by the Finance Act 2026 (T05): 0% to Rs. 600,000; 1%; 6,000 + 11%; 116,000 + 20%; 316,000 + 25%; 541,000 + 29%; 976,000 + 32%; 1,424,000 + 35% above Rs. 7,000,000.\n\n**Choosing the table.** Compute salary as a percentage of taxable income:\n\n- more than 75% → salaried table;\n- 75% or less → non-salaried table.\n\n**Example.** Salary Rs. 3,000,000; business income Rs. 1,500,000; taxable income Rs. 4,500,000. Salary share = 66.7%, so the **non-salaried** table applies: tax = Rs. 650,000 + 40% × Rs. 1,300,000 = **Rs. 1,170,000**.\n\n**Professional firms.** An AOP that is a professional firm prohibited from incorporating pays 40% instead of 45% on the top slab.\n\n**Tax year 2026 differences.** Only the salaried table changed for tax year 2027; ICAP's 2026 papers printed the tax year 2026 salaried bands (116,000 + 23%; 346,000 + 30%; 616,000 + 35%).",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Foreign-source income: salary exemption and foreign tax credit",
+      "content": "A **resident** is taxed on foreign-source income (T04), with two reliefs.\n\n**Foreign-source salary (section 102).** Foreign-source salary of a resident individual is **exempt** if the individual has paid foreign income tax on it (tax withheld by the foreign employer counts). Autumn 2026 examiners: the relief for a Pakistani who worked in Canada was an **exemption**, not a tax credit.\n\n**Foreign tax credit (section 103).** For other foreign-source income on which foreign tax was paid, a resident gets a credit equal to the **lower** of:\n\n- the foreign income tax paid; and\n- the Pakistan tax payable on that foreign income (average rate × foreign income).\n\nThe credit must be claimed within the time allowed, and unused credit is **not** refunded or carried forward.\n\n**Foreign losses** are ring-fenced (section 104, T14).\n\n**Example.** Resident non-salaried individual: Pakistan income Rs. 3,000,000; Kuwait branch profit Rs. 1,000,000 with Kuwaiti tax Rs. 50,000.\n\n- Taxable income = Rs. 4,000,000; tax = Rs. 650,000 + 40% × Rs. 800,000 = Rs. 970,000.\n- Average rate = Rs. 970,000 ÷ Rs. 4,000,000 = 24.25%.\n- Pakistan tax on foreign income = 24.25% × Rs. 1,000,000 = Rs. 242,500.\n- Credit = lower of Rs. 50,000 and Rs. 242,500 = **Rs. 50,000**.\n- Tax payable = **Rs. 920,000**.\n\nOld Spring 2024 examiners: foreign tax credit is the lower of foreign tax and Pakistan tax.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R14",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Income of minors, clubbing and surcharge",
+      "content": "**Income of a minor child (section 91).** Income of a minor child is included in the income of the **parent with the higher taxable income**, except income from the child's own manual work, own skill or talent, or property acquired out of such income or inherited. The old Spring 2024 paper tested a minor who inherited a car; examiners noted the clubbing rule and the minor's filing position.\n\n**Transfers to avoid tax.** The ITO contains provisions (for example on income-splitting and transfers of assets) that let the Commissioner tax income in the hands of the transferor where arrangements lack substance.\n\n**Surcharge (section 4AB).** A surcharge is payable by individuals and AOPs with taxable income above **Rs. 10 million** (old Autumn 2025 examiners), computed as a percentage of the tax payable. The Spring 2026 examiners noted that students applied the surcharge rate incorrectly. Use the rate printed in the paper for the tax year.\n\n**Example of surcharge mechanics.** If tax on taxable income of Rs. 12,000,000 is Rs. 4,490,000 and the paper gives a surcharge rate of r%, surcharge = r% × Rs. 4,490,000, added to tax before deducting withholding.\n\n**Example of minor's income.** A minor's bank profit of Rs. 300,000 (from a gift from grandparents) is added to the income of the father, whose taxable income (Rs. 5,000,000) is higher than the mother's (Rs. 2,000,000).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R6",
+        "R10"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Withholding taxes and advance tax",
+      "content": "Most tax in Pakistan is collected at source under Division III of Part V of Chapter X (withholding) and Division II (advance tax).\n\n**Common withholding provisions**\n\n- **Salary** (section 149) – deducted monthly by the employer.\n- **Dividends** (section 150) – usually final.\n- **Profit on debt** (section 151).\n- Payments for **goods, services and contracts** (section 153).\n- **Rent** of property (section 155).\n- Prizes and winnings (section 156).\n- **Advance tax** on purchase and sale of immovable property, motor vehicles, electricity bills and others (section 231 onwards, some outside the syllabus).\n\n**Adjustable vs final.** Withholding on NTR income is adjustable; withholding on final tax income is not. If adjustable tax exceeds the liability, a **refund** is due.\n\n**Advance tax by instalments (section 147).** Individuals with income under heads other than salary above a threshold pay quarterly advance tax; penalties and default surcharge apply for late payment, which are not deductible (Autumn 2024 examiners).\n\n**Active Taxpayers' List (ATL).** Persons not on the ATL often face **higher withholding rates**; the Spring 2026 rate page showed lower rates for persons on the ATL for some items.\n\n**Example.** A doctor's taxable income tax is Rs. 1,800,000. Tax deducted by hospitals under section 153 Rs. 900,000 (adjustable), advance tax on electricity Rs. 50,000 (adjustable), dividend tax Rs. 60,000 (final). Tax payable with return = Rs. 1,800,000 − Rs. 900,000 − Rs. 50,000 = **Rs. 850,000**; the dividend tax is not credited against NTR tax.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R12"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Full tax computation format",
+      "content": "**Standard layout for an individual**\n\n| Line | Item |\n|---|---|\n| 1 | Income from salary |\n| 2 | Income from property |\n| 3 | Income from business (after set-off of b/f losses) |\n| 4 | Capital gains (normal regime) |\n| 5 | Income from other sources (NTR) |\n| 6 | **Total income** |\n| 7 | Less deductible allowances (zakat, WWF, education) |\n| 8 | **Taxable income** |\n| 9 | Tax at applicable table |\n| 10 | Add surcharge if taxable income > Rs. 10 million |\n| 11 | Less tax credits (donations, pension, foreign tax) |\n| 12 | Compare with minimum tax (if applicable) |\n| 13 | Add separate-block taxes (s37A gains, s37(1A) gains, pension) |\n| 14 | Less adjustable tax withheld and advance tax |\n| 15 | **Tax payable / (refundable)** |\n| Memo | Final tax income (dividends, prizes) – tax already deducted |\n\n**Rules of thumb**\n\n- Use the table that matches the salary test.\n- Keep separate blocks out of lines 1 to 9.\n- Compute credits on the normal-regime tax only.\n- Never deduct final tax from NTR tax.\n\n**Rounding.** Show rupees without decimals; rounding differences are accepted if the method is right.\n\nThe examiners repeatedly reward correct **classification and format** even when arithmetic slips occur.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Integrated computation example",
+      "content": "**Facts (tax year 2027).** Rashid, resident, non-salaried:\n\n- business income Rs. 5,000,000 (after b/f losses);\n- income from property Rs. 900,000;\n- profit on savings Rs. 500,000 gross (NTR per the question), tax withheld Rs. 75,000;\n- Dubai rent Rs. 600,000, Dubai tax nil;\n- zakat Rs. 100,000;\n- donation to approved NPO Rs. 300,000 (within cap);\n- dividends Rs. 400,000 gross, tax Rs. 60,000 withheld (final);\n- gain on listed shares Rs. 1,000,000, taxed separately; assume a paper rate of 15% → Rs. 150,000;\n- advance tax paid Rs. 600,000.\n\n**Computation**\n\n| Item | Rs. |\n|---|---|\n| Business | 5,000,000 |\n| Property | 900,000 |\n| Other sources (savings + Dubai rent) | 1,100,000 |\n| **Total income** | **7,000,000** |\n| Less zakat | (100,000) |\n| **Taxable income** | **6,900,000** |\n| Tax: Rs. 1,610,000 + 45% × Rs. 1,300,000 | 2,195,000 |\n| Donation credit: Rs. 2,195,000 ÷ Rs. 6,900,000 × Rs. 300,000 | (95,435) |\n| Tax after credit | 2,099,565 |\n| Add tax on share gain (separate block) | 150,000 |\n| Less withholding on savings and advance tax | (675,000) |\n| **Tax payable** | **1,574,565** |\n\nDividend tax of Rs. 60,000 is final and shown as a memo.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Normal tax regime",
+      "definition": "Income added to taxable income and taxed at slab rates, with adjustable withholding."
+    },
+    {
+      "term": "Final tax",
+      "definition": "Tax deducted at source that discharges the liability on that income."
+    },
+    {
+      "term": "Separate block",
+      "definition": "Income taxed at its own fixed rate in the return, outside slab income."
+    },
+    {
+      "term": "Foreign tax credit",
+      "definition": "Credit for foreign tax, limited to Pakistan tax on the foreign income (s103)."
+    },
+    {
+      "term": "Foreign-source salary exemption",
+      "definition": "Exemption for a resident's foreign salary on which foreign tax was paid (s102)."
+    },
+    {
+      "term": "Surcharge",
+      "definition": "Additional levy on tax of individuals/AOPs with taxable income above Rs. 10 million (s4AB)."
+    },
+    {
+      "term": "Clubbing",
+      "definition": "Including a minor's income in the parent's income (s91)."
+    },
+    {
+      "term": "Advance tax",
+      "definition": "Tax paid during the year, adjustable against final liability."
+    },
+    {
+      "term": "Active Taxpayers' List",
+      "definition": "FBR list of return filers; affects withholding rates."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Table choice",
+      "content": "Salary > 75% of taxable income → salaried table; else non-salaried",
+      "when_to_use": "Every individual computation."
+    },
+    {
+      "name": "Foreign tax credit",
+      "content": "Lower of foreign tax and (Pakistan tax ÷ taxable income × foreign income)",
+      "when_to_use": "Foreign income with foreign tax."
+    },
+    {
+      "name": "Tax payable",
+      "content": "Tax on taxable income + surcharge − credits (vs minimum tax) + separate-block tax − adjustable taxes",
+      "when_to_use": "Final computation."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Determine the rate table and tax for tax year 2027: (a) salary Rs. 3,500,000 only; (b) salary Rs. 2,000,000 and business income Rs. 1,000,000.",
+      "solution_steps": [
+        "(a) Salary is 100% of taxable income → salaried table: Rs. 316,000 + 25% × Rs. 300,000 = Rs. 391,000.",
+        "(b) Salary share = Rs. 2,000,000 ÷ Rs. 3,000,000 = 66.7% → non-salaried table.",
+        "Tax = Rs. 170,000 + 30% × (Rs. 3,000,000 − Rs. 1,600,000) = Rs. 170,000 + Rs. 420,000 = Rs. 590,000."
+      ],
+      "final_answer": "(a) Rs. 391,000; (b) Rs. 590,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Resident non-salaried individual: Pakistan business income Rs. 2,400,000; UK rental income Rs. 800,000 with UK tax Rs. 240,000. Compute tax payable for tax year 2027.",
+      "solution_steps": [
+        "Taxable income = Rs. 3,200,000; tax = Rs. 170,000 + 30% × Rs. 1,600,000 = Rs. 650,000.",
+        "Pakistan tax on UK income = Rs. 650,000 ÷ Rs. 3,200,000 × Rs. 800,000 = Rs. 162,500.",
+        "Credit = lower of Rs. 240,000 and Rs. 162,500 = Rs. 162,500.",
+        "Tax payable = Rs. 650,000 − Rs. 162,500 = Rs. 487,500."
+      ],
+      "final_answer": "Tax payable Rs. 487,500; Rs. 77,500 of UK tax unrelieved.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Taxable income (non-salaried) Rs. 4,000,000. Withholding under s153 (adjustable) Rs. 700,000; dividend tax Rs. 90,000 (final); advance tax on electricity Rs. 40,000 (adjustable); a donation credit of Rs. 60,000. Compute tax payable or refundable.",
+      "solution_steps": [
+        "Tax = Rs. 650,000 + 40% × Rs. 800,000 = Rs. 970,000.",
+        "Less donation credit Rs. 60,000 = Rs. 910,000.",
+        "Less adjustable taxes Rs. 700,000 + Rs. 40,000 = Rs. 740,000.",
+        "Tax payable = Rs. 910,000 − Rs. 740,000 = Rs. 170,000; dividend tax is final and not deducted."
+      ],
+      "final_answer": "Tax payable Rs. 170,000.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Adding dividends or securities gains to slab income.",
+      "correct_way": "Keep final and separate-block income outside taxable income."
+    },
+    {
+      "mistake": "Using the salaried table without the 75% test.",
+      "correct_way": "Compute salary as a share of taxable income first."
+    },
+    {
+      "mistake": "Giving a foreign tax credit for foreign salary.",
+      "correct_way": "Foreign salary taxed abroad is exempt under s102."
+    },
+    {
+      "mistake": "Allowing full foreign tax as credit.",
+      "correct_way": "Limit the credit to Pakistan tax on that income."
+    },
+    {
+      "mistake": "Deducting final tax from NTR liability.",
+      "correct_way": "Only adjustable withholding is credited."
+    },
+    {
+      "mistake": "Forgetting the surcharge above Rs. 10 million.",
+      "correct_way": "Check taxable income and apply the paper's rate."
+    }
+  ],
+  "exam_tips": [
+    "Classify each item (NTR, final, separate) in a first column.",
+    "Present the computation in the standard line order.",
+    "Show the foreign tax credit as a 'lower of' working.",
+    "Write memo notes for final tax items rather than leaving them out silently."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Tax withheld on income under the normal tax regime is:",
+      "options": [
+        "Adjustable against liability",
+        "Always final",
+        "Non-refundable",
+        "Ignored"
+      ],
+      "answer": 0,
+      "explanation": "NTR.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Salary Rs. 4,000,000 and business Rs. 2,000,000. Which table applies?",
+      "options": [
+        "Salaried table",
+        "Non-salaried table",
+        "Average of both",
+        "Company rate"
+      ],
+      "answer": 1,
+      "explanation": "66.7% salary.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Foreign salary of a resident taxed abroad is:",
+      "options": [
+        "Taxed with credit",
+        "Taxed at 5%",
+        "Exempt in Pakistan",
+        "Taxed if remitted"
+      ],
+      "answer": 2,
+      "explanation": "s102.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A minor's bank profit from gifted funds is included in income of:",
+      "options": [
+        "The minor only",
+        "The mother always",
+        "The grandparents",
+        "The parent with higher income"
+      ],
+      "answer": 3,
+      "explanation": "s91.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Foreign tax Rs. 100,000; Pakistan tax on that income Rs. 70,000. Credit is:",
+      "options": [
+        "Rs. 70,000",
+        "Rs. 100,000",
+        "Rs. 30,000",
+        "Rs. 170,000"
+      ],
+      "answer": 0,
+      "explanation": "Lower of.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Non-salaried taxable income Rs. 1,500,000 gives tax of:",
+      "options": [
+        "Rs. 135,000",
+        "Rs. 150,000",
+        "Rs. 225,000",
+        "Rs. 90,000"
+      ],
+      "answer": 1,
+      "explanation": "90,000 + 20% × 300,000 = 150,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Capital gain on listed shares is:",
+      "options": [
+        "Added to slab income",
+        "Exempt",
+        "Taxed as a separate block",
+        "Business income"
+      ],
+      "answer": 2,
+      "explanation": "s37A.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Surcharge applies to individuals with taxable income above:",
+      "options": [
+        "Rs. 5 million",
+        "Rs. 6 million",
+        "Rs. 7 million",
+        "Rs. 10 million"
+      ],
+      "answer": 3,
+      "explanation": "s4AB.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Dividend tax deducted as final tax can be:",
+      "options": [
+        "Not adjusted against NTR tax",
+        "Refunded if excess",
+        "Adjusted against salary tax",
+        "Carried forward"
+      ],
+      "answer": 0,
+      "explanation": "Final.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Unused foreign tax credit is:",
+      "options": [
+        "Refunded",
+        "Not refunded or carried forward",
+        "Carried forward six years",
+        "Adjusted against sales tax"
+      ],
+      "answer": 1,
+      "explanation": "s103.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Non-salaried taxable income Rs. 8,000,000 gives tax of:",
+      "options": [
+        "Rs. 2,410,000",
+        "Rs. 3,600,000",
+        "Rs. 2,690,000",
+        "Rs. 1,610,000"
+      ],
+      "answer": 2,
+      "explanation": "1,610,000 + 45% × 2,400,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Tax credits are deducted from:",
+      "options": [
+        "Total income",
+        "Separate-block tax",
+        "Final tax",
+        "Tax on taxable income"
+      ],
+      "answer": 3,
+      "explanation": "Normal-regime tax.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Distinguish between the normal tax regime and final taxation.",
+      "model_answer": "1. Under the normal regime income is added to taxable income and taxed at slab rates.\n2. Withholding on it is adjustable and excess is refundable.\n3. Under final taxation the tax deducted at source discharges the liability.\n4. Final tax income is not added to slab income and no deductions or refunds apply.",
+      "marking_points": [
+        {
+          "point": "NTR",
+          "marks": 1
+        },
+        {
+          "point": "Adjustable",
+          "marks": 1
+        },
+        {
+          "point": "Final",
+          "marks": 1
+        },
+        {
+          "point": "Consequences",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain the relief available to a resident individual for foreign-source salary and other foreign income on which foreign tax has been paid.",
+      "model_answer": "1. Foreign-source salary is exempt if foreign tax was paid on it (s102).\n2. Withholding by the foreign employer counts as foreign tax paid.\n3. For other foreign income, a foreign tax credit is allowed (s103).\n4. The credit is the lower of foreign tax paid and Pakistan tax on that income (average rate × foreign income).\n5. Excess foreign tax is not refunded or carried forward.",
+      "marking_points": [
+        {
+          "point": "Salary exemption",
+          "marks": 1
+        },
+        {
+          "point": "Employer withholding",
+          "marks": 1
+        },
+        {
+          "point": "FTC",
+          "marks": 1
+        },
+        {
+          "point": "Lower of",
+          "marks": 1
+        },
+        {
+          "point": "No refund",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A resident (non-salaried) has: business income Rs. 3,000,000; property income Rs. 600,000; zakat Rs. 50,000; dividend Rs. 200,000 (final, tax Rs. 30,000); advance tax Rs. 400,000. Compute tax payable for tax year 2027.",
+      "model_answer": "1. Total income = Rs. 3,000,000 + Rs. 600,000 = **Rs. 3,600,000** (dividend excluded).\n2. Taxable income = Rs. 3,600,000 − Rs. 50,000 = **Rs. 3,550,000**.\n3. Tax = Rs. 650,000 + 40% × Rs. 350,000 = **Rs. 790,000**.\n4. Less advance tax Rs. 400,000.\n5. Tax payable = **Rs. 390,000**.\n6. Dividend tax Rs. 30,000 is final and shown as a memo.",
+      "marking_points": [
+        {
+          "point": "Total income",
+          "marks": 1
+        },
+        {
+          "point": "Taxable income",
+          "marks": 1
+        },
+        {
+          "point": "Tax",
+          "marks": 1
+        },
+        {
+          "point": "Advance tax",
+          "marks": 1
+        },
+        {
+          "point": "Payable",
+          "marks": 1
+        },
+        {
+          "point": "Dividend memo",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "How do I know whether withholding on supplies is final or adjustable?",
+    "Is pension income counted as salary for the 75% test?",
+    "Do separate-block gains count towards the Rs. 10 million surcharge threshold?",
+    "Can foreign tax credit be claimed for taxes paid to a country with no treaty?",
+    "What if a minor earns from acting in commercials?",
+    "Is advance tax on a car purchase adjustable?",
+    "Can I get a refund of excess salary withholding?",
+    "Does minimum tax apply before or after credits?",
+    "Why are some rates higher for non-ATL persons?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(a)(ii)",
+      "marks": 3,
+      "what_was_tested": "Foreign-source salary exemption, not a tax credit (Q6 pass rate 35%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(b)",
+      "marks": 5,
+      "what_was_tested": "Interest and gain under NTR not FTR; withholding credited (Q6 pass rate 35%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 17,
+      "what_was_tested": "Rates and surcharge application in a full computation (Q7 pass rate 33%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q5(a)",
+      "marks": 7,
+      "what_was_tested": "Surcharge where income exceeds Rs. 10m; tax borne by employer (Q5 pass rate 49%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q3",
+      "marks": 11,
+      "what_was_tested": "Machine under final tax regime: no depreciation (Q3 pass rate 22%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q5(a)",
+      "marks": 5,
+      "what_was_tested": "Minor inheriting a car: clubbing and return filing (Q5 pass rate 11%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1",
+      "marks": 17,
+      "what_was_tested": "Foreign tax credit lower of foreign tax and Pakistan tax (Q1 pass rate 33%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q5(b)",
+      "marks": null,
+      "what_was_tested": "Final tax regime rules (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q4(b)",
+      "marks": null,
+      "what_was_tested": "Final tax regime provisions (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Surcharge rates under s4AB for tax year 2027 were not extracted; examples give the method only.",
+    "Sections 91, 102, 103 and the withholding sections were not re-read in the 2026 text; they are summarised from general understanding and examiners' comments.",
+    "The 15% rate used in S7 for listed share gains is an assumed paper rate for illustration only.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

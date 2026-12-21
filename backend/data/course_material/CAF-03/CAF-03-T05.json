@@ -1,0 +1,538 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T05",
+  "order": 5,
+  "section": "A",
+  "title": "Big Data: characteristics, collection, challenges and uses",
+  "standards": [
+    "Syllabus A.4"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "A.4 (P2/T2): Discuss Big Data, its characteristics, implications, and methods of collection and application"
+  ],
+  "summary": "This chapter covers the meaning and sources of Big Data, its characteristics (volume, velocity, variety, veracity and value), collection methods, challenges and solutions, supporting technologies such as data lakes and distributed processing, and applications and implications.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What Big Data is",
+      "content": "The syllabus asks students to **discuss Big Data, its characteristics, implications, and methods of collection and application** (A.4).\n\n**Big Data** refers to datasets so **large, fast-moving or varied** that traditional databases and processing tools cannot capture, store, manage and analyse them efficiently. Big Data is not only about size: the speed at which data arrive and the mix of formats also create the challenge.\n\n**Where Big Data comes from**\n\n- online transactions, e-commerce and mobile apps;\n- social media posts, reviews and clicks;\n- sensors and Internet of Things devices (machines, vehicles, smart meters);\n- server, application and network **log files**;\n- call-centre recordings, emails and documents;\n- public and third-party datasets (weather, markets, maps).\n\n**Why Big Data matters**\n\n- It allows analysis of **entire populations** rather than samples.\n- It supports **real-time decisions** (fraud alerts, dynamic pricing).\n- It reveals **patterns** invisible in smaller datasets, such as subtle customer preferences.\n\n**Traditional data versus Big Data**\n\n| Traditional data | Big Data |\n|---|---|\n| Mostly structured | Structured, semi-structured and unstructured |\n| Gigabytes to terabytes | Terabytes to petabytes and more |\n| Batch updates | Continuous, real-time streams |\n| Central relational database | Distributed storage and processing (clusters, cloud) |\n\n**Example.** An airline collects booking records, mobile app activity, check-in data, engine sensor readings and customer service chats, creating a high-volume, high-speed and mixed-format data environment.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The characteristics of Big Data (the Vs)",
+      "content": "Big Data is usually described by its **\"Vs\"**.\n\n1. **Volume** – the sheer **amount** of data generated and stored.\n2. **Velocity** – the **speed** at which data are generated and must be **processed**, often in real time (streaming).\n3. **Variety** – the range of **formats and sources**: structured tables, semi-structured JSON/XML, unstructured text, images and video.\n4. **Veracity** – the **trustworthiness, accuracy and quality** of data; data may be inaccurate, biased, misleading or incomplete.\n5. **Value** – the **usefulness** of the data in producing business benefit; collecting data is pointless unless it creates value.\n\nSome texts add **variability** (changing meaning or flow rates) and **visualisation** (presenting results understandably).\n\n**Matching scenarios to Vs**\n\n| Scenario | V |\n|---|---|\n| A system cannot process aircraft engine sensor data in real time | Velocity |\n| Social media comments are misleading, inaccurate or biased | Veracity |\n| Data arrive as invoices, emails, images and sensor logs | Variety |\n| Storage fills up during peak season | Volume |\n| Large spending on data collection with no improvement in decisions | Value |\n\n**Past MCQs**\n\n- **Spring 2026 Q1(v)** (1 mark): an airline's failure to process real-time engine sensor data affected **velocity**.\n- **Autumn 2026 Q1(iv)** (1 mark): misleading, inaccurate or biased social media comments relate to **veracity**.",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Methods of Big Data collection",
+      "content": "Organisations gather Big Data through several **collection methods**:\n\n1. **Transaction systems** – point-of-sale, e-commerce checkouts, ERP and banking systems record every transaction.\n2. **Web and mobile analytics** – tracking clicks, page views, session times and app usage.\n3. **Social media monitoring** – collecting posts, comments, likes and shares through platform interfaces.\n4. **IoT devices and sensors** – smart shelves, RFID tags, GPS trackers, machine sensors and smart meters continuously transmit real-time data to central systems.\n5. **Log files** – servers, applications and networks automatically generate logs of events, errors and user activity.\n6. **APIs and data feeds** – obtaining data from partners, suppliers, market data providers and public datasets.\n7. **Web scraping** – automated extraction of publicly available web content (subject to legal and ethical limits).\n8. **Surveys and customer feedback platforms** at large scale, including loyalty programmes.\n9. **Third-party data purchase** from data brokers.\n\n**Applying to a supermarket (own example).** A supermarket chain can use loyalty-card transactions, app activity, smart shelf sensors, Wi-Fi footfall counters and social media monitoring to understand preferences and sales trends.\n\n**Autumn 2026 Q5(b)** (4 marks, 64% pass for Q5) asked for four Big Data collection methods for a supermarket. The examiners noted that students did not mention **log files** generated by servers, applications and networks, or **IoT devices and sensors** transmitting real-time data to central systems.\n\nWhen choosing methods, consider legality, consent, cost and the quality of the data each method produces.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Challenges of Big Data and solutions",
+      "content": "Big Data creates challenges that map closely to its characteristics. Examiners expect each challenge **paired with a solution**.\n\n| Challenge | Explanation | Solution |\n|---|---|---|\n| **Data quality (veracity)** | Inconsistent, duplicated or inaccurate records | Data governance, validation at source, cleansing tools, master data management |\n| **Variety / integration** | Data arrive in different formats from many systems | Data integration and ETL/ELT tools, data lakes, common data standards |\n| **Volume / storage** | Growing data exceed storage capacity | Scalable distributed or cloud storage, tiered storage, archiving |\n| **Velocity / processing** | Systems slow down at peak times; real-time needs unmet | Distributed processing (e.g. cluster computing), stream processing, elastic cloud resources |\n| **Security and privacy** | Sensitive personal data at risk | Encryption, access controls, anonymisation, compliance with data protection rules |\n| **Skills shortage** | Lack of data scientists and engineers | Training, hiring, partnerships, managed analytics services |\n| **Cost** | Infrastructure and tools are expensive | Cloud pay-as-you-go, prioritising high-value use cases |\n| **Value realisation** | Data collected without clear use | Define business questions first; measure benefits |\n\n**Spring 2026 Q2(b)** (6 marks, 28% pass for Q2): an airline faced inconsistent records, different formats, storage and processing difficulties during peak seasons, and concerns about protecting passenger data. The examiners said students explained the challenges correctly but **failed to recommend a solution for each**.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Big Data technologies and storage",
+      "content": "Traditional single-server relational databases struggle with Big Data, so organisations use:\n\n- **Distributed storage:** data spread across many servers (nodes) in a cluster, so capacity grows by adding nodes.\n- **Distributed processing frameworks:** splitting tasks into parts processed in parallel across the cluster (for example, MapReduce-style processing and in-memory engines).\n- **NoSQL databases:** flexible schemas for semi-structured and unstructured data (chapter 8).\n- **Data lakes:** central repositories holding raw data in its original format until needed; flexible but need governance to avoid becoming \"data swamps\".\n- **Data warehouses:** structured, cleaned data organised for reporting (chapter 7).\n- **Stream processing:** analysing data as it arrives, for real-time alerts.\n- **Cloud platforms:** elastic storage and computing, paid by use (chapter 14).\n\n**Data lake versus data warehouse**\n\n| Data lake | Data warehouse |\n|---|---|\n| Raw data, any format | Cleaned, structured data |\n| Schema applied when read | Schema defined before loading |\n| Suits data scientists and exploration | Suits business reporting |\n| Lower storage cost, higher governance risk | Higher preparation effort, trusted data |\n\n**Example.** A telecom company stores all call records and network logs in a cloud data lake, processes them in parallel to detect network faults, and loads summarised, cleaned results into a data warehouse for management reports.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Applications and implications of Big Data",
+      "content": "**Applications**\n\n- **Retail:** recommendation engines, demand forecasting, personalised offers, store layout analysis.\n- **Banking and insurance:** real-time fraud detection, credit scoring using wider data, claims analytics.\n- **Manufacturing:** predictive maintenance from sensor data, quality control.\n- **Healthcare:** analysing patient records and device data to improve treatment.\n- **Transport and logistics:** route optimisation, fleet tracking.\n- **Government:** traffic management, tax compliance analytics.\n- **Audit and accounting:** analysing complete transaction populations, continuous monitoring.\n\n**Positive implications**\n\n- better, faster, evidence-based decisions;\n- new products and revenue streams;\n- improved customer experience;\n- operational efficiency and cost reduction.\n\n**Negative implications and risks**\n\n- **privacy intrusion** and surveillance concerns;\n- **security breaches** with larger impact because more data are concentrated;\n- **bias and discrimination** from unrepresentative data;\n- **regulatory compliance** burdens;\n- **high costs** and dependency on scarce skills;\n- **information overload** and false patterns.\n\n**Balanced view.** Big Data creates value only when supported by governance, quality controls, security and clear business objectives. Accountants can help by assessing data quality, evaluating return on investment and ensuring controls over data used in financial reporting.\n\n**Example.** An insurer uses telematics devices in customers' cars to price motor policies by driving behaviour. Safe drivers pay less (value), but the insurer must explain the data use clearly, protect location data and check that pricing does not unfairly penalise groups such as night-shift workers.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Big Data",
+      "definition": "Datasets too large, fast or varied for traditional tools to manage efficiently."
+    },
+    {
+      "term": "Volume",
+      "definition": "The amount of data generated and stored."
+    },
+    {
+      "term": "Velocity",
+      "definition": "The speed at which data are generated and processed."
+    },
+    {
+      "term": "Variety",
+      "definition": "The range of data formats and sources."
+    },
+    {
+      "term": "Veracity",
+      "definition": "The trustworthiness and accuracy of data."
+    },
+    {
+      "term": "Value",
+      "definition": "The business usefulness of data."
+    },
+    {
+      "term": "Data lake",
+      "definition": "A repository storing raw data in original formats."
+    },
+    {
+      "term": "Distributed processing",
+      "definition": "Splitting processing across many servers working in parallel."
+    },
+    {
+      "term": "Stream processing",
+      "definition": "Analysing data continuously as it arrives."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Five Vs",
+      "content": "Volume (amount), Velocity (speed), Variety (formats), Veracity (trust), Value (usefulness)",
+      "when_to_use": "Matching scenarios to characteristics."
+    },
+    {
+      "name": "Challenge → solution",
+      "content": "Quality → governance/cleansing; formats → integration/ETL; volume → scalable storage; speed → distributed/stream processing; privacy → encryption/access control",
+      "when_to_use": "Big Data challenge questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the Big Data characteristic in each case: (a) a bank's fraud system must score card transactions within milliseconds; (b) a retailer collects receipts, product images and customer videos; (c) online reviews include fake and misleading posts; (d) a platform stores 5 petabytes of data.",
+      "solution_steps": [
+        "(a) Speed of processing: velocity.",
+        "(b) Many formats: variety.",
+        "(c) Trustworthiness of data: veracity.",
+        "(d) Amount of data: volume."
+      ],
+      "final_answer": "(a) velocity; (b) variety; (c) veracity; (d) volume.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A ride-hailing company wants to understand demand patterns. Suggest four Big Data collection methods it could use.",
+      "solution_steps": [
+        "GPS sensors in drivers' phones and vehicles: IoT data transmitting real-time locations.",
+        "App usage and transaction data: ride requests, cancellations and fares recorded by the platform.",
+        "Server and application log files: records of app errors, waiting times and peak loads.",
+        "External APIs: weather, traffic and event calendars to explain demand spikes."
+      ],
+      "final_answer": "Vehicle GPS sensors, app transactions, log files and external API feeds.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "An online marketplace finds: duplicate and conflicting seller records; product data arriving as spreadsheets, JSON feeds and images; its database slowing down during sale events; and customers' card and address data stored without encryption. Identify each Big Data challenge and recommend a solution.",
+      "solution_steps": [
+        "Duplicate and conflicting records: a data quality (veracity) challenge; apply data governance, validation at onboarding and master data management for sellers.",
+        "Mixed formats: a variety and integration challenge; use ETL/ELT tools and a data lake with common standards to integrate the feeds.",
+        "Slowdown during sales: a volume and velocity challenge; move to distributed or cloud infrastructure that scales elastically, with stream processing for real-time events.",
+        "Unencrypted personal data: a security and privacy challenge; encrypt data at rest and in transit, restrict access and comply with data protection requirements."
+      ],
+      "final_answer": "Quality → governance/MDM; variety → integration; scale → elastic distributed processing; privacy → encryption and access control.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Explaining challenges without solutions.",
+      "correct_way": "Pair each challenge with a specific solution, as examiners require."
+    },
+    {
+      "mistake": "Confusing velocity with volume.",
+      "correct_way": "Velocity is speed; volume is amount."
+    },
+    {
+      "mistake": "Confusing veracity with value.",
+      "correct_way": "Veracity is trustworthiness; value is usefulness."
+    },
+    {
+      "mistake": "Listing only surveys as collection methods.",
+      "correct_way": "Include IoT sensors, log files, transactions, APIs, social media."
+    },
+    {
+      "mistake": "Assuming a data lake needs no governance.",
+      "correct_way": "Without governance it becomes a data swamp."
+    },
+    {
+      "mistake": "Ignoring privacy implications.",
+      "correct_way": "Large personal datasets raise privacy and security risks."
+    }
+  ],
+  "exam_tips": [
+    "Name the V and justify it from the scenario words (speed, format, accuracy).",
+    "Use a table: challenge, explanation, solution.",
+    "Mention log files and IoT sensors in collection answers.",
+    "Balance applications with risks when discussing implications."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Failure to process sensor data in real time affects:",
+      "options": [
+        "Volume",
+        "Velocity",
+        "Variety",
+        "Value"
+      ],
+      "answer": 1,
+      "explanation": "Speed of processing.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Misleading or biased social media comments relate to:",
+      "options": [
+        "Veracity",
+        "Velocity",
+        "Variety",
+        "Volume"
+      ],
+      "answer": 0,
+      "explanation": "Trustworthiness.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Data arriving as tables, JSON, images and audio illustrates:",
+      "options": [
+        "Value",
+        "Veracity",
+        "Variety",
+        "Velocity"
+      ],
+      "answer": 2,
+      "explanation": "Formats.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Records automatically generated by servers and networks are:",
+      "options": [
+        "Surveys",
+        "Focus groups",
+        "Interviews",
+        "Log files"
+      ],
+      "answer": 3,
+      "explanation": "Log files.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "The best solution to data arriving in different formats is:",
+      "options": [
+        "Encryption",
+        "Data integration tools",
+        "Password policies",
+        "Tape backups"
+      ],
+      "answer": 1,
+      "explanation": "Integration/ETL.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A repository storing raw data in original formats is a:",
+      "options": [
+        "Data lake",
+        "Data mart only",
+        "Spreadsheet",
+        "Backup tape"
+      ],
+      "answer": 0,
+      "explanation": "Data lake.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Slow processing at peak demand is best solved by:",
+      "options": [
+        "Data masking",
+        "More surveys",
+        "Distributed or elastic computing",
+        "Data classification"
+      ],
+      "answer": 2,
+      "explanation": "Scale processing.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Spending heavily on data with no better decisions is a failure of:",
+      "options": [
+        "Volume",
+        "Variety",
+        "Velocity",
+        "Value"
+      ],
+      "answer": 3,
+      "explanation": "Value.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A data warehouse differs from a data lake because it holds:",
+      "options": [
+        "Raw unprocessed data",
+        "Cleaned, structured data",
+        "Only images",
+        "Only log files"
+      ],
+      "answer": 1,
+      "explanation": "Warehouse data are prepared.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A major risk of concentrating Big Data is:",
+      "options": [
+        "Larger impact of breaches",
+        "Lower storage need",
+        "Fewer formats",
+        "No privacy issues"
+      ],
+      "answer": 0,
+      "explanation": "More data at stake.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Smart shelves transmitting stock levels in real time are a collection method using:",
+      "options": [
+        "Focus groups",
+        "Data brokers",
+        "IoT sensors",
+        "Web scraping"
+      ],
+      "answer": 2,
+      "explanation": "IoT.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Analysing data continuously as it arrives is:",
+      "options": [
+        "Batch processing",
+        "Archiving",
+        "Normalization",
+        "Stream processing"
+      ],
+      "answer": 3,
+      "explanation": "Stream processing.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the five main characteristics of Big Data.",
+      "model_answer": "1. **Volume:** the very large amount of data generated and stored.\n2. **Velocity:** the speed at which data arrive and must be processed, often in real time.\n3. **Variety:** the many formats and sources (structured, semi-structured, unstructured).\n4. **Veracity:** the trustworthiness and accuracy of data, which may be biased or incomplete.\n5. **Value:** the business benefit obtained from analysing the data.",
+      "marking_points": [
+        {
+          "point": "Volume",
+          "marks": 1
+        },
+        {
+          "point": "Velocity",
+          "marks": 1
+        },
+        {
+          "point": "Variety",
+          "marks": 1
+        },
+        {
+          "point": "Veracity",
+          "marks": 1
+        },
+        {
+          "point": "Value",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Briefly explain four methods a retailer could use to collect Big Data.",
+      "model_answer": "1. **Transaction systems:** point-of-sale and online checkout records of every sale.\n2. **IoT devices and sensors:** smart shelves and footfall counters sending real-time data.\n3. **Log files:** server, application and network logs capturing user activity and events.\n4. **Social media monitoring:** collecting customer comments and reviews to understand preferences.",
+      "marking_points": [
+        {
+          "point": "Transactions",
+          "marks": 1
+        },
+        {
+          "point": "IoT",
+          "marks": 1
+        },
+        {
+          "point": "Logs",
+          "marks": 1
+        },
+        {
+          "point": "Social media",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A bank faces three Big Data challenges: inconsistent customer data across systems, mobile banking slowing down at month-end, and concerns about protecting customers' personal information. Explain each challenge and recommend a solution.",
+      "model_answer": "1. **Data quality (veracity):** inconsistent records reduce trust in analytics and reports.\n2. Solution: **data governance and master data management**, with validation and cleansing.\n3. **Processing speed and volume (velocity/volume):** systems cannot handle peak loads.\n4. Solution: **scalable distributed or cloud infrastructure** with elastic capacity and load balancing.\n5. **Security and privacy:** personal data are attractive to attackers and regulated.\n6. Solution: **encryption, strict access controls, anonymisation** for analytics and compliance monitoring.",
+      "marking_points": [
+        {
+          "point": "Quality",
+          "marks": 1
+        },
+        {
+          "point": "Quality solution",
+          "marks": 1
+        },
+        {
+          "point": "Speed",
+          "marks": 1
+        },
+        {
+          "point": "Speed solution",
+          "marks": 1
+        },
+        {
+          "point": "Privacy",
+          "marks": 1
+        },
+        {
+          "point": "Privacy solution",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What exactly is Big Data?",
+    "What are the Vs of Big Data?",
+    "How do I tell velocity from volume in a question?",
+    "What's the difference between veracity and value?",
+    "How do companies collect Big Data?",
+    "What challenges does Big Data create?",
+    "What's the difference between a data lake and a data warehouse?",
+    "What are the risks of Big Data?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: misleading or biased social media data relates to veracity",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5(b)",
+      "marks": 4,
+      "what_was_tested": "Four methods of Big Data collection for a supermarket (Q5 pass rate 64%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: inability to process real-time sensor data affects velocity",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2(b)",
+      "marks": 6,
+      "what_was_tested": "Big Data challenges faced by an airline and a solution for each (Q2 pass rate 28%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The number of 'Vs' varies between sources (three, five or more); this chapter uses five, which matches the characteristics tested in 2026.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

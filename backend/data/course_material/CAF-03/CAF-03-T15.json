@@ -1,0 +1,551 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T15",
+  "order": 15,
+  "section": "B",
+  "title": "IT governance and management frameworks and ICT return on investment",
+  "standards": [
+    "Syllabus B.7",
+    "COBIT (to the extent of the study text)"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.7 (P2/T2): Describe the frameworks and best practices for IT governance and management. Recommend on adequacy and improvement of ICT processes and controls including Return on Investment (ROI)"
+  ],
+  "summary": "This chapter covers IT governance and management, COBIT, ITIL and other frameworks including Pakistan regulatory requirements, IT governance best practices, return on investment in ICT with financial and non-financial factors, and recommending improvements to ICT processes and controls.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "IT governance and IT management",
+      "content": "The syllabus asks students to **describe the frameworks and best practices for IT governance and management** and to **recommend on adequacy and improvement of ICT processes and controls including Return on Investment (ROI)** (B.7).\n\n**IT governance** is the system by which the **board and senior management direct and control** the use of IT so that it **supports business strategy, delivers value, manages risk and uses resources responsibly**. It is part of corporate governance.\n\n**IT management** is the **planning, building, running and monitoring** of IT activities, in line with the direction set by governance.\n\n| IT governance | IT management |\n|---|---|\n| Board and senior management | CIO, IT managers and teams |\n| Sets direction, priorities and policies | Plans and executes |\n| Evaluates and monitors | Delivers services and projects |\n| Asks \"are we doing the right things?\" | Asks \"are we doing things right?\" |\n\n**Objectives (focus areas) of IT governance**\n\n1. **Strategic alignment** of IT with business goals.\n2. **Value delivery** – IT investments produce expected benefits.\n3. **Risk management** – IT risks (security, continuity, compliance) are understood and controlled.\n4. **Resource management** – efficient use of people, infrastructure, applications and data.\n5. **Performance measurement** – tracking IT performance against targets.\n\n**Why it matters.** Without governance, IT spending may be driven by individual preferences, projects may not support strategy, risks may be ignored and accountability may be unclear. Boards are increasingly expected to oversee technology and cyber risk; in Pakistan, regulators such as the SBP and SECP have issued technology governance and cyber security requirements for regulated entities.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "COBIT",
+      "content": "**COBIT (Control Objectives for Information and Related Technologies)**, issued by ISACA, is a **framework for the governance and management of enterprise information and technology**. The syllabus lists COBIT as a specified framework, examined to the extent of the study text.\n\n**Key ideas of COBIT (current version, general description)**\n\n- **Separates governance from management.**\n- **Governance objectives** are grouped under **Evaluate, Direct and Monitor (EDM)**: the board evaluates options, directs management and monitors performance.\n- **Management objectives** are grouped into domains:\n  - **APO – Align, Plan and Organise** (strategy, architecture, budget, risk, security management);\n  - **BAI – Build, Acquire and Implement** (projects, requirements, change management, solutions);\n  - **DSS – Deliver, Service and Support** (operations, service requests, incidents, continuity, security services);\n  - **MEA – Monitor, Evaluate and Assess** (performance, internal control, compliance).\n- **Governance system principles** include providing stakeholder value, a holistic approach, a dynamic system tailored to the enterprise, and an end-to-end view covering the whole organisation.\n- **Components (enablers)**: processes, organisational structures, policies, information, culture and behaviour, people and skills, and services and infrastructure.\n- **Goals cascade** links stakeholder needs to enterprise goals, alignment goals and IT objectives.\n- **Capability and maturity levels** help assess and improve processes.\n\n**Benefits of COBIT:** common language between business and IT, clear accountability, alignment with strategy, a basis for audit and assurance, and integration with other standards.\n\n**Example.** A company with no formal IT governance uses COBIT to define an IT steering committee (EDM), an IT strategy and budget process (APO), formal change management (BAI), incident management (DSS) and periodic control reviews (MEA).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Other frameworks and standards",
+      "content": "| Framework | Focus |\n|---|---|\n| **ITIL (Information Technology Infrastructure Library)** | **IT service management**: standardising service delivery and support (incident, problem, change, service level management) to optimise service and **customer satisfaction through continual service improvement** |\n| **ISO/IEC 27001 and 27002** | Information security management system requirements and security controls (chapter 20) |\n| **ISO/IEC 27005** | Information security risk management (chapter 19) |\n| **ISO/IEC 38500** | Principles for the governance of IT by boards |\n| **NIST Cybersecurity Framework** | Managing cyber risk through functions such as identify, protect, detect, respond and recover (and govern) |\n| **TOGAF (The Open Group Architecture Framework)** | Designing and managing **enterprise architecture** |\n| **PRINCE2 / PMBOK** | Project management |\n| **COSO** | Internal control and enterprise risk management |\n\n**Pakistan-specific requirements listed in the syllabus** (examined to the extent of the study text): the **SBP Enterprise Technology Governance and Risk Management Framework** for banks and financial institutions; the **SECP Guidelines for Cyber Security** for regulated entities; and the national **cyber security policy**.\n\n**How they fit together.** COBIT provides the overall governance structure; ITIL details service management processes; ISO 27001 details security management; TOGAF guides architecture; project frameworks guide delivery. Organisations select and tailor them rather than adopting all.\n\n**Autumn 2026 Q1(x)** (1 mark): a framework that standardises IT **service management** and improves customer satisfaction through **continual service improvement** is **ITIL**. COBIT, NIST and TOGAF were the distractors.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Best practices for IT governance and management",
+      "content": "**Best practices**\n\n1. **Clear IT governance structure:** board oversight, an **IT steering committee** with business representation, defined roles (CIO, CISO) and accountability.\n2. **Alignment of IT with business strategy:** an IT strategy and project portfolio approved against business priorities.\n3. **Formal IT investment and procurement process:** business cases, approval limits, competitive procurement – not decisions at one person's discretion.\n4. **Risk management process:** documented identification, assessment and treatment of IT risks.\n5. **Adoption of recognised frameworks** (COBIT, ITIL, ISO 27001) tailored to the organisation.\n6. **Formal change management and documentation:** changes requested, tested, approved and recorded.\n7. **Information security management:** policies, controls, incident response.\n8. **Skills and succession planning:** training, documentation and cross-training to avoid **key-person dependency**.\n9. **Performance measurement:** KPIs, service levels, dashboards to the board.\n10. **Independent assurance:** internal and external IT audits.\n\n**Spring 2026 Q7** (5 marks, 15% pass for Q7): a textile company had an old, poorly documented in-house system, dependence on one remaining developer, an IT head lacking governance experience, no risk process or framework, procurement at the IT head's discretion and a data breach. Students had to explain three best practices linked to these weaknesses. The examiners expected a **clear IT governance structure**, **alignment of IT projects with business strategy** and **formal change management and documentation procedures**.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Return on investment in ICT",
+      "content": "**Return on investment (ROI)** measures whether an ICT investment produces benefits that justify its cost.\n\n**Simple ROI formula:** ROI = (Total benefits − Total costs) ÷ Total costs × 100%\n\n**Costs to include (total cost of ownership)**\n\n- hardware, software licences or subscriptions;\n- implementation, consultancy, customisation and data migration;\n- training and change management;\n- ongoing maintenance, support, upgrades and staff;\n- disruption during implementation.\n\n**Financial benefits**\n\n- cost savings (fewer staff hours, lower inventory, less paper);\n- increased revenue (new channels, better pricing);\n- reduced errors, fraud and penalties;\n- working capital improvements (faster collections).\n\nOther financial measures include **payback period**, **net present value** and **internal rate of return**.\n\n**Non-financial and strategic factors**\n\n- **improved decision-making** through better information;\n- **customer engagement and satisfaction**;\n- **improved market positioning** and competitive advantage;\n- **ability to innovate and support future digital transformation**;\n- **compliance and risk reduction**;\n- employee satisfaction and productivity;\n- **scalability** for growth.\n\nThese strategic benefits may not give **immediate financial returns** but can create **sustainable competitive advantage**.\n\n**Autumn 2026 Q3(c)** (5 marks, 20% pass for Q3): a manufacturer wanted to evaluate the return on its ERP investment. Students had to discuss the financial and non-financial factors. The examiners noted that students did not discuss the **long-term strategic value** of ERP: enhanced customer engagement, improved market positioning and the ability to innovate and support future digital transformation.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Recommending improvements to ICT processes and controls",
+      "content": "**Worked ROI example (own figures).** A distributor invests Rs. 30 million in an ERP (implementation Rs. 20 million plus Rs. 2 million a year support for 5 years = Rs. 30 million). Expected benefits over 5 years: staff savings Rs. 25 million and inventory carrying cost savings Rs. 15 million, total Rs. 40 million.\n\n- ROI = (Rs. 40 million − Rs. 30 million) ÷ Rs. 30 million × 100% = 33.3%.\n- Non-financial benefits (faster reporting, better customer service) strengthen the case.\n- Sensitivity: if savings fall by 25% to Rs. 30 million, ROI = 0%, so benefits realisation must be managed.\n\n**Approach to improvement recommendations**\n\n1. **Assess current processes and controls** against business needs and frameworks.\n2. **Identify gaps**: manual workarounds, weak access control, undocumented changes, no performance review.\n3. **Prioritise** improvements by risk reduction and value.\n4. **Prepare a business case** with costs, benefits and ROI.\n5. **Implement** through change management and training.\n6. **Monitor** benefits and controls; conduct **regular ICT audits and assessments**.\n\n**Linking to a scenario (logistics company, Autumn 2026 Q7, 6 marks, 10% pass):** the examiners expected improvements such as **automating repetitive data entry**, **standardising ICT procedures across branches** and **regular ICT audits and assessments**, each clearly linked to the issues identified.\n\n**Answer tip.** Do not give generic lists. Each improvement must be distinct and tied to a weakness, with the benefit stated.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "IT governance",
+      "definition": "Board and senior management direction and control of IT to support strategy and manage risk."
+    },
+    {
+      "term": "IT management",
+      "definition": "Planning, building, running and monitoring IT activities."
+    },
+    {
+      "term": "COBIT",
+      "definition": "ISACA framework for governance and management of enterprise IT."
+    },
+    {
+      "term": "EDM",
+      "definition": "Evaluate, Direct and Monitor – COBIT governance objectives."
+    },
+    {
+      "term": "ITIL",
+      "definition": "Framework for IT service management and continual service improvement."
+    },
+    {
+      "term": "TOGAF",
+      "definition": "Framework for enterprise architecture."
+    },
+    {
+      "term": "IT steering committee",
+      "definition": "A committee aligning IT priorities with business strategy."
+    },
+    {
+      "term": "Return on investment",
+      "definition": "Net benefit of an investment as a percentage of its cost."
+    },
+    {
+      "term": "Total cost of ownership",
+      "definition": "All costs of acquiring, implementing and running a system."
+    },
+    {
+      "term": "Key-person dependency",
+      "definition": "Reliance on one individual for critical knowledge."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ROI",
+      "content": "ROI = (Total benefits − Total costs) ÷ Total costs × 100%",
+      "when_to_use": "Evaluating ICT investments."
+    },
+    {
+      "name": "IT governance focus areas",
+      "content": "Strategic alignment, value delivery, risk management, resource management, performance measurement",
+      "when_to_use": "Governance questions."
+    },
+    {
+      "name": "COBIT domains",
+      "content": "EDM (governance); APO, BAI, DSS, MEA (management)",
+      "when_to_use": "COBIT questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the framework: (a) a company standardises incident and change management to improve IT service quality; (b) a board adopts a framework separating governance from management with EDM objectives; (c) an organisation designs its enterprise architecture; (d) a company implements an information security management system.",
+      "solution_steps": [
+        "(a) IT service management with continual improvement: ITIL.",
+        "(b) Governance and management of enterprise IT with EDM: COBIT.",
+        "(c) Enterprise architecture: TOGAF.",
+        "(d) Information security management system: ISO/IEC 27001."
+      ],
+      "final_answer": "(a) ITIL; (b) COBIT; (c) TOGAF; (d) ISO 27001.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A retailer spends Rs. 12 million on a self-checkout system (Rs. 8 million installation plus Rs. 1 million a year maintenance for 4 years). It expects labour savings of Rs. 3.5 million a year for 4 years. Calculate ROI and list two non-financial factors.",
+      "solution_steps": [
+        "Total costs: Rs. 8 million + (Rs. 1 million × 4 years) = Rs. 12 million.",
+        "Total benefits: Rs. 3.5 million × 4 years = Rs. 14 million.",
+        "ROI = (Rs. 14 million − Rs. 12 million) ÷ Rs. 12 million × 100% = 16.7%.",
+        "Non-financial factor 1: shorter queues and better customer experience.",
+        "Non-financial factor 2: possible customer resistance and increased risk of theft at self-checkouts, requiring monitoring."
+      ],
+      "final_answer": "ROI 16.7%, plus customer experience and theft-risk considerations.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A trading company's IT head buys hardware at his discretion, there is no IT strategy, the only developer who understands the core system plans to leave, system changes are made directly in production without records, and there is no risk register. Recommend four best practices linked to these weaknesses.",
+      "solution_steps": [
+        "Establish a clear IT governance structure, including an IT steering committee with business representation and a formal procurement process with business cases and approval limits, so purchases match needs.",
+        "Align IT with strategy through an approved IT strategy and project portfolio, so investments support business priorities.",
+        "Introduce formal change management and documentation: request, test, approve and record changes, using a separate test environment.",
+        "Reduce key-person dependency through documentation, cross-training of junior staff and succession planning before the developer leaves.",
+        "Implement a documented IT risk management process with a risk register, ideally using a framework such as COBIT, and report risks to the board."
+      ],
+      "final_answer": "Governance structure and procurement controls, strategic alignment, change management, succession planning and a risk process.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Confusing ITIL with COBIT.",
+      "correct_way": "ITIL is service management; COBIT is governance and management of enterprise IT."
+    },
+    {
+      "mistake": "Listing best practices without linking to weaknesses.",
+      "correct_way": "Link each practice to a scenario issue and its benefit."
+    },
+    {
+      "mistake": "Considering only financial factors in ROI.",
+      "correct_way": "Include strategic and non-financial benefits."
+    },
+    {
+      "mistake": "Omitting ongoing costs in ROI.",
+      "correct_way": "Use total cost of ownership."
+    },
+    {
+      "mistake": "Treating governance as the IT department's job only.",
+      "correct_way": "The board and senior management are responsible."
+    },
+    {
+      "mistake": "Giving several improvements for one issue.",
+      "correct_way": "Give distinct improvements across issues."
+    }
+  ],
+  "exam_tips": [
+    "Separate governance (direct, evaluate, monitor) from management (plan, build, run, monitor).",
+    "Learn one defining feature of each framework for MCQs.",
+    "Show ROI calculations with rupee amounts and percentages.",
+    "Link governance best practices to named weaknesses."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A framework for IT service management and continual service improvement is:",
+      "options": [
+        "COBIT",
+        "ITIL",
+        "TOGAF",
+        "NIST"
+      ],
+      "answer": 1,
+      "explanation": "ITIL.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Responsibility for IT governance rests mainly with the:",
+      "options": [
+        "Board and senior management",
+        "Help desk staff",
+        "Software vendor",
+        "Network engineer"
+      ],
+      "answer": 0,
+      "explanation": "Governance is a board matter.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "COBIT governance objectives are grouped under:",
+      "options": [
+        "APO",
+        "DSS",
+        "EDM",
+        "BAI"
+      ],
+      "answer": 2,
+      "explanation": "Evaluate, Direct and Monitor.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "ROI is calculated as:",
+      "options": [
+        "Costs ÷ Benefits",
+        "Benefits − Costs only",
+        "Benefits × Costs",
+        "(Benefits − Costs) ÷ Costs"
+      ],
+      "answer": 3,
+      "explanation": "Net benefit over cost.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A framework for enterprise architecture is:",
+      "options": [
+        "ITIL",
+        "TOGAF",
+        "ISO 27005",
+        "COSO"
+      ],
+      "answer": 1,
+      "explanation": "TOGAF.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Procurement decisions made solely at the IT head's discretion indicate a need for:",
+      "options": [
+        "Formal procurement controls",
+        "More server capacity",
+        "Faster network links",
+        "A data warehouse"
+      ],
+      "answer": 0,
+      "explanation": "Governance structure.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "COBIT's BAI domain covers:",
+      "options": [
+        "Board evaluation",
+        "Monitoring compliance",
+        "Build, acquire and implement",
+        "Service desk operation"
+      ],
+      "answer": 2,
+      "explanation": "Build, Acquire and Implement.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which is a non-financial factor in ICT ROI evaluation?",
+      "options": [
+        "Licence cost",
+        "Staff cost savings",
+        "Maintenance fees",
+        "Improved market positioning"
+      ],
+      "answer": 3,
+      "explanation": "Strategic benefit.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Undocumented changes to an in-house system call for:",
+      "options": [
+        "Faster hardware",
+        "Formal change management",
+        "More cloud storage",
+        "Extra printers"
+      ],
+      "answer": 1,
+      "explanation": "Change management.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Costs Rs. 20m, benefits Rs. 26m. ROI is:",
+      "options": [
+        "30%",
+        "23%",
+        "6%",
+        "130%"
+      ],
+      "answer": 0,
+      "explanation": "(26 − 20) ÷ 20 = 30%.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Ensuring IT investments produce expected benefits is the focus area of:",
+      "options": [
+        "Resource management",
+        "Risk management",
+        "Value delivery",
+        "Performance only"
+      ],
+      "answer": 2,
+      "explanation": "Value delivery.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Reliance on one developer for an undocumented system is best addressed by:",
+      "options": [
+        "Buying servers",
+        "Increasing his salary only",
+        "Outsourcing all IT",
+        "Documentation and cross-training"
+      ],
+      "answer": 3,
+      "explanation": "Reduce key-person dependency.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the meaning of IT governance and its five focus areas.",
+      "model_answer": "1. **IT governance** is the system by which the board and senior management direct and control IT to support strategy, deliver value and manage risk.\n2. **Strategic alignment** of IT with business goals.\n3. **Value delivery** from IT investments.\n4. **Risk management** of IT-related risks and **resource management** of people and technology.\n5. **Performance measurement** against targets.",
+      "marking_points": [
+        {
+          "point": "Meaning",
+          "marks": 1
+        },
+        {
+          "point": "Alignment",
+          "marks": 1
+        },
+        {
+          "point": "Value",
+          "marks": 1
+        },
+        {
+          "point": "Risk/resources",
+          "marks": 1
+        },
+        {
+          "point": "Performance",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Discuss the financial and non-financial factors a company should consider when evaluating the return on an ERP investment.",
+      "model_answer": "1. **Financial costs:** licences, implementation, data migration, training and ongoing support (total cost of ownership).\n2. **Financial benefits:** labour savings, lower inventory, fewer errors, faster collections, measured by ROI, payback or NPV.\n3. **Non-financial:** better decision-making and real-time information.\n4. **Strategic value:** enhanced customer engagement and improved market positioning.\n5. **Future capability:** ability to innovate and support digital transformation, plus compliance and scalability, which may not give immediate returns.",
+      "marking_points": [
+        {
+          "point": "Costs",
+          "marks": 1
+        },
+        {
+          "point": "Benefits",
+          "marks": 1
+        },
+        {
+          "point": "Decisions",
+          "marks": 1
+        },
+        {
+          "point": "Customer/market",
+          "marks": 1
+        },
+        {
+          "point": "Innovation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "A garment manufacturer has: an undocumented in-house system maintained by junior staff; an IT head with no governance experience; no risk process or framework; servers bought beyond requirements; and a recent customer data breach. Explain three best practices it should adopt, linking each to the weaknesses.",
+      "model_answer": "1. **Clear IT governance structure:** an IT steering committee with business representation and defined accountability.\n2. This addresses the IT head's limited governance experience and discretionary decisions, including excessive server purchases through formal procurement.\n3. **Alignment of IT with business strategy:** an approved IT strategy and investment process, ensuring purchases and projects meet business needs.\n4. **Formal change management and documentation:** documented, tested and approved changes.\n5. This reduces errors and key-person risk in the undocumented system; together with a **documented risk management process using a framework such as COBIT**, it helps prevent breaches.",
+      "marking_points": [
+        {
+          "point": "Structure",
+          "marks": 1
+        },
+        {
+          "point": "Link",
+          "marks": 1
+        },
+        {
+          "point": "Alignment",
+          "marks": 1
+        },
+        {
+          "point": "Change management",
+          "marks": 1
+        },
+        {
+          "point": "Link/risk",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between IT governance and IT management?",
+    "What is COBIT and what are its domains?",
+    "What is ITIL used for?",
+    "Which frameworks are listed in the CAF 3 syllabus?",
+    "What are IT governance best practices?",
+    "How do I calculate ROI on an IT project?",
+    "What non-financial factors matter in ICT ROI?",
+    "How do I recommend improvements to ICT processes?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(x)",
+      "marks": 1,
+      "what_was_tested": "MCQ: framework standardising IT service management (ITIL)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(c)",
+      "marks": 5,
+      "what_was_tested": "Financial and non-financial factors in evaluating ROI on an ERP investment (Q3 pass rate 20%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7",
+      "marks": 6,
+      "what_was_tested": "Improvements to ICT processes and controls supporting a logistics system (Q7 pass rate 10%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 5,
+      "what_was_tested": "Three IT governance and management best practices linked to weaknesses at a textile company (Q7 pass rate 15%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "COBIT is described from general knowledge of its current version (EDM, APO, BAI, DSS, MEA); the COBIT publication and ICAP's study text coverage were not opened.",
+    "The SBP Enterprise Technology Governance and Risk Management Framework and SECP cyber security guidelines are named from the syllabus only; their content was not opened.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

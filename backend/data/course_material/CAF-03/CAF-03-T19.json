@@ -1,0 +1,563 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T19",
+  "order": 19,
+  "section": "C",
+  "title": "Risks in IT environments: physical, digital, human and third-party",
+  "standards": [
+    "Syllabus C.1",
+    "ISO 27005 (to the extent of the study text)"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "C.1 (P2/T1): Discuss risks associated with IT environments including both physical and digital computing technologies"
+  ],
+  "summary": "This chapter covers the meaning and categories of IT risk, physical risks and controls, digital and human risks, IoT risks, AI-related risks, and outsourcing and third-party risks, with mitigations for each.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Risks in IT environments: an overview",
+      "content": "The syllabus asks students to **discuss risks associated with IT environments including both physical and digital computing technologies** (C.1). ISO 27005 (information security risk management) is listed as a specified reference, examined to the extent of the study text.\n\n**IT risk** is the possibility that an event involving information technology will **adversely affect** the organisation's objectives: its operations, finances, reputation or compliance.\n\n**Risk = likelihood × impact.** Risk management identifies threats and vulnerabilities, assesses likelihood and impact, and decides how to treat each risk.\n\n**Key terms**\n\n- **Asset:** anything of value (data, hardware, software, people, reputation).\n- **Threat:** a potential cause of harm (hacker, flood, careless employee).\n- **Vulnerability:** a weakness that a threat can exploit (unpatched software, weak passwords, no fire suppression).\n- **Control:** a measure that reduces likelihood or impact.\n\n**Categories of IT risk often used in exams**\n\n| Category | Meaning | Examples |\n|---|---|---|\n| **Physical risk** | Harm to or loss of physical assets | Theft of laptops, fire, flood, power failure, hardware failure |\n| **Digital (technical/cyber) risk** | Threats through technology and networks | Malware, phishing, DDoS attacks, hacking, software failure |\n| **Human risk** | Harm from people's actions or errors | Insider misuse, credential sharing, errors, social engineering victims |\n| **Third-party risk** | Risks from vendors and outsourcing | Provider outage, data breach at supplier |\n\n**Effects of IT risks:** service disruption, data loss or corruption, financial loss and fraud, regulatory penalties, legal claims and reputational damage.\n\n**Risk treatment options:** **avoid** (stop the activity), **reduce/mitigate** (controls), **transfer/share** (insurance, outsourcing contracts) or **accept** (where cost of control exceeds benefit).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Physical risks and controls",
+      "content": "**Physical risks** threaten hardware, facilities and media.\n\n**Examples**\n\n- **theft** of laptops, mobile phones, storage devices or servers;\n- **fire, flood, earthquake** and other natural disasters;\n- **power failures and surges**;\n- **overheating** and environmental failures;\n- **hardware failure** of servers and disks;\n- **unauthorised physical access** to data centres or offices;\n- **vandalism and sabotage**.\n\n**Controls**\n\n1. **Physical access controls:** locks, access cards, biometrics, visitor logs, security guards, CCTV.\n2. **Environmental controls:** fire detection and suppression, air conditioning, water detection, raised floors.\n3. **Power protection:** UPS, generators, surge protectors.\n4. **Device security:** **full-disk encryption** on laptops and phones, cable locks, asset registers, remote wipe capability.\n5. **Redundancy and backups** stored off-site.\n6. **Secure disposal** of old equipment and media.\n7. **Clear-desk and clear-screen policies.**\n\n**Spring 2026 Q6(a)** (7 marks, 24% pass for Q6): a bank suffered four incidents. One was a **laptop containing sensitive customer data stolen from branch premises** (the second that month). This is a **physical risk**. Mitigation includes **encrypting laptops**, **mobile device management with remote wipe**, physical security at branches and limiting sensitive data stored on devices. The examiners noted that students could not correctly identify the **type of risk** in each incident.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Digital and human risks",
+      "content": "**Digital risks** arise through technology and networks:\n\n- **phishing** emails and texts tricking people into clicking malicious links;\n- **malware and ransomware**;\n- **distributed denial of service (DDoS)**: floods of traffic from many sources overwhelm systems, making services unavailable;\n- **hacking** and exploitation of software vulnerabilities;\n- **software bugs** and failed updates.\n\n**Human risks** arise from people:\n\n- **insider threats:** employees **intentionally** misusing access or **sharing credentials** with unauthorised persons;\n- **errors and negligence**: wrong entries, misconfiguration, sending data to the wrong recipient;\n- **falling victim to social engineering**;\n- **key-person dependency** and skills gaps.\n\n**Classifying the Spring 2026 bank incidents (own analysis consistent with the examiners' comments)**\n\n| Incident | Risk type | Mitigation |\n|---|---|---|\n| Fraudulent texts and emails impersonating the bank, asking customers and staff for details | Digital (phishing) – exploiting human behaviour | Email filtering, customer and staff awareness, MFA, domain authentication |\n| Employees intentionally sharing login credentials with outsiders | Human (insider threat) | User and Entity Behaviour Analytics (UEBA), least privilege, monitoring, disciplinary policy |\n| Unusually large traffic from multiple sources making internet banking unavailable | Digital (DDoS) | DDoS protection services, traffic filtering, IDS/IPS, scalable capacity |\n| Laptops with customer data stolen | Physical | Encryption, remote wipe, physical security |\n\nThe examiners noted missing mitigations such as **UEBA, SIEM (security information and event management) and intrusion detection and prevention systems**.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "IoT risks",
+      "content": "IoT devices expand the **attack surface** because many small, often poorly secured devices connect to company networks.\n\n**Key IoT risks and mitigations**\n\n| Risk | Explanation | Mitigation |\n|---|---|---|\n| **Default factory settings and credentials** | Devices installed quickly with default usernames and passwords are easy to access | Change default credentials, harden configurations before deployment |\n| **Flat network / shared network with critical systems** | Connecting IoT devices to the **same network as the ERP** gives attackers more **entry points** to reach critical systems | **Network segmentation**: separate IoT networks with firewalls |\n| **Unencrypted data** | Data collected, transmitted and stored without encryption can be intercepted or altered | **Encrypt** data in transit and at rest |\n| **Unpatched firmware** | Many devices lack regular security updates | Firmware update process, choose vendors that support updates |\n| **Physical tampering** | Devices in accessible places can be damaged or manipulated | Tamper-resistant devices, physical checks |\n| **Data integrity of readings** | Faulty or manipulated sensors feed wrong data into decisions | Validation rules, anomaly detection, reconciliation with physical counts |\n| **Privacy** | Devices may collect personal data | Data minimisation and consent |\n\n**Autumn 2026 Q4(a)** (6 marks, 25% pass for Q4): a retailer installed smart shelves and sensors using **default factory settings**, connected them to the **same network as its ERP**, and transmitted data **without encryption**. Students had to identify three IoT risks and a mitigation for each. The examiners noted that students missed the **default credentials** risk and the increased **entry points** from sharing the ERP network.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "AI-related risks",
+      "content": "**Key AI risks and mitigations**\n\n| Risk | Explanation | Mitigation |\n|---|---|---|\n| **Bias from historical data** | A system trained on historical data may **inherit biases** or reflect conditions that no longer apply, giving unfair or inaccurate recommendations | Use representative, current data; bias testing; periodic retraining |\n| **Lack of explainability (black box)** | Recommendations without rationale cannot be checked or justified | Explainable AI techniques, documentation, require reasons for significant outputs |\n| **Over-reliance / automation bias** | Managers **approve recommendations without formal review**, giving excessive reliance on AI where judgment is needed | Human-in-the-loop review, approval thresholds, exception reporting |\n| **Model drift and errors** | Accuracy falls as conditions change | Performance monitoring, back-testing against actual results |\n| **Data privacy and security** | Training data may include sensitive data; models can be attacked or manipulated | Access controls, data protection, adversarial testing |\n| **Accountability gaps** | Unclear who is responsible for AI decisions | Governance, model ownership, AI policies |\n| **Generative AI hallucinations and leakage** | False content; confidential data entered into public tools | Verification, approved secure tools, usage policies |\n\n**Autumn 2026 Q4(b)** (6 marks): an AI procurement system trained on historical data gave purchase recommendations **without explaining** its rationale, and managers approved them **without formal review**. The examiners noted that students did not identify **bias inherited from historical data** (especially if unrepresentative of current conditions), nor **excessive reliance on AI** where business judgment is required.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Outsourcing and third-party risks",
+      "content": "Outsourcing IT functions (data centres, cloud hosting, software development, help desks, managed security) to **third-party service providers** brings benefits (cost, expertise, scalability) but also risks.\n\n**Key outsourcing risks and mitigations**\n\n| Risk | Mitigation |\n|---|---|\n| **Data security and confidentiality breaches** at the provider | Due diligence, security requirements and right-to-audit clauses in contracts, independent assurance reports, encryption |\n| **Service outages and poor performance** | Service level agreements (SLAs) with penalties, monitoring, **alternative providers or in-house contingency arrangements** |\n| **Vendor lock-in** | Exit and data portability clauses, standard formats |\n| **Loss of control and in-house expertise** | Retain a vendor management team and key skills |\n| **Regulatory non-compliance** (data residency, sector rules) | Contract terms on data location, regulator notification where required |\n| **Cloud misconfiguration** (e.g. publicly accessible storage) | **Secure cloud configuration standards**, restricting public access, **logging and monitoring of cloud activities** |\n| **Provider financial failure** | Financial due diligence, escrow of source code, exit plans |\n| **Hidden costs** | Clear pricing, cost monitoring |\n\n**Autumn 2026 Q4(c)** (5 marks): a retailer considering outsourcing IT needed four risks with mitigations. The examiners said students identified the risks correctly but missed mitigations. These included **secure cloud configuration standards with logging and monitoring**, and **alternative providers or in-house contingency** for critical services.\n\n**Key principle.** An organisation can outsource activities but **not responsibility**: management remains accountable for risks in outsourced services.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "IT risk",
+      "definition": "The possibility that an IT-related event adversely affects objectives."
+    },
+    {
+      "term": "Threat",
+      "definition": "A potential cause of harm to assets."
+    },
+    {
+      "term": "Vulnerability",
+      "definition": "A weakness that a threat can exploit."
+    },
+    {
+      "term": "Physical risk",
+      "definition": "Risk of harm or loss to physical IT assets."
+    },
+    {
+      "term": "Digital risk",
+      "definition": "Risk arising through technology and networks, such as malware or DDoS."
+    },
+    {
+      "term": "Human risk",
+      "definition": "Risk from people's errors or intentional misuse."
+    },
+    {
+      "term": "DDoS attack",
+      "definition": "Flooding a system with traffic from many sources to make it unavailable."
+    },
+    {
+      "term": "Network segmentation",
+      "definition": "Dividing a network into separate zones to limit attackers' movement."
+    },
+    {
+      "term": "Automation bias",
+      "definition": "Excessive reliance on automated or AI recommendations."
+    },
+    {
+      "term": "Service level agreement",
+      "definition": "Contract terms defining the service standards a provider must meet."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Risk",
+      "content": "Risk = likelihood × impact",
+      "when_to_use": "Assessing risks."
+    },
+    {
+      "name": "Risk treatment",
+      "content": "Avoid, reduce, transfer/share, accept",
+      "when_to_use": "Responding to risks."
+    },
+    {
+      "name": "Risk classification",
+      "content": "Physical (assets/environment), digital (technology/network), human (people), third-party (vendors)",
+      "when_to_use": "Classifying incidents."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each risk as physical, digital or human: (a) a flood damages the server room; (b) ransomware encrypts files; (c) an employee emails payroll data to the wrong person; (d) a hacker floods the website with traffic.",
+      "solution_steps": [
+        "(a) Damage to facilities and hardware: physical risk.",
+        "(b) Malicious software through technology: digital risk.",
+        "(c) Error by a person: human risk.",
+        "(d) Traffic flooding from external sources: digital risk (DDoS)."
+      ],
+      "final_answer": "(a) physical; (b) digital; (c) human; (d) digital.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A hospital connects smart infusion pumps and temperature sensors to its main network, using the vendor's default passwords, and readings are sent unencrypted. Identify three risks and a mitigation for each.",
+      "solution_steps": [
+        "Default passwords allow unauthorised access to devices: change credentials and harden configurations before use.",
+        "Sharing the main network gives attackers entry points to patient systems: segment IoT devices onto a separate network behind firewalls.",
+        "Unencrypted readings can be intercepted or altered, affecting patient care: encrypt data in transit and at rest.",
+        "Ongoing: patch firmware regularly and monitor devices for unusual behaviour."
+      ],
+      "final_answer": "Default credentials, flat network and unencrypted data, mitigated by hardening, segmentation and encryption.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A bank plans to outsource its data centre and customer help desk to a third-party provider. Identify four risks and recommend mitigations.",
+      "solution_steps": [
+        "Data confidentiality: customer data held by the provider could be breached; perform due diligence, include security and right-to-audit clauses, require encryption and independent assurance reports.",
+        "Service outages: provider failure could stop banking services; agree SLAs with penalties, monitor performance and maintain alternative providers or in-house contingency.",
+        "Regulatory compliance: data location and sector requirements may be breached; specify data residency in the contract and meet regulator notification or approval requirements.",
+        "Vendor lock-in and loss of expertise: include exit and data portability clauses and retain an in-house vendor management team.",
+        "The bank remains accountable for outsourced risks and must oversee the provider continuously."
+      ],
+      "final_answer": "Confidentiality, outages, compliance and lock-in, with contractual, monitoring and contingency controls.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Misclassifying a stolen laptop as a digital risk.",
+      "correct_way": "Theft of hardware is a physical risk."
+    },
+    {
+      "mistake": "Classifying intentional credential sharing as purely digital.",
+      "correct_way": "It is a human (insider) risk."
+    },
+    {
+      "mistake": "Identifying risks without mitigations.",
+      "correct_way": "Give a specific mitigation for each risk."
+    },
+    {
+      "mistake": "Missing default credentials in IoT scenarios.",
+      "correct_way": "Default settings are a key IoT risk."
+    },
+    {
+      "mistake": "Ignoring bias and over-reliance in AI scenarios.",
+      "correct_way": "These were the examiners' expected risks."
+    },
+    {
+      "mistake": "Believing outsourcing transfers responsibility.",
+      "correct_way": "Accountability stays with management."
+    }
+  ],
+  "exam_tips": [
+    "Use a table: incident, risk type, explanation, mitigation.",
+    "Use scenario facts (default settings, same network, no review) to name risks.",
+    "Name specific tools: UEBA, SIEM, IDS/IPS, encryption, segmentation.",
+    "Give one mitigation per risk, clearly linked."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Theft of a laptop containing customer data is a:",
+      "options": [
+        "Digital risk",
+        "Physical risk",
+        "Market risk",
+        "Credit risk"
+      ],
+      "answer": 1,
+      "explanation": "Physical asset loss.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Employees intentionally sharing credentials with outsiders is a:",
+      "options": [
+        "Human (insider) risk",
+        "Physical risk",
+        "Environmental risk",
+        "Credit risk"
+      ],
+      "answer": 0,
+      "explanation": "Insider threat.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Massive traffic from many sources making a website unavailable is a:",
+      "options": [
+        "Phishing attack",
+        "Physical theft",
+        "DDoS attack",
+        "Data entry error"
+      ],
+      "answer": 2,
+      "explanation": "DDoS.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A weakness that a threat can exploit is a:",
+      "options": [
+        "Control",
+        "Asset",
+        "Impact",
+        "Vulnerability"
+      ],
+      "answer": 3,
+      "explanation": "Vulnerability.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Separating IoT devices from the ERP network is called:",
+      "options": [
+        "Data masking",
+        "Network segmentation",
+        "Normalization",
+        "Vertical scaling"
+      ],
+      "answer": 1,
+      "explanation": "Segmentation.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Managers approving AI recommendations without review shows:",
+      "options": [
+        "Automation bias",
+        "Data minimisation",
+        "Encryption",
+        "Redundancy"
+      ],
+      "answer": 0,
+      "explanation": "Over-reliance.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Contract terms defining required service standards are:",
+      "options": [
+        "NDAs only",
+        "Firewall rules",
+        "Service level agreements",
+        "Change requests"
+      ],
+      "answer": 2,
+      "explanation": "SLAs.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Buying cyber insurance is an example of risk:",
+      "options": [
+        "Avoidance",
+        "Acceptance",
+        "Reduction",
+        "Transfer"
+      ],
+      "answer": 3,
+      "explanation": "Transfer.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "An AI model trained on unrepresentative historical data risks:",
+      "options": [
+        "Faster processing",
+        "Inherited bias",
+        "Lower storage",
+        "Better explainability"
+      ],
+      "answer": 1,
+      "explanation": "Bias.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Detecting unusual behaviour of insiders using analytics is done by:",
+      "options": [
+        "UEBA",
+        "RAID",
+        "ETL",
+        "OLAP"
+      ],
+      "answer": 0,
+      "explanation": "User and Entity Behaviour Analytics.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Maintaining alternative providers mainly mitigates the risk of:",
+      "options": [
+        "Data duplication",
+        "Cloud misconfiguration",
+        "Service outage at a vendor",
+        "Weak passwords"
+      ],
+      "answer": 2,
+      "explanation": "Business continuity.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Installing IoT devices with factory settings mainly creates:",
+      "options": [
+        "Data warehouse issues",
+        "Normalization errors",
+        "Higher latency",
+        "Weak default credential risk"
+      ],
+      "answer": 3,
+      "explanation": "Default credentials.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 7,
+      "difficulty": "easy",
+      "question": "A bank reports: (i) phishing messages impersonating its staff; (ii) staff sharing credentials with outsiders; (iii) a DDoS attack on internet banking; (iv) theft of laptops with customer data. Identify the type of risk in each and recommend a mitigation.",
+      "model_answer": "1. (i) **Digital risk** (phishing exploiting people through technology).\n2. Mitigation: email filtering, domain authentication, MFA and awareness campaigns.\n3. (ii) **Human risk** (insider threat).\n4. Mitigation: UEBA monitoring, least privilege and disciplinary policies.\n5. (iii) **Digital risk** (DDoS).\n6. Mitigation: DDoS protection, traffic filtering and IDS/IPS.\n7. (iv) **Physical risk**; mitigation: full-disk encryption, remote wipe and branch physical security.",
+      "marking_points": [
+        {
+          "point": "(i) type",
+          "marks": 1
+        },
+        {
+          "point": "(i) mitigation",
+          "marks": 1
+        },
+        {
+          "point": "(ii) type",
+          "marks": 1
+        },
+        {
+          "point": "(ii) mitigation",
+          "marks": 1
+        },
+        {
+          "point": "(iii) type",
+          "marks": 1
+        },
+        {
+          "point": "(iii) mitigation",
+          "marks": 1
+        },
+        {
+          "point": "(iv)",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "A retailer's AI system recommends purchase quantities based on historical data, without explanations, and managers approve without review. Identify three AI risks and a mitigation for each.",
+      "model_answer": "1. **Bias from historical data** that may not represent current conditions.\n2. Mitigation: use current, representative data, test for bias and retrain periodically.\n3. **Lack of explainability** of recommendations.\n4. Mitigation: require explainable outputs and documentation of model logic.\n5. **Over-reliance** on AI without formal review.\n6. Mitigation: human review of significant orders, approval thresholds and exception reporting.",
+      "marking_points": [
+        {
+          "point": "Risk 1",
+          "marks": 1
+        },
+        {
+          "point": "Mitigation 1",
+          "marks": 1
+        },
+        {
+          "point": "Risk 2",
+          "marks": 1
+        },
+        {
+          "point": "Mitigation 2",
+          "marks": 1
+        },
+        {
+          "point": "Risk 3",
+          "marks": 1
+        },
+        {
+          "point": "Mitigation 3",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Identify four risks of outsourcing IT functions to a third-party provider and recommend a mitigation for each.",
+      "model_answer": "1. **Data breaches at the provider:** due diligence, security and right-to-audit clauses, encryption.\n2. **Service outages:** SLAs with penalties, monitoring and alternative providers or in-house contingency.\n3. **Vendor lock-in:** exit and data portability clauses.\n4. **Cloud misconfiguration:** secure configuration standards, restricted public access, logging and monitoring.\n5. Management keeps **accountability** and must oversee the provider through a vendor management function.",
+      "marking_points": [
+        {
+          "point": "Breach",
+          "marks": 1
+        },
+        {
+          "point": "Outage",
+          "marks": 1
+        },
+        {
+          "point": "Lock-in",
+          "marks": 1
+        },
+        {
+          "point": "Misconfiguration",
+          "marks": 1
+        },
+        {
+          "point": "Oversight",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is IT risk?",
+    "How do I classify risks as physical, digital or human?",
+    "Is phishing a digital or human risk?",
+    "What are the main IoT risks?",
+    "What risks does AI create for a business?",
+    "What are the risks of outsourcing IT?",
+    "What is UEBA?",
+    "Does outsourcing transfer responsibility for risk?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(a)",
+      "marks": 6,
+      "what_was_tested": "Three IoT risks from smart shelves and sensors and mitigations (Q4 pass rate 25%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(b)",
+      "marks": 6,
+      "what_was_tested": "Three AI-related risks from an AI procurement system and mitigations",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(c)",
+      "marks": 5,
+      "what_was_tested": "Four risks of outsourcing IT functions and mitigations",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(a)",
+      "marks": 7,
+      "what_was_tested": "Types of risk (digital, human, physical) in four bank incidents and mitigations (Q6 pass rate 24%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The Spring 2026 examiners did not state the correct risk type for each bank incident; the classification table is my own analysis.",
+    "ISO 27005 is referred to by name only; the standard was not opened.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

@@ -14,7 +14,7 @@ from sqlalchemy.orm import Session
 
 from . import llm
 from .config import DATA_DIR
-from .models import Attempt, ChapterTest, Chunk, Document, PracticeQuestion, StudyPlan, Topic
+from .models import Attempt, ChapterTest, Chunk, Course, Document, PracticeQuestion, StudyPlan, Topic
 from .retrieval import engine as rag
 
 MATERIAL_DIR = DATA_DIR / "course_material"
@@ -22,6 +22,11 @@ VECTOR_FILE = MATERIAL_DIR / "embeddings.npz"  # saved search vectors, so reload
 NOTE = "EduGreet study notes, not yet checked by IQSF"
 # new title -> title used by the first sample notes
 OLD_TITLES = {"Quality management (ISA 220)": "Quality management (ISQM 1 and ISA 220)"}
+
+
+def course_codes() -> list[str]:
+    """Courses that have study material: one folder each, with an outline file."""
+    return sorted(d.name for d in MATERIAL_DIR.iterdir() if (d / f"{d.name}.json").exists())
 
 
 @lru_cache
@@ -211,6 +216,9 @@ def load_course(db: Session, code: str) -> dict:
         for p in db.scalars(select(StudyPlan).where(StudyPlan.course_code == code)):
             if (p.plan or {}).get("advice"):
                 p.plan = {k: v for k, v in p.plan.items() if k != "advice"}
+    course = db.get(Course, code)
+    if course:
+        course.has_material = True  # opens the course in the Exam Assistant
     db.commit()
     rag.invalidate(code)
     return {"topics": len(topics), "notes": n_docs + 1 + len(extras), "questions": n_q, "removed_topics": removed}

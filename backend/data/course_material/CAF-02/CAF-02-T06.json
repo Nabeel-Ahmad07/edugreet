@@ -1,0 +1,678 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T06",
+  "order": 6,
+  "section": "B",
+  "title": "Income from salary II: employee share schemes, terminal benefits, funds and averaging",
+  "standards": [
+    "Syllabus B.b.1"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources"
+  ],
+  "summary": "This chapter covers the second part of salary: employee share schemes and the related capital gain, gratuity, leave encashment and notice pay, recognised and unrecognised provident funds, pension under the tax year 2027 rules, averaging of termination receipts under section 12(6) and arrears under section 12(7).",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Employee share schemes: the basic rules",
+      "content": "**Section 14** deals with shares or options given to employees under an **employee share scheme (ESS)**.\n\n**Grant of an option.** No amount is chargeable when an option or right to acquire shares is **granted**.\n\n**Shares issued without restriction.** When shares are issued, the employee is taxed under **Salary** on:\n\n> fair market value (FMV) of the shares at the date of issue − consideration paid by the employee (including any amount paid for the option).\n\n**Restricted shares.** If the employee cannot freely transfer the shares, tax is deferred to the **earlier** of:\n\n- the time the employee has a **free right to transfer** the shares; or\n- the time the employee **disposes** of the shares.\n\nThe amount taxed is the FMV at that time less the consideration paid.\n\n**Disposal of the option itself.** If the employee disposes of the option or right instead of exercising it, the gain (consideration received less cost of the option) is chargeable as **salary**.\n\n**Cost of the shares.** For the later capital gain, the cost of the shares is the consideration paid **plus** any amount paid for the option **plus** the amount already taxed as salary. This avoids double taxation.\n\n**Timeline**\n\n| Event | Tax effect |\n|---|---|\n| Option granted | None |\n| Shares issued free of restriction | Salary: FMV − consideration |\n| Restriction lifted | Salary: FMV then − consideration |\n| Shares later sold | Capital gain: sale price − (consideration + salary amount) |",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "ESS: applying the rules and capital gains on sale",
+      "content": "**Worked illustration.** On 1 August 2026 Omar receives 10,000 shares in his employer, an unlisted company, paying Rs. 20 per share. He may not sell them for one year. On 1 August 2027 the restriction ends and the FMV is Rs. 70 per share. He sells them on 1 March 2028 for Rs. 95 per share.\n\n- Tax year 2027: no salary amount, because the shares are restricted.\n- Tax year 2028 (restriction lifted): salary = 10,000 × (Rs. 70 − Rs. 20) = **Rs. 500,000**.\n- Cost for capital gains = 10,000 × Rs. 20 + Rs. 500,000 = Rs. 700,000.\n- Capital gain on sale = 10,000 × Rs. 95 − Rs. 700,000 = Rs. 950,000 − Rs. 700,000 = **Rs. 250,000**, taxed under Capital Gains.\n\n**Examiners' points**\n\n- Spring 2026: the amount is chargeable under salary **when shares become transferable**, and the capital gain is the disposal value less the value when the restriction was removed. Students also had to exclude the capital gain from the salary-based tax credit calculation.\n- Autumn 2026: on disposal of unlisted ESS shares, the consideration was the **higher of the sale price and FMV**, and the gain fell under the normal tax regime.\n\n**Shares of a former employer.** If shares are received or become free while the person is still connected to the employment, they are salary even if the person has moved jobs; section 12(5) covers past employment.\n\nAlways present ESS answers as a dated sequence, showing the tax year for each event.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R15"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Gratuity and leave encashment",
+      "content": "**Gratuity** is a lump sum paid on retirement or leaving employment. It is included in salary under section 12(2), with exemptions in the Second Schedule depending on the fund:\n\n| Type | Treatment |\n|---|---|\n| Gratuity from an **approved gratuity fund** | Exempt (subject to conditions in the Second Schedule) |\n| Gratuity under a scheme approved by the FBR, or from Government | Exempt as specified |\n| **Unapproved gratuity** (paid directly by employer, no approved fund) | Exempt up to the **lower of Rs. 75,000 and 50%** of the amount; excess taxable |\n\nThe old Spring 2024 and Spring 2025 papers tested the unapproved gratuity exemption; examiners noted that students exempted the whole amount.\n\n**Example.** Unapproved gratuity of Rs. 400,000: exempt = lower of Rs. 75,000 and 50% × Rs. 400,000 = Rs. 200,000, so Rs. 75,000 is exempt and Rs. 325,000 is taxable.\n\n**Leave encashment** (payment for unused leave) is **taxable salary**, whether paid during service or on leaving.\n\n**Notice pay.** An amount paid or adjusted for the notice period is salary. In Spring 2026 the amount adjusted against notice was taxable.\n\n**Golden handshake and redundancy** compensation are salary under section 12(2)(e); the employee may elect the averaging method (S6).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7",
+        "R11"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Provident funds",
+      "content": "Provident funds are retirement savings to which both employer and employee contribute. The tax treatment depends on whether the fund is **recognised** by the Commissioner (Sixth Schedule).\n\n**Recognised provident fund (RPF)**\n\n- **Employer's annual contribution** is exempt up to a limit (commonly the lower of 10% of basic salary plus dearness allowance and Rs. 150,000); the excess is taxable salary each year.\n- **Profit credited** to the employee's account is exempt up to a limit (commonly one-third of basic salary or a specified rate); the excess is taxable.\n- The **accumulated balance** paid on retirement or leaving is **exempt**. The Spring 2026 examiners confirmed that the RPF balance in a final settlement was exempt, but that students computed the annual employer contribution and profit wrongly.\n\n**Unrecognised provident fund**\n\n- Nothing is taxed while contributions are made.\n- On payment, the amount relating to the **employer's contributions** is taxable as salary. The employee's own contributions are returned out of income already taxed and are not taxed again. The old Spring 2024 examiners noted that only the employer's contribution should be taxed.\n\n**Comparison**\n\n| Fund | Contributions | Payout |\n|---|---|---|\n| Recognised | Employer excess over limit taxable annually | Exempt |\n| Unrecognised | Not taxed annually | Employer portion taxable |\n\nFor the business employer, contributions to an **unrecognised** fund are not deductible (section 21(e)); see T08.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Pension and annuities",
+      "content": "**Pension** received from a former employer is salary under section 12(2)(f).\n\n**Rate rules for tax year 2027** (Division I of Part I of the First Schedule and section 12):\n\n- Pension from a former employer is taxed **separately** at **0% up to Rs. 10 million** and **5% on the amount exceeding Rs. 10 million** in the tax year.\n- An individual aged **70 years or more** is not charged on pension.\n- This tax on pension is a final liability and is kept out of the normal slab computation.\n\n**Example.** A retired officer, aged 64, receives pension of Rs. 12,000,000 in tax year 2027 and no other income. Tax = 5% × (Rs. 12,000,000 − Rs. 10,000,000) = **Rs. 100,000**. If he were 72, no tax would be charged on the pension.\n\n**Commutation of pension** received as a lump sum from Government or an approved scheme is exempt where the Second Schedule provides.\n\n**Pension from an approved pension fund** (voluntary pension system) has its own rules on withdrawals; contributions to such funds attract a **tax credit** under section 63 (T13).\n\n**Exam tip.** In older papers, students excluded pension from a previous employer without giving a reason (old Autumn 2024 paper). When you exclude pension from the slab computation, write the reason – it is taxed under the separate pension rule.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Averaging of termination receipts: section 12(6)",
+      "content": "A large lump sum on termination – **golden handshake**, compensation for **redundancy** or loss of employment – could push an individual into high slabs in one year. **Section 12(6)** lets the employee **elect** to tax the amount at the **average rate** of the three preceding tax years:\n\n> Rate = A ÷ B × 100\n\nwhere **A** is the total tax paid or payable on total taxable income for the **three preceding tax years**, and **B** is the total taxable income for those three years.\n\nThe election must be made by the **due date of the return** for the year of receipt (section 12(8)). The rest of the salary is taxed normally.\n\n**Worked example.** Shahid receives redundancy compensation of Rs. 6,000,000 in tax year 2027.\n\n| Tax year | Taxable income (Rs.) | Tax (Rs.) |\n|---|---|---|\n| 2024 | 3,000,000 | 300,000 |\n| 2025 | 3,500,000 | 420,000 |\n| 2026 | 4,500,000 | 630,000 |\n| Total | 11,000,000 | 1,350,000 |\n\nAverage rate = Rs. 1,350,000 ÷ Rs. 11,000,000 × 100 = **12.27%**.\nTax on compensation = Rs. 6,000,000 × 12.27% = **Rs. 736,200** (using the rounded rate).\n\nShahid should elect averaging if this is less than the extra tax from adding Rs. 6,000,000 to his tax year 2027 salary. In Autumn 2026, examiners expected the **most tax-efficient** option to be chosen and supported by figures.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R15"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Arrears of salary: section 12(7)",
+      "content": "**Arrears** are amounts relating to an earlier tax year that are received later, for example a pay revision with retrospective effect. Normally salary is taxed when **received**, so arrears would fall in the year of receipt.\n\n**Section 12(7)** lets the employee **elect** to have arrears taxed at the **rates applicable in the tax years to which they relate**, if this gives a lower tax. The election is made by the due date of the return (section 12(8)).\n\n**Method under the election**\n\n1. Allocate the arrears to the tax years in which the services were rendered.\n2. Recompute the tax for each earlier year including its share of arrears.\n3. The **extra tax** for those years is payable in the year of receipt.\n4. Compare with the tax if the arrears are simply added to the current year.\n\n**Example.** Ayesha receives arrears of Rs. 600,000 in tax year 2027, all relating to tax year 2025, when her taxable salary was Rs. 1,000,000. Under the tax year 2025 salaried table (bands as given in that year's paper), the additional Rs. 600,000 might fall at a lower marginal rate than her 2027 marginal rate of 25%. She elects for 2025 rates if the resulting extra tax is lower.\n\n**Examiners' observations.** In the old Spring 2021 and Spring 2022 papers students were asked about arrears; examiners noted that students did not present **both options** and compare them.\n\n**Answering approach.** Always compute tax with and without the election and recommend the lower, stating that the election must be made by the return due date.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R4",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Employee share scheme",
+      "definition": "A scheme under which an employee receives shares or options in the employer or an associate (s14)."
+    },
+    {
+      "term": "Restricted shares",
+      "definition": "Shares the employee cannot freely transfer; taxed when restriction lifts or on disposal."
+    },
+    {
+      "term": "Approved gratuity fund",
+      "definition": "A gratuity fund approved by the Commissioner, whose payouts are exempt as specified."
+    },
+    {
+      "term": "Unapproved gratuity",
+      "definition": "Gratuity not from an approved fund; exempt up to the lower of Rs. 75,000 and 50%."
+    },
+    {
+      "term": "Recognised provident fund",
+      "definition": "A provident fund recognised under the Sixth Schedule with exemption limits."
+    },
+    {
+      "term": "Leave encashment",
+      "definition": "Payment for unused leave; taxable salary."
+    },
+    {
+      "term": "Averaging (s12(6))",
+      "definition": "Election to tax termination receipts at the average rate of the three preceding years."
+    },
+    {
+      "term": "Arrears (s12(7))",
+      "definition": "Salary of earlier years received later, which may be taxed at the earlier years' rates by election."
+    },
+    {
+      "term": "Golden handshake",
+      "definition": "Lump sum paid on early retirement or termination."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ESS salary amount",
+      "content": "FMV at issue (or when restriction lifts / disposal if earlier) − consideration paid",
+      "when_to_use": "Shares under ESS."
+    },
+    {
+      "name": "ESS share cost",
+      "content": "Consideration + option cost + amount taxed as salary",
+      "when_to_use": "Capital gain on later sale."
+    },
+    {
+      "name": "Averaging rate",
+      "content": "A ÷ B × 100, where A = tax of 3 preceding years, B = taxable income of 3 preceding years",
+      "when_to_use": "Golden handshake / redundancy."
+    },
+    {
+      "name": "Unapproved gratuity exemption",
+      "content": "Lower of Rs. 75,000 and 50% of gratuity",
+      "when_to_use": "Gratuity not from an approved fund."
+    },
+    {
+      "name": "Pension TY2027",
+      "content": "0% up to Rs. 10m; 5% of excess over Rs. 10m; nil if aged 70+",
+      "when_to_use": "Pension from former employer."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Compute the taxable amount of: (a) unapproved gratuity Rs. 120,000; (b) unapproved gratuity Rs. 900,000; (c) leave encashment Rs. 250,000.",
+      "solution_steps": [
+        "(a) Exempt = lower of Rs. 75,000 and 50% × Rs. 120,000 = Rs. 60,000; taxable = Rs. 120,000 − Rs. 60,000 = Rs. 60,000.",
+        "(b) Exempt = lower of Rs. 75,000 and Rs. 450,000 = Rs. 75,000; taxable = Rs. 900,000 − Rs. 75,000 = Rs. 825,000.",
+        "(c) Leave encashment is fully taxable: Rs. 250,000."
+      ],
+      "final_answer": "(a) Rs. 60,000; (b) Rs. 825,000; (c) Rs. 250,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "On 1 October 2026 Saima was issued 5,000 shares by her employer at Rs. 30 each when the FMV was Rs. 110; there was no restriction. She sold them on 1 May 2027 for Rs. 150 each. Compute the amounts chargeable for tax year 2027.",
+      "solution_steps": [
+        "Salary amount = 5,000 × (Rs. 110 − Rs. 30) = Rs. 400,000 (taxable at issue, no restriction).",
+        "Cost of shares = 5,000 × Rs. 30 + Rs. 400,000 = Rs. 550,000.",
+        "Sale proceeds = 5,000 × Rs. 150 = Rs. 750,000.",
+        "Capital gain = Rs. 750,000 − Rs. 550,000 = Rs. 200,000."
+      ],
+      "final_answer": "Salary Rs. 400,000 and capital gain Rs. 200,000 in tax year 2027.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Asim (salaried) receives a golden handshake of Rs. 8,000,000 in tax year 2027 in addition to salary of Rs. 4,000,000. Over the three preceding years his total taxable income was Rs. 12,000,000 and total tax Rs. 1,440,000. Using the tax year 2027 salaried table, advise whether he should elect averaging.",
+      "solution_steps": [
+        "Average rate = Rs. 1,440,000 ÷ Rs. 12,000,000 × 100 = 12%.",
+        "With averaging: tax on golden handshake = 12% × Rs. 8,000,000 = Rs. 960,000; tax on salary Rs. 4,000,000 = Rs. 316,000 + 25% × Rs. 800,000 = Rs. 516,000; total = Rs. 1,476,000.",
+        "Without averaging: taxable income = Rs. 12,000,000; tax = Rs. 1,424,000 + 35% × (Rs. 12,000,000 − Rs. 7,000,000) = Rs. 1,424,000 + Rs. 1,750,000 = Rs. 3,174,000.",
+        "Saving from election = Rs. 3,174,000 − Rs. 1,476,000 = Rs. 1,698,000.",
+        "He should elect averaging by the due date of his return. (Surcharge for income above Rs. 10 million, which would apply without averaging, is ignored here.)"
+      ],
+      "final_answer": "Elect averaging: tax Rs. 1,476,000 instead of Rs. 3,174,000, saving Rs. 1,698,000 (before any surcharge).",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Taxing ESS options at grant.",
+      "correct_way": "Grant is not taxed; tax arises at issue or when restrictions end."
+    },
+    {
+      "mistake": "Computing the capital gain on ESS shares from the price paid only.",
+      "correct_way": "Add the amount already taxed as salary to the cost."
+    },
+    {
+      "mistake": "Exempting all unapproved gratuity.",
+      "correct_way": "Exempt only the lower of Rs. 75,000 and 50%."
+    },
+    {
+      "mistake": "Taxing the accumulated balance of a recognised provident fund.",
+      "correct_way": "The balance paid on retirement is exempt; only annual excess contributions and profit are taxed."
+    },
+    {
+      "mistake": "Using averaging without comparing it with normal taxation.",
+      "correct_way": "Compute both and recommend the lower; the election is optional."
+    }
+  ],
+  "exam_tips": [
+    "Lay out ESS questions as a timeline with tax years.",
+    "State the fund type (approved/unapproved, recognised/unrecognised) before applying exemptions.",
+    "For averaging, show A, B and the rate to two decimals, then the tax.",
+    "Exclude pension from the slab computation and tax it separately, with a reason."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The grant of an option to acquire shares under an ESS is:",
+      "options": [
+        "Not taxed",
+        "Taxed at FMV",
+        "Taxed at option price",
+        "Taxed as capital gain"
+      ],
+      "answer": 0,
+      "explanation": "s14.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Leave encashment received on retirement is:",
+      "options": [
+        "Exempt",
+        "Taxable salary",
+        "Capital receipt",
+        "Income from other sources"
+      ],
+      "answer": 1,
+      "explanation": "Included in salary.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Pension of a 72-year-old former employee in tax year 2027 is:",
+      "options": [
+        "Taxed at 5%",
+        "Taxed at slab rates",
+        "Not charged to tax",
+        "Taxed at 10%"
+      ],
+      "answer": 2,
+      "explanation": "Individuals aged 70+ are not charged.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The accumulated balance of a recognised provident fund paid on retirement is:",
+      "options": [
+        "Taxed in full",
+        "Taxed at 5%",
+        "Taxed above Rs. 1m",
+        "Exempt"
+      ],
+      "answer": 3,
+      "explanation": "Sixth Schedule.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Unapproved gratuity of Rs. 100,000 has an exempt portion of:",
+      "options": [
+        "Rs. 50,000",
+        "Rs. 75,000",
+        "Rs. 100,000",
+        "Nil"
+      ],
+      "answer": 0,
+      "explanation": "Lower of Rs. 75,000 and 50%.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Restricted ESS shares are taxed as salary at the earlier of:",
+      "options": [
+        "Grant or issue",
+        "Free transfer right or disposal",
+        "Issue or year end",
+        "Grant or disposal"
+      ],
+      "answer": 1,
+      "explanation": "s14.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Averaging under section 12(6) uses the tax and income of:",
+      "options": [
+        "The current year only",
+        "The two preceding years",
+        "The three preceding years",
+        "The five preceding years"
+      ],
+      "answer": 2,
+      "explanation": "A ÷ B over three preceding years.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Pension of Rs. 11,000,000 (age 60) in tax year 2027 attracts tax of:",
+      "options": [
+        "Rs. 550,000",
+        "Rs. 100,000",
+        "Nil",
+        "Rs. 50,000"
+      ],
+      "answer": 3,
+      "explanation": "5% × Rs. 1,000,000.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "On payout from an unrecognised provident fund, the taxable amount relates to:",
+      "options": [
+        "Employer's contributions",
+        "Employee's own contributions",
+        "The whole balance",
+        "Nothing at all"
+      ],
+      "answer": 0,
+      "explanation": "Employee's contributions were already taxed.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "ESS shares: consideration Rs. 200,000, salary amount taxed Rs. 300,000, sold for Rs. 650,000. Capital gain is:",
+      "options": [
+        "Rs. 450,000",
+        "Rs. 150,000",
+        "Rs. 350,000",
+        "Rs. 650,000"
+      ],
+      "answer": 1,
+      "explanation": "Rs. 650,000 − (Rs. 200,000 + Rs. 300,000).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "An election to tax arrears at earlier years' rates must be made by:",
+      "options": [
+        "The end of the tax year",
+        "30 days after receipt",
+        "The due date of the return",
+        "The date of assessment"
+      ],
+      "answer": 2,
+      "explanation": "s12(8).",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Three-year tax Rs. 900,000 on income Rs. 7,500,000; golden handshake Rs. 2,000,000. Tax under averaging is:",
+      "options": [
+        "Rs. 180,000",
+        "Rs. 900,000",
+        "Rs. 300,000",
+        "Rs. 240,000"
+      ],
+      "answer": 3,
+      "explanation": "12% × Rs. 2,000,000.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain the tax treatment of shares received by an employee under an employee share scheme.",
+      "model_answer": "1. No tax arises when an option is granted.\n2. On issue without restriction, FMV at issue less consideration is salary.\n3. For restricted shares, tax arises at the earlier of the free right to transfer and disposal, on FMV then less consideration.\n4. On later sale, the capital gain uses a cost equal to consideration plus the amount taxed as salary.",
+      "marking_points": [
+        {
+          "point": "Grant not taxed",
+          "marks": 1
+        },
+        {
+          "point": "Issue: FMV less consideration",
+          "marks": 1
+        },
+        {
+          "point": "Restricted shares timing",
+          "marks": 1
+        },
+        {
+          "point": "Cost for capital gain",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Kashif retires in tax year 2027 and receives: unapproved gratuity Rs. 600,000; leave encashment Rs. 300,000; accumulated balance of a recognised provident fund Rs. 4,000,000; and pension Rs. 1,800,000 for the year (aged 62). Explain the treatment of each item and compute the amount added to his slab-rate salary.",
+      "model_answer": "1. Unapproved gratuity: exempt lower of Rs. 75,000 and Rs. 300,000 = Rs. 75,000; taxable **Rs. 525,000**.\n2. Leave encashment: fully taxable **Rs. 300,000**.\n3. RPF accumulated balance: **exempt**.\n4. Pension: taxed separately (0% up to Rs. 10 million), so tax on it is nil and it is not added to slab income.\n5. Amount added to slab-rate salary = Rs. 525,000 + Rs. 300,000 = **Rs. 825,000**.",
+      "marking_points": [
+        {
+          "point": "Gratuity",
+          "marks": 1
+        },
+        {
+          "point": "Leave encashment",
+          "marks": 1
+        },
+        {
+          "point": "RPF balance exempt",
+          "marks": 1
+        },
+        {
+          "point": "Pension separate",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the option available under section 12(6) for compensation on termination and apply it to: compensation Rs. 5,000,000; total taxable income of three preceding years Rs. 9,000,000 with total tax Rs. 990,000.",
+      "model_answer": "1. Section 12(6) allows an employee receiving termination compensation (e.g. golden handshake, redundancy) to elect to tax it at the average rate of the three preceding tax years.\n2. Rate = A ÷ B × 100, where A is the total tax and B the total taxable income for those years.\n3. The election must be made by the due date of the return for the year of receipt.\n4. Rate = Rs. 990,000 ÷ Rs. 9,000,000 × 100 = 11%.\n5. Tax on compensation = 11% × Rs. 5,000,000 = Rs. 550,000.\n6. The employee should compare this with the extra tax if the compensation were added to current income and choose the lower.",
+      "marking_points": [
+        {
+          "point": "Purpose of election",
+          "marks": 1
+        },
+        {
+          "point": "Formula A/B",
+          "marks": 1
+        },
+        {
+          "point": "Time of election",
+          "marks": 1
+        },
+        {
+          "point": "Rate",
+          "marks": 1
+        },
+        {
+          "point": "Tax",
+          "marks": 1
+        },
+        {
+          "point": "Comparison",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What if ESS shares are issued by the employer's parent company?",
+    "Is the capital gain on ESS shares taxed under the normal regime or separately?",
+    "How do I know if a gratuity fund is approved?",
+    "Is profit credited to a recognised provident fund taxable every year?",
+    "Can a person elect averaging for leave encashment?",
+    "Is pension from a foreign employer taxed under the 0%/5% rule?",
+    "What happens if I miss the deadline for the averaging election?",
+    "Are arrears of pension covered by section 12(7)?",
+    "Is notice pay paid by the employee to the employer deductible?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Redundancy compensation taxed at the average rate of preceding three years (most tax-efficient option) (Q2 pass rate 68%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(b)",
+      "marks": 5,
+      "what_was_tested": "Sale of unlisted ESS shares (higher of consideration and FMV) and interest after withholding (Q6 pass rate 35%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "ESS shares taxable when transferable, RPF employer contributions and interest, exempt RPF balance, notice pay (Q2 pass rate 54%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q2(b)",
+      "marks": 7,
+      "what_was_tested": "ESS shares of former employer sold and unapproved gratuity exemption",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1",
+      "marks": 7,
+      "what_was_tested": "ESS rights disposal taxed as salary; pension from previous employer (Q1 pass rate 63%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q2(b)",
+      "marks": 2,
+      "what_was_tested": "Unrecognised provident fund and unapproved gratuity (Q2 pass rate 83%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q1(b)",
+      "marks": null,
+      "what_was_tested": "Arrears of salary (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q1(a)",
+      "marks": null,
+      "what_was_tested": "Arrears of salary: two options (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q5(b)",
+      "marks": null,
+      "what_was_tested": "Leave encashment and unapproved gratuity limit (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Recognised provident fund limits (employer contribution and profit exemptions) are Sixth Schedule rules that were not opened; the figures given are described as 'commonly' applied and must be checked against the paper or the Sixth Schedule.",
+    "The unapproved gratuity exemption (lower of Rs. 75,000 and 50%) is stated from the examiners' comments of Spring 2024; the Second Schedule clause was not re-read.",
+    "The example in S7 does not compute tax year 2025 tax because the full tax year 2025 salaried table was not extracted.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

@@ -1,0 +1,812 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T12",
+  "order": 12,
+  "section": "C",
+  "title": "Operating segments",
+  "standards": [
+    "IFRS 8"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "C.1 (P2/T1): Apply the principles and concepts with respect to disclosure and measurement of operating and reportable segments"
+  ],
+  "summary": "This chapter covers IFRS 8: scope and the management approach, the definition of an operating segment, aggregation criteria, the three 10% thresholds, the 75% external revenue test, 'all other segments', segment disclosures and measurement, reconciliations and entity-wide disclosures (products, geography, major customers). It is tested in most papers through MCQs and sometimes an 8-mark scenario.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Scope and core principle of IFRS 8",
+      "content": "IFRS 8 *Operating Segments* requires an entity to disclose information that lets users evaluate the **nature and financial effects of the business activities** it engages in and the **economic environments** in which it operates (the core principle). The syllabus covers the disclosure and measurement of **operating and reportable segments** (C.1).\n\n**Scope.** IFRS 8 applies to:\n\n- the separate or individual financial statements of an entity whose debt or equity instruments are **traded in a public market**, or that is filing to issue them in a public market; and\n- the **consolidated** financial statements of a group whose parent meets that test.\n\nIf a financial report contains both the parent's **consolidated** and **separate** financial statements, segment information is required **only in the consolidated** statements. Spring 2024 Q6(ii) tested this point.\n\nAn entity outside the scope that chooses to disclose segment information must not call it segment information unless it complies with IFRS 8.\n\n**The management approach.** Segments are identified and measured as **management sees the business**, using the information regularly reviewed by the **chief operating decision maker (CODM)**. The CODM is a **function** (the person or group that allocates resources and assesses performance), such as the CEO, the managing director or an executive committee.\n\n**Why the management approach?** Users see the entity \"through the eyes of management\". Information is already prepared for internal use, so it is cheaper to produce and more relevant. The downside is that segment figures may not use IFRS measurement, and comparability between entities is lower.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R15"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Identifying operating segments",
+      "content": "An **operating segment** is a component of an entity:\n\n1. that engages in **business activities** from which it may **earn revenues and incur expenses** (including revenues and expenses with other components of the same entity);\n2. whose **operating results are regularly reviewed by the CODM** to make decisions about resources and assess performance; and\n3. for which **discrete financial information** is available.\n\n**Points to remember**\n\n- A **start-up** operation can be an operating segment **before it earns revenue** (Spring 2022 Q6(ix)).\n- **Corporate headquarters** and some functional departments may earn no revenue, or only **incidental** revenue, so they are **not** operating segments.\n- **Post-employment benefit plans** are not operating segments.\n- A **vertically integrated** segment that sells mainly to other segments can still be an operating segment.\n\n**Autumn 2026 Q1(i):** a \"Central Services\" unit provided IT and logistics support almost entirely to other segments, operated as a cost centre, and earned only **incidental** external revenue. Its assets exceeded 10% of the total and the CODM reviewed its results, but it was **not** an operating segment, so it could not be a reportable segment. The 10% tests apply only to components that are operating segments.\n\n**Autumn 2023 Q2:** students treated a component (\"segment F\") as reportable, although it did **not meet the definition** of an operating segment.\n\n**Order of the analysis**\n\n1. Is the component an **operating segment**?\n2. Can operating segments be **aggregated**?\n3. Does each meet a **quantitative threshold**?\n4. Is the **75% test** met?\n5. Combine the rest in **\"all other segments\"**.",
+      "source_ids": [
+        "R2",
+        "R24",
+        "R13"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Aggregation of operating segments",
+      "content": "Two or more operating segments may be **aggregated** into one if aggregation is consistent with the core principle, the segments have **similar economic characteristics** (for example similar long-term average gross margins), and they are similar in **each** of the following:\n\n1. the nature of the **products and services**;\n2. the nature of the **production processes**;\n3. the type or class of **customer**;\n4. the **methods used to distribute** products or provide services; and\n5. if applicable, the nature of the **regulatory environment** (for example banking, insurance, utilities).\n\n**Aggregating small segments.** Operating segments that do **not** meet the quantitative thresholds may be combined with each other to form a reportable segment only if they have similar economic characteristics and share a **majority** of the five aggregation criteria.\n\n**What aggregation is not**\n\n- Segments cannot be aggregated just because each is small, or just because management would like fewer segments.\n- Segments cannot be combined merely to pass the 75% test (Autumn 2026 Q1(ix) option (a) was wrong for this reason).\n\n**Examiners' comments**\n\n- **Spring 2025 Q3(iii):** students had to explain whether two segments could be combined and the criteria for aggregation.\n- **Autumn 2025 Q6(v):** management wanted to aggregate two operating segments; the MCQ tested the criteria.\n- **Autumn 2022 Q6(v):** statements on aggregation; **Q6(vi)** (entity-wide disclosures) was one of the least well answered.\n\n**Example:** a company makes cement in Pakistan and has two plants (north and south) with similar margins, customers, processes and distribution. They may be aggregated. A cement plant and a paper mill cannot be aggregated even if their margins are similar, because the products and processes differ.",
+      "source_ids": [
+        "R2",
+        "R19",
+        "R9"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Quantitative thresholds and the 75% test",
+      "content": "An operating segment is **reportable** if it meets **any one** of three **10% tests**:\n\n| Test | Threshold |\n|---|---|\n| **Revenue** | Reported revenue, **external and inter-segment**, is 10% or more of the combined revenue (internal and external) of **all** operating segments |\n| **Profit or loss** | The absolute amount of its profit or loss is 10% or more of the **greater** of (a) the combined profit of all segments that reported a profit and (b) the combined loss of all segments that reported a loss |\n| **Assets** | Its assets are 10% or more of the combined assets of all operating segments |\n\nSegments that do not meet any threshold **may** still be reported separately if management believes the information is useful.\n\n**The 75% test.** If the total **external** revenue of reportable segments is **less than 75%** of the **entity's** revenue, **additional** operating segments must be identified as reportable (even if they fail the 10% tests) until at least 75% is covered.\n\n- **Spring 2026 Q1(ii):** additional segments are needed when the **external** revenue of reportable segments is below 75% of the entity's revenue, not total (internal plus external) revenue, operating profit or assets.\n- **Autumn 2026 Q1(ix):** the reportable segments covered less than 75% of external revenue, so more segments had to be designated even though they failed the 10% tests.\n- **Autumn 2019 Q2:** the profit threshold was wrongly based on the **net** total of profits and losses, and the 75% test was skipped.\n\n**All other segments.** Remaining operating segments and other business activities are combined and disclosed as \"all other segments\", separately from reconciling items.\n\n**Changes.** A segment that becomes reportable this year is reported with **restated comparatives**, unless the information is not available and the cost would be excessive (Spring 2023 Q6(i)).",
+      "source_ids": [
+        "R2",
+        "R23",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Segment disclosures and measurement",
+      "content": "**General information**\n\n- The **factors** used to identify reportable segments (for example products, geography, regulatory environment) and whether segments have been aggregated.\n- The **types of products and services** from which each reportable segment earns revenue.\n\n**For each reportable segment**\n\n- A measure of **profit or loss** (always).\n- **Total assets** and **liabilities**, if such amounts are regularly provided to the CODM.\n- If included in the measure reviewed by the CODM: revenue from **external customers**; revenue from **other segments**; interest revenue and expense; **depreciation and amortisation**; material items of income and expense; share of profit of associates; income tax; material non-cash items; and additions to non-current assets.\n\n**Measurement.** Amounts are those **reported to the CODM**, even if they are not measured under IFRS. The entity explains the basis of measurement (for example how inter-segment prices are set and how common costs are allocated).\n\n**Reconciliations** of the total of reportable segments to the entity's figures for revenue, profit or loss (before tax and discontinued operations), assets, liabilities and other material items. Reconciling items are shown separately (for example unallocated head office costs and intra-group eliminations).\n\n**Entity-wide disclosures** (required even for an entity with **one** reportable segment):\n\n1. Revenue from external customers by **product or service**.\n2. **Geographical** information: external revenue and non-current assets for the **country of domicile** and for foreign countries (material individual countries separately).\n3. **Major customers:** if revenue from a single external customer is **10% or more** of entity revenue, disclose that fact, the total revenue from each such customer and the segments involved. The customer's **name** need not be disclosed.\n\n**Spring 2025 Q3(iv):** many students did not know that major customer information is required, after the CEO said customers are not segments. **Autumn 2020 Q3:** geographical information on exports and major customer information were omitted.",
+      "source_ids": [
+        "R2",
+        "R19",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Answering IFRS 8 scenario questions",
+      "content": "IFRS 8 is a **T1** topic (maximum 8 marks per topic in an attempt). It appears as MCQs and as scenario questions where a CEO or CFO proposes a presentation.\n\n**Recent written questions**\n\n| Session | Question | Marks | Pass rate | Theme |\n|---|---|---|---|---|\n| Spring 2025 | Q3 | 8 | 49% | CEO's views: additional segments, aggregation, major customers |\n| Autumn 2023 | Q2 | 8 | 62% | Seven components; the CEO's preferred presentation |\n\n**Approach for a discussion question**\n\n1. Restate the CEO's view briefly.\n2. Apply the **definition** of an operating segment to each component (revenue? reviewed by CODM? discrete information?).\n3. Apply **aggregation** criteria where relevant.\n4. Apply the **10% tests**, showing the calculations (use the **greater** of total profits and total losses).\n5. Apply the **75% external revenue test**.\n6. Conclude on **what must be disclosed**, including entity-wide disclosures.\n\n**Typical CEO proposals and responses**\n\n| CEO says | Response |\n|---|---|\n| \"Report only profitable segments\" | Loss-making segments can be reportable under the profit or loss test |\n| \"Combine all small segments into one\" | Only if they share similar economic characteristics and most aggregation criteria; otherwise \"all other segments\" |\n| \"Do not disclose major customers; they are not segments\" | Entity-wide disclosures are required for any customer giving 10% or more of revenue |\n| \"Use IFRS figures for segments\" | Segment figures are those reported to the CODM, with reconciliations |\n\n**Autumn 2023 examiners:** answers were accurate but incomplete. Cover **every component** and **every test**.",
+      "source_ids": [
+        "R2",
+        "R13",
+        "R18"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Operating segment",
+      "definition": "A component that earns revenue and incurs expenses, whose results are regularly reviewed by the CODM, and for which discrete information is available."
+    },
+    {
+      "term": "Chief operating decision maker (CODM)",
+      "definition": "The function that allocates resources and assesses the performance of operating segments."
+    },
+    {
+      "term": "Reportable segment",
+      "definition": "An operating segment (or aggregation) that meets a quantitative threshold, or is needed to pass the 75% test, or that management chooses to report."
+    },
+    {
+      "term": "Aggregation criteria",
+      "definition": "Similar economic characteristics and similar products, processes, customers, distribution methods and regulatory environment."
+    },
+    {
+      "term": "10% thresholds",
+      "definition": "Revenue, absolute profit or loss, or assets of 10% or more of the relevant combined totals."
+    },
+    {
+      "term": "75% test",
+      "definition": "External revenue of reportable segments must be at least 75% of the entity's revenue."
+    },
+    {
+      "term": "Entity-wide disclosures",
+      "definition": "Information about products and services, geographical areas and major customers, required for all entities in the scope."
+    },
+    {
+      "term": "Major customer",
+      "definition": "A single external customer providing 10% or more of the entity's revenue."
+    },
+    {
+      "term": "Management approach",
+      "definition": "Identifying and measuring segments using information as reported internally to the CODM."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Quantitative thresholds",
+      "content": "Revenue test: segment (internal + external) ≥ 10% × combined revenue of all segments\nProfit test: |segment profit or loss| ≥ 10% × greater of (total profits of profitable segments, total losses of loss-making segments)\nAsset test: segment assets ≥ 10% × combined assets",
+      "when_to_use": "Identifying reportable segments."
+    },
+    {
+      "name": "75% test",
+      "content": "Sum of EXTERNAL revenue of reportable segments ≥ 75% × entity's total external revenue; if not, add segments until met",
+      "when_to_use": "After the 10% tests."
+    },
+    {
+      "name": "Steps",
+      "content": "Operating segment? → aggregate? → 10% tests → 75% test → all other segments → disclosures (incl. entity-wide)",
+      "when_to_use": "Scenario questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Tauheed Limited has four operating segments. Combined revenue (internal and external) of all segments is Rs. 2,000 million and combined assets Rs. 3,000 million. Segment W has revenue of Rs. 180 million (all external) and assets of Rs. 320 million; its profit is small. Is W a reportable segment?",
+      "solution_steps": [
+        "Revenue test: 10% × 2,000 = 200. W's revenue 180 < 200 → fails.",
+        "Assets test: 10% × 3,000 = 300. W's assets 320 ≥ 300 → passes.",
+        "Meeting any one test is enough, so W is a reportable segment.",
+        "Second check: 320 ÷ 3,000 = 10.7% ✓."
+      ],
+      "final_answer": "Yes. W fails the revenue test but passes the assets test (10.7%), so it is reportable.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Zubair Industries Limited has six operating segments (Rs. million):\n| Segment | External revenue | Inter-segment revenue | Profit/(loss) | Assets |\n| A | 400 | 50 | 60 | 500 |\n| B | 250 | – | (45) | 300 |\n| C | 120 | 80 | 15 | 120 |\n| D | 60 | – | (30) | 90 |\n| E | 50 | 10 | 8 | 40 |\n| F | 40 | – | 2 | 150 |\nIdentify the reportable segments.",
+      "solution_steps": [
+        "Combined revenue = 450 + 250 + 200 + 60 + 60 + 40 = 1,060 → threshold 106. A (450), B (250), C (200) pass.",
+        "Profits of profitable segments = 60 + 15 + 8 + 2 = 85; losses = 45 + 30 = 75. Use the greater, 85 → threshold 8.5. A, B (45), C (15) and D (30) pass; E (8) and F (2) fail.",
+        "Combined assets = 1,200 → threshold 120. A, B, C (120, exactly 10%) and F (150) pass.",
+        "Reportable after the 10% tests: A, B, C, D (profit/loss test) and F (assets test). E fails all three.",
+        "75% test: external revenue of reportable segments = 400 + 250 + 120 + 60 + 40 = 870; entity external revenue = 920; 75% × 920 = 690. 870 ≥ 690, so no more segments are needed.",
+        "E is disclosed in 'all other segments'.",
+        "Second check: 870 ÷ 920 = 94.6% ✓."
+      ],
+      "final_answer": "Reportable: A, B, C, D and F. E goes into 'all other segments'; the 75% test is met (94.6%).",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "The CEO of Kohsar Holdings Limited, a listed company, proposes for the segment note: (i) to omit segment B because it made a loss of Rs. 40 million (combined profits of profitable segments Rs. 300 million; combined losses Rs. 60 million); (ii) to combine two small segments, a dairy business and a software house, because 'both are small'; (iii) to show the Head Office, which earns only incidental rental income, as a reportable segment because its assets are 15% of total assets; (iv) to stop disclosing that one customer provides 14% of revenue, because 'customers are not segments'. External revenue of the reportable segments excluding the two small businesses is 70% of entity revenue.\nRespond to each proposal.",
+      "solution_steps": [
+        "(i) Profit or loss test: 10% × greater of 300 and 60 = 30. B's absolute loss of 40 ≥ 30, so B is reportable and cannot be omitted; loss-making segments are not excluded.",
+        "(ii) Dairy and software have different products, processes and customers, so they fail the aggregation criteria and cannot be combined into one reportable segment just because each is small.",
+        "(iii) Head Office earns only incidental revenue and is not an operating segment, so it cannot be reportable even though its assets exceed 10%. Its items appear as reconciling items.",
+        "(iv) Entity-wide disclosures apply: a customer providing 10% or more of revenue (14%) must be disclosed, with the revenue amount and the segments concerned; the name is not required.",
+        "75% test: reportable segments cover only 70% of revenue, below 75%, so additional operating segments (for example the dairy or the software house, separately) must be designated as reportable until at least 75% is reached.",
+        "Conclusion: B is reportable; the two small businesses are not aggregated, and at least one becomes reportable through the 75% test; Head Office is a reconciling item; the major customer disclosure stays."
+      ],
+      "final_answer": "Reject all four proposals: B is reportable (loss 40 ≥ 30); dairy and software cannot be aggregated; Head Office is not an operating segment; the 14% customer must be disclosed; and more segments are needed to reach 75%.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Applying the 10% tests before checking the operating segment definition.",
+      "correct_way": "First confirm that the component is an operating segment (revenue, CODM review, discrete information)."
+    },
+    {
+      "mistake": "Using net profit (profits minus losses) for the profit test.",
+      "correct_way": "Use the greater of total profits of profitable segments and total losses of loss-making segments."
+    },
+    {
+      "mistake": "Using total revenue (internal + external) for the 75% test.",
+      "correct_way": "The 75% test uses external revenue only; the 10% revenue test uses internal plus external."
+    },
+    {
+      "mistake": "Aggregating segments only because they are small.",
+      "correct_way": "Aggregation needs similar economic characteristics and similar products, processes, customers, distribution and regulation."
+    },
+    {
+      "mistake": "Omitting major customer information.",
+      "correct_way": "Disclose customers providing 10% or more of revenue, even for single-segment entities."
+    },
+    {
+      "mistake": "Insisting on IFRS measurement for segment figures.",
+      "correct_way": "Use the amounts reported to the CODM, with reconciliations."
+    }
+  ],
+  "exam_tips": [
+    "Write the order of tests as headings: definition, aggregation, 10% tests, 75% test, other segments.",
+    "Show the threshold calculation for each test before concluding.",
+    "For CEO proposals, address each one separately and cite the IFRS 8 rule.",
+    "Remember the entity-wide disclosures; they are a common gap."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is generally NOT an operating segment?",
+      "options": [
+        "A division selling products to external customers",
+        "A start-up business whose results are reviewed by the CODM",
+        "Corporate headquarters earning only incidental revenue",
+        "A division selling mainly to other divisions"
+      ],
+      "answer": 2,
+      "explanation": "Corporate headquarters earning only incidental revenue are not operating segments.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The revenue test for a reportable segment compares segment revenue with 10% of:",
+      "options": [
+        "The combined internal and external revenue of all operating segments",
+        "The total external revenue recognised by the parent company only",
+        "The maximum revenue recorded by any single reportable segment",
+        "The aggregate profit before tax of all profitable operating segments"
+      ],
+      "answer": 0,
+      "explanation": "The 10% revenue test uses internal plus external revenue of all segments.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A major customer must be disclosed if it provides at least what percentage of entity revenue?",
+      "options": [
+        "5%",
+        "20%",
+        "25%",
+        "10%"
+      ],
+      "answer": 3,
+      "explanation": "The threshold is 10% of revenue.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Segment information under IFRS 8 is based on:",
+      "options": [
+        "Information as reviewed by the chief operating decision maker",
+        "Detailed tax returns submitted to regulatory authorities",
+        "Comprehensive analysis prepared by the external auditors",
+        "Standard industry averages published by trade associations"
+      ],
+      "answer": 0,
+      "explanation": "IFRS 8 uses the management approach.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Reportable segments identified by the 10% tests have external revenue of Rs. 500 million; the entity's external revenue is Rs. 700 million. What should the entity do?",
+      "options": [
+        "Nothing, because 71% is close enough",
+        "Identify more reportable segments until their external revenue is at least Rs. 525 million",
+        "Combine all operating segments into one",
+        "Report only the largest segment"
+      ],
+      "answer": 1,
+      "explanation": "500 ÷ 700 = 71.4%, below 75%; reportable segments must cover at least 75% × 700 = 525.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Profitable segments made total profits of Rs. 400 million and loss-making segments total losses of Rs. 500 million. The profit or loss threshold is:",
+      "options": [
+        "Rs. 40 million",
+        "Rs. 10 million",
+        "Rs. 90 million",
+        "Rs. 50 million"
+      ],
+      "answer": 3,
+      "explanation": "10% of the greater of 400 and 500 = 50. Using the net figure of 100 gives the wrong answer.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Two operating segments may be aggregated if they have similar economic characteristics and are similar in:",
+      "options": [
+        "Size only",
+        "Products, production processes, customers, distribution methods and regulatory environment",
+        "Profit margin only",
+        "Location of head office"
+      ],
+      "answer": 1,
+      "explanation": "All the listed qualitative criteria must be met, together with similar economic characteristics.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A listed parent presents its consolidated and separate financial statements in one report. Segment information is required:",
+      "options": [
+        "In both sets of financial statements",
+        "In the separate financial statements only",
+        "In the consolidated financial statements only",
+        "In neither set of financial statements"
+      ],
+      "answer": 2,
+      "explanation": "Where both are presented, IFRS 8 applies only to the consolidated statements.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which disclosure applies even to an entity with only one reportable segment?",
+      "options": [
+        "Information about major customers and geographical areas",
+        "Segment reconciliations only",
+        "Nothing; IFRS 8 does not apply",
+        "Segment liabilities"
+      ],
+      "answer": 0,
+      "explanation": "Entity-wide disclosures apply to all entities within the scope.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Reportable segments cover Rs. 1,020 million of the entity's Rs. 1,500 million external revenue. Remaining segments P (Rs. 90m), Q (Rs. 70m) and R (Rs. 40m) fail the 10% tests and cannot be aggregated. What is the minimum action?",
+      "options": [
+        "Designate P only",
+        "Take no action",
+        "Aggregate P, Q and R into one segment",
+        "Designate two of them, such as P and Q, so that at least Rs. 1,125 million is covered"
+      ],
+      "answer": 3,
+      "explanation": "75% × 1,500 = 1,125; adding P gives 1,110 (not enough); adding P and Q gives 1,180.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A support unit with assets above 10% of the total, regularly reviewed by the CODM, operates as a cost centre and earns only incidental external revenue. It is:",
+      "options": [
+        "A reportable segment because of the asset test",
+        "Not an operating segment, so not reportable",
+        "A reportable segment because the CODM reviews it",
+        "Always part of 'all other segments'"
+      ],
+      "answer": 1,
+      "explanation": "It does not engage in business activities earning revenue, so the 10% tests do not apply (Autumn 2026 Q1(i)).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A segment becomes reportable for the first time in the current year. Comparative segment information should be:",
+      "options": [
+        "Omitted entirely from the current financial statements to avoid any potential confusion regarding historical performance figures",
+        "Shown in a separate supplementary report provided alongside the main financial statements for regulatory compliance purposes",
+        "Restated to show the new segment as reportable, unless the necessary historical information is unavailable and cost is excessive",
+        "Shown strictly only if the independent external auditor formally requests this additional disclosure during the annual audit"
+      ],
+      "answer": 2,
+      "explanation": "IFRS 8 requires restated comparatives for a newly reportable segment, subject to the cost exception.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Define an operating segment under IFRS 8 and give two examples of components that are not operating segments.",
+      "model_answer": "1. A component that engages in **business activities** from which it may earn revenues and incur expenses (including transactions with other components).\n2. Whose **operating results are regularly reviewed by the CODM** to allocate resources and assess performance.\n3. For which **discrete financial information** is available.\n4. Not operating segments: **corporate headquarters** or functional departments earning no revenue or only incidental revenue.\n5. Not operating segments: **post-employment benefit plans**.",
+      "marking_points": [
+        {
+          "point": "Business activities",
+          "marks": 1
+        },
+        {
+          "point": "CODM review",
+          "marks": 1
+        },
+        {
+          "point": "Discrete information",
+          "marks": 1
+        },
+        {
+          "point": "Headquarters example",
+          "marks": 1
+        },
+        {
+          "point": "Benefit plans example",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Nadeem Group (listed) has five operating segments (Rs. million): P: revenue 500 (incl. 100 inter-segment), profit 70, assets 800; Q: revenue 300, loss (90), assets 350; R: revenue 90, profit 12, assets 100; S: revenue 70, profit 5, assets 60; T: revenue 40, loss (10), assets 90. Entity external revenue is Rs. 900 million.\nIdentify the reportable segments, showing each test, and apply the 75% test.",
+      "model_answer": "1. Combined revenue = 500 + 300 + 90 + 70 + 40 = **1,000**; threshold **100**: P and Q pass.\n2. Profits = 70 + 12 + 5 = **87**; losses = 90 + 10 = **100**; greater is 100; threshold **10**: P (70), Q (90), R (12) and T (10) pass; S (5) fails.\n3. Combined assets = **1,400**; threshold **140**: P and Q pass.\n4. Reportable after 10% tests: **P, Q, R, T**; S fails all tests.\n5. External revenue of reportable segments = (500 − 100) + 300 + 90 + 40 = **830** (assuming inter-segment revenue is only in P).\n6. 75% × 900 = **675**; 830 ≥ 675, so the 75% test is met.\n7. S is included in **'all other segments'**.\n8. Entity-wide disclosures (products, geography, major customers) are also required.",
+      "marking_points": [
+        {
+          "point": "Revenue test",
+          "marks": 1
+        },
+        {
+          "point": "Profit test with greater figure",
+          "marks": 1
+        },
+        {
+          "point": "Assets test",
+          "marks": 1
+        },
+        {
+          "point": "Reportable list",
+          "marks": 1
+        },
+        {
+          "point": "External revenue",
+          "marks": 1
+        },
+        {
+          "point": "75% test",
+          "marks": 1
+        },
+        {
+          "point": "All other segments",
+          "marks": 1
+        },
+        {
+          "point": "Entity-wide disclosures",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "The CEO of a listed company makes these proposals for the segment note:\n(i) 'We should only report segments that pass the revenue test.'\n(ii) 'Segment profit must be measured under IFRS so it agrees with the income statement.'\n(iii) 'We have only one segment, so we need not disclose anything about customers or countries.'\nRespond to each proposal with reference to IFRS 8.",
+      "model_answer": "**(i)**\n1. A segment is reportable if it meets **any one** of the revenue, profit or loss, or assets tests.\n2. Segments must also be added if reportable segments' external revenue is below **75%** of entity revenue; management may also report others voluntarily.\n\n**(ii)**\n3. Segment amounts are those **reported to the CODM**, even if not measured under IFRS (management approach).\n4. The entity explains the measurement basis and gives **reconciliations** to the IFRS totals.\n\n**(iii)**\n5. **Entity-wide disclosures** apply even with one segment: revenue by products/services and by geography (domestic and foreign, with non-current assets).\n6. Customers giving **10% or more** of revenue must be disclosed (amount and segment), without naming them.",
+      "marking_points": [
+        {
+          "point": "Any one test",
+          "marks": 1
+        },
+        {
+          "point": "75% test / voluntary",
+          "marks": 1
+        },
+        {
+          "point": "Management approach",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliations",
+          "marks": 1
+        },
+        {
+          "point": "Products and geography",
+          "marks": 1
+        },
+        {
+          "point": "Major customers",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is an operating segment?",
+    "Who is the chief operating decision maker?",
+    "How do I apply the profit or loss threshold when some segments make losses?",
+    "What is the 75% test?",
+    "When can segments be aggregated?",
+    "Is a head office a segment?",
+    "Do segment figures have to follow IFRS?",
+    "What must I disclose about major customers?",
+    "What if a segment becomes reportable this year?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: whether a cost-centre 'Central Services' unit with assets above 10% is a reportable segment (not an operating segment)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: reportable segments cover Rs. 620m of Rs. 900m external revenue; designate additional segments (75% test)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: when additional reportable segments must be identified (75% external revenue test)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: management wanting to aggregate two operating segments",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: criterion NOT relevant for identifying operating segments",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Respond to a CEO's views on segments: additional segments and the 75% test, aggregation criteria, major customer disclosure; 49% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: disclosure NOT required by IFRS 8",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: where IFRS 8 disclosures are provided (choose two)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: whether IFRS 8 applies to a listed parent's separate and consolidated statements",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: IFRS 8 quantitative thresholds",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Seven components: discuss presentation in the segment note given the CEO's view (segment F not an operating segment; 75% test); 62% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: newly reportable segment and comparatives (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements on aggregation of operating segments",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: entity-wide disclosures applying to all entities (one of the least well answered)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: operating segment that has started operations but has no revenue yet",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Statement of financial position with operating segment notes",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Segment disclosures: 75% test, geographical information on exports, major customer information",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "Quantitative thresholds: profit test based on greater of total profits or losses (not net), and the 75% test",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R24",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R25",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only sessions (Spring 2021, Autumn 2020, Autumn 2019): marks are null.",
+    "W2 assumes the inter-segment revenue is only within segment P, as stated in the question.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

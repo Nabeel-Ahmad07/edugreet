@@ -1,0 +1,586 @@
+{
+  "course_code": "CAF-05",
+  "course_name": "Management Accounting",
+  "education_scheme": "ICAP Education Scheme 2025 (syllabus effective from Spring 2027)",
+  "syllabus_url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+  "exam_format": {
+    "duration_minutes": 195,
+    "total_marks": 100,
+    "passing_marks": null,
+    "question_types": [
+      "Paper-based exam; all nine questions are compulsory (Spring 2026 and Autumn 2026 CAF 5 papers)",
+      "Question 1: seven multiple-choice questions worth 1 to 2.5 marks each, 10 marks in total",
+      "Questions 2-9: computational questions of about 5-18 marks, often with a short narrative part (non-financial factors, explanations)",
+      "Decision-making questions (make or buy, discontinuation, product mix) of 18 marks have been the weakest areas in both 2026 sessions",
+      "Regular areas: EOQ and safety stock, overhead apportionment, inventory valuation, marginal and absorption costing, process and joint costing, variances, break-even"
+    ]
+  },
+  "syllabus_sections": [
+    {
+      "section": "A",
+      "title": "Costs Associated with Production",
+      "weight_percent": "35-45",
+      "learning_outcomes": [
+        "A.a.1 (P2/T1): Identify elements of cost of product, job or services",
+        "A.a.2 (P2/T2): Account for elements of cost to accumulate the cost of product, job or services using absorption, marginal and activity-based costing",
+        "A.a.3 (P2/T1): Account for over or under-absorbed overheads",
+        "A.a.4 (P1/T1): Apply appropriate technology and inventory valuation techniques for finished goods inventory in the absorption costing system",
+        "A.a.5 (P1/T1): Apply appropriate technology and techniques to analyze cost behavior and the drivers of costs",
+        "A.b.1 (P2/T2): Apply appropriate technology and inventory valuation and measurement techniques for raw material inventory",
+        "A.c.1 (P2/T2): Analyze costs of production and service departments for allocation and apportionment of production costs",
+        "A.c.2 (P2/T2): Calculate predetermined factory overheads rate",
+        "A.d.1 (P1/T1): Discuss productivity and efficiency measurement in relation to controlling labor costs",
+        "A.d.2 (P1/T1): Explain the concept of remuneration systems, incentive wage plans and types therein",
+        "A.d.3 (P1/T1): Compute the impact of a learning curve on the productivity of employees",
+        "A.e.1 (P2/T2): Prepare manufacturing accounts"
+      ]
+    },
+    {
+      "section": "B",
+      "title": "Cost Flow",
+      "weight_percent": "20-30",
+      "learning_outcomes": [
+        "B.a.1 (P2/T2): Analyze and account for the flow of cost in the process costing system",
+        "B.a.2 (P2/T1): Analyze and account for normal and abnormal loss, abnormal gain and cost of rework in process costing",
+        "B.a.3 (P2/T2): Apply appropriate technology and inventory valuation techniques on work in process and finished goods in process costing system",
+        "B.a.4 (P2/T2): Analyze and account for the cost of joint and by-product",
+        "B.b.1 (P1/T2): Apply the target costing tools to given scenarios",
+        "B.c.1 (P2/T2): Compute standard rates of material, labor and factory overhead",
+        "B.c.2 (P1/T2): Analyze different variances"
+      ]
+    },
+    {
+      "section": "C",
+      "title": "Cost Management Planning and Decisions",
+      "weight_percent": "30-40",
+      "learning_outcomes": [
+        "C.a.1 (P2/T2): Analyze cost-volume-profit to support decision making",
+        "C.b.1 (P2/T2): Analyze incremental cost-benefit and contribution margin for a special order",
+        "C.c.1 (P2/T2): Analyze incremental cost-benefit and contribution margin to take product mix, make or buy decision",
+        "C.d.1 (P2/T2): Analyze incremental cost-benefit for further processing decision",
+        "C.e.1 (P2/T2): Analyze cost-benefit to take shut down and product continuation or discontinuation decisions",
+        "C.f.1 (P2/T2): Calculate EOQ",
+        "C.g.1 (P2/T2): Calculate safety stock and re-order levels"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "CAF-05-T01",
+      "order": 1,
+      "section": "A",
+      "title": "Cost classification, elements of cost and cost behaviour",
+      "standards": [
+        "Direct and indirect cost",
+        "Variable, semi-variable and fixed costs"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-05-T02",
+      "order": 2,
+      "section": "A",
+      "title": "Material costs and inventory valuation",
+      "standards": [
+        "FIFO, weighted average, lower of cost and NRV"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-05-T03",
+      "order": 3,
+      "section": "A",
+      "title": "Labour costs, productivity and remuneration systems",
+      "standards": [
+        "Labour efficiency and productivity",
+        "Incentive wage plans"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-05-T04",
+      "order": 4,
+      "section": "A",
+      "title": "The learning curve",
+      "standards": [
+        "Learning curve"
+      ],
+      "est_hours": 3
+    },
+    {
+      "topic_id": "CAF-05-T05",
+      "order": 5,
+      "section": "A",
+      "title": "Overheads: allocation, apportionment and absorption rates",
+      "standards": [
+        "Production and service department costs",
+        "Predetermined overhead rates"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-05-T06",
+      "order": 6,
+      "section": "A",
+      "title": "Under- and over-absorbed overheads",
+      "standards": [
+        "Over or under-absorbed overheads"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-05-T07",
+      "order": 7,
+      "section": "A",
+      "title": "Activity-based costing",
+      "standards": [
+        "Activity-based costing"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-05-T08",
+      "order": 8,
+      "section": "A",
+      "title": "Job and batch costing and manufacturing accounts",
+      "standards": [
+        "Job costing",
+        "Manufacturing accounts"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-05-T09",
+      "order": 9,
+      "section": "A",
+      "title": "Marginal and absorption costing",
+      "standards": [
+        "Absorption and marginal costing"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-05-T10",
+      "order": 10,
+      "section": "B",
+      "title": "Process costing",
+      "standards": [
+        "Process costing"
+      ],
+      "est_hours": 8
+    },
+    {
+      "topic_id": "CAF-05-T11",
+      "order": 11,
+      "section": "B",
+      "title": "Joint products and by-products",
+      "standards": [
+        "Joint and by-products"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-05-T12",
+      "order": 12,
+      "section": "B",
+      "title": "Target costing",
+      "standards": [
+        "Target costing"
+      ],
+      "est_hours": 3
+    },
+    {
+      "topic_id": "CAF-05-T13",
+      "order": 13,
+      "section": "B",
+      "title": "Standard costing: cost variances",
+      "standards": [
+        "Standard rates",
+        "Variance analysis"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-05-T14",
+      "order": 14,
+      "section": "B",
+      "title": "Mix and yield, sales variances and operating statements",
+      "standards": [
+        "Variance analysis"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-05-T15",
+      "order": 15,
+      "section": "C",
+      "title": "Cost-volume-profit analysis",
+      "standards": [
+        "Cost-volume-profit analysis"
+      ],
+      "est_hours": 10
+    },
+    {
+      "topic_id": "CAF-05-T16",
+      "order": 16,
+      "section": "C",
+      "title": "Relevant costing and special orders",
+      "standards": [
+        "Special orders"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-05-T17",
+      "order": 17,
+      "section": "C",
+      "title": "Limiting factors, product mix and make-or-buy",
+      "standards": [
+        "Make or buy decision",
+        "Product mix"
+      ],
+      "est_hours": 10
+    },
+    {
+      "topic_id": "CAF-05-T18",
+      "order": 18,
+      "section": "C",
+      "title": "Further processing decisions",
+      "standards": [
+        "Further processing"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-05-T19",
+      "order": 19,
+      "section": "C",
+      "title": "Shut-down and discontinuation decisions",
+      "standards": [
+        "Shut down and product discontinuation"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-05-T20",
+      "order": 20,
+      "section": "C",
+      "title": "Economic order quantity",
+      "standards": [
+        "EOQ"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-05-T21",
+      "order": 21,
+      "section": "C",
+      "title": "Safety stock and re-order levels",
+      "standards": [
+        "Safety stock and re-order level"
+      ],
+      "est_hours": 5
+    }
+  ],
+  "past_paper_analysis": [
+    {
+      "topic_id": "CAF-05-T01",
+      "sessions_tested": [
+        "Autumn 2026 Q5 (7 marks)",
+        "Spring 2026 Q1(i) (1 mark)",
+        "Spring 2026 Q7 (13 marks)",
+        "Spring 2025 Q1 (9 marks)",
+        "Autumn 2024 Q2 (8 marks)"
+      ],
+      "typical_marks": "7-13 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Mainly MCQs on cost elements and classification, and classification inside longer questions (marginal costing statements, break-even). Examiners regularly penalise treating depreciation or permanent indirect labour as variable, and including selling costs in production cost."
+    },
+    {
+      "topic_id": "CAF-05-T02",
+      "sessions_tested": [
+        "Spring 2026 Q1(vi) (2 marks)",
+        "Spring 2026 Q6 (9 marks)",
+        "Autumn 2025 Q4 (10 marks)",
+        "Spring 2025 Q8 (18 marks)",
+        "Spring 2024 Q5 (10 marks)",
+        "Autumn 2023 Q4 (9 marks)",
+        "Spring 2023 Q7 (15 marks)",
+        "Spring 2021 Q4 (marks not available)"
+      ],
+      "typical_marks": "9-18 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Revised raw material schedules under perpetual weighted average with transit losses, returns and transfers, correcting journal entries, and closing finished goods at the lower of cost and NRV (repair options, damaged units). Pass rates have been very low (7-33%); an import cost apportionment MCQ appeared in Spring 2026."
+    },
+    {
+      "topic_id": "CAF-05-T03",
+      "sessions_tested": [
+        "Autumn 2025 Q1 (6 marks)",
+        "Spring 2025 Q6 (8 marks)",
+        "Spring 2024 Q1 (8 marks)",
+        "Autumn 2023 Q2 (10 marks)",
+        "Autumn 2022 Q1 (8 marks)",
+        "Spring 2022 Q3 (8 marks)",
+        "Spring 2020 Q2 (marks not available)"
+      ],
+      "typical_marks": "6-10 marks for written questions",
+      "how_it_is_tested": "Evaluating incentive plans or labour options (piece rates, bonuses, overtime, substitute labour) with wastage and rejected units, usually 8-10 marks; occasionally a short narrative on productivity versus efficiency. Common errors: one worker instead of all, wastage on the wrong base, overtime double counted."
+    },
+    {
+      "topic_id": "CAF-05-T04",
+      "sessions_tested": [
+        "Autumn 2026 Q6 (8 marks)",
+        "Spring 2026 Q1(v) (1.5 marks)",
+        "Autumn 2025 Q5 (8 marks)",
+        "Autumn 2024 Q5 (8 marks)",
+        "Spring 2023 Q1 (10 marks)",
+        "Spring 2021 Q6(a) (marks not available)"
+      ],
+      "typical_marks": "8-10 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Learning curves on batches inside special orders, minimum bid prices or labour/training options (8-10 marks), plus a 1.5-mark MCQ in Spring 2026. Examiners note errors with steady-state batches, hour-based overheads and the time for the nth unit."
+    },
+    {
+      "topic_id": "CAF-05-T05",
+      "sessions_tested": [
+        "Autumn 2026 Q1(v) (2.5 marks)",
+        "Spring 2026 Q5 (9 marks)",
+        "Autumn 2024 Q1 (8 marks)",
+        "Spring 2024 Q2 (7 marks)",
+        "Spring 2023 Q9 (16 marks)",
+        "Autumn 2022 Q4 (8 marks)",
+        "Spring 2022 Q5 (8 marks)",
+        "Spring 2021 Q5 (marks not available)"
+      ],
+      "typical_marks": "7-16 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Overhead analysis with service departments using repeated distribution or simultaneous equations, machine-hour rates for individual machines, and revised OARs (7-16 marks); a 2.5-mark re-apportionment MCQ in Autumn 2026. Errors: drivers per unit instead of totals, wrong equations, ignoring the specified method."
+    },
+    {
+      "topic_id": "CAF-05-T06",
+      "sessions_tested": [
+        "Autumn 2026 Q4 (5 marks)",
+        "Autumn 2025 Q1 (6 marks)",
+        "Autumn 2022 Q3 (10 marks)",
+        "Spring 2021 Q5 (marks not available)",
+        "Autumn 2020 Q3 (marks not available)"
+      ],
+      "typical_marks": "5-10 marks for written questions",
+      "how_it_is_tested": "Budgeted overheads, applied versus actual overheads, under/over-applied amounts with idle time and journal entries (5-10 marks), and narrative on events causing under- or over-absorption. Budgeted overheads are often confused with applied overheads."
+    },
+    {
+      "topic_id": "CAF-05-T07",
+      "sessions_tested": [
+        "Autumn 2026 Q1(ii) (1.5 marks)",
+        "Autumn 2026 Q1(vii) (1 mark)",
+        "Spring 2025 Q3 (9 marks)",
+        "Spring 2024 Q6 (10 marks)"
+      ],
+      "typical_marks": "9-10 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "ABC overhead rates per labour hour and product profitability before and after ABC (9-10 marks), plus MCQs on set-up cost per batch and a limitation of ABC in Autumn 2026. Errors centre on choosing the right driver and using total driver quantities."
+    },
+    {
+      "topic_id": "CAF-05-T08",
+      "sessions_tested": [
+        "Autumn 2026 Q2 (9 marks)",
+        "Autumn 2026 Q5 (7 marks)",
+        "Spring 2026 Q1(ii) (1 mark)",
+        "Spring 2026 Q1(i) (1 mark)",
+        "Autumn 2023 Q7 (16 marks)"
+      ],
+      "typical_marks": "7-16 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Job costing journal entries (WIP by job, transfers between jobs, abnormal losses), statements of cost of goods manufactured, and job cost records with losses (7-16 marks); MCQs on abnormal loss entries and costs excluded from finished goods."
+    },
+    {
+      "topic_id": "CAF-05-T09",
+      "sessions_tested": [
+        "Autumn 2026 Q1(iv) (1 mark)",
+        "Autumn 2026 Q1(vi) (1 mark)",
+        "Spring 2026 Q7 (13 marks)",
+        "Autumn 2025 Q8 (17 marks)",
+        "Autumn 2024 Q7 (19 marks)",
+        "Spring 2022 Q8 (17 marks)",
+        "Autumn 2020 Q3 (marks not available)",
+        "Autumn 2019 Q3 (marks not available)"
+      ],
+      "typical_marks": "13-19 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Marginal and absorption profit statements with reconciliation (13-19 marks), sometimes with WIP equivalent units and marginal costing assumptions; MCQs on the two statements in Autumn 2026. Classification of fixed and variable costs and inventory valuation are the main error areas."
+    },
+    {
+      "topic_id": "CAF-05-T10",
+      "sessions_tested": [
+        "Spring 2026 Q1(ii) (1 mark)",
+        "Autumn 2025 Q9 (17 marks)",
+        "Spring 2025 Q2 (8 marks)",
+        "Spring 2024 Q8 (15 marks)",
+        "Autumn 2023 Q9 (16 marks)",
+        "Spring 2023 Q8 (20 marks)",
+        "Spring 2022 Q9 (14 marks)",
+        "Autumn 2021 Q3 (marks not available)",
+        "Spring 2021 Q1 (marks not available)",
+        "Autumn 2019 Q3 (marks not available)"
+      ],
+      "typical_marks": "8-20 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Equivalent units under FIFO or weighted average for one or two departments, normal and abnormal losses/gains, process accounts and disposal costs (8-20 marks). Pass rates vary widely (34-81%)."
+    },
+    {
+      "topic_id": "CAF-05-T11",
+      "sessions_tested": [
+        "Autumn 2026 Q7 (15 marks)",
+        "Spring 2026 Q1(vii) (2.5 marks)",
+        "Autumn 2024 Q9 (15 marks)",
+        "Autumn 2023 Q9 (16 marks)",
+        "Autumn 2022 Q7 (16 marks)"
+      ],
+      "typical_marks": "15-16 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Joint cost apportionment by NRV at split-off with by-products, wastage and transfers to another department (15-16 marks), and a 2.5-mark MCQ in Spring 2026 combining NRV with further processing and normal loss."
+    },
+    {
+      "topic_id": "CAF-05-T12",
+      "sessions_tested": [
+        "Autumn 2024 Q4 (10 marks)",
+        "Spring 2022 Q2 (7 marks)"
+      ],
+      "typical_marks": "7-10 marks for written questions",
+      "how_it_is_tested": "Cost gap calculations for a new product with rejects and partly paid idle labour (10 marks) and methods to close a cost gap (part of a 7-mark question)."
+    },
+    {
+      "topic_id": "CAF-05-T13",
+      "sessions_tested": [
+        "Autumn 2026 Q3 (10 marks)",
+        "Spring 2026 Q9 (15 marks)",
+        "Autumn 2025 Q6 (8 marks)",
+        "Spring 2025 Q9 (17 marks)",
+        "Spring 2024 Q9 (15 marks)",
+        "Autumn 2023 Q6 (10 marks)",
+        "Autumn 2022 Q8 (19 marks)",
+        "Spring 2022 Q6 (8 marks)",
+        "Autumn 2021 Q3 (marks not available)",
+        "Spring 2020 Q1 (marks not available)",
+        "Autumn 2019 Q4 (marks not available)"
+      ],
+      "typical_marks": "8-19 marks for written questions",
+      "how_it_is_tested": "Comprehensive variance questions (10-19 marks): material price/usage, labour rate/efficiency/idle time, VOH and FOH expenditure/efficiency/capacity, and working backwards from variances to standards (8-10 marks)."
+    },
+    {
+      "topic_id": "CAF-05-T14",
+      "sessions_tested": [
+        "Autumn 2026 Q3 (10 marks)",
+        "Spring 2026 Q9 (15 marks)",
+        "Spring 2025 Q9 (17 marks)",
+        "Spring 2024 Q9 (15 marks)",
+        "Autumn 2023 Q6 (10 marks)",
+        "Spring 2023 Q3 (8 marks)",
+        "Autumn 2022 Q8 (19 marks)",
+        "Spring 2020 Q1 (marks not available)"
+      ],
+      "typical_marks": "8-19 marks for written questions",
+      "how_it_is_tested": "Material mix and yield variances inside comprehensive variance questions (6 marks), sales price and volume variances, sales volume profit variance in working-back questions, and critical analysis of favourable variances (Spring 2023, 1% pass)."
+    },
+    {
+      "topic_id": "CAF-05-T15",
+      "sessions_tested": [
+        "Autumn 2026 Q8 (18 marks)",
+        "Spring 2026 Q4 (10 marks)",
+        "Spring 2026 Q1(iv) (1 mark)",
+        "Autumn 2025 Q7 (16 marks)",
+        "Spring 2025 Q1 (9 marks)",
+        "Autumn 2024 Q2 (8 marks)",
+        "Autumn 2023 Q5 (8 marks)",
+        "Autumn 2022 Q6 (7 marks)",
+        "Spring 2022 Q4 (10 marks)",
+        "Autumn 2019 Q1 (marks not available)"
+      ],
+      "typical_marks": "7-18 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Multi-product break-even sales and margin of safety, often for next year with growth and cost changes (7-18 marks), plus a CVP assumptions MCQ. Errors: cost classification, monthly vs annual figures, MOS % formula."
+    },
+    {
+      "topic_id": "CAF-05-T16",
+      "sessions_tested": [
+        "Autumn 2026 Q6 (8 marks)",
+        "Spring 2026 Q3 (10 marks)",
+        "Autumn 2023 Q8 (15 marks)",
+        "Spring 2023 Q1 (10 marks)",
+        "Spring 2022 Q7 (20 marks)",
+        "Spring 2021 Q6(a) (marks not available)",
+        "Spring 2021 Q7 (marks not available)"
+      ],
+      "typical_marks": "8-20 marks for written questions",
+      "how_it_is_tested": "Special orders and maximum or minimum prices using relevant costs (learning, wastage, idle labour, opportunity costs) and export orders (8-20 marks). The Spring 2026 maximum-material-price question had a 13% pass rate."
+    },
+    {
+      "topic_id": "CAF-05-T17",
+      "sessions_tested": [
+        "Autumn 2026 Q1(iii) (2 marks)",
+        "Spring 2026 Q8 (18 marks)",
+        "Autumn 2025 Q3 (9 marks)",
+        "Autumn 2024 Q8 (18 marks)",
+        "Spring 2024 Q4 (10 marks)",
+        "Spring 2023 Q5 (10 marks)",
+        "Spring 2023 Q6 (7 marks)",
+        "Autumn 2022 Q9 (14 marks)",
+        "Autumn 2021 Q2 (marks not available)",
+        "Spring 2020 Q2 (marks not available)"
+      ],
+      "typical_marks": "7-18 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Limiting factor product mix and make-or-buy with limited labour or machine hours (7-18 marks), including integrated questions where buying frees capacity; Spring 2026 Q8 (18 marks) had a 4% pass rate. Non-financial factors are often asked for 2-4 marks."
+    },
+    {
+      "topic_id": "CAF-05-T18",
+      "sessions_tested": [
+        "Spring 2026 Q1(vii) (2.5 marks)",
+        "Autumn 2024 Q9(b) (5 marks)",
+        "Spring 2024 Q3 (10 marks)"
+      ],
+      "typical_marks": "5-10 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Further processing decisions combined with joint products or internal use of a product (5-10 marks); examiners note failure to compare contribution with and without further processing."
+    },
+    {
+      "topic_id": "CAF-05-T19",
+      "sessions_tested": [
+        "Autumn 2026 Q9 (18 marks)",
+        "Spring 2025 Q7 (15 marks)",
+        "Spring 2024 Q7 (15 marks)",
+        "Spring 2022 Q7 (20 marks)",
+        "Autumn 2020 Q4 (marks not available)"
+      ],
+      "typical_marks": "15-20 marks for written questions",
+      "how_it_is_tested": "Discontinuation and shut-down decisions with avoidable costs, knock-on effects, labour limits and supplier discounts (15-20 marks), among the lowest pass rates on the paper (5-14%)."
+    },
+    {
+      "topic_id": "CAF-05-T20",
+      "sessions_tested": [
+        "Autumn 2026 Q1(i) (1 mark)",
+        "Spring 2026 Q2 (6 marks)",
+        "Spring 2025 Q4 (7 marks)",
+        "Autumn 2024 Q3 (5 marks)",
+        "Autumn 2023 Q3 (8 marks)",
+        "Autumn 2022 Q5 (10 marks)",
+        "Autumn 2020 Q2 (marks not available)"
+      ],
+      "typical_marks": "5-10 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "EOQ with grossed-up demand, ordering and holding cost components, quantity discounts and comparison with current policy (5-10 marks), plus an MCQ on EOQ changes. Errors: including fixed costs or the purchase price, totals instead of unit costs."
+    },
+    {
+      "topic_id": "CAF-05-T21",
+      "sessions_tested": [
+        "Spring 2026 Q1(iii) (1 mark)",
+        "Autumn 2025 Q2 (9 marks)",
+        "Spring 2025 Q5 (9 marks)",
+        "Autumn 2024 Q6 (9 marks)",
+        "Autumn 2023 Q1 (8 marks)",
+        "Spring 2023 Q2 (9 marks)",
+        "Spring 2023 Q4 (5 marks)",
+        "Autumn 2022 Q2 (8 marks)",
+        "Spring 2022 Q1 (8 marks)"
+      ],
+      "typical_marks": "5-9 marks for written questions; 1-2.5 mark MCQs",
+      "how_it_is_tested": "Optimal safety stock with stock-out and holding costs, delayed orders, risk-based re-order and maximum levels (8-9 marks), and non-financial consequences of stock-outs. Pass rates have often been 5-14%."
+    }
+  ],
+  "unverified": [
+    "Passing marks: not stated in the syllabus pages read. The CAF examination guidance, study text, model paper and suggested answers are behind the ICAP student login and were not read.",
+    "Exam format (100 marks, nine compulsory questions, Q1 with seven MCQs totalling 10 marks) is taken from the Spring 2026 and Autumn 2026 CAF 5 papers; the 195-minute duration is as printed on those papers. It is not confirmed for Spring 2027.",
+    "Older past papers are from the previous scheme's CAF-3 Cost and Management Accounting, listed on ICAP's Education Scheme 2021 study resources page. The Spring 2026 examiners' comments state that the paper was relocated from CAF-3 to CAF-5. Old CAF-3 questions on budgeting, NPV/IRR, cash budgets and sustainability are outside the CAF 5 syllabus and were left out.",
+    "Papers opened: CAF 5 Spring 2026 and Autumn 2026; CAF-3 Spring 2022 to Spring 2025 (Spring 2022 opened by URL; not linked on the listing page). Examiners' comments opened: CAF 5 Spring and Autumn 2026; CAF-3 Autumn 2019 to Autumn 2025. For Autumn 2019 to Autumn 2021 only examiners' comments were available, so marks are null.",
+    "Pass rates quoted are from the examiners' comments for each session.",
+    "Topic hours are my own allocation within the syllabus ranges (A 47 h, B 25 h, C 48 h; total 120 h).",
+    "No Act, tax year or accounting standard is applied in this course; references to IAS 2 (inventory at the lower of cost and NRV, fixed overheads at normal capacity) are from general knowledge and the standard was not opened."
+  ]
+}

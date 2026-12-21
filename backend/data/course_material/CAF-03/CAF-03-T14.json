@@ -1,0 +1,556 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T14",
+  "order": 14,
+  "section": "B",
+  "title": "Cloud computing: characteristics, service and deployment models",
+  "standards": [
+    "Syllabus B.6"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.6 (P1/T1): Specify the features, types and uses of cloud computing including cloud computing models"
+  ],
+  "summary": "This chapter covers the meaning of cloud computing and the shared responsibility model, the five essential characteristics, IaaS, PaaS and SaaS, public, private, community and hybrid clouds, uses, benefits and risks, and how to select a model.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What cloud computing is",
+      "content": "The syllabus asks students to **specify the features, types and uses of cloud computing including cloud computing models** (B.6).\n\n**Cloud computing** is the delivery of computing resources – **servers, storage, databases, networks, software and analytics** – **over the internet on demand**, with users paying for what they use instead of owning and maintaining the infrastructure themselves.\n\n**Traditional IT versus cloud**\n\n| Traditional (on-premise) | Cloud |\n|---|---|\n| Buy hardware and licences upfront (capital expenditure) | Pay as you go or subscribe (operating expenditure) |\n| Capacity planned for peak demand, often idle | Capacity scaled up and down as needed |\n| In-house maintenance and upgrades | Provider maintains infrastructure |\n| Weeks to deploy new servers | Minutes to provision resources |\n| Access mainly from office networks | Access from anywhere with internet |\n\n**Why organisations adopt the cloud**\n\n- lower upfront costs and conversion of capital costs to operating costs;\n- speed of deployment and innovation;\n- scalability for growth and peaks;\n- access to advanced services (AI, analytics) without building them;\n- support for remote and mobile working;\n- built-in resilience across provider data centres.\n\n**Shared responsibility model.** Security is shared: the provider secures the underlying infrastructure, while the customer remains responsible for things such as user access, data classification and configuration. The split depends on the service model (IaaS, PaaS or SaaS).\n\n**Example.** A start-up launches an online store without buying any servers, renting computing capacity and a database service, and paying more only as traffic grows.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Essential characteristics of cloud computing",
+      "content": "Cloud computing is commonly defined by **five essential characteristics** (based on the widely used NIST definition):\n\n1. **On-demand self-service:** users provision computing resources themselves, as needed, without human interaction with the provider.\n2. **Broad network access:** services are available over the network and accessed through standard devices – **laptops, smartphones and tablets** – from **various locations and networks**.\n3. **Resource pooling:** the provider's resources serve **multiple customers** (multi-tenancy), dynamically assigned according to demand; customers generally do not know the exact physical location.\n4. **Rapid elasticity:** capacity can be **scaled up or down quickly**, often automatically, to match demand, appearing unlimited to the user.\n5. **Measured service:** resource use is **monitored, metered and reported**, so customers **pay for actual use** (pay-per-use).\n\n**Matching scenarios**\n\n| Scenario | Characteristic |\n|---|---|\n| Staff in London, Tokyo and Beijing use laptops and phones over different networks | Broad network access |\n| An online store adds servers automatically during a sale | Rapid elasticity |\n| A provider's hardware is shared by many clients | Resource pooling |\n| A company is billed per hour of server use and gigabyte stored | Measured service |\n| A developer creates a new server through a web console in minutes | On-demand self-service |\n\n**Spring 2026 Q1(ix)** (1 mark): a global firm's teams accessing a cloud platform from London, Tokyo and Beijing, using company laptops and personal smartphones over public and private networks, demonstrated **broad network access**.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Service models: IaaS, PaaS and SaaS",
+      "content": "**Infrastructure as a Service (IaaS)**\n\n- Provider supplies **virtual machines, storage and networks**; it manages the **data centre and physical hardware**.\n- Customer installs and manages **operating systems, middleware and applications**.\n- Features: maximum control among cloud models, pay for resources used, rapid provisioning, scalable computing.\n- Suits organisations needing **specialised operating systems or software** and fluctuating computing needs.\n\n**Platform as a Service (PaaS)**\n\n- Provider supplies the **platform**: infrastructure **plus operating systems, databases, development tools and runtime**.\n- Customer focuses on **writing, testing and deploying application code**.\n- Features: no server or OS management, built-in development and testing tools, automatic scaling, faster development.\n- Suits **software developers**.\n\n**Software as a Service (SaaS)**\n\n- Provider supplies **complete applications** over the internet (email, payroll, accounting, CRM, cloud ERP).\n- Customer simply **uses** the software through a browser or app; no installation or maintenance.\n- Features: subscription pricing, automatic updates, access from anywhere, multi-user collaboration.\n\n**Responsibility comparison**\n\n| Layer | IaaS | PaaS | SaaS |\n|---|---|---|---|\n| Applications | Customer | Customer | Provider |\n| OS, middleware, runtime | Customer | Provider | Provider |\n| Servers, storage, network | Provider | Provider | Provider |\n\n**Past questions**\n\n- **Spring 2026 Q1(vii)** (1 mark): renting virtual machines and installing own operating systems is **IaaS**.\n- **Autumn 2026 Q6(b)** (6 marks, 35% pass for Q6): the examiners noted that students failed to identify **PaaS** for an app developer and **SaaS** for a coffee chain wanting email, payroll and accounting software.",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Deployment models: public, private, community and hybrid",
+      "content": "**Public cloud**\n\n- Infrastructure owned by a provider and **shared by many organisations** over the internet.\n- Features: lowest cost, high scalability, no maintenance; less control and potential compliance concerns.\n- Uses: websites, development and testing, email, general business applications.\n\n**Private cloud**\n\n- Cloud environment **dedicated to one organisation**, hosted on-site or by a provider, **not shared** with others.\n- Features: greater control, customisation and security; suits **regulatory and data privacy requirements**; higher cost.\n- Uses: banks, hospitals and government bodies with sensitive data.\n\n**Community cloud**\n\n- Shared by **several organisations with common requirements** (for example regulatory, security or mission), managed by them or a third party.\n- Features: shared costs among members with specialised compliance.\n- Uses: group of hospitals, universities or government agencies.\n\n**Hybrid cloud**\n\n- **Combination** of private (or on-premise) and public cloud, connected so data and applications can move between them.\n- Features: flexibility, keeps sensitive workloads private while using public cloud for scalability (\"cloud bursting\" at peaks); integration and management complexity.\n\n**Multi-cloud** means using services from **several public cloud providers** to avoid dependence on one.\n\n**Spring 2026 Q1(viii)** (1 mark): a hospital storing patient records in a **dedicated cloud environment not shared with any other organisation**, customised to regulatory and privacy requirements, uses a **private cloud**.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Uses, benefits and risks of cloud computing",
+      "content": "**Common uses**\n\n- hosting websites and e-commerce platforms;\n- data storage, backup and disaster recovery;\n- SaaS business applications (email, ERP, CRM, payroll);\n- software development and testing (PaaS);\n- Big Data analytics and AI services;\n- collaboration and remote working tools;\n- high-performance computing for research on demand.\n\n**Benefits**\n\n1. **Cost efficiency:** no large upfront investment; pay for use.\n2. **Scalability and elasticity** for growth and peaks.\n3. **Speed and agility** in deploying new systems.\n4. **Accessibility** from anywhere.\n5. **Resilience:** providers replicate data across data centres.\n6. **Automatic updates and security patches** (especially SaaS).\n7. **Access to advanced technology** without in-house expertise.\n\n**Risks and challenges**\n\n1. **Data security and privacy:** data held by third parties; breaches and misconfiguration.\n2. **Data residency and compliance:** data may be stored in other countries, conflicting with regulations.\n3. **Vendor lock-in:** difficulty moving to another provider.\n4. **Dependence on internet connectivity** and provider availability (outages).\n5. **Less control** over infrastructure and change timing.\n6. **Cost overruns** if usage is not monitored.\n7. **Shared responsibility confusion:** customers may wrongly assume the provider secures everything.\n\n**Example.** A retailer's cloud storage bucket was configured to allow public access, exposing customer files. The provider's infrastructure was secure; the failure was the customer's configuration, illustrating shared responsibility.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Selecting a cloud model",
+      "content": "**Choosing the service model**\n\n| Need | Model |\n|---|---|\n| Developers want to write and test code without managing servers, OS or databases | **PaaS** |\n| Researchers need specialised OS and software, with computing that scales and is charged by use | **IaaS** |\n| Staff need email, payroll, accounting and inventory software accessible from any branch, without installing or updating it | **SaaS** |\n\n**Choosing the deployment model**\n\n| Need | Model |\n|---|---|\n| Lowest cost, standard workloads | Public |\n| Sensitive data, strict regulation, dedicated environment | Private |\n| Several similar organisations sharing compliance needs | Community |\n| Sensitive data kept private but public scalability needed | Hybrid |\n\n**Factors to consider**\n\n1. sensitivity and regulation of data;\n2. level of control and customisation required;\n3. in-house technical skills;\n4. cost (upfront versus ongoing);\n5. scalability needs;\n6. provider reliability, service level agreements and support;\n7. exit strategy and portability.\n\n**Autumn 2026 Q6(b)** (6 marks): three organisations had to be matched to the best service model and the models explained with two key features each. The examiners said the **features were correctly identified** but many students failed to choose **PaaS** for the developer and **SaaS** for the coffee chain.\n\n**Answer method.** Name the model, explain **how it works** (who manages what), give **two features**, and link to the organisation's needs.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Cloud computing",
+      "definition": "On-demand delivery of computing resources over the internet with pay-per-use pricing."
+    },
+    {
+      "term": "Broad network access",
+      "definition": "Services accessible over the network from varied devices and locations."
+    },
+    {
+      "term": "Resource pooling",
+      "definition": "Provider resources shared dynamically among multiple customers."
+    },
+    {
+      "term": "Rapid elasticity",
+      "definition": "Quickly scaling resources up or down to match demand."
+    },
+    {
+      "term": "Measured service",
+      "definition": "Metering resource use so customers pay for actual use."
+    },
+    {
+      "term": "IaaS",
+      "definition": "Provider supplies virtual infrastructure; customer manages OS and applications."
+    },
+    {
+      "term": "PaaS",
+      "definition": "Provider supplies infrastructure plus OS, databases and tools; customer writes code."
+    },
+    {
+      "term": "SaaS",
+      "definition": "Provider supplies complete applications used over the internet."
+    },
+    {
+      "term": "Private cloud",
+      "definition": "Cloud environment dedicated to one organisation."
+    },
+    {
+      "term": "Hybrid cloud",
+      "definition": "Combination of private and public cloud working together."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Service models",
+      "content": "IaaS: customer manages OS + apps | PaaS: customer manages apps/code | SaaS: customer only uses the software",
+      "when_to_use": "Choosing a service model."
+    },
+    {
+      "name": "Deployment models",
+      "content": "Public (shared), private (dedicated), community (shared by similar organisations), hybrid (combination)",
+      "when_to_use": "Choosing a deployment model."
+    },
+    {
+      "name": "Five characteristics",
+      "content": "On-demand self-service, broad network access, resource pooling, rapid elasticity, measured service",
+      "when_to_use": "Characteristic MCQs."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the service model: (a) a company uses an online accounting package through a browser; (b) a firm rents virtual servers and installs its own Linux and database; (c) developers deploy code to a platform that manages servers and databases.",
+      "solution_steps": [
+        "(a) Using a complete application over the internet: SaaS.",
+        "(b) Renting virtual infrastructure and managing the OS: IaaS.",
+        "(c) A platform providing OS, databases and tools while developers supply code: PaaS."
+      ],
+      "final_answer": "(a) SaaS; (b) IaaS; (c) PaaS.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Recommend a deployment model: (a) a group of five provincial hospitals sharing patient-referral systems with common regulatory needs; (b) a bank's core banking data; (c) a news website with traffic spikes during elections; (d) an insurer keeping policy data private but using extra public capacity at year-end.",
+      "solution_steps": [
+        "(a) Organisations with common requirements sharing infrastructure: community cloud.",
+        "(b) Highly sensitive, regulated data needing a dedicated environment: private cloud.",
+        "(c) Variable public-facing traffic at low cost: public cloud with elastic scaling.",
+        "(d) Private data plus public capacity for peaks: hybrid cloud."
+      ],
+      "final_answer": "(a) community; (b) private; (c) public; (d) hybrid.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A university research centre needs specialised analytics software on custom operating systems, with computing demand that spikes during project deadlines. Its IT team is small. Recommend a service and deployment model and discuss two features, two risks and the shared responsibility implications.",
+      "solution_steps": [
+        "Recommend IaaS, because researchers need to install specialised operating systems and software; deploy on a public (or community research) cloud for elastic capacity.",
+        "Feature 1: rapid provisioning – virtual machines can be created within minutes when projects start.",
+        "Feature 2: measured service with elasticity – capacity scales up at deadlines and is charged by actual use.",
+        "Risk 1: cost overruns if machines are left running; set budgets, alerts and automatic shutdown.",
+        "Risk 2: security misconfiguration and data privacy for research data; under IaaS the centre remains responsible for OS patching, access control and data protection, while the provider secures the physical infrastructure."
+      ],
+      "final_answer": "IaaS on public/community cloud: rapid provisioning and pay-per-use, with cost and configuration risks under shared responsibility.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Choosing IaaS for developers who only want to write code.",
+      "correct_way": "That is PaaS."
+    },
+    {
+      "mistake": "Choosing PaaS for staff who just need email and accounting software.",
+      "correct_way": "That is SaaS."
+    },
+    {
+      "mistake": "Confusing broad network access with rapid elasticity.",
+      "correct_way": "Access from varied devices and places is broad network access."
+    },
+    {
+      "mistake": "Calling a dedicated cloud 'public'.",
+      "correct_way": "A dedicated, non-shared environment is private."
+    },
+    {
+      "mistake": "Assuming the provider is responsible for all security.",
+      "correct_way": "Security is shared; customers manage access and configuration."
+    },
+    {
+      "mistake": "Identifying features but not the model.",
+      "correct_way": "Name the model first, then explain features."
+    }
+  ],
+  "exam_tips": [
+    "Ask 'what does the customer manage?' to identify IaaS, PaaS or SaaS.",
+    "Use scenario clues: 'install own OS' = IaaS; 'focus on code' = PaaS; 'use software' = SaaS.",
+    "Use 'dedicated/not shared' as the clue for private cloud.",
+    "Explain how the model works and give two features for full marks."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Renting virtual machines and installing your own OS is:",
+      "options": [
+        "SaaS",
+        "IaaS",
+        "PaaS",
+        "FaaS"
+      ],
+      "answer": 1,
+      "explanation": "IaaS.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A cloud environment dedicated to one organisation is a:",
+      "options": [
+        "Private cloud",
+        "Public cloud",
+        "Community cloud",
+        "Hybrid cloud"
+      ],
+      "answer": 0,
+      "explanation": "Private.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Using email and payroll software through a browser is:",
+      "options": [
+        "IaaS",
+        "PaaS",
+        "SaaS",
+        "On-premise"
+      ],
+      "answer": 2,
+      "explanation": "SaaS.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Paying only for the resources actually used reflects:",
+      "options": [
+        "Resource pooling",
+        "Broad network access",
+        "On-demand self-service",
+        "Measured service"
+      ],
+      "answer": 3,
+      "explanation": "Measured service.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Staff accessing a platform from different countries on laptops and phones shows:",
+      "options": [
+        "Rapid elasticity",
+        "Broad network access",
+        "Resource pooling",
+        "Measured service"
+      ],
+      "answer": 1,
+      "explanation": "Broad network access.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Developers focusing on code while the provider manages OS and databases use:",
+      "options": [
+        "PaaS",
+        "IaaS",
+        "SaaS",
+        "Private hardware"
+      ],
+      "answer": 0,
+      "explanation": "PaaS.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Automatically adding servers during a sale is:",
+      "options": [
+        "Resource pooling",
+        "Measured service",
+        "Rapid elasticity",
+        "Broad network access"
+      ],
+      "answer": 2,
+      "explanation": "Elasticity.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Several organisations with shared compliance needs sharing a cloud use a:",
+      "options": [
+        "Public cloud",
+        "Private cloud",
+        "Hybrid cloud",
+        "Community cloud"
+      ],
+      "answer": 3,
+      "explanation": "Community.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Difficulty moving to another provider is called:",
+      "options": [
+        "Elasticity",
+        "Vendor lock-in",
+        "Multi-tenancy",
+        "Edge computing"
+      ],
+      "answer": 1,
+      "explanation": "Lock-in.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Under the shared responsibility model in IaaS, the customer usually manages:",
+      "options": [
+        "Operating system patching",
+        "Physical data centre security",
+        "Power and cooling",
+        "Hardware replacement"
+      ],
+      "answer": 0,
+      "explanation": "Customer manages OS in IaaS.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Keeping sensitive data private while using public capacity at peaks is:",
+      "options": [
+        "Community cloud",
+        "Private cloud only",
+        "Hybrid cloud",
+        "Public cloud only"
+      ],
+      "answer": 2,
+      "explanation": "Hybrid (cloud bursting).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A provider serving many customers from shared hardware demonstrates:",
+      "options": [
+        "Measured service",
+        "Broad network access",
+        "Rapid elasticity",
+        "Resource pooling"
+      ],
+      "answer": 3,
+      "explanation": "Pooling.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain IaaS, PaaS and SaaS and give two key features of each.",
+      "model_answer": "1. **IaaS:** provider supplies virtual servers, storage and networks; customer manages OS and applications.\n2. Features: high control and rapid, pay-per-use provisioning.\n3. **PaaS:** provider supplies infrastructure plus OS, databases and development tools; customer writes and deploys code.\n4. Features: no server management and built-in development/testing tools with automatic scaling.\n5. **SaaS:** provider supplies complete applications over the internet.\n6. Features: subscription pricing with automatic updates, accessible from anywhere.",
+      "marking_points": [
+        {
+          "point": "IaaS",
+          "marks": 1
+        },
+        {
+          "point": "IaaS features",
+          "marks": 1
+        },
+        {
+          "point": "PaaS",
+          "marks": 1
+        },
+        {
+          "point": "PaaS features",
+          "marks": 1
+        },
+        {
+          "point": "SaaS",
+          "marks": 1
+        },
+        {
+          "point": "SaaS features",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain the five essential characteristics of cloud computing.",
+      "model_answer": "1. **On-demand self-service:** users provision resources themselves without provider interaction.\n2. **Broad network access:** services accessed over networks from many devices and locations.\n3. **Resource pooling:** provider resources shared dynamically among many customers.\n4. **Rapid elasticity:** resources scaled up or down quickly to match demand.\n5. **Measured service:** use is metered and customers pay for what they use.",
+      "marking_points": [
+        {
+          "point": "Self-service",
+          "marks": 1
+        },
+        {
+          "point": "Network access",
+          "marks": 1
+        },
+        {
+          "point": "Pooling",
+          "marks": 1
+        },
+        {
+          "point": "Elasticity",
+          "marks": 1
+        },
+        {
+          "point": "Measured",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Recommend the most suitable cloud service model for: (i) a software house building client apps that wants staff to focus on coding; (ii) an engineering firm needing custom simulation software on its own OS with variable computing needs; (iii) a chain of clinics wanting appointment, email and accounting software at all sites without local installation. Explain how each model works.",
+      "model_answer": "1. (i) **PaaS**.\n2. The provider manages infrastructure, OS, databases and tools; developers write, test and deploy code.\n3. (ii) **IaaS**.\n4. The provider supplies virtual machines and storage; the firm installs its own OS and software and scales capacity by use.\n5. (iii) **SaaS**.\n6. The provider hosts and maintains complete applications accessed through browsers at every site, with automatic updates.",
+      "marking_points": [
+        {
+          "point": "(i) model",
+          "marks": 1
+        },
+        {
+          "point": "(i) how",
+          "marks": 1
+        },
+        {
+          "point": "(ii) model",
+          "marks": 1
+        },
+        {
+          "point": "(ii) how",
+          "marks": 1
+        },
+        {
+          "point": "(iii) model",
+          "marks": 1
+        },
+        {
+          "point": "(iii) how",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is cloud computing in simple terms?",
+    "What are the five characteristics of cloud computing?",
+    "How do I tell IaaS, PaaS and SaaS apart?",
+    "What is the difference between private and public cloud?",
+    "What is a community cloud?",
+    "What is the shared responsibility model?",
+    "What are the main risks of using the cloud?",
+    "How do I pick the right cloud model in a scenario?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(b)",
+      "marks": 6,
+      "what_was_tested": "Most appropriate cloud service model for three organisations, how each works and two features (Q6 pass rate 35%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: renting virtual machines and installing own OS (IaaS)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: dedicated, non-shared cloud for a hospital (private cloud)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: global teams accessing the cloud from varied devices (broad network access)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The five characteristics and the service and deployment models follow the widely used NIST definition from general knowledge; the NIST document itself was not opened.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

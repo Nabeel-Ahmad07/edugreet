@@ -1,0 +1,635 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T14",
+  "order": 14,
+  "section": "B",
+  "title": "Set-off and carry forward of losses",
+  "standards": [
+    "Syllabus B.b.2"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.b.2 (P2/T2): Apply the provisions relating to carry forward, deductible allowances, set-off of losses, tax credit and tax exemptions / concessions"
+  ],
+  "summary": "This chapter covers set-off of losses in the same year under section 56 and its restrictions, treatment of losses under each head, carry forward of business losses for six years, unabsorbed depreciation and order of set-off, ring-fencing of foreign-source losses, and interactions with minimum tax and AOPs.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Set-off of losses in the same year: section 56",
+      "content": "**Section 56** allows a person who sustains a **loss under any head** (other than Capital Gains) for a tax year to **set it off against income under other heads** for the same year, subject to restrictions.\n\n**Restrictions**\n\n- A **business loss** cannot be set off against income under **Salary** or **Income from Property**.\n- A **speculation loss** can be set off only against speculation income (section 58, T10).\n- A **capital loss** can be set off only against capital gains (section 59, T11).\n- A **foreign-source loss** can be set off only against foreign-source income (section 104).\n- Losses relating to **exempt income** are ignored.\n- Income taxed under the final or separate regimes is generally not available for set-off of normal-regime losses.\n\n**Order.** The law does not let the taxpayer choose to keep income un-relieved: a loss available for set-off is set off against eligible income of the year.\n\n**Example (tax year 2027).** Salary Rs. 3,000,000; income from property Rs. 600,000; business loss Rs. 1,000,000; income from other sources Rs. 800,000.\n\n- Business loss cannot reduce salary or property income.\n- Set off against other sources: Rs. 800,000 − Rs. 800,000 = nil.\n- Unabsorbed business loss Rs. 200,000 is carried forward (S3).\n- Total income = Rs. 3,000,000 + Rs. 600,000 = **Rs. 3,600,000**.\n\nThe old Autumn 2025 examiners noted that a **non-speculation** business loss could be set off against speculation income and other permitted heads.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Losses under other heads",
+      "content": "**Loss from property.** A loss under Income from Property (for example where interest on a construction loan exceeds rent) can be set off against other heads in the same year under section 56. It **cannot be carried forward**.\n\n**Loss from other sources.** Similarly set off in the same year; **no carry forward**. The old Autumn 2021 examiners noted that a loss from other sources cannot be carried forward; the old Autumn 2025 examiners added that such a loss had restricted set-off in that question.\n\n**Salary.** Salary cannot produce a loss because no deductions are allowed.\n\n**Capital losses.** Only against capital gains of the year and carried forward against future capital gains within the section 59 period.\n\n**Securities.** Losses on listed securities are set off against securities gains, with limited carry forward under section 37A provisions.\n\n**Summary table**\n\n| Loss | Same-year set-off | Carry forward |\n|---|---|---|\n| Business (non-speculation) | Other heads except salary and property | 6 years, business income only |\n| Speculation | Speculation income only | 6 years, speculation only |\n| Property | Other heads | No |\n| Other sources | Other heads (subject to rules) | No |\n| Capital | Capital gains only | Yes, capital gains only |\n| Foreign-source | Foreign-source income only | Yes, foreign-source only |\n\n**AOP losses** stay with the AOP; members cannot use them (T10).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R11"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Carry forward of business losses: section 57",
+      "content": "**Section 57** provides that a business loss not set off in the year is **carried forward** and set off against **income from business** of the following tax year, and so on, but **not for more than six tax years** immediately succeeding the year in which the loss was first computed.\n\n**Key points**\n\n- Carried-forward business losses can be set off **only against business income**, not against other heads.\n- The **oldest loss** is set off first.\n- A loss that cannot be set off within six years **lapses**.\n- The loss belongs to the person who sustained it; it cannot generally be transferred (special rules for amalgamations and group relief are outside the syllabus).\n\n**Lapse illustration.** A loss of tax year 2019 can be carried forward to tax years 2020 to 2025 only. In tax year 2026, any balance has lapsed. Spring 2026 examiners noted that students set off a tax year 2019 loss that had **expired**.\n\n**Example.** Business loss of tax year 2022: Rs. 2,500,000. Business income: tax year 2023 Rs. 400,000; 2024 Rs. 600,000; 2025 nil; 2026 Rs. 500,000; 2027 Rs. 3,000,000.\n\n- Set off: 2023 Rs. 400,000; 2024 Rs. 600,000; 2026 Rs. 500,000 → total Rs. 1,500,000.\n- Balance Rs. 1,000,000 set off in 2027 (within six years: 2023-2028).\n- Business income chargeable in 2027 = Rs. 3,000,000 − Rs. 1,000,000 = **Rs. 2,000,000**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Unabsorbed depreciation and order of set-off",
+      "content": "**Unabsorbed depreciation.** Where a business loss includes depreciation, initial allowance or amortisation that could not be absorbed, that part is carried forward under section 57(4) **without the six-year limit** and added to depreciation of following years.\n\n**Order of set-off against business income**\n\n1. **Current-year** depreciation, initial allowance and amortisation.\n2. **Brought-forward business losses** (oldest first, within six years).\n3. **Brought-forward unabsorbed depreciation**.\n\nSpring 2026 and the old Autumn 2024 examiners both stressed that current depreciation (including the 100% ramp depreciation) and amortisation are claimed **before** brought-forward losses.\n\n**Restriction in Spring 2026.** The Spring 2026 examiners described unabsorbed depreciation as limited to **50% of taxable income** in that question; students should apply any such limit given in the paper or law.\n\n**Example.** Tax year 2027 business income before depreciation Rs. 5,000,000. Current depreciation Rs. 1,200,000. B/f business loss (tax year 2023) Rs. 2,000,000. B/f unabsorbed depreciation Rs. 2,500,000 (no restriction assumed).\n\n- After current depreciation: Rs. 5,000,000 − Rs. 1,200,000 = Rs. 3,800,000.\n- Less b/f loss: Rs. 3,800,000 − Rs. 2,000,000 = Rs. 1,800,000.\n- Less unabsorbed depreciation (to the extent of income): Rs. 1,800,000 → nil.\n- Unabsorbed depreciation c/f = Rs. 2,500,000 − Rs. 1,800,000 = **Rs. 700,000**.\n\nThe order protects taxpayers: losses with time limits are used before depreciation that has no time limit.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Foreign-source losses: section 104",
+      "content": "**Section 104** ring-fences foreign losses. A resident person's **foreign-source loss** under a head can be set off **only against foreign-source income**, and any unadjusted foreign loss is carried forward to set off against foreign-source income of later years (for up to six years under the business rules).\n\n**Direction of set-off.** A **Pakistan-source loss** can be set off against **foreign-source income** in the same year (it is treated like any other loss under section 56), but a foreign-source loss **cannot** be set off against Pakistan-source income. The old Autumn 2025 examiners confirmed this direction.\n\n**Examiners' points**\n\n- Old Spring 2024: branches in Kuwait and Syria – the net foreign loss had to be carried forward against foreign income only; foreign tax credit applied to the Kuwait profit.\n- Old Autumn 2024: a foreign property loss could not be set off against Pakistan-source income.\n\n**Example.** Resident individual, tax year 2027:\n\n- Pakistan business income Rs. 4,000,000.\n- Business loss of a branch in Dubai Rs. 900,000.\n- Rent from a flat in London Rs. 600,000.\n\nThe Dubai loss can be set off against the London rent (foreign-source income) of Rs. 600,000, leaving Rs. 300,000 foreign loss carried forward; it cannot reduce the Pakistan business income. (If the law requires the same head, the business loss would instead be carried forward against foreign business income; follow the paper's requirements.)\n\nTaxable Pakistan income = **Rs. 4,000,000**; foreign income after set-off = nil.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R5",
+        "R7"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Losses and minimum tax, AOPs and exempt periods",
+      "content": "**Minimum tax.** Setting off brought-forward losses may reduce normal tax below the minimum tax under section 113 for persons covered (T10). The minimum tax then applies even though losses were used.\n\n**AOP losses.** A loss sustained by an AOP is set off and carried forward **by the AOP**. Members cannot set off their share against their own income, and the member's share of AOP loss is ignored in the member's computation.\n\n**Exempt business.** A loss from a business whose income is exempt is not set off against taxable income.\n\n**Change in business.** The loss is carried forward against business income of the person generally, not only the same business, unless the law restricts it.\n\n**Speculation and non-speculation.** Brought-forward speculation losses can be set off only against speculation income; old Autumn 2024 examiners noted a brought-forward loss on listed securities had been wrongly set off against current gains from another category.\n\n**Example.** An individual with turnover Rs. 120,000,000 has business income Rs. 2,000,000 and b/f business loss Rs. 2,000,000. Normal tax after set-off = nil. Minimum tax = 1.25% × Rs. 120,000,000 = **Rs. 1,500,000** payable; the excess over normal tax is carried forward under section 113.\n\n**Presentation of loss memoranda.** Keep a table for each loss: year of origin, amount, set-off by year, balance and expiry year.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Comprehensive loss example",
+      "content": "**Facts (tax year 2027)** for Bilal, resident:\n\n| Item | Rs. |\n|---|---|\n| Salary | 2,400,000 |\n| Income from property (loss after interest) | (300,000) |\n| Business income before depreciation | 1,500,000 |\n| Current depreciation | 500,000 |\n| Speculation loss | (400,000) |\n| Capital gain on unlisted shares | 700,000 |\n| Capital loss on a painting | (200,000) |\n| B/f business loss (tax year 2021) | 900,000 |\n| B/f business loss (tax year 2020) | 300,000 |\n\n**Working**\n\n1. Business income after depreciation = Rs. 1,500,000 − Rs. 500,000 = Rs. 1,000,000.\n2. B/f loss of tax year 2020 has **lapsed** (2021-2026 only); ignore Rs. 300,000.\n3. B/f loss of tax year 2021 (valid to 2027): set off Rs. 900,000 → business income Rs. 100,000.\n4. Property loss Rs. 300,000 set off against other heads (salary, business): say against business Rs. 100,000 and salary Rs. 200,000 (section 56 permits a property loss against salary).\n5. Speculation loss Rs. 400,000 carried forward (no speculation income).\n6. Painting loss is on a s38(5) asset – ignored; capital gain Rs. 700,000 taxable.\n\n**Total income** = Salary Rs. 2,200,000 + business nil + capital gain Rs. 700,000 = **Rs. 2,900,000**.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Set-off",
+      "definition": "Adjusting a loss against income of the same year (s56)."
+    },
+    {
+      "term": "Carry forward",
+      "definition": "Adjusting an unrelieved loss against income of later years (s57-59)."
+    },
+    {
+      "term": "Business loss",
+      "definition": "Excess of business deductions over business income; carried forward 6 years."
+    },
+    {
+      "term": "Unabsorbed depreciation",
+      "definition": "Depreciation and allowances not absorbed by income; carried forward without time limit."
+    },
+    {
+      "term": "Lapse",
+      "definition": "Expiry of a loss that is not used within the carry-forward period."
+    },
+    {
+      "term": "Foreign-source loss",
+      "definition": "Loss from foreign activities; set off only against foreign-source income (s104)."
+    },
+    {
+      "term": "Speculation loss",
+      "definition": "Loss from speculation business; only against speculation income."
+    },
+    {
+      "term": "Ring-fencing",
+      "definition": "Restricting losses so they can only be used against particular income."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Order against business income",
+      "content": "Current depreciation → b/f business losses (oldest first) → b/f unabsorbed depreciation",
+      "when_to_use": "Business loss questions."
+    },
+    {
+      "name": "Six-year rule",
+      "content": "Loss of year N usable in N+1 to N+6",
+      "when_to_use": "Lapse checks."
+    },
+    {
+      "name": "Set-off restrictions",
+      "content": "Business loss ↛ salary/property; capital loss → capital gains only; foreign loss → foreign income only",
+      "when_to_use": "Same-year set-off."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Salary Rs. 1,800,000; business loss Rs. 500,000; income from other sources Rs. 300,000. Compute total income and loss carried forward.",
+      "solution_steps": [
+        "Business loss cannot be set off against salary.",
+        "Set off against other sources Rs. 300,000 → nil.",
+        "Loss carried forward = Rs. 500,000 − Rs. 300,000 = Rs. 200,000.",
+        "Total income = salary Rs. 1,800,000."
+      ],
+      "final_answer": "Total income Rs. 1,800,000; business loss c/f Rs. 200,000.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Business losses brought forward to tax year 2027: tax year 2020 Rs. 600,000; tax year 2023 Rs. 1,000,000. Business income for tax year 2027 Rs. 1,200,000. Compute business income chargeable.",
+      "solution_steps": [
+        "Tax year 2020 loss could be used only in 2021-2026; it has lapsed.",
+        "Tax year 2023 loss is valid (2024-2029): set off Rs. 1,000,000.",
+        "Business income chargeable = Rs. 1,200,000 − Rs. 1,000,000 = Rs. 200,000."
+      ],
+      "final_answer": "Business income chargeable Rs. 200,000; tax year 2020 loss lapsed.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Tax year 2027: business income before depreciation Rs. 2,000,000; current depreciation Rs. 800,000; b/f business loss (2022) Rs. 1,500,000; b/f unabsorbed depreciation Rs. 600,000. Compute business income and balances carried forward.",
+      "solution_steps": [
+        "After current depreciation: Rs. 2,000,000 − Rs. 800,000 = Rs. 1,200,000.",
+        "Set off b/f business loss up to Rs. 1,200,000 → nil; loss balance Rs. 300,000 c/f (valid to 2028).",
+        "No income left for unabsorbed depreciation; Rs. 600,000 c/f without time limit.",
+        "Business income chargeable = nil."
+      ],
+      "final_answer": "Nil income; loss c/f Rs. 300,000 and unabsorbed depreciation c/f Rs. 600,000.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Setting business losses against salary or property income.",
+      "correct_way": "Section 56 prohibits this."
+    },
+    {
+      "mistake": "Using losses older than six years.",
+      "correct_way": "Check the year of origin and lapse date."
+    },
+    {
+      "mistake": "Deducting brought-forward losses before current depreciation.",
+      "correct_way": "Claim current depreciation first."
+    },
+    {
+      "mistake": "Carrying forward property or other-sources losses.",
+      "correct_way": "They can only be set off in the same year."
+    },
+    {
+      "mistake": "Setting foreign losses against Pakistan income.",
+      "correct_way": "Foreign losses are ring-fenced to foreign income."
+    }
+  ],
+  "exam_tips": [
+    "Prepare a loss memorandum showing origin year, use and expiry.",
+    "State the restriction each time you refuse a set-off.",
+    "Follow the order: current allowances, b/f losses, unabsorbed depreciation.",
+    "Keep speculation, capital and foreign losses in separate columns."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Business losses can be carried forward for a maximum of:",
+      "options": [
+        "Six tax years",
+        "Three tax years",
+        "Ten tax years",
+        "Indefinitely"
+      ],
+      "answer": 0,
+      "explanation": "s57.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A business loss cannot be set off against:",
+      "options": [
+        "Other sources income",
+        "Salary income",
+        "Speculation income",
+        "Foreign-source income"
+      ],
+      "answer": 1,
+      "explanation": "s56.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A loss under income from property can be:",
+      "options": [
+        "Carried forward 6 years",
+        "Carried forward 3 years",
+        "Set off in the same year only",
+        "Never set off"
+      ],
+      "answer": 2,
+      "explanation": "No c/f.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Unabsorbed depreciation is carried forward:",
+      "options": [
+        "For six years",
+        "For three years",
+        "For one year",
+        "Without time limit"
+      ],
+      "answer": 3,
+      "explanation": "s57(4).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A tax year 2021 business loss can last be used in tax year:",
+      "options": [
+        "2027",
+        "2026",
+        "2028",
+        "2025"
+      ],
+      "answer": 0,
+      "explanation": "2022-2027.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Against business income, which is deducted first?",
+      "options": [
+        "B/f business losses",
+        "Current depreciation",
+        "Unabsorbed depreciation",
+        "Zakat"
+      ],
+      "answer": 1,
+      "explanation": "Order.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A foreign-source business loss can be set off against:",
+      "options": [
+        "Pakistan salary",
+        "Pakistan business income",
+        "Foreign-source income",
+        "Any income"
+      ],
+      "answer": 2,
+      "explanation": "s104.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A loss from other sources can be:",
+      "options": [
+        "Carried forward 6 years",
+        "Set off only against capital gains",
+        "Transferred to a relative",
+        "Set off only in the same year"
+      ],
+      "answer": 3,
+      "explanation": "No c/f.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "An AOP member's share of AOP loss is:",
+      "options": [
+        "Ignored by the member",
+        "Set off against salary",
+        "Carried forward by member",
+        "Set off against property"
+      ],
+      "answer": 0,
+      "explanation": "Stays with AOP.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Which set-off is allowed?",
+      "options": [
+        "Foreign loss vs Pakistan income",
+        "Pakistan loss vs foreign income",
+        "Capital loss vs salary",
+        "Speculation loss vs rent"
+      ],
+      "answer": 1,
+      "explanation": "Direction allowed.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "In tax year 2026, a balance of tax year 2019 business loss is:",
+      "options": [
+        "Fully usable",
+        "Usable up to 50%",
+        "Lapsed",
+        "Usable against salary"
+      ],
+      "answer": 2,
+      "explanation": "Valid only 2020-2025.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "After using b/f losses, an individual with Rs. 150m turnover has nil normal tax. Tax payable is:",
+      "options": [
+        "Nil",
+        "Rs. 1,500,000",
+        "Rs. 3,000,000",
+        "Rs. 1,875,000"
+      ],
+      "answer": 3,
+      "explanation": "1.25% × Rs. 150m.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "State the restrictions on setting off losses in the same tax year.",
+      "model_answer": "1. Business loss cannot be set off against salary or property income.\n2. Speculation loss only against speculation income.\n3. Capital loss only against capital gains.\n4. Foreign-source loss only against foreign-source income.",
+      "marking_points": [
+        {
+          "point": "Business",
+          "marks": 1
+        },
+        {
+          "point": "Speculation",
+          "marks": 1
+        },
+        {
+          "point": "Capital",
+          "marks": 1
+        },
+        {
+          "point": "Foreign",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain the order in which current depreciation, brought-forward business losses and unabsorbed depreciation are set off against business income, and why.",
+      "model_answer": "1. Current-year depreciation, initial allowance and amortisation are deducted first.\n2. Brought-forward business losses are set off next, oldest first.\n3. Business losses are limited to six years, so using them before depreciation avoids lapse.\n4. Brought-forward unabsorbed depreciation is set off last.\n5. Unabsorbed depreciation has no time limit, so it can wait.",
+      "marking_points": [
+        {
+          "point": "Current first",
+          "marks": 1
+        },
+        {
+          "point": "B/f losses next",
+          "marks": 1
+        },
+        {
+          "point": "Reason – six years",
+          "marks": 1
+        },
+        {
+          "point": "Unabsorbed last",
+          "marks": 1
+        },
+        {
+          "point": "Reason – no limit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Tax year 2027: salary Rs. 1,500,000; property loss Rs. 200,000; business income Rs. 800,000 after current depreciation; b/f business loss (2020) Rs. 400,000 and (2024) Rs. 1,000,000; capital loss on jewellery Rs. 100,000. Compute total income and balances carried forward.",
+      "model_answer": "1. Tax year 2020 loss lapsed after 2026 – ignored.\n2. Tax year 2024 loss set off against business income Rs. 800,000 → nil; balance Rs. 200,000 c/f.\n3. Property loss Rs. 200,000 set off against salary (same year).\n4. Salary after set-off Rs. 1,300,000.\n5. Jewellery loss not recognised (s38(5)).\n6. Total income = **Rs. 1,300,000**; business loss c/f **Rs. 200,000**.",
+      "marking_points": [
+        {
+          "point": "Lapse",
+          "marks": 1
+        },
+        {
+          "point": "2024 loss set-off",
+          "marks": 1
+        },
+        {
+          "point": "Property loss",
+          "marks": 1
+        },
+        {
+          "point": "Salary after",
+          "marks": 1
+        },
+        {
+          "point": "Jewellery ignored",
+          "marks": 1
+        },
+        {
+          "point": "Totals",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Can I choose not to set off a loss this year to save it?",
+    "Does unabsorbed depreciation include initial allowance?",
+    "What happens to losses when a sole proprietor dies?",
+    "Can a loss from a closed business be set off against a new business?",
+    "Can a capital loss on private shares be set off against listed share gains?",
+    "Do I need to file a return to carry forward a loss?",
+    "Is a property loss caused by vacancy deductible?",
+    "Can a foreign capital loss be set off against Pakistani capital gains?",
+    "How long can foreign losses be carried forward?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 17,
+      "what_was_tested": "B/f losses: tax year 2019 loss lapsed, unabsorbed depreciation restricted, depreciation before b/f losses (Q7 pass rate 33%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: set-off against business loss",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q4(b)",
+      "marks": 6,
+      "what_was_tested": "True/false statements on set-off: Pakistan vs foreign losses, other sources losses, securities losses (Q4 pass rate 40%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4(a)(ii)",
+      "marks": 6,
+      "what_was_tested": "Set-off and carry forward of losses: shares, foreign business loss, other sources (Q4 pass rate 11%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q5",
+      "marks": 19,
+      "what_was_tested": "Depreciation before b/f losses; speculation loss vs foreign speculation income (Q5 pass rate 41%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q5(b)",
+      "marks": 3,
+      "what_was_tested": "Foreign branch losses carried forward and foreign tax credit (Q5 pass rate 11%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q2(b)",
+      "marks": null,
+      "what_was_tested": "Listed securities loss carry forward and other sources loss not carried forward (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Autumn-2021.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Whether section 56 allows a property loss to be set off against salary was not re-read in the 2026 text; S7 assumes it does, following the general rule that only business losses are barred from salary and property.",
+    "Section 104 wording (same head or any foreign income) was not re-read; S5 notes both readings.",
+    "The 50% restriction on unabsorbed depreciation is quoted from the Spring 2026 examiners' comments; its statutory basis was not checked.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

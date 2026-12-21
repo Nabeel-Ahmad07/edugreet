@@ -1,0 +1,500 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T03",
+  "order": 3,
+  "section": "A",
+  "title": "External analysis III: the economic environment",
+  "standards": [
+    "Syllabus A.a.3"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "A.a.3 (P2/T2): Analyze impacts of economic environment on a business organization"
+  ],
+  "summary": "This chapter analyses the economic environment: key indicators, business cycles and income sensitivity, inflation, interest rates and the yield curve, exchange rates and trade, fiscal and monetary policy, and a structured method to quantify and explain economic impacts on a business.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The economic environment and why it matters",
+      "content": "The **economic** factor in PESTEL covers the national and international economic conditions that affect demand, costs, financing and risk for every business. Unlike competitive forces, these conditions are largely **outside the control** of individual firms, so the skill tested in outcome A.a.3 is to analyse their **impact** and suggest responses.\n\n**Main economic indicators**\n\n| Indicator | What it measures | Typical business impact |\n|---|---|---|\n| GDP growth / business cycle | Overall output and income | Demand rises in booms, falls in recessions |\n| Inflation | General rise in prices | Higher costs, pricing pressure, wage demands |\n| Interest rates | Cost of borrowing / return on saving | Finance cost, investment and consumer credit demand |\n| Exchange rates | Value of the rupee against other currencies | Import costs, export competitiveness, translation risk |\n| Unemployment | Spare labour | Wage levels, consumer spending |\n| Fiscal policy | Government taxes and spending | Disposable income, public contracts |\n| Monetary policy | Central bank control of money and rates | Liquidity and credit availability |\n| Balance of payments | Trade and capital flows | Import restrictions, currency pressure |\n\n**Micro and macro view.** Macroeconomic conditions affect the whole economy; the effect on a particular firm depends on its **sector** (essential or luxury goods), **cost structure** (import content, borrowing) and **markets** (domestic or export).\n\n**Example.** A sharp rise in policy interest rates reduces demand for car financing, which hurts auto dealers, but benefits banks' interest margins and savers.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Business cycles and demand",
+      "content": "Economies move through a **business cycle** of expansion, peak, contraction (recession) and trough, followed by recovery.\n\n| Phase | Typical features | Business implications |\n|---|---|---|\n| Expansion | Rising output, employment, confidence | Higher sales, capacity expansion, hiring |\n| Peak | Capacity constraints, inflation pressure | Rising costs, pricing power, overheating risk |\n| Contraction | Falling demand, layoffs | Lower sales, cost cutting, credit risk from customers |\n| Trough | Low activity, low confidence | Opportunities to buy assets cheaply, prepare for recovery |\n\n**Income elasticity.** Products differ in sensitivity:\n\n- **Necessities** (basic food, medicines) – demand changes little with income.\n- **Luxury or discretionary goods** (cars, travel, branded fashion) – demand rises or falls strongly with income.\n- **Inferior goods** (low-cost substitutes) – demand may rise in recessions as customers trade down.\n\n**Implications for strategy**\n\n- Diversify across products and markets with different cycle sensitivity.\n- Keep flexible cost structures (outsourcing, variable pay) in cyclical industries.\n- Manage working capital tightly in downturns: tighter credit control because customers may delay payment.\n\n**Example.** In a recession a premium cereal maker may see volume fall as households switch to cheaper local brands; a discount retailer may gain share. The premium firm could launch a value range rather than cut the price of its main brand.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Inflation and interest rates",
+      "content": "**Inflation** is a sustained rise in the general price level.\n\n**Effects on business**\n\n- **Input costs** rise – materials, energy, wages.\n- **Pricing** – firms with strong brands can pass costs on; others see margins squeezed.\n- **Planning** – budgets and investment appraisals must use inflated cash flows (T18).\n- **Working capital** – higher inventory and receivable values need more finance.\n- **Real value of debt** falls, benefiting borrowers with fixed-rate loans.\n\n**Interest rates** are set influenced by the central bank's **policy rate** and market expectations.\n\n**Effects of higher rates**\n\n- **Finance costs** rise on variable-rate loans; investment projects become less attractive because the **cost of capital** rises.\n- **Consumer credit demand** falls (car loans, mortgages).\n- **Currency** may strengthen as foreign investors seek higher returns.\n- **Savers and lenders** benefit.\n\n**Yield curve.** The yield curve plots interest rates against maturity. A **normal** yield curve slopes upwards: longer-term securities offer **higher yields** to compensate for time and risk, so short-term instruments (such as short-dated treasury bills) generally offer the **lowest** yield. An **inverted** curve (short rates above long rates) often signals expected recession. The Autumn 2026 MCQ on which security offers the lowest yield under a normal curve was among the weakest-answered.\n\n**Example.** A manufacturer with a Rs. 500 million KIBOR-linked loan faces a 3% rise in rates: annual interest rises by 3% × Rs. 500 million = **Rs. 15 million** – a risk that can be hedged (T12).",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Exchange rates and international trade",
+      "content": "**Exchange rates** affect any business that imports, exports, borrows in foreign currency or competes with imports.\n\n**Rupee depreciation** (PKR weakens, for example from PKR 280 to PKR 300 per USD):\n\n- **Importers** pay more rupees for the same goods – costs rise.\n- **Exporters** receive more rupees per dollar – revenues and competitiveness improve.\n- **Foreign-currency loans** become more expensive to repay.\n- Imported inflation rises, prompting higher interest rates.\n\n**Rupee appreciation** has the opposite effects.\n\n**Worked figures.** A textile exporter sells goods for USD 1,000,000.\n\n- At PKR 280 per USD, rupee revenue is USD 1,000,000 × 280 = **Rs. 280 million**.\n- At PKR 300 per USD, rupee revenue is **Rs. 300 million** – a gain of **Rs. 20 million**.\n\nAn importer buying the same value of machinery would pay Rs. 20 million more.\n\n**Other trade factors**\n\n- **Tariffs and quotas** – protect local firms but raise input costs for those using imports.\n- **Trade agreements** – open export markets.\n- **Balance of payments pressure** – may lead to import restrictions or margin requirements.\n\n**Managing currency exposure.** Firms can use natural hedging (matching foreign income and costs), invoicing in local currency, and financial hedges such as forwards, money market hedges and options (T13). The Spring 2026 and Autumn 2026 papers both included currency hedging questions for exporters.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Fiscal and monetary policy",
+      "content": "Governments and central banks manage the economy through policy.\n\n**Fiscal policy** – government taxation, spending and borrowing.\n\n- **Expansionary** (lower taxes, higher spending): raises demand; may increase public contracts; can raise inflation and borrowing.\n- **Contractionary** (higher taxes, spending cuts): reduces demand; used to control deficits and inflation.\n- Specific tax measures (sales tax rates, duties, incentives) affect particular sectors.\n\n**Monetary policy** – central bank control of the **policy rate**, money supply and credit.\n\n- **Tight** monetary policy (higher rates) to reduce inflation: lowers borrowing and spending.\n- **Loose** monetary policy (lower rates) to stimulate growth.\n- Tools: policy rate, open market operations, reserve requirements, credit regulations.\n\n**Impact matrix**\n\n| Policy change | Likely effect on a consumer durables firm |\n|---|---|\n| Policy rate increased | Lower instalment sales; higher finance cost |\n| Sales tax increased | Higher retail prices; lower demand |\n| Development spending increased | More construction; higher demand for building materials |\n| Import duty cut on components | Lower costs; more competition from imports |\n\n**Analysing policy in exams.** Identify the policy, describe the transmission (how it affects demand, costs or finance), and state the **impact on the specific firm** with a suggested response.\n\n**Example.** If the central bank raises the policy rate to curb inflation, a property developer should expect slower sales (mortgages dearer) and higher funding costs; responses include pre-selling units, fixing borrowing rates and phasing construction.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Analysing economic impacts in an exam scenario",
+      "content": "A good answer on the economic environment follows a clear chain: **economic change → mechanism → impact on the organisation → response**.\n\n**Worked scenario.** A Pakistani company imports 60% of its raw materials, sells mainly to middle-income households on instalments, and has a large variable-rate bank loan. The economy shows: inflation rising, the policy rate increased by 2%, and the rupee depreciating 8%.\n\n| Change | Mechanism | Impact | Response |\n|---|---|---|---|\n| Inflation | Wages and energy costs rise | Margin squeeze | Efficiency, selective price rises |\n| Policy rate up 2% | Dearer consumer credit; dearer loan | Lower instalment sales; higher interest | Partner with banks for subsidised schemes; hedge or fix loan rate |\n| Rupee down 8% | Imports cost more | Material costs up about 8% × 60% = 4.8% of material cost | Local sourcing, forward contracts |\n\n**Quantifying.** If annual material cost is Rs. 1,000 million, the depreciation adds roughly 4.8% × Rs. 1,000 million = **Rs. 48 million**, unless hedged.\n\n**Overall assessment.** Combine the effects: the company faces lower demand and higher costs simultaneously, so management should prioritise cost control, hedging and cash management.\n\n**Exam pointers**\n\n- Use the scenario's numbers where possible.\n- Distinguish between short-term (cash flow) and long-term (strategy) effects.\n- Recognise that some changes create opportunities for some firms (exporters, banks).",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Business cycle",
+      "definition": "Recurring pattern of expansion, peak, contraction and trough in economic activity."
+    },
+    {
+      "term": "Inflation",
+      "definition": "Sustained rise in the general price level."
+    },
+    {
+      "term": "Policy rate",
+      "definition": "Benchmark interest rate set by the central bank."
+    },
+    {
+      "term": "Yield curve",
+      "definition": "Graph of interest rates against maturity; normally upward sloping."
+    },
+    {
+      "term": "Exchange rate",
+      "definition": "Price of one currency in terms of another."
+    },
+    {
+      "term": "Depreciation (currency)",
+      "definition": "Fall in the value of a currency against others."
+    },
+    {
+      "term": "Fiscal policy",
+      "definition": "Government use of taxation and spending to influence the economy."
+    },
+    {
+      "term": "Monetary policy",
+      "definition": "Central bank control of interest rates and money supply."
+    },
+    {
+      "term": "Income elasticity",
+      "definition": "Sensitivity of demand to changes in income."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Currency impact",
+      "content": "Change in rupee value = foreign amount × (new rate − old rate)",
+      "when_to_use": "Effect of exchange rate moves."
+    },
+    {
+      "name": "Interest rate impact",
+      "content": "Change in interest = loan × change in rate",
+      "when_to_use": "Variable-rate borrowing."
+    },
+    {
+      "name": "Economic analysis chain",
+      "content": "Change → mechanism → impact → response",
+      "when_to_use": "Economic environment questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "An importer must pay USD 500,000 in three months. The rate moves from PKR 280 to PKR 295 per USD. Compute the extra cost in rupees.",
+      "solution_steps": [
+        "Cost at PKR 280: USD 500,000 × 280 = Rs. 140,000,000.",
+        "Cost at PKR 295: USD 500,000 × 295 = Rs. 147,500,000.",
+        "Extra cost = Rs. 147,500,000 − Rs. 140,000,000 = Rs. 7,500,000."
+      ],
+      "final_answer": "Extra cost Rs. 7,500,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A company has a Rs. 800 million loan at KIBOR + 2%. KIBOR rises from 12% to 15%. Compute the annual increase in interest and explain two other effects of higher rates on the company.",
+      "solution_steps": [
+        "Interest before: (12% + 2%) × Rs. 800 million = Rs. 112 million.",
+        "Interest after: (15% + 2%) × Rs. 800 million = Rs. 136 million.",
+        "Increase = Rs. 136 million − Rs. 112 million = Rs. 24 million.",
+        "Other effects: higher cost of capital makes new projects less attractive; customers' credit demand falls, reducing sales."
+      ],
+      "final_answer": "Interest rises by Rs. 24 million a year; investment and demand also weaken.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "An exporter earns USD 10 million a year and imports materials of USD 4 million. The rupee depreciates from PKR 280 to PKR 300. Ignoring other effects, compute the net effect on annual profit and explain why the exposure is partly hedged naturally.",
+      "solution_steps": [
+        "Revenue gain: USD 10 million × (300 − 280) = Rs. 200 million.",
+        "Cost increase: USD 4 million × (300 − 280) = Rs. 80 million.",
+        "Net gain = Rs. 200 million − Rs. 80 million = Rs. 120 million.",
+        "Natural hedge: USD costs offset part of USD income, so only the net USD 6 million is exposed."
+      ],
+      "final_answer": "Net gain Rs. 120 million; USD imports naturally hedge part of USD revenue.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Stating that depreciation is bad for every business.",
+      "correct_way": "Exporters usually benefit; importers and foreign borrowers lose."
+    },
+    {
+      "mistake": "Describing economic indicators without their impact on the firm.",
+      "correct_way": "Always explain the mechanism and effect on demand, costs or finance."
+    },
+    {
+      "mistake": "Assuming long-term securities have lower yields under a normal curve.",
+      "correct_way": "A normal curve slopes upward; short-term yields are lowest."
+    },
+    {
+      "mistake": "Ignoring the firm's cost structure.",
+      "correct_way": "Import content, borrowing type and product type determine the impact."
+    },
+    {
+      "mistake": "Mixing fiscal and monetary policy.",
+      "correct_way": "Fiscal is taxes and spending; monetary is interest rates and money supply."
+    }
+  ],
+  "exam_tips": [
+    "Quantify effects using scenario figures where possible.",
+    "Use the chain: change, mechanism, impact, response.",
+    "Identify winners and losers from the same economic change.",
+    "Link currency and interest effects to hedging chapters."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A depreciation of the rupee generally benefits:",
+      "options": [
+        "Exporters",
+        "Importers",
+        "Foreign-currency borrowers",
+        "Firms buying imported machinery"
+      ],
+      "answer": 0,
+      "explanation": "More rupees per dollar.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Under a normal yield curve, which usually offers the lowest yield?",
+      "options": [
+        "Long-term government bonds",
+        "Short-term treasury bills",
+        "20-year corporate bonds",
+        "Perpetual bonds"
+      ],
+      "answer": 1,
+      "explanation": "Upward slope.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Raising the policy rate is an example of:",
+      "options": [
+        "Fiscal policy",
+        "Trade policy",
+        "Monetary policy",
+        "Industrial policy"
+      ],
+      "answer": 2,
+      "explanation": "Central bank tool.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Demand for which product is least affected by a recession?",
+      "options": [
+        "Luxury cars",
+        "Foreign holidays",
+        "Designer clothing",
+        "Basic medicines"
+      ],
+      "answer": 3,
+      "explanation": "Necessity.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Higher inflation is likely to:",
+      "options": [
+        "Raise working capital needs",
+        "Reduce input costs",
+        "Increase real debt burden",
+        "Lower wage demands"
+      ],
+      "answer": 0,
+      "explanation": "Higher values.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A rate move from PKR 280 to PKR 290 on a USD 200,000 payment increases cost by:",
+      "options": [
+        "Rs. 1,000,000",
+        "Rs. 2,000,000",
+        "Rs. 2,800,000",
+        "Rs. 200,000"
+      ],
+      "answer": 1,
+      "explanation": "200,000 × 10.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Cutting sales tax rates is an example of:",
+      "options": [
+        "Contractionary fiscal policy",
+        "Tight monetary policy",
+        "Expansionary fiscal policy",
+        "Exchange rate policy"
+      ],
+      "answer": 2,
+      "explanation": "Lower taxes.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Higher interest rates make investment projects:",
+      "options": [
+        "More attractive",
+        "Unaffected",
+        "Tax-free",
+        "Less attractive"
+      ],
+      "answer": 3,
+      "explanation": "Higher cost of capital.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "In a recession, sales of low-cost substitute brands may:",
+      "options": [
+        "Rise as customers trade down",
+        "Fall sharply",
+        "Stop completely",
+        "Become luxury goods"
+      ],
+      "answer": 0,
+      "explanation": "Inferior goods.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "An inverted yield curve is often seen as a signal of:",
+      "options": [
+        "Rapid expansion",
+        "Expected recession",
+        "Falling inflation only",
+        "Stable growth"
+      ],
+      "answer": 1,
+      "explanation": "Short above long.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Loan Rs. 400 million; rate rises by 2.5%. Annual interest rises by:",
+      "options": [
+        "Rs. 25 million",
+        "Rs. 8 million",
+        "Rs. 10 million",
+        "Rs. 4 million"
+      ],
+      "answer": 2,
+      "explanation": "2.5% × 400m.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "An exporter with matching foreign-currency costs has:",
+      "options": [
+        "No currency risk at all",
+        "A larger exposure",
+        "A legal hedge",
+        "A partial natural hedge"
+      ],
+      "answer": 3,
+      "explanation": "Offsetting flows.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain four economic factors that affect a business, with their impact.",
+      "model_answer": "1. GDP growth: affects demand for products.\n2. Inflation: raises input costs and squeezes margins.\n3. Interest rates: affect finance costs and investment.\n4. Exchange rates: affect import costs and export competitiveness.",
+      "marking_points": [
+        {
+          "point": "GDP",
+          "marks": 1
+        },
+        {
+          "point": "Inflation",
+          "marks": 1
+        },
+        {
+          "point": "Interest",
+          "marks": 1
+        },
+        {
+          "point": "Exchange rate",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A garment exporter earns USD 5 million annually and has a USD 2 million loan. The rupee depreciates from PKR 280 to PKR 295. Calculate the effects and comment.",
+      "model_answer": "1. Revenue gain = USD 5 million × 15 = **Rs. 75 million** a year.\n2. Loan value increase = USD 2 million × 15 = **Rs. 30 million**.\n3. Exporter benefits on income but loses on the foreign loan.\n4. Net short-term effect is positive (Rs. 75 million vs Rs. 30 million), though loan losses arise on repayment.\n5. Hedging and matching currency flows can reduce risk.",
+      "marking_points": [
+        {
+          "point": "Revenue",
+          "marks": 1
+        },
+        {
+          "point": "Loan",
+          "marks": 1
+        },
+        {
+          "point": "Explanation",
+          "marks": 1
+        },
+        {
+          "point": "Net",
+          "marks": 1
+        },
+        {
+          "point": "Hedging",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "The central bank raises the policy rate and the government increases sales tax. Analyse the impact on a car assembler that sells mostly on bank financing.",
+      "model_answer": "1. Higher policy rate raises auto loan rates, reducing affordability.\n2. Demand for financed cars falls.\n3. The assembler's own borrowing costs rise.\n4. Higher sales tax raises car prices, further reducing demand.\n5. Responses: partner with banks for subsidised financing, offer smaller cheaper models.\n6. Control costs and inventory to protect cash flow.",
+      "marking_points": [
+        {
+          "point": "Rate effect",
+          "marks": 1
+        },
+        {
+          "point": "Demand",
+          "marks": 1
+        },
+        {
+          "point": "Finance cost",
+          "marks": 1
+        },
+        {
+          "point": "Tax effect",
+          "marks": 1
+        },
+        {
+          "point": "Response",
+          "marks": 1
+        },
+        {
+          "point": "Cash flow",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Why do higher interest rates often strengthen a currency?",
+    "How does inflation affect investment appraisal?",
+    "What is the difference between nominal and real interest rates?",
+    "Is the balance of payments relevant to a local business?",
+    "How do I quantify exchange rate effects in exam answers?",
+    "What is an inverted yield curve?",
+    "Does economic growth always help businesses?",
+    "How can a business protect itself from inflation?",
+    "Where does KIBOR fit in interest rate risk?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vii)",
+      "marks": null,
+      "what_was_tested": "MCQ: security with the lowest yield under a normal yield curve (among weakest MCQs; individual MCQ marks not confirmed)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "No standalone economics question was found in the 2026 CAF 7 papers or old CAF-6 papers reviewed; coverage follows the syllabus outcome A.a.3.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only."
+  ]
+}

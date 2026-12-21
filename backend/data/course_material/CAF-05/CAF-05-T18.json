@@ -1,0 +1,567 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T18",
+  "order": 18,
+  "section": "C",
+  "title": "Further processing decisions",
+  "standards": [
+    "Further processing"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "C.d.1 (P2/T2): Analyze incremental cost-benefit for further processing decision"
+  ],
+  "summary": "This chapter covers further processing decisions: the incremental rule, irrelevance of joint costs, losses and specific fixed costs, break-even volumes and minimum prices, partial processing and capacity limits with opportunity costs, joint product settings, non-financial factors and common errors.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The further processing decision",
+      "content": "Many products can be sold at one stage or processed further and sold at a higher price: crude oil into petrol, milk into cheese, grey cloth into dyed fabric. The syllabus requires students to **analyse incremental cost-benefit for further processing decisions** (C.d.1).\n\n**Decision rule**\n\nProcess further if **incremental revenue > incremental costs**.\n\n- **Incremental revenue** = revenue after further processing − revenue at the split-off point (or current stage).\n- **Incremental costs** = further processing costs (variable and specific fixed) + any opportunity costs (for example capacity diverted from other products) + extra selling costs.\n\n**Joint costs are irrelevant.** Costs incurred before the split-off point are the same whether or not the product is processed further. Apportioned joint costs must be ignored.\n\n**Example:** 10,000 kg can be sold at split-off for Rs. 300 per kg, or processed further at Rs. 80 per kg and sold for Rs. 420 per kg.\n\n- Incremental revenue = 10,000 kg × (Rs. 420 − Rs. 300) = Rs. 1,200,000.\n- Incremental cost = 10,000 kg × Rs. 80 = Rs. 800,000.\n- Process further: profit rises by **Rs. 400,000**.\n\n**Time horizon.** The rule compares the incremental cash flows of the period considered. If further processing needs a new plant used for several years, the investment appraisal is a longer-term question; at CAF level, focus on the short-term incremental comparison given.\n\nThis decision is separate from how joint costs are apportioned for inventory valuation (T11).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Losses, specific fixed costs and volume",
+      "content": "**Losses in further processing.** If part of the volume is lost, revenue after processing is based on **output after the loss**, while variable processing costs are usually based on **input**.\n\n**Specific fixed costs** (for example hiring a machine or a supervisor only for further processing) are relevant.\n\n**Example:** 20,000 litres can be sold at split-off for Rs. 250 per litre. Further processing costs Rs. 60 per litre of input, loses 8% of volume, and the final product sells at Rs. 340 per litre. Specific fixed costs are Rs. 500,000.\n\n- Revenue after processing = 20,000 litres × 92% × Rs. 340 = 18,400 litres × Rs. 340 = Rs. 6,256,000.\n- Revenue at split-off = 20,000 litres × Rs. 250 = Rs. 5,000,000.\n- Incremental revenue = Rs. 1,256,000.\n- Incremental costs = 20,000 litres × Rs. 60 + Rs. 500,000 = Rs. 1,700,000.\n- **Do not process further**: profit would fall by Rs. 444,000.\n\n**Break-even volume.** With specific fixed costs, further processing becomes worthwhile only above a certain volume: volume where incremental contribution per unit × volume = specific fixed costs. Here, incremental contribution per litre of input = 92% × Rs. 340 − Rs. 250 − Rs. 60 = Rs. 2.80, so about 178,571 litres would be needed.\n\n**Autumn 2024 Q9(b) (5 marks):** further processing of product X in department B. Examiners said production of X1 was calculated using raw material N only, ignoring X transferred from department A, and the 5% wastage in department B was applied to material N only.",
+      "source_ids": [
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Partial processing and capacity limits",
+      "content": "**Partial further processing.** Sometimes only part of the output can be processed further (for example market demand for the processed product is limited, or some output is needed as input elsewhere). Work out the quantity to process and the quantity to sell at split-off separately.\n\n**Spring 2024 Q3 (10 marks, 11% pass):** quantities of product Y used to make Z and sold, and the further processing decision. Examiners noted:\n\n- input required for Z was not found by dividing output by the yield (8,000 ÷ 80%);\n- calculations used 72,000 hours instead of full capacity of 80,000 hours;\n- the quantity of Y sold without further processing ignored that part of Y was consumed in making Z;\n- raw material cost for Z and contribution margins of Y and Z were calculated wrongly;\n- contribution **with and without** further processing was not compared before deciding.\n\n**Capacity constraints.** If further processing uses a scarce resource (machine hours, skilled labour) that could otherwise be used for another product, include the **contribution forgone** as an opportunity cost.\n\n**Incremental contribution per unit of scarce resource.** When capacity is limited, compare the incremental contribution per hour from further processing with the contribution per hour from the alternative use.",
+      "source_ids": [
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Worked approach and presentation",
+      "content": "**Layout**\n\n| | Sell at split-off | Process further | Incremental |\n|---|---|---|---|\n| Quantity sold | | | |\n| Revenue | | | |\n| Further processing costs | – | | |\n| Specific fixed costs | – | | |\n| Opportunity costs | – | | |\n| Extra selling costs | | | |\n| **Net benefit** | | | |\n\n**Per-unit approach (no fixed costs or capacity limits)**\n\n| Per kg of input | Rs. |\n|---|---|\n| Final price × yield | |\n| Less: split-off price | |\n| Less: further variable cost | |\n| **Incremental contribution** | |\n\nIf the incremental contribution is positive, process further.\n\n**Worked per-unit test.** Using S2's data: per litre of input, final revenue is 0.92 litres × Rs. 340 = Rs. 312.80; less split-off price Rs. 250 and further cost Rs. 60 leaves Rs. 2.80 per litre. This is positive, so without the fixed filter hire processing would just pay; with Rs. 500,000 of specific fixed costs on only 20,000 litres, it does not.\n\n**Points to check**\n\n- Are selling costs different at the two stages (packing, delivery, commission)?\n- Is the output after processing limited by **demand**?\n- Are there **by-products** or waste with disposal costs?\n- Are fixed costs **specific** (relevant) or general (irrelevant)?\n\n**Non-financial factors**\n\n- Product quality and brand reputation.\n- Market risk for the processed product (new market, price uncertainty).\n- Need for skilled staff and new equipment.\n- Customer relationships with buyers of the unprocessed product.\n- Environmental issues (waste from processing).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Further processing in joint product settings",
+      "content": "In joint processes, each joint product is considered **separately** at the split-off point.\n\n**Example:** a joint process yields A and B. Joint cost Rs. 8,000,000 is shared by NRV. B can be sold at split-off for Rs. 400 per kg or processed further to B+ at Rs. 90 per kg and sold at Rs. 480 per kg. 10,000 kg of B are produced.\n\n- Incremental revenue = 10,000 kg × Rs. 80 = Rs. 800,000; incremental cost = Rs. 900,000.\n- **Do not process B further**, whatever share of joint cost B carries.\n\n**Effect of apportionment.** The apportioned joint cost of B might make B look unprofitable at split-off, but that does not matter: the joint cost is incurred anyway.\n\n**Spring 2026 Q1(vii)** (one of the weakest MCQs) combined NRV apportionment with further processing and normal loss; students must separate the **valuation** question (NRV method) from the **decision** question (incremental analysis).\n\n**Autumn 2024 Q9** combined joint cost apportionment (10 marks) with a further processing decision (5 marks).\n\n**Process further or sell to a third party?** A product might also be sold to another company that processes it. Compare the price from that buyer with the incremental benefit of processing in-house.",
+      "source_ids": [
+        "R5",
+        "R7"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Common errors and exam tips",
+      "content": "**Common errors**\n\n- Including joint costs or apportioned costs in the decision.\n- Forgetting to reduce the output for losses in further processing.\n- Charging further costs on output instead of input (or vice versa) contrary to the question.\n- Ignoring the quantity of a product used internally (it cannot also be sold).\n- Ignoring opportunity costs of scarce capacity.\n- Comparing contribution per unit instead of **total** incremental contribution where volumes differ.\n\n**Exam tips**\n\n- Start with a **quantity schedule**: how much is produced, processed, sold at each stage.\n- Use an **incremental** table rather than full profit statements; it is quicker and clearer.\n- State the decision clearly (\"process further: profit increases by Rs. X\") and give one or two non-financial points.\n- If asked for the **minimum price** of the processed product that makes processing worthwhile: minimum price = (split-off revenue + incremental costs) ÷ output after loss.\n\n**Example of a minimum price:** from S2, minimum final price = (Rs. 5,000,000 + Rs. 1,700,000) ÷ 18,400 litres = **Rs. 364.13 per litre**.\n\n**Sensitivity.** When the decision is close, test how far the final price or the loss percentage could move before the answer changes; state this in your advice.\n\n**Links:** relevant costing (T16), joint products (T11), limiting factors (T17).",
+      "source_ids": [
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Further processing decision",
+      "definition": "Choosing whether to sell a product at its current stage or process it further."
+    },
+    {
+      "term": "Split-off point",
+      "definition": "The point at which joint products become separately identifiable."
+    },
+    {
+      "term": "Incremental revenue",
+      "definition": "Revenue after further processing minus revenue at the current stage."
+    },
+    {
+      "term": "Incremental cost",
+      "definition": "Additional costs caused by further processing."
+    },
+    {
+      "term": "Specific fixed cost",
+      "definition": "A fixed cost incurred only because of the further processing."
+    },
+    {
+      "term": "Opportunity cost",
+      "definition": "Contribution forgone on the best alternative use of a resource."
+    },
+    {
+      "term": "Yield",
+      "definition": "Output as a percentage of input in a process."
+    },
+    {
+      "term": "Joint cost",
+      "definition": "A cost incurred before split-off that is common to all products."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Decision rule",
+      "content": "Process further if Incremental revenue − Incremental costs > 0",
+      "when_to_use": "All further processing decisions."
+    },
+    {
+      "name": "Output after loss",
+      "content": "Output = Input × (1 − Loss %)",
+      "when_to_use": "Losses in further processing."
+    },
+    {
+      "name": "Incremental contribution per unit of input",
+      "content": "Final price × Yield − Split-off price − Further variable cost",
+      "when_to_use": "Quick per-unit test."
+    },
+    {
+      "name": "Minimum final price",
+      "content": "(Split-off revenue + Incremental costs) ÷ Output after loss",
+      "when_to_use": "Break-even price for processing."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Ghulam Dairy Limited produces 10,000 kg of curd a month that can be sold for Rs. 300 per kg. It could instead process the curd into a flavoured product at Rs. 80 per kg and sell it for Rs. 420 per kg. The joint cost of producing curd is Rs. 2,100,000.\nShould the curd be processed further?",
+      "solution_steps": [
+        "Incremental revenue = 10,000 kg × (Rs. 420 − Rs. 300) = Rs. 1,200,000.",
+        "Incremental cost = 10,000 kg × Rs. 80 = Rs. 800,000.",
+        "Net benefit = Rs. 1,200,000 − Rs. 800,000 = Rs. 400,000 a month.",
+        "The joint cost of Rs. 2,100,000 is incurred in both cases and is ignored."
+      ],
+      "final_answer": "Process further: profit rises by Rs. 400,000 a month.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Saleem Oils Limited has 20,000 litres of a product that can be sold for Rs. 250 per litre. Further refining costs Rs. 60 per litre of input, loses 8% of volume, and the refined product sells for Rs. 340 per litre. Refining needs a hired filter costing Rs. 500,000 for the period.\nAdvise whether to refine, and calculate the minimum price of the refined product that would justify refining.",
+      "solution_steps": [
+        "Refined output = 20,000 litres × 92% = 18,400 litres; revenue = 18,400 litres × Rs. 340 = Rs. 6,256,000.",
+        "Revenue without refining = 20,000 litres × Rs. 250 = Rs. 5,000,000; incremental revenue = Rs. 1,256,000.",
+        "Incremental costs = 20,000 litres × Rs. 60 + Rs. 500,000 = Rs. 1,200,000 + Rs. 500,000 = Rs. 1,700,000.",
+        "Net effect = Rs. 1,256,000 − Rs. 1,700,000 = Rs. 444,000 loss: do not refine.",
+        "Minimum price = (Rs. 5,000,000 + Rs. 1,700,000) ÷ 18,400 litres = Rs. 364.13 per litre."
+      ],
+      "final_answer": "Do not refine (Rs. 444,000 worse); refining needs a price of at least Rs. 364.13 per litre.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Nisar Chemicals Limited produces 12,000 kg of product X, which sells at Rs. 500 per kg. X could be processed further into X-Plus at Rs. 100 per kg plus 0.5 machine hours per kg, selling at Rs. 720 per kg. The machine is fully used making product W, which earns contribution of Rs. 300 per machine hour, and W's demand is unlimited.\nShould X be processed further? What is the minimum X-Plus price to justify it?",
+      "solution_steps": [
+        "Machine hours needed = 12,000 kg × 0.5 hours = 6,000 hours.",
+        "Incremental revenue = 12,000 kg × (Rs. 720 − Rs. 500) = Rs. 2,640,000.",
+        "Incremental variable cost = 12,000 kg × Rs. 100 = Rs. 1,200,000.",
+        "Opportunity cost = 6,000 hours × Rs. 300 = Rs. 1,800,000 (contribution forgone on W).",
+        "Net effect = Rs. 2,640,000 − Rs. 1,200,000 − Rs. 1,800,000 = Rs. 360,000 loss: do not process further.",
+        "Per hour check: incremental contribution Rs. 120 per kg ÷ 0.5 hours = Rs. 240 per hour, below W's Rs. 300 per hour.",
+        "Minimum X-Plus price = Rs. 500 + Rs. 100 + 0.5 hours × Rs. 300 = Rs. 750 per kg."
+      ],
+      "final_answer": "Do not process X further (Rs. 360,000 worse); X-Plus would need at least Rs. 750 per kg.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Including apportioned joint costs.",
+      "correct_way": "Joint costs are irrelevant to the further processing decision."
+    },
+    {
+      "mistake": "Ignoring volume lost in further processing.",
+      "correct_way": "Base revenue on output after the loss."
+    },
+    {
+      "mistake": "Ignoring the opportunity cost of scarce capacity.",
+      "correct_way": "Add contribution forgone on the alternative use."
+    },
+    {
+      "mistake": "Assuming all output can be sold after processing.",
+      "correct_way": "Check demand and internal use of the product."
+    },
+    {
+      "mistake": "Comparing contribution per unit when volumes differ.",
+      "correct_way": "Compare total incremental contribution."
+    },
+    {
+      "mistake": "Treating general fixed overheads as relevant.",
+      "correct_way": "Only specific fixed costs of processing are relevant."
+    }
+  ],
+  "exam_tips": [
+    "Draw a quantity schedule before costing.",
+    "Use an incremental table rather than full profit statements.",
+    "State the decision and the profit effect in one sentence.",
+    "Add one or two non-financial points."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "In a further processing decision, joint costs are:",
+      "options": [
+        "Fully relevant to the choice",
+        "Irrelevant to the choice",
+        "Relevant if apportioned",
+        "Relevant only for losses"
+      ],
+      "answer": 1,
+      "explanation": "They are incurred whatever is decided after split-off.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A product should be processed further if:",
+      "options": [
+        "Its share of joint cost is low",
+        "Final price exceeds split-off price",
+        "Incremental revenue exceeds incremental cost",
+        "Its NRV is positive"
+      ],
+      "answer": 2,
+      "explanation": "Only the incremental comparison matters.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Further processing of 5,000 kg loses 10% of volume. Output after processing is:",
+      "options": [
+        "4,500 kg",
+        "5,000 kg",
+        "5,500 kg",
+        "4,950 kg"
+      ],
+      "answer": 0,
+      "explanation": "5,000 kg × 90% = 4,500 kg.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which cost is relevant to further processing?",
+      "options": [
+        "Joint cost of materials",
+        "Factory rent absorbed",
+        "Past research spending",
+        "Hire of a special machine"
+      ],
+      "answer": 3,
+      "explanation": "A cost incurred only because of further processing is relevant.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "8,000 kg sell at Rs. 150 per kg or at Rs. 210 per kg after processing costing Rs. 45 per kg. Further processing changes profit by:",
+      "options": [
+        "Rs. 480,000 increase",
+        "Rs. 120,000 increase",
+        "Rs. 360,000 decrease",
+        "Rs. 120,000 decrease"
+      ],
+      "answer": 1,
+      "explanation": "8,000 kg × (Rs. 60 − Rs. 45) = Rs. 120,000 increase.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "10,000 litres: split-off price Rs. 200; processing Rs. 30 per litre input; 10% loss; final price Rs. 260. The incremental profit is:",
+      "options": [
+        "Rs. 300,000",
+        "Rs. 340,000",
+        "Rs. 600,000",
+        "Rs. 40,000"
+      ],
+      "answer": 3,
+      "explanation": "9,000 litres × Rs. 260 = Rs. 2,340,000 − Rs. 2,000,000 − Rs. 300,000 = Rs. 40,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Processing uses 2,000 machine hours that could earn Rs. 250 contribution per hour elsewhere. The opportunity cost is:",
+      "options": [
+        "Rs. 125,000",
+        "Rs. 250,000",
+        "Rs. 500,000",
+        "Rs. 1,000,000"
+      ],
+      "answer": 2,
+      "explanation": "2,000 hours × Rs. 250 = Rs. 500,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Split-off revenue Rs. 3,000,000; incremental costs Rs. 900,000; output after processing 13,000 kg. The minimum final price is:",
+      "options": [
+        "Rs. 300 per kg",
+        "Rs. 230.77 per kg",
+        "Rs. 69.23 per kg",
+        "Rs. 250.00 per kg"
+      ],
+      "answer": 0,
+      "explanation": "(Rs. 3,000,000 + Rs. 900,000) ÷ 13,000 kg = Rs. 300.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Joint product B carries apportioned joint cost making it show a loss at split-off. This means B should:",
+      "options": [
+        "Be dropped immediately",
+        "Be processed further",
+        "Be judged by incremental analysis",
+        "Have its price raised"
+      ],
+      "answer": 2,
+      "explanation": "Apportioned joint costs do not affect the decision.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Specific fixed cost Rs. 600,000; incremental contribution Rs. 15 per kg. The minimum volume to justify processing is:",
+      "options": [
+        "40,000 kg",
+        "9,000 kg",
+        "60,000 kg",
+        "4,000 kg"
+      ],
+      "answer": 0,
+      "explanation": "Rs. 600,000 ÷ Rs. 15 = 40,000 kg.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "1,000 kg of product Y is used to make Z. Production of Y is 6,000 kg. The maximum Y available for sale or further processing is:",
+      "options": [
+        "6,000 kg",
+        "7,000 kg",
+        "1,000 kg",
+        "5,000 kg"
+      ],
+      "answer": 3,
+      "explanation": "6,000 kg − 1,000 kg used internally = 5,000 kg.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Incremental contribution from processing is Rs. 180 per machine hour; the alternative product earns Rs. 220 per hour. The company should:",
+      "options": [
+        "Process further",
+        "Use the hours elsewhere",
+        "Split hours equally",
+        "Buy more joint input"
+      ],
+      "answer": 1,
+      "explanation": "The alternative use earns more per scarce hour.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the decision rule for further processing and why joint costs are irrelevant.",
+      "model_answer": "1. Compare **incremental revenue** from further processing with **incremental costs**.\n2. Incremental revenue = revenue after processing − revenue at split-off.\n3. Incremental costs include further variable costs, **specific fixed costs** and **opportunity costs**.\n4. Process further only if the net incremental benefit is **positive**.\n5. Joint costs are incurred **before** split-off and are the same whatever is decided, so they are irrelevant.",
+      "marking_points": [
+        {
+          "point": "Comparison",
+          "marks": 1
+        },
+        {
+          "point": "Incremental revenue",
+          "marks": 1
+        },
+        {
+          "point": "Incremental costs",
+          "marks": 1
+        },
+        {
+          "point": "Rule",
+          "marks": 1
+        },
+        {
+          "point": "Joint costs",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Arif Foods Limited produces 30,000 kg of tomato paste a month, sold in bulk at Rs. 180 per kg (delivery Rs. 5 per kg). It could process the paste into ketchup: processing costs Rs. 40 per kg of paste; 1 kg of paste gives 1.25 kg of ketchup; ketchup sells at Rs. 190 per kg, with packing and delivery of Rs. 25 per kg of ketchup. A bottling line would be leased for Rs. 900,000 a month. Demand for ketchup is unlimited.\nAdvise whether to process the paste into ketchup.",
+      "model_answer": "1. Bulk paste net revenue = 30,000 kg × (Rs. 180 − Rs. 5) = **Rs. 5,250,000**.\n2. Ketchup output = 30,000 kg × 1.25 = **37,500 kg**.\n3. Ketchup net revenue = 37,500 kg × (Rs. 190 − Rs. 25) = **Rs. 6,187,500**.\n4. Incremental net revenue = Rs. 6,187,500 − Rs. 5,250,000 = **Rs. 937,500**.\n5. Processing cost = 30,000 kg × Rs. 40 = **Rs. 1,200,000**.\n6. Lease = **Rs. 900,000**; total incremental cost **Rs. 2,100,000**.\n7. Net effect = Rs. 937,500 − Rs. 2,100,000 = **Rs. 1,162,500 loss**.\n8. Advice: keep selling bulk paste; non-financial points such as brand building could be reconsidered if prices rise.",
+      "marking_points": [
+        {
+          "point": "Bulk revenue",
+          "marks": 1
+        },
+        {
+          "point": "Ketchup output",
+          "marks": 1
+        },
+        {
+          "point": "Ketchup revenue",
+          "marks": 1
+        },
+        {
+          "point": "Incremental revenue",
+          "marks": 1
+        },
+        {
+          "point": "Processing cost",
+          "marks": 1
+        },
+        {
+          "point": "Lease and total",
+          "marks": 1
+        },
+        {
+          "point": "Net effect",
+          "marks": 1
+        },
+        {
+          "point": "Advice",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A joint process produces 15,000 kg of P and 10,000 kg of Q; joint costs are Rs. 9,000,000. P sells at split-off for Rs. 400 per kg. Q sells at split-off for Rs. 300 per kg, or can be processed further at Rs. 70 per kg with a 4% loss and sold at Rs. 410 per kg. The joint cost apportioned to Q on sales value at split-off is Rs. 3,000,000.\n(a) Should Q be processed further? (b) Explain whether the apportioned Rs. 3,000,000 affects your answer.",
+      "model_answer": "1. Q processed output = 10,000 kg × 96% = **9,600 kg**; revenue = 9,600 kg × Rs. 410 = **Rs. 3,936,000**.\n2. Revenue at split-off = 10,000 kg × Rs. 300 = **Rs. 3,000,000**; incremental revenue **Rs. 936,000**.\n3. Incremental cost = 10,000 kg × Rs. 70 = **Rs. 700,000**.\n4. Net benefit = **Rs. 236,000**: process Q further.\n5. The Rs. 3,000,000 apportioned joint cost is incurred whether or not Q is processed.\n6. It is therefore **irrelevant**; it matters only for inventory valuation and reported product profit.",
+      "marking_points": [
+        {
+          "point": "Output and revenue",
+          "marks": 1
+        },
+        {
+          "point": "Incremental revenue",
+          "marks": 1
+        },
+        {
+          "point": "Incremental cost",
+          "marks": 1
+        },
+        {
+          "point": "Decision",
+          "marks": 1
+        },
+        {
+          "point": "Joint cost incurred anyway",
+          "marks": 1
+        },
+        {
+          "point": "Irrelevance",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "How do I decide whether to process a product further?",
+    "Why are joint costs ignored in this decision?",
+    "How do losses in further processing affect the decision?",
+    "Are fixed costs relevant to further processing?",
+    "How do I include the cost of scarce machine hours?",
+    "How do I find the minimum price for the processed product?",
+    "What if only part of the product can be processed?",
+    "What non-financial factors should I mention?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vii)",
+      "marks": 2.5,
+      "what_was_tested": "MCQ: joint products by NRV with further processing and normal loss (valuation link)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q9(b)",
+      "marks": 5,
+      "what_was_tested": "Further processing of joint product X in department B with wastage; part of a 15-mark question (45% pass)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q3",
+      "marks": 10,
+      "what_was_tested": "Quantities of Y used for Z or sold (5) and further processing decision (5); 11% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed."
+  ]
+}

@@ -1,0 +1,632 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T23",
+  "order": 23,
+  "section": "F",
+  "title": "Proxies, voting, resolutions and records",
+  "standards": [
+    "Companies Act, 2017: sections 137 to 152"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "F.1 (P2/T2): Discuss the provisions of law relating to meetings and proceedings"
+  ],
+  "summary": "This chapter covers sections 137 to 152 of the Companies Act, 2017: proxies, corporate and Government representatives, notice of resolutions, voting by show of hands and poll, secret ballot, adjourned meetings, the Commission's power to call meetings, resolutions by circulation, filing of special resolutions, and minutes and inspection.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Proxies (section 137)",
+      "content": "This chapter continues outcome **F.1** with sections 137 to 152 of the Companies Act, 2017.\n\n**Section 137 – proxies.** A member entitled to attend and vote may appoint a **proxy**, who may **attend, speak and vote** for him. Key rules:\n\n- In a company **without share capital**, proxies are allowed only if the articles provide.\n- A member may appoint **only one proxy** for a meeting; if he deposits **more than one instrument**, **all are invalid**.\n- A proxy must be a **member**, unless the **articles permit** a non-member.\n- Every notice of meeting must state the member's **right to appoint a proxy** and include a **proxy form**.\n- The instrument must be **in writing**, signed by the appointer or his attorney; for a **body corporate**, signed by an **officer or authorised attorney**. An instrument in the Table A form cannot be questioned on grounds of form.\n- The instrument must be **lodged at least 48 hours before the meeting** (non-working days excluded). An article requiring earlier lodging is **void**.\n- Members and proxies may **demand a poll** and on a poll need not use all their votes the same way. Members may **inspect** proxies lodged during business hours.\n\n**Autumn 2026 Q6(b)** (4 marks, 50% pass for Q6): examiners expected that a proxy must be a member unless the articles permit otherwise, and that a body corporate's instrument must be signed by an officer or attorney.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Corporate and Government representatives (sections 138 and 139)",
+      "content": "**Section 138 – body corporate members.** A company or other body corporate that is a member may, by **resolution of its board**, authorise an **individual** to act as its **representative** at any meeting. The representative has the **same powers** as an individual member, including speaking and voting on a show of hands and on a poll.\n\n**Representative vs proxy**\n\n| Point | Corporate representative | Proxy |\n|---|---|---|\n| Authority | Board resolution of the member company | Written instrument |\n| Status | Treated as the member | Agent of the member |\n| Lodging | Copy of resolution as required | At least 48 hours before |\n| Must be a member? | No | Yes, unless articles permit |\n\n**Section 139 – Government representatives.** The Federal or Provincial Government (through the Minister-in-Charge), if a member, may appoint any individual as its representative at a meeting; that person is **deemed a member** for the purposes of the Act.\n\n**Example.** Alpha Holdings Limited owns 40% of Beta Limited. Alpha's board resolves that its CFO will represent it at Beta's AGM. The CFO can vote all of Alpha's 40% and does not need to be a member of Beta or lodge a proxy form.\n\n**Autumn 2019 Q7(b)** (old course, comments only) tested proxy rights and a body corporate's representative.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Notice of resolutions and voting (sections 140 to 142)",
+      "content": "**Section 140 – notice of resolutions**\n\n- The notice of a meeting states the **general nature** of the business.\n- A **special resolution** is sent with its **draft**.\n- Members holding at least **5% of voting power** may give notice of a **resolution** they intend to move, with a supporting statement. It must reach the company **with the requisition** (for a requisitioned meeting) or at least **10 days before** the meeting in other cases.\n\n**Section 141.** Voting is first by **show of hands**, unless a **poll** is demanded.\n\n**Section 142 – chairman's declaration.** On a show of hands, the chairman's declaration that a resolution has or has not been passed, or passed unanimously or by a particular majority, is **conclusive evidence** without proof of the votes; an entry in the minutes is evidence of the declaration.\n\n**Ordinary vs special resolution**\n\n- **Ordinary:** simple majority of members entitled to vote, present in person or by proxy or voting by postal ballot (section 2(46)).\n- **Special:** at least **three-fourths** of such members, at a meeting with **21 days' notice** specifying the intention (shorter notice if all members entitled to attend and vote agree) (section 2(66)).\n\n**Spring 2026 Q1(xiv)** (1.5 marks) tested an alteration of articles resolution initiated by members.",
+      "source_ids": [
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Polls and secret ballot (sections 143 to 146)",
+      "content": "**Section 143 – poll**\n\n- The **chairman** may order a poll **on his own motion**.\n- He **must** order a poll if demanded by members present in person, by video link or by proxy having at least **one-tenth of the total voting power**.\n- A demand may be **withdrawn**.\n\n**Section 144 – secret ballot.** The chairman may, on his own motion or on members' demand, order a **secret ballot**.\n\n**Section 145 – timing of a poll**\n\n- A poll on **election of the chairman** or on **adjournment** is taken **at once**.\n- A poll on any other question is taken at the time the chairman directs, **not more than 14 days** from the demand.\n\n**Section 146.** A resolution passed at an **adjourned meeting** is treated as passed on the date it was actually passed.\n\n**Example.** A show of hands approves a resolution 30 hands to 12. Members present holding 15% of votes demand a poll. On the poll, votes for are 4,200,000 and against 5,800,000: the resolution fails. The poll result replaces the show of hands.\n\n**Autumn 2026 Q8(b)** (2 marks, 13% pass for Q8): examiners considered whether a **demand for a poll** was valid, which depends on the requisite holding of one-tenth of voting power.",
+      "source_ids": [
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Commission's power to call meetings (sections 147 and 148)",
+      "content": "**Section 147.** If a company defaults in holding its **statutory meeting, AGM or an EOGM** under sections 131 to 133, the **Commission** may, **despite anything in the Act or articles**, either on its **own motion** or on the **application of any director or member**:\n\n- **call**, or **direct the calling of**, the meeting in such manner as it thinks fit; and\n- give **ancillary or consequential directions**, including a direction that one member present in person or by proxy is a quorum.\n\n**Section 148.** Any person who defaults in holding a meeting under section 147 or in complying with the Commission's directions is liable to a penalty of **level 3** on the standard scale.\n\n**Example.** Zarqa Textiles Limited's year ended 30 June 2027 and it held no AGM by 28 October 2027 or within any extension. A member holding 2% of shares applies to the Commission, which directs the AGM to be held on 15 December 2027 and may treat one member present as a quorum. Directors who ignore the direction face a level 3 penalty.\n\n**Why it matters.** Section 147 protects members, even small ones, against a board that refuses to hold meetings, complementing the 10% requisition right in section 133, which a small member could not use alone.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Resolutions by circulation (section 149)",
+      "content": "**Section 149.** Except for the **ordinary business** of an AGM listed in section 134(2), the members of a **private company** or a **public unlisted company with not more than 50 members** may pass an **ordinary or special resolution by circulation**, signed by **all members** entitled to receive notice of a meeting.\n\n**Conditions and effect**\n\n- The resolution, with supporting papers, must be **circulated to all members**.\n- Once a member signifies agreement, it is **irrevocable**.\n- It is **as valid as** a resolution passed at a general meeting.\n- It is **noted at the next general meeting** and recorded in the minutes.\n\n**Not available for**\n\n- the AGM's ordinary business (accounts, dividend, election of directors, auditors);\n- listed companies;\n- public unlisted companies with more than 50 members.\n\n**Example.** Moon Foods (Private) Limited has five members and wants to change its articles. All five sign the circulated special resolution: it is valid. If one member refuses to sign, the resolution fails and a general meeting is needed.\n\n**Examiners and papers**\n\n- **Spring 2026 Q7(b)**: examiners stressed that **ordinary business of an AGM cannot be approved by circulation**.\n- **Autumn 2020 Q9(a)** (old course, comments only) asked about approval options for a public unlisted company's shareholders.",
+      "source_ids": [
+        "R2",
+        "R7",
+        "R4"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Filing, records and inspection (sections 150 to 152)",
+      "content": "**Section 150 – filing special resolutions.** A copy of every **special resolution**, authenticated by a **director or the secretary**, must be **filed with the registrar within 15 days**. Where articles are registered, a copy of the resolution is embodied in or annexed to every copy of the articles issued afterwards.\n\n**Section 151 – records.** The company keeps **records of resolutions** passed otherwise than at general meetings and **minutes** of all general meetings, including the **names of participants**. Minutes **authenticated** by the chairman are **evidence** of the proceedings.\n\n**Section 152 – inspection**\n\n- Minute books of general meetings are **open to members free of charge** during business hours, subject to reasonable restrictions imposed by the articles or a general meeting, but with at least **two hours each day** for inspection.\n- A member may, **after seven days** from the meeting, request a **copy of the minutes**, to be supplied **within seven days** of the request (on payment of any fee fixed).\n\n**Example.** A special resolution to change the company's name is passed on 5 June 2027. It must be filed with the registrar by 20 June 2027, alongside the name-change procedure in chapter 16. A member who asks on 20 June for a copy of the minutes must receive it by 27 June.\n\n**Exam angle.** Filing deadlines differ: special resolutions 15 days (section 150); altered articles 30 days (section 38).",
+      "source_ids": [
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Proxy",
+      "definition": "A person appointed by a member to attend, speak and vote on his behalf."
+    },
+    {
+      "term": "Corporate representative",
+      "definition": "An individual authorised by a body corporate member's board to act for it at meetings."
+    },
+    {
+      "term": "Show of hands",
+      "definition": "Voting by raising hands, one vote per person present."
+    },
+    {
+      "term": "Poll",
+      "definition": "Voting according to the number of votes attached to shares."
+    },
+    {
+      "term": "Secret ballot",
+      "definition": "A poll in which votes are cast confidentially."
+    },
+    {
+      "term": "Resolution by circulation",
+      "definition": "A resolution signed by all members without a meeting."
+    },
+    {
+      "term": "Ordinary resolution",
+      "definition": "A resolution passed by a simple majority."
+    },
+    {
+      "term": "Special resolution",
+      "definition": "A resolution passed by at least three-fourths at a meeting with 21 days' notice."
+    },
+    {
+      "term": "Minutes",
+      "definition": "The official record of a meeting's proceedings."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Proxy lodging",
+      "content": "At least 48 hours before meeting (non-working days excluded)",
+      "when_to_use": "Section 137."
+    },
+    {
+      "name": "Poll demand",
+      "content": "Members present with ≥1/10 of voting power",
+      "when_to_use": "Section 143."
+    },
+    {
+      "name": "Members' resolution notice",
+      "content": "≥5% voting power; with requisition or ≥10 days before meeting",
+      "when_to_use": "Section 140."
+    },
+    {
+      "name": "Circulation",
+      "content": "Private or public unlisted ≤50 members; all members sign; not AGM ordinary business",
+      "when_to_use": "Section 149."
+    },
+    {
+      "name": "Special resolution filing",
+      "content": "Within 15 days",
+      "when_to_use": "Section 150."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Gul, a member of Hira Limited (articles silent on non-member proxies), appoints her brother (not a member) as proxy for an AGM starting at 10:00 am on Thursday 21 October 2027, and lodges the form at 4:00 pm on Tuesday 19 October. She also lodges a second form appointing her friend, a member.\nAre the appointments valid?",
+      "solution_steps": [
+        "A proxy must be a member unless the articles permit otherwise (section 137); the articles are silent, so her brother cannot act.",
+        "A member may appoint only one proxy; if more than one instrument is deposited, all are invalid.",
+        "Time between lodging (4:00 pm Tuesday) and meeting (10:00 am Thursday) is 42 hours, which is less than 48 hours, so the lodging is also late.",
+        "Both appointments are invalid; Gul must attend in person or by video link."
+      ],
+      "final_answer": "Neither proxy is valid.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "At Iqra Limited's EOGM (total votes 20,000,000), a special resolution is approved on a show of hands by 25 hands to 10. Members present holding 1,600,000 votes demand a poll; another group present holding 700,000 votes joins the demand. On the poll, 13,500,000 votes are cast for and 5,000,000 against.\nIs the poll valid and is the resolution passed?",
+      "solution_steps": [
+        "A poll must be ordered if demanded by members having at least one-tenth of total voting power (section 143): one-tenth of 20,000,000 votes = 2,000,000 votes.",
+        "The first group alone (1,600,000 votes) does not qualify; together the groups hold 1,600,000 votes + 700,000 votes = 2,300,000 votes, which qualifies.",
+        "On the poll, votes cast: 13,500,000 votes + 5,000,000 votes = 18,500,000 votes; in favour 13,500,000 ÷ 18,500,000 = 73.0%.",
+        "A special resolution needs at least three-fourths (75%); 73.0% falls short, so the resolution is not passed despite the show of hands.",
+        "The chairman could also have ordered a poll on his own motion."
+      ],
+      "final_answer": "The poll demand was valid and the special resolution fails at 73.0%.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Kinnow (Private) Limited has six members. The directors circulate (a) a resolution to adopt the financial statements and declare a dividend, and (b) a special resolution to change the company's registered office within Lahore and alter its articles. Five members sign both; the sixth signs (b) a week later, then tries to withdraw.\nAdvise.",
+      "solution_steps": [
+        "Private companies may pass resolutions by circulation, signed by all members entitled to notice (section 149).",
+        "(a) Adoption of financial statements and declaring a dividend are ordinary business of the AGM, which cannot be passed by circulation; an AGM must be held.",
+        "(b) An ordinary or special resolution other than AGM ordinary business may be passed by circulation if all six members sign; once the sixth signed, agreement was irrevocable, so the attempted withdrawal fails.",
+        "Resolution (b) is as valid as one passed at a general meeting; it must be noted at the next general meeting and minuted.",
+        "As a special resolution, (b) must be filed with the registrar within 15 days (section 150), and the altered articles within 30 days (section 38)."
+      ],
+      "final_answer": "(a) needs an AGM; (b) is valid and irrevocable, and must be filed.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Allowing non-member proxies by default.",
+      "correct_way": "A proxy must be a member unless the articles permit."
+    },
+    {
+      "mistake": "Accepting two proxy forms from one member.",
+      "correct_way": "All instruments are invalid if more than one is deposited."
+    },
+    {
+      "mistake": "Lodging proxies 24 hours before.",
+      "correct_way": "At least 48 hours are required."
+    },
+    {
+      "mistake": "Requiring 10% of members present to demand a poll.",
+      "correct_way": "The test is one-tenth of voting power."
+    },
+    {
+      "mistake": "Passing AGM ordinary business by circulation.",
+      "correct_way": "It is excluded from section 149."
+    },
+    {
+      "mistake": "Allowing listed companies to use circulation.",
+      "correct_way": "Only private and small public unlisted companies may."
+    }
+  ],
+  "exam_tips": [
+    "Calculate hours for proxy lodging and percentages for poll demands.",
+    "Check company type and number of members before using circulation.",
+    "State majority thresholds for ordinary (simple) and special (three-fourths) resolutions.",
+    "Mention filing within 15 days for special resolutions."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A proxy instrument must be lodged at least how many hours before the meeting?",
+      "options": [
+        "24 hours",
+        "48 hours",
+        "72 hours",
+        "12 hours"
+      ],
+      "answer": 1,
+      "explanation": "Section 137.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A company member authorises its representative by:",
+      "options": [
+        "Board resolution",
+        "Proxy form only",
+        "Court order",
+        "Registrar's approval"
+      ],
+      "answer": 0,
+      "explanation": "Section 138.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Voting at a meeting is first by:",
+      "options": [
+        "Secret ballot",
+        "Poll",
+        "Show of hands",
+        "Postal ballot only"
+      ],
+      "answer": 2,
+      "explanation": "Section 141.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A special resolution must be filed with the registrar within:",
+      "options": [
+        "30 days",
+        "7 days",
+        "21 days",
+        "15 days"
+      ],
+      "answer": 3,
+      "explanation": "Section 150.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A poll must be ordered if demanded by members having at least:",
+      "options": [
+        "5% of voting power",
+        "One-tenth of voting power",
+        "One-quarter of voting power",
+        "Half of voting power"
+      ],
+      "answer": 1,
+      "explanation": "Section 143.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "If a member deposits two proxy instruments for one meeting:",
+      "options": [
+        "Both are invalid",
+        "The later one is valid",
+        "The earlier one is valid",
+        "Both may attend"
+      ],
+      "answer": 0,
+      "explanation": "Section 137.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which company may pass resolutions by circulation?",
+      "options": [
+        "A listed company",
+        "A public unlisted with 80 members",
+        "A private company",
+        "Any public company"
+      ],
+      "answer": 2,
+      "explanation": "Section 149.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A poll on adjournment of the meeting is taken:",
+      "options": [
+        "Within 14 days",
+        "At the next meeting",
+        "Within 7 days",
+        "At once"
+      ],
+      "answer": 3,
+      "explanation": "Section 145.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Members giving notice of their own resolution need voting power of at least:",
+      "options": [
+        "1%",
+        "5%",
+        "10%",
+        "25%"
+      ],
+      "answer": 1,
+      "explanation": "Section 140.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "If an AGM is not held, the Commission may call it on the application of:",
+      "options": [
+        "Any director or member",
+        "Members with 10% only",
+        "The auditors only",
+        "Creditors only"
+      ],
+      "answer": 0,
+      "explanation": "Section 147.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Total votes 5,000,000. Which group can validly demand a poll?",
+      "options": [
+        "Members with 300,000 votes",
+        "Members with 450,000 votes",
+        "Members with 520,000 votes",
+        "Members with 250,000 votes"
+      ],
+      "answer": 2,
+      "explanation": "One-tenth is 500,000 votes.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "On a show of hands, the chairman's declaration that a resolution passed is:",
+      "options": [
+        "Open to challenge by any member",
+        "Valid only if minuted",
+        "Subject to registrar approval",
+        "Conclusive evidence of the fact"
+      ],
+      "answer": 3,
+      "explanation": "Section 142.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State five requirements relating to the appointment of proxies under section 137.",
+      "model_answer": "1. A member may appoint **only one proxy**; if more than one instrument is deposited, **all are invalid**.\n2. A proxy must be a **member** unless the articles permit otherwise.\n3. The instrument must be **in writing**, signed by the appointer or attorney (body corporate: officer or attorney).\n4. It must be lodged at least **48 hours** before the meeting.\n5. The notice must state the **right to appoint a proxy** and include a proxy form.",
+      "marking_points": [
+        {
+          "point": "One proxy",
+          "marks": 1
+        },
+        {
+          "point": "Member",
+          "marks": 1
+        },
+        {
+          "point": "Writing",
+          "marks": 1
+        },
+        {
+          "point": "48 hours",
+          "marks": 1
+        },
+        {
+          "point": "Notice",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain the rules on demanding and taking a poll under sections 143 to 145 and apply them where members present holding 8% of total votes demand a poll on a resolution to adjourn the meeting.",
+      "model_answer": "1. The **chairman** may order a poll on his own motion.\n2. He **must** order a poll on demand by members present (in person, by video link or proxy) with at least **one-tenth of voting power**.\n3. A demand may be **withdrawn**; a **secret ballot** may be ordered.\n4. A poll on **adjournment** or election of the chairman is taken **at once**; others within **14 days**.\n5. Members with **8%** do not meet one-tenth, so the chairman need not order a poll.\n6. He may still order one on his **own motion**, and if he does, it is taken **immediately** because it concerns adjournment.",
+      "marking_points": [
+        {
+          "point": "Own motion",
+          "marks": 1
+        },
+        {
+          "point": "One-tenth",
+          "marks": 1
+        },
+        {
+          "point": "Withdraw/secret",
+          "marks": 1
+        },
+        {
+          "point": "Timing",
+          "marks": 1
+        },
+        {
+          "point": "8% fails",
+          "marks": 1
+        },
+        {
+          "point": "Chairman's option",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain when members may pass a resolution by circulation under section 149, and advise Plaza Limited (public unlisted, 45 members), which wants to approve by circulation (a) the appointment of auditors and (b) an increase in authorised capital.",
+      "model_answer": "1. Members of a **private company** or a **public unlisted company with not more than 50 members** may pass ordinary or special resolutions by circulation.\n2. The resolution must be **signed by all members** entitled to notice and circulated with papers to all members.\n3. Agreement is **irrevocable** once signified; the resolution is **as valid as** one passed at a general meeting and is noted at the next meeting.\n4. AGM **ordinary business** under section 134(2) is excluded.\n5. (a) Appointment of auditors is **AGM ordinary business**, so it cannot be passed by circulation.\n6. (b) Plaza (45 members) may pass the special resolution to increase capital by circulation if **all 45** sign, then file it within **15 days**.",
+      "marking_points": [
+        {
+          "point": "Eligible companies",
+          "marks": 1
+        },
+        {
+          "point": "All members",
+          "marks": 1
+        },
+        {
+          "point": "Effect",
+          "marks": 1
+        },
+        {
+          "point": "Exclusion",
+          "marks": 1
+        },
+        {
+          "point": "(a)",
+          "marks": 1
+        },
+        {
+          "point": "(b)",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Who can be appointed as a proxy?",
+    "When must a proxy form be lodged?",
+    "How does a company vote at another company's meeting?",
+    "What's the difference between a show of hands and a poll?",
+    "Who can demand a poll?",
+    "Can the SECP call a meeting if the company doesn't?",
+    "Can we pass a resolution without holding a meeting?",
+    "When must a special resolution be filed?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(b)",
+      "marks": 4,
+      "what_was_tested": "Requirements for appointment of a proxy (Q6 pass rate 50%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8(b)",
+      "marks": 2,
+      "what_was_tested": "Validity of a demand for a poll (Q8 pass rate 13%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8(b)",
+      "marks": 5,
+      "what_was_tested": "EOGM quorum, proxy deposit at least 48 hours before, validity of resolution (Q8 pass rate 19%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7(b)",
+      "marks": 3,
+      "what_was_tested": "Ordinary business of an AGM cannot be approved by circulation (Q7 pass rate 11%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(xiv)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: alteration of articles resolution initiated by members",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q9(b)",
+      "marks": null,
+      "what_was_tested": "Procedure for taking a poll",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q9(a)",
+      "marks": null,
+      "what_was_tested": "Approval options for a public unlisted company's shareholders",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Autumn-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q7(b)",
+      "marks": null,
+      "what_was_tested": "Proxy rights and body corporate representative",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2019/CAF-4-BLW-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Companies Act, 2017 (XIX of 2017), consolidated version updated 18 August 2022",
+      "publisher": "SECP",
+      "url": "https://www.secp.gov.pk/document/the-companies-act-2017-updated-18-aug-2022/?wpdmdl=45422",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2019/CAF-4-BLW-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The quorum direction under section 147 (one member present) is described from general knowledge; the opened text was cut off before the ancillary directions.",
+    "Section 152's fee for copies of minutes was not checked.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

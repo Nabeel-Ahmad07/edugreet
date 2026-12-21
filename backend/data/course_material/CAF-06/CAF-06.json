@@ -1,0 +1,591 @@
+{
+  "course_code": "CAF-06",
+  "course_name": "Corporate Reporting",
+  "education_scheme": "ICAP Education Scheme 2025 (syllabus effective from Spring 2027)",
+  "syllabus_url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+  "exam_format": {
+    "duration_minutes": 195,
+    "total_marks": 100,
+    "passing_marks": null,
+    "question_types": [
+      "Paper-based exam written in black pen; all nine questions are compulsory (Spring 2026 and Autumn 2026 papers)",
+      "Duration is 3 hours 15 minutes, which includes 15 minutes of reading time",
+      "Section A starts with Question 1: ten multiple-choice questions of 1 mark each, answered on the first page of the answer script",
+      "Short computational questions on single standards (about 6-12 marks), often requiring extracts or journal entries (leases, financial instruments, EPS, intangibles)",
+      "Discussion questions applying IFRSs to scenarios (about 6-15 marks), for example IFRS 15 incentives, IAS 37/IAS 10 matters and ratio effects",
+      "Consolidated statement of financial position or of profit or loss with one subsidiary and an associate (17-19 marks, Section B)",
+      "Taxation note with tax rate reconciliation and deferred tax by temporary difference (10-15 marks)",
+      "Explanation of revenue transactions with dated journal entries (up to 18 marks)"
+    ]
+  },
+  "syllabus_sections": [
+    {
+      "section": "A",
+      "title": "Financial Statements and their Analysis",
+      "weight_percent": "20-30",
+      "learning_outcomes": [
+        "A.1 (P2/T2): Prepare general purpose financial reports including consolidated statements of financial position and consolidated statement of profit or loss and other comprehensive income involving a single subsidiary and associate",
+        "A.2 (P2/T1): Calculate the value of investment in associates as per the equity method of accounting",
+        "A.4 (P2/T2): Apply the principles and concepts concerning measurement, retrospective adjustments, presentation and disclosure of basic and diluted earnings per share",
+        "A.5 (P1/T1): Understand the local requirements of preparing financial statements"
+      ]
+    },
+    {
+      "section": "B",
+      "title": "Accounting for essential financial transactions, ethics and sustainability reporting",
+      "weight_percent": "35-45",
+      "learning_outcomes": [
+        "B.1 (P2/T2): Apply the principles and concepts for recognition, measurement and disclosure of current tax and deferred tax asset and liability (excluding Business Combinations)",
+        "B.2 (P2/T2): Apply the principles and concepts of recognition, measurement, presentation and disclosure of Revenue from contracts",
+        "B.3 (P2/T2): Apply the principles and concepts for recognition and measurement of intangible assets and expense; and measurement after recognition and disclosure of intangible assets (including website costs)",
+        "B.4 (P2/T1): Understand and apply the fundamental principles of professional ethics to identify, evaluate and address the threats to compliance with fundamental principles and comprehending the ethical responsibilities of a Chartered Accountant in the preparation and reporting of financial information",
+        "B.5 (P1/T1): Understand the fundamentals of ESG and sustainability"
+      ]
+    },
+    {
+      "section": "C",
+      "title": "Other areas of IFRSs",
+      "weight_percent": "30-40",
+      "learning_outcomes": [
+        "C.1 (P2/T1): Apply the principles and concepts with respect to disclosure and measurement of operating and reportable segments",
+        "C.2 (P2/T2): Apply the principles and concepts for recognition, measurement, presentation and disclosure of Leases (excluding modification, sale and lease back and reassessment)",
+        "C.3 (P2/T1): Apply the principles and concepts with respect to recognition, classification and measurement of financial instruments including preparation of journal entries including the basic concept of recognition of impairment using ECL model (excluding complexities of impairment, reclassification, derivatives, embedded derivatives, hedge accounting, de-recognition and modification)",
+        "C.4 (P2/T2): Apply the principles and concepts for recognition, measurement and disclosure of Provisions, Contingent liabilities and Contingent assets",
+        "C.5 (P2/T1): Apply the principles and concepts for recognition, measurement and disclosure of adjusting and non-adjusting events after the reporting period",
+        "C.6 (P2/T1): Apply principles and concepts in respect of effect of changes in foreign exchange rates on foreign currency transactions"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "CAF-06-T01",
+      "order": 1,
+      "section": "A",
+      "title": "Local requirements for preparing financial statements (Companies Act, 2017)",
+      "standards": [
+        "IAS 1",
+        "Companies Act, 2017 ss. 223, 224, 225, 228, 229, 237",
+        "Third, Fourth and Fifth Schedules"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-06-T02",
+      "order": 2,
+      "section": "A",
+      "title": "Analysis of financial statements: ratios and interpretation",
+      "standards": [
+        "IAS 1"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-06-T03",
+      "order": 3,
+      "section": "A",
+      "title": "Consolidated statement of financial position (one subsidiary)",
+      "standards": [
+        "IFRS 10",
+        "IFRS 3"
+      ],
+      "est_hours": 14
+    },
+    {
+      "topic_id": "CAF-06-T04",
+      "order": 4,
+      "section": "A",
+      "title": "Consolidated statement of profit or loss and other comprehensive income",
+      "standards": [
+        "IFRS 10",
+        "IFRS 3",
+        "IAS 1"
+      ],
+      "est_hours": 12
+    },
+    {
+      "topic_id": "CAF-06-T05",
+      "order": 5,
+      "section": "A",
+      "title": "Investments in associates: the equity method",
+      "standards": [
+        "IAS 28"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-06-T06",
+      "order": 6,
+      "section": "A",
+      "title": "Earnings per share",
+      "standards": [
+        "IAS 33"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-06-T07",
+      "order": 7,
+      "section": "B",
+      "title": "Income taxes: current and deferred tax",
+      "standards": [
+        "IAS 12"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-06-T08",
+      "order": 8,
+      "section": "B",
+      "title": "Revenue from contracts with customers",
+      "standards": [
+        "IFRS 15"
+      ],
+      "est_hours": 8
+    },
+    {
+      "topic_id": "CAF-06-T09",
+      "order": 9,
+      "section": "B",
+      "title": "Intangible assets (including website costs)",
+      "standards": [
+        "IAS 38"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-06-T10",
+      "order": 10,
+      "section": "B",
+      "title": "Professional ethics in preparing and reporting financial information",
+      "standards": [
+        "ICAP Code of Ethics for Chartered Accountants (Revised 2024)"
+      ],
+      "est_hours": 3
+    },
+    {
+      "topic_id": "CAF-06-T11",
+      "order": 11,
+      "section": "B",
+      "title": "ESG and sustainability reporting fundamentals",
+      "standards": [
+        "IFRS S1"
+      ],
+      "est_hours": 3
+    },
+    {
+      "topic_id": "CAF-06-T12",
+      "order": 12,
+      "section": "C",
+      "title": "Operating segments",
+      "standards": [
+        "IFRS 8"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-06-T13",
+      "order": 13,
+      "section": "C",
+      "title": "Leases",
+      "standards": [
+        "IFRS 16"
+      ],
+      "est_hours": 10
+    },
+    {
+      "topic_id": "CAF-06-T14",
+      "order": 14,
+      "section": "C",
+      "title": "Financial instruments: recognition, classification, measurement and basic ECL",
+      "standards": [
+        "IFRS 9"
+      ],
+      "est_hours": 9
+    },
+    {
+      "topic_id": "CAF-06-T15",
+      "order": 15,
+      "section": "C",
+      "title": "Provisions, contingent liabilities and contingent assets",
+      "standards": [
+        "IAS 37",
+        "IFRIC 1"
+      ],
+      "est_hours": 8
+    },
+    {
+      "topic_id": "CAF-06-T16",
+      "order": 16,
+      "section": "C",
+      "title": "Events after the reporting period",
+      "standards": [
+        "IAS 10"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-06-T17",
+      "order": 17,
+      "section": "C",
+      "title": "Foreign currency transactions",
+      "standards": [
+        "IAS 21"
+      ],
+      "est_hours": 6
+    }
+  ],
+  "past_paper_analysis": [
+    {
+      "topic_id": "CAF-06-T01",
+      "sessions_tested": [
+        "Autumn 2026 Q1(ii) (1 mark)",
+        "Autumn 2026 Q1(iii) (1 mark)",
+        "Spring 2026 Q1(v) (1 mark)",
+        "Spring 2026 Q1(viii) (1 mark)",
+        "Autumn 2025 Q6(vii) (1 mark)",
+        "Spring 2025 Q2 (6 marks)",
+        "Autumn 2024 Q8 (18 marks)",
+        "Spring 2024 Q2 (7 marks)",
+        "Spring 2024 Q6(vi) (1 mark)",
+        "Autumn 2023 Q4 (6 marks)",
+        "Autumn 2023 Q6(i) (1 mark)",
+        "Autumn 2023 Q7(iii) (marks not available)",
+        "Spring 2023 Q5 (6 marks)",
+        "Spring 2023 Q6(ii) (1 mark)",
+        "Spring 2023 Q6(iii) (1 mark)",
+        "Autumn 2022 Q3 (7 marks)",
+        "Autumn 2022 Q6(i) (1 mark)",
+        "Spring 2022 Q5 (7 marks)",
+        "Spring 2022 Q6(ii) (1 mark)",
+        "Spring 2021 Q6 (marks not available)"
+      ],
+      "typical_marks": "6-18 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "MCQs on the Third Schedule classes and notes (subsidiaries of listed companies, two-year reclassification rule), Fourth Schedule line items and donation disclosure; written notes under the Fourth Schedule (share capital and reserves, auditors' remuneration with joint auditors, Shariah disclosures, fixed assets, loans to directors). Examiners said students listed the rules instead of drafting a formal note, and many skipped the topic."
+    },
+    {
+      "topic_id": "CAF-06-T02",
+      "sessions_tested": [
+        "Spring 2026 Q5 (6 marks)",
+        "Spring 2023 Q2 (8 marks)"
+      ],
+      "typical_marks": "6-8 marks for written questions",
+      "how_it_is_tested": "Spring 2026 Q5 asked students to discuss the effect of board decisions on six ratios (24% pass). Examiners said stating only 'increase' or 'decrease' was not enough and that effects on the statement of financial position (current ratio, gearing, asset turnover) and extra depreciation after revaluation were missed."
+    },
+    {
+      "topic_id": "CAF-06-T03",
+      "sessions_tested": [
+        "Autumn 2026 Q8 (19 marks)",
+        "Autumn 2025 Q9 (19 marks)",
+        "Spring 2025 Q6(iii) (1 mark)",
+        "Autumn 2024 Q1 (10 marks)",
+        "Autumn 2024 Q2 (10 marks)",
+        "Autumn 2024 Q6(i) (2 marks)",
+        "Autumn 2024 Q7(i) (marks not available)",
+        "Spring 2024 Q8 (18 marks)",
+        "Spring 2023 Q8 (18 marks)",
+        "Spring 2023 Q6(viii) (1 mark)",
+        "Autumn 2022 Q7 (18 marks)",
+        "Autumn 2021 Q5 (marks not available)",
+        "Spring 2020 Q6 (marks not available)",
+        "Autumn 2019 Q6 (marks not available)"
+      ],
+      "typical_marks": "10-19 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "An 18-19 mark consolidated statement of financial position in most sessions (one subsidiary, often with an associate): contingent and deferred consideration, shares at fair value, fair value adjustments, goodwill with NCI at fair value, bargain purchase, URP, unrecorded subsidiary dividends, other investments. Pass rates 42-57%."
+    },
+    {
+      "topic_id": "CAF-06-T04",
+      "sessions_tested": [
+        "Spring 2026 Q8 (17 marks)",
+        "Spring 2025 Q9 (17 marks)",
+        "Autumn 2023 Q8 (18 marks)",
+        "Spring 2022 Q8 (18 marks)",
+        "Spring 2021 Q7 (marks not available)",
+        "Autumn 2020 Q5 (marks not available)"
+      ],
+      "typical_marks": "17-18 marks for written questions",
+      "how_it_is_tested": "A 17-18 mark consolidated statement of profit or loss (and OCI) with a mid-year acquisition or associate: time-apportionment, intra-group sales and URP, fair value depreciation and inventory release, disposal after fair value adjustment, unwinding of deferred consideration, profit and TCI attributable to parent and NCI. Pass rates 38-57%."
+    },
+    {
+      "topic_id": "CAF-06-T05",
+      "sessions_tested": [
+        "Autumn 2026 Q8 (19 marks)",
+        "Spring 2026 Q8 (17 marks)",
+        "Autumn 2025 Q3 (8 marks)",
+        "Autumn 2025 Q2 (7 marks)",
+        "Spring 2025 Q6(iv) (1 mark)",
+        "Spring 2024 Q1 (8 marks)",
+        "Spring 2024 Q8 (18 marks)",
+        "Autumn 2023 Q6(iv) (1 mark)",
+        "Autumn 2022 Q7 (18 marks)",
+        "Spring 2022 Q3 (7 marks)",
+        "Autumn 2021 Q5 (marks not available)",
+        "Autumn 2019 Q6 (marks not available)"
+      ],
+      "typical_marks": "7-19 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Associates appear inside consolidation questions (share of profit, URP on transactions with the associate, total comprehensive income) and in short questions: Autumn 2025 Q3 on the options in separate financial statements (15% pass) and Spring 2024 Q1 correcting equity accounting where there was no significant influence."
+    },
+    {
+      "topic_id": "CAF-06-T06",
+      "sessions_tested": [
+        "Autumn 2026 Q4 (8 marks)",
+        "Spring 2026 Q3 (8 marks)",
+        "Spring 2026 Q1(x) (1 mark)"
+      ],
+      "typical_marks": "8-8 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Tested in both 2026 sessions for 8 marks: a computation of basic and diluted EPS with warrants and convertible bonds (Spring 2026, 73% pass) and a narrative on numerator and denominator effects of a rights issue at market price, options and a bonus issue after year end (Autumn 2026, 63% pass)."
+    },
+    {
+      "topic_id": "CAF-06-T07",
+      "sessions_tested": [
+        "Autumn 2026 Q2 (10 marks)",
+        "Spring 2026 Q9 (15 marks)",
+        "Autumn 2025 Q4 (9 marks)",
+        "Spring 2025 Q8 (18 marks)",
+        "Autumn 2024 Q4 (4 marks)",
+        "Autumn 2024 Q6(v) (1 mark)",
+        "Spring 2024 Q7 (17 marks)",
+        "Autumn 2023 Q1 (10 marks)",
+        "Spring 2023 Q9 (15 marks)",
+        "Autumn 2022 Q9 (16 marks)",
+        "Spring 2022 Q7 (17 marks)",
+        "Autumn 2021 Q7 (marks not available)",
+        "Spring 2021 Q8 (marks not available)",
+        "Autumn 2020 Q8 (marks not available)",
+        "Spring 2020 Q7 (marks not available)"
+      ],
+      "typical_marks": "4-18 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Almost every session: a taxation note with a numerical tax rate reconciliation and deferred tax by temporary difference (10-18 marks), featuring rate changes, revaluations in OCI, unused losses, investment property, leases, development costs and items taxed on receipt. Examiners stress the rate-change line in the reconciliation and the P/L vs OCI split."
+    },
+    {
+      "topic_id": "CAF-06-T08",
+      "sessions_tested": [
+        "Autumn 2026 Q9 (18 marks)",
+        "Spring 2026 Q4 (9 marks)",
+        "Autumn 2025 Q7 (16 marks)",
+        "Spring 2025 Q6(vi) (1 mark)",
+        "Spring 2025 Q6(viii) (1 mark)",
+        "Spring 2025 Q6(x) (1 mark)",
+        "Spring 2025 Q8 (18 marks)",
+        "Autumn 2024 Q9 (16 marks)",
+        "Spring 2024 Q5 (8 marks)",
+        "Autumn 2023 Q3 (8 marks)",
+        "Spring 2023 Q3 (9 marks)",
+        "Spring 2023 Q6(iv) (1 mark)",
+        "Autumn 2022 Q8 (16 marks)",
+        "Spring 2022 Q2 (9 marks)",
+        "Spring 2022 Q6(viii) (1 mark)"
+      ],
+      "typical_marks": "8-18 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Explanation plus dated journal entries for 2-3 contracts (16-18 marks) or a discussion (9 marks): combining contracts, allocation by SSP, material rights, consideration payable to customers, non-cash consideration, financing components and rights of return. Very low pass rates recently (3% in Spring 2026, 8% in Autumn 2026) because explanations were missing or generic."
+    },
+    {
+      "topic_id": "CAF-06-T09",
+      "sessions_tested": [
+        "Autumn 2026 Q5 (7 marks)",
+        "Autumn 2025 Q6(iii) (1 mark)",
+        "Autumn 2025 Q6(ix) (1 mark)",
+        "Spring 2025 Q1 (8 marks)",
+        "Autumn 2024 Q1 (10 marks)",
+        "Spring 2024 Q4 (9 marks)",
+        "Spring 2024 Q6(vii) (1 mark)",
+        "Autumn 2023 Q9 (19 marks)",
+        "Spring 2023 Q6(v) (1 mark)",
+        "Spring 2023 Q6(ix) (1 mark)",
+        "Autumn 2022 Q2 (8 marks)",
+        "Spring 2022 Q4 (9 marks)",
+        "Spring 2021 Q3 (marks not available)",
+        "Autumn 2020 Q6 (marks not available)",
+        "Autumn 2019 Q8 (marks not available)"
+      ],
+      "typical_marks": "7-19 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Extracts or notes for intangibles (7-19 marks): legal life versus expected life, renewal costs, residual values, development capitalisation from the date criteria are met, amortisation from availability for use, website costs, change to indefinite life. Plus MCQs on cost and website costs."
+    },
+    {
+      "topic_id": "CAF-06-T10",
+      "sessions_tested": [
+        "Autumn 2026 Q1(vi) (1 mark)",
+        "Autumn 2026 Q1(vii) (1 mark)",
+        "Spring 2026 Q1(vi) (1 mark)",
+        "Spring 2026 Q1(ix) (1 mark)",
+        "Autumn 2025 Q6(ii) (1 mark)",
+        "Autumn 2025 Q6(iv) (1 mark)",
+        "Spring 2025 Q6(i) (1 mark)",
+        "Spring 2025 Q6(vii) (1 mark)",
+        "Autumn 2024 Q6(iii) (1 mark)",
+        "Autumn 2024 Q6(iv) (1 mark)",
+        "Spring 2024 Q6(iii) (1 mark)",
+        "Autumn 2023 Q6(v) (1 mark)",
+        "Autumn 2023 Q6(ix) (1 mark)",
+        "Spring 2023 Q2 (8 marks)",
+        "Autumn 2022 Q6(ii) (1 mark)",
+        "Autumn 2022 Q6(iii) (1 mark)",
+        "Autumn 2022 Q6(iv) (1 mark)",
+        "Spring 2022 Q2 (9 marks)",
+        "Spring 2020 Q3 (marks not available)"
+      ],
+      "typical_marks": "8-9 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Mostly 1-mark MCQs (two or three per paper) on principles breached, first actions, conflicts and confidentiality; occasionally a short written part on threats and breaches linked to an accounting scenario (Spring 2023 Q2, Spring 2022 Q2(b)). Examiners want an explanation of how the facts breach the principles."
+    },
+    {
+      "topic_id": "CAF-06-T11",
+      "sessions_tested": [
+        "Autumn 2026 Q1(v) (1 mark)",
+        "Autumn 2026 Q1(viii) (1 mark)",
+        "Spring 2026 Q1(iv) (1 mark)",
+        "Spring 2026 Q1(vii) (1 mark)"
+      ],
+      "typical_marks": "1-2 mark MCQs",
+      "how_it_is_tested": "New in the 2025 scheme: two 1-mark MCQs on IFRS S1 in each 2026 paper (objective, core content, which risks and opportunities to disclose). In both sessions one IFRS S1 MCQ was among the weakest answered."
+    },
+    {
+      "topic_id": "CAF-06-T12",
+      "sessions_tested": [
+        "Autumn 2026 Q1(i) (1 mark)",
+        "Autumn 2026 Q1(ix) (1 mark)",
+        "Spring 2026 Q1(ii) (1 mark)",
+        "Autumn 2025 Q6(v) (1 mark)",
+        "Autumn 2025 Q6(viii) (1 mark)",
+        "Spring 2025 Q3 (8 marks)",
+        "Autumn 2024 Q6(ii) (1 mark)",
+        "Autumn 2024 Q6(viii) (1 mark)",
+        "Spring 2024 Q6(ii) (1 mark)",
+        "Spring 2024 Q6(iv) (1 mark)",
+        "Autumn 2023 Q2 (8 marks)",
+        "Spring 2023 Q6(i) (1 mark)",
+        "Autumn 2022 Q6(v) (1 mark)",
+        "Autumn 2022 Q6(vi) (1 mark)",
+        "Spring 2022 Q6(ix) (1 mark)",
+        "Spring 2021 Q6 (marks not available)",
+        "Autumn 2020 Q3 (marks not available)",
+        "Autumn 2019 Q2 (marks not available)"
+      ],
+      "typical_marks": "8-8 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "MCQs on the definition of an operating segment, aggregation, thresholds and the 75% test, plus occasional 8-mark scenarios responding to a CEO's views (additional segments, aggregation, major customer disclosure)."
+    },
+    {
+      "topic_id": "CAF-06-T13",
+      "sessions_tested": [
+        "Autumn 2026 Q7 (14 marks)",
+        "Spring 2026 Q2 (12 marks)",
+        "Autumn 2025 Q8 (15 marks)",
+        "Spring 2025 Q4 (10 marks)",
+        "Autumn 2024 Q5 (10 marks)",
+        "Autumn 2024 Q6(ix) (1 mark)",
+        "Spring 2024 Q3 (8 marks)",
+        "Spring 2024 Q6(i) (2 marks)",
+        "Spring 2024 Q6(viii) (1 mark)",
+        "Autumn 2023 Q5 (8 marks)",
+        "Spring 2023 Q7 (17 marks)",
+        "Autumn 2022 Q1 (9 marks)",
+        "Autumn 2022 Q6(viii) (1 mark)",
+        "Spring 2022 Q9 (15 marks)",
+        "Autumn 2021 Q6 (marks not available)",
+        "Spring 2021 Q5 (marks not available)",
+        "Spring 2020 Q5 (marks not available)",
+        "Autumn 2019 Q5 (marks not available)"
+      ],
+      "typical_marks": "8-17 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Nearly every session (8-17 marks): lessee measurement with IBR, payments in advance, residual value guarantees, purchase options and current/non-current split; lessor classification, finance lease net investment, manufacturer/dealer leases and operating leases; identifying whether a contract contains a lease."
+    },
+    {
+      "topic_id": "CAF-06-T14",
+      "sessions_tested": [
+        "Autumn 2026 Q3 (6 marks)",
+        "Spring 2026 Q6 (8 marks)",
+        "Autumn 2025 Q2 (7 marks)",
+        "Spring 2025 Q6(ix) (1 mark)",
+        "Autumn 2024 Q3 (6 marks)",
+        "Autumn 2024 Q4 (4 marks)",
+        "Spring 2024 Q1 (8 marks)",
+        "Autumn 2023 Q6(ii) (1 mark)",
+        "Autumn 2023 Q6(iii) (1 mark)",
+        "Spring 2023 Q1 (8 marks)",
+        "Autumn 2022 Q5 (8 marks)",
+        "Spring 2022 Q6(vi) (1 mark)",
+        "Autumn 2021 Q3 (marks not available)",
+        "Autumn 2020 Q1 (marks not available)",
+        "Autumn 2019 Q3 (marks not available)"
+      ],
+      "typical_marks": "4-8 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Journal entries or extracts (6-8 marks) for bonds at amortised cost or FVOCI and equity investments at FVTPL or FVOCI, with basic ECL (12-month versus lifetime, charging only the movement); classification discussions; correcting entries."
+    },
+    {
+      "topic_id": "CAF-06-T15",
+      "sessions_tested": [
+        "Autumn 2026 Q6 (8 marks)",
+        "Spring 2026 Q7 (15 marks)",
+        "Autumn 2025 Q5 (8 marks)",
+        "Autumn 2025 Q6(vi) (1 mark)",
+        "Spring 2025 Q7 (15 marks)",
+        "Autumn 2024 Q7 (16 marks)",
+        "Spring 2024 Q9 (15 marks)",
+        "Autumn 2023 Q7 (13 marks)",
+        "Spring 2023 Q4 (9 marks)",
+        "Autumn 2022 Q4 (8 marks)",
+        "Spring 2022 Q1 (8 marks)",
+        "Autumn 2021 Q8 (marks not available)",
+        "Autumn 2020 Q2 (marks not available)",
+        "Spring 2020 Q3 (marks not available)",
+        "Autumn 2019 Q7 (marks not available)"
+      ],
+      "typical_marks": "8-16 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Discussion questions (8-16 marks) with 'today's date': constructive obligations, best estimates using information before authorisation, warranties less costs incurred, avoidable costs, restructuring, onerous contracts, prejudicial disclosure, decommissioning and IFRIC 1. Examiners criticise conclusions without reasons."
+    },
+    {
+      "topic_id": "CAF-06-T16",
+      "sessions_tested": [
+        "Autumn 2026 Q6 (8 marks)",
+        "Autumn 2026 Q4 (8 marks)",
+        "Spring 2026 Q7 (15 marks)",
+        "Autumn 2025 Q5 (8 marks)",
+        "Spring 2025 Q6(ii) (1 mark)",
+        "Spring 2025 Q7 (15 marks)",
+        "Autumn 2024 Q7 (16 marks)",
+        "Spring 2024 Q9 (15 marks)",
+        "Autumn 2023 Q7 (13 marks)",
+        "Spring 2023 Q6(x) (1 mark)",
+        "Autumn 2022 Q4 (8 marks)",
+        "Spring 2022 Q6(v) (2 marks)",
+        "Autumn 2021 Q8 (marks not available)",
+        "Spring 2020 Q8 (marks not available)",
+        "Autumn 2019 Q7 (marks not available)"
+      ],
+      "typical_marks": "8-16 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Usually inside IAS 37 discussion questions and MCQs: adjusting versus non-adjusting events, events after the authorisation date, dividends declared after year end, closures communicated after year end, and links to EPS (bonus issues) and IAS 2/IFRS 9."
+    },
+    {
+      "topic_id": "CAF-06-T17",
+      "sessions_tested": [
+        "Autumn 2026 Q1(iv) (1 mark)",
+        "Autumn 2026 Q1(x) (1 mark)",
+        "Spring 2026 Q1(i) (1 mark)",
+        "Spring 2026 Q1(iii) (1 mark)",
+        "Autumn 2025 Q6(i) (2 marks)",
+        "Spring 2025 Q6(v) (1 mark)",
+        "Autumn 2024 Q8 (18 marks)",
+        "Spring 2024 Q6(ix) (1 mark)",
+        "Autumn 2023 Q6(vi) (1 mark)",
+        "Autumn 2023 Q6(vii) (1 mark)",
+        "Spring 2023 Q6(vi) (1 mark)",
+        "Autumn 2022 Q4 (8 marks)",
+        "Spring 2022 Q6(iv) (1 mark)",
+        "Spring 2022 Q6(vii) (1 mark)",
+        "Autumn 2019 Q1 (marks not available)"
+      ],
+      "typical_marks": "8-18 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Two MCQs in each 2026 paper (functional currency indicators, inventory at historical rates, advances as non-monetary items) and parts of longer questions (imported machinery partly paid in advance, exchange gains in tax computations)."
+    }
+  ],
+  "unverified": [
+    "Passing marks: not stated in the syllabus pages read. The CAF General Examination Guidance, Specific Guidance, Examinable Editions list, study text, model paper, suggested answers and marking plans are behind the ICAP student login and were not read.",
+    "Exam format (195 minutes including 15 minutes reading time, 100 marks, nine compulsory questions, Q1 with ten 1-mark MCQs) is taken from the Spring 2026 and Autumn 2026 CAF 6 papers. It is not confirmed for Spring 2027.",
+    "The syllabus numbering has no outcome A.3. Ratio analysis (CAF-06-T02) is included because Section A is titled 'Financial Statements and their Analysis' and Spring 2026 Q5 tested ratios; it has no numbered outcome.",
+    "Section B carries 35-45% of marks but only 23-28 teaching hours, against 46-56 hours for Section A (20-30%), as printed in the syllabus. Topic hours here are spread to stay within each section's range (total 120 hours).",
+    "Older past papers come from the previous scheme's CAF-5 Financial Accounting and Reporting-II, listed on ICAP's Education Scheme 2021 study resources page. Treating it as CAF 6's predecessor is my own mapping, not an ICAP statement. Questions on topics outside the CAF 6 syllabus (IAS 41 agriculture, IAS 20 grants, IAS 8 corrections, IAS 16 except as links) were left out.",
+    "Papers opened: CAF 6 Spring 2026 and Autumn 2026; CAF-5 FAR-II Spring 2022 to Autumn 2025 (Spring 2022 was opened by URL but is not linked on ICAP's listing page). Examiners' comments opened: CAF 6 Spring and Autumn 2026 (opened by URL, not found on a listing page); CAF-5 FAR-II Autumn 2019 to Autumn 2025. For Autumn 2019 to Autumn 2021 only examiners' comments were available, so marks are null.",
+    "Pass rates quoted are from the examiners' comments for each session.",
+    "Companies Act, 2017: the SECP consolidated version updated 18 August 2022 was used for sections 223-237 and the Fourth and Fifth Schedules, and the Third Schedule as updated on 29 December 2025. Later amendments to the Fourth and Fifth Schedules were not checked.",
+    "No Pakistani tax statute is applied; IAS 12 questions in CAF 6 provide their own tax rules and rates.",
+    "IFRS 18 is expected to replace IAS 1 for periods beginning on or after 1 January 2027 (from general knowledge; no source was opened). How ICAP will treat this for CAF 6 from Spring 2027 was not checked."
+  ]
+}

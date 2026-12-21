@@ -1,0 +1,787 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T09",
+  "order": 9,
+  "section": "B",
+  "title": "Intangible assets (including website costs)",
+  "standards": [
+    "IAS 38"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.3 (P2/T2): Apply the principles and concepts for recognition and measurement of intangible assets and expense; and measurement after recognition and disclosure of intangible assets (including website costs)"
+  ],
+  "summary": "This chapter covers IAS 38: definition and recognition, separately acquired intangibles and other acquisition routes, research and development (the six criteria), website costs by stage, the cost and revaluation models, finite and indefinite useful lives, residual values, changes in useful life, impairment and disclosure. Intangibles are tested in most sessions; Autumn 2023 Q9 (19 marks) had a 7% pass rate.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Definition and recognition of intangible assets",
+      "content": "An **intangible asset** is an identifiable non-monetary asset without physical substance (IAS 38). The syllabus covers recognition and measurement of intangible assets and related expenses, measurement after recognition and disclosure, **including website costs** (B.3).\n\n**Three parts of the definition**\n\n1. **Identifiable:** it is **separable** (can be sold, licensed or exchanged on its own) **or** it arises from **contractual or legal rights**.\n2. **Control:** the entity can obtain the future economic benefits and restrict others' access, usually through legal rights. Staff skills and customer loyalty are normally **not** controlled.\n3. **Future economic benefits:** revenue or cost savings.\n\n**Recognition criteria**\n\n- It is **probable** that the expected future economic benefits will flow to the entity.\n- The **cost** can be **measured reliably**.\n\n**Items that are never recognised as intangible assets** when generated internally:\n\n- **Brands, mastheads, publishing titles and customer lists**.\n- **Internally generated goodwill**.\n- Start-up costs, training, advertising and promotion, and relocation or reorganisation costs.\n\nSpring 2023 Q6(ix) and Spring 2024 Q6(vii) tested related points (website costs that may be capitalised; assets with both tangible and intangible parts). If software is **integral** to hardware (for example a machine's operating system), it is treated as **PPE**. If it is not integral, it is an intangible asset.\n\n**Typical intangible assets:** computer software, licences and franchises, patents and copyrights, broadcasting rights, import quotas, and development costs that meet the criteria.\n\n**Expenses that must not be capitalised** are recognised in profit or loss when incurred, and cannot later be reinstated as part of an asset's cost.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Separately acquired intangibles and other ways of acquisition",
+      "content": "**Separately acquired intangible assets** are measured initially at **cost**.\n\n| Included in cost | Not included |\n|---|---|\n| Purchase price, import duties and non-refundable purchase taxes, after trade discounts | Advertising and promotion of a new product |\n| Directly attributable costs of preparing the asset for its intended use (staff costs, professional and legal fees, testing) | Training staff to use the asset |\n| | Administration and general overheads |\n| | Costs after the asset is ready for use, and initial operating losses |\n\nAutumn 2025 Q6(iii) asked which cost is included in the cost of a separately acquired intangible asset.\n\n**Deferred payment.** If payment is deferred beyond normal credit terms, cost is the **cash price equivalent**. The difference is interest expense over the credit period. **Autumn 2020 Q6:** a licence was wrongly capitalised at the present value of future payments when the **cash price equivalent** was given.\n\n**Other ways of acquisition**\n\n| Route | Initial measurement |\n|---|---|\n| Acquired in a **business combination** | **Fair value** at acquisition date, even if the subsidiary had not recognised it (for example an in-process research project) |\n| Acquired by **government grant** | Fair value, or a nominal amount plus directly attributable costs |\n| Acquired in an **exchange** of assets | Fair value of the asset given up, unless the exchange lacks **commercial substance** or fair values cannot be measured; then the carrying amount of the asset given up |\n\nSpring 2023 Q6(v) tested an exchange of intangible assets.\n\n**Borrowing costs** directly attributable to a qualifying intangible asset are capitalised under IAS 23. Autumn 2020 examiners said students used long methods for this calculation.\n\n**Subsequent expenditure** on intangible assets is rarely capitalised, because it usually maintains rather than increases the expected benefits.",
+      "source_ids": [
+        "R2",
+        "R21",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Internally generated intangibles: research and development",
+      "content": "Internal projects are split into a **research phase** and a **development phase**. If the two cannot be distinguished, treat all the expenditure as research.\n\n**Research** (original investigation to gain new knowledge): **always expensed**.\n\n**Development** (applying research findings to a plan or design before commercial production or use): **capitalise** from the date **all six** criteria are demonstrated:\n\n1. **Technical feasibility** of completing the asset.\n2. **Intention** to complete it and use or sell it.\n3. **Ability** to use or sell it.\n4. How it will generate **probable future economic benefits** (a market, or internal usefulness).\n5. Availability of adequate technical, financial and other **resources** to complete it.\n6. Ability to **measure reliably** the expenditure during development.\n\n**Costs that can be capitalised:** materials and services used; employee costs of staff working on the project; fees to register legal rights; **depreciation** of equipment used in development; directly attributable overheads.\n\n**Costs that cannot:** selling, administrative and general overheads; inefficiencies and initial operating losses; **training** staff to operate the asset.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q5:** students began capitalising on **1 April 2024**, but technical feasibility was shown only on **1 June 2024**. Research of Rs. 12 million and prototype costs of Rs. 14 million had to be expensed. Students also confused the start of **capitalisation** with the start of **amortisation**, which begins only when the asset is **available for use** (1 July 2025).\n- **Spring 2022 Q4:** the operating cost of a pilot plant, part of development, was not capitalised.\n- **Spring 2021 Q3:** the net realisable value of samples produced during development was not deducted from development cost, and salaries were capitalised for 10 months instead of 7.\n- **Autumn 2023 Q9:** depreciation on development equipment was not capitalised.",
+      "source_ids": [
+        "R2",
+        "R23",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Website costs",
+      "content": "A website developed **internally** is an internally generated intangible asset. Its costs are capitalised only if it meets the IAS 38 recognition criteria, in particular if it will **generate probable future economic benefits** (for example it can take orders). A website used **only to promote and advertise** the entity's products does not meet this test, so all its costs are **expensed**.\n\n**Stages of website development**\n\n| Stage | Examples | Treatment |\n|---|---|---|\n| **Planning** | Feasibility studies, defining objectives, choosing hardware and software | **Expense** |\n| **Application and infrastructure development** | Domain name, operating software, code for the application, installing and testing | **Capitalise** (if criteria met) |\n| **Graphical design** | Designing the appearance (layouts, colours) | **Capitalise** (if criteria met) |\n| **Content development** | Creating, buying and uploading content | Capitalise only content that supports the website's revenue-generating use; content for **advertising and promotion** is **expensed** |\n| **Operating** | Maintenance, updating, backups | **Expense** (unless it meets the criteria for subsequent expenditure, which is rare) |\n\n**Hardware** (servers) is PPE under IAS 16, not part of the intangible asset.\n\n**Amortisation** of a website is usually over a **short** useful life because technology changes quickly.\n\n**Examiners' comments**\n\n- **Spring 2024 Q4:** the cost of **capturing digital photographs of products** (content for promotion) was capitalised in error, and the website's life was taken as 8 years instead of **4 years**.\n- **Autumn 2022 Q2:** website costs were capitalised although the site was built **for advertising only**.\n- **Autumn 2019 Q8:** the website cost contained at least one error in most answers.",
+      "source_ids": [
+        "R2",
+        "R15",
+        "R9"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Measurement after recognition and useful lives",
+      "content": "**Cost model:** cost less accumulated amortisation and impairment losses.\n\n**Revaluation model:** fair value less later amortisation and impairment. It is allowed only if fair value can be measured by reference to an **active market**, which is rare for intangible assets (it may exist for taxi licences, fishing licences or production quotas). The whole class must be revalued regularly; surpluses go to OCI.\n\n**Useful life: finite or indefinite**\n\n- **Finite:** amortise on a systematic basis over the useful life, **from the date the asset is available for use**.\n- **Indefinite** (no foreseeable limit to the period of benefit): **no amortisation**, but **test for impairment every year** and whenever there is an indication. Review each year whether indefinite is still appropriate.\n\n**Legal rights.** The useful life of an asset from contractual or legal rights **cannot exceed** the period of those rights. It may be shorter if the entity expects to use the asset for less time. Renewal periods are included only if renewal is supported by evidence and its cost is **not significant**.\n\n**Residual value** is assumed to be **zero**, unless a third party has committed to buy the asset or there is an active market that is likely to exist at the end of its life.\n\n**Amortisation method** reflects the pattern of benefits; if it cannot be determined, use **straight-line**. Review the period and method at least each year; changes are **changes in estimates**, applied prospectively.\n\n**Examiners' comments**\n\n- **Spring 2025 Q1:** broadcasting rights were amortised over 8 years instead of the **legally enforceable 5 years**, and residual values for a trademark were wrong (Rs. 60 million and Rs. 53 million were correct).\n- **Autumn 2023 Q9:** a licence's **residual value** was ignored in calculating amortisation.",
+      "source_ids": [
+        "R2",
+        "R19",
+        "R13"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Changes in useful life, impairment and disclosure",
+      "content": "**From finite to indefinite.** If facts change (for example a regulator allows renewal at a nominal cost and the entity intends to renew indefinitely), the asset is reassessed as having an **indefinite** life. Amortisation **stops** from the date of change, and the asset is tested for impairment each year.\n\n**Autumn 2026 Q5:** a broadcasting licence with a fixed six-year term became renewable every three years for a nominal fee from 1 January 2025, and the entity planned to renew indefinitely. The life became **indefinite from 1 January 2025**, so **no amortisation** was charged for 2025. Students kept amortising.\n\n**From indefinite to finite.** This is a change in estimate and an indicator of impairment. Test for impairment, then amortise the carrying amount over the remaining life.\n\n**Impairment.** Apply IAS 36: recoverable amount is the higher of fair value less costs of disposal and value in use (using a **pre-tax** discount rate; Autumn 2020 examiners noted a post-tax rate used in error). An impairment loss goes to profit or loss under the cost model.\n\n**Disclosure (each class, distinguishing internally generated from others)**\n\n- Whether lives are finite or indefinite; useful lives or amortisation rates; methods.\n- Gross carrying amount and accumulated amortisation at the start and end of the period.\n- A **reconciliation** of the carrying amount: additions (separately acquired, internally developed, from business combinations), disposals, revaluations, impairment, amortisation.\n- The line item in which amortisation is included.\n- For indefinite-life assets, the carrying amount and the reasons for the indefinite life.\n- **Research and development expenditure** expensed in the period.\n\n**Exam format:** intangible questions often ask for **extracts** with comparatives, or a **note** with a reconciliation (Spring 2024 Q4, Autumn 2023 Q9).",
+      "source_ids": [
+        "R2",
+        "R23",
+        "R9"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Intangible asset",
+      "definition": "An identifiable non-monetary asset without physical substance."
+    },
+    {
+      "term": "Identifiable",
+      "definition": "Separable, or arising from contractual or other legal rights."
+    },
+    {
+      "term": "Research",
+      "definition": "Original and planned investigation undertaken to gain new scientific or technical knowledge; always expensed."
+    },
+    {
+      "term": "Development",
+      "definition": "Applying research findings to a plan or design before commercial production or use; capitalised when all six criteria are met."
+    },
+    {
+      "term": "Available for use",
+      "definition": "The date from which amortisation of an intangible asset starts."
+    },
+    {
+      "term": "Indefinite useful life",
+      "definition": "No foreseeable limit to the period over which the asset is expected to generate benefits; not amortised but tested annually for impairment."
+    },
+    {
+      "term": "Active market",
+      "definition": "A market with frequent transactions in identical items and available prices; required for the revaluation model."
+    },
+    {
+      "term": "Cash price equivalent",
+      "definition": "The cost of an asset bought on deferred terms, excluding the financing element."
+    },
+    {
+      "term": "Website development stages",
+      "definition": "Planning, application and infrastructure development, graphical design, content development and operating."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Development costs capitalised",
+      "content": "Capitalise from the date ALL six criteria are met:\nmaterials + staff on project + depreciation of development equipment + directly attributable overheads\nExclude: research, costs before criteria met, admin, selling, training, inefficiencies",
+      "when_to_use": "Development projects."
+    },
+    {
+      "name": "Amortisation",
+      "content": "(Cost − residual value) ÷ useful life × months available for use/12\nLife ≤ legal right period; residual normally nil",
+      "when_to_use": "Finite-life intangibles."
+    },
+    {
+      "name": "Website costs",
+      "content": "Planning → expense\nInfrastructure / application / graphic design → capitalise (if benefits probable)\nContent: revenue-supporting → capitalise; advertising → expense\nOperating → expense\nHardware → PPE",
+      "when_to_use": "Website questions."
+    },
+    {
+      "name": "Intangible note layout",
+      "content": "Cost: opening + additions − disposals = closing\nAccumulated amortisation and impairment: opening + charge + impairment − disposals = closing\nCarrying amount: opening and closing",
+      "when_to_use": "Disclosure notes."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "On 1 April 2026, Hamza Limited bought a five-year licence. Costs: purchase price Rs. 48 million; legal fees for the transfer Rs. 2 million; training staff to use the licensed process Rs. 1.5 million; advertising the new product Rs. 3 million. Year end 31 December; straight-line, nil residual value.\nCalculate the cost, the 2026 amortisation and the carrying amount, with journal entries.",
+      "solution_steps": [
+        "Cost = 48 + 2 = Rs. 50 million. Training (1.5) and advertising (3) are expensed.",
+        "Amortisation 2026 = 50 ÷ 5 × 9/12 = Rs. 7.5 million. Carrying amount = 50 − 7.5 = Rs. 42.5 million.",
+        "Journals: Dr Intangible asset 50; Dr Training expense 1.5; Dr Advertising expense 3; Cr Cash 54.5. Dr Amortisation expense 7.5; Cr Accumulated amortisation 7.5.",
+        "Second check: 42.5 ÷ 4.25 remaining years = 10 per year ✓."
+      ],
+      "final_answer": "Cost Rs. 50 million; 2026 amortisation Rs. 7.5 million; carrying amount Rs. 42.5 million.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Iqbal Pharma Limited started a project on 1 January 2026. Research costs January–March: Rs. 12 million. Development began on 1 April; costs April–June: Rs. 9 million. All six IAS 38 criteria were first met on 1 July 2026. Costs July–December: materials Rs. 15 million; staff working on the project Rs. 10 million; depreciation of laboratory equipment used Rs. 2 million; allocated administration overheads Rs. 1.5 million; training of production staff Rs. 0.8 million. The product will be available for use on 1 January 2027.\nCalculate the amounts expensed and capitalised in 2026, with journal entries.",
+      "solution_steps": [
+        "Research (12) → expense.",
+        "Development before the criteria were met (9) → expense; it cannot be reinstated later.",
+        "From 1 July capitalise directly attributable costs: 15 + 10 + 2 = Rs. 27 million.",
+        "Administration overheads (1.5) and training (0.8) → expense.",
+        "Total expensed = 12 + 9 + 1.5 + 0.8 = Rs. 23.3 million. Capitalised = Rs. 27 million.",
+        "No amortisation in 2026: the asset is not yet available for use; test for impairment because it is not yet available for use.",
+        "Journals: Dr Development asset 25; Cr Cash/payables 25 (materials and staff). Dr Development asset 2; Cr Accumulated depreciation (equipment) 2. Dr R&D expense 23.3; Cr Cash/payables 23.3.",
+        "Second check: total spend 12 + 9 + 15 + 10 + 2 + 1.5 + 0.8 = 50.3 = 27 + 23.3 ✓."
+      ],
+      "final_answer": "Capitalised Rs. 27 million; expensed Rs. 23.3 million; no amortisation until 1 January 2027.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Javed Retail Limited (year end 31 December 2026):\n(a) Website, available for use on 1 July 2026: planning Rs. 1.2 million; servers Rs. 3 million; domain registration and application software development Rs. 6 million; graphic design Rs. 2 million; product photographs for promotional banners Rs. 0.9 million; maintenance after launch Rs. 0.5 million. The site takes online orders. Useful life 4 years.\n(b) A broadcasting licence bought on 1 January 2025 for Rs. 60 million, with a fixed 6-year term and no renewal right, was amortised by Rs. 10 million in 2025. From 1 January 2026, the regulator allows renewal every 5 years for a nominal fee; Javed intends to renew indefinitely. Recoverable amount at 31 December 2026: Rs. 46 million.\nExplain the treatment and calculate the amounts for 2026.",
+      "solution_steps": [
+        "(a) The site takes orders, so benefits are probable and qualifying costs can be capitalised.",
+        "Planning 1.2 → expense. Servers 3 → PPE (IAS 16). Application/infrastructure 6 and graphic design 2 → intangible asset 8. Promotional photographs 0.9 → expense (advertising content). Maintenance 0.5 → expense.",
+        "Amortisation = 8 ÷ 4 × 6/12 = Rs. 1.0 million; carrying amount 7.0. Total expensed = 1.2 + 0.9 + 0.5 + 1.0 = 3.6 (plus server depreciation under IAS 16).",
+        "(b) From 1 January 2026, renewal at a nominal cost plus the intention to renew gives an indefinite useful life. Amortisation stops; carrying amount at that date = 60 − 10 = 50.",
+        "Annual impairment test: 50 vs recoverable 46 → impairment loss Rs. 4 million in profit or loss; carrying amount 46.",
+        "Journals: Dr Website intangible 8; Dr PPE 3; Dr Expenses 2.6; Cr Cash 13.6. Dr Amortisation 1.0; Cr Accumulated amortisation 1.0. Dr Impairment loss 4; Cr Accumulated impairment 4.",
+        "Second check: website spend 1.2 + 3 + 6 + 2 + 0.9 + 0.5 = 13.6 = 8 + 3 + 2.6 ✓."
+      ],
+      "final_answer": "Website intangible Rs. 7.0 million after Rs. 1.0 million amortisation; Rs. 2.6 million of website costs expensed and Rs. 3 million in PPE. Licence: no 2026 amortisation, impairment Rs. 4 million, carrying amount Rs. 46 million.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Capitalising development costs before all six criteria are met.",
+      "correct_way": "Capitalise only from the date technical feasibility and the other criteria are all demonstrated; earlier costs stay expensed."
+    },
+    {
+      "mistake": "Starting amortisation when capitalisation starts.",
+      "correct_way": "Amortise from the date the asset is available for use."
+    },
+    {
+      "mistake": "Using a useful life longer than the legal right.",
+      "correct_way": "The life cannot exceed the contractual or legal period, unless renewal is at insignificant cost and supported."
+    },
+    {
+      "mistake": "Capitalising promotional website content or advertising-only websites.",
+      "correct_way": "Expense planning, operating and advertising content; capitalise only qualifying development of a revenue-generating site."
+    },
+    {
+      "mistake": "Including training and admin overheads in cost.",
+      "correct_way": "Expense them; they are not directly attributable."
+    },
+    {
+      "mistake": "Continuing to amortise an asset whose life has become indefinite.",
+      "correct_way": "Stop amortisation and test annually for impairment."
+    }
+  ],
+  "exam_tips": [
+    "Draw a timeline: research, development before criteria, capitalisation date, available-for-use date.",
+    "List each cost and mark it 'capitalise' or 'expense' with a one-line reason.",
+    "Check the legal life and any renewal terms before choosing the useful life.",
+    "Present extracts with comparatives when asked; workings alone lose marks."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of these can be recognised as an intangible asset?",
+      "options": [
+        "Internally generated brand",
+        "A purchased software licence",
+        "Internally generated customer list",
+        "Internally generated goodwill"
+      ],
+      "answer": 1,
+      "explanation": "Internally generated brands, customer lists and goodwill are prohibited; a purchased licence meets the criteria.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Research expenditure is:",
+      "options": [
+        "Capitalised when technically feasible",
+        "Capitalised if material",
+        "Expensed when incurred",
+        "Deferred until the product is launched"
+      ],
+      "answer": 2,
+      "explanation": "Research is always expensed.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "An intangible asset with an indefinite useful life is:",
+      "options": [
+        "Amortised strictly over 20 years based on standard tax rules",
+        "Amortised systematically over 50 years as an upper limit",
+        "Revalued every year through profit or loss with full disclosure",
+        "Not amortised but tested for impairment annually and when indicated"
+      ],
+      "answer": 3,
+      "explanation": "Indefinite-life intangibles are not amortised; they are tested annually and whenever there is an indication.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Costs of planning a website (feasibility, objectives) are:",
+      "options": [
+        "Expensed",
+        "Capitalised as an intangible asset",
+        "Capitalised as PPE",
+        "Deferred until launch"
+      ],
+      "answer": 0,
+      "explanation": "The planning stage is like research and is expensed.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which cost is included in the cost of a separately acquired licence?",
+      "options": [
+        "Training staff to use it",
+        "Advertising the related product",
+        "Legal fees to transfer the licence",
+        "General administration overheads"
+      ],
+      "answer": 2,
+      "explanation": "Directly attributable professional fees are included; the others are expensed.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A licence costing Rs. 90 million gives legal rights for 6 years; the entity expects to use it for 8 years, with no renewal option. Annual amortisation is:",
+      "options": [
+        "Rs. 15.0 million",
+        "Rs. 11.25 million",
+        "Rs. 9.0 million",
+        "Nil"
+      ],
+      "answer": 0,
+      "explanation": "The life cannot exceed the 6-year legal right: 90 ÷ 6 = 15.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Development criteria were all met on 1 May. Costs incurred: January–April Rs. 8 million; May–December Rs. 20 million. The amount capitalised is:",
+      "options": [
+        "Rs. 28 million",
+        "Rs. 8 million",
+        "Nil",
+        "Rs. 20 million"
+      ],
+      "answer": 3,
+      "explanation": "Only costs from 1 May are capitalised; earlier costs remain expensed.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A company spends Rs. 4 million building a website used only to advertise its products. The amount capitalised is:",
+      "options": [
+        "Rs. 4 million",
+        "Nil",
+        "Rs. 2 million",
+        "Only the graphic design costs"
+      ],
+      "answer": 1,
+      "explanation": "A website for promotion and advertising only does not generate probable future economic benefits, so all costs are expensed.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The revaluation model for intangible assets can be used only if:",
+      "options": [
+        "The asset was internally generated through the entity's own research division",
+        "The asset has an indefinite useful life assessed under regular review",
+        "Fair value can be measured reliably by reference to an active market",
+        "The entity is listed on a recognised stock exchange with high trading volume"
+      ],
+      "answer": 2,
+      "explanation": "IAS 38 limits the revaluation model to assets with an active market.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A licence (carrying amount Rs. 40 million, 4 years' life left) becomes renewable indefinitely at nominal cost from 1 January, and management intends to renew. Amortisation for the year is:",
+      "options": [
+        "Nil, with an annual impairment test",
+        "Rs. 10 million, over the 4 years left",
+        "Rs. 4 million, over a 10-year life",
+        "Rs. 40 million, written off in full"
+      ],
+      "answer": 0,
+      "explanation": "The life becomes indefinite from 1 January, so amortisation stops and annual impairment testing begins.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A licence is bought for Rs. 12 million payable after one year, beyond normal credit terms; its cash price is Rs. 10.8 million. Initial cost is:",
+      "options": [
+        "Rs. 12.0 million",
+        "Rs. 10.8 million",
+        "Rs. 11.4 million",
+        "Rs. 1.2 million"
+      ],
+      "answer": 1,
+      "explanation": "Cost is the cash price equivalent; the Rs. 1.2 million difference is interest expense over the credit period.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "List the six criteria that must be met before development costs are capitalised under IAS 38.",
+      "model_answer": "1. **Technical feasibility** of completing the intangible asset so that it will be available for use or sale.\n2. **Intention** to complete the asset and use or sell it.\n3. **Ability** to use or sell the asset.\n4. How the asset will generate **probable future economic benefits** (an existing market for its output or for the asset, or its usefulness internally).\n5. Availability of adequate technical, financial and other **resources** to complete development and use or sell the asset.\n6. Ability to **measure reliably** the expenditure attributable to the asset during development.",
+      "marking_points": [
+        {
+          "point": "Technical feasibility",
+          "marks": 1
+        },
+        {
+          "point": "Intention",
+          "marks": 1
+        },
+        {
+          "point": "Ability",
+          "marks": 1
+        },
+        {
+          "point": "Future benefits",
+          "marks": 1
+        },
+        {
+          "point": "Resources",
+          "marks": 1
+        },
+        {
+          "point": "Reliable measurement",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Kamal Traders Limited built a website in 2026 through which customers order and pay online. Costs (Rs. '000): feasibility study 900; purchase of servers 2,400; domain name and software coding 4,200; graphic design 1,600; photographs of products for advertising banners 700; uploading product catalogue with prices used for orders 500; post-launch maintenance 300. The site went live on 1 October 2026; useful life 3 years.\nExplain the treatment of each cost and calculate the carrying amount of the website at 31 December 2026.",
+      "model_answer": "1. **Feasibility study 900:** planning stage → **expense**.\n2. **Servers 2,400:** physical hardware → **PPE** under IAS 16, not part of the intangible.\n3. **Domain name and coding 4,200:** application and infrastructure development → **capitalise**.\n4. **Graphic design 1,600:** → **capitalise**.\n5. **Advertising photographs 700:** content for promotion → **expense**.\n6. **Product catalogue for ordering 500:** content supporting the revenue-generating use → **capitalise**.\n7. **Maintenance 300:** operating stage → **expense**.\n8. Cost = 4,200 + 1,600 + 500 = **6,300**; amortisation 6,300 ÷ 3 × 3/12 = **525**; carrying amount = **5,775**.",
+      "marking_points": [
+        {
+          "point": "Planning expensed",
+          "marks": 1
+        },
+        {
+          "point": "Servers PPE",
+          "marks": 1
+        },
+        {
+          "point": "Infrastructure capitalised",
+          "marks": 1
+        },
+        {
+          "point": "Design capitalised",
+          "marks": 1
+        },
+        {
+          "point": "Advertising content expensed",
+          "marks": 1
+        },
+        {
+          "point": "Order catalogue capitalised",
+          "marks": 1
+        },
+        {
+          "point": "Maintenance expensed",
+          "marks": 1
+        },
+        {
+          "point": "Carrying amount",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 9,
+      "difficulty": "hard",
+      "question": "Latif Media Limited (31 December year end) has:\n(i) Broadcasting rights bought 1 January 2025 for Rs. 200 million, legally enforceable for 5 years (management expected to use them for 8). On 1 January 2026, Latif paid Rs. 50 million to extend the rights by 2 years (to 31 December 2031).\n(ii) A trademark bought 1 January 2025 for Rs. 120 million, life 10 years. A buyer has committed to purchase it at the end of the 10 years for Rs. 40 million.\nPrepare the intangible assets extracts (cost, amortisation and carrying amount) for 2026 with comparatives.",
+      "model_answer": "**(i) Broadcasting rights**\n1. 2025 life is the **legal 5 years**, not 8: amortisation 200 ÷ 5 = **40**; carrying amount 31 Dec 2025 = **160**.\n2. Renewal cost 50 is added in **2026** (not 2025): carrying amount 1 Jan 2026 = 210.\n3. Remaining life from 1 January 2026 = 6 years (to 2031): amortisation 210 ÷ 6 = **35**; carrying amount 31 Dec 2026 = **175**.\n\n**(ii) Trademark**\n4. Residual value 40 applies because a third party has **committed** to buy.\n5. Amortisation = (120 − 40) ÷ 10 = **8** a year; carrying amount 2025 = **112**, 2026 = **104**.\n\n**Extracts**\n6. Cost: 2026 = 200 + 50 + 120 = **370**; 2025 = **320**.\n7. Accumulated amortisation: 2025 = 40 + 8 = **48**; 2026 = 48 + 35 + 8 = **91**.\n8. Carrying amount: 2026 = 370 − 91 = **279** (175 + 104); 2025 = 320 − 48 = **272** (160 + 112).\n9. Amortisation expense: 2026 = **43**; 2025 = **48**.",
+      "marking_points": [
+        {
+          "point": "2025 rights amortisation on legal life",
+          "marks": 1
+        },
+        {
+          "point": "Renewal added in 2026",
+          "marks": 1
+        },
+        {
+          "point": "2026 rights amortisation",
+          "marks": 1
+        },
+        {
+          "point": "Residual value used",
+          "marks": 1
+        },
+        {
+          "point": "Trademark amortisation",
+          "marks": 1
+        },
+        {
+          "point": "Cost totals",
+          "marks": 1
+        },
+        {
+          "point": "Accumulated amortisation",
+          "marks": 1
+        },
+        {
+          "point": "Carrying amounts",
+          "marks": 1
+        },
+        {
+          "point": "Amortisation expense both years",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What makes an intangible asset 'identifiable'?",
+    "When can I start capitalising development costs?",
+    "When does amortisation start?",
+    "Which website costs can be capitalised?",
+    "Can an internally generated brand be recognised?",
+    "What useful life do I use for a licence?",
+    "When is an intangible asset's life indefinite?",
+    "Can I use the revaluation model for intangibles?",
+    "What goes into the cost of a separately acquired intangible?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5",
+      "marks": 7,
+      "what_was_tested": "Extracts for an internally developed platform (capitalise from technical feasibility 1 June 2024; research Rs. 12m and prototype Rs. 14m expensed; amortise from 1 July 2025) and a licence whose life became indefinite from 1 January 2025; 42% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: cost included in a separately acquired intangible asset",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements about IAS 38",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Extracts with comparatives for broadcasting rights (legal life 5 years, renewal cost added in 2024) and a trademark with residual values; 46% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1",
+      "marks": 10,
+      "what_was_tested": "Consolidated extracts with intangibles: software for 9 months, subsidiary's research project at fair value, training expensed (see T03); 61% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q4",
+      "marks": 9,
+      "what_was_tested": "Intangible assets note: development project and website costs (digital photographs expensed, life 4 years); 79% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: asset with both tangible and intangible elements",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q9",
+      "marks": 19,
+      "what_was_tested": "Intangible assets note and correction of error note: licence residual value, new and old software, depreciation capitalised in development; 7% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: exchange of intangible assets",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: website development costs that may be capitalised",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Discuss a licence (life 5 years, residual) and a website used for advertising only (expense); 66% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q4",
+      "marks": 9,
+      "what_was_tested": "Explain development (pilot plant operating cost capitalised) and patent (Rs. 60m); 47% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Development cost: NRV of samples deducted, salaries for 7 months, reasons for exclusions",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Intangible schedule: revised useful lives, licence at cash price equivalent, borrowing cost capitalised, value in use at pre-tax rate",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q8",
+      "marks": null,
+      "what_was_tested": "Development cost (not all capitalised), website cost, licence amortisation",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Website guidance (formerly SIC-32) is described from general knowledge of IAS 38 and its accompanying guidance; the IFRS text was not opened.",
+    "IAS 36 and IAS 23 are not listed in the CAF 6 knowledge references; they are mentioned only where past papers used them with intangibles.",
+    "Comment-only sessions (Spring 2021, Autumn 2020, Autumn 2019): marks are null.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments.",
+    "MCQ Q11 (deducting sale proceeds of samples from development cost) was removed and the same step taken out of the development cost format: it follows the Spring 2021 examiners' comments and may be out of date. A qualified person should confirm before it is used."
+  ]
+}

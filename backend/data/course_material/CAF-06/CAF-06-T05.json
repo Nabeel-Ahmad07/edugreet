@@ -1,0 +1,747 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T05",
+  "order": 5,
+  "section": "A",
+  "title": "Investments in associates: the equity method",
+  "standards": [
+    "IAS 28"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "A.2 (P2/T1): Calculate the value of investment in associates as per the equity method of accounting",
+    "A.1 (P2/T2): Prepare consolidated statements involving a single subsidiary and associate"
+  ],
+  "summary": "This chapter covers associates under IAS 28: significant influence and the 20% presumption, the equity method (cost, share of profit and OCI, dividends), unrealised profit on upstream and downstream transactions, losses and impairment, presentation in consolidated statements, and the options for associates in separate financial statements. Autumn 2025 Q3 on separate statements had a 15% pass rate.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Associates and significant influence",
+      "content": "An **associate** is an entity over which the investor has **significant influence**, and which is not a subsidiary or a joint venture (IAS 28). The syllabus requires students to **calculate the investment in an associate using the equity method** (A.2) and to include an associate in consolidated statements (A.1).\n\n**Significant influence** is the power to **participate** in the financial and operating policy decisions of the investee, but not to control them.\n\n**The 20% presumption**\n\n- Holding **20% or more** of the voting power (directly or through subsidiaries) is **presumed** to give significant influence, unless it can be clearly shown that it does not.\n- Holding **less than 20%** is presumed **not** to give significant influence, unless it can be clearly shown that it does.\n- A majority holding by another investor does not by itself rule out significant influence.\n\n**Evidence of significant influence (any one may be enough)**\n\n1. Representation on the **board of directors**.\n2. Participation in **policy-making** processes, including decisions about dividends.\n3. **Material transactions** between the investor and the investee.\n4. **Interchange of managerial personnel**.\n5. Provision of **essential technical information**.\n\n**Losing the presumption.** A 20% holder with no board seat, whose requests for information are refused and whose views are ignored by a controlling shareholder, may have **no** significant influence. The investment is then a financial asset under IFRS 9 (T14). **Spring 2024 Q1** tested exactly this: an investment had been equity-accounted although the investor had **no significant influence**. Students had to prepare correcting entries, and many reversed the share of profit for 12 months instead of the **8 months** it had been recorded.\n\n**Potential voting rights** that are currently exercisable are considered when assessing significant influence.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The equity method: initial and subsequent measurement",
+      "content": "Under the **equity method**, the investment starts at **cost** and is then adjusted for the investor's share of the investee's results.\n\n**Carrying amount of investment in associate**\n\n| | Rs. |\n|---|---|\n| Cost (purchase price + directly attributable costs) | X |\n| + Share of post-acquisition **profit** (or − share of losses) | X |\n| + Share of post-acquisition **OCI** (for example revaluation surplus) | X |\n| − **Dividends** received from the associate | (X) |\n| − Share of **unrealised profit** (see S3) | (X) |\n| − **Impairment** | (X) |\n| **Carrying amount** | **X** |\n\n**Key rules**\n\n- **Dividends** from an associate are **not income** in the consolidated statements. They reduce the carrying amount, because the profit was already recognised through the share of profit.\n- The share of profit is based on the associate's **profit after tax**, from the **date significant influence was obtained**. Autumn 2025 Q3: students did not apportion the profit for the **10-month** holding period.\n- Use the associate's statements at the **same reporting date** or adjust for significant events, and adjust for **uniform accounting policies**.\n- If the cost is more than the investor's share of the associate's net fair value, the difference is **notional goodwill** included in the carrying amount. It is not shown separately and not amortised. If the share of net fair value exceeds cost, the excess is **income** in the period of acquisition.\n\n**Journal entries in the investor's records (equity method)**\n\n- Share of profit: Dr Investment in associate; Cr Share of profit of associate (P/L).\n- Share of OCI: Dr Investment in associate; Cr OCI.\n- Dividend received: Dr Cash; Cr Investment in associate.",
+      "source_ids": [
+        "R2",
+        "R17"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Unrealised profit and other transactions with associates",
+      "content": "Transactions between an investor and its associate are **not** eliminated in full, because the associate is not part of the group. Only the **investor's share** of the unrealised profit is removed.\n\n| Direction | Called | Adjustment |\n|---|---|---|\n| Investor sells to associate | **Downstream** | Investor % × URP removed; reduce **investment in associate** (or the share of profit) |\n| Associate sells to investor | **Upstream** | Investor % × URP removed; reduce **inventory** (the asset is in the investor's books) and the share of profit |\n\n**Intra-entity balances** (receivables and payables) with an associate are **not cancelled**. They are shown as amounts due from or to the associate. Spring 2025 Q6(iv) tested this point in an MCQ.\n\n**Transfers of non-current assets.** If the investor sells a machine to its associate at a profit, the investor eliminates its share of the profit that is **still unrealised**, after allowing for depreciation already charged by the associate.\n\n**Autumn 2026 Q8:** students eliminated the whole unrealised gain on a machine sold to the associate, or adjusted it against consolidated PPE. Only the parent's **40% share of the remaining unrealised gain**, after depreciation, should have been removed. The adjustment of **Rs. 7.6 million** reduced the investment in the associate and group retained earnings.\n\n**Autumn 2022 Q7:** the adjustment for unrealised profit was made against the investment in the associate when it should have reduced **inventories**, because the associate was the seller.\n\n**Example:** the investor (30%) sells goods to its associate for Rs. 50 million at a 20% margin. The associate still holds them all. URP = 50 × 20% = 10; investor's share = 30% × 10 = **Rs. 3 million**. Dr Share of profit of associate 3; Cr Investment in associate 3.",
+      "source_ids": [
+        "R2",
+        "R21",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Losses, impairment and presentation",
+      "content": "**Losses**\n\n- The investor recognises its share of losses until the carrying amount of its interest reaches **zero**.\n- Further losses are recognised only if the investor has a **legal or constructive obligation**, or has made payments on the associate's behalf. Otherwise they are tracked off the books.\n- When the associate later makes profits, the investor resumes recognising its share only after its share of profits equals the unrecognised losses.\n\n**Impairment**\n\n- After applying the equity method, the investor considers whether there is objective evidence that the net investment is **impaired** (for example significant financial difficulty or a breach of contract by the associate).\n- The **whole carrying amount** is tested as a single asset, because the notional goodwill is not shown separately. Any impairment is recognised in profit or loss and reduces the carrying amount.\n\n**Presentation in consolidated statements**\n\n| Statement | Line |\n|---|---|\n| Statement of financial position | **Investment in associate** (non-current asset), one line |\n| Statement of profit or loss | **Share of profit of associate**, after tax, shown before profit before tax |\n| OCI | **Share of OCI of associate** |\n| Group retained earnings | + Investor % × post-acquisition retained profit − URP − impairment |\n\n**Spring 2024 Q8:** students included only the share of **profit**, not the share of **total comprehensive income**, in the investment in the associate. Post-acquisition OCI (for example a revaluation surplus) must be added too.\n\n**Do not** add the associate's assets and liabilities line by line, or show NCI for it. That is consolidation, used only for subsidiaries.",
+      "source_ids": [
+        "R2",
+        "R13"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Associates in the investor's separate financial statements",
+      "content": "An investor that has subsidiaries prepares **consolidated** statements, where associates are always equity-accounted. In its **separate** financial statements (IAS 27), it can account for investments in associates in one of **three** ways:\n\n| Option | Measurement | Dividends |\n|---|---|---|\n| **At cost** | Cost less impairment | Income in profit or loss |\n| **In accordance with IFRS 9** | Fair value (FVTPL, or FVOCI if elected for equity) | Income in profit or loss |\n| **Equity method** (IAS 28) | As in S2 | Reduce the carrying amount |\n\nThe same option must be used for each **category** of investment.\n\n**An investor with no subsidiaries** does not prepare consolidated statements. It must use the **equity method** in its own (individual) financial statements, unless an exemption applies.\n\n**Autumn 2025 Q3 (8 marks):** only **15%** passed and **41%** scored nothing. Students were unaware of the three alternatives for an associate in **separate** statements. The examiners noted that a clear explanation of the equity method alone, with correct figures, would have earned more than a pass. Common errors were giving only calculations without discussion, and not apportioning the profit for the 10 months held.\n\n**Exam approach for a 'discuss the alternatives' question**\n\n1. Name each option and the standard (IAS 27, IFRS 9, IAS 28).\n2. Give the measurement basis and where gains and dividends are recognised.\n3. Calculate the carrying amount and income for each option.\n4. Conclude briefly (for example, the equity method best reflects the investor's share of performance).",
+      "source_ids": [
+        "R2",
+        "R17"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Associates in exam questions: a step-by-step approach",
+      "content": "Associates usually appear as **part of a consolidation question**, alongside one subsidiary (A.1), or as a short calculation (A.2).\n\n**Step-by-step for the consolidated SOFP**\n\n1. **Cost** of investment, including deferred consideration at present value if any.\n2. **Share of post-acquisition change** in the associate's reserves (retained earnings and OCI), time-apportioned for a mid-year acquisition.\n3. **Less:** investor's share of URP (downstream: against the investment; upstream: against inventory).\n4. **Less:** impairment to date.\n5. Show the result as **investment in associate**, and add the share of post-acquisition profit (less URP and impairment) to **group retained earnings**.\n\n**Step-by-step for the consolidated SOPL**\n\n1. Investor % × associate's profit after tax × months/12.\n2. Less the investor's share of URP arising in the year, and any impairment for the year.\n3. Show on one line: **share of profit of associate**.\n4. Remove any dividend income from the associate.\n\n**Examiners' warnings**\n\n- **Spring 2026 Q8:** the associate's full-year profit was taken instead of apportioning from the acquisition date.\n- **Autumn 2019 Q6(b):** only the share of profit **for the year** was added, instead of the share of **post-acquisition** profit to date.\n- **Autumn 2021 Q5:** the associate was initially recognised at fair value instead of **cost**.\n\n**Common mix-up:** an associate's dividend is not income in group accounts, but it **is** income in separate statements if the cost or IFRS 9 option is used.",
+      "source_ids": [
+        "R20",
+        "R19",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Associate",
+      "definition": "An entity over which the investor has significant influence and which is not a subsidiary or joint venture."
+    },
+    {
+      "term": "Significant influence",
+      "definition": "The power to participate in the financial and operating policy decisions of an investee, without control or joint control."
+    },
+    {
+      "term": "Equity method",
+      "definition": "Initial recognition at cost, adjusted for the investor's share of post-acquisition profit, OCI and dividends."
+    },
+    {
+      "term": "Downstream transaction",
+      "definition": "A sale from the investor to its associate."
+    },
+    {
+      "term": "Upstream transaction",
+      "definition": "A sale from the associate to the investor."
+    },
+    {
+      "term": "Notional goodwill",
+      "definition": "The excess of cost over the investor's share of the associate's net fair value, included in the carrying amount."
+    },
+    {
+      "term": "Separate financial statements",
+      "definition": "An investor's own statements in which investments in subsidiaries and associates are at cost, under IFRS 9 or by the equity method."
+    },
+    {
+      "term": "Share of profit of associate",
+      "definition": "The investor's percentage of the associate's post-acquisition profit after tax, adjusted for URP and impairment."
+    },
+    {
+      "term": "20% presumption",
+      "definition": "A holding of 20% or more is presumed to give significant influence unless clearly shown otherwise."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Carrying amount of investment in associate",
+      "content": "Cost\n+ Investor % × post-acquisition profit (time-apportioned)\n+ Investor % × post-acquisition OCI\n− Dividends received\n− Investor % × URP\n− Impairment",
+      "when_to_use": "A.2 calculations and consolidated SOFP."
+    },
+    {
+      "name": "Share of profit in SOPL",
+      "content": "Investor % × associate's PAT × months held/12 − investor % × URP − impairment for the year",
+      "when_to_use": "Consolidated SOPL."
+    },
+    {
+      "name": "URP with an associate",
+      "content": "URP = goods held × margin (or × mark-up ÷ (100 + mark-up))\nAdjustment = investor % × URP\nDownstream: Cr Investment in associate\nUpstream: Cr Inventory",
+      "when_to_use": "Transactions with associates."
+    },
+    {
+      "name": "Separate FS options (IAS 27)",
+      "content": "Cost | IFRS 9 (fair value) | Equity method — same option for each category",
+      "when_to_use": "Investor's own statements."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Rehan Limited bought 30% of Saima Limited on 1 January 2025 for Rs. 450 million, giving significant influence. Saima's profit after tax was Rs. 200 million in 2025 and Rs. 240 million in 2026. Saima paid a dividend of Rs. 100 million in 2026.\nCalculate the carrying amount of the investment at 31 December 2026 under the equity method, and give the 2026 journal entries.",
+      "solution_steps": [
+        "Share of profit 2025 = 30% × 200 = 60; share of profit 2026 = 30% × 240 = 72.",
+        "Dividend received 2026 = 30% × 100 = 30.",
+        "Carrying amount = 450 + 60 + 72 − 30 = Rs. 552 million.",
+        "2026 journals: Dr Investment in associate 72; Cr Share of profit of associate 72. Dr Cash 30; Cr Investment in associate 30.",
+        "Second check: 450 + 30% × (200 + 240 − 100) = 450 + 102 = 552 ✓."
+      ],
+      "final_answer": "Carrying amount Rs. 552 million at 31 December 2026; share of profit in 2026 Rs. 72 million.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "On 1 March 2026 Tariq Limited bought 25% of Umar Limited for Rs. 300 million, with transaction costs of Rs. 6 million, giving significant influence. Umar's 2026 profit after tax was Rs. 180 million, accruing evenly. After acquisition, Umar recorded a revaluation surplus of Rs. 40 million in OCI and paid a dividend of Rs. 60 million in December. In November, Tariq sold goods to Umar for Rs. 80 million at a mark-up of 25% on cost; Umar still holds 40% of them.\nCalculate the share of profit, share of OCI and the carrying amount at 31 December 2026, with journal entries.",
+      "solution_steps": [
+        "Cost = 300 + 6 = 306 (transaction costs are part of cost under the equity method).",
+        "Share of profit before URP = 25% × 180 × 10/12 = 37.5.",
+        "URP (downstream) = 80 × 40% × 25/125 = 6.4; investor's share = 25% × 6.4 = 1.6. Share of profit = 37.5 − 1.6 = 35.9.",
+        "Share of OCI = 25% × 40 = 10. Dividend received = 25% × 60 = 15.",
+        "Carrying amount = 306 + 35.9 + 10 − 15 = Rs. 336.9 million.",
+        "Journals: Dr Investment 37.5; Cr Share of profit 37.5. Dr Share of profit 1.6; Cr Investment 1.6. Dr Investment 10; Cr OCI 10. Dr Cash 15; Cr Investment 15.",
+        "Second check: 306 + 37.5 − 1.6 + 10 − 15 = 336.9 ✓."
+      ],
+      "final_answer": "Share of profit Rs. 35.9 million; share of OCI Rs. 10 million; carrying amount Rs. 336.9 million.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "On 1 April 2026 Zain Limited bought 2 million shares (20%) of Kiran Limited at Rs. 60 each. Kiran's other 80% is held by one shareholder, who has refused Zain a board seat and ignores its views. Zain nevertheless used the equity method: it recorded a share of profit of Rs. 11.25 million (20% × Kiran's 2026 profit of Rs. 75 million × 9/12) and credited the investment with a dividend of Rs. 5 per share received on 30 September. Kiran's share price at 31 December 2026 was Rs. 68. Zain has not made the FVOCI election.\nExplain the correct treatment and give the correcting entries, and state how the answer would differ if Zain had elected FVOCI.",
+      "solution_steps": [
+        "Significant influence: 20% creates a presumption, but here it is clearly rebutted — no board seat, views ignored, a controlling shareholder. Kiran is not an associate; the shares are an equity investment under IFRS 9.",
+        "Without the FVOCI election, equity investments are at FVTPL; dividends are income.",
+        "As recorded: 120 + 11.25 − 10 (dividend 2m × 5) = 121.25. Correct carrying amount: 2m × 68 = 136.",
+        "Correcting entries: (1) Dr Share of profit of associate 11.25; Cr Investment 11.25 (reverse). (2) Dr Investment 10; Cr Dividend income 10. (3) Dr Investment 16; Cr Fair value gain (P/L) 16 (136 − 120).",
+        "Check: 121.25 − 11.25 + 10 + 16 = 136 ✓. Effect on 2026 profit: −11.25 + 10 + 16 = +14.75.",
+        "If FVOCI had been elected at initial recognition: entry (3) would credit OCI (FVOCI reserve) with 16; dividend income of 10 still goes to profit or loss.",
+        "Reclassify the investment from 'investment in associate' to 'long-term investments at fair value'."
+      ],
+      "final_answer": "Not an associate: measure at fair value Rs. 136 million; reverse the share of profit (Rs. 11.25m), recognise dividend income Rs. 10m and a fair value gain of Rs. 16m in profit or loss (or OCI if FVOCI elected).",
+      "section_id": "S1"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Recognising dividends from an associate as income in consolidated statements.",
+      "correct_way": "Deduct them from the carrying amount of the investment."
+    },
+    {
+      "mistake": "Taking the associate's full-year profit after a mid-year acquisition.",
+      "correct_way": "Time-apportion from the date significant influence was obtained."
+    },
+    {
+      "mistake": "Eliminating 100% of URP or cancelling balances with an associate.",
+      "correct_way": "Remove only the investor's share of URP; do not cancel receivables and payables."
+    },
+    {
+      "mistake": "Including only the share of profit, not OCI.",
+      "correct_way": "Add the share of post-acquisition OCI (total comprehensive income) to the investment."
+    },
+    {
+      "mistake": "Assuming 20% always means an associate.",
+      "correct_way": "Check the facts: the presumption can be rebutted."
+    },
+    {
+      "mistake": "Forgetting the options in separate statements.",
+      "correct_way": "Cost, IFRS 9 or equity method (IAS 27), applied by category."
+    }
+  ],
+  "exam_tips": [
+    "State the significant influence conclusion with reasons before calculating.",
+    "Use a carrying-amount working with each line labelled; it earns marks even if one figure is wrong.",
+    "Decide upstream or downstream first, then where the URP adjustment goes.",
+    "In discussion questions on separate statements, name all three options and quantify each."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A holding of 25% of the voting shares of an entity is:",
+      "options": [
+        "Presumed to give significant influence unless clearly shown otherwise",
+        "Presumed to give absolute control unless clearly shown otherwise",
+        "Presumed to give zero influence unless clearly shown otherwise",
+        "Presumed to give joint control unless clearly shown otherwise"
+      ],
+      "answer": 0,
+      "explanation": "IAS 28 presumes significant influence at 20% or more, but the presumption can be rebutted.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Under the equity method, a dividend received from an associate is:",
+      "options": [
+        "Recognised directly as investment income inside profit or loss",
+        "Credited completely to other comprehensive income reserves",
+        "Deducted directly from the carrying amount of the investment",
+        "Ignored entirely without any journal entries or disclosure"
+      ],
+      "answer": 2,
+      "explanation": "The dividend is a return of part of the investment already recognised through the share of profit.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "In the consolidated statement of financial position, an associate is shown as:",
+      "options": [
+        "Its assets and liabilities added line by line",
+        "A single line, investment in associate",
+        "Non-controlling interest",
+        "A current asset"
+      ],
+      "answer": 1,
+      "explanation": "The equity method gives one line; line-by-line addition is for subsidiaries.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which is evidence of significant influence?",
+      "options": [
+        "Holding 10% of shares with no other involvement",
+        "Being a major customer of the investee only",
+        "Holding a bond issued by the investee",
+        "Representation on the investee's board of directors"
+      ],
+      "answer": 3,
+      "explanation": "Board representation is a listed indicator. The other items do not, on their own, show participation in policy decisions.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An investor bought 40% of an associate on 1 July for Rs. 500 million. The associate's profit for the calendar year was Rs. 150 million, accruing evenly, and it paid no dividend. The carrying amount at 31 December is:",
+      "options": [
+        "Rs. 560 million",
+        "Rs. 530 million",
+        "Rs. 650 million",
+        "Rs. 575 million"
+      ],
+      "answer": 1,
+      "explanation": "Share of profit = 40% × 150 × 6/12 = 30; 500 + 30 = 530. Rs. 560 million uses a full year.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "An investor (30%) sold goods to its associate for Rs. 40 million at a 25% margin on sales. The associate holds all of them at year end. The adjustment is:",
+      "options": [
+        "Reduce the share of profit and the investment by Rs. 3 million",
+        "Reduce the share of profit and the investment by Rs. 12 million",
+        "Reduce the share of profit and the investment by Rs. 10 million",
+        "Reduce the share of profit and the investment by Rs. 4 million"
+      ],
+      "answer": 0,
+      "explanation": "URP = 40 × 25% = 10; investor's share = 30% × 10 = 3; downstream, so against the investment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Goods were sold by an associate to the investor (upstream). The investor's share of URP is credited to:",
+      "options": [
+        "Investment in associate",
+        "Revenue",
+        "Share capital",
+        "Inventory"
+      ],
+      "answer": 3,
+      "explanation": "In an upstream sale the goods are in the investor's inventory, so the adjustment reduces inventory.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "In its separate financial statements, a parent may account for an investment in an associate:",
+      "options": [
+        "Only at historical cost without any other valuation models allowed",
+        "At cost, in accordance with IFRS 9, or using the equity method",
+        "Only by the equity method without any alternative treatments",
+        "Only at fair value through OCI without any historical cost options"
+      ],
+      "answer": 1,
+      "explanation": "IAS 27 allows these three options, applied consistently for each category.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The carrying amount of an investment in an associate is Rs. 20 million. The investor's share of the associate's loss for the year is Rs. 26 million. The investor has no obligation to fund losses. The loss recognised is:",
+      "options": [
+        "Rs. 26 million",
+        "Nil",
+        "Rs. 20 million",
+        "Rs. 6 million"
+      ],
+      "answer": 2,
+      "explanation": "Losses are recognised until the carrying amount reaches zero; the remaining Rs. 6 million is unrecognised.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "An investor (40%) sold a machine with a carrying amount of Rs. 60 million to its associate for Rs. 80 million on 1 January. Remaining life 5 years. At 31 December, the adjustment to the investment is:",
+      "options": [
+        "Rs. 8.0 million",
+        "Rs. 16.0 million",
+        "Rs. 20.0 million",
+        "Rs. 6.4 million"
+      ],
+      "answer": 3,
+      "explanation": "Unrealised gain at year end = 20 − 20 ÷ 5 = 16; investor's 40% share = 6.4.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "An investor paid Rs. 260 million for 30% of an entity whose identifiable net assets had a fair value of Rs. 800 million. How is the difference treated?",
+      "options": [
+        "Recognised as separate goodwill in the consolidated SOFP",
+        "Expensed immediately",
+        "Included in the carrying amount of the investment as notional goodwill",
+        "Recognised as a gain"
+      ],
+      "answer": 2,
+      "explanation": "Share of net assets = 240; the Rs. 20 million excess is notional goodwill within the investment, not shown separately.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "An associate was acquired on 1 January 2024 when its retained earnings were Rs. 100 million. At 31 December 2026 they are Rs. 280 million. The investor holds 25%. The amount added to group retained earnings at 31 December 2026 is:",
+      "options": [
+        "Rs. 45 million",
+        "Rs. 70 million",
+        "Rs. 25 million",
+        "Rs. 180 million"
+      ],
+      "answer": 0,
+      "explanation": "Post-acquisition increase = 180; 25% × 180 = 45. Rs. 70 million wrongly uses total retained earnings.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain what is meant by significant influence and list four indicators of it under IAS 28.",
+      "model_answer": "1. **Significant influence** is the power to participate in the financial and operating policy decisions of the investee, but not to control or jointly control them.\n2. A holding of **20% or more** of voting power is presumed to give significant influence, unless clearly shown otherwise; below 20% the opposite is presumed.\n3. **Indicators (any four):** representation on the board of directors;\n4. participation in policy-making, including decisions on dividends; material transactions between investor and investee;\n5. interchange of managerial personnel; provision of essential technical information.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "20% presumption",
+          "marks": 1
+        },
+        {
+          "point": "Board representation",
+          "marks": 1
+        },
+        {
+          "point": "Policy participation / material transactions",
+          "marks": 1
+        },
+        {
+          "point": "Personnel interchange / technical information",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "On 1 March 2026 Nadia Limited (which has subsidiaries) bought 25% of Faiz Limited for Rs. 200 million, gaining significant influence. Faiz's 2026 profit was Rs. 96 million, accruing evenly, and it paid a dividend of Rs. 40 million in October. The fair value of Nadia's holding at 31 December 2026 was Rs. 230 million.\nDiscuss the options available in Nadia's separate financial statements and show the carrying amount and 2026 income under each.",
+      "model_answer": "1. IAS 27 allows **three** options in separate statements, applied by category.\n2. **Cost:** carrying amount **Rs. 200 million** (less any impairment).\n3. Under cost, the dividend of 25% × 40 = **Rs. 10 million** is income.\n4. **IFRS 9 at FVTPL:** carrying amount **Rs. 230 million**; fair value gain **Rs. 30 million** and dividend Rs. 10 million in profit or loss.\n5. If **FVOCI** is elected: the Rs. 30 million gain goes to OCI; the dividend is still income.\n6. **Equity method:** share of profit = 25% × 96 × 10/12 = **Rs. 20 million**.\n7. Carrying amount = 200 + 20 − 10 = **Rs. 210 million**; the dividend is not income.\n8. In the **consolidated** statements Nadia must use the equity method (Rs. 210 million).",
+      "marking_points": [
+        {
+          "point": "Three options named",
+          "marks": 1
+        },
+        {
+          "point": "Cost carrying amount",
+          "marks": 1
+        },
+        {
+          "point": "Cost dividend income",
+          "marks": 1
+        },
+        {
+          "point": "FVTPL amounts",
+          "marks": 1
+        },
+        {
+          "point": "FVOCI variation",
+          "marks": 1
+        },
+        {
+          "point": "Equity share of profit",
+          "marks": 1
+        },
+        {
+          "point": "Equity carrying amount",
+          "marks": 1
+        },
+        {
+          "point": "Consolidated statements note",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Ali Limited acquired 40% of Bina Limited on 1 October 2025 for Rs. 400 million. Bina's retained earnings were Rs. 300 million at 1 January 2025; its profit was Rs. 120 million in 2025 and Rs. 150 million in 2026, accruing evenly; no dividends. On 1 July 2026, Bina sold goods to Ali for Rs. 30 million at a 20% mark-up on cost; Ali still holds them all. Impairment of the investment at 31 December 2026: Rs. 12 million.\nCalculate the investment in associate at 31 December 2026 and the share of profit for 2026.",
+      "model_answer": "1. Post-acquisition profit: 2025 = 120 × 3/12 = **30**; 2026 = **150**. Total = 180.\n2. Share of post-acquisition profit = 40% × 180 = **72**.\n3. URP (upstream) = 30 × 20/120 = 5; Ali's share = 40% × 5 = **2**, credited to **inventory**.\n4. Investment = 400 + 72 − 12 = **Rs. 460 million** (the upstream URP reduces inventory, not the investment).\n5. Share of profit for 2026 = 40% × 150 − 2 (URP) − 12 (impairment) = **Rs. 46 million**.\n6. Group retained earnings include 72 − 2 − 12 = **58** from Bina.",
+      "marking_points": [
+        {
+          "point": "Post-acquisition profit",
+          "marks": 1
+        },
+        {
+          "point": "Share 72",
+          "marks": 1
+        },
+        {
+          "point": "Upstream URP to inventory",
+          "marks": 1
+        },
+        {
+          "point": "Investment Rs. 460m",
+          "marks": 1
+        },
+        {
+          "point": "Share of profit Rs. 46m",
+          "marks": 1
+        },
+        {
+          "point": "Retained earnings effect",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "When is an investment an associate?",
+    "Can a 20% holding not be an associate?",
+    "Why don't dividends from an associate count as income?",
+    "How do I treat URP with an associate?",
+    "What's the difference between upstream and downstream?",
+    "What happens if the associate makes big losses?",
+    "What options do I have in separate financial statements?",
+    "Do I cancel balances with an associate?",
+    "How do I include an associate in group retained earnings?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 19,
+      "what_was_tested": "Consolidated SOFP including an associate: parent's 40% share of unrealised gain on a machine sold to the associate, after depreciation (Rs. 7.6m), against investment and retained earnings (also see T03); 42% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 17,
+      "what_was_tested": "Consolidated SOPL including an associate acquired in the year: share of profit time-apportioned from acquisition date (also see T04); 42% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Discuss the alternatives in the investor's separate statements for an associate (cost, IFRS 9, equity method), with amounts; time-apportionment for 10 months; URP on sales to associate; 15% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q2",
+      "marks": 7,
+      "what_was_tested": "Classification options for a 15% equity investment (FVTPL or FVOCI) with amounts, as the non-associate alternative (see T14); 34% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: treatment of inter-company balances and unrealised profit between an investor and an associate",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Correcting entries where an investment was wrongly equity-accounted without significant influence; share of profit reversed for 8 months; 26% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Consolidated SOFP: associate included at share of total comprehensive income, not profit only; 51% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements on URP when a parent sells goods to an associate",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q7",
+      "marks": 18,
+      "what_was_tested": "Consolidated SOFP: URP on associate's sales adjusted against investment instead of inventories; 47% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q3",
+      "marks": 7,
+      "what_was_tested": "Corrections to total assets, liabilities and profit: investment remeasured at fair value, dividend and share of profit wrongly recorded; 14% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q5",
+      "marks": null,
+      "what_was_tested": "Consolidated SOFP: associate initially recognised at fair value instead of cost",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Associate: URP; in part (b) only the share of profit for the year was added instead of post-acquisition profit to date",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "IAS 27 (separate financial statements) is not listed in the CAF 6 knowledge references, but Autumn 2025 Q3 examined the options it allows; it is covered here for that reason.",
+    "The treatment of the upstream URP adjustment against inventory, and downstream against the investment, follows the approach in the examiners' comments (Autumn 2022, Autumn 2026); some texts reduce the investment in both cases.",
+    "Comment-only sessions (Autumn 2021, Autumn 2019): marks are null.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

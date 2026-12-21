@@ -1,0 +1,608 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T18",
+  "order": 18,
+  "section": "C",
+  "title": "Appeals and alternative dispute resolution",
+  "standards": [
+    "Syllabus C.a.7",
+    "Syllabus C.a.8"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "C.a.7 (P2/T2): Describe procedure involved in appeals before various appellate authorities i.e. Commissioner (Appeals), Appellate Tribunal and High Court",
+    "C.a.8 (P2/T2): State provisions of law relating to alternative dispute resolution"
+  ],
+  "summary": "This chapter covers the income tax appeal system – Commissioner (Appeals), Appellate Tribunal (composition, appeals, powers) and references to the High Court – together with time limits, stays of recovery, rectification and alternative dispute resolution, with a planning scenario.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The appeal structure",
+      "content": "A taxpayer who disagrees with an order of a tax officer has a **hierarchy of remedies**:\n\n| Level | Forum | Section | Nature |\n|---|---|---|---|\n| 1 | **Commissioner Inland Revenue (Appeals)** | 127-129 | Facts and law |\n| 2 | **Appellate Tribunal Inland Revenue (ATIR)** | 130-132 | Facts and law; final fact-finding forum |\n| 3 | **High Court** | 133 | Questions of law only (reference) |\n| 4 | Supreme Court / Federal Constitutional Court | Constitution | Leave to appeal on law |\n\nIn addition, **alternative dispute resolution (ADR)** offers a route to settle disputes outside the appellate hierarchy (S6).\n\n**Direct appeal to the Tribunal.** Section 131 allows a taxpayer to **appeal directly** to the Appellate Tribunal against an order of the Officer Inland Revenue or the Commissioner, by exercising the option provided in the law (surrendering the right to appeal before the Commissioner (Appeals)). Spring 2026 examiners noted this option, in addition to the normal route to the Commissioner (Appeals).\n\n**State-owned enterprises.** Section 127(1) in the 2026 text excludes State-Owned Enterprises from appealing to the Commissioner (Appeals); they follow separate dispute mechanisms.\n\n**Recovery during appeal.** Filing an appeal does not automatically stop recovery. The taxpayer may apply for a **stay** of recovery; the Commissioner (Appeals) or Tribunal may grant it for a limited period, often subject to payment of part of the tax.\n\n**Exam approach.** Identify the order appealed, the forum, the time limit and the documents required, then any interim relief.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Appeal to the Commissioner (Appeals)",
+      "content": "**Who may appeal (section 127).** Any person (other than a State-Owned Enterprise) dissatisfied with orders under listed sections, including:\n\n- assessment orders under sections 120(2A), 121 and 122;\n- orders under sections 143 and 144 (non-residents), 162 (recovery from withholding agents), 170 (refunds), 182 (penalties) and others listed.\n\n**Time limit.** The appeal must be filed within **30 days** of:\n\n- the date of service of the **notice of demand**, where the appeal relates to an assessment or penalty; or\n- the date of service of the **order**, in other cases.\n\nThe Commissioner (Appeals) may admit a late appeal if satisfied there was sufficient cause.\n\n**Form and fee.** The appeal is filed in the prescribed form, verified, with the prescribed fee and grounds of appeal.\n\n**Payment of tax.** Tax due on the **returned income** (admitted tax) should be paid before filing.\n\n**Decision (section 129).** After hearing, the Commissioner (Appeals) may **confirm, modify or annul** the order. He may not enhance an assessment without giving the taxpayer an opportunity of being heard. The decision should be made within a specified period.\n\n**Old papers.** The old Autumn 2020 examiners noted that the 30-day period runs from service of the **demand notice** for assessment appeals; the old Spring 2019 paper also tested the 30-day time limit.\n\n**Example.** An amended assessment order is served on 10 March 2027 with a demand notice served on 15 March 2027. The appeal is due by **14 April 2027** (30 days from 15 March).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R4",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Appeal to the Appellate Tribunal",
+      "content": "**Appellate Tribunal Inland Revenue (section 130)** consists of a Chairperson and members – **judicial members** (persons qualified to be, or who have been, judges or senior advocates) and **accountant or technical members** (for example chartered accountants or cost and management accountants with experience, or senior officers of Inland Revenue meeting experience criteria), as set out in the law. Benches hear appeals.\n\nAutumn 2026 Q3(a) asked students to assess whether candidates were eligible to be ATIR members. Examiners reported a pass rate of 11%: students did not compare each candidate with the **statutory requirements**.\n\n**Appeal (section 131).** Where the **taxpayer or the Commissioner** objects to an order of the Commissioner (Appeals), either may appeal to the Tribunal within **30 days** of receipt of the order. The Tribunal may admit late appeals for sufficient cause.\n\n**Procedure**\n\n- appeal in the prescribed form, verified, with the prescribed fee;\n- the other party may file **cross-objections** within a specified period;\n- hearing before a bench.\n\n**Decision (section 132).** The Tribunal may **affirm, modify or annul** the order, or remand the case. Its findings of **fact are final**; only questions of law can go further.\n\n**Stay.** The Tribunal may stay recovery pending decision, for a limited period.\n\n**Example.** The Commissioner (Appeals) annuls an addition of Rs. 4 million on 2 May 2027 (received by the Commissioner on 5 May 2027). The department may appeal to the Tribunal by **4 June 2027**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Reference to the High Court",
+      "content": "**Section 133** provides that within a specified period (90 days in the general rule) of receiving the Tribunal's order, the **taxpayer or the Commissioner** may file a **reference application** to the **High Court** stating a **question of law** arising out of the Tribunal's order.\n\n**Key features**\n\n- Only **questions of law** – not facts – can be referred.\n- The reference is heard by a **bench of not less than two judges**.\n- The High Court decides the question of law and sends its judgment to the Tribunal, which passes orders to dispose of the case in conformity.\n- Court fees and the prescribed form apply.\n\n**Recovery during reference.** The tax is payable as per the Tribunal's order unless the High Court stays recovery.\n\n**Further appeal.** From the High Court, a party may seek leave to appeal to the **Supreme Court** (or the Federal Constitutional Court, under the current constitutional arrangements, where applicable).\n\n**Question of law vs fact**\n\n| Question | Type |\n|---|---|\n| Was rent received Rs. 1.2m or Rs. 1.5m? | Fact |\n| Is a forfeited deposit 'rent' under s15? | Law |\n| Did the taxpayer stay 183 days? | Fact |\n| Is the five-year limit counted from the tax year or financial year? | Law |\n\n**Exam tip.** In a 'describe the appeal procedure' question, write a short paragraph for each level with **who, time limit, powers**.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Recovery, stays and rectification",
+      "content": "**Recovery of tax.** Tax due under an assessment is payable by the date in the notice of demand. If not paid, the Commissioner may use **recovery measures**: attachment of bank accounts, attachment and sale of property, recovery from persons owing money to the taxpayer, and others.\n\n**Stay of recovery.** A taxpayer who has appealed may apply to the Commissioner (Appeals) or the Tribunal for a stay. Stays are typically for a limited period and may require payment of part of the disputed tax.\n\n**Spring 2026 Q3(b)(ii)** asked about remedies against a further amended assessment and the department's **recovery** of tax. Examiners expected: appeal to the Commissioner (Appeals) within 30 days, or direct appeal to the ATIR by surrendering the first appeal, and application for stay of recovery.\n\n**Rectification (section 221).** Where there is a **mistake apparent from the record** (arithmetical error, wrong rate), the officer or appellate authority may rectify it, on its own or on application, within the time allowed. Rectification is quicker than appeal for obvious errors.\n\n**Revision by the Commissioner (section 122A).** The Commissioner may revise an order of a subordinate officer that is erroneous and prejudicial, or on the taxpayer's application, subject to conditions; it is not an appeal remedy but is related.\n\n**Refunds after appeal.** If an appeal succeeds, tax overpaid becomes **refundable**, generally with compensation for delayed refunds where the law provides.\n\n**Example.** A taxpayer whose demand of Rs. 3,000,000 is under appeal may pay Rs. 300,000 and request a stay of the balance until the Commissioner (Appeals) decides.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Alternative dispute resolution",
+      "content": "**Alternative dispute resolution (ADR)** under the Income Tax Ordinance (section 134A) lets a taxpayer seek settlement of a dispute through a **committee** rather than the appellate route. The 2026 text records that section 134A was **substituted in 2026**; students should follow the version prescribed for their exam.\n\n**Typical features of the ADR mechanism**\n\n- The aggrieved person applies to the **FBR** in respect of disputes such as liability to tax, addition, penalty, refund or other specified matters.\n- The FBR appoints a **committee**, usually including an officer of Inland Revenue and independent members (for example a chartered accountant, advocate or retired judge), and the taxpayer may nominate or the FBR may select members from panels.\n- The committee examines the issue, may seek information, and **decides within a fixed period**.\n- The decision is **binding** on the Commissioner if the taxpayer accepts it; the taxpayer withdraws any pending appeal on the issue.\n- If the committee fails to decide in time, the matter returns to the normal appellate process.\n\n**Eligibility.** Cases involving criminal prosecution, fraud or certain categories specified in the law are excluded.\n\n**Old papers.** The old Spring 2024 paper asked whether a taxpayer should agree or disagree with an ADR offer before an Assessment Oversight Committee; the old Spring 2023 examiners asked about eligible cases and committee composition, and noted weak answers.\n\n**Advantages:** speed, lower cost, expert members, binding outcome. **Disadvantages:** limited scope; the taxpayer may have to give up appeals.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7",
+        "R5"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Planning an appeal: a worked scenario",
+      "content": "**Facts.** Faraz's tax year 2023 return (filed 28 September 2023) is amended on 12 January 2027, adding Rs. 6,000,000 of unexplained bank credits. The order and demand notice (tax Rs. 2,500,000) are served on 15 January 2027.\n\n**Step 1 – Validity.** Deemed assessment in FY 2023-24 (ending 30 June 2024); amendment limit 30 June 2029. The order is within time. Check whether a show-cause notice and hearing were given; if not, this is a ground of appeal.\n\n**Step 2 – Forum and time.** Appeal to the **Commissioner (Appeals)** within 30 days of service of the demand notice: by **14 February 2027**. Alternatively, appeal directly to the **ATIR** by surrendering the right of first appeal, within the time allowed.\n\n**Step 3 – Interim relief.** Apply for a **stay of recovery**, offering to pay a portion; pay tax on returned income if outstanding.\n\n**Step 4 – Next levels.** If the Commissioner (Appeals) decides against him, appeal to the **ATIR within 30 days** of receiving the order. If a question of law remains (for example, whether bank credits from a relative's transfer are income), file a **reference to the High Court**.\n\n**Step 5 – ADR option.** If the dispute is mainly factual and Faraz wants a quick settlement, he may apply for **ADR**, accepting that the committee's decision will bind the department and he will withdraw the appeal on that issue.\n\n**Step 6 – Documentation.** Gather bank statements, gift deeds and evidence of the source of credits.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Commissioner (Appeals)",
+      "definition": "First appellate authority for income tax orders (s127)."
+    },
+    {
+      "term": "Appellate Tribunal Inland Revenue",
+      "definition": "Second appellate forum; final on facts (s130-132)."
+    },
+    {
+      "term": "Reference",
+      "definition": "Application to the High Court on a question of law arising from the Tribunal's order (s133)."
+    },
+    {
+      "term": "Demand notice",
+      "definition": "Notice requiring payment of tax due under an assessment; starts the appeal period."
+    },
+    {
+      "term": "Stay of recovery",
+      "definition": "Order suspending recovery of disputed tax pending appeal."
+    },
+    {
+      "term": "Cross-objections",
+      "definition": "Objections filed by the respondent to an appeal before the Tribunal."
+    },
+    {
+      "term": "Alternative dispute resolution",
+      "definition": "Settlement of tax disputes by a committee under s134A."
+    },
+    {
+      "term": "Rectification",
+      "definition": "Correction of a mistake apparent from the record (s221)."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Appeal time limits",
+      "content": "CIR(A): 30 days from demand notice (assessment/penalty) or order; ATIR: 30 days from receipt of CIR(A) order; High Court: reference within the period in s133",
+      "when_to_use": "Appeal questions."
+    },
+    {
+      "name": "Appeal answer structure",
+      "content": "Order → forum → time limit → documents/fee → powers → interim relief → next level",
+      "when_to_use": "Procedure questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "An assessment order is served on 1 April 2027 and the demand notice on 5 April 2027. By when must an appeal to the Commissioner (Appeals) be filed?",
+      "solution_steps": [
+        "For assessment appeals, the 30 days run from service of the demand notice.",
+        "5 April 2027 + 30 days = 5 May 2027.",
+        "Appeal must be filed by 5 May 2027."
+      ],
+      "final_answer": "By 5 May 2027.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Classify as fact or law, and state the forum where it is finally decided: (a) whether a taxpayer's stay in Pakistan was 190 days; (b) whether rent of a building with machinery is income from property.",
+      "solution_steps": [
+        "(a) A question of fact – finally decided by the Appellate Tribunal.",
+        "(b) A question of law on interpretation of s15 and s39 – may be referred to the High Court."
+      ],
+      "final_answer": "(a) fact, final at ATIR; (b) law, may go to the High Court.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Nida's case involves an addition of Rs. 10 million for disallowed expenses. She has appealed to the Commissioner (Appeals). She is offered ADR. Discuss whether she should accept.",
+      "solution_steps": [
+        "ADR may give a faster, expert decision, avoiding long appeals and costs.",
+        "The committee's decision is binding on the department if she accepts it, and she must withdraw her appeal on that issue.",
+        "If the matter involves a clear legal point likely to succeed on appeal, she might prefer appeal to obtain a precedent.",
+        "If the committee fails to decide in time, the appeal route resumes.",
+        "She should check eligibility and the current s134A rules (substituted in 2026)."
+      ],
+      "final_answer": "Accept if speed and settlement matter more than a legal precedent, after checking eligibility under the current s134A.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Counting the CIR(A) appeal period from the assessment order date in assessment cases.",
+      "correct_way": "Count 30 days from service of the demand notice."
+    },
+    {
+      "mistake": "Saying the High Court decides facts.",
+      "correct_way": "Only questions of law are referred to the High Court."
+    },
+    {
+      "mistake": "Forgetting the department can also appeal to the Tribunal.",
+      "correct_way": "Both taxpayer and Commissioner may appeal under s131."
+    },
+    {
+      "mistake": "Assuming appeal stops recovery automatically.",
+      "correct_way": "A stay must be applied for."
+    },
+    {
+      "mistake": "Answering ATIR eligibility questions generally.",
+      "correct_way": "Compare each candidate with the statutory requirements."
+    }
+  ],
+  "exam_tips": [
+    "Use a table of forums, sections, time limits and powers.",
+    "Compute exact dates from service dates.",
+    "Always mention stay of recovery in remedy questions.",
+    "For ADR, cover eligibility, committee, time limit and binding effect."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "An appeal to the Commissioner (Appeals) must be filed within:",
+      "options": [
+        "30 days",
+        "60 days",
+        "90 days",
+        "15 days"
+      ],
+      "answer": 0,
+      "explanation": "s127.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A reference to the High Court is made on:",
+      "options": [
+        "Questions of fact",
+        "Questions of law",
+        "Any issue",
+        "Penalty amounts only"
+      ],
+      "answer": 1,
+      "explanation": "s133.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Findings of fact become final at the level of:",
+      "options": [
+        "Commissioner (Appeals)",
+        "High Court",
+        "Appellate Tribunal",
+        "FBR"
+      ],
+      "answer": 2,
+      "explanation": "s132.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "An appeal to the Tribunal against a CIR(A) order may be filed by:",
+      "options": [
+        "Taxpayer only",
+        "Commissioner only",
+        "FBR only",
+        "Taxpayer or Commissioner"
+      ],
+      "answer": 3,
+      "explanation": "s131.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "For an assessment appeal, the 30 days start from service of the:",
+      "options": [
+        "Demand notice",
+        "Show-cause notice",
+        "Return",
+        "Audit notice"
+      ],
+      "answer": 0,
+      "explanation": "s127(5).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A taxpayer may appeal directly to the Tribunal by:",
+      "options": [
+        "Paying all tax first",
+        "Surrendering the first appeal",
+        "Obtaining FBR approval",
+        "Filing a revised return"
+      ],
+      "answer": 1,
+      "explanation": "Option in s131.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The Commissioner (Appeals) may:",
+      "options": [
+        "Only annul orders",
+        "Only confirm orders",
+        "Confirm, modify or annul",
+        "Refer to the FBR"
+      ],
+      "answer": 2,
+      "explanation": "s129.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Correction of an arithmetic error in an order is done by:",
+      "options": [
+        "Appeal to High Court",
+        "ADR committee",
+        "Reference",
+        "Rectification under s221"
+      ],
+      "answer": 3,
+      "explanation": "s221.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A High Court reference is heard by a bench of at least:",
+      "options": [
+        "Two judges",
+        "One judge",
+        "Three judges",
+        "Five judges"
+      ],
+      "answer": 0,
+      "explanation": "s133.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "If the taxpayer accepts an ADR committee decision, it is:",
+      "options": [
+        "Advisory only",
+        "Binding on the department",
+        "Subject to High Court approval",
+        "Valid for one year"
+      ],
+      "answer": 1,
+      "explanation": "Binding.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Filing an appeal against a demand of tax:",
+      "options": [
+        "Cancels the demand",
+        "Stops recovery automatically",
+        "Does not stop recovery unless stayed",
+        "Doubles default surcharge"
+      ],
+      "answer": 2,
+      "explanation": "Stay needed.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Order of CIR(A) received by department on 10 June 2027. Last date to appeal to ATIR:",
+      "options": [
+        "10 August 2027",
+        "30 June 2027",
+        "9 September 2027",
+        "10 July 2027"
+      ],
+      "answer": 3,
+      "explanation": "30 days.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Describe the appellate forums available to an income tax taxpayer.",
+      "model_answer": "1. Commissioner Inland Revenue (Appeals) – first appeal on facts and law (s127).\n2. Appellate Tribunal Inland Revenue – second appeal; final on facts (s131).\n3. High Court – reference on questions of law (s133).\n4. Supreme Court/Federal Constitutional Court – further appeal by leave on law.",
+      "marking_points": [
+        {
+          "point": "CIR(A)",
+          "marks": 1
+        },
+        {
+          "point": "ATIR",
+          "marks": 1
+        },
+        {
+          "point": "High Court",
+          "marks": 1
+        },
+        {
+          "point": "Apex court",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain the procedure for filing an appeal before the Commissioner (Appeals).",
+      "model_answer": "1. Any person (other than an SOE) aggrieved by listed orders may appeal.\n2. Time: 30 days from service of the demand notice (assessment/penalty) or of the order.\n3. Prescribed form, verification, grounds and fee.\n4. Tax on returned income should be paid; late appeals admitted for sufficient cause.\n5. CIR(A) may confirm, modify or annul after hearing; stay of recovery may be sought.",
+      "marking_points": [
+        {
+          "point": "Who",
+          "marks": 1
+        },
+        {
+          "point": "Time",
+          "marks": 1
+        },
+        {
+          "point": "Form/fee",
+          "marks": 1
+        },
+        {
+          "point": "Tax/late",
+          "marks": 1
+        },
+        {
+          "point": "Powers/stay",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain alternative dispute resolution under the Income Tax Ordinance and its advantages and disadvantages.",
+      "model_answer": "1. A taxpayer applies to the FBR for resolution of specified disputes.\n2. The FBR appoints a committee including an officer and independent members.\n3. The committee decides within a fixed period.\n4. Its decision binds the department if the taxpayer accepts it; pending appeals on the issue are withdrawn.\n5. Advantages: speed, lower cost, expertise, certainty.\n6. Disadvantages: limited eligibility, loss of precedent, appeal rights surrendered on the issue.",
+      "marking_points": [
+        {
+          "point": "Application",
+          "marks": 1
+        },
+        {
+          "point": "Committee",
+          "marks": 1
+        },
+        {
+          "point": "Time",
+          "marks": 1
+        },
+        {
+          "point": "Binding",
+          "marks": 1
+        },
+        {
+          "point": "Advantages",
+          "marks": 1
+        },
+        {
+          "point": "Disadvantages",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Can I appeal if I filed my return late?",
+    "What happens if the Commissioner (Appeals) does not decide in time?",
+    "Can the department appeal to the High Court?",
+    "Is a stay granted automatically if I pay 10%?",
+    "Who can be a member of the Appellate Tribunal?",
+    "Can ADR be used for sales tax disputes?",
+    "Can new evidence be produced at the Tribunal?",
+    "What is the fee for an appeal?",
+    "Do I need a lawyer for the Commissioner (Appeals)?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(a)",
+      "marks": 5,
+      "what_was_tested": "Eligibility of candidates for member of the Appellate Tribunal (Q3 pass rate 11%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(b)(ii)",
+      "marks": 4,
+      "what_was_tested": "Remedies against further amended assessment: CIR(A) and direct appeal to ATIR; recovery (Q3 pass rate 17%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q3(b)",
+      "marks": 5,
+      "what_was_tested": "ADR offer before Assessment Oversight Committee: agree or disagree (Q3 pass rate 19%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q5(a)",
+      "marks": null,
+      "what_was_tested": "ADR eligible cases and committee composition (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q3(a)",
+      "marks": null,
+      "what_was_tested": "Appeal due date from service of demand notice (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Autumn-2020.pdf"
+    },
+    {
+      "session": "Spring 2019",
+      "question_no": "Q4(a)",
+      "marks": null,
+      "what_was_tested": "Appeals within 30 days (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Section 134A (ADR) was substituted in 2026; the new text was not read, so the ADR description reflects general features and must be checked against the current law.",
+    "Section 130 eligibility criteria for Tribunal members and the s133 reference period were not re-read in the 2026 text.",
+    "The 'Assessment Oversight Committee' in the old Spring 2024 paper relates to provisions not re-checked.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

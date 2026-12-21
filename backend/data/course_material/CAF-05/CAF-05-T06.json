@@ -1,0 +1,612 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T06",
+  "order": 6,
+  "section": "A",
+  "title": "Under- and over-absorbed overheads",
+  "standards": [
+    "Over or under-absorbed overheads"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "A.a.3 (P2/T1): Account for over or under-absorbed overheads"
+  ],
+  "summary": "This chapter covers why under- and over-absorption arise, how to calculate them with budgeted and actual activity (including idle time), how to analyse them into expenditure and volume parts, the journal entries and disposal (write-off or pro-rating), departmental calculations, and interpretation for control.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why under- and over-absorption arise",
+      "content": "Overheads are absorbed using a **predetermined rate** (T05):\n\n**Absorbed (applied) overheads = Actual activity × Predetermined OAR**\n\nActual overheads are known only later. The difference is:\n\n| Situation | Name | Effect on profit |\n|---|---|---|\n| Absorbed > Actual | **Over-absorbed** (over-applied) | Too much cost charged; added back to profit |\n| Absorbed < Actual | **Under-absorbed** (under-applied) | Too little cost charged; deducted from profit |\n\nThe syllabus asks students to **account for over- or under-absorbed overheads** (A.a.3).\n\n**Two causes**\n\n1. **Expenditure difference:** actual overhead spending differs from budget (for example a rise in electricity tariffs).\n2. **Activity (volume) difference:** actual hours differ from budgeted hours, so fixed overheads are spread over more or fewer hours than planned.\n\n**Typical events**\n\n- A machine breakdown that cuts production hours → under-absorption (fewer hours absorb fixed costs).\n- An unexpected rent increase → under-absorption.\n- Extra shifts to meet demand, with fixed costs unchanged → over-absorption.\n- Savings on indirect materials → over-absorption.\n\n**Autumn 2022 Q3 (10 marks, 20% pass):** students had to say whether stated events would cause over- or under-absorption, and to work out budgeted and actual fixed overheads. Examiners said many students described the effect on **actual overheads** instead of clearly stating **over or under**; some deducted the prior year's under-absorption from applied overheads instead of adding it.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Calculating the under- or over-absorption",
+      "content": "**Steps**\n\n1. **Budgeted overheads** and **budgeted activity** → OAR. If the question gives budgeted units and hours per unit, budgeted hours = budgeted units × **budgeted** hours per unit.\n2. **Actual activity** = actual units × **actual** hours per unit (or actual hours given).\n3. **Absorbed overheads** = actual activity × OAR.\n4. Compare with **actual overheads incurred**.\n\n**Example:** budgeted overheads Rs. 9,000,000; budgeted labour hours 30,000 → OAR Rs. 300 per hour. Actual hours 32,000; actual overheads Rs. 9,400,000.\n\n- Absorbed = 32,000 hours × Rs. 300 = Rs. 9,600,000.\n- Over-absorbed = Rs. 9,600,000 − Rs. 9,400,000 = **Rs. 200,000**.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q4 (5 marks, 67% pass):** budgeted overheads were not calculated though explicitly required; **budgeted** overheads were compared with actual instead of **applied** overheads; actual hours per unit were used with budgeted units (and vice versa); wrong account titles or reversed entries for under-applied overheads.\n- **Autumn 2025 Q1 (6 marks, 10% pass):** budgeted overheads were treated as applied; separate rates were calculated for each product; overheads were applied on units instead of direct labour hours; **idle labour hours** were ignored; full journal entries for the whole process wasted time.\n\n**Idle time.** If the absorption basis is labour hours, only **productive** hours absorb overheads. Paid idle hours do not, which adds to under-absorption.",
+      "source_ids": [
+        "R11",
+        "R9"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Analysing the difference",
+      "content": "Splitting the difference into its causes helps managers act.\n\n**When the OAR includes fixed and variable parts**\n\n| Part | Calculation |\n|---|---|\n| Fixed overhead **expenditure** | Budgeted fixed − Actual fixed |\n| Variable overhead **expenditure** | (Actual hours × Budgeted variable rate) − Actual variable |\n| Fixed overhead **volume** | (Actual hours − Budgeted hours) × Fixed OAR |\n\nVariable overheads absorbed rise and fall with hours, so they cause no volume difference.\n\n**Example:** budgeted fixed overheads Rs. 6,000,000; variable Rs. 150 per hour; budgeted hours 40,000. Fixed OAR = Rs. 150 per hour; total OAR Rs. 300 per hour. Actual: 36,000 hours; fixed Rs. 6,200,000; variable Rs. 5,580,000.\n\n- Absorbed = 36,000 hours × Rs. 300 = Rs. 10,800,000; actual = Rs. 11,780,000; **under-absorbed Rs. 980,000**.\n- Fixed expenditure: Rs. 6,000,000 − Rs. 6,200,000 = Rs. 200,000 adverse.\n- Variable expenditure: 36,000 hours × Rs. 150 − Rs. 5,580,000 = Rs. 5,400,000 − Rs. 5,580,000 = Rs. 180,000 adverse.\n- Volume: (36,000 hours − 40,000 hours) × Rs. 150 = Rs. 600,000 adverse.\n- Total: Rs. 200,000 + Rs. 180,000 + Rs. 600,000 = Rs. 980,000 ✓.\n\nThis links to fixed overhead variances in standard costing (T13), where activity is measured in **standard hours for actual output**.\n\n**Working backwards.** Some questions give the under-absorbed amount and ask for actual or budgeted overheads: Actual = Absorbed + Under-absorbed (or − Over-absorbed).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Accounting entries and disposal",
+      "content": "**Ledger accounts used**\n\n- **Factory overhead control** (actual overheads debited as incurred).\n- **Factory overhead applied** (credited when overheads are absorbed into WIP), or a single control account receiving both.\n\n**Entries**\n\n| Event | Debit | Credit |\n|---|---|---|\n| Actual overheads incurred | Factory overhead control | Payables / Cash / Accumulated depreciation |\n| Overheads absorbed into jobs | Work-in-process | Factory overhead applied (or control) |\n| Close applied to control | Factory overhead applied | Factory overhead control |\n| Under-absorbed balance | Cost of goods sold (or under/over-absorbed overheads, then P&L) | Factory overhead control |\n| Over-absorbed balance | Factory overhead control | Cost of goods sold (or P&L) |\n\n**Disposal of the balance**\n\n- **Immaterial:** charge or credit the whole amount to **cost of goods sold** (or profit or loss) for the period.\n- **Material:** **pro-rate** between WIP, finished goods and cost of goods sold in proportion to the overheads absorbed in each, so inventories are measured at (approximately) actual cost.\n- **Interim periods:** seasonal differences may be carried forward in the statement of financial position, expecting them to reverse by year end.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q4:** wrong account titles, or debits and credits reversed, when recording under-applied overheads.\n- **Spring 2021 Q5:** over- or under-absorption was found by comparing total department costs with the overheads absorbed by the products, instead of comparing each department's actual and absorbed amounts.",
+      "source_ids": [
+        "R11",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Departmental and machine-based calculations",
+      "content": "In factories with several production departments, under- or over-absorption is calculated **for each department**, using that department's OAR and actual activity.\n\n**Layout**\n\n| | Machining | Assembly |\n|---|---|---|\n| OAR | Rs. per machine hour | Rs. per labour hour |\n| Actual activity | Actual machine hours | Actual labour hours |\n| Absorbed | Activity × OAR | Activity × OAR |\n| Actual overheads (after re-apportionment) | Rs. | Rs. |\n| Under/(over) | Actual − Absorbed | Actual − Absorbed |\n\n**Points to watch**\n\n- Actual overheads of **service departments** must be re-apportioned to production departments **before** comparison, using the same method as for budgets.\n- Use the absorption basis of each department (machine hours in one, labour hours in another).\n- Under-absorption in one department can be offset by over-absorption in another in the total, but each should be explained separately.\n\n**Seasonal businesses.** A sugar mill or ice-cream maker may under-absorb in quiet months and over-absorb in busy months; using one annual OAR keeps unit costs stable through the year.\n\n**Effect on unit costs.** A department persistently under-absorbing suggests the OAR is too low (budgeted overheads too low or activity budgeted too high). Product prices based on that OAR may be too low.\n\n**Marginal costing link (T09).** Under marginal costing only variable overheads are absorbed; fixed overheads are period costs, so the volume part of under- or over-absorption does not arise. This is one reason profits differ between the two methods.",
+      "source_ids": [
+        "R7",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Interpreting and controlling",
+      "content": "**What under- or over-absorption tells managers**\n\n| Finding | Possible meaning | Possible action |\n|---|---|---|\n| Large adverse expenditure part | Spending out of control, price rises | Review purchasing, budgets |\n| Large adverse volume part | Idle capacity, breakdowns, low demand | Improve scheduling, maintenance, sales effort |\n| Persistent over-absorption | Budgets too cautious; OAR too high | Revise OAR; review pricing |\n| Seasonal pattern | Activity varies through the year | Use an annual OAR; carry interim balances |\n\n**Setting a good OAR**\n\n- Budget overheads realistically, separating fixed and variable parts.\n- Use **normal capacity**, not maximum or abnormally low activity.\n- Choose the absorption basis that reflects how overheads are caused (T05).\n- Review rates when methods or capacity change.\n\n**Inventory valuation.** Fixed production overheads are included in inventory based on **normal capacity**. Unabsorbed overheads from abnormally low production are **expensed** in the period, not added to inventory.\n\n**Exam technique**\n\n- State clearly **\"under-absorbed\"** or **\"over-absorbed\"** with the amount.\n- Show budgeted overheads, OAR, absorbed overheads and actual overheads as separate lines.\n- Prepare only the journal entries asked for; examiners noted time wasted on unrequired entries (Autumn 2025 Q1).\n\n**Worked interpretation.** Suppose a department shows under-absorption of Rs. 980,000, of which Rs. 600,000 is volume. Spending was only slightly above budget; the main issue is 4,000 unused hours. Managers should ask whether demand fell, whether machines broke down, or whether the budget assumed unrealistic activity. If low activity is expected to continue, the OAR for next year should be based on a lower normal level, and prices reviewed so that fixed costs are still recovered.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Absorbed overheads",
+      "definition": "Actual activity multiplied by the predetermined overhead rate."
+    },
+    {
+      "term": "Under-absorbed overheads",
+      "definition": "The amount by which actual overheads exceed absorbed overheads."
+    },
+    {
+      "term": "Over-absorbed overheads",
+      "definition": "The amount by which absorbed overheads exceed actual overheads."
+    },
+    {
+      "term": "Expenditure difference",
+      "definition": "The part of under- or over-absorption caused by spending differing from budget."
+    },
+    {
+      "term": "Volume difference",
+      "definition": "The part caused by actual activity differing from budgeted activity, applied to the fixed rate."
+    },
+    {
+      "term": "Factory overhead control account",
+      "definition": "The ledger account that collects actual production overheads."
+    },
+    {
+      "term": "Pro-rating",
+      "definition": "Sharing a material under- or over-absorption between WIP, finished goods and cost of goods sold."
+    },
+    {
+      "term": "Normal capacity",
+      "definition": "The production expected on average over a number of periods under normal circumstances."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Absorbed overheads",
+      "content": "Absorbed = Actual activity × Predetermined OAR",
+      "when_to_use": "All questions."
+    },
+    {
+      "name": "Under/over absorption",
+      "content": "Difference = Actual overheads − Absorbed overheads (positive = under)",
+      "when_to_use": "All questions."
+    },
+    {
+      "name": "Analysis",
+      "content": "Expenditure = Budgeted − Actual (fixed); Actual hours × std variable rate − Actual (variable)\nVolume = (Actual hours − Budgeted hours) × Fixed OAR",
+      "when_to_use": "Explaining the difference."
+    },
+    {
+      "name": "Pro-rating",
+      "content": "Share = Difference × Overheads absorbed in the account ÷ Total overheads absorbed",
+      "when_to_use": "Material differences."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Zubair Textiles Limited budgeted production overheads of Rs. 9,000,000 and 30,000 direct labour hours for 2026. Actual labour hours were 32,000 and actual overheads Rs. 9,400,000.\nCalculate the under- or over-absorption and give the journal entry to close it to cost of goods sold.",
+      "solution_steps": [
+        "OAR = Rs. 9,000,000 ÷ 30,000 hours = Rs. 300 per labour hour.",
+        "Absorbed = 32,000 hours × Rs. 300 = Rs. 9,600,000.",
+        "Actual = Rs. 9,400,000, so over-absorbed = Rs. 9,600,000 − Rs. 9,400,000 = Rs. 200,000.",
+        "Journal: Dr Factory overhead control Rs. 200,000; Cr Cost of goods sold Rs. 200,000."
+      ],
+      "final_answer": "Over-absorbed by Rs. 200,000, credited to cost of goods sold.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Karim Castings Limited budgets fixed overheads of Rs. 6,000,000 and variable overheads of Rs. 150 per machine hour for 40,000 machine hours. Actual results: 36,000 machine hours; fixed overheads Rs. 6,200,000; variable overheads Rs. 5,580,000.\nCalculate the under- or over-absorption and analyse it into expenditure and volume parts.",
+      "solution_steps": [
+        "OAR = (Rs. 6,000,000 + 40,000 hours × Rs. 150) ÷ 40,000 hours = Rs. 12,000,000 ÷ 40,000 hours = Rs. 300 per hour (fixed Rs. 150, variable Rs. 150).",
+        "Absorbed = 36,000 hours × Rs. 300 = Rs. 10,800,000.",
+        "Actual = Rs. 6,200,000 + Rs. 5,580,000 = Rs. 11,780,000; under-absorbed = Rs. 980,000.",
+        "Fixed expenditure: Rs. 6,000,000 − Rs. 6,200,000 = Rs. 200,000 adverse.",
+        "Variable expenditure: 36,000 hours × Rs. 150 = Rs. 5,400,000 allowed, less Rs. 5,580,000 actual = Rs. 180,000 adverse.",
+        "Volume: (36,000 hours − 40,000 hours) × Rs. 150 = Rs. 600,000 adverse.",
+        "Check: Rs. 200,000 + Rs. 180,000 + Rs. 600,000 = Rs. 980,000 ✓."
+      ],
+      "final_answer": "Under-absorbed Rs. 980,000: expenditure Rs. 380,000 and volume Rs. 600,000, all adverse.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Tariq Furniture Limited uses job costing. In 2026, overheads were absorbed at Rs. 400 per labour hour. Productive hours were 30,000. Actual overheads were Rs. 12,900,000. At the year end, absorbed overheads are held in: WIP Rs. 1,200,000; finished goods Rs. 1,800,000; cost of goods sold Rs. 9,000,000. The difference is considered material.\n(a) Calculate the under- or over-absorption.\n(b) Pro-rate it and give the journal entry.",
+      "solution_steps": [
+        "(a) Absorbed = 30,000 hours × Rs. 400 = Rs. 12,000,000 (check: Rs. 1,200,000 + Rs. 1,800,000 + Rs. 9,000,000 = Rs. 12,000,000 ✓).",
+        "Under-absorbed = Rs. 12,900,000 − Rs. 12,000,000 = Rs. 900,000 (7.5% of absorbed overheads).",
+        "(b) WIP: Rs. 900,000 × Rs. 1,200,000 ÷ Rs. 12,000,000 = Rs. 90,000.",
+        "Finished goods: Rs. 900,000 × Rs. 1,800,000 ÷ Rs. 12,000,000 = Rs. 135,000.",
+        "Cost of goods sold: Rs. 900,000 × Rs. 9,000,000 ÷ Rs. 12,000,000 = Rs. 675,000.",
+        "Journal: Dr WIP Rs. 90,000; Dr Finished goods Rs. 135,000; Dr Cost of goods sold Rs. 675,000; Cr Factory overhead control Rs. 900,000.",
+        "Effect: profit falls by Rs. 675,000 this year; Rs. 225,000 stays in inventory and is expensed when the goods are sold."
+      ],
+      "final_answer": "Under-absorbed Rs. 900,000, split Rs. 90,000 / Rs. 135,000 / Rs. 675,000.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Comparing budgeted overheads with actual overheads.",
+      "correct_way": "Compare absorbed (applied) overheads with actual overheads."
+    },
+    {
+      "mistake": "Mixing budgeted and actual hours per unit.",
+      "correct_way": "Budgeted hours use budgeted rates per unit; actual hours use actual figures."
+    },
+    {
+      "mistake": "Calling a difference 'favourable' without saying under or over.",
+      "correct_way": "State clearly whether overheads are under- or over-absorbed."
+    },
+    {
+      "mistake": "Absorbing overheads on idle hours.",
+      "correct_way": "Only productive hours absorb overheads on a labour-hour basis."
+    },
+    {
+      "mistake": "Reversing debit and credit for under-absorption.",
+      "correct_way": "Under-absorbed: Dr Cost of goods sold, Cr Factory overhead control."
+    },
+    {
+      "mistake": "Calculating a separate rate for each product.",
+      "correct_way": "Use the department or factory rate given or calculated from budgets."
+    }
+  ],
+  "exam_tips": [
+    "Write four lines: budgeted overheads, OAR, absorbed, actual.",
+    "Check that the expenditure and volume parts add up to the total difference.",
+    "Prepare only the journal entries the question asks for.",
+    "Explain events by saying which way they move absorbed or actual overheads."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Overheads are under-absorbed when:",
+      "options": [
+        "Absorbed overheads exceed actual",
+        "Actual overheads exceed absorbed",
+        "Budgeted overheads exceed actual",
+        "Actual hours exceed budget hours"
+      ],
+      "answer": 1,
+      "explanation": "Under-absorption means less overhead was charged to production than was actually incurred.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Absorbed overheads equal:",
+      "options": [
+        "Budgeted overheads ÷ budgeted hours",
+        "Actual overheads ÷ actual hours",
+        "Actual activity × predetermined rate",
+        "Budgeted activity × actual rate"
+      ],
+      "answer": 2,
+      "explanation": "Overheads are applied to actual activity at the predetermined rate.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Under-absorbed overheads, if immaterial, are normally:",
+      "options": [
+        "Charged to cost of goods sold",
+        "Added to finished goods only",
+        "Carried forward indefinitely",
+        "Credited to profit or loss"
+      ],
+      "answer": 0,
+      "explanation": "Immaterial differences are charged to cost of goods sold for the period.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A machine breakdown that cuts production hours, with fixed costs unchanged, will tend to cause:",
+      "options": [
+        "Over-absorption of overheads",
+        "No change in absorption",
+        "Lower actual overhead spend",
+        "Under-absorption of overheads"
+      ],
+      "answer": 3,
+      "explanation": "Fewer hours absorb fixed overheads, leaving some unabsorbed.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "OAR Rs. 250 per hour; actual hours 18,000; actual overheads Rs. 4,700,000. The result is:",
+      "options": [
+        "Rs. 200,000 under-absorbed",
+        "Rs. 200,000 over-absorbed",
+        "Rs. 500,000 under-absorbed",
+        "Rs. 4,500,000 absorbed only"
+      ],
+      "answer": 0,
+      "explanation": "Absorbed = 18,000 hours × Rs. 250 = Rs. 4,500,000; actual is Rs. 200,000 more, so under-absorbed.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Fixed OAR Rs. 120 per hour; budgeted hours 25,000; actual hours 27,000. The volume difference is:",
+      "options": [
+        "Rs. 240,000 under-absorbed",
+        "Rs. 120,000 over-absorbed",
+        "Rs. 240,000 over-absorbed",
+        "Rs. 360,000 over-absorbed"
+      ],
+      "answer": 2,
+      "explanation": "(27,000 hours − 25,000 hours) × Rs. 120 = Rs. 240,000 over-absorbed.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Absorbed overheads were Rs. 8,400,000 and overheads were Rs. 350,000 over-absorbed. Actual overheads were:",
+      "options": [
+        "Rs. 8,750,000",
+        "Rs. 8,400,000",
+        "Rs. 7,700,000",
+        "Rs. 8,050,000"
+      ],
+      "answer": 3,
+      "explanation": "Actual = Absorbed − Over-absorbed = Rs. 8,400,000 − Rs. 350,000 = Rs. 8,050,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The journal entry to close over-absorbed overheads to cost of goods sold is:",
+      "options": [
+        "Dr Overhead control; Cr Cost of goods sold",
+        "Dr Cost of goods sold; Cr Overhead control",
+        "Dr Work-in-process; Cr Overhead control",
+        "Dr Overhead control; Cr Work-in-process"
+      ],
+      "answer": 0,
+      "explanation": "Over-absorption reduces cost of goods sold: debit the control account and credit cost of goods sold.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Overheads are absorbed per labour hour. 2,000 paid hours were idle. The idle hours:",
+      "options": [
+        "Absorb overheads at the full rate",
+        "Do not absorb any overheads",
+        "Reduce actual overheads incurred",
+        "Are added to budgeted hours"
+      ],
+      "answer": 1,
+      "explanation": "Only productive hours absorb overheads, so idle time adds to under-absorption.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Under-absorption of Rs. 600,000 is pro-rated. Absorbed overheads: WIP Rs. 1 million, FG Rs. 2 million, COGS Rs. 9 million. The FG share is:",
+      "options": [
+        "Rs. 50,000",
+        "Rs. 150,000",
+        "Rs. 100,000",
+        "Rs. 200,000"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 600,000 × Rs. 2 million ÷ Rs. 12 million = Rs. 100,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Budget: fixed Rs. 4,000,000, variable Rs. 50 per hour, 20,000 hours. Actual: 22,000 hours, total Rs. 5,300,000. The result is:",
+      "options": [
+        "Rs. 200,000 under-absorbed",
+        "Rs. 300,000 over-absorbed",
+        "Rs. 100,000 over-absorbed",
+        "Rs. 200,000 over-absorbed"
+      ],
+      "answer": 3,
+      "explanation": "OAR = (Rs. 4,000,000 + 20,000 hours × Rs. 50) ÷ 20,000 hours = Rs. 250 per hour; absorbed 22,000 hours × Rs. 250 = Rs. 5,500,000; actual Rs. 5,300,000, so Rs. 200,000 over-absorbed.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Fixed overheads not absorbed because of abnormally low production should be:",
+      "options": [
+        "Added to closing inventory",
+        "Expensed in the period",
+        "Spread over next year's units",
+        "Deducted from material costs"
+      ],
+      "answer": 1,
+      "explanation": "Inventory includes fixed overheads based on normal capacity; unabsorbed amounts from low output are expensed.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "For each event, state whether it would cause under- or over-absorption of fixed production overheads (absorbed per machine hour), with a reason: (a) factory rent rises unexpectedly; (b) a second shift raises machine hours above budget; (c) a strike stops production for two weeks; (d) insurance premiums fall; (e) a new automated machine raises output with the same machine hours.",
+      "model_answer": "1. (a) **Under-absorption:** actual overheads rise but absorbed overheads do not.\n2. (b) **Over-absorption:** more hours absorb fixed overheads than budgeted (assuming fixed costs unchanged).\n3. (c) **Under-absorption:** fewer machine hours absorb the fixed overheads.\n4. (d) **Over-absorption:** actual overheads fall below the amount absorbed.\n5. (e) **No effect from the higher output itself:** absorption depends on machine hours, which are unchanged (any extra running costs of the machine would cause under-absorption).",
+      "marking_points": [
+        {
+          "point": "Event a",
+          "marks": 1
+        },
+        {
+          "point": "Event b",
+          "marks": 1
+        },
+        {
+          "point": "Event c",
+          "marks": 1
+        },
+        {
+          "point": "Event d",
+          "marks": 1
+        },
+        {
+          "point": "Event e",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 7,
+      "difficulty": "medium",
+      "question": "Naveed Engineering Limited absorbs overheads per direct labour hour. Budget for 2026: 12,000 units at 2.5 labour hours each; overheads Rs. 15,000,000. Actual: 11,000 units at 2.6 labour hours each, of which 1,000 paid hours were idle (not included in the 2.6 hours); actual overheads Rs. 14,800,000.\n(a) Calculate budgeted hours and the OAR.\n(b) Calculate absorbed overheads and the under- or over-absorption.\n(c) Give the journal entries for absorption and for closing the balance to cost of goods sold.",
+      "model_answer": "1. Budgeted hours = 12,000 units × 2.5 hours = **30,000 hours**.\n2. OAR = Rs. 15,000,000 ÷ 30,000 hours = **Rs. 500 per hour**.\n3. Actual productive hours = 11,000 units × 2.6 hours = **28,600 hours** (idle hours absorb nothing).\n4. Absorbed = 28,600 hours × Rs. 500 = **Rs. 14,300,000**.\n5. Under-absorbed = Rs. 14,800,000 − Rs. 14,300,000 = **Rs. 500,000**.\n6. Absorption: Dr Work-in-process Rs. 14,300,000; Cr Factory overhead applied Rs. 14,300,000.\n7. Closing: Dr Cost of goods sold Rs. 500,000; Cr Factory overhead control Rs. 500,000 (after closing the applied account to control).",
+      "marking_points": [
+        {
+          "point": "Budgeted hours",
+          "marks": 1
+        },
+        {
+          "point": "OAR",
+          "marks": 1
+        },
+        {
+          "point": "Actual hours",
+          "marks": 1
+        },
+        {
+          "point": "Absorbed",
+          "marks": 1
+        },
+        {
+          "point": "Under-absorbed",
+          "marks": 1
+        },
+        {
+          "point": "Absorption entry",
+          "marks": 1
+        },
+        {
+          "point": "Closing entry",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Salman Glass Limited budgeted fixed overheads of Rs. 7,200,000 and variable overheads of Rs. 80 per machine hour for 24,000 machine hours. Actual: 22,500 machine hours; fixed overheads Rs. 7,050,000; variable overheads Rs. 1,890,000.\nCalculate the under- or over-absorption and analyse it into fixed expenditure, variable expenditure and volume parts. Comment briefly.",
+      "model_answer": "1. OAR = Rs. 7,200,000 ÷ 24,000 hours = Rs. 300 fixed + Rs. 80 variable = **Rs. 380 per hour**.\n2. Absorbed = 22,500 hours × Rs. 380 = **Rs. 8,550,000**; actual = Rs. 7,050,000 + Rs. 1,890,000 = Rs. 8,940,000; **under-absorbed Rs. 390,000**.\n3. Fixed expenditure = Rs. 7,200,000 − Rs. 7,050,000 = **Rs. 150,000 favourable**.\n4. Variable expenditure = 22,500 hours × Rs. 80 − Rs. 1,890,000 = Rs. 1,800,000 − Rs. 1,890,000 = **Rs. 90,000 adverse**.\n5. Volume = (22,500 hours − 24,000 hours) × Rs. 300 = **Rs. 450,000 adverse**; check: −Rs. 150,000 + Rs. 90,000 + Rs. 450,000 = Rs. 390,000 ✓.\n6. Comment: spending on fixed costs was controlled; the main problem is **low activity** (1,500 hours below budget), so managers should investigate idle capacity or demand.",
+      "marking_points": [
+        {
+          "point": "OAR",
+          "marks": 1
+        },
+        {
+          "point": "Absorbed and total",
+          "marks": 1
+        },
+        {
+          "point": "Fixed expenditure",
+          "marks": 1
+        },
+        {
+          "point": "Variable expenditure",
+          "marks": 1
+        },
+        {
+          "point": "Volume and check",
+          "marks": 1
+        },
+        {
+          "point": "Comment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "Why do under- and over-absorption happen?",
+    "How do I calculate absorbed overheads?",
+    "How do I split the difference into expenditure and volume?",
+    "What journal entries close under-absorbed overheads?",
+    "When should I pro-rate instead of writing off?",
+    "Do idle hours absorb overheads?",
+    "How do I work out actual overheads from the under-absorbed amount?",
+    "How does this differ under marginal costing?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4",
+      "marks": 5,
+      "what_was_tested": "Budgeted overheads, under- or over-applied overheads and the journal entry; 67% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1",
+      "marks": 6,
+      "what_was_tested": "Applied and under/over-applied overheads with idle labour hours, and journal entries; 10% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q3",
+      "marks": 10,
+      "what_was_tested": "Events causing over- or under-absorption (3); budgeted and actual fixed overheads (7); 20% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q5",
+      "marks": null,
+      "what_was_tested": "Allocation of department overheads to two products and under- or over-absorbed overheads",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Applied versus budgeted overheads, under- or over-absorption, and marginal versus absorption profit reconciliation",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Autumn-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only sessions (Spring 2021, Autumn 2020): marks are null.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

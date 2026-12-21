@@ -1,0 +1,500 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T12",
+  "order": 12,
+  "section": "B",
+  "title": "Adequacy of systems, processes and controls over data",
+  "standards": [
+    "Syllabus B.4"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.4 (P2/T2): Analyze the adequacy of systems, processes and controls for collecting, generating, storing, accessing, using, sharing, or reporting data and information"
+  ],
+  "summary": "This chapter covers the information lifecycle and control objectives, controls over collecting, generating, storing, accessing, using, sharing and reporting data, how to analyse adequacy in scenarios, and reviewing and improving systems over time.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The information lifecycle and control objectives",
+      "content": "The syllabus asks students to **analyze the adequacy of systems, processes and controls for collecting, generating, storing, accessing, using, sharing, or reporting data and information** (B.4).\n\nThe outcome follows the **information lifecycle**:\n\n1. **Collecting** data from users, customers, suppliers and devices;\n2. **Generating** data through processing and calculations;\n3. **Storing** data in databases, files and backups;\n4. **Accessing** data by authorised users and systems;\n5. **Using** data in operations and decisions;\n6. **Sharing** data internally and with third parties;\n7. **Reporting** information to management, regulators and stakeholders.\n\n**Control objectives across the lifecycle**\n\n| Objective | Meaning |\n|---|---|\n| **Completeness** | All valid transactions are captured and processed |\n| **Accuracy** | Data are correct and correctly processed |\n| **Validity / authorisation** | Only genuine, approved transactions are recorded |\n| **Timeliness** | Data are processed and available when needed |\n| **Confidentiality** | Data are disclosed only to authorised people |\n| **Integrity** | Data are not altered improperly |\n| **Availability** | Systems and data are accessible when needed |\n\n**\"Adequacy\"** means that systems, processes and controls are **sufficient to achieve these objectives** at an acceptable cost. An adequate system is not just technically working; it must support business needs, be used consistently by staff and produce information that managers trust.\n\n**Types of control.** Controls may be **preventive** (stop errors or misuse before they happen, such as validation and access rights), **detective** (find problems after they occur, such as exception reports and log reviews) or **corrective** (fix problems, such as backups and error-correction procedures). An adequate system uses a balance of all three, and both manual and automated controls.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Controls over collecting and generating data",
+      "content": "**Input (collection) controls**\n\n- **Validation checks:** format, range, completeness, reasonableness, check digits, existence checks against master files.\n- **Drop-down lists and default values** to reduce keying errors.\n- **Batch controls and control totals** (record counts, hash totals) to confirm completeness.\n- **Authorisation** of transactions before entry (approval workflows).\n- **Source data automation:** barcode scanning, IoT sensors, electronic data interchange and APIs to avoid manual keying.\n- **Single entry:** data captured once and shared across modules, avoiding repeated entry.\n\n**Processing (generating) controls**\n\n- automated calculations tested before go-live;\n- **reconciliations** between systems and to control accounts;\n- **exception reports** for unusual items;\n- **run-to-run totals** confirming nothing was lost between processing stages;\n- **error logs** and correction procedures.\n\n**Example of inadequacy.** Staff must enter the same shipment details into several screens. This wastes time and increases the chance of inconsistent entries. Integrating screens so data are captured once, or automating with RPA, improves both efficiency and accuracy.\n\n**Example of inadequacy.** A customer-facing tracking portal shows old delivery statuses because updates are batch-loaded once a day. Real-time integration with mobile scanning by drivers ensures timeliness and reduces customer calls.\n\n**Automated versus manual controls.** Automated controls operate consistently every time once configured and tested, whereas manual controls depend on staff diligence. Where volumes are high, automated controls are usually more reliable and cheaper to run.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Controls over storing and accessing data",
+      "content": "**Storage controls**\n\n- secure databases with **encryption at rest**;\n- regular, tested **backups** stored off-site, with defined RPO and RTO;\n- **retention and disposal** policies;\n- **physical security** and environmental protection of servers;\n- **database integrity constraints** (keys, validation rules).\n\n**Access controls**\n\n- **unique user IDs** for every person – no sharing of credentials;\n- **strong authentication**, including **multi-factor authentication** for sensitive systems;\n- **role-based access** granting the minimum rights needed (**least privilege**);\n- **segregation of duties** so no one person can initiate, approve and record a transaction;\n- **joiner-mover-leaver** procedures to grant, change and remove access promptly;\n- **periodic access reviews** by data owners;\n- **logging and monitoring** of access, especially privileged accounts;\n- **automatic session time-outs**.\n\n**Why shared IDs are serious.** When employees share user IDs and passwords to save time, the system cannot show **who did what**. **Accountability** is lost, unauthorised changes cannot be traced, and fraud becomes easier. Controls include **individual accounts**, **quick login methods** (such as badge or biometric login) so staff are not tempted to share, and **disciplinary policies** backed by monitoring.\n\n**Example.** At shift end, warehouse staff share passwords to finish updates quickly. The fix combines individual credentials, faster authentication at shared terminals, training, and monitoring for simultaneous logins.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Controls over using, sharing and reporting information",
+      "content": "**Using information**\n\n- **standard operating procedures** so tasks are done consistently across branches;\n- **training** so users understand the system and the meaning of reports;\n- **user support** and feedback channels;\n- **data quality monitoring** so users trust system output.\n\n**Sharing information**\n\n- **data sharing agreements** with third parties defining purpose, security and responsibilities;\n- **secure transmission** (encryption, secure file transfer, VPN);\n- **data loss prevention** tools blocking unauthorised transfers;\n- sharing on a **need-to-know** basis and masking sensitive fields;\n- compliance with privacy and confidentiality obligations.\n\n**Reporting information**\n\n- reports drawn from a **single, reconciled source of data** (for example a data warehouse);\n- **review and approval** of reports before release;\n- clear definitions and **version control** of reports and spreadsheets;\n- **timely** production with defined deadlines;\n- **dashboards** that show exceptions and key indicators.\n\n**Symptom of inadequate reporting: \"shadow systems\".** When managers keep **separate records outside the main system** because they think its information is incomplete or unreliable, it signals problems with data quality, system design or training. Shadow spreadsheets create inconsistent figures, duplicated effort and uncontrolled data. The response is to fix the underlying data-quality or functionality issues and then retire the shadow records.\n\n**Reporting accuracy also depends on earlier stages:** a report can be no better than the data captured, stored and processed before it.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Analysing adequacy in a scenario",
+      "content": "**Method for adequacy questions**\n\n1. **Identify the issue** in the scenario.\n2. **Locate it in the lifecycle** (collection, storage, access, use, sharing, reporting).\n3. **State the risk or impact** (errors, delays, fraud, poor decisions, customer dissatisfaction).\n4. **Recommend a specific improvement** and link it to the issue.\n\n**Applying to an own scenario (logistics company)**\n\n| Issue | Weakness | Improvement |\n|---|---|---|\n| Online tracking portal not updated | Untimely data flow | Real-time integration with driver scanning devices |\n| Staff share user IDs | No accountability, unauthorised access | Individual IDs, MFA or badge login, monitoring |\n| Branches use different procedures | Inconsistent records | Standardised procedures, training |\n| System never evaluated since implementation | May no longer meet needs | Periodic ICT audits and post-implementation reviews |\n| Managers keep separate records | Distrust of system data | Data-quality controls, user consultation, retire shadow records |\n| Same data entered on several screens | Time waste, errors | Integrate screens, single entry, RPA |\n\n**Autumn 2026 Q7** (6 marks, 10% pass for Q7) asked for three improvements to ICT processes and controls supporting a logistics management system, each linked to the issues. The examiners noted answers lacked **distinct** improvements linked to issues. They expected, for example, **automating repetitive data entry**, **standardising ICT procedures across branches** and **regular ICT audits and assessments**.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Reviewing and improving systems over time",
+      "content": "Systems that were adequate at implementation may become inadequate as the business changes.\n\n**Review mechanisms**\n\n- **Post-implementation review (PIR):** soon after go-live, checks whether the system delivered expected benefits and identifies problems.\n- **Periodic ICT audits:** internal or external audits testing controls and efficiency.\n- **User satisfaction surveys** and help-desk analysis of recurring problems.\n- **Key performance indicators:** processing times, error rates, system availability, user adoption.\n- **Benchmarking** against industry practice.\n- **Risk assessments** when processes, regulations or technology change.\n\n**Signs a system is inadequate**\n\n- frequent manual workarounds and shadow spreadsheets;\n- repeated data errors and reconciliations failing;\n- slow processing and complaints;\n- users bypassing controls (sharing passwords);\n- inability to support new products, volumes or regulations.\n\n**Continuous improvement cycle**\n\n1. Measure performance and control effectiveness.\n2. Identify gaps and root causes.\n3. Prioritise improvements by risk and benefit.\n4. Implement through change management.\n5. Monitor results and repeat.\n\n**Role of accountants and auditors.** They assess whether controls over financial data are adequate, recommend improvements, and evaluate the cost-benefit of changes. Return on investment of ICT improvements is covered in chapter 15.\n\nReview findings should be reported to management with clear owners and deadlines for each improvement, and followed up to confirm completion.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Information lifecycle",
+      "definition": "Stages of collecting, generating, storing, accessing, using, sharing and reporting data."
+    },
+    {
+      "term": "Adequacy",
+      "definition": "Sufficiency of systems and controls to meet objectives at acceptable cost."
+    },
+    {
+      "term": "Validation check",
+      "definition": "An automated test of input data for format, range or reasonableness."
+    },
+    {
+      "term": "Control total",
+      "definition": "A total used to confirm completeness of a batch of data."
+    },
+    {
+      "term": "Segregation of duties",
+      "definition": "Separating initiation, approval and recording so no one person controls a transaction."
+    },
+    {
+      "term": "Least privilege",
+      "definition": "Granting users only the access they need."
+    },
+    {
+      "term": "Shadow system",
+      "definition": "Records kept outside the main system because users distrust it."
+    },
+    {
+      "term": "Post-implementation review",
+      "definition": "Evaluation of a system after go-live to confirm benefits and identify problems."
+    },
+    {
+      "term": "Data loss prevention",
+      "definition": "Tools preventing unauthorised transfer of sensitive data."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Adequacy method",
+      "content": "Issue → lifecycle stage → risk → specific improvement",
+      "when_to_use": "Scenario questions."
+    },
+    {
+      "name": "Control objectives",
+      "content": "Completeness, accuracy, validity, timeliness, confidentiality, integrity, availability",
+      "when_to_use": "Evaluating controls."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Suggest one input control for each problem: (a) invoice dates entered as 31/02; (b) a supplier number that does not exist; (c) a batch of 200 timesheets where only 196 were processed; (d) prices keyed incorrectly at a shop till.",
+      "solution_steps": [
+        "(a) A date format and validity check rejects impossible dates.",
+        "(b) An existence check against the supplier master file rejects unknown supplier numbers.",
+        "(c) A batch control (record count of 200) identifies the four missing timesheets.",
+        "(d) Barcode scanning (source data automation) avoids manual price entry."
+      ],
+      "final_answer": "Date validation, existence check, batch record count, barcode scanning.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "At a pharmacy chain, staff share one login at each counter, a former employee still has system access two months after leaving, and one pharmacist can order, receive and approve payment for stock. Identify the weaknesses and recommend controls.",
+      "solution_steps": [
+        "Shared logins remove accountability; issue individual IDs with quick authentication (badge or fingerprint) and monitor for sharing.",
+        "The former employee's access shows a weak leaver process; link HR leaving dates to immediate account disabling and run periodic access reviews.",
+        "One person ordering, receiving and approving payment lacks segregation of duties; split these roles or add independent approval and review.",
+        "Logging and monitoring of activity should support all three controls."
+      ],
+      "final_answer": "Individual IDs, prompt leaver removal with access reviews, and segregation of duties.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A distributor's order system: (i) requires reps to re-type orders from email into three screens; (ii) branch managers keep their own stock spreadsheets because system stock figures are often wrong; (iii) has never been reviewed since installation five years ago. Recommend three improvements and link each to the issues.",
+      "solution_steps": [
+        "(i) Automate and integrate order capture: an online order portal or RPA reading emailed orders, with single entry feeding all screens, reducing time and keying errors.",
+        "(ii) Improve stock data quality: barcode scanning at receipt and dispatch, regular cycle counts and reconciliations, then retire the branch spreadsheets so one trusted figure is used.",
+        "(iii) Introduce periodic ICT reviews: a post-implementation style review and regular ICT audits measuring KPIs and user needs, to decide on upgrades.",
+        "Each improvement addresses the specific weakness and supports completeness, accuracy and timeliness of information."
+      ],
+      "final_answer": "Integrated order capture, stock data-quality controls, and periodic ICT audits.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Giving improvements not linked to the scenario's issues.",
+      "correct_way": "Link each improvement to a specific issue."
+    },
+    {
+      "mistake": "Repeating one improvement in different words.",
+      "correct_way": "Offer distinct improvements."
+    },
+    {
+      "mistake": "Treating password sharing as a minor convenience issue.",
+      "correct_way": "It destroys accountability and enables fraud."
+    },
+    {
+      "mistake": "Ignoring shadow spreadsheets.",
+      "correct_way": "They signal distrust of system data and create inconsistency."
+    },
+    {
+      "mistake": "Assuming a system stays adequate after go-live.",
+      "correct_way": "Review it periodically."
+    },
+    {
+      "mistake": "Listing controls without the objective they serve.",
+      "correct_way": "State the risk or objective addressed."
+    }
+  ],
+  "exam_tips": [
+    "Use the lifecycle stages to organise analysis.",
+    "Present issue, weakness and improvement in a table.",
+    "Name specific controls (existence check, MFA, segregation of duties).",
+    "Cover distinct issues rather than several improvements for one issue."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Checking a supplier code against the master file is a(n):",
+      "options": [
+        "Range check",
+        "Existence check",
+        "Hash total",
+        "Format check"
+      ],
+      "answer": 1,
+      "explanation": "Existence check.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Giving users only the access they need is:",
+      "options": [
+        "Least privilege",
+        "Data mining",
+        "Replication",
+        "Normalization"
+      ],
+      "answer": 0,
+      "explanation": "Least privilege.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Ensuring all valid transactions are recorded is the objective of:",
+      "options": [
+        "Confidentiality",
+        "Availability",
+        "Completeness",
+        "Integrity"
+      ],
+      "answer": 2,
+      "explanation": "Completeness.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Evaluating a system after go-live to confirm benefits is a:",
+      "options": [
+        "Penetration test",
+        "Data mart",
+        "Backup",
+        "Post-implementation review"
+      ],
+      "answer": 3,
+      "explanation": "PIR.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Employees sharing user IDs mainly undermines:",
+      "options": [
+        "Processing speed",
+        "Accountability",
+        "Storage capacity",
+        "Data structure"
+      ],
+      "answer": 1,
+      "explanation": "Actions cannot be traced.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Managers keeping records outside the main system suggests:",
+      "options": [
+        "Distrust of system data",
+        "Strong data quality",
+        "Effective integration",
+        "Good training"
+      ],
+      "answer": 0,
+      "explanation": "Shadow systems.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Confirming 200 records were processed in a batch uses a:",
+      "options": [
+        "Validation rule",
+        "Check digit",
+        "Record count control total",
+        "Format check"
+      ],
+      "answer": 2,
+      "explanation": "Batch control.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Ensuring branches perform tasks the same way is achieved by:",
+      "options": [
+        "More backups",
+        "Encryption",
+        "Firewalls",
+        "Standard operating procedures"
+      ],
+      "answer": 3,
+      "explanation": "Standardisation.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Removing access promptly when staff leave is part of:",
+      "options": [
+        "Data warehousing",
+        "Joiner-mover-leaver procedures",
+        "Normalization",
+        "Edge computing"
+      ],
+      "answer": 1,
+      "explanation": "Access management.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Repeatedly entering the same data into several screens is best fixed by:",
+      "options": [
+        "Single entry and integration",
+        "More staff training only",
+        "Longer passwords",
+        "Monthly backups"
+      ],
+      "answer": 0,
+      "explanation": "Capture once, share across modules.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Blocking unauthorised emailing of customer files uses:",
+      "options": [
+        "Load balancing",
+        "RAID",
+        "Data loss prevention",
+        "Normalization"
+      ],
+      "answer": 2,
+      "explanation": "DLP.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A system unchanged for years despite business changes should be:",
+      "options": [
+        "Left as it is",
+        "Replaced immediately",
+        "Run without users",
+        "Periodically reviewed and assessed"
+      ],
+      "answer": 3,
+      "explanation": "Periodic ICT audits.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Describe four access controls that protect data in an information system.",
+      "model_answer": "1. **Unique user IDs** with strong authentication, including **MFA** for sensitive systems.\n2. **Role-based access** applying **least privilege**.\n3. **Segregation of duties** so no one person controls a whole transaction.\n4. **Joiner-mover-leaver procedures, periodic access reviews and monitoring** of user activity.",
+      "marking_points": [
+        {
+          "point": "Unique IDs/MFA",
+          "marks": 1
+        },
+        {
+          "point": "Role-based/least privilege",
+          "marks": 1
+        },
+        {
+          "point": "Segregation of duties",
+          "marks": 1
+        },
+        {
+          "point": "Leavers/reviews/monitoring",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "A school system's issues: (i) parents' portal shows exam results days late; (ii) teachers share a login in the staff room; (iii) campuses record attendance differently. Explain three improvements, relating each to the issues.",
+      "model_answer": "1. (i) **Real-time integration** between the results module and the parents' portal.\n2. This improves **timeliness** and reduces parent queries.\n3. (ii) **Individual user IDs** with quick secure login and monitoring.\n4. This restores **accountability** and prevents unauthorised changes to records.\n5. (iii) **Standardised attendance procedures** across campuses, with training and system-enforced fields.\n6. This produces **consistent, comparable records** for reporting.",
+      "marking_points": [
+        {
+          "point": "(i) improvement",
+          "marks": 1
+        },
+        {
+          "point": "(i) benefit",
+          "marks": 1
+        },
+        {
+          "point": "(ii) improvement",
+          "marks": 1
+        },
+        {
+          "point": "(ii) benefit",
+          "marks": 1
+        },
+        {
+          "point": "(iii) improvement",
+          "marks": 1
+        },
+        {
+          "point": "(iii) benefit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Explain how an organisation can assess whether its information systems remain adequate over time.",
+      "model_answer": "1. Conduct a **post-implementation review** to compare benefits with expectations.\n2. Carry out **periodic ICT audits** testing controls and efficiency.\n3. Track **KPIs** such as processing time, error rates, availability and user adoption.\n4. Gather **user feedback** and analyse help-desk issues, including workarounds and shadow records.\n5. Reassess systems when **business needs, regulations or technology change**, and prioritise improvements through change management.",
+      "marking_points": [
+        {
+          "point": "PIR",
+          "marks": 1
+        },
+        {
+          "point": "ICT audits",
+          "marks": 1
+        },
+        {
+          "point": "KPIs",
+          "marks": 1
+        },
+        {
+          "point": "User feedback",
+          "marks": 1
+        },
+        {
+          "point": "Reassessment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What does 'adequacy of systems and controls' mean?",
+    "What are the stages of the information lifecycle?",
+    "What input controls should I know?",
+    "Why is password sharing such a problem?",
+    "What is segregation of duties?",
+    "What are shadow systems and why do they matter?",
+    "How do I answer a 'recommend improvements' question?",
+    "How can a company check its systems are still adequate?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7",
+      "marks": 6,
+      "what_was_tested": "Three improvements to ICT processes and controls supporting a logistics management system (Q7 pass rate 10%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Autumn 2026 Q7 could equally be mapped to outcome B.7 (adequacy and improvement of ICT processes and controls); it is listed here and in chapter 15.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

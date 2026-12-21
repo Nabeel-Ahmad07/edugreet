@@ -1,0 +1,666 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T03",
+  "order": 3,
+  "section": "A",
+  "title": "Labour costs, productivity and remuneration systems",
+  "standards": [
+    "Labour efficiency and productivity",
+    "Incentive wage plans"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "A.d.1 (P1/T1): Discuss productivity and efficiency measurement in relation to controlling labor costs",
+    "A.d.2 (P1/T1): Explain the concept of remuneration systems, incentive wage plans and types therein"
+  ],
+  "summary": "This chapter covers labour costs: elements and treatment (overtime premium, idle time), productivity, efficiency, capacity and production volume ratios, time and piece rates, Halsey, Rowan and other bonus schemes, evaluating incentive plans with wastage and rejects, and labour cost control. Incentive and labour-option questions have had pass rates between 19% and 43%.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Elements of labour cost",
+      "content": "Labour is often the second largest cost of a manufacturer. The syllabus asks students to discuss **productivity and efficiency** in controlling labour costs (A.d.1) and to explain **remuneration systems and incentive wage plans** (A.d.2).\n\n**Elements of gross labour cost**\n\n| Element | Usual treatment |\n|---|---|\n| Basic pay of direct workers for productive hours | **Direct labour** |\n| **Overtime premium** (the extra over the basic rate) | **Production overhead**, because it arises from general pressure of work; **direct** if the overtime is at a customer's request for a specific job |\n| Basic pay for overtime hours | Direct labour (if worked on production) |\n| **Idle time** – normal (machine set-ups, waiting) | Production overhead |\n| **Idle time** – abnormal (strikes, power failures, lack of orders) | Written off to profit or loss |\n| Bonuses under group or factory-wide schemes | Production overhead |\n| Wages of supervisors, store-keepers, maintenance staff | **Indirect labour** (production overhead) |\n| Employer's contributions (EOBI, provident fund, social security) | Usually overhead, or added to the hourly rate |\n\n**Labour cost records:** clock cards (attendance time), job cards or time sheets (time on each job), and payroll. The difference between attendance time and time booked to jobs is **idle time**.\n\n**Idle time analysis** helps management find its causes: poor scheduling, material shortages, machine breakdowns or lack of demand. **Autumn 2025 Q1:** idle labour hours were ignored altogether when calculating applied and actual overheads. **Autumn 2026 Q9:** idle hours from lower production had to be paid at a stated rate and were missed.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Measuring productivity and efficiency",
+      "content": "**Productivity** is the relationship between output and input, for example **units per labour hour**. Higher productivity means more output from the same hours.\n\n**Efficiency** compares the **standard hours allowed** for the actual output with the **actual hours worked**.\n\n**Three standard ratios**\n\n| Ratio | Formula | Shows |\n|---|---|---|\n| **Efficiency ratio** | Standard hours for actual output ÷ Actual hours worked × 100 | How quickly work was done compared with standard |\n| **Capacity ratio** | Actual hours worked ÷ Budgeted hours × 100 | How much of the planned time was used |\n| **Production volume ratio** | Standard hours for actual output ÷ Budgeted hours × 100 | Output against plan |\n\nProduction volume ratio = efficiency ratio × capacity ratio.\n\n**Example:** budget 10,000 hours for 5,000 units (2 hours a unit); actual 9,600 hours producing 5,100 units. Standard hours for actual output = 5,100 units × 2 hours = 10,200 hours.\n\n- Efficiency = 10,200 hours ÷ 9,600 hours = **106.25%**.\n- Capacity = 9,600 hours ÷ 10,000 hours = **96%**.\n- Production volume = 10,200 hours ÷ 10,000 hours = **102%** (106.25% × 96% = 102%).\n\n**Productivity versus efficiency.** Productivity is a ratio of output to input (any period); efficiency measures performance against a **standard**. A workforce can become more productive because of new machines even if its efficiency against a new standard falls. **Autumn 2023 Q2(b)** asked for the difference; examiners said students could not explain it and repeated points.\n\n**Labour turnover** = leavers replaced ÷ average number of employees × 100. High turnover raises recruitment and training costs and lowers productivity.",
+      "source_ids": [
+        "R1",
+        "R8"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Time-based and output-based pay",
+      "content": "**Time rate (day rate):** pay = hours worked × rate per hour.\n\n- Simple to calculate and understand; quality is not rushed.\n- No incentive to work faster; needs close supervision.\n\n**High day rate:** a higher-than-normal time rate in return for meeting a high, agreed level of output.\n\n**Piece rate:** pay = units produced × rate per unit.\n\n- **Straight piece rate:** the same rate for every unit.\n- **Differential piece rate:** higher rates for output above set levels.\n- **Guaranteed minimum:** workers receive at least a time-based minimum if piece earnings are low (for example because of machine breakdowns).\n- Encourages output, but quality may suffer and inspection costs rise.\n\n**Treatment of time saved.** Under piece rates, labour cost per unit stays fixed, but faster work reduces **labour hours**. If variable overheads are absorbed on labour hours, fewer hours mean **lower variable overheads**. Fixed overheads are unchanged.\n\n**Autumn 2022 Q1 (8 marks, 29% pass):** students had to compare a piece rate with an efficiency gain and a bonus for completing units within 90% of standard time. Examiners said the existing conversion cost was not calculated for comparison, hourly wages were added on top of piece wages, and labour hours were wrong under both options.\n\n**Autumn 2023 Q2(a):** in a piece-rate option, students applied the rate to labour hours instead of units; overtime was double counted by charging all hours at the normal rate and overtime hours again at the overtime rate.\n\n**Overtime calculation:** cost = normal hours × normal rate + overtime hours × overtime rate (not all hours at normal rate plus overtime hours at the full overtime rate).",
+      "source_ids": [
+        "R1",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Bonus schemes",
+      "content": "**Individual time-saved bonus schemes** reward workers for completing work in less than the time allowed.\n\n| Scheme | Bonus | Total pay |\n|---|---|---|\n| **Halsey** | 50% × time saved × rate | Time taken × rate + bonus |\n| **Rowan** | (Time saved ÷ time allowed) × time taken × rate | Time taken × rate + bonus |\n\n**Example:** time allowed 10 hours, time taken 8 hours, rate Rs. 400 per hour.\n\n- Halsey bonus = 50% × 2 hours × Rs. 400 = Rs. 400; total = 8 hours × Rs. 400 + Rs. 400 = **Rs. 3,600**.\n- Rowan bonus = (2 hours ÷ 10 hours) × 8 hours × Rs. 400 = Rs. 640; total = Rs. 3,200 + Rs. 640 = **Rs. 3,840**.\n\nRowan pays more for modest time savings, but the bonus can never reach the basic pay for the time taken, which protects the employer against very loose time allowances.\n\n**Group bonus schemes** reward a team for output or savings (useful where individual output cannot be measured), but hard workers may resent others sharing the reward.\n\n**Other schemes**\n\n- **Bonus per unit** completed within a target time (Autumn 2022 Q1).\n- **Bonus for reducing wastage or rejects**, shared from the cost saved (Spring 2024 Q1: incentive to reduce wastage in two processes).\n- **Profit-sharing** and **value-added** schemes for all employees.\n\n**Features of a good incentive scheme:** easy to understand; fair standards; payments soon after performance; bonus linked to factors employees can control; quality protected by inspection; cost of the scheme lower than the savings.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Evaluating an incentive or labour option",
+      "content": "CAF 5 questions usually ask whether an incentive plan or labour option is **financially beneficial**. Compare the **total relevant cost** (or contribution) of the current position with each option.\n\n**Steps**\n\n1. **Current position:** labour hours needed, normal and overtime hours, labour cost, variable overheads, material wastage and rejects.\n2. **Each option:** revised time per unit, hours, wages (time or piece), bonus, overheads linked to hours, changes in wastage and rejects.\n3. Ignore **fixed costs** that do not change.\n4. Compare and **recommend**, adding non-financial points (quality, morale, supervision).\n\n**Examiners' comments**\n\n- **Spring 2025 Q6 (8 marks, 19% pass):** calculations were made for one worker instead of all workers; wastage was taken as a percentage of **good units** instead of **total units produced**; material in rejected units was left out; labour cost and overheads were changed although they should have stayed the same.\n- **Spring 2024 Q1 (8 marks, 22% pass):** the full cost of a unit in each process was not calculated (wastage was costed using only material or labour); process A's cost was not carried into process B; units rejected per worker were not computed, so the saving and bonus were wrong.\n- **Spring 2022 Q3:** hiring substitute labour increased material wastage and finished goods rejections, which had to be costed.\n\n**Wastage and rejects:** if wastage is 5% of **input**, good output = input × 95%; to get a required good output, input = good output ÷ 95%. Rejected finished units carry the full cost incurred to that point, less any scrap value.",
+      "source_ids": [
+        "R12",
+        "R10"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Controlling labour costs",
+      "content": "**Labour cost control** combines measurement, incentives and management action.\n\n**Measures and reports**\n\n- Efficiency, capacity and production volume ratios (S2).\n- Labour rate, efficiency and **idle time variances** in standard costing (T13).\n- Idle time reports by cause.\n- Labour turnover and absenteeism rates.\n- Overtime reports by department.\n\n**Management actions**\n\n| Problem | Possible action |\n|---|---|\n| Low efficiency | Training, better methods, incentive schemes, better supervision |\n| High idle time | Better production scheduling, preventive maintenance, reliable material supply |\n| High overtime | Recruit more staff, add shifts, review scheduling |\n| High turnover | Review pay, working conditions, career paths |\n| Poor quality from piece rates | Inspection, paying only for good units, quality bonuses |\n\n**The learning effect.** For new or complex products, labour time per unit falls as workers gain experience (T04). Standards and incentive targets should allow for this.\n\n**Technology.** Time-recording systems (biometric attendance, job-costing software) record hours by job and help find idle time quickly; automation changes the mix from direct labour to machine-related overheads.\n\n**Behavioural aspects.** Targets that are too tight demotivate; too loose targets waste money. Employees should understand how their pay is calculated, and quality must be protected.\n\n**Exam link:** labour topics are **T1** (up to 8 marks per topic in an attempt), but labour calculations (overtime, idle time, learning curves, incentives) appear inside larger decision and costing questions.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Direct labour",
+      "definition": "Wages of workers who work directly on the product or service."
+    },
+    {
+      "term": "Overtime premium",
+      "definition": "The extra paid above the basic rate for overtime hours; usually a production overhead."
+    },
+    {
+      "term": "Idle time",
+      "definition": "Paid time in which no productive work is done."
+    },
+    {
+      "term": "Efficiency ratio",
+      "definition": "Standard hours for actual output divided by actual hours worked."
+    },
+    {
+      "term": "Capacity ratio",
+      "definition": "Actual hours worked divided by budgeted hours."
+    },
+    {
+      "term": "Production volume ratio",
+      "definition": "Standard hours for actual output divided by budgeted hours."
+    },
+    {
+      "term": "Piece rate",
+      "definition": "Pay based on the number of units produced."
+    },
+    {
+      "term": "Halsey scheme",
+      "definition": "A bonus of 50% of the time saved, paid at the hourly rate."
+    },
+    {
+      "term": "Rowan scheme",
+      "definition": "A bonus equal to the proportion of time saved to time allowed, applied to the time taken."
+    },
+    {
+      "term": "Labour turnover",
+      "definition": "The rate at which employees leave and are replaced."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Labour ratios",
+      "content": "Efficiency = Standard hours for actual output ÷ Actual hours × 100\nCapacity = Actual hours ÷ Budgeted hours × 100\nProduction volume = Standard hours for actual output ÷ Budgeted hours × 100",
+      "when_to_use": "Performance measurement."
+    },
+    {
+      "name": "Bonus schemes",
+      "content": "Halsey: Pay = T × R + 50% × (S − T) × R\nRowan: Pay = T × R + [(S − T) ÷ S] × T × R\n(S = time allowed, T = time taken, R = rate per hour)",
+      "when_to_use": "Individual bonus calculations."
+    },
+    {
+      "name": "Overtime cost",
+      "content": "Cost = Normal hours × Normal rate + Overtime hours × Overtime rate",
+      "when_to_use": "Labour cost under capacity limits."
+    },
+    {
+      "name": "Input for wastage",
+      "content": "Input units = Good units required ÷ (1 − Wastage % of input)",
+      "when_to_use": "Wastage and rejection questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A worker at Danish Engineering Limited is paid Rs. 400 per hour. The time allowed for a job is 10 hours and he completes it in 8 hours.\nCalculate his total pay for the job under (a) a time rate, (b) the Halsey scheme and (c) the Rowan scheme.",
+      "solution_steps": [
+        "(a) Time rate: 8 hours × Rs. 400 = Rs. 3,200.",
+        "(b) Halsey bonus = 50% × (10 hours − 8 hours) × Rs. 400 = Rs. 400; total = Rs. 3,200 + Rs. 400 = Rs. 3,600.",
+        "(c) Rowan bonus = (2 hours ÷ 10 hours) × 8 hours × Rs. 400 = Rs. 640; total = Rs. 3,200 + Rs. 640 = Rs. 3,840.",
+        "Effective rate per hour: Halsey Rs. 3,600 ÷ 8 hours = Rs. 450; Rowan Rs. 3,840 ÷ 8 hours = Rs. 480."
+      ],
+      "final_answer": "Time rate Rs. 3,200; Halsey Rs. 3,600; Rowan Rs. 3,840.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Sohail Garments Limited budgeted 10,000 labour hours for March 2026 to make 5,000 shirts (standard 2 hours a shirt). Actual hours worked were 9,600 and actual output was 5,100 shirts.\nCalculate the efficiency, capacity and production volume ratios and comment.",
+      "solution_steps": [
+        "Standard hours for actual output: 5,100 shirts × 2 hours = 10,200 hours.",
+        "Efficiency ratio = 10,200 hours ÷ 9,600 hours × 100 = 106.25%.",
+        "Capacity ratio = 9,600 hours ÷ 10,000 hours × 100 = 96%.",
+        "Production volume ratio = 10,200 hours ÷ 10,000 hours × 100 = 102%.",
+        "Check: 106.25% × 96% = 102% ✓.",
+        "Comment: workers were more efficient than standard, which more than made up for working fewer hours than planned, so output exceeded the budget by 2%."
+      ],
+      "final_answer": "Efficiency 106.25%, capacity 96%, production volume 102%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Hamid Footwear Limited employs 120 workers, each available for 176 normal hours a month. Monthly demand is 11,500 pairs, with a standard time of 2 hours a pair. Normal pay is Rs. 300 per hour and overtime Rs. 450 per hour. Variable overheads are Rs. 100 per labour hour; fixed overheads are Rs. 1,500,000 a month.\nManagement proposes paying Rs. 650 per pair instead of hourly pay; this is expected to make workers 10% more efficient (time per pair falls to 2 hours ÷ 1.1).\nEvaluate the proposal.",
+      "solution_steps": [
+        "Current: hours needed are 11,500 pairs × 2 hours = 23,000 hours; normal hours available = 120 workers × 176 hours = 21,120 hours; overtime = 1,880 hours.",
+        "Current labour = 21,120 hours × Rs. 300 + 1,880 hours × Rs. 450 = Rs. 6,336,000 + Rs. 846,000 = Rs. 7,182,000.",
+        "Current variable overheads = 23,000 hours × Rs. 100 = Rs. 2,300,000. Relevant cost = Rs. 9,482,000.",
+        "Proposed: hours needed are 11,500 pairs × 2 hours ÷ 1.1 = 20,909 hours (within 21,120 normal hours, so no overtime).",
+        "Proposed labour: 11,500 pairs × Rs. 650 = Rs. 7,475,000; variable overheads = 20,909 hours × Rs. 100 = Rs. 2,090,909. Relevant cost = Rs. 9,565,909.",
+        "Fixed overheads (Rs. 1,500,000) are the same under both and are ignored.",
+        "Difference = Rs. 9,565,909 − Rs. 9,482,000 = Rs. 83,909 a month more under the piece rate.",
+        "Recommendation: on cost alone, keep the current system; a piece rate of about Rs. 642.70 per pair (Rs. 7,391,091 ÷ 11,500 pairs) would break even. Non-financial points: the plan removes reliance on overtime and may improve morale, but quality control would need strengthening."
+      ],
+      "final_answer": "The piece-rate plan costs Rs. 83,909 more a month, so on financial grounds it should not be adopted at Rs. 650 per pair.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Charging all hours at the normal rate and then overtime hours at the full overtime rate.",
+      "correct_way": "Charge normal hours at the normal rate and overtime hours at the overtime rate only."
+    },
+    {
+      "mistake": "Applying a piece rate to labour hours.",
+      "correct_way": "Piece rates are paid per unit produced."
+    },
+    {
+      "mistake": "Ignoring the effect of saved hours on variable overheads.",
+      "correct_way": "If overheads are absorbed on labour hours, fewer hours reduce variable overheads."
+    },
+    {
+      "mistake": "Computing wastage on good units instead of total units.",
+      "correct_way": "Read the base: wastage of total input means good = input × (1 − rate)."
+    },
+    {
+      "mistake": "Calculating for one worker when the question concerns the whole workforce.",
+      "correct_way": "Scale up to all workers and the full period."
+    },
+    {
+      "mistake": "Ignoring idle time that is paid.",
+      "correct_way": "Include paid idle hours as a cost (abnormal idle time to profit or loss)."
+    }
+  ],
+  "exam_tips": [
+    "Always compute the current position first so the options have a benchmark.",
+    "Write hours, rates and costs in a small table for each option.",
+    "Exclude fixed costs that do not change between options.",
+    "Finish with a recommendation and one or two non-financial points."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Overtime premium caused by a general increase in workload is usually treated as:",
+      "options": [
+        "Direct labour of overtime jobs",
+        "A production overhead cost",
+        "An administration expense",
+        "An abnormal loss item"
+      ],
+      "answer": 1,
+      "explanation": "Premium from general pressure of work is spread through overheads, unless a customer requests overtime for a job.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The efficiency ratio compares:",
+      "options": [
+        "Actual hours with budgeted hours",
+        "Budgeted output with actual output",
+        "Actual wages with standard wages",
+        "Standard hours for actual output with actual hours"
+      ],
+      "answer": 3,
+      "explanation": "Efficiency = standard hours for actual output ÷ actual hours worked.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Under a straight piece-rate system, labour cost per unit:",
+      "options": [
+        "Stays the same regardless of speed",
+        "Falls as workers work faster",
+        "Rises as workers work faster",
+        "Depends on hours worked"
+      ],
+      "answer": 0,
+      "explanation": "Workers are paid a fixed amount per unit, so cost per unit does not change.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Wages paid during a two-day strike are treated as:",
+      "options": [
+        "Direct labour of the period",
+        "Normal idle time in overheads",
+        "A loss charged to profit or loss",
+        "Part of the prime cost"
+      ],
+      "answer": 2,
+      "explanation": "Strikes are abnormal causes of idle time and are written off.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Time allowed 12 hours, time taken 9 hours, rate Rs. 300 per hour. Pay under the Halsey scheme is:",
+      "options": [
+        "Rs. 3,600",
+        "Rs. 2,700",
+        "Rs. 3,150",
+        "Rs. 3,375"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 2,700 + 50% × 3 hours × Rs. 300 (Rs. 450) = Rs. 3,150.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Time allowed 12 hours, time taken 9 hours, rate Rs. 300 per hour. Pay under the Rowan scheme is:",
+      "options": [
+        "Rs. 3,375",
+        "Rs. 3,150",
+        "Rs. 3,600",
+        "Rs. 2,925"
+      ],
+      "answer": 0,
+      "explanation": "Bonus = (3 hours ÷ 12 hours) × 9 hours × Rs. 300 = Rs. 675; total Rs. 2,700 + Rs. 675 = Rs. 3,375.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Budgeted hours 8,000; actual hours 8,400; standard hours for actual output 7,980. The capacity ratio is:",
+      "options": [
+        "95%",
+        "99.75%",
+        "100%",
+        "105%"
+      ],
+      "answer": 3,
+      "explanation": "Capacity = 8,400 hours ÷ 8,000 hours = 105%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "4,000 hours are needed; 3,500 normal hours are available at Rs. 200 per hour; overtime is paid at Rs. 300 per hour. Total labour cost is:",
+      "options": [
+        "Rs. 850,000",
+        "Rs. 950,000",
+        "Rs. 800,000",
+        "Rs. 1,200,000"
+      ],
+      "answer": 0,
+      "explanation": "3,500 hours × Rs. 200 + 500 hours × Rs. 300 = Rs. 700,000 + Rs. 150,000 = Rs. 850,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Wastage is 4% of input. To obtain 9,600 good units, input must be:",
+      "options": [
+        "9,984 units",
+        "10,000 units",
+        "9,216 units",
+        "10,400 units"
+      ],
+      "answer": 1,
+      "explanation": "Input = 9,600 units ÷ 96% = 10,000 units.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Efficiency ratio is 110% and capacity ratio is 90%. The production volume ratio is:",
+      "options": [
+        "100%",
+        "200%",
+        "99%",
+        "122%"
+      ],
+      "answer": 2,
+      "explanation": "Production volume ratio = efficiency × capacity = 110% × 90% = 99%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A piece rate makes workers 20% faster. Variable overheads are Rs. 150 per labour hour and 12,000 hours were needed before. Variable overheads fall by:",
+      "options": [
+        "Rs. 360,000",
+        "Rs. 300,000",
+        "Rs. 1,800,000",
+        "No change at all"
+      ],
+      "answer": 1,
+      "explanation": "New hours = 12,000 hours ÷ 1.2 = 10,000 hours; saving 2,000 hours × Rs. 150 = Rs. 300,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which statement best distinguishes productivity from efficiency?",
+      "options": [
+        "Productivity uses money and efficiency uses hours",
+        "They are two names for the same measure",
+        "Efficiency ignores standards; productivity uses them",
+        "Productivity is output per input; efficiency compares with a standard"
+      ],
+      "answer": 3,
+      "explanation": "Productivity is an output/input ratio; efficiency measures actual performance against a predetermined standard.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Compare time-rate and piece-rate remuneration systems, giving two advantages and one disadvantage of each.",
+      "model_answer": "1. **Time rate:** workers are paid for hours worked, whatever their output.\n2. Advantages: simple to calculate and understand; workers are not tempted to rush and harm quality.\n3. Disadvantage: no direct incentive to work faster; needs close supervision.\n4. **Piece rate:** workers are paid per unit produced.\n5. Advantages: rewards higher output; labour cost per unit is known in advance.\n6. Disadvantage: quality may suffer and inspection costs rise; earnings fall when output is disrupted, so a guaranteed minimum is often needed.",
+      "marking_points": [
+        {
+          "point": "Time rate described",
+          "marks": 1
+        },
+        {
+          "point": "Time rate advantages",
+          "marks": 1
+        },
+        {
+          "point": "Time rate disadvantage",
+          "marks": 1
+        },
+        {
+          "point": "Piece rate described",
+          "marks": 1
+        },
+        {
+          "point": "Piece rate advantages",
+          "marks": 1
+        },
+        {
+          "point": "Piece rate disadvantage",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Fatima Textiles Limited's weaving department has 50 workers, each working 200 hours a month at Rs. 250 per hour. Each worker produces 4 metres of fabric per hour, of which 8% of total production is rejected (rejected fabric has no value). The material cost is Rs. 150 per metre produced. Management offers a bonus of Rs. 30 per good metre if workers cut rejects to 5% of total production; output per hour is expected to remain the same.\nEvaluate whether the bonus scheme is financially beneficial, assuming all good fabric can be sold at Rs. 500 per metre.",
+      "model_answer": "1. Total production per month = 50 workers × 200 hours × 4 metres = **40,000 metres** (same under both).\n2. Current good metres = 40,000 metres × 92% = **36,800 metres**; proposed = 40,000 metres × 95% = **38,000 metres**.\n3. Extra good metres = **1,200 metres**; extra revenue = 1,200 metres × Rs. 500 = **Rs. 600,000**.\n4. Material and basic wages are unchanged: material 40,000 metres × Rs. 150 = Rs. 6,000,000; wages 10,000 hours × Rs. 250 = Rs. 2,500,000.\n5. Bonus cost = 38,000 metres × Rs. 30 = **Rs. 1,140,000**.\n6. Net effect = Rs. 600,000 − Rs. 1,140,000 = **Rs. 540,000 worse** per month.\n7. The bonus is too generous; a bonus paid only on the **extra** good metres, or about Rs. 15.79 per good metre (Rs. 600,000 ÷ 38,000 metres) at most, would break even.\n8. Recommendation: reject the scheme as designed; redesign it, for example sharing the cost saving from fewer rejects.",
+      "marking_points": [
+        {
+          "point": "Total production",
+          "marks": 1
+        },
+        {
+          "point": "Good metres both cases",
+          "marks": 1
+        },
+        {
+          "point": "Extra revenue",
+          "marks": 1
+        },
+        {
+          "point": "Unchanged costs",
+          "marks": 1
+        },
+        {
+          "point": "Bonus cost",
+          "marks": 1
+        },
+        {
+          "point": "Net effect",
+          "marks": 1
+        },
+        {
+          "point": "Break-even bonus",
+          "marks": 1
+        },
+        {
+          "point": "Recommendation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Distinguish between labour productivity and labour efficiency, and explain three reasons why a department might show high productivity but low efficiency.",
+      "model_answer": "1. **Productivity** is the ratio of output to input (for example units per hour), measured without reference to a standard.\n2. **Efficiency** compares standard hours allowed for the actual output with actual hours worked; it measures performance against a predetermined standard.\n3. Reason: **new machinery** raises output per hour (productivity), while the standard has been tightened to the new expected rate, so efficiency against it may be low.\n4. Reason: the **standard** may be set too tightly (ideal rather than attainable), so even good productivity shows as inefficiency.\n5. Reason: the **mix** of products may shift towards items with easy, high-volume output, raising units per hour but not matching the standards for each product.\n6. Management should look at both measures and investigate the causes before acting.",
+      "marking_points": [
+        {
+          "point": "Productivity defined",
+          "marks": 1
+        },
+        {
+          "point": "Efficiency defined",
+          "marks": 1
+        },
+        {
+          "point": "Reason 1",
+          "marks": 1
+        },
+        {
+          "point": "Reason 2",
+          "marks": 1
+        },
+        {
+          "point": "Reason 3",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    }
+  ],
+  "student_questions": [
+    "How is overtime premium treated in product costs?",
+    "What's the difference between normal and abnormal idle time?",
+    "How do I calculate the efficiency ratio?",
+    "What's the difference between productivity and efficiency?",
+    "How do the Halsey and Rowan schemes work?",
+    "When is a piece-rate system better than a time rate?",
+    "How do I evaluate an incentive scheme?",
+    "How do saved labour hours affect overheads?",
+    "How do I handle wastage percentages?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1",
+      "marks": 6,
+      "what_was_tested": "Applied and over/under absorbed overheads where production was suspended and full wages paid (idle time) (see T06); 10% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6",
+      "marks": 8,
+      "what_was_tested": "Evaluate an incentive plan to raise workers' productivity (all workers, wastage of total production, rejected units' material); 19% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Incentive plan to reduce wastage in two processes (full cost of rejected units, saving and bonus); 22% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Labour options for an order (efficiency improvement, overtime, piece rate) with fixed/variable overheads (7) and the difference between productivity and efficiency (3); 23% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Evaluate a piece-rate plan with efficiency gain against a bonus for units completed within 90% of standard time; 29% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Shortage of skilled labour: substitute labour causing higher wastage and rejects versus alternatives; 43% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "Labour supply constraint (efficiency up 15% against demand up 25%) leading to a production or import decision",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Pakistani statutory contributions (such as EOBI) are mentioned only as examples of employer costs; current rates were not checked and are not used.",
+    "Comment-only session (Spring 2020): marks are null.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

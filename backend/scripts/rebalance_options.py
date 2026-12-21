@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from app import llm, material  # noqa: E402
 from app.questions import balanced_options, check_arithmetic, clean_style  # noqa: E402
 
-CODES = ("CAF-01", "CAF-08")
+CODES = [a for a in sys.argv[1:] if not a.startswith("--")] or material.course_codes()
 BATCH = 6
 
 

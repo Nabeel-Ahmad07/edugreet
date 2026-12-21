@@ -1,0 +1,536 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T22",
+  "order": 22,
+  "section": "C",
+  "title": "ICT in risk identification, reporting and management",
+  "standards": [
+    "Syllabus C.4"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C.4 (P2/T1): Explains how ICT supports the identification, reporting and management of risk in organization"
+  ],
+  "summary": "This chapter covers how ICT supports the risk management cycle, tools for risk identification such as automated scanners, assessment tools such as scoring, KRIs and models, monitoring and response tools, reporting through centralised repositories and automated reports, and selecting and controlling risk technology.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Role of ICT in risk management",
+      "content": "The syllabus asks students to **explain how ICT supports the identification, reporting and management of risk in an organization** (C.4).\n\n**Enterprise risk management (ERM)** is the process of identifying, assessing, responding to, monitoring and reporting risks across the whole organisation. ICT supports every stage.\n\n**The risk management cycle and ICT support**\n\n| Stage | ICT support |\n|---|---|\n| **Identify** | Automated risk scanners, data analytics, threat intelligence feeds, incident databases |\n| **Assess** | Risk scoring tools, models and simulations, heat maps |\n| **Respond** | Workflow for action plans, automated controls, incident response systems |\n| **Monitor** | Real-time monitoring tools, key risk indicator dashboards, continuous control monitoring |\n| **Report** | Centralised risk repositories, automated reporting systems, board dashboards |\n\n**Benefits of using ICT in risk management**\n\n1. **Speed:** risks detected and reported in real time rather than at period-end.\n2. **Coverage:** analysis of entire datasets, not samples.\n3. **Consistency:** standard risk methodologies across the organisation.\n4. **Consolidated view:** enterprise-wide picture for senior management and the board.\n5. **Accountability:** risk owners, actions and deadlines tracked.\n6. **Audit trail:** evidence of risk assessments and responses.\n7. **Better decisions:** data-driven prioritisation.\n\n**Limitations:** cost, dependence on data quality, false positives that overwhelm staff, over-reliance on tools, and the risks of the tools themselves (they must be secured and controlled).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "ICT for risk identification",
+      "content": "**Automated risk scanners (vulnerability scanners)**\n\n- automatically **scan IT systems, networks and applications** to **identify security vulnerabilities and configuration weaknesses** (missing patches, open ports, weak settings, default passwords);\n- produce prioritised lists of issues for remediation;\n- run regularly or continuously.\n\nThey differ from **penetration testing** (simulating attacks), **intrusion detection systems** (monitoring traffic for attacks in progress) and **predictive analytics** (forecasting future risks).\n\n**Autumn 2026 Q1(xii)** (1 mark) asked for the primary purpose of automated risk scanners. On the description above, the best option is **identifying security vulnerabilities and configuration weaknesses through automated scanning**; the other options (encryption with reporting, continuous traffic monitoring with incident response, blocking access attempts) describe other tools. Spring 2026 Q1(xv) also asked how automated risk scanners assist risk management.\n\n**Other identification tools**\n\n- **Data analytics and anomaly detection:** spotting unusual transactions, journal entries, payments or employee behaviour (possible fraud).\n- **Threat intelligence platforms:** information on new cyber threats.\n- **Social media and news monitoring:** emerging reputational risks.\n- **IoT sensors:** detecting physical risks such as temperature, fire or equipment failure.\n- **Process mining:** analysing system logs to find process deviations and control bypasses.\n- **Surveys and risk self-assessment tools** for managers.\n\n**Example (own).** A bank runs weekly vulnerability scans across its servers, discovers unpatched systems exposed to the internet, and assigns remediation tasks before attackers exploit them.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "ICT for risk assessment and analysis",
+      "content": "Once risks are identified, ICT helps **assess likelihood and impact** and prioritise them.\n\n**Tools and techniques**\n\n1. **Risk scoring and heat maps:** software calculates risk scores (likelihood × impact) and displays them visually, highlighting high risks.\n2. **Predictive analytics and machine learning:** forecasting likely future risks (credit defaults, customer churn, equipment failure, fraud probabilities).\n3. **Simulation and scenario analysis:** modelling the impact of events (Monte Carlo simulation of cash flows, stress testing of bank portfolios, cyber incident scenarios).\n4. **Key risk indicators (KRIs):** metrics calculated automatically from system data that signal rising risk (for example overdue receivables, system downtime, failed logins, staff turnover).\n5. **Risk quantification models:** estimating financial impact of cyber or operational risks.\n6. **Geographic information systems:** mapping exposure to natural hazards.\n\n**Example (own).** An insurer uses a model combining weather data, property locations and historical claims to estimate flood losses under different scenarios, guiding reinsurance purchases and pricing.\n\n**Benefits:** more objective, data-based assessment; scenarios can be rerun quickly; consistent methodology; faster re-assessment when conditions change.\n\n**Caution:** models are only as good as their data and assumptions; results should be challenged and combined with management judgment.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "ICT for risk monitoring and response",
+      "content": "**Real-time monitoring tools**\n\n- monitor **network traffic, systems, transactions and user behaviour** continuously;\n- **send real-time alerts** to security or risk teams when thresholds are breached;\n- examples: **SIEM**, intrusion detection and prevention systems, **user and entity behaviour analytics (UEBA)**, fraud monitoring systems in banks, application performance monitoring.\n\n**Continuous control monitoring (CCM)**\n\n- automated tests of controls on a continuous basis (for example checking every payment against approved suppliers and limits, or detecting segregation-of-duties conflicts in user access);\n- exceptions are routed to owners for investigation.\n\n**Incident response systems**\n\n- record, classify, escalate and track incidents (cyber attacks, outages, fraud cases) through to resolution;\n- support coordination, communication and lessons learned;\n- integrate with playbooks for common incidents.\n\n**Business continuity and disaster recovery tools**\n\n- automated failover, backup and replication systems;\n- emergency notification systems to contact staff.\n\n**Workflow and action tracking**\n\n- assign risk response actions to owners with deadlines and reminders;\n- track progress and escalate overdue actions.\n\n**Integration matters.** Monitoring tools should feed the incident system and risk repository so that alerts become tracked incidents and update risk assessments.\n\n**Example (own).** A payment company's fraud system scores each transaction in milliseconds; high-risk transactions are blocked and customers asked to confirm by SMS, while the incident system logs confirmed fraud for investigation.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "ICT for risk reporting",
+      "content": "**Centralised risk repositories (risk registers)**\n\n- a single **database of all risks**, owners, assessments, controls, incidents and actions across the organisation;\n- replaces fragmented spreadsheets and separate regional databases;\n- gives head office a **consolidated, enterprise-wide view of risks**;\n- supports consistent methodology and audit trails.\n\n**Autumn 2026 Q1(xiii)** (1 mark): a global group's regional offices kept risk records in separate databases, so head office could not see enterprise-wide risk. The solution that directly addresses this is **centralised risk repositories**. Incident response systems, real-time monitoring and automated reporting help, but they do not by themselves consolidate fragmented records.\n\n**Design points for a repository:** a common risk taxonomy and scoring scale, defined risk owners, links between risks, controls and incidents, role-based access, and version history.\n\n**Automated reporting systems**\n\n- generate **risk reports and dashboards** automatically from repository and system data;\n- deliver timely reports to management, risk committees, the board and regulators;\n- reduce manual effort and errors in report preparation.\n\n**Dashboards and visualisation**\n\n- heat maps, KRI trends, top-risk lists and action status;\n- drill-down from enterprise view to business units.\n\n**Governance, risk and compliance (GRC) software** combines risk registers, control libraries, compliance tracking, policy management, incident logs and reporting in one integrated platform.\n\n**Regulatory reporting:** banks and listed companies use automated systems to meet regulators' reporting requirements on risks and incidents (for example cyber incident reporting expected by SBP and SECP for regulated entities).",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Selecting and controlling risk management technology",
+      "content": "**Matching problems to ICT solutions**\n\n| Problem | Suitable ICT solution |\n|---|---|\n| Risk records scattered across regional databases | Centralised risk repository / GRC platform |\n| Unknown weaknesses in IT systems | Automated risk (vulnerability) scanners |\n| Need for immediate alerts on suspicious activity | Real-time monitoring tools (SIEM, IDS) |\n| Slow, manual monthly risk reports | Automated reporting systems and dashboards |\n| Poor coordination when incidents occur | Incident response systems |\n| Need to forecast future risk events | Predictive analytics and models |\n| Controls tested only annually | Continuous control monitoring |\n\n**Implementation considerations**\n\n1. **Clear requirements** linked to the risk management framework.\n2. **Data quality and integration** with source systems.\n3. **Defined ownership** of risks and tool administration.\n4. **Training** of risk owners and users.\n5. **Security of the tools themselves** – risk repositories contain sensitive information.\n6. **Tuning** to reduce false positives so alerts are acted on.\n7. **Cost-benefit and ROI** evaluation.\n8. **Governance:** management and board use outputs in decisions.\n\n**Limitations to remember**\n\n- tools support but **do not replace judgment**;\n- over-reliance may cause risks outside the tools' scope to be missed;\n- poor data lead to misleading risk pictures;\n- alert fatigue can cause genuine warnings to be ignored.\n\n**Exam angle.** This outcome is examined at T1 level. Expect MCQs matching tools to purposes (as in 2026) and short explanations of how ICT helps identify, assess, monitor and report risk.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Enterprise risk management",
+      "definition": "Organisation-wide process for identifying, assessing, responding to, monitoring and reporting risks."
+    },
+    {
+      "term": "Automated risk scanner",
+      "definition": "Tool that scans systems to identify vulnerabilities and configuration weaknesses."
+    },
+    {
+      "term": "Key risk indicator",
+      "definition": "A metric signalling changes in risk exposure."
+    },
+    {
+      "term": "Heat map",
+      "definition": "Visual display of risks by likelihood and impact."
+    },
+    {
+      "term": "Real-time monitoring tool",
+      "definition": "Software monitoring activity continuously and sending alerts."
+    },
+    {
+      "term": "Continuous control monitoring",
+      "definition": "Automated, ongoing testing of controls."
+    },
+    {
+      "term": "Incident response system",
+      "definition": "Tool for recording, escalating and tracking incidents to resolution."
+    },
+    {
+      "term": "Centralised risk repository",
+      "definition": "A single database of enterprise-wide risks and responses."
+    },
+    {
+      "term": "GRC software",
+      "definition": "Integrated governance, risk and compliance platform."
+    },
+    {
+      "term": "Alert fatigue",
+      "definition": "Ignoring alerts because of excessive false positives."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Risk cycle and ICT",
+      "content": "Identify (scanners, analytics) → assess (scoring, models) → respond (workflow, incident systems) → monitor (real-time tools, CCM) → report (repositories, automated reports)",
+      "when_to_use": "Explaining ICT support."
+    },
+    {
+      "name": "Risk score",
+      "content": "Risk score = likelihood × impact",
+      "when_to_use": "Prioritising risks."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Suggest an ICT solution: (a) unpatched servers are unknown to IT; (b) branch risk registers are kept in separate spreadsheets; (c) the security team needs instant alerts of suspicious logins; (d) monthly risk reports take a week to prepare manually.",
+      "solution_steps": [
+        "(a) Automated risk (vulnerability) scanners identify missing patches and weak configurations.",
+        "(b) A centralised risk repository consolidates risks into one database.",
+        "(c) Real-time monitoring tools such as SIEM or UEBA send immediate alerts.",
+        "(d) Automated reporting systems generate risk reports and dashboards from the repository."
+      ],
+      "final_answer": "(a) scanners; (b) central repository; (c) real-time monitoring; (d) automated reporting.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A leasing company wants to monitor credit risk in its portfolio of 20,000 leases. Explain how ICT can help assess and monitor this risk.",
+      "solution_steps": [
+        "Predictive models score each lessee's probability of default using payment history and financial data.",
+        "Key risk indicators such as overdue amounts and days past due are calculated automatically from the leasing system each day.",
+        "Dashboards and heat maps show concentrations of risk by sector and region.",
+        "Alerts notify collection teams when a lessee crosses a risk threshold, and workflow tracks follow-up actions.",
+        "Stress testing simulates the impact of an economic downturn on expected losses."
+      ],
+      "final_answer": "Predictive scoring, automated KRIs, dashboards, alerts with workflow, and stress testing.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A multinational's regional offices record risks in separate local databases; incidents are tracked by email; and the board receives a manually compiled risk report twice a year. Recommend an ICT-based approach and discuss benefits and limitations.",
+      "solution_steps": [
+        "Implement a centralised risk repository or GRC platform holding all regional risks, owners, controls and actions under a common methodology.",
+        "Use an incident response system to log, escalate and track incidents instead of email, linked to the repository.",
+        "Add automated reporting and dashboards so the board and risk committee receive up-to-date, consolidated reports more frequently.",
+        "Benefits: an enterprise-wide view, consistency, accountability, timeliness and an audit trail.",
+        "Limitations: implementation cost, data migration and quality issues, training needs and the need to secure the platform; management judgment remains essential."
+      ],
+      "final_answer": "Central GRC repository, incident system and automated reporting, with cost, data and judgment limitations.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Confusing automated risk scanners with traffic monitoring tools.",
+      "correct_way": "Scanners identify vulnerabilities and configuration weaknesses."
+    },
+    {
+      "mistake": "Choosing real-time monitoring for fragmented risk records.",
+      "correct_way": "A centralised risk repository solves fragmentation."
+    },
+    {
+      "mistake": "Assuming tools replace management judgment.",
+      "correct_way": "Tools support but do not replace judgment."
+    },
+    {
+      "mistake": "Ignoring data quality in risk tools.",
+      "correct_way": "Poor data give misleading risk pictures."
+    },
+    {
+      "mistake": "Overlooking alert fatigue.",
+      "correct_way": "Tune tools to reduce false positives."
+    },
+    {
+      "mistake": "Describing ICT generally without linking to risk stages.",
+      "correct_way": "Link tools to identify, assess, monitor and report."
+    }
+  ],
+  "exam_tips": [
+    "Learn the purpose of each tool for MCQs: scanner, monitoring, repository, reporting, incident system.",
+    "Use the risk cycle to structure explanations.",
+    "Match solutions to the specific problem in the scenario.",
+    "Mention limitations briefly for balance."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The primary purpose of automated risk scanners is to:",
+      "options": [
+        "Encrypt sensitive data",
+        "Find vulnerabilities",
+        "Block all user logins",
+        "Prepare board minutes"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 Q1(xii).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Fragmented regional risk records are best addressed by:",
+      "options": [
+        "Centralised risk repositories",
+        "Incident response systems",
+        "Real-time monitoring tools",
+        "Automated reporting only"
+      ],
+      "answer": 0,
+      "explanation": "Autumn 2026 Q1(xiii).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A visual display of risks by likelihood and impact is a:",
+      "options": [
+        "Data mart",
+        "Star schema",
+        "Heat map",
+        "Gantt chart"
+      ],
+      "answer": 2,
+      "explanation": "Heat map.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Tools that monitor activity continuously and send alerts are:",
+      "options": [
+        "Data warehouses",
+        "ETL tools",
+        "Spreadsheets",
+        "Real-time monitoring tools"
+      ],
+      "answer": 3,
+      "explanation": "Monitoring.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A metric signalling rising risk, such as failed logins, is a:",
+      "options": [
+        "Key performance budget",
+        "Key risk indicator",
+        "Control total",
+        "Hash value"
+      ],
+      "answer": 1,
+      "explanation": "KRI.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Automatically testing every payment against approved limits is:",
+      "options": [
+        "Continuous control monitoring",
+        "Penetration testing",
+        "Data warehousing",
+        "Normalization"
+      ],
+      "answer": 0,
+      "explanation": "CCM.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Recording, escalating and tracking cyber incidents uses:",
+      "options": [
+        "Heat maps",
+        "Vulnerability scanners",
+        "Incident response systems",
+        "Data lakes"
+      ],
+      "answer": 2,
+      "explanation": "Incident systems.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An integrated platform for risks, controls and compliance is:",
+      "options": [
+        "CRM software",
+        "ERP payroll",
+        "A data mart",
+        "GRC software"
+      ],
+      "answer": 3,
+      "explanation": "GRC.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Analysing system logs to find deviations from standard processes is:",
+      "options": [
+        "Data masking",
+        "Process mining",
+        "Load balancing",
+        "Encryption"
+      ],
+      "answer": 1,
+      "explanation": "Process mining.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Excessive false positives causing staff to ignore warnings is:",
+      "options": [
+        "Alert fatigue",
+        "Model drift",
+        "Data minimisation",
+        "Vendor lock-in"
+      ],
+      "answer": 0,
+      "explanation": "Alert fatigue.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Modelling the effect of a recession on loan losses is:",
+      "options": [
+        "Data cleansing",
+        "Vulnerability scanning",
+        "Stress testing",
+        "Change management"
+      ],
+      "answer": 2,
+      "explanation": "Scenario/stress testing.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Simulating attacks on infrastructure to uncover flaws is:",
+      "options": [
+        "Automated risk scanning",
+        "Continuous control monitoring",
+        "Risk reporting",
+        "Penetration testing"
+      ],
+      "answer": 3,
+      "explanation": "Pen testing differs from scanning.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain how ICT supports each stage of the risk management process.",
+      "model_answer": "1. **Identification:** automated risk scanners, analytics and threat intelligence find risks and vulnerabilities.\n2. **Assessment:** risk scoring tools, heat maps, predictive models and simulations estimate likelihood and impact.\n3. **Response:** workflow systems, automated controls and incident response systems manage actions.\n4. **Monitoring:** real-time monitoring tools, KRIs and continuous control monitoring track risk.\n5. **Reporting:** centralised risk repositories and automated reporting systems give timely, consolidated reports.",
+      "marking_points": [
+        {
+          "point": "Identify",
+          "marks": 1
+        },
+        {
+          "point": "Assess",
+          "marks": 1
+        },
+        {
+          "point": "Respond",
+          "marks": 1
+        },
+        {
+          "point": "Monitor",
+          "marks": 1
+        },
+        {
+          "point": "Report",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Explain the benefits of a centralised risk repository and automated risk reporting for a group with many regional offices.",
+      "model_answer": "1. A **single database** consolidates all regional risks, owners, controls and actions.\n2. Head office obtains an **enterprise-wide view** and can compare regions using a common methodology.\n3. **Automated reports and dashboards** deliver timely information to management and the board with less manual effort.\n4. The system provides **accountability and an audit trail** for risk assessments and responses.",
+      "marking_points": [
+        {
+          "point": "Single database",
+          "marks": 1
+        },
+        {
+          "point": "Enterprise view",
+          "marks": 1
+        },
+        {
+          "point": "Automated reports",
+          "marks": 1
+        },
+        {
+          "point": "Accountability",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A cement company's IT risks are unknown until incidents occur, cyber alerts go unnoticed at night, and incidents are managed through email. Recommend three ICT solutions, explaining how each works, and two limitations.",
+      "model_answer": "1. **Automated risk scanners** regularly scan systems for vulnerabilities and configuration weaknesses.\n2. This identifies weaknesses **before** they are exploited, with prioritised remediation.\n3. **Real-time monitoring tools** (SIEM, possibly through a managed SOC) watch activity 24/7 and send alerts immediately.\n4. An **incident response system** records, escalates and tracks incidents to resolution with playbooks.\n5. Limitation: **false positives and alert fatigue** if tools are not tuned.\n6. Limitation: **cost, data quality and the need for skilled staff**; tools do not replace judgment.",
+      "marking_points": [
+        {
+          "point": "Scanner",
+          "marks": 1
+        },
+        {
+          "point": "Scanner benefit",
+          "marks": 1
+        },
+        {
+          "point": "Monitoring",
+          "marks": 1
+        },
+        {
+          "point": "Incident system",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 1",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "How does ICT help manage risk?",
+    "What do automated risk scanners do?",
+    "How are risk scanners different from monitoring tools?",
+    "What is a key risk indicator?",
+    "What is continuous control monitoring?",
+    "What is a centralised risk repository?",
+    "What is GRC software?",
+    "What are the limitations of risk management technology?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(xii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: primary purpose of automated risk scanners (identify vulnerabilities and configuration weaknesses)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(xiii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: ICT solution for fragmented regional risk records (centralised risk repositories)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(xv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: how automated risk scanners assist risk management",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The correct answer to Spring 2026 Q1(xv) was not stated in the examiners' comments and is not asserted here.",
+    "The reference to SBP and SECP cyber incident reporting expectations is general; their documents were not opened.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T08",
+  "order": 8,
+  "section": "A",
+  "title": "Types of database: relational, NoSQL, object and graph",
+  "standards": [
+    "Syllabus A.6"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "A.6 (P1/T1): Understand various database management systems, including Relational Database Management Systems (RDBMS), NoSQL, Object Databases, and Graph Databases"
+  ],
+  "summary": "This chapter covers why different DBMS types exist, relational databases, NoSQL databases and their types, object databases, graph databases, and how to compare and choose among them.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why different types of DBMS exist",
+      "content": "The syllabus asks students to **understand various database management systems, including Relational Database Management Systems (RDBMS), NoSQL, Object Databases, and Graph Databases** (A.6).\n\nNo single database model suits every need. Organisations choose a DBMS type according to:\n\n1. **Data structure:** tables, documents, objects or networks of relationships.\n2. **Volume and velocity:** small transactional systems versus Big Data streams.\n3. **Consistency needs:** strict accuracy (banking) versus speed and availability (social media feeds).\n4. **Query patterns:** standard reports, flexible searches or relationship traversal.\n5. **Scalability:** scaling up one server versus scaling out across many servers.\n6. **Skills and cost:** availability of expertise, licensing and support.\n\n**Historical development**\n\n- **Hierarchical and network models** (early mainframes) stored data as trees or linked records; fast but inflexible.\n- **Relational model** (from the 1970s) organised data into tables queried with SQL and became the standard for business systems.\n- **Object-oriented databases** emerged for complex data used by object-oriented programs.\n- **NoSQL databases** grew with the web and Big Data to handle huge, varied and fast data.\n- **Graph databases** focus on relationships, supporting social networks, fraud detection and recommendations.\n\nMany organisations use **polyglot persistence**: several database types side by side, each for the job it does best. For example, an online retailer may keep orders in an RDBMS, product catalogues in a document database, session data in a key-value store and its recommendation network in a graph database.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Relational database management systems (RDBMS)",
+      "content": "An **RDBMS** stores data in **tables (relations)** of rows and columns, linked by **primary and foreign keys**, and queried using **SQL (Structured Query Language)**.\n\n**Key features**\n\n- **Fixed schema:** structure defined in advance (fields and data types).\n- **Relationships** enforced by keys and **referential integrity**.\n- **ACID transactions** for reliable processing (chapter 6).\n- **Normalization** to reduce redundancy (chapter 7).\n- **Powerful querying** with joins, aggregations and views.\n- **Mature security, backup and tools.**\n\n**Advantages**\n\n- strong data integrity and consistency;\n- well-understood, widely supported, many skilled staff;\n- ideal for structured, transactional data such as accounting, banking, payroll and ERP systems.\n\n**Limitations**\n\n- less suited to **unstructured or rapidly changing** data;\n- schema changes can be disruptive;\n- **scaling out** across many servers is harder; traditionally scaled **vertically** (bigger servers);\n- complex joins can slow very large queries.\n\n**Examples (generic):** commercial and open-source SQL databases used by most ERP and accounting systems.\n\n**Illustration.** A bank's core banking system keeps customers, accounts and transactions in related tables. ACID transactions ensure that a transfer of Rs. 200,000 debits one account and credits another together, and referential integrity prevents transactions for non-existent accounts.\n\n**Views and stored procedures.** RDBMSs also let administrators create views that hide sensitive columns and stored procedures that apply business rules consistently, which supports both security and integrity.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "NoSQL databases",
+      "content": "**NoSQL** (\"not only SQL\") databases store data in **non-tabular** formats with **flexible schemas**, designed for **large volumes, high velocity and varied data**, and usually **scale horizontally** across many servers.\n\n**Main types**\n\n| Type | How data are stored | Typical use |\n|---|---|---|\n| **Document** | Self-describing documents (often JSON) with varying fields | Product catalogues, content management, user profiles |\n| **Key-value** | Simple pairs of a unique key and a value | Session data, shopping carts, caching |\n| **Column-family (wide-column)** | Data grouped in columns across many servers | Large-scale time-series, IoT and log data |\n| **Graph** | Nodes and relationships (see S5) | Social networks, fraud rings |\n\n**Features**\n\n- **Schema flexibility:** new fields can be added without redesigning tables.\n- **Horizontal scalability** and high availability through replication.\n- **High performance** for specific access patterns.\n- Often follow **BASE** (basically available, soft state, eventually consistent) rather than strict ACID, trading immediate consistency for availability and speed; many now offer ACID options.\n\n**Advantages:** handles semi-structured and unstructured Big Data, scales cheaply, supports rapid development.\n\n**Limitations:** weaker consistency in some designs, less standardised query languages, fewer skills available, and complex joins are harder.\n\n**Example.** An e-commerce site stores product details in a document database because phones, books and clothes each have different attributes. Adding a new attribute such as \"fabric\" needs no schema change.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Object databases",
+      "content": "An **object database (object-oriented DBMS)** stores data as **objects**, in the same way as **object-oriented programming languages**, combining data (attributes) and behaviour (methods).\n\n**Key concepts**\n\n- **Objects:** instances with attributes and methods (for example, an Invoice object with lines and a method to calculate totals).\n- **Classes:** templates defining objects.\n- **Inheritance:** a class can inherit features from another (a \"Savings Account\" inherits from \"Account\").\n- **Encapsulation:** data and behaviour are packaged together.\n- **Object identity:** each object has a unique identifier independent of its values.\n- **Complex data types:** objects can contain other objects, lists and multimedia.\n\n**Advantages**\n\n- natural fit for applications written in object-oriented languages, avoiding the \"impedance mismatch\" of converting objects into tables;\n- handles **complex, nested data** such as engineering designs (CAD), multimedia and scientific data;\n- relationships navigated directly through object references, which can be fast.\n\n**Limitations**\n\n- less widely used and supported than relational systems;\n- lack of a universal standard query language;\n- fewer skilled staff;\n- less suited to ad hoc reporting by business users.\n\n**Object-relational databases** add object features (user-defined types, inheritance) to relational systems, giving a compromise used widely in practice.\n\n**Example.** An engineering firm stores aircraft component designs, each made of sub-assemblies with geometry, materials and simulation methods, in an object database used by its design software.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Graph databases",
+      "content": "A **graph database** stores data as **nodes** (entities), **edges** (relationships) and **properties** (attributes of nodes and edges). Relationships are stored directly rather than calculated through joins.\n\n**Key features**\n\n- **Relationship-first design:** connections are as important as the data.\n- **Fast traversal** of relationships, even many levels deep (\"friends of friends\").\n- **Flexible schema** for adding new types of node and relationship.\n- Specialised **graph query languages**.\n\n**Typical uses**\n\n- **Fraud detection:** finding rings of accounts sharing phone numbers, devices or addresses.\n- **Social networks:** connections between people and content.\n- **Recommendation engines:** customers who bought X also bought Y.\n- **Supply chain mapping:** dependencies between suppliers and components.\n- **Network and IT infrastructure management:** dependencies between servers and applications.\n- **Knowledge graphs** used by search engines and AI systems.\n\n**Advantages:** efficient for highly connected data, intuitive modelling of real-world networks, strong performance for relationship queries.\n\n**Limitations:** less suited to bulk aggregation and reporting, specialised skills needed, can be harder to scale across many servers for some workloads.\n\n**Example (own).** A bank models customers, accounts, devices and IP addresses as nodes. A query finds 40 new accounts all linked to the same device and two addresses within a week, revealing a likely fraud ring that would be slow to detect with many relational joins.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Comparing and choosing database types",
+      "content": "**Comparison**\n\n| Feature | RDBMS | NoSQL (document/key-value/column) | Object database | Graph database |\n|---|---|---|---|---|\n| Data model | Tables | Documents, key-value pairs, columns | Objects | Nodes and edges |\n| Schema | Fixed | Flexible | Class-based | Flexible |\n| Consistency | Strong (ACID) | Often eventual (BASE), varies | Strong | Usually ACID |\n| Scaling | Mainly vertical | Horizontal | Varies | Varies |\n| Best for | Transactions, accounting, ERP | Big Data, web, varied data | Complex objects, CAD, multimedia | Relationships, fraud, recommendations |\n\n**Choosing in scenarios**\n\n| Requirement | Suitable choice |\n|---|---|\n| General ledger with strict accuracy | RDBMS |\n| Millions of IoT readings per minute | Column-family NoSQL |\n| Product catalogue with varied attributes | Document NoSQL |\n| Shopping-cart session storage | Key-value NoSQL |\n| Detecting connected fraudulent accounts | Graph database |\n| Engineering design software objects | Object or object-relational database |\n\n**Factors to explain in an answer**\n\n1. **Nature of the data** (structured or varied).\n2. **Consistency requirements** (financial accuracy versus availability).\n3. **Volume, velocity and scalability.**\n4. **Query patterns** (reports, lookups, relationship traversal).\n5. **Cost, skills and integration** with existing systems.\n\n**Exam angle.** This outcome is tested at a lower level (P1/T1), so expect MCQs or short explanations: be able to match each type to its data model and a typical use.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "RDBMS",
+      "definition": "A database storing data in related tables queried with SQL."
+    },
+    {
+      "term": "SQL",
+      "definition": "Standard language for defining and querying relational databases."
+    },
+    {
+      "term": "NoSQL",
+      "definition": "Non-tabular databases with flexible schemas, built for scale and varied data."
+    },
+    {
+      "term": "Document database",
+      "definition": "NoSQL type storing self-describing documents such as JSON."
+    },
+    {
+      "term": "Key-value store",
+      "definition": "NoSQL type storing unique keys with associated values."
+    },
+    {
+      "term": "BASE",
+      "definition": "Basically available, soft state, eventually consistent approach."
+    },
+    {
+      "term": "Object database",
+      "definition": "A database storing data as objects with attributes and methods."
+    },
+    {
+      "term": "Inheritance",
+      "definition": "A class taking on features of another class."
+    },
+    {
+      "term": "Graph database",
+      "definition": "A database storing nodes, relationships and properties."
+    },
+    {
+      "term": "Polyglot persistence",
+      "definition": "Using several database types for different needs."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Match type to use",
+      "content": "Transactions → RDBMS; varied/Big Data → NoSQL; complex objects → object DB; relationships → graph DB",
+      "when_to_use": "Choosing a DBMS."
+    },
+    {
+      "name": "NoSQL types",
+      "content": "Document, key-value, column-family, graph",
+      "when_to_use": "Describing NoSQL."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Suggest a database type for: (a) a payroll system; (b) a social network's friend connections; (c) a website's shopping carts; (d) a news site's articles with varying fields.",
+      "solution_steps": [
+        "(a) Payroll needs structured data and strict accuracy: RDBMS.",
+        "(b) Friend connections are relationships: graph database.",
+        "(c) Shopping carts are simple lookups by session ID: key-value NoSQL store.",
+        "(d) Articles with varying fields suit a flexible schema: document NoSQL database."
+      ],
+      "final_answer": "(a) RDBMS; (b) graph; (c) key-value; (d) document.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "An insurance company stores policies in an RDBMS. It now wants to store claim photos, adjuster notes and telematics data from cars, which arrive in huge volumes and different formats. Should it add a NoSQL database? Explain.",
+      "solution_steps": [
+        "Telematics data arrive at high volume and velocity; a column-family NoSQL store can scale horizontally to handle them.",
+        "Claim photos and notes are unstructured or semi-structured; a document store can hold them with flexible schemas.",
+        "Policies and premiums need strict accuracy and ACID transactions, so they should stay in the RDBMS.",
+        "Using both (polyglot persistence) gives each workload a suitable database, linked by policy or claim ID.",
+        "The company must manage integration, consistency between systems, security and the skills needed for NoSQL."
+      ],
+      "final_answer": "Yes: add NoSQL for high-volume, varied data while keeping core policy records in the RDBMS.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A bank's fraud team uses SQL queries joining five tables to find accounts sharing devices, phone numbers and addresses. Queries take hours and miss complex rings. Explain how a graph database would help and its limitations.",
+      "solution_steps": [
+        "A graph database models customers, accounts, devices, phones and addresses as nodes, with edges for 'uses', 'owns' and 'lives at'.",
+        "Relationships are stored directly, so finding all accounts connected through shared devices or addresses several steps away is fast, without repeated joins.",
+        "This reveals fraud rings in near real time and supports visual investigation by analysts.",
+        "Limitations: graph databases are less suited to bulk financial reporting, need specialised skills and query languages, and must be integrated with core banking systems.",
+        "The bank should keep core transactions in its RDBMS and feed relationship data into the graph database for fraud analytics."
+      ],
+      "final_answer": "A graph database speeds relationship analysis for fraud detection, alongside the existing RDBMS.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying NoSQL means no SQL at all.",
+      "correct_way": "It means 'not only SQL'; some NoSQL systems support SQL-like queries."
+    },
+    {
+      "mistake": "Recommending NoSQL for general ledgers needing strict accuracy.",
+      "correct_way": "Use an RDBMS with ACID transactions."
+    },
+    {
+      "mistake": "Confusing graph databases with charts.",
+      "correct_way": "Graph databases store nodes and relationships."
+    },
+    {
+      "mistake": "Treating all NoSQL as one type.",
+      "correct_way": "Name document, key-value, column-family or graph."
+    },
+    {
+      "mistake": "Claiming relational databases cannot scale.",
+      "correct_way": "They scale mainly vertically; horizontal scaling is harder."
+    },
+    {
+      "mistake": "Ignoring the need to integrate multiple databases.",
+      "correct_way": "Polyglot persistence needs integration and governance."
+    }
+  ],
+  "exam_tips": [
+    "Match each DBMS type to its data model and one business use.",
+    "Mention consistency (ACID vs BASE) when comparing RDBMS and NoSQL.",
+    "For scenarios, justify the choice by data structure, volume and query needs.",
+    "Expect MCQs at this level; learn the defining feature of each type."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A database storing data in related tables queried by SQL is a(n):",
+      "options": [
+        "Graph database",
+        "RDBMS",
+        "Key-value store",
+        "Object database"
+      ],
+      "answer": 1,
+      "explanation": "RDBMS.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Nodes and edges are the building blocks of a:",
+      "options": [
+        "Graph database",
+        "Relational database",
+        "Spreadsheet",
+        "Document store"
+      ],
+      "answer": 0,
+      "explanation": "Graph database.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Storing self-describing JSON records is typical of a:",
+      "options": [
+        "Graph database",
+        "Hierarchical database",
+        "Document database",
+        "Flat file"
+      ],
+      "answer": 2,
+      "explanation": "Document NoSQL.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A database storing data with attributes and methods is a(n):",
+      "options": [
+        "Key-value store",
+        "Column store",
+        "Graph database",
+        "Object database"
+      ],
+      "answer": 3,
+      "explanation": "Object database.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "NoSQL databases usually scale by:",
+      "options": [
+        "Buying one bigger server",
+        "Adding more servers",
+        "Normalizing data",
+        "Reducing users"
+      ],
+      "answer": 1,
+      "explanation": "Horizontal scaling.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "The best choice for a general ledger needing strict accuracy is:",
+      "options": [
+        "RDBMS",
+        "Key-value store",
+        "Graph database",
+        "Data lake"
+      ],
+      "answer": 0,
+      "explanation": "ACID and integrity.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "'Eventually consistent' is a feature of the:",
+      "options": [
+        "ACID model",
+        "ANSI/SPARC model",
+        "BASE model",
+        "Star schema"
+      ],
+      "answer": 2,
+      "explanation": "BASE.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Detecting rings of accounts sharing devices suits a:",
+      "options": [
+        "Spreadsheet",
+        "Document store",
+        "Tape archive",
+        "Graph database"
+      ],
+      "answer": 3,
+      "explanation": "Relationship traversal.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A class taking on features of another class is:",
+      "options": [
+        "Normalization",
+        "Inheritance",
+        "Replication",
+        "Indexing"
+      ],
+      "answer": 1,
+      "explanation": "Inheritance.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Using several database types for different workloads is called:",
+      "options": [
+        "Polyglot persistence",
+        "Normalization",
+        "Denormalization",
+        "Data masking"
+      ],
+      "answer": 0,
+      "explanation": "Polyglot persistence.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Shopping-cart session data are best held in a:",
+      "options": [
+        "Graph database",
+        "Object database",
+        "Key-value store",
+        "Data warehouse"
+      ],
+      "answer": 2,
+      "explanation": "Simple lookups by key.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A limitation of traditional RDBMS for Big Data is:",
+      "options": [
+        "No support for keys",
+        "No SQL support",
+        "No security features",
+        "Harder horizontal scaling"
+      ],
+      "answer": 3,
+      "explanation": "Mainly vertical scaling.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Briefly describe RDBMS, NoSQL, object and graph databases, giving one use of each.",
+      "model_answer": "1. **RDBMS:** related tables queried with SQL, ACID transactions; e.g. accounting and ERP.\n2. **NoSQL:** flexible, non-tabular models (document, key-value, column) scaling horizontally; e.g. product catalogues or IoT data.\n3. **Object database:** stores objects with attributes and methods; e.g. engineering design data.\n4. **Graph database:** stores nodes and relationships; e.g. fraud detection or recommendations.",
+      "marking_points": [
+        {
+          "point": "RDBMS",
+          "marks": 1
+        },
+        {
+          "point": "NoSQL",
+          "marks": 1
+        },
+        {
+          "point": "Object",
+          "marks": 1
+        },
+        {
+          "point": "Graph",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Compare relational and NoSQL databases under five headings.",
+      "model_answer": "1. **Data model:** RDBMS uses tables; NoSQL uses documents, key-value pairs, columns or graphs.\n2. **Schema:** RDBMS has a fixed schema; NoSQL is flexible.\n3. **Consistency:** RDBMS provides strong ACID consistency; NoSQL often eventual (BASE).\n4. **Scalability:** RDBMS mainly vertical; NoSQL horizontal across many servers.\n5. **Best use:** RDBMS for structured transactions; NoSQL for large, varied, fast-changing data.",
+      "marking_points": [
+        {
+          "point": "Model",
+          "marks": 1
+        },
+        {
+          "point": "Schema",
+          "marks": 1
+        },
+        {
+          "point": "Consistency",
+          "marks": 1
+        },
+        {
+          "point": "Scalability",
+          "marks": 1
+        },
+        {
+          "point": "Use",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A logistics company needs to store (i) invoices and payments, (ii) GPS readings from 5,000 trucks every second, (iii) a network of hubs, routes and dependencies for route planning. Recommend a database type for each and justify.",
+      "model_answer": "1. (i) **RDBMS** for invoices and payments.\n2. Justification: structured financial data needing ACID transactions and referential integrity.\n3. (ii) **Column-family NoSQL** (or another scalable NoSQL store) for GPS readings.\n4. Justification: very high volume and velocity; horizontal scaling and fast writes.\n5. (iii) **Graph database** for the hub and route network.\n6. Justification: relationship-heavy data; fast traversal to find optimal routes and dependencies.",
+      "marking_points": [
+        {
+          "point": "(i) choice",
+          "marks": 1
+        },
+        {
+          "point": "(i) reason",
+          "marks": 1
+        },
+        {
+          "point": "(ii) choice",
+          "marks": 1
+        },
+        {
+          "point": "(ii) reason",
+          "marks": 1
+        },
+        {
+          "point": "(iii) choice",
+          "marks": 1
+        },
+        {
+          "point": "(iii) reason",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is an RDBMS?",
+    "What does NoSQL mean?",
+    "What are the main types of NoSQL database?",
+    "What is the difference between ACID and BASE?",
+    "What is an object database used for?",
+    "When should a company use a graph database?",
+    "Can a company use more than one type of database?",
+    "Which database is best for accounting data?"
+  ],
+  "past_paper_refs": [],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "No 2026 question specifically on database types was identified; the content is based on general knowledge of database systems.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

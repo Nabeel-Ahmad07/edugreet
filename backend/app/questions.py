@@ -534,9 +534,11 @@ def polish(db: Session, code: str, topic: Topic, qs: list[PracticeQuestion]) -> 
 
 # The model's own scratch reasoning left in a question ("Wait, let's check", "Let's fix the correct option")
 SCRATCH = re.compile(
-    r"\b(wait|hmm+|oops|let'?s|let us|if needed|re-?check(?:ing)?|double[- ]check|on second thought|i think|"
-    r"i will|we need to|the prompt|as instructed|craft(?:ing)? the|fix(?:ing)? (?:the )?correct|"
-    r"correct(?:ed)? option should|actually,|scratch|placeholder|tbd|todo)\b", re.I)
+    r"\b(wait(?=\s*[,.!:;]|\s*$)|hmm+|oops|let['’]s|lets (?:check|see|try|say|re)|let us|if needed|re-?check(?:ing)?|double[- ]check|"
+    r"on second thought|i think|we need to|the prompt|as instructed|craft(?:ing)? the|fix(?:ing)? (?:the )?correct|"
+    r"correct(?:ed)? option should|actually,|placeholder|tbd|todo)\b", re.I)
+# "I will" and "scratch" count only in the working: a question may say "I will pay Asad" or "built from scratch"
+SCRATCH_WORKING = re.compile(r"\b(i will|scratch)\b", re.I)
 # Amounts that cannot be real: "0,000,000", "1,00", "12345,000", "Rs. ,500"
 BAD_AMOUNT = re.compile(r"(?<![\d.,])0,\d{3}|\d,\d{1,2}(?![\d])(?!\s*\))|\d{4,},\d{3}|Rs\.?\s*,|,\d{4,}")
 _RESULT = re.compile(r"=\s*(?:Rs\.?\s*)?\(?(\d[\d,]*(?:\.\d+)?)\)?")
@@ -564,6 +566,25 @@ def _amounts(text: str) -> list[str]:
     return out
 
 
+def _short_figures(option: str) -> set[tuple[float, int]]:
+    """(value, decimals) of the figures an option writes in a short form: 'Rs. 4.0 million' or '18.0%'."""
+    return {(float(n.replace(",", "")), len(n.partition(".")[2]))
+            for n in re.findall(r"(\d[\d,]*(?:\.\d+)?)\s*(?:(?:million|mn|m|billion)\b|%)", option)}
+
+
+def _results(text: str) -> list[float]:
+    """The figures a working arrives at: what follows each '=' sign."""
+    return [float(n.replace(",", "")) for n in
+            re.findall(r"=\s*(?:Rs\.?\s*|DT[AL]\s*)?[(−-]?\s*(\d[\d,]*(?:\.\d+)?)", text)]
+
+
+def _reaches(option: str, question: str, working: str) -> bool:
+    """True when a working in millions or percent arrives at the option's figure without repeating its unit or
+    final zeros ('... = 4' for 'Rs. 4.0 million', '= 18%' for '18.0%', '= 34.87' for 'Rs. 34.9 million')."""
+    figures = {v for v in _short_figures(option)} - _short_figures(question)
+    return any(abs(round(r, d) - v) < 1e-9 for v, d in figures for r in _results(working))
+
+
 def defects(question: str, options: list, correct_index, explanation: str) -> list[str]:
     """Why a question must not be used (empty list = fine)."""
     out = []
@@ -576,7 +597,8 @@ def defects(question: str, options: list, correct_index, explanation: str) -> li
         out.append("two options are the same")
     expl = explanation or ""
     texts = [question or "", *opts, expl]
-    hit = next((m.group(0) for t in texts for m in [SCRATCH.search(t)] if m), None)
+    hit = next((m.group(0) for t in texts for m in [SCRATCH.search(t)] if m), None) or \
+        next((m.group(0) for m in [SCRATCH_WORKING.search(expl)] if m), None)
     if hit:
         out.append(f"scratch text left in ('{hit}')")
     if "?" in expl:
@@ -603,8 +625,9 @@ def defects(question: str, options: list, correct_index, explanation: str) -> li
                 break
             main_parts.append(sen)
         main = " ".join(main_parts)
-        if not right & set(_amounts(expl)):
+        chosen = opts[correct_index]
+        if not right & set(_amounts(expl)) and not _reaches(chosen, question, expl):
             out.append("correct option's figure does not appear in the working")
-        elif "=" in main and not right & set(_amounts(main)):
+        elif "=" in main and not right & set(_amounts(main)) and not _reaches(chosen, question, main):
             out.append("the working arrives at a different figure from the correct option")
     return out

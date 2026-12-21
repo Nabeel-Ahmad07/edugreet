@@ -1,0 +1,635 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T04",
+  "order": 4,
+  "section": "A",
+  "title": "The learning curve",
+  "standards": [
+    "Learning curve"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "A.d.3 (P1/T1): Compute the impact of a learning curve on the productivity of employees"
+  ],
+  "summary": "This chapter covers the learning curve: the doubling rule, the formula y = ax^b and learning index, incremental and steady-state times, finding the rate from data, using learning in pricing, labour and training decisions, conditions and limitations, and the effect on standards and budgets.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What the learning curve shows",
+      "content": "The syllabus asks students to **compute the impact of a learning curve on the productivity of employees** (A.d.3).\n\n**The learning effect.** When workers repeat a new, labour-intensive task, they become faster. The time per unit falls quickly at first and then more slowly, until a **steady state** is reached.\n\n**The learning curve rule.** Each time **cumulative output doubles**, the **cumulative average time per unit** falls to a fixed percentage of its previous value. That percentage is the **learning rate**.\n\n**Example (80% curve, first unit 100 hours):**\n\n| Cumulative units | Cumulative average hours per unit | Total hours |\n|---|---|---|\n| 1 | 100 | 100 |\n| 2 | 100 × 80% = 80 | 160 |\n| 4 | 80 × 80% = 64 | 256 |\n| 8 | 64 × 80% = 51.2 | 409.6 |\n\n**Key points**\n\n- The rate applies to the **cumulative average**, not to the time for the latest unit.\n- The time for an **incremental** group of units = total hours after the group − total hours before it. Units 5 to 8 above take 409.6 hours − 256 hours = 153.6 hours.\n- A **lower** percentage means **faster** learning (80% learns faster than 90%).\n- Learning often applies to **batches** rather than single units; \"unit\" in the formula then means a batch.\n\n**Spring 2026 Q1(v)** (1.5 marks) tested total hours for a stated number of machines on an 80% curve.",
+      "source_ids": [
+        "R1",
+        "R10"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The learning curve formula",
+      "content": "When output does not double neatly, use the formula:\n\n**y = a x^b**\n\n- **y** = cumulative average time per unit (or batch) for x units;\n- **a** = time for the **first** unit or batch;\n- **x** = cumulative number of units or batches;\n- **b** = learning index = **log (learning rate) ÷ log 2**.\n\n**Common learning indices (to three decimal places)**\n\n| Learning rate | b |\n|---|---|\n| 95% | −0.074 |\n| 90% | −0.152 |\n| 85% | −0.234 |\n| 80% | −0.322 |\n\nUse full calculator precision where possible; rounding b too early changes the hours.\n\n**Steps for an exam question**\n\n1. Find **a** (first batch time) and **b**.\n2. Total time for X cumulative batches = y × X = a × X^(b+1).\n3. Hours for a **new order** = total time at the end of the order − total time already used before it.\n4. Multiply by labour rate and any **hour-related costs** (variable overheads, supervision paid by the hour).\n\n**Autumn 2026 Q6 (8 marks, 64% pass):** a special order with a 90% curve in batches (index −0.152), wastage and a minimum contribution margin of 30%. Examiners noted that first-batch hours, or the number of units in each batch, were not worked out before applying the curve, and that the 30% minimum margin was not used to reach the conclusion.\n\n**Finding the learning rate from data:** if the cumulative average for 4 batches is A₄ and for the first batch is a, then (rate)² = A₄ ÷ a, so rate = √(A₄ ÷ a).",
+      "source_ids": [
+        "R1",
+        "R12"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Applying the learning curve to decisions",
+      "content": "Learning curves are used in:\n\n- **Pricing** new products or special orders (minimum bid price, target margin);\n- **Budgeting** labour hours, staffing and capacity;\n- **Standard setting:** standards should reflect expected learning, or adverse efficiency variances will look like poor performance at first and favourable later;\n- **Make-or-buy and outsourcing** (in-house costs fall as output grows);\n- **Evaluating training**, which may change the learning rate.\n\n**Past exam themes**\n\n- **Autumn 2025 Q5 (8 marks):** an order on a **95%** curve, comparing skilled and semi-skilled labour; variable overheads and supervision depended on labour hours.\n- **Autumn 2024 Q5 (8 marks):** whether **training** was financially beneficial, given a 90% learning effect.\n- **Spring 2023 Q1 (10 marks):** **minimum bid price** for an order made in batches, with learning and a wastage reduction, and a required profit stated as a percentage of the price.\n\n**Prior production.** If some batches have already been made, the new order starts further down the curve. Hours for the order = total time for (previous + new) batches − total time for previous batches.\n\n**Learning stops.** If learning ceases after a set batch, all later batches take the **same time as that last learning batch** (time for batch n = total for n − total for n − 1).\n\n**Price on margin versus markup.** A **30% margin on price** means cost = 70% of price, so price = cost ÷ 0.70; a **30% markup on cost** means price = cost × 1.30.",
+      "source_ids": [
+        "R8",
+        "R6",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Conditions, limitations and behavioural aspects",
+      "content": "**When the learning effect occurs**\n\n- The task is **labour-intensive** and repetitive, not machine-paced.\n- The product or process is **new** or significantly changed.\n- The workforce is **stable**; staff turnover breaks the learning.\n- There are **no long breaks** in production, which cause workers to forget.\n- Management encourages improvement (incentives, good supervision).\n\n**Limitations**\n\n- The **learning rate** is hard to estimate before production starts.\n- Learning eventually **stops** (steady state), but the point is uncertain.\n- Assumes a smooth curve; real data are irregular.\n- Changes in **staff, methods, materials or machines** alter the curve.\n- Little effect in highly **automated** environments.\n\n**Effects on cost management**\n\n| Area | Effect |\n|---|---|\n| Standard costing | Fixed standards cause misleading efficiency variances during learning |\n| Budgeting | Labour hours, overheads and cash needs fall over time |\n| Pricing | Early units are expensive; pricing on average expected cost may win orders |\n| Incentive schemes | Bonuses based on fixed times become easy to earn as learning occurs |\n| Target costing | Learning helps close a cost gap over the product's life (T12) |\n\n**Experience curve.** A broader idea: total costs (not only labour) fall as cumulative output grows, because of economies of scale, process improvements and purchasing power.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Worked technique and checks",
+      "content": "**Layout for a learning-curve costing question**\n\n| Step | Working |\n|---|---|\n| 1 | Learning applies to batches of ___ units; first batch ___ hours; b = ___ |\n| 2 | Previous batches made: ___; new batches: ___ |\n| 3 | Total hours (previous + new) = a × X^(b+1) |\n| 4 | Total hours (previous) = a × P^(b+1) |\n| 5 | Hours for order = step 3 − step 4 |\n| 6 | Labour cost = hours × Rs. rate; hour-based overheads = hours × Rs. rate |\n| 7 | Add material (adjusted for wastage) and other variable costs |\n| 8 | Price = total relevant cost ÷ (1 − required margin) |\n\n**Checks**\n\n- Doubling check: the cumulative average for 2X batches should be (rate) × the average for X batches.\n- The time per batch for later batches should be **less** than the first batch.\n- If a question says learning applies \"until the 8th batch\", later batches use the **8th batch's own time**, not the cumulative average.\n\n**Errors noted by examiners**\n\n- **Autumn 2026 Q6:** the curve was applied to the 6th batch although the 5th batch's time was to stay unchanged; material excluding wastage was found by multiplying by 95% instead of dividing by 105%; the whole material cost, not just the wastage, was cut by 10%.\n- **Autumn 2024 Q5:** the 21st machine's time was used for machines 21–200 instead of the 20th machine's; the total for 20 machines was used per machine instead of total(20) − total(19).\n- **Autumn 2025 Q5:** variable overheads and supervisors' wages were not reduced with the hours saved by learning.\n- **Spring 2023 Q1:** variable overheads were based on first-batch hours only instead of total hours.",
+      "source_ids": [
+        "R12",
+        "R6",
+        "R8",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Interpreting results",
+      "content": "**What managers learn from the calculation**\n\n- **Capacity:** if hours per batch fall, the same workforce can produce more later in the year, reducing the need for overtime or recruitment.\n- **Cash flow:** early costs are high; a contract priced on average costs may show losses early and profits later.\n- **Negotiation:** a customer placing a follow-up order may expect a lower price because the supplier is further down the curve.\n- **Performance evaluation:** comparing actual hours against a learning-adjusted standard is fairer than a fixed standard.\n\n**Effect of changing the learning rate**\n\n| If the rate moves from 90% to 85% | Effect |\n|---|---|\n| Hours for the order | Fall |\n| Labour and hour-based overheads | Fall |\n| Minimum price | Falls |\n| Risk | The faster rate may not be achieved |\n\n**Sensitivity.** Because results depend heavily on the rate and the first-batch time, it is sensible to test a range (for example 85%, 90% and 95%) before committing to a price.\n\n**Non-financial factors in a decision involving learning:** reliability of the learning estimate; staff turnover; quality during the early learning period; capacity for other work; the customer relationship and chance of repeat orders.\n\n**Exam link:** learning curves are a T1 topic (up to 8 marks in one attempt, often as an MCQ of 1–2 marks), but appear within special order, labour-option and pricing questions.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Learning curve",
+      "definition": "A model in which the cumulative average time per unit falls by a fixed percentage each time cumulative output doubles."
+    },
+    {
+      "term": "Learning rate",
+      "definition": "The percentage to which the cumulative average time falls when output doubles."
+    },
+    {
+      "term": "Learning index (b)",
+      "definition": "log (learning rate) ÷ log 2; a negative number."
+    },
+    {
+      "term": "Cumulative average time",
+      "definition": "Total time for all units made so far divided by the number of units."
+    },
+    {
+      "term": "Incremental time",
+      "definition": "Time needed for an additional group of units: total after less total before."
+    },
+    {
+      "term": "Steady state",
+      "definition": "The point after which no further learning occurs and time per unit is constant."
+    },
+    {
+      "term": "Experience curve",
+      "definition": "The wider fall in total costs as cumulative output grows."
+    },
+    {
+      "term": "Batch",
+      "definition": "A group of units treated as one unit for learning-curve purposes."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Learning curve formula",
+      "content": "y = a x^b\nb = log r ÷ log 2\nTotal time for x units = a × x^(b+1)",
+      "when_to_use": "Any learning curve question."
+    },
+    {
+      "name": "Incremental time",
+      "content": "Time for units P+1 to X = a × X^(b+1) − a × P^(b+1)",
+      "when_to_use": "Orders after earlier production."
+    },
+    {
+      "name": "Time for the nth unit",
+      "content": "Time for unit n = Total for n − Total for (n − 1)",
+      "when_to_use": "Steady state after learning stops."
+    },
+    {
+      "name": "Learning rate from data",
+      "content": "r² = Cumulative average for 4 units ÷ Time for first unit",
+      "when_to_use": "Finding the rate."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Shafiq Marine Limited makes custom boats. The first boat took 100 labour hours. An 80% learning curve applies.\nCalculate the cumulative average time and total hours for 2, 4 and 8 boats, and the hours for boats 5 to 8.",
+      "solution_steps": [
+        "2 boats: average 100 hours × 80% = 80 hours per boat; total 2 boats × 80 hours = 160 hours.",
+        "4 boats: average 80 hours × 80% = 64 hours per boat; total 4 boats × 64 hours = 256 hours.",
+        "8 boats: average 64 hours × 80% = 51.2 hours per boat; total 8 boats × 51.2 hours = 409.6 hours.",
+        "Boats 5 to 8: 409.6 hours − 256 hours = 153.6 hours (38.4 hours per boat on average)."
+      ],
+      "final_answer": "Totals 160 hours, 256 hours and 409.6 hours; boats 5 to 8 need 153.6 hours.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Rafiq Electricals Limited assembles control panels in batches. The first batch took 200 hours and a 90% learning curve applies (b = −0.152).\nCalculate (a) the total hours for the first 10 batches and (b) the hours for batches 11 to 20.",
+      "solution_steps": [
+        "(a) Cumulative average for 10 batches: y = 200 hours × 10^(−0.152) = 140.94 hours per batch.",
+        "Total for 10 batches = 10 batches × 140.94 hours = 1,409.38 hours.",
+        "(b) Cumulative average for 20 batches: y = 200 hours × 20^(−0.152) = 126.84 hours per batch.",
+        "Total for 20 batches = 20 batches × 126.84 hours = 2,536.88 hours.",
+        "Batches 11 to 20 = 2,536.88 hours − 1,409.38 hours = 1,127.50 hours.",
+        "Doubling check: 140.94 hours × 90% = 126.84 hours ✓."
+      ],
+      "final_answer": "First 10 batches 1,409.38 hours; batches 11–20 need 1,127.50 hours.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Usman Instruments Limited has already made 4 batches of a new meter; the first batch took 500 hours and an 85% learning curve applies (b = −0.2345). A customer asks for 12 more batches. Labour costs Rs. 600 per hour and variable overheads Rs. 200 per labour hour. Material is Rs. 150,000 per batch. Fixed overheads will not change. The company requires a contribution of 25% of the selling price.\nCalculate the minimum price for the order.",
+      "solution_steps": [
+        "Total hours for 16 batches = 500 hours × 16^(0.7655) = 4,176.05 hours.",
+        "Total hours for the 4 batches already made = 500 hours × 4^(0.7655) = 1,445.00 hours (check: 500 hours × 85% × 85% × 4 batches = 1,445 hours ✓).",
+        "Hours for the order = 4,176.05 hours − 1,445.00 hours = 2,731.05 hours.",
+        "Labour = 2,731.05 hours × Rs. 600 = Rs. 1,638,630; variable overheads = 2,731.05 hours × Rs. 200 = Rs. 546,210.",
+        "Material = 12 batches × Rs. 150,000 = Rs. 1,800,000.",
+        "Total relevant cost = Rs. 1,638,630 + Rs. 546,210 + Rs. 1,800,000 = Rs. 3,984,840.",
+        "Minimum price = Rs. 3,984,840 ÷ (1 − 0.25) = Rs. 5,313,120 (contribution Rs. 1,328,280 = 25% of price ✓).",
+        "Note: treating the order as the first 12 batches would give 500 hours × 12^(0.7655) = 3,350.59 hours and overstate the price."
+      ],
+      "final_answer": "Minimum price Rs. 5,313,120 for the 12 batches.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Applying the learning rate to the time for the last unit.",
+      "correct_way": "The rate applies to the cumulative average time."
+    },
+    {
+      "mistake": "Applying the curve to units when learning is per batch.",
+      "correct_way": "Use batches as 'units' in the formula."
+    },
+    {
+      "mistake": "Ignoring batches already produced.",
+      "correct_way": "Hours for a new order = total after − total before."
+    },
+    {
+      "mistake": "Using the cumulative average as the steady-state time.",
+      "correct_way": "Steady-state time is the time of the last learning batch: total(n) − total(n−1)."
+    },
+    {
+      "mistake": "Pricing on a markup when a margin on price is required.",
+      "correct_way": "Price = cost ÷ (1 − margin %)."
+    },
+    {
+      "mistake": "Forgetting hour-based overheads.",
+      "correct_way": "Variable overheads and supervision paid by the hour fall with learning too."
+    }
+  ],
+  "exam_tips": [
+    "Write a, b, P (previous batches) and X (total batches) before calculating.",
+    "Use calculator power functions with full precision for b.",
+    "Check one doubling step to catch formula errors.",
+    "State clearly whether figures are hours per batch or total hours."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under a learning curve, the learning rate applies to:",
+      "options": [
+        "The time for the latest unit only",
+        "The cumulative average time per unit",
+        "The labour rate per hour paid",
+        "The material usage per unit"
+      ],
+      "answer": 1,
+      "explanation": "Each doubling of cumulative output reduces the cumulative average time to the stated percentage.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The learning effect is most likely where work is:",
+      "options": [
+        "Highly automated and machine-paced",
+        "Long established and unchanged",
+        "New, repetitive and labour-intensive",
+        "Done by frequently changing staff"
+      ],
+      "answer": 2,
+      "explanation": "Learning needs repetition of new, labour-intensive tasks by a stable workforce.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which learning rate represents the fastest learning?",
+      "options": [
+        "95% learning rate",
+        "90% learning rate",
+        "85% learning rate",
+        "80% learning rate"
+      ],
+      "answer": 3,
+      "explanation": "A lower percentage means time falls more with each doubling.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "First unit 50 hours; 90% curve. Total hours for 4 units are:",
+      "options": [
+        "162 hours",
+        "180 hours",
+        "200 hours",
+        "145.8 hours"
+      ],
+      "answer": 0,
+      "explanation": "Average for 4 units = 50 hours × 0.9 × 0.9 = 40.5 hours; total 4 × 40.5 hours = 162 hours.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "First unit 60 hours; 80% curve. The hours for units 5 to 8 are:",
+      "options": [
+        "122.88 hours",
+        "92.16 hours",
+        "245.76 hours",
+        "30.72 hours"
+      ],
+      "answer": 1,
+      "explanation": "Total for 8 = 8 × 30.72 hours = 245.76 hours; total for 4 = 4 × 38.4 hours = 153.6 hours; difference 92.16 hours.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "The learning index b for a 90% curve is approximately:",
+      "options": [
+        "−0.074",
+        "−0.234",
+        "−0.152",
+        "−0.322"
+      ],
+      "answer": 2,
+      "explanation": "b = log 0.9 ÷ log 2 = −0.152.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "First batch 120 hours; first 4 batches took 388.8 hours in total. The learning rate is:",
+      "options": [
+        "85% learning rate",
+        "80% learning rate",
+        "95% learning rate",
+        "90% learning rate"
+      ],
+      "answer": 3,
+      "explanation": "Average for 4 = 97.2 hours; 97.2 hours ÷ 120 hours = 0.81 = r², so r = 90%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Relevant cost of an order is Rs. 2,100,000 and the required margin is 30% of price. The minimum price is:",
+      "options": [
+        "Rs. 3,000,000",
+        "Rs. 2,730,000",
+        "Rs. 2,800,000",
+        "Rs. 2,415,000"
+      ],
+      "answer": 0,
+      "explanation": "Price = Rs. 2,100,000 ÷ 0.70 = Rs. 3,000,000; Rs. 2,730,000 would be a 30% markup.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "If learning stops after the 8th batch, each later batch takes:",
+      "options": [
+        "The cumulative average for 8",
+        "The time taken by the 8th batch",
+        "The time taken by the first batch",
+        "Half of the first batch time"
+      ],
+      "answer": 1,
+      "explanation": "In steady state each batch takes the same time as the last learning batch.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "First batch 1,000 hours; 90% curve (b = −0.152). Hours for the 3rd batch alone are about:",
+      "options": [
+        "810 hours",
+        "900 hours",
+        "739 hours",
+        "846 hours"
+      ],
+      "answer": 2,
+      "explanation": "Total for 3 = 1,000 hours × 3^0.848 = 2,538.6 hours; total for 2 = 1,800 hours; third batch ≈ 738.6 hours.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Four batches are already made. An order adds 4 batches. Hours for the order equal:",
+      "options": [
+        "Total for 8 batches less total for 4",
+        "Total for 4 batches from the start",
+        "Cumulative average for 8 times 4",
+        "Time for the 8th batch times 4"
+      ],
+      "answer": 0,
+      "explanation": "Prior production moves the order down the curve: total for 8 less total for 4.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "During learning, a fixed labour standard based on steady-state times will most likely show:",
+      "options": [
+        "Favourable efficiency variances early",
+        "No efficiency variances at all",
+        "Adverse rate variances only",
+        "Adverse efficiency variances early"
+      ],
+      "answer": 3,
+      "explanation": "Early units take longer than the steady-state standard, so efficiency variances are adverse at first.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State the conditions under which a learning curve effect is likely to occur, and two limitations of using learning curves.",
+      "model_answer": "1. The task is **labour-intensive** and repetitive rather than machine-paced.\n2. The product or process is **new** or significantly changed.\n3. The workforce is **stable**, with no long **breaks** in production.\n4. Limitation: the **learning rate** and first-unit time are hard to estimate in advance.\n5. Limitation: learning eventually **stops**, and changes in staff, methods or materials alter the curve.",
+      "marking_points": [
+        {
+          "point": "Labour-intensive",
+          "marks": 1
+        },
+        {
+          "point": "New product",
+          "marks": 1
+        },
+        {
+          "point": "Stable workforce, no breaks",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 1",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Nadia Furniture Limited makes a new office cabinet in batches. The first batch took 400 labour hours, and an 80% learning curve is expected. Labour is paid Rs. 500 per hour. Variable overheads are Rs. 150 per labour hour.\n(a) Calculate the total labour hours for 8 batches using the doubling method.\n(b) Calculate the labour and variable overhead cost of batches 5 to 8.",
+      "model_answer": "1. 2 batches: average 400 hours × 80% = 320 hours; total 640 hours.\n2. 4 batches: average 320 hours × 80% = 256 hours; total **1,024 hours**.\n3. 8 batches: average 256 hours × 80% = 204.8 hours; total **1,638.4 hours**.\n4. Batches 5 to 8: 1,638.4 hours − 1,024 hours = **614.4 hours**.\n5. Labour cost = 614.4 hours × Rs. 500 = **Rs. 307,200**.\n6. Variable overheads = 614.4 hours × Rs. 150 = **Rs. 92,160**; total **Rs. 399,360**.",
+      "marking_points": [
+        {
+          "point": "2 batches",
+          "marks": 1
+        },
+        {
+          "point": "4 batches",
+          "marks": 1
+        },
+        {
+          "point": "8 batches",
+          "marks": 1
+        },
+        {
+          "point": "Incremental hours",
+          "marks": 1
+        },
+        {
+          "point": "Labour cost",
+          "marks": 1
+        },
+        {
+          "point": "Overheads and total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Saad Precision Limited timed the first batch of a new valve at 120 hours. The first 4 batches took 388.8 hours in total. Learning is expected to continue until the 8th batch, after which each batch will take the same time as the 8th batch. Labour costs Rs. 700 per hour.\n(a) Calculate the learning rate.\n(b) Calculate the hours for batches 5 to 8.\n(c) Calculate the labour cost of batches 9 to 12.",
+      "model_answer": "1. Cumulative average for 4 batches = 388.8 hours ÷ 4 batches = **97.2 hours**.\n2. r² = 97.2 hours ÷ 120 hours = 0.81, so **r = 90%** (b = −0.152).\n3. Average for 8 batches = 97.2 hours × 90% = 87.48 hours; total = 8 batches × 87.48 hours = **699.84 hours**.\n4. Batches 5 to 8 = 699.84 hours − 388.8 hours = **311.04 hours**.\n5. Total for 7 batches = 120 hours × 7^0.848 = **624.92 hours**.\n6. Time for the 8th batch = 699.84 hours − 624.92 hours = **74.92 hours**.\n7. Batches 9 to 12 = 4 batches × 74.92 hours = **299.70 hours**.\n8. Labour cost = 299.70 hours × Rs. 700 = **Rs. 209,787** (about Rs. 0.21 million).",
+      "marking_points": [
+        {
+          "point": "Average for 4",
+          "marks": 1
+        },
+        {
+          "point": "Learning rate",
+          "marks": 1
+        },
+        {
+          "point": "Total for 8",
+          "marks": 1
+        },
+        {
+          "point": "Batches 5-8",
+          "marks": 1
+        },
+        {
+          "point": "Total for 7",
+          "marks": 1
+        },
+        {
+          "point": "8th batch time",
+          "marks": 1
+        },
+        {
+          "point": "Batches 9-12 hours",
+          "marks": 1
+        },
+        {
+          "point": "Labour cost",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "What does an 80% learning curve mean?",
+    "How do I use the formula y = ax^b?",
+    "How do I find b for a learning rate?",
+    "How do I calculate hours for a new order after earlier production?",
+    "What happens when learning stops?",
+    "How do I find the learning rate from given data?",
+    "When does the learning effect apply?",
+    "How do learning curves affect standard costing?",
+    "How do I set a price using a margin on selling price?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6",
+      "marks": 8,
+      "what_was_tested": "Special order with a 90% learning curve (index −0.152) in batches, wastage and a minimum 30% contribution margin; 64% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(v)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: total hours for a number of units on an 80% learning curve",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Order with a 95% learning curve comparing skilled and semi-skilled labour; variable overheads and supervision linked to hours; 48% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Whether training is financially beneficial with a 90% learning effect; 54% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q1",
+      "marks": 10,
+      "what_was_tested": "Minimum bid price with a learning curve on batches and wastage reduction (profit as % of price); 51% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q6(a)",
+      "marks": null,
+      "what_was_tested": "Relevant cost of a multi-year contract with learning in year 1 only, idle skilled hours and an outsourcing option for semi-skilled work",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Learning indices are calculated with log r ÷ log 2; ICAP questions may give a rounded index, which should then be used.",
+    "Comment-only session (Spring 2021): marks are null.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

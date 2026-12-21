@@ -1,0 +1,549 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T03",
+  "order": 3,
+  "section": "A",
+  "title": "Data storage, integrity, security and ethics",
+  "standards": [
+    "Syllabus A.2"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "A.2 (P2/T2): Discuss data governance, classification, and management practices, including data storage, integrity, security, and ethical considerations"
+  ],
+  "summary": "This chapter covers storage options and tiers, backup types, retention and disposal, RPO and RTO, physical and logical data integrity and its sub-types, integrity controls, data security practices such as encryption, MFA, zero trust and IDS, and ethical principles in data management.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Data storage options",
+      "content": "This chapter continues outcome **A.2**, covering **data storage, integrity, security and ethical considerations**.\n\n**Storage media and architectures**\n\n| Option | Description | Typical use |\n|---|---|---|\n| **Direct-attached storage (DAS)** | Disks attached directly to a server or PC | Small offices, single servers |\n| **Network-attached storage (NAS)** | File-level storage device on the network shared by users | Shared departmental files |\n| **Storage area network (SAN)** | High-speed dedicated network giving block-level storage to servers | Large databases, ERP, virtualisation |\n| **Cloud storage** | Storage provided over the internet by a provider, paid by use | Backups, scalable storage, remote access |\n| **Tape and offline media** | Low-cost media kept offline | Long-term archives, backups protected from ransomware |\n\n**Hot, warm and cold storage.** Frequently used (\"hot\") data sit on fast, expensive storage such as solid-state drives; rarely used (\"cold\") archives sit on cheaper, slower media. Matching storage tier to usage controls cost.\n\n**Factors in choosing storage**\n\n1. **Capacity and scalability** for growing volumes.\n2. **Performance** (speed of access).\n3. **Availability and resilience** (redundancy, backups).\n4. **Security** (encryption, access control, physical protection).\n5. **Cost** (purchase, maintenance, energy, or subscription).\n6. **Compliance**, including where data are physically located.\n\n**Example.** A hospital keeps current patient records on a SAN with mirrored disks for speed and availability, backs them up nightly to the cloud, and archives records older than ten years to encrypted offline tape.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Backup and data retention",
+      "content": "**Backups** protect data against loss from hardware failure, deletion, corruption, ransomware or disasters.\n\n**Types of backup**\n\n- **Full backup:** copies all data; simplest to restore but slow and storage-heavy.\n- **Incremental backup:** copies changes since the **last backup of any type**; fast to take, slower to restore (needs the full plus every incremental).\n- **Differential backup:** copies changes since the **last full backup**; restore needs the full plus the latest differential.\n\n**The 3-2-1 rule** (good practice): keep **three** copies of data, on **two** different media, with **one** copy off-site (or offline).\n\n**Key measures**\n\n- **Recovery point objective (RPO):** the maximum acceptable data loss measured in time (for example, no more than one hour of transactions).\n- **Recovery time objective (RTO):** the maximum acceptable time to restore service.\n\nA backup taken only **at month-end** gives an RPO of up to a month, so a failure late in the month could lose weeks of data. The Spring 2026 examiners criticised exactly this weakness in a hospital scenario (Q4(c)), noting the lack of real-time synchronisation.\n\n**Testing.** Backups must be **restored in tests** regularly; an untested backup may be unusable.\n\n**Retention and disposal**\n\n- Keep data only as long as required by law, contract or business need.\n- Dispose of data **securely** (wiping, degaussing, shredding, destroying media) so it cannot be recovered.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Data integrity: meaning and types",
+      "content": "**Data integrity** means data are **accurate, complete, consistent and reliable** throughout their life, and are changed only in authorised ways.\n\n**Physical integrity** concerns protecting data from **physical damage or loss**: hardware failure, power cuts, disasters, storage corruption. Controls include redundancy (RAID), backups, uninterruptible power supplies and disaster recovery.\n\n**Logical integrity** concerns the **correctness and consistency of data values** within a database. It has four common sub-types:\n\n| Type | Rule | Example of violation |\n|---|---|---|\n| **Entity integrity** | Each record has a unique, non-null primary key | Two customers with the same customer ID |\n| **Referential integrity** | Foreign keys must refer to existing records | Test results referring to a deleted batch |\n| **Domain integrity** | Values must fall within an allowed type, format or range | A negative quantity or a date in the wrong format |\n| **User-defined integrity** | Business rules specific to the organisation | Expiry date earlier than production date |\n\n**Autumn 2026 Q2(a)** (8 marks, 44% pass for Q2) gave five issues at a pharmaceutical company. The examiners noted that many students said **logical** integrity was compromised in every case, which was partly wrong. An unrecoverable loss after hardware failure with no recent backup was a **physical** integrity issue. Test results still referring to a deleted batch record were a **referential** integrity issue.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Controls to maintain data integrity",
+      "content": "Examiners expect a **control** recommended for each integrity issue, with a brief justification.\n\n**Logical integrity controls**\n\n- **Input validation:** range, format, type, completeness and reasonableness checks at data entry.\n- **Cross-field (business rule) checks:** e.g. reject expiry dates earlier than production dates.\n- **Primary key and unique constraints** to enforce entity integrity.\n- **Foreign key constraints** with **cascade rules** or **restrict-delete rules**, so a parent record cannot be deleted while child records exist (or children are handled consistently).\n- **Access controls and segregation of duties** so only authorised staff can modify specific data (for example, only quality assurance staff update test results).\n- **Audit trails and logs** recording who changed what and when.\n- **Change management and testing** of software updates before deployment.\n- **Versioning or point-in-time recovery** so earlier values can be restored if an update corrupts data.\n\n**Physical integrity controls**\n\n- Regular, tested **backups** stored off-site.\n- **RAID**, mirrored servers and redundant power.\n- **Environmental controls** (fire suppression, air conditioning).\n- **Disaster recovery plans**.\n\n**Example (own scenario).** A payroll update overwrote employees' bank account numbers with blank values, and the previous values could not be restored. Recommend **testing updates in a separate environment**, **change authorisation**, and **database versioning or point-in-time backups** so data can be rolled back.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Data security practices",
+      "content": "**Data security** protects data from **unauthorised access, disclosure, alteration and destruction**. Organisations use a **multi-layered** approach.\n\n**Common practices**\n\n1. **Encryption** of data **at rest** and **in transit** (for example, database encryption and TLS for web traffic).\n2. **Strong authentication**, including **multi-factor authentication (MFA)**.\n3. **Role-based access control** and the **principle of least privilege**.\n4. **Zero trust architecture:** never trust by default; verify every user, device and request, even inside the network.\n5. **Intrusion detection and prevention systems (IDS/IPS)** to detect and block suspicious activity.\n6. **Data loss prevention (DLP)** tools to stop sensitive data leaving the organisation.\n7. **Data masking and tokenisation** for test environments and limited views.\n8. **Regular patching** and vulnerability management.\n9. **Security awareness training** to reduce phishing and human error.\n10. **Monitoring, logging and incident response** procedures.\n11. **Secure backups**, including offline copies against ransomware.\n12. **Physical security** of data centres and devices.\n\n**Spring 2026 Q3(b)** (5 marks, 64% pass for Q3): explain five data security practices to address emerging threats. The examiners noted that students repeated the same practice in different words. They also noted that **multi-factor authentication, zero trust architecture and intrusion detection systems** were often missing.\n\n**Answer tip.** Give five **different** practices, each with what it is and the threat it addresses.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Ethical considerations in data management",
+      "content": "Ethics goes beyond legal compliance: it asks whether the use of data is **fair and responsible**.\n\n**Key ethical principles**\n\n- **Privacy:** respect individuals' control over their personal information.\n- **Transparency:** be open about what data are collected, how they are used and with whom they are shared.\n- **Consent:** obtain informed and freely given agreement where required.\n- **Purpose limitation:** use data only for the purposes stated when collected.\n- **Data minimisation:** collect and keep no more data than needed.\n- **Fairness and non-discrimination:** avoid uses that unfairly disadvantage groups (for example biased credit scoring).\n- **Accountability:** the organisation takes responsibility for how data are handled and can demonstrate it.\n- **Security:** protecting data is itself an ethical duty to the data subjects.\n\n**Ethical risks in practice**\n\n| Situation | Ethical concern |\n|---|---|\n| Selling customer purchase histories to third parties without telling customers | Transparency and consent |\n| Using staff location data from phones to monitor private time | Privacy and purpose limitation |\n| Keeping applicants' data years after rejection | Data minimisation |\n| An algorithm rejecting loans more often for one region without reason | Fairness |\n\n**Professional accountants' role.** Accountants handle confidential data and must follow the fundamental principle of **confidentiality** in their code of ethics. They should challenge uses of data that are lawful but unfair, and help design controls that protect data subjects.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Storage area network",
+      "definition": "A dedicated high-speed network giving servers block-level access to storage."
+    },
+    {
+      "term": "Incremental backup",
+      "definition": "Backs up changes since the last backup of any type."
+    },
+    {
+      "term": "Differential backup",
+      "definition": "Backs up changes since the last full backup."
+    },
+    {
+      "term": "Recovery point objective",
+      "definition": "Maximum acceptable data loss measured in time."
+    },
+    {
+      "term": "Recovery time objective",
+      "definition": "Maximum acceptable time to restore a service."
+    },
+    {
+      "term": "Data integrity",
+      "definition": "Accuracy, completeness and consistency of data throughout their life."
+    },
+    {
+      "term": "Physical integrity",
+      "definition": "Protection of data from physical damage or loss."
+    },
+    {
+      "term": "Referential integrity",
+      "definition": "Rule that foreign keys must point to existing records."
+    },
+    {
+      "term": "Zero trust",
+      "definition": "Security model that verifies every user, device and request."
+    },
+    {
+      "term": "Data minimisation",
+      "definition": "Collecting and keeping only the data needed."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Integrity types",
+      "content": "Physical | Logical: entity (unique keys), referential (valid foreign keys), domain (valid values), user-defined (business rules)",
+      "when_to_use": "Identifying the integrity breached."
+    },
+    {
+      "name": "Backup restore",
+      "content": "Incremental: full + all incrementals; Differential: full + latest differential",
+      "when_to_use": "Comparing backup types."
+    },
+    {
+      "name": "3-2-1 rule",
+      "content": "3 copies, 2 media, 1 off-site/offline",
+      "when_to_use": "Backup strategy."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the integrity type breached: (a) two products share the same product code; (b) a sales order refers to customer C905, which does not exist; (c) a quantity field contains 'ABC'; (d) a server's disk fails and the latest backup is corrupted.",
+      "solution_steps": [
+        "(a) Duplicate primary key: entity integrity.",
+        "(b) A foreign key pointing to a non-existent record: referential integrity.",
+        "(c) A value outside the allowed data type: domain integrity.",
+        "(d) Data lost through hardware failure without a usable backup: physical integrity."
+      ],
+      "final_answer": "(a) entity; (b) referential; (c) domain; (d) physical.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A trading company takes a full backup every Sunday and incremental backups Monday to Saturday. The database fails on Thursday afternoon after Wednesday night's backup. (a) Which backups are needed to restore? (b) What data may be lost? (c) How would the answer change with differential backups?",
+      "solution_steps": [
+        "(a) Restore Sunday's full backup, then the incremental backups for Monday, Tuesday and Wednesday nights in order.",
+        "(b) Transactions entered on Thursday before the failure are lost unless logs or replication exist; the RPO here is up to one day.",
+        "(c) With differential backups, restore Sunday's full backup and only Wednesday night's differential, which is quicker to restore but each differential takes longer to create as the week goes on.",
+        "To reduce data loss, the company could add transaction log backups or real-time replication."
+      ],
+      "final_answer": "Full plus three incrementals; up to one day's data lost; differential needs only full plus latest differential.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "At a hospital, (i) a patient's discharge date is earlier than the admission date; (ii) a receptionist edits a doctor's diagnosis; (iii) laboratory results remain linked to a deleted patient visit; (iv) a database upgrade overwrites allergy information and old values cannot be restored. Identify the integrity type and recommend one control for each.",
+      "solution_steps": [
+        "(i) User-defined (business rule) logical integrity: add a cross-field validation rule rejecting discharge dates earlier than admission dates.",
+        "(ii) Logical integrity through unauthorised modification: apply role-based access so only doctors can edit diagnoses, with audit trails of changes.",
+        "(iii) Referential integrity: enforce foreign key constraints with restrict-delete rules so a visit cannot be deleted while results refer to it.",
+        "(iv) Logical integrity lost through an untested change: test upgrades in a separate environment under change management, and keep versioned or point-in-time backups to roll back."
+      ],
+      "final_answer": "User-defined, access-related logical, referential, and change-related logical integrity, each with a matching control.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Calling every integrity problem 'logical'.",
+      "correct_way": "Hardware loss without backup is physical; orphan records are referential."
+    },
+    {
+      "mistake": "Not recommending a control when asked.",
+      "correct_way": "Examiners require a control and justification for each issue."
+    },
+    {
+      "mistake": "Repeating one security practice in different words.",
+      "correct_way": "Give distinct practices such as MFA, zero trust, IDS, encryption."
+    },
+    {
+      "mistake": "Assuming a backup exists means data are safe.",
+      "correct_way": "Backups must be frequent, off-site and tested."
+    },
+    {
+      "mistake": "Confusing incremental and differential backups.",
+      "correct_way": "Incremental since last backup; differential since last full."
+    },
+    {
+      "mistake": "Treating ethics as only legal compliance.",
+      "correct_way": "Include fairness, transparency, minimisation and accountability."
+    }
+  ],
+  "exam_tips": [
+    "Use a table: issue, integrity type, control, justification.",
+    "Link backup frequency to RPO when discussing data loss.",
+    "Name modern security practices (MFA, zero trust, IDS/IPS, DLP).",
+    "For ethics, tie each principle to the scenario."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A foreign key pointing to a deleted record breaches:",
+      "options": [
+        "Entity integrity",
+        "Referential integrity",
+        "Domain integrity",
+        "Physical integrity"
+      ],
+      "answer": 1,
+      "explanation": "Referential integrity.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Requiring a password and a code sent to a phone is:",
+      "options": [
+        "Multi-factor authentication",
+        "Data masking",
+        "Data minimisation",
+        "Tokenisation"
+      ],
+      "answer": 0,
+      "explanation": "Two factors.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Changes since the last full backup are captured by a:",
+      "options": [
+        "Full backup",
+        "Incremental backup",
+        "Differential backup",
+        "Mirror log"
+      ],
+      "answer": 2,
+      "explanation": "Differential.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Collecting only data needed for a purpose is:",
+      "options": [
+        "Transparency",
+        "Consent",
+        "Accountability",
+        "Data minimisation"
+      ],
+      "answer": 3,
+      "explanation": "Minimisation.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An expiry date earlier than the production date breaches:",
+      "options": [
+        "Entity integrity",
+        "User-defined integrity",
+        "Referential integrity",
+        "Physical integrity"
+      ],
+      "answer": 1,
+      "explanation": "A business rule.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "The maximum acceptable data loss measured in time is the:",
+      "options": [
+        "Recovery point objective",
+        "Recovery time objective",
+        "Mean time to repair",
+        "Service level"
+      ],
+      "answer": 0,
+      "explanation": "RPO.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Verifying every user and device even inside the network is:",
+      "options": [
+        "Perimeter security",
+        "Data masking",
+        "Zero trust architecture",
+        "Tokenisation"
+      ],
+      "answer": 2,
+      "explanation": "Zero trust.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Block-level storage over a dedicated high-speed network is a:",
+      "options": [
+        "DAS",
+        "NAS",
+        "Tape library",
+        "SAN"
+      ],
+      "answer": 3,
+      "explanation": "SAN.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Preventing deletion of a parent record with child records uses:",
+      "options": [
+        "Encryption",
+        "Foreign key constraints",
+        "Data masking",
+        "Load balancing"
+      ],
+      "answer": 1,
+      "explanation": "Referential constraints.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Monthly backups with no replication mainly risk:",
+      "options": [
+        "Large data loss",
+        "Slow queries only",
+        "Weak passwords",
+        "Duplicate keys"
+      ],
+      "answer": 0,
+      "explanation": "RPO up to a month.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Loss of records after a disk failure with no usable backup is a breach of:",
+      "options": [
+        "Domain integrity",
+        "Referential integrity",
+        "Physical integrity",
+        "User-defined integrity"
+      ],
+      "answer": 2,
+      "explanation": "Physical integrity.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "After a faulty update overwrote data, the best control to restore old values is:",
+      "options": [
+        "Input validation",
+        "MFA",
+        "Data classification",
+        "Point-in-time recovery"
+      ],
+      "answer": 3,
+      "explanation": "Versioned or point-in-time backups allow rollback.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Briefly explain five data security practices an organisation can adopt to address emerging threats.",
+      "model_answer": "1. **Encryption** of data at rest and in transit, so stolen data cannot be read.\n2. **Multi-factor authentication**, so stolen passwords alone do not give access.\n3. **Zero trust architecture**, verifying every user, device and request continuously.\n4. **Intrusion detection and prevention systems**, detecting and blocking suspicious network activity.\n5. **Security awareness training**, reducing phishing and human error.",
+      "marking_points": [
+        {
+          "point": "Encryption",
+          "marks": 1
+        },
+        {
+          "point": "MFA",
+          "marks": 1
+        },
+        {
+          "point": "Zero trust",
+          "marks": 1
+        },
+        {
+          "point": "IDS/IPS",
+          "marks": 1
+        },
+        {
+          "point": "Training",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Explain physical and logical data integrity, and name the four sub-types of logical integrity.",
+      "model_answer": "1. **Physical integrity** protects data from physical damage or loss, such as hardware failure, power loss or disaster.\n2. **Logical integrity** ensures data values are correct and consistent within the database.\n3. Sub-types: **entity** (unique non-null keys) and **referential** (valid foreign keys).\n4. **Domain** (valid types, formats and ranges) and **user-defined** (organisation-specific business rules).",
+      "marking_points": [
+        {
+          "point": "Physical",
+          "marks": 1
+        },
+        {
+          "point": "Logical",
+          "marks": 1
+        },
+        {
+          "point": "Entity/referential",
+          "marks": 1
+        },
+        {
+          "point": "Domain/user-defined",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "A courier company finds: (i) parcels recorded with negative weights; (ii) a driver changed delivery-status records of other drivers; (iii) delivery records were lost after a server crash because backups were taken monthly; (iv) delivery records still refer to a customer account that was deleted. Identify the type of integrity compromised and recommend a control for each, with justification.",
+      "model_answer": "1. (i) **Domain integrity** (logical): values outside the allowed range.\n2. Control: **validation rules** rejecting weights of zero or less, so errors are blocked at entry.\n3. (ii) **Logical integrity** through unauthorised modification.\n4. Control: **role-based access** limiting drivers to their own records, plus **audit trails**, so changes are authorised and traceable.\n5. (iii) **Physical integrity**: data lost after hardware failure.\n6. Control: **frequent (daily or real-time) backups** stored off-site and tested, reducing the RPO.\n7. (iv) **Referential integrity**: records point to a non-existent customer.\n8. Control: **foreign key constraints** with restrict-delete rules, so customers with linked records cannot be deleted.",
+      "marking_points": [
+        {
+          "point": "(i) type",
+          "marks": 1
+        },
+        {
+          "point": "(i) control",
+          "marks": 1
+        },
+        {
+          "point": "(ii) type",
+          "marks": 1
+        },
+        {
+          "point": "(ii) control",
+          "marks": 1
+        },
+        {
+          "point": "(iii) type",
+          "marks": 1
+        },
+        {
+          "point": "(iii) control",
+          "marks": 1
+        },
+        {
+          "point": "(iv) type",
+          "marks": 1
+        },
+        {
+          "point": "(iv) control",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between NAS and SAN?",
+    "Which backup type is fastest to restore?",
+    "What do RPO and RTO mean?",
+    "What are the types of data integrity?",
+    "How do I know if an issue is physical or referential integrity?",
+    "Which data security practices should I mention in exams?",
+    "What is zero trust architecture?",
+    "What ethical principles apply to managing data?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2(a)",
+      "marks": 8,
+      "what_was_tested": "Types of data integrity compromised in five issues and controls (Q2 pass rate 44%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(b)",
+      "marks": 5,
+      "what_was_tested": "Five data security practices to address emerging threats (Q3 pass rate 64%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(c)",
+      "marks": 5,
+      "what_was_tested": "Backup server insufficient: month-end transfers, no real-time synchronisation (Q4 pass rate 18%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The classification of logical integrity into entity, referential, domain and user-defined is standard database theory; ICAP's study text may present it differently.",
+    "The Autumn 2026 examiners stated only that issues (iii) and (iv) were physical and referential integrity; the classification of the other issues in this chapter's examples is my own.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

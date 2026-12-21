@@ -1,0 +1,721 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T03",
+  "order": 3,
+  "section": "B",
+  "title": "Capacity and free consent",
+  "standards": [
+    "Contract Act, 1872: sections 10 to 22"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B.2 (P1/T1): Analyze a relationship to identify valid, voidable or void agreements (capacity and free consent)"
+  ],
+  "summary": "This chapter covers what makes an agreement a contract (section 10), capacity of minors and persons of unsound mind, free consent, coercion, undue influence (including section 19A), fraud, misrepresentation and their effects, mistake of fact and of law, and a method for classifying agreements as valid, voidable or void.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What makes an agreement a contract (section 10)",
+      "content": "The syllabus asks students to **analyse a relationship to identify valid, voidable or void agreements** (B.2).\n\n**Section 10:** all agreements are contracts if they are made by the **free consent** of parties **competent to contract**, for a **lawful consideration** and with a **lawful object**, and are not expressly declared void. Any law requiring writing, attestation or registration for a particular contract must also be followed.\n\n**Essentials of a valid contract**\n\n1. Proposal and acceptance (T02).\n2. Intention to create legal relations (social and domestic arrangements usually lack it).\n3. **Competent parties** (section 11).\n4. **Free consent** (sections 13 to 22).\n5. **Lawful consideration and object** (sections 23 to 25, T04).\n6. Not expressly declared void (sections 24 to 30, T04).\n7. Certainty and possibility of performance.\n8. Formalities where a law requires them.\n\n**Classifying agreements**\n\n| Category | Effect | Typical cause |\n|---|---|---|\n| **Valid contract** | Enforceable by both parties | All essentials present |\n| **Voidable contract** | Enforceable at the option of one party (section 2(i)) | Consent caused by coercion, undue influence, fraud or misrepresentation |\n| **Void agreement** | Never enforceable (section 2(g)) | Incompetent party, mutual mistake of essential fact, unlawful object, agreements declared void |\n| **Void contract** | Valid when made, later unenforceable (section 2(j)) | Supervening impossibility (T07) |\n\n**Comment-only session:** **Autumn 2019 Q3(a)** examiners said students could not differentiate void and voidable contracts.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Capacity: who may contract (sections 11 and 12)",
+      "content": "**Section 11:** every person is competent to contract who:\n\n1. is of the **age of majority** according to the law to which he is subject;\n2. is of **sound mind**; and\n3. is **not disqualified** from contracting by any law.\n\n**Minors.** A person below the age of majority (generally 18 years under the Majority Act, 1875) is not competent. An agreement with a minor is **void**: the minor cannot be sued on it, and it cannot be ratified on attaining majority. However:\n\n- A minor may be a **beneficiary** (for example, admitted to the benefits of a partnership, T13).\n- Suppliers of **necessaries** to a minor can recover a reasonable price from the minor's property (section 68, T08).\n\n**Sound mind (section 12).** A person is of sound mind if, when contracting, he can **understand** the contract and form a **rational judgment** about its effect on his interests.\n\n- A person usually of unsound mind but occasionally sound may contract when sound.\n- A person usually sound but occasionally unsound (for example, delirious from fever or drunk) may not contract while unsound.\n\n**Persons disqualified by law** include, for example, foreign sovereigns and ambassadors in some matters, alien enemies and insolvents in certain transactions (general legal knowledge).\n\n**Spring 2021 Q4(a)** (comment-only): validity depended entirely on a party's **state of mind** at the time of contracting.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Coercion and undue influence (sections 15, 16 and 19A)",
+      "content": "**Consent (section 13):** two or more persons agree upon the same thing in the same sense. **Free consent (section 14):** consent not caused by coercion, undue influence, fraud, misrepresentation or mistake.\n\n**Coercion (section 15):** committing, or threatening to commit, any act **forbidden by the Pakistan Penal Code**, or unlawfully **detaining or threatening to detain property**, to the prejudice of any person, with the intention of causing any person to enter into an agreement. It can be used by anyone, against anyone (not only the other party).\n\n**Undue influence (section 16):** the parties are in a relationship where one is in a position to **dominate the will** of the other and uses that position to obtain an unfair advantage. Domination is presumed where a person:\n\n- holds **real or apparent authority** (employer, officer);\n- stands in a **fiduciary** relationship (guardian, lawyer, spiritual adviser); or\n- contracts with a person whose **mental capacity is affected** by age, illness or distress.\n\nIf the transaction appears **unconscionable**, the burden of proving no undue influence lies on the dominant party.\n\n**Effect.** A contract induced by coercion is voidable (section 19). Under **section 19A**, a contract induced by undue influence is voidable, and the court may set it aside absolutely or on just terms (for example, requiring return of benefits received).\n\n| | Coercion | Undue influence |\n|---|---|---|\n| Nature | Physical or legal threat | Mental pressure |\n| Relationship | Not needed | Needed |\n| Who uses it | Any person | Usually the other party |\n\n**Autumn 2022 Q4(a)** (5 marks, 80% pass) required five differences; **Spring 2023 Q4(b)** (4 marks, 2% pass) involved a deduction agreed under a threat to cancel the contract.",
+      "source_ids": [
+        "R2",
+        "R6",
+        "R8"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Fraud and misrepresentation (sections 17, 18 and 19)",
+      "content": "**Fraud (section 17)** is any of the following, done by a party (or with his connivance or by his agent) with intent to deceive or induce the other to contract:\n\n1. suggesting as a fact something **not true**, by one who does not believe it true;\n2. **active concealment** of a fact by one who knows it;\n3. a **promise made without any intention** of performing it;\n4. any other act fitted to deceive; and\n5. any act or omission the law declares fraudulent.\n\n**Mere silence** about facts likely to affect willingness is **not fraud**, unless the person has a **duty to speak**, or silence is in itself equivalent to speech.\n\n**Misrepresentation (section 18)** is innocent:\n\n1. a positive assertion, not warranted by the maker's information, of something not true, though he believes it true;\n2. a breach of duty, without intent to deceive, which misleads the other party to his prejudice; and\n3. causing, however innocently, a party to make a **mistake as to the substance** of the thing.\n\n**Effects (section 19).** The contract is **voidable** at the option of the deceived party. He may also insist that it be performed and that he be **put in the position he would have been in if the representations had been true**. Exception: if he could have discovered the truth with **ordinary diligence**, fraud or misrepresentation (other than fraud by silence) does not make the contract voidable.\n\n**Examiners' comments**\n\n- **Spring 2025 Q9** (6 marks, 20% pass): mere silence about the price difference was not fraud.\n- **Autumn 2025 Q6(c)**: students missed that misrepresentation includes innocently causing a **mistake as to substance**, and that the aggrieved party may insist on performance as if the statements were true.",
+      "source_ids": [
+        "R2",
+        "R14",
+        "R16"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Mistake (sections 20, 21 and 22)",
+      "content": "**Bilateral mistake of fact (section 20).** If **both parties** are under a mistake as to a matter of fact **essential to the agreement**, the agreement is **void**.\n\n- Mistake as to the **existence** of the subject matter (goods destroyed before sale, unknown to both).\n- Mistake as to **identity** of the subject matter (each means a different thing).\n- Mistake as to **quality** essential to the agreement.\n\nAn **erroneous opinion about the value** of the thing is **not** a mistake as to a matter of fact.\n\n**Mistake of law (section 21).** A contract is **not voidable** because of a mistake about a law **in force in Pakistan**: everyone is presumed to know the law. A mistake about a **foreign law** is treated like a mistake of fact.\n\n**Unilateral mistake (section 22).** A contract is **not voidable** merely because **one party** was mistaken about a matter of fact. (Where the mistake was caused by the other party's misrepresentation or fraud, sections 17 to 19 apply instead.)\n\n**Examples**\n\n| Facts | Result |\n|---|---|\n| Both believe a shipment is at sea; it sank the day before | Void (section 20) |\n| Buyer thinks a painting is worth Rs. 2,000,000; it is worth Rs. 300,000 | Valid: opinion of value |\n| Seller mistakenly believes a tax is not payable under Pakistani law | Valid: mistake of law |\n| Only the buyer misunderstands the model number | Valid: unilateral mistake |\n\n**Spring 2025 Q7(c)** (part of a 14-mark question): examiners said students overlooked that a **mutual mistake of essential fact** makes an agreement **void**, and that an erroneous opinion of value is not a mistake of fact.",
+      "source_ids": [
+        "R2",
+        "R14"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Answering free-consent scenarios",
+      "content": "**Step-by-step method**\n\n1. **Identify the factor** affecting consent: threat (coercion), dominant relationship (undue influence), deliberate false statement (fraud), honest false statement (misrepresentation) or shared error (mistake).\n2. **State the definition** briefly, citing the section.\n3. **Apply** each element to the facts (who said what, did they know it was false, was there a duty to disclose?).\n4. **State the effect**: voidable at the option of the affected party, or void.\n5. **Remedies**: rescind (and restore benefits, section 64), or affirm and insist on performance as if the statement were true; claim compensation where available.\n6. **Check exceptions**: ordinary diligence, mere silence, opinion of value.\n\n**Comparing fraud and misrepresentation**\n\n| | Fraud | Misrepresentation |\n|---|---|---|\n| Intention | To deceive | No intention to deceive |\n| Belief | Maker knows it is false | Maker believes it true |\n| Damages | Can also sue for deceit (tort) | Generally rescission only |\n| Silence | Fraud if there is a duty to speak | Not applicable |\n\n**Autumn 2024 Q9(c)** (4 marks, 51% pass) asked for the definition of fraud and the enforceability of an agreement caused by it. **Autumn 2019 Q3(c)** (comment-only): a promise made without any intention of performing it is fraud.\n\n**Autumn 2022 Q4(b)** (3 marks) asked for two differences between fraud and misrepresentation.",
+      "source_ids": [
+        "R12",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Free consent",
+      "definition": "Consent not caused by coercion, undue influence, fraud, misrepresentation or mistake."
+    },
+    {
+      "term": "Competent party",
+      "definition": "A person of the age of majority, of sound mind and not disqualified by law."
+    },
+    {
+      "term": "Coercion",
+      "definition": "Committing or threatening an act forbidden by the Pakistan Penal Code, or unlawful detention of property, to cause someone to contract."
+    },
+    {
+      "term": "Undue influence",
+      "definition": "Use of a position to dominate another's will to obtain an unfair advantage."
+    },
+    {
+      "term": "Fraud",
+      "definition": "A deliberate false statement, active concealment or other act intended to deceive another into contracting."
+    },
+    {
+      "term": "Misrepresentation",
+      "definition": "An innocent false statement or breach of duty that misleads the other party."
+    },
+    {
+      "term": "Voidable contract",
+      "definition": "A contract enforceable at the option of one party only."
+    },
+    {
+      "term": "Void agreement",
+      "definition": "An agreement not enforceable by law."
+    },
+    {
+      "term": "Bilateral mistake",
+      "definition": "Both parties mistaken about a fact essential to the agreement; the agreement is void."
+    },
+    {
+      "term": "Unconscionable bargain",
+      "definition": "A transaction so one-sided that the dominant party must prove no undue influence."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Valid contract (section 10)",
+      "content": "Free consent + competent parties + lawful consideration + lawful object + not declared void (+ required formalities)",
+      "when_to_use": "Testing validity."
+    },
+    {
+      "name": "Consent defects and effect",
+      "content": "Coercion / undue influence / fraud / misrepresentation → voidable\nBilateral mistake of essential fact → void\nUnilateral mistake / mistake of Pakistani law → valid",
+      "when_to_use": "Classifying agreements."
+    },
+    {
+      "name": "Remedies for fraud or misrepresentation (section 19)",
+      "content": "Rescind, or affirm and insist on performance as if statement true\nException: truth discoverable with ordinary diligence",
+      "when_to_use": "Remedy questions."
+    },
+    {
+      "name": "Answer structure",
+      "content": "Identify factor → define (section) → apply → effect → remedy → exception",
+      "when_to_use": "Scenario answers."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Bilal, aged 17, buys a motorbike from Danish for Rs. 280,000, paying Rs. 80,000 now and promising the balance in two months. Two months later Bilal refuses to pay.\nCan Danish sue Bilal for Rs. 200,000?",
+      "solution_steps": [
+        "Bilal is below the age of majority, so he is not competent to contract (section 11).",
+        "An agreement with a minor is void: Danish cannot enforce Bilal's promise to pay the balance of Rs. 280,000 − Rs. 80,000 = Rs. 200,000.",
+        "A motorbike is not normally a necessary suited to Bilal's condition in life, so section 68 does not help Danish unless he proves it was a necessary.",
+        "Danish's practical remedy is to seek return of the motorbike; he has no contractual claim."
+      ],
+      "final_answer": "No; the agreement is void because Bilal is a minor.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Ayesha sells her used car to Usman for Rs. 2,400,000. She tells him the car has done 60,000 km. She honestly believes this because the odometer shows it, but the previous owner had tampered with it and the true figure is 140,000 km. Usman discovers this after a month.\nAdvise Usman.",
+      "solution_steps": [
+        "Ayesha's statement was untrue but she believed it, so it is not fraud (section 17); it is a positive assertion not warranted by her information: misrepresentation (section 18).",
+        "The contract is voidable at Usman's option (section 19).",
+        "Usman may rescind, returning the car and recovering Rs. 2,400,000 (section 64), or affirm and insist on being placed in the position he would be in if the car had done 60,000 km.",
+        "The ordinary-diligence exception applies only if Usman could reasonably have discovered the truth; a tampered odometer is not easily detectable, so the exception is unlikely to apply."
+      ],
+      "final_answer": "Voidable for misrepresentation: Usman may rescind and recover Rs. 2,400,000 or affirm the contract.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Consider three separate situations:\n(i) Kamran threatens to set fire to Naveed's warehouse unless Naveed signs a supply contract at Rs. 1,000,000 below market value.\n(ii) An elderly, ill patient transfers a plot worth Rs. 15,000,000 to her doctor for Rs. 2,000,000 after the doctor suggests it.\n(iii) Two parties agree on the sale of \"my cargo on the ship arriving next week\", but the cargo had been destroyed by fire two days before, unknown to both.",
+      "solution_steps": [
+        "(i) Arson is an act forbidden by the Pakistan Penal Code; threatening it to obtain the contract is coercion (section 15). The contract is voidable at Naveed's option (section 19).",
+        "(ii) The doctor is in a position to dominate the will of an elderly, ill patient (section 16). Selling a Rs. 15,000,000 plot for Rs. 2,000,000 (a difference of Rs. 13,000,000) appears unconscionable, so the doctor must prove no undue influence.",
+        "If he cannot, the contract is voidable and the court may set it aside absolutely or on terms, such as repaying the Rs. 2,000,000 (section 19A).",
+        "(iii) Both parties were mistaken about the existence of the subject matter, a fact essential to the agreement, so the agreement is void (section 20).",
+        "In (iii) any price paid is recoverable because the agreement is void (section 65, T07)."
+      ],
+      "final_answer": "(i) voidable for coercion; (ii) voidable for undue influence unless the doctor rebuts it; (iii) void for bilateral mistake.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Calling a minor's agreement voidable.",
+      "correct_way": "An agreement with a minor is void."
+    },
+    {
+      "mistake": "Treating mere silence as fraud.",
+      "correct_way": "Silence is fraud only where there is a duty to speak or silence equals speech."
+    },
+    {
+      "mistake": "Treating an innocent false statement as fraud.",
+      "correct_way": "If the maker believed it true, it is misrepresentation."
+    },
+    {
+      "mistake": "Calling a contract void for unilateral mistake.",
+      "correct_way": "Section 22: one party's mistake does not make it voidable."
+    },
+    {
+      "mistake": "Treating an erroneous opinion of value as a mistake of fact.",
+      "correct_way": "It is not a mistake of fact under section 20."
+    },
+    {
+      "mistake": "Describing the causes of undue influence without the effect.",
+      "correct_way": "State that the contract is voidable and the court may set it aside on terms (section 19A)."
+    }
+  ],
+  "exam_tips": [
+    "Name the consent defect in the first line of the answer.",
+    "Apply each element of the definition to the facts.",
+    "Always state the effect: void or voidable, and at whose option.",
+    "Mention the remedies and any exception (ordinary diligence, silence)."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "An agreement with a minor is:",
+      "options": [
+        "Valid but not enforceable",
+        "Voidable at the minor's option",
+        "Void from the start",
+        "Valid once ratified"
+      ],
+      "answer": 2,
+      "explanation": "A minor is not competent to contract under section 11, so the agreement is void.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Threatening to unlawfully detain someone's goods to make him sign a contract is:",
+      "options": [
+        "Coercion",
+        "Undue influence",
+        "Misrepresentation",
+        "Unilateral mistake"
+      ],
+      "answer": 0,
+      "explanation": "Section 15 includes unlawfully detaining or threatening to detain property.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A seller honestly but wrongly states that a machine is new. This is:",
+      "options": [
+        "Fraud",
+        "Coercion",
+        "Bilateral mistake",
+        "Misrepresentation"
+      ],
+      "answer": 3,
+      "explanation": "An untrue statement believed by the maker is misrepresentation (section 18).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A contract induced by fraud is:",
+      "options": [
+        "Void",
+        "Voidable",
+        "Illegal",
+        "Unenforceable by both"
+      ],
+      "answer": 1,
+      "explanation": "Section 19: it is voidable at the option of the deceived party.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Both parties to a sale believe a horse is alive; it died the day before. The agreement is:",
+      "options": [
+        "Voidable by the buyer",
+        "Valid but unenforceable",
+        "Void for mutual mistake",
+        "Valid with compensation"
+      ],
+      "answer": 2,
+      "explanation": "Section 20: bilateral mistake as to an essential fact makes the agreement void.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A buyer mistakenly believes a Pakistani tax does not apply to the sale. The contract is:",
+      "options": [
+        "Valid despite the mistake",
+        "Void for mistake of law",
+        "Voidable by the buyer",
+        "Void for uncertainty"
+      ],
+      "answer": 0,
+      "explanation": "Section 21: a mistake about Pakistani law does not make a contract voidable.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Mere silence about a defect amounts to fraud when:",
+      "options": [
+        "The defect is minor",
+        "The buyer is a stranger",
+        "There is a duty to speak",
+        "The goods are second-hand"
+      ],
+      "answer": 2,
+      "explanation": "Section 17: silence is fraud where there is a duty to speak or silence is equivalent to speech.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Where a transaction appears unconscionable, the burden of proving no undue influence lies on:",
+      "options": [
+        "The weaker party",
+        "The dominant party",
+        "The court itself",
+        "Any third party"
+      ],
+      "answer": 1,
+      "explanation": "Section 16 places the burden on the party in a position to dominate.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A party misled by misrepresentation could have found the truth with ordinary diligence. The contract is:",
+      "options": [
+        "Not voidable on that ground",
+        "Void from the start",
+        "Voidable by either party",
+        "Automatically rescinded"
+      ],
+      "answer": 0,
+      "explanation": "Section 19 exception: ordinary diligence defeats the right to avoid (except fraud by silence).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Making a promise with no intention of performing it is:",
+      "options": [
+        "Misrepresentation",
+        "Mere puffery",
+        "A valid promise",
+        "Fraud"
+      ],
+      "answer": 3,
+      "explanation": "Section 17 includes a promise made without any intention of performing it.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Under section 19A, a court setting aside a contract induced by undue influence may:",
+      "options": [
+        "Only declare it void",
+        "Set it aside on just terms",
+        "Award only punitive damages",
+        "Enforce it as written"
+      ],
+      "answer": 1,
+      "explanation": "Section 19A allows the court to set it aside absolutely or on such terms as it thinks just.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A person who is usually of sound mind contracts while severely intoxicated. The contract is:",
+      "options": [
+        "Valid because usually sound",
+        "Voidable by the other party",
+        "Valid if he later affirms",
+        "Not validly made then"
+      ],
+      "answer": 3,
+      "explanation": "Section 12: a usually sound person cannot contract while unsound.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Distinguish between coercion and undue influence under the Contract Act, 1872 (five differences).",
+      "model_answer": "1. **Nature:** coercion involves physical or legal threats (acts forbidden by the Pakistan Penal Code or unlawful detention of property); undue influence involves **mental pressure**.\n2. **Relationship:** undue influence requires a relationship in which one party can **dominate the will** of the other; coercion needs no relationship.\n3. **By whom:** coercion may be used by **any person**, even a stranger; undue influence is usually used by the other contracting party.\n4. **Against whom:** coercion may be directed against **any person**, not only the contracting party; undue influence acts on the weaker party.\n5. **Burden and effect:** in undue influence, if the bargain is unconscionable the **dominant party** must disprove influence, and the court may set the contract aside **on terms** (section 19A); a coerced contract is voidable under section 19.",
+      "marking_points": [
+        {
+          "point": "Nature",
+          "marks": 1
+        },
+        {
+          "point": "Relationship",
+          "marks": 1
+        },
+        {
+          "point": "By whom",
+          "marks": 1
+        },
+        {
+          "point": "Against whom",
+          "marks": 1
+        },
+        {
+          "point": "Burden/effect",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Tariq bought a used generator from Hassan for Rs. 850,000. Hassan said it \"runs smoothly for 8 hours a day\", knowing that it overheats after two hours. He also did not mention that it had been repaired twice. Tariq discovers the truth after a week.\nAdvise Tariq.",
+      "model_answer": "1. Hassan stated as a fact something he **knew was untrue**, intending Tariq to buy: this is **fraud** (section 17(1)).\n2. Not mentioning the repairs is **mere silence**, which is not fraud unless there was a duty to speak or silence equalled speech.\n3. The false statement about running hours is enough: the contract is **voidable at Tariq's option** (section 19).\n4. Tariq may **rescind**, returning the generator and recovering **Rs. 850,000** (section 64).\n5. Alternatively he may **affirm** and insist on being put in the position as if the generator ran for 8 hours (for example, the cost of repair).\n6. The ordinary-diligence exception is unlikely to apply because an overheating fault would not show in a short inspection; Tariq may also claim damages for deceit.",
+      "marking_points": [
+        {
+          "point": "Fraud identified",
+          "marks": 1
+        },
+        {
+          "point": "Silence point",
+          "marks": 1
+        },
+        {
+          "point": "Voidable",
+          "marks": 1
+        },
+        {
+          "point": "Rescission",
+          "marks": 1
+        },
+        {
+          "point": "Affirm option",
+          "marks": 1
+        },
+        {
+          "point": "Exception / damages",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Consider each case separately and state whether the agreement is valid, void or voidable:\n(a) Rehan sells a rare coin to Samina for Rs. 500,000; both believe it is from 1850, but it is from 1950 and worth Rs. 40,000.\n(b) Faraz agrees to buy Lot 14 of land; he thought Lot 14 was the corner plot, but the seller correctly understood Lot 14 and did nothing to mislead him.\n(c) A seller misreads Pakistani customs law and agrees a price excluding duty that is in fact payable.",
+      "model_answer": "1. (a) Both parties are mistaken about the coin's age, which goes to its **substance and identity** as a collector's item.\n2. If the age is **essential to the agreement**, the agreement is **void** under section 20, and Samina recovers Rs. 500,000 (but a mere wrong opinion about value would not make it void).\n3. (b) Only Faraz is mistaken; the seller did nothing to mislead him.\n4. A **unilateral mistake** does not make the contract voidable (section 22): it is **valid**.\n5. (c) The mistake concerns a **law in force in Pakistan**.\n6. Under section 21 such a mistake does not make the contract voidable: it is **valid** and the seller bears the duty.",
+      "marking_points": [
+        {
+          "point": "(a) mistake identified",
+          "marks": 1
+        },
+        {
+          "point": "(a) void and value point",
+          "marks": 1
+        },
+        {
+          "point": "(b) unilateral",
+          "marks": 1
+        },
+        {
+          "point": "(b) valid",
+          "marks": 1
+        },
+        {
+          "point": "(c) mistake of law",
+          "marks": 1
+        },
+        {
+          "point": "(c) valid",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What are the essentials of a valid contract?",
+    "Is an agreement with a minor void or voidable?",
+    "What's the difference between coercion and undue influence?",
+    "When does silence amount to fraud?",
+    "How is misrepresentation different from fraud?",
+    "What remedies does a party have if misled?",
+    "When does a mistake make an agreement void?",
+    "Is a contract voidable for a mistake of law?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: incorrect statements about fraud (including mere silence)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(c)",
+      "marks": 4,
+      "what_was_tested": "Definition of misrepresentation and enforceability where consent is so obtained",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q9",
+      "marks": 4,
+      "what_was_tested": "Buyer misled about the place of manufacture of machines: courses of action; 48% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q9",
+      "marks": 6,
+      "what_was_tested": "Accusation of fraud for silence about financial details; validity of the contract; 20% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7(c)",
+      "marks": 4,
+      "what_was_tested": "Enforceability of an agreement when consent is caused by mistake",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1(xi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: correct statement about misrepresentation",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q9(c)",
+      "marks": 4,
+      "what_was_tested": "Definition of fraud and enforceability of an agreement caused by fraud; 51% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements about undue influence",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(b)",
+      "marks": 4,
+      "what_was_tested": "Enforceability of an agreement when consent is caused by mistake; 43% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q4(b)",
+      "marks": 4,
+      "what_was_tested": "Deduction agreed under threat of cancelling a contract (coercion); 2% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Five differences between coercion and undue influence (5) and two between fraud and misrepresentation (3); 80% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q4(a)",
+      "marks": null,
+      "what_was_tested": "Validity of a contract depending on a party's state of mind (capacity)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Void and voidable contracts; undue influence; promise without intention to perform as fraud",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2019/CAF-4-BLW-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Contract Act, 1872 (Act IX of 1872), text on Pakistan Code (latest amendment cited in the text: 1981)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a50%3D-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2019/CAF-4-BLW-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The rule that a minor's agreement is void (not merely voidable), the age of majority of 18 years, examples of persons disqualified by law, and damages for deceit come from general legal knowledge and case law that was not opened; the Contract Act text itself does not state them.",
+    "Spring 2023 Q4(b) pass rate (2%) is the rate for the whole of Q4, as reported by the examiners.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

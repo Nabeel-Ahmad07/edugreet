@@ -1,0 +1,604 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T19",
+  "order": 19,
+  "section": "C",
+  "title": "Shut-down and discontinuation decisions",
+  "standards": [
+    "Shut down and product discontinuation"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C.e.1 (P2/T2): Analyze cost-benefit to take shut down and product continuation or discontinuation decisions"
+  ],
+  "summary": "This chapter covers discontinuation and shut-down decisions: avoidable versus apportioned costs, knock-on effects and alternative uses of resources, temporary shut-down with one-off costs, evaluating several options (price cuts, volume discounts, labour limits), non-financial factors and an incremental exam layout.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Discontinuation decisions: the basic rule",
+      "content": "Businesses regularly review whether to **continue or discontinue** a product, department, branch or customer, and whether to **shut down** a facility temporarily or permanently. The syllabus requires students to **analyse cost-benefit to take shut-down and product continuation or discontinuation decisions** (C.e.1).\n\n**Rule:** discontinue only if the **costs avoided** exceed the **revenue (contribution) lost**, taking account of all knock-on effects.\n\n| Effect of dropping | Relevant? |\n|---|---|\n| Lost contribution of the product | Yes (a cost of dropping) |\n| **Avoidable (specific) fixed costs** saved | Yes (a benefit) |\n| **Apportioned general fixed costs** | No: they continue and are reallocated to other products |\n| Lost sales of **complementary** products | Yes |\n| Alternative use of freed resources (rent, another product) | Yes |\n| One-off costs: redundancy, penalties, closure | Yes |\n| One-off proceeds: sale of equipment, inventory | Yes |\n\n**A product showing a \"loss\" after apportioned overheads may still be worth keeping** if it earns more contribution than its avoidable fixed costs.\n\n**Example:** Product B: contribution Rs. 2,500,000; avoidable fixed costs Rs. 1,200,000; apportioned general overheads Rs. 1,800,000; reported loss Rs. 500,000. Dropping B loses Rs. 2,500,000 and saves Rs. 1,200,000: profit **falls by Rs. 1,300,000**. Keep B.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Knock-on effects and alternative uses",
+      "content": "**Complementary products.** Customers may buy several products together; dropping one may reduce sales of others.\n\n**Freed resources.** Space, machines or labour released could be rented out, used for another product, or reduce overtime elsewhere.\n\n**Working capital.** Dropping a product may reduce inventories and receivables, saving financing costs.\n\n**Examiners' comments**\n\n- **Spring 2025 Q7 (15 marks, 14% pass):** product Cee was also used as material for product Dee. In part (a), the price increase of Cee was wrongly applied to units used internally for Dee. In part (b), savings in raw material ignored the value of Cee included in Dee's material cost and the cost of the **alternative material** Dee would need; the number of workers was wrong; the termination cost of **one** worker was used instead of all workers (similarly for supervisors); all fuel, repairs and other overheads were treated as savings, or savings were calculated inaccurately.\n- **Spring 2024 Q7 (15 marks, 5% pass):** students listed fixed and variable costs without totalling avoidable costs or reaching a conclusion; they missed that stopping product A removed the need for **overtime** on products B and C too; savings of **financial charges** from lower raw material inventory, finished goods inventory and receivables were ignored.\n\n**Internal transfers.** If the product being dropped is an input to another product, the company must buy a replacement input or redesign the other product; include that cost.",
+      "source_ids": [
+        "R8",
+        "R6"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Temporary shut-down",
+      "content": "A factory or division may be **shut temporarily** when demand is low (recession, seasonal drop) and reopened later.\n\n**Compare**\n\n| Continue operating | Shut down temporarily |\n|---|---|\n| Contribution from reduced sales | No contribution |\n| All fixed costs continue | Only **unavoidable** fixed costs continue (rent, security, minimum staff) |\n| — | **Shut-down costs** (redundancy, notice pay, safety) |\n| — | **Restart costs** (recruitment, training, re-commissioning machines) |\n\n**Example:** for 3 months, demand falls to 800 units a month; contribution Rs. 1,200 per unit (Rs. 960,000 a month). Fixed costs Rs. 3,000,000 a month, of which Rs. 1,200,000 are avoidable if closed. Shut-down and restart costs total Rs. 800,000.\n\n- Continue: 3 months × (Rs. 960,000 − Rs. 3,000,000) = **Rs. 6,120,000 loss**.\n- Shut down: 3 months × Rs. 1,800,000 + Rs. 800,000 = **Rs. 6,200,000 loss**.\n- **Continue** (Rs. 80,000 better), although closing saves Rs. 240,000 a month, because the one-off costs exceed the 3-month saving.\n\n**Spring 2022 Q7 (20 marks, 10% pass):** a factory shut-down with two options. Examiners noted processing cost computed on the wrong quantity; sale of raw material not deducted as an opportunity cost; early termination penalty and relocation allowance not compared between options; training cost included without comparing it with higher variable overheads; scrap and defective-unit costs treated as relevant; the **whole** supervisor's salary taken instead of the incremental amount.",
+      "source_ids": [
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Options: discontinue, reduce price or reorganise",
+      "content": "Questions often give **several options** for a struggling product: discontinue it, cut its price to raise volume, replace it with another product, or reduce its scale.\n\n**Approach**\n\n1. Establish the **current profit** (or contribution after specific costs) as the base.\n2. For each option, list **changes**: sales volumes, prices, variable costs, avoidable fixed costs, labour (normal vs overtime vs idle), material discounts, one-off costs.\n3. Calculate the **revised operating profit** under each option.\n4. Rank the options and add non-financial factors.\n\n**Autumn 2026 Q9 (18 marks, 10% pass)**, a discontinuation and price-cut question with several options, was the hardest of that paper. Examiners said:\n\n- product A's volume was cut by 20% instead of the stated **80%**;\n- variable costs were not reduced with volume, and some reduced fixed costs;\n- net raw material purchases were not **grossed up** before applying the supplier's discount, and the 10% discount was kept although purchases fell below the threshold where it dropped to 4%;\n- labour was not split into **normal and overtime** hours against the 40,000-hour capacity;\n- **idle hours** (paid at a stated rate) were ignored;\n- contribution was given instead of **operating profit**;\n- under the price-cut option, costs were cut by 30% along with the price.\n\n**Supplier discounts tied to volume.** If total purchases fall below a discount threshold, the discount rate changes on **all** purchases; compute gross purchases first.",
+      "source_ids": [
+        "R10"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Non-financial and strategic factors",
+      "content": "**Factors beyond the numbers**\n\n| Factor | Example |\n|---|---|\n| **Customers** | Loss of goodwill; customers who buy a full range may go elsewhere |\n| **Employees** | Redundancies, morale, union relations, reputation as an employer |\n| **Suppliers** | Loss of volume discounts; damaged relationships |\n| **Competitors** | Leaving a market may let a rival gain strength |\n| **Future prospects** | The product may be in a temporary dip, or at the start of its life cycle |\n| **Reversibility** | Re-entering a market later may be expensive |\n| **Social and environmental** | Effect on the local community; closure-related environmental clean-up |\n\n**Spring 2023 Q4 (5 marks, 22% pass)** asked for non-financial consequences of not maintaining safety stock; examiners said students focused only on loss of customers and goodwill, neglecting operational efficiency, supply chain risk and employee stress. The same breadth is expected for discontinuation questions.\n\n**Product life cycle.** A product in decline may be kept if it still earns contribution above avoidable costs, but investment in it should be limited; a product in its introduction stage may show losses that are expected to reverse.\n\n**Customer profitability.** ABC (T07) can show which customers or products consume many activities; discontinuation analysis should still use **avoidable** costs.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique",
+      "content": "**Incremental (differential) approach** is quicker than preparing full profit statements for each option:\n\n| Item | Effect of dropping (Rs.) |\n|---|---|\n| Contribution lost on product | (–) |\n| Contribution lost on complementary products | (–) |\n| Avoidable fixed costs saved | + |\n| Overtime saved on other products | + |\n| Financing cost saved on working capital | + |\n| Rent or contribution from freed resources | + |\n| One-off redundancy/closure costs | (–) |\n| One-off disposal proceeds | + |\n| **Net effect on profit** | ± |\n\n**Autumn 2020 Q4** asked whether to discontinue product BA using incremental analysis.\n\n**Checklist**\n\n- Separate **avoidable** and **unavoidable** fixed costs.\n- Watch for costs stated **per month** or **per quarter**.\n- Count **all** workers affected when costing redundancy.\n- Recalculate material discounts when volumes change.\n- Split labour into normal, overtime and idle hours.\n- Reach a **clear conclusion**; Spring 2024 examiners criticised answers with calculations but no decision.\n\n**Presenting options.** When there are three or more options, set them out in columns side by side (current, option 1, option 2, option 3) with the same rows, so the marker can see every change. Finish with a ranking and a recommendation.\n\n**Long-term versus short-term.** A product that only covers its avoidable costs today may still be dropped later if fixed costs (for example a machine lease) become avoidable at renewal; mention this timing point where relevant.\n\n**Shut-down point (per period):** continue while contribution ≥ avoidable fixed costs (for temporary shut-down, also consider one-off costs spread over the closure period).",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Discontinuation decision",
+      "definition": "A decision whether to stop a product, department or activity."
+    },
+    {
+      "term": "Avoidable cost",
+      "definition": "A cost that ceases if the activity stops."
+    },
+    {
+      "term": "Unavoidable cost",
+      "definition": "A cost that continues even if the activity stops."
+    },
+    {
+      "term": "Apportioned overhead",
+      "definition": "A share of general costs allocated to a product, which does not stop if it is dropped."
+    },
+    {
+      "term": "Complementary products",
+      "definition": "Products whose sales depend on each other."
+    },
+    {
+      "term": "Temporary shut-down",
+      "definition": "Closing a facility for a period with the intention of reopening."
+    },
+    {
+      "term": "Shut-down point",
+      "definition": "The activity level at which contribution just covers avoidable fixed costs."
+    },
+    {
+      "term": "Incremental approach",
+      "definition": "Comparing only the changes in revenues and costs caused by a decision."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Discontinuation",
+      "content": "Change in profit = Avoidable costs saved + Benefits from freed resources − Contribution lost (including knock-on) − One-off costs",
+      "when_to_use": "Dropping a product."
+    },
+    {
+      "name": "Temporary shut-down",
+      "content": "Continue if Contribution over the period > Avoidable fixed costs over the period − One-off shut-down and restart costs",
+      "when_to_use": "Temporary closure."
+    },
+    {
+      "name": "Shut-down point",
+      "content": "Units = Avoidable fixed costs ÷ Contribution per unit",
+      "when_to_use": "Per-period test."
+    },
+    {
+      "name": "Gross purchases",
+      "content": "Gross purchases = Net purchases ÷ (1 − Discount %)",
+      "when_to_use": "Volume-based discounts."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Rashid Stores Limited's product statement (Rs. million): Product B: sales 8.0; variable costs 5.5; specific fixed costs 1.2 (avoidable); general overheads apportioned 1.8; loss 0.5.\nShould B be discontinued?",
+      "solution_steps": [
+        "Contribution of B = Rs. 8.0 million − Rs. 5.5 million = Rs. 2.5 million.",
+        "Avoidable fixed costs saved = Rs. 1.2 million; apportioned overheads of Rs. 1.8 million continue.",
+        "Effect of dropping = −Rs. 2.5 million + Rs. 1.2 million = −Rs. 1.3 million.",
+        "Keep B: it contributes Rs. 1.3 million towards general overheads."
+      ],
+      "final_answer": "Keep B; dropping it would reduce profit by Rs. 1.3 million.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Continuing E1, if B is dropped: sales of product A (contribution Rs. 6.0 million) would fall by 10% because customers buy both; the freed space could be rented for Rs. 0.4 million a year; redundancy costs would be Rs. 0.3 million (one-off).\nRe-evaluate the decision for the coming year.",
+      "solution_steps": [
+        "Contribution lost on B = Rs. 2.5 million; avoidable fixed costs saved = Rs. 1.2 million.",
+        "Contribution lost on A = 10% × Rs. 6.0 million = Rs. 0.6 million.",
+        "Rental income = Rs. 0.4 million; redundancy = Rs. 0.3 million.",
+        "Net effect = −Rs. 2.5 million + Rs. 1.2 million − Rs. 0.6 million + Rs. 0.4 million − Rs. 0.3 million = −Rs. 1.8 million.",
+        "Keep B: dropping it would cut profit by Rs. 1.8 million in the coming year."
+      ],
+      "final_answer": "Dropping B reduces profit by Rs. 1.8 million; keep it.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Tanvir Ceramics Limited expects demand to fall to 800 units a month for the next 3 months. Contribution is Rs. 1,200 per unit. Fixed costs are Rs. 3,000,000 a month; if the factory closes, Rs. 1,800,000 a month would still be paid. Closing and reopening would cost Rs. 800,000 in total.\nShould the factory close for 3 months? At what monthly volume would the company be indifferent?",
+      "solution_steps": [
+        "Continue: monthly contribution = 800 units × Rs. 1,200 = Rs. 960,000; loss over 3 months = 3 months × (Rs. 960,000 − Rs. 3,000,000) = Rs. 6,120,000.",
+        "Close: loss = 3 months × Rs. 1,800,000 + Rs. 800,000 = Rs. 6,200,000.",
+        "Continuing is better by Rs. 80,000.",
+        "Avoidable fixed costs = Rs. 3,000,000 − Rs. 1,800,000 = Rs. 1,200,000 a month; closing saves Rs. 1,200,000 − Rs. 960,000 = Rs. 240,000 a month (Rs. 720,000 over 3 months), less than the Rs. 800,000 one-off cost.",
+        "Indifference: 3 months × (C − Rs. 1,200,000) = −Rs. 800,000, so C = Rs. 933,333 a month → Rs. 933,333 ÷ Rs. 1,200 = 778 units a month.",
+        "Non-financial: keeping skilled staff and customers favours continuing; if the downturn lasts longer, closing becomes more attractive."
+      ],
+      "final_answer": "Continue operating (Rs. 80,000 better); indifference at about 778 units a month.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating apportioned general overheads as savings.",
+      "correct_way": "Only avoidable costs are saved."
+    },
+    {
+      "mistake": "Ignoring lost sales of complementary products.",
+      "correct_way": "Include knock-on contribution lost."
+    },
+    {
+      "mistake": "Costing redundancy for one worker.",
+      "correct_way": "Multiply by all workers affected."
+    },
+    {
+      "mistake": "Reducing fixed costs in proportion to volume.",
+      "correct_way": "Fixed costs change only if specifically avoidable."
+    },
+    {
+      "mistake": "Keeping a volume discount when purchases fall below the threshold.",
+      "correct_way": "Recalculate the discount on gross purchases."
+    },
+    {
+      "mistake": "Giving contribution when operating profit is required.",
+      "correct_way": "Deduct fixed costs to reach operating profit."
+    }
+  ],
+  "exam_tips": [
+    "Use an incremental table of effects of dropping.",
+    "Label each fixed cost avoidable or unavoidable.",
+    "Include one-off costs and proceeds separately.",
+    "Always state a decision and non-financial factors."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A product should be discontinued if:",
+      "options": [
+        "It shows a loss after apportionment",
+        "Avoidable costs exceed its contribution",
+        "Its sales are falling slightly",
+        "Its price is below average"
+      ],
+      "answer": 1,
+      "explanation": "Profit rises only if costs saved exceed contribution lost.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "General overheads apportioned to a discontinued product will:",
+      "options": [
+        "Disappear entirely",
+        "Fall by half",
+        "Continue and be reallocated",
+        "Become variable costs"
+      ],
+      "answer": 2,
+      "explanation": "They are not caused by the product, so they remain.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which is a non-financial factor in closing a branch?",
+      "options": [
+        "Effect on staff morale",
+        "Rent saved on the branch",
+        "Contribution lost",
+        "Redundancy cost paid"
+      ],
+      "answer": 0,
+      "explanation": "Morale is not measured directly in the financial analysis.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "During a temporary shut-down, which cost normally continues?",
+      "options": [
+        "Direct materials",
+        "Piece-rate wages",
+        "Sales commission",
+        "Factory security"
+      ],
+      "answer": 3,
+      "explanation": "Security is an unavoidable fixed cost.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Contribution Rs. 4.2 million; avoidable fixed Rs. 3.0 million; apportioned Rs. 2.0 million. Dropping the product changes profit by:",
+      "options": [
+        "Rs. 0.8 million increase",
+        "Rs. 1.2 million decrease",
+        "Rs. 4.2 million decrease",
+        "Rs. 1.2 million increase"
+      ],
+      "answer": 1,
+      "explanation": "−Rs. 4.2 million + Rs. 3.0 million = −Rs. 1.2 million.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Dropping Q loses Rs. 1.5 million contribution, saves Rs. 1.1 million fixed costs, and frees space rented for Rs. 0.6 million. Profit changes by:",
+      "options": [
+        "Rs. 0.4 million decrease",
+        "Rs. 1.0 million decrease",
+        "Rs. 0.2 million increase",
+        "Rs. 0.6 million increase"
+      ],
+      "answer": 2,
+      "explanation": "−Rs. 1.5 million + Rs. 1.1 million + Rs. 0.6 million = +Rs. 0.2 million.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Avoidable fixed costs Rs. 900,000 a month; contribution Rs. 600 per unit. The monthly shut-down point is:",
+      "options": [
+        "1,500 units",
+        "900 units",
+        "600 units",
+        "3,000 units"
+      ],
+      "answer": 0,
+      "explanation": "Rs. 900,000 ÷ Rs. 600 = 1,500 units.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Net purchases after a 4% discount are Rs. 9,600,000. Gross purchases are:",
+      "options": [
+        "Rs. 9,216,000",
+        "Rs. 9,984,000",
+        "Rs. 9,600,000",
+        "Rs. 10,000,000"
+      ],
+      "answer": 3,
+      "explanation": "Rs. 9,600,000 ÷ 0.96 = Rs. 10,000,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Dropping product A removes overtime on products B and C. This saving is:",
+      "options": [
+        "Irrelevant to the decision",
+        "A relevant benefit of dropping",
+        "A sunk cost to be ignored",
+        "Part of apportioned overhead"
+      ],
+      "answer": 1,
+      "explanation": "Overtime no longer needed is an incremental saving.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Closing for 4 months saves Rs. 250,000 a month but costs Rs. 1,200,000 in one-off costs. Closing changes profit by:",
+      "options": [
+        "Rs. 1,000,000 increase",
+        "Rs. 200,000 increase",
+        "Rs. 1,200,000 decrease",
+        "Rs. 200,000 decrease"
+      ],
+      "answer": 3,
+      "explanation": "4 months × Rs. 250,000 = Rs. 1,000,000 − Rs. 1,200,000 = −Rs. 200,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Purchases fall below a threshold so the discount drops from 10% to 4% on all purchases of Rs. 20 million gross. The extra cost is:",
+      "options": [
+        "Rs. 1,200,000",
+        "Rs. 800,000",
+        "Rs. 2,000,000",
+        "Rs. 600,000"
+      ],
+      "answer": 0,
+      "explanation": "6% × Rs. 20 million = Rs. 1,200,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Product C is used as material for D. If C is dropped, the relevant cost includes:",
+      "options": [
+        "Only C's lost external sales",
+        "C's apportioned overheads",
+        "Buying a substitute input for D",
+        "C's historical cost of plant"
+      ],
+      "answer": 2,
+      "explanation": "D still needs an input, so the substitute's cost is relevant.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain why a product showing a loss in a product profitability statement might still be worth keeping.",
+      "model_answer": "1. The statement includes **apportioned general overheads** that would continue if the product were dropped.\n2. The product may earn **positive contribution** after its own **avoidable** fixed costs.\n3. That contribution helps cover general overheads; dropping it would **reduce** total profit.\n4. The product may support sales of **complementary** products.\n5. It may be in a temporary downturn or early in its life cycle.",
+      "marking_points": [
+        {
+          "point": "Apportioned overheads",
+          "marks": 1
+        },
+        {
+          "point": "Contribution after avoidable costs",
+          "marks": 1
+        },
+        {
+          "point": "Effect on profit",
+          "marks": 1
+        },
+        {
+          "point": "Complementary sales",
+          "marks": 1
+        },
+        {
+          "point": "Life cycle",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Naila Textiles Limited makes towels, sheets and curtains. Annual data (Rs. million) for curtains: sales 30; variable costs 21; supervisor salaries 2.4 (avoidable); machine depreciation 1.0 (machines can be sold for Rs. 3.0 million if curtains stop; no other use); share of factory rent 3.0; share of head office 2.6. If curtains stop: the 12 curtain workers (whose wages are included in the variable costs above) are made redundant with compensation of Rs. 300,000 each; towel sales (contribution Rs. 40 million) fall by 5%; the freed area is used to store towels, saving warehouse rent of Rs. 1.5 million a year.\nEvaluate the decision to stop curtains for the next year.",
+      "model_answer": "1. Contribution lost = Rs. 30 million − Rs. 21 million = **Rs. 9.0 million**.\n2. Supervisor salaries saved = **Rs. 2.4 million**.\n3. Workers' wages are already within variable costs, so their saving is part of the Rs. 21 million and is **not counted again**.\n4. Redundancy = 12 workers × Rs. 300,000 = **Rs. 3.6 million** (one-off).\n5. Machine sale proceeds = **Rs. 3.0 million**; depreciation is non-cash and ignored.\n6. Towel contribution lost = 5% × Rs. 40 million = **Rs. 2.0 million**; warehouse rent saved **Rs. 1.5 million**.\n7. Factory rent and head office shares are **unavoidable**.\n8. Net effect = −Rs. 9.0 million + Rs. 2.4 million − Rs. 3.6 million + Rs. 3.0 million − Rs. 2.0 million + Rs. 1.5 million = **−Rs. 7.7 million**: continue curtains.",
+      "marking_points": [
+        {
+          "point": "Contribution lost",
+          "marks": 1
+        },
+        {
+          "point": "Supervisors",
+          "marks": 1
+        },
+        {
+          "point": "Wages treatment",
+          "marks": 1
+        },
+        {
+          "point": "Redundancy",
+          "marks": 1
+        },
+        {
+          "point": "Machine sale",
+          "marks": 1
+        },
+        {
+          "point": "Knock-on and rent",
+          "marks": 1
+        },
+        {
+          "point": "Unavoidable items",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Discuss six non-financial factors a company should consider before closing a regional branch.",
+      "model_answer": "1. **Customers:** loss of service and goodwill in the region; customers may switch to competitors for all products.\n2. **Employees:** redundancies, morale of remaining staff, and the company's reputation as an employer.\n3. **Competitors:** leaving the region may let rivals strengthen their position.\n4. **Reversibility:** re-entering later may be costly (new premises, staff, brand rebuilding).\n5. **Suppliers and partners:** contracts and relationships may be affected.\n6. **Community and reputation:** local economic impact and public perception.",
+      "marking_points": [
+        {
+          "point": "Customers",
+          "marks": 1
+        },
+        {
+          "point": "Employees",
+          "marks": 1
+        },
+        {
+          "point": "Competitors",
+          "marks": 1
+        },
+        {
+          "point": "Reversibility",
+          "marks": 1
+        },
+        {
+          "point": "Suppliers",
+          "marks": 1
+        },
+        {
+          "point": "Community",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "How do I decide whether to drop a product?",
+    "Why aren't apportioned overheads relevant?",
+    "How do I include knock-on effects on other products?",
+    "How do I evaluate a temporary shut-down?",
+    "What one-off costs should be included?",
+    "How do volume discounts affect discontinuation decisions?",
+    "What non-financial factors should I discuss?",
+    "What is the shut-down point?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q9",
+      "marks": 18,
+      "what_was_tested": "Product discontinuation and price cut options with limiting labour, overtime, idle time and a supplier discount threshold; 10% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "Discontinuing product Cee, which is also material for Dee: relevant costs (3+12); 14% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "Discontinuing product A after a raw material price surge (overtime saved, financing cost savings); 5% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q7",
+      "marks": 20,
+      "what_was_tested": "Shut-down of a factory: two options evaluated with relevant costs; 10% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q4",
+      "marks": null,
+      "what_was_tested": "Discontinuing product BA using incremental analysis",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Autumn-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only session (Autumn 2020): marks are null.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

@@ -1,0 +1,610 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T11",
+  "order": 11,
+  "section": "C",
+  "title": "Nature and existence of partnership",
+  "standards": [
+    "Partnership Act, 1932: sections 1 to 8"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "C.1 (P1/T1): Describe partnership, nature of the partnership, its creation, types and modes of determining the existence of a partnership"
+  ],
+  "summary": "This chapter covers sections 1 to 8 of the Partnership Act, 1932: definitions of partnership, partner, firm and firm name, the essential elements and mutual agency, partnership arising from contract not status, the section 6 test and persons who share profits without being partners, section 6A, partnerships at will and particular partnerships, the partnership deed, and comparison with companies.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Partnership, partner, firm and firm name (sections 2 to 4)",
+      "content": "The syllabus asks students to **describe partnership, its nature, creation, types and modes of determining its existence** (C.1), covering sections 1 to 8 of the Partnership Act, 1932.\n\n**Section 4:** **partnership** is the **relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all**.\n\n- Persons who have entered into partnership are individually called **partners** and collectively a **firm**.\n- The name under which their business is carried on is the **firm name**.\n\n**Section 2 definitions (summarised):** an \"act of a firm\" is any act or omission by all the partners, or by any partner or agent of the firm, giving rise to a right enforceable by or against the firm; \"business\" includes every trade, occupation and profession; a \"third party\" is a person who is not a partner.\n\n**Section 3:** unrepealed provisions of the Contract Act, 1872 apply to partnerships, except where inconsistent with the Partnership Act. So contract rules on capacity, consent and consideration apply to the partnership agreement.\n\n**A firm is not a separate legal person.** Unlike a company, a firm is a convenient name for the partners collectively; partners own the firm's property and are personally liable for its debts (T13).\n\n**Spring 2026 MCQ (ii)** (1 mark) tested the definitions of partners, firm and firm name.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Essential elements of partnership",
+      "content": "From section 4, five elements must all be present:\n\n| Element | Explanation |\n|---|---|\n| **1. Agreement** | Partnership arises from an **agreement** (oral, written or implied by conduct), not from status (section 5) |\n| **2. Two or more persons** | There must be at least two persons; the Partnership Act sets no maximum, but other laws limit the number of members of an unregistered association (Companies Act 2017, section 9, from general knowledge of its effect) |\n| **3. Business** | There must be a **business** (trade, occupation or profession); joint ownership of property without a business is not partnership |\n| **4. Sharing of profits** | Partners agree to **share profits** (sharing losses is usual but not essential to the definition) |\n| **5. Mutual agency** | The business is carried on by **all or any of them acting for all**: each partner is both an agent and a principal for the others |\n\n**Mutual agency is the true test.** It explains why a partner's acts bind the firm (section 18, T13) and why the law looks beyond profit-sharing to decide whether a partnership exists.\n\n**Section 5 – not created by status.** The relation of partnership arises **from contract and not from status**. For example, members of a family carrying on a family business are not partners merely because they are family members.\n\n**Comment-only session:** **Spring 2020 Q4(a)(i)** examiners noted that students failed to appreciate that the presence of **mutual agency** is decisive in deciding whether a partnership exists.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Determining whether a partnership exists (section 6)",
+      "content": "**Section 6:** in deciding whether a group of persons is or is not a firm, or whether a person is or is not a partner, regard must be had to the **real relation between the parties**, as shown by **all relevant facts taken together**.\n\n**Sharing of profits is not conclusive.** Under the Explanations to section 6:\n\n1. **Sharing of profits or gross returns** arising from property jointly owned does not by itself make the owners partners.\n2. Receiving a **share of profits**, or a payment **contingent on profits** or varying with them, does not by itself make a person a partner. In particular, the following are **not partners** merely because they receive a share of profits:\n   - a **lender** of money to persons engaged in business;\n   - a **servant or agent** paid by a share of profits as remuneration;\n   - the **widow or child** of a deceased partner receiving an annuity;\n   - a **previous owner** or part-owner of the business receiving a share of profits as consideration for the sale of its **goodwill**.\n\n**Section 6A (Pakistan):** the Act does not apply to a relationship created by an agreement between a **banking company** and a person or group providing for **sharing of profits and losses** arising from the bank's provision of finance (for example, Islamic profit-and-loss sharing arrangements).\n\n**Autumn 2023 Q6(b)** (3 marks, 32% pass for Q6) asked who, although receiving a share of the annual profits of a firm, would still not be recognised as a partner.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Partnership at will and particular partnership (sections 7 and 8)",
+      "content": "**Section 7 – partnership at will.** Where **no provision** is made by contract between the partners for the **duration** of their partnership, or for the **determination** (ending) of their partnership, the partnership is a **partnership at will**.\n\n- Any partner may dissolve a partnership at will by giving **notice in writing** to all other partners of his intention to dissolve (section 43, outside the syllabus list; general reference).\n- If a partnership for a **fixed term** continues after the term expires without a new agreement, it usually becomes a partnership at will (section 17, T12).\n\n**Section 8 – particular partnership.** A person may become a partner with another in **particular adventures or undertakings**. Such a partnership ends when the adventure or undertaking is completed (for example, two traders jointly importing one consignment of rice).\n\n**Other common classifications (general knowledge)**\n\n| Type | Meaning |\n|---|---|\n| Partnership for a fixed term | Agreed to last for a stated period |\n| General partnership | For carrying on a business generally |\n| Particular partnership | For a specific venture (section 8) |\n| Partnership at will | No term and no provision for ending (section 7) |\n\n**Kinds of partners (general knowledge):** active (working), sleeping (dormant), nominal (lends name only), partner by holding out (estoppel, section 28, outside the syllabus list), and a minor admitted to the **benefits** of partnership (section 30, T13).\n\n**Spring 2024 MCQ (xi)** (1.5 marks) involved a partnership agreement with a stated term.",
+      "source_ids": [
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Creating a partnership: the partnership deed",
+      "content": "A partnership may be created **orally** or in **writing**, but a written **partnership deed** is best practice because it records the partners' agreement and limits disputes.\n\n**Typical contents of a partnership deed**\n\n1. Name and address of the firm and the partners.\n2. Nature and place of the business.\n3. Date of commencement and **duration** (or that it is at will).\n4. **Capital** contributed by each partner and interest on capital.\n5. **Profit and loss sharing ratio**.\n6. Drawings, salaries or commission to working partners.\n7. Duties, powers and **restrictions on authority** of partners.\n8. Maintenance of books and audit.\n9. Admission, retirement and expulsion of partners.\n10. Dissolution and settlement of accounts; arbitration of disputes.\n\n**Freedom of contract with limits.** Partners may vary many of their mutual rights and duties by contract (section 11, T12), but some duties cannot be excluded (for example, the duty to act in good faith and render true accounts, section 9).\n\n**Autumn 2026 Q5(a)** (6 marks, 23% pass): proposed clauses gave one partner exclusive control, exempted him from liability for the other partner's acts, and capped the other's contracts at Rs. 1 million. Examiners said that, although a restriction on implied authority can be agreed, the firm remains **bound** where a third party, unaware of the restriction, deals in the **ordinary course of business** (sections 19 and 20, T13).",
+      "source_ids": [
+        "R2",
+        "R11"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Partnership compared with a company, and exam technique",
+      "content": "| Point | Partnership firm | Company |\n|---|---|---|\n| Law | Partnership Act, 1932 | Companies Act, 2017 |\n| Legal personality | Not separate from partners | Separate legal person (section 18, T16) |\n| Liability | Partners jointly and severally liable without limit (section 25) | Members' liability usually limited |\n| Formation | Agreement; registration optional (outside the syllabus list) | Registration with SECP compulsory |\n| Transfer of interest | Needs consent of all partners | Shares transferable per articles |\n| Management | All partners may take part | Board of directors |\n| Continuity | May dissolve on death or retirement | Perpetual succession |\n\n**Exam technique**\n\n- For \"is X a partner?\" questions, test **all five elements**, then apply section 6: real relation, all facts taken together, and the Explanation categories (lender, employee, widow, goodwill seller).\n- State clearly that **sharing profits alone is not conclusive**; **mutual agency** is decisive.\n- For type questions, check whether a duration or venture is stated (sections 7 and 8).\n\n**Autumn 2023 Q6(b)** illustrated a common mistake: students listed generic features of partnership instead of identifying the specific persons who share profits but are not partners.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Partnership",
+      "definition": "The relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all."
+    },
+    {
+      "term": "Firm",
+      "definition": "Partners collectively; the firm name is the name under which the business is carried on."
+    },
+    {
+      "term": "Mutual agency",
+      "definition": "Each partner acts as agent of the others and as principal for himself; the real test of partnership."
+    },
+    {
+      "term": "Partnership at will",
+      "definition": "A partnership with no provision for its duration or determination."
+    },
+    {
+      "term": "Particular partnership",
+      "definition": "A partnership for a particular adventure or undertaking."
+    },
+    {
+      "term": "Partnership deed",
+      "definition": "A written agreement recording the terms of a partnership."
+    },
+    {
+      "term": "Third party",
+      "definition": "A person who is not a partner in the firm."
+    },
+    {
+      "term": "Act of a firm",
+      "definition": "An act or omission by partners or agents giving rise to a right enforceable by or against the firm."
+    },
+    {
+      "term": "Sleeping partner",
+      "definition": "A partner who contributes capital and shares profits but takes no active part in the business."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Elements of partnership (s4)",
+      "content": "Agreement + two or more persons + business + sharing of profits + mutual agency",
+      "when_to_use": "Existence questions."
+    },
+    {
+      "name": "Section 6 test",
+      "content": "Real relation from all facts taken together; profit-sharing alone not conclusive",
+      "when_to_use": "Is X a partner?"
+    },
+    {
+      "name": "Not partners merely by sharing profits",
+      "content": "Lender; servant/agent paid by profit share; widow/child annuity; seller of goodwill; co-owners sharing returns",
+      "when_to_use": "Section 6 Explanations."
+    },
+    {
+      "name": "Types (ss7-8)",
+      "content": "No duration/ending clause → at will\nFor a specific venture → particular partnership",
+      "when_to_use": "Classification."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Ghazala lends Rs. 2,000,000 to Hamid's bakery. Instead of interest, she receives 10% of the bakery's annual profits. She takes no part in the business.\nIs Ghazala a partner?",
+      "solution_steps": [
+        "Partnership requires an agreement to share profits of a business carried on by all or any acting for all (section 4).",
+        "Ghazala shares profits, but under section 6 a lender receiving a share of profits is not a partner merely for that reason.",
+        "There is no mutual agency: Hamid does not act for Ghazala, and she does not carry on the business.",
+        "Ghazala is a lender, not a partner; on a profit of Rs. 1,500,000 she would receive 10% × Rs. 1,500,000 = Rs. 150,000 as return on her loan."
+      ],
+      "final_answer": "No; Ghazala is a lender sharing profits, not a partner.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Imtiaz and Javeria agree orally to run a catering business and share profits equally. They say nothing about how long it will last. Separately, Imtiaz and Kamal agree to jointly buy and resell one shipment of dates for Rs. 3,000,000.\nClassify the two partnerships.",
+      "solution_steps": [
+        "Imtiaz and Javeria have agreed to share profits of a business carried on by both, so a partnership exists (section 4); an oral agreement is enough.",
+        "There is no provision for duration or ending, so it is a partnership at will (section 7).",
+        "Imtiaz and Kamal have agreed to share profits of one specific venture, so theirs is a particular partnership (section 8).",
+        "The particular partnership ends when the shipment bought for Rs. 3,000,000 is resold and accounts settled."
+      ],
+      "final_answer": "Catering: partnership at will; dates shipment: particular partnership.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Consider whether each person is a partner of Lahore Leather (run by Mazhar and Nabeel):\n(a) Omer, the sales manager, receives a salary plus 5% of profits.\n(b) Parveen, widow of a former partner, receives Rs. 50,000 a month out of profits.\n(c) Qasim sold his shoe shop's goodwill to the firm for 8% of profits for five years.\n(d) Rizwan invests Rs. 5,000,000, shares profits and losses equally, and may sign contracts for the firm.",
+      "solution_steps": [
+        "(a) An employee paid partly by a share of profits is not a partner merely for that reason (section 6): Omer is not a partner.",
+        "(b) A widow of a deceased partner receiving an annuity out of profits is not a partner (section 6).",
+        "(c) A previous owner receiving a share of profits as consideration for goodwill is not a partner (section 6).",
+        "(d) Rizwan has agreed to share profits, contributes capital and can act for the firm: mutual agency exists, so he is a partner (sections 4 and 6).",
+        "The decisive test in each case is the real relation shown by all facts, especially mutual agency."
+      ],
+      "final_answer": "Only Rizwan is a partner; Omer, Parveen and Qasim are not.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating any profit-sharing as proof of partnership.",
+      "correct_way": "Section 6: profit-sharing alone is not conclusive; look at the real relation."
+    },
+    {
+      "mistake": "Forgetting mutual agency.",
+      "correct_way": "Mutual agency is the decisive element of partnership."
+    },
+    {
+      "mistake": "Saying a firm is a separate legal person.",
+      "correct_way": "A firm is the partners collectively; it has no separate personality."
+    },
+    {
+      "mistake": "Assuming a written deed is required.",
+      "correct_way": "A partnership can be created orally or by conduct."
+    },
+    {
+      "mistake": "Confusing a partnership at will with a particular partnership.",
+      "correct_way": "At will: no duration clause; particular: for a specific venture."
+    },
+    {
+      "mistake": "Listing general features when asked who is not a partner.",
+      "correct_way": "Identify the specific categories in section 6."
+    }
+  ],
+  "exam_tips": [
+    "Test all five elements of section 4 in existence questions.",
+    "Quote the section 6 categories when profit-sharing is in issue.",
+    "Name the type of partnership and give the reason.",
+    "Mention section 6A when a bank profit-and-loss arrangement appears."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Persons who have entered into partnership are collectively called:",
+      "options": [
+        "A company",
+        "A firm",
+        "A syndicate",
+        "A trust"
+      ],
+      "answer": 1,
+      "explanation": "Section 4: collectively they are a firm.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The relation of partnership arises from:",
+      "options": [
+        "Status",
+        "Inheritance",
+        "Contract",
+        "Registration"
+      ],
+      "answer": 2,
+      "explanation": "Section 5: partnership arises from contract, not status.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A partnership with no provision for its duration or ending is:",
+      "options": [
+        "A partnership at will",
+        "A particular partnership",
+        "A limited partnership",
+        "A void partnership"
+      ],
+      "answer": 0,
+      "explanation": "Section 7.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The most decisive test of a partnership is:",
+      "options": [
+        "Sharing of losses",
+        "A written deed",
+        "Registration of the firm",
+        "Mutual agency"
+      ],
+      "answer": 3,
+      "explanation": "Mutual agency distinguishes partners from others who share profits.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A lender who receives a share of profits instead of interest is:",
+      "options": [
+        "A partner by law",
+        "Not a partner for that reason",
+        "A sleeping partner",
+        "A partner by estoppel"
+      ],
+      "answer": 1,
+      "explanation": "Section 6 Explanation: a lender sharing profits is not a partner merely for that reason.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Two traders agree to share profits of importing one shipment of tea. This is:",
+      "options": [
+        "A partnership at will",
+        "A general partnership",
+        "A particular partnership",
+        "A joint stock company"
+      ],
+      "answer": 2,
+      "explanation": "Section 8: partnership for a particular adventure.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "In deciding whether persons are partners, the law looks at:",
+      "options": [
+        "The real relation from all facts",
+        "Only the firm's name",
+        "Only the written deed",
+        "Only who invested capital"
+      ],
+      "answer": 0,
+      "explanation": "Section 6.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Under section 6A, the Partnership Act does not apply to:",
+      "options": [
+        "Family businesses",
+        "Partnerships of professionals",
+        "Firms with over 20 partners",
+        "Bank profit-loss sharing financing"
+      ],
+      "answer": 3,
+      "explanation": "Section 6A excludes certain banking profit-and-loss sharing relationships.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Under section 3, provisions of the Contract Act apply to partnerships:",
+      "options": [
+        "Never in any situation",
+        "Unless inconsistent with it",
+        "Only to registered firms",
+        "Only on dissolution"
+      ],
+      "answer": 1,
+      "explanation": "Section 3 applies unrepealed Contract Act provisions except where inconsistent.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Two co-owners of a building share its rental income but run no business. They are:",
+      "options": [
+        "Partners at will",
+        "Partners in a particular partnership",
+        "Not partners",
+        "Partners by holding out"
+      ],
+      "answer": 2,
+      "explanation": "Sharing returns from jointly owned property is not partnership without a business (section 6).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Compared with a company, a partnership firm:",
+      "options": [
+        "Has no separate legal personality",
+        "Has perpetual succession",
+        "Gives partners limited liability",
+        "Must register with SECP"
+      ],
+      "answer": 0,
+      "explanation": "A firm is not a separate legal person.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A former owner sells his business goodwill for a share of profits for five years. He is:",
+      "options": [
+        "A partner for five years",
+        "A sleeping partner",
+        "A nominal partner",
+        "Not a partner for that reason"
+      ],
+      "answer": 3,
+      "explanation": "Section 6 Explanation covers a seller of goodwill paid by a share of profits.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Define partnership and explain its essential elements under the Partnership Act, 1932.",
+      "model_answer": "1. **Partnership** is the relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all (section 4).\n2. **Agreement:** it arises from contract, not status (section 5).\n3. **Two or more persons** carrying on a **business** (trade, occupation or profession).\n4. **Sharing of profits** of that business.\n5. **Mutual agency:** the business is carried on by all or any of them acting for all; this is the decisive element.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Agreement",
+          "marks": 1
+        },
+        {
+          "point": "Persons and business",
+          "marks": 1
+        },
+        {
+          "point": "Profit-sharing",
+          "marks": 1
+        },
+        {
+          "point": "Mutual agency",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain how the existence of a partnership is determined and identify persons who share profits but are not partners.",
+      "model_answer": "1. Regard must be had to the **real relation** between the parties, shown by **all relevant facts taken together** (section 6).\n2. **Sharing of profits or gross returns** from jointly owned property does not by itself make the owners partners.\n3. A **lender** receiving a share of profits is not a partner merely for that reason.\n4. A **servant or agent** remunerated by a share of profits is not a partner.\n5. A **widow or child** of a deceased partner receiving an annuity out of profits is not a partner.\n6. A **seller of goodwill** receiving a share of profits as consideration is not a partner; mutual agency remains the key test.",
+      "marking_points": [
+        {
+          "point": "Real relation test",
+          "marks": 1
+        },
+        {
+          "point": "Joint property",
+          "marks": 1
+        },
+        {
+          "point": "Lender",
+          "marks": 1
+        },
+        {
+          "point": "Employee/agent",
+          "marks": 1
+        },
+        {
+          "point": "Widow/child",
+          "marks": 1
+        },
+        {
+          "point": "Goodwill seller",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Sana, Tariq and Umar sign a deed to run a printing business \"for three years from 1 January 2024\", sharing profits 2:2:1. Umar also contributes Rs. 1,000,000 but agrees not to take part in management. In 2027 the three continue the business without any new agreement. Separately, Sana and Tariq join together only to print election posters for one campaign.\nClassify each arrangement and Umar's position.",
+      "model_answer": "1. The deed creates a **partnership for a fixed term** of three years: there is an agreement to share profits of a business carried on by all or any acting for all (section 4).\n2. **Umar** is still a **partner**: he shares profits and the business is carried on on his behalf (mutual agency), even though he does not manage; he is a **sleeping partner**.\n3. After the term ends, continuing without a new agreement makes it a **partnership at will** (sections 7 and 17).\n4. In the partnership at will, the **same rights and duties** continue so far as consistent with a partnership at will.\n5. The election-poster arrangement is a **particular partnership** for a specific undertaking (section 8).\n6. It ends when the campaign printing is completed and accounts are settled.",
+      "marking_points": [
+        {
+          "point": "Fixed-term partnership",
+          "marks": 1
+        },
+        {
+          "point": "Umar's status",
+          "marks": 1
+        },
+        {
+          "point": "At will after term",
+          "marks": 1
+        },
+        {
+          "point": "Continuing terms",
+          "marks": 1
+        },
+        {
+          "point": "Particular partnership",
+          "marks": 1
+        },
+        {
+          "point": "Ending",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What is the definition of partnership?",
+    "Is a firm a separate legal person?",
+    "Does sharing profits always make someone a partner?",
+    "What is mutual agency and why does it matter?",
+    "What is a partnership at will?",
+    "What is a particular partnership?",
+    "Does a partnership need a written deed?",
+    "How is a partnership different from a company?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5(a)",
+      "marks": 6,
+      "what_was_tested": "Validity and effect of proposed clauses in a partnership agreement (exclusive control, exemption, Rs. 1 million cap); 23% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: definitions of partners, firm and firm name",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1(xi)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: partnership agreement stipulating a term",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(b)",
+      "marks": 3,
+      "what_was_tested": "Persons who share annual profits of a firm but are not partners (Q6 pass rate 32%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q4(a)",
+      "marks": null,
+      "what_was_tested": "Mutual agency as the test of partnership; partner exceeding authority",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Partnership Act, 1932 (Act IX of 1932), text on Pakistan Code (marked 'under proof reading'; latest amendment cited: 1961)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a5ab-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Kinds of partners, partnership deed contents, dissolution by notice (section 43), holding out (section 28), registration and the Companies Act limit on the number of partners are general legal knowledge or outside the syllabus section list; they were not checked against the opened texts.",
+    "The Pakistan Code text of the Partnership Act is marked 'under proof reading'; the wording of section 5's examples was not relied on.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

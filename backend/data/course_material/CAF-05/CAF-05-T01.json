@@ -1,0 +1,599 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T01",
+  "order": 1,
+  "section": "A",
+  "title": "Cost classification, elements of cost and cost behaviour",
+  "standards": [
+    "Direct and indirect cost",
+    "Variable, semi-variable and fixed costs"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "A.a.1 (P2/T1): Identify elements of cost of product, job or services",
+    "A.a.5 (P1/T1): Apply appropriate technology and techniques to analyze cost behavior and the drivers of costs"
+  ],
+  "summary": "This chapter covers the elements of cost (direct and indirect material, labour and expenses), prime and production cost, product and period costs, cost behaviour (fixed, variable, semi-variable and stepped), the high-low method with inflation and step adjustments, cost drivers, and costs for decision making and control. Classification errors are among the most common causes of lost marks in larger CAF 5 questions.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Cost objects and the elements of cost",
+      "content": "**Management accounting** provides cost information for planning, control and decision making. CAF 5 starts by asking students to **identify the elements of cost** of a product, job or service (A.a.1).\n\nA **cost object** is anything whose cost we want to measure: a product, a batch, a job, a service, a department or a customer.\n\n**The elements of cost**\n\n| Element | Direct (traced to the cost object) | Indirect (shared, needs apportionment) |\n|---|---|---|\n| **Material** | Raw materials and components that form part of the product | Lubricants, cleaning materials, small tools, consumable stores |\n| **Labour** | Wages of workers who work directly on the product | Supervisors, maintenance staff, store-keepers, idle time |\n| **Expenses** | Royalties per unit, hire of a special machine for one job | Factory rent, depreciation, power, insurance |\n\n**Building up the cost of a product**\n\n| | |\n|---|---|\n| Direct material + direct labour + direct expenses | = **Prime cost** |\n| + Production (factory) overheads | = **Production cost** (factory cost) |\n| + Administration, selling and distribution overheads | = **Total cost** |\n| + Profit | = **Selling price** |\n\n**Product costs and period costs**\n\n- **Product costs** are the production costs included in the value of inventory (under absorption costing: direct costs plus production overheads).\n- **Period costs** (administration, selling and distribution, finance costs) are charged to profit or loss in the period incurred and are **not** included in inventory.\n\n**Spring 2026 Q1(i)** asked which cost should **not** be included in the cost of a manufacturer's finished goods. Production costs such as packing material used in production or factory insurance are included; selling and distribution costs and general administration costs are not.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Classification by behaviour",
+      "content": "Costs are also classified by how they **behave** when the level of activity changes (A.a.5).\n\n| Type | Total cost as activity rises | Cost per unit | Example |\n|---|---|---|---|\n| **Variable** | Rises in proportion | Constant | Raw materials, piece-rate wages, sales commission |\n| **Fixed** | Unchanged within the relevant range | Falls | Factory rent, salaried supervisors, straight-line depreciation |\n| **Semi-variable** (mixed) | Rises, but not in proportion | Falls | Electricity with a fixed standing charge plus a usage charge |\n| **Stepped fixed** | Fixed over a range, then jumps | Falls, then jumps | One supervisor per 10,000 units |\n\n**The relevant range** is the range of activity over which these patterns hold. Outside it, fixed costs may step up and variable costs per unit may change (for example because of bulk discounts or overtime).\n\n**Common classification traps in past papers**\n\n- Skilled labour paid a **fixed monthly salary** regardless of output is a **fixed** cost, not variable (Spring 2025 Q1).\n- **Sales commission** and **delivery expenses** that vary with sales are **variable**, even though they are not production costs.\n- **Depreciation** (straight-line) and **permanently employed indirect labour** are **fixed**, not variable (Spring 2026 Q7 examiners).\n- **Autumn 2024 Q2:** fixed and variable costs were given as 40% and 60% of **total costs**; students wrongly applied the percentages to sales.\n\n**Cost drivers.** A **cost driver** is the factor that causes a cost to change: for example machine hours for power, number of set-ups for set-up costs, number of orders for purchasing costs. Identifying drivers improves cost estimates and is the basis of activity-based costing (T07).",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "The high-low method",
+      "content": "The **high-low method** separates a semi-variable cost into its fixed and variable parts using the highest and lowest activity levels.\n\n**Steps**\n\n1. Pick the periods with the **highest and lowest activity** (not the highest and lowest cost).\n2. **Variable cost per unit** = (cost at high activity − cost at low activity) ÷ (high activity − low activity).\n3. **Fixed cost** = total cost at either level − (variable cost per unit × activity at that level).\n4. Estimate the cost at a new activity level: fixed cost + variable cost per unit × new activity.\n\n**Example:** activity and total overheads were 8,000 machine hours (Rs. 1,240,000) and 14,000 machine hours (Rs. 1,780,000).\n\n- Variable cost = Rs. 540,000 ÷ 6,000 hours = **Rs. 90 per hour**.\n- Fixed cost = Rs. 1,240,000 − (8,000 hours × Rs. 90) = **Rs. 520,000**.\n- At 11,000 hours: Rs. 520,000 + (11,000 hours × Rs. 90) = **Rs. 1,510,000**.\n\n**Adjustments before applying high-low**\n\n- **Inflation:** restate all costs to the same price level before comparing.\n- **Step changes in fixed cost:** remove the step (or compare only levels within the same range).\n- **Unusual items:** exclude one-off costs from the data.\n\n**Limitations**\n\n- Uses only two observations, which may not be typical.\n- Assumes a straight-line relationship within the range.\n- Ignores the other data points (regression analysis uses them all).\n\nThe method is quick and is often needed inside larger questions, for example to split overheads before a break-even or marginal costing calculation.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Costs for decision making and control",
+      "content": "Costs are classified differently depending on the purpose.\n\n**For decision making (Section C)**\n\n| Term | Meaning |\n|---|---|\n| **Relevant cost** | A future, incremental cash flow that differs between alternatives |\n| **Sunk cost** | Already incurred; never relevant |\n| **Committed cost** | Will be incurred whatever the decision; not relevant |\n| **Opportunity cost** | The benefit given up by choosing one alternative over the next best |\n| **Avoidable cost** | Can be saved if an activity is stopped |\n| **Incremental (differential) cost** | The change in total cost between two alternatives |\n\n**For control**\n\n- **Controllable costs** can be influenced by the manager responsible; **uncontrollable** costs cannot (for example an allocated share of head office rent).\n- **Standard costs** are predetermined costs used to measure performance through **variances** (T13).\n\n**For valuation**\n\n- **Product costs** go into inventory; **period costs** go straight to profit or loss.\n- Under **absorption costing**, fixed production overheads are product costs; under **marginal costing**, they are period costs (T09).\n\n**Responsibility centres**\n\n| Centre | Manager controls |\n|---|---|\n| Cost centre | Costs |\n| Revenue centre | Revenues |\n| Profit centre | Costs and revenues |\n| Investment centre | Costs, revenues and investment |\n\n**Why it matters in CAF 5:** the same cost can be relevant in one question and irrelevant in another. For example, a fixed supervisor's salary is a product cost for inventory valuation under absorption costing but is irrelevant to a special order decision if it will be paid anyway.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Technology and techniques for analysing cost behaviour",
+      "content": "The syllabus asks students to **apply appropriate technology and techniques** to analyse cost behaviour and cost drivers (A.a.5).\n\n**Techniques**\n\n1. **Account analysis:** classify each ledger account as fixed, variable or mixed using judgement.\n2. **Engineering approach:** estimate costs from technical standards (for example kilograms of material per unit, minutes per operation).\n3. **High-low method:** two points (S3).\n4. **Scatter graph:** plot cost against activity and fit a line by eye; outliers become visible.\n5. **Regression analysis:** a statistical line of best fit using all observations (spreadsheets do this quickly).\n\n**Using spreadsheets.** In practice, cost data are analysed with spreadsheet functions such as SLOPE and INTERCEPT, or charting tools that add a trend line. ICAP's syllabus refers to \"appropriate technology\" in several outcomes; in the written exam you show the method and the figures.\n\n**Choosing a cost driver**\n\n- There should be a **cause-and-effect** link (more set-ups cause more set-up cost).\n- Data on the driver must be **available** at reasonable cost.\n- The driver should explain most of the change in cost.\n\n**Examples of cost drivers**\n\n| Cost | Likely driver |\n|---|---|\n| Machine power | Machine hours or kWh |\n| Purchasing department | Number of purchase orders |\n| Quality inspection | Number of inspections or batches |\n| Material handling | Number of movements or weight handled |\n| Supervision | Labour hours or number of workers |\n\n**Spring 2025 Q3 and Autumn 2024 Q1:** examiners criticised allocating fuel and power on the number of machines instead of energy consumed (kWh), and allocating machine repairs on the number of machines instead of machine hours. The driver must match how the cost is really caused.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Answering cost classification questions",
+      "content": "Cost classification is rarely a full question in CAF 5, but errors in it spoil many larger answers (break-even, marginal costing, decisions).\n\n**A checklist for every scenario**\n\n1. Is the cost **production** or **non-production**? (Affects inventory valuation.)\n2. Is it **direct** or **indirect** to the product?\n3. Is it **fixed, variable, semi-variable or stepped**? Read the wording: \"regardless of production level\" means fixed; \"per unit sold\" means variable.\n4. Is the figure **monthly or annual**? Convert to the period asked. **Spring 2025 Q1:** monthly distributor rent and administration expenses were not converted to annual amounts. **Spring 2026 Q3:** supervisors' salaries were computed for one month instead of the year.\n5. Is a percentage applied to the **right base** (sales, total cost, labour cost)?\n6. Does the cost depend on **sales** units or **production** units?\n\n**Examiners' themes**\n\n| Session | Error |\n|---|---|\n| Spring 2026 Q7 | Depreciation and permanent indirect labour treated as variable; stores and spares included in raw materials instead of overheads |\n| Spring 2025 Q1 | Fixed-salary labour treated as variable; commission and delivery treated as fixed |\n| Autumn 2024 Q2 | Fixed and variable split applied to sales instead of total costs |\n| Autumn 2026 Q5 | Indirect materials put in prime cost; supervisors' salaries shown as direct labour |\n\n**Presentation tip:** list each cost with its classification and a short reason in a table before calculating. It shows the examiner your reasoning and prevents later errors.",
+      "source_ids": [
+        "R7",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Cost object",
+      "definition": "Anything for which a separate cost measurement is needed, such as a product, job, service or department."
+    },
+    {
+      "term": "Prime cost",
+      "definition": "Total of direct material, direct labour and direct expenses."
+    },
+    {
+      "term": "Production overhead",
+      "definition": "Indirect production costs: indirect material, indirect labour and indirect expenses of the factory."
+    },
+    {
+      "term": "Variable cost",
+      "definition": "A cost whose total changes in proportion to activity; constant per unit."
+    },
+    {
+      "term": "Fixed cost",
+      "definition": "A cost whose total stays the same within the relevant range of activity."
+    },
+    {
+      "term": "Semi-variable cost",
+      "definition": "A cost with both a fixed and a variable element."
+    },
+    {
+      "term": "Stepped fixed cost",
+      "definition": "A cost that is fixed over a range of activity and then rises to a new level."
+    },
+    {
+      "term": "Relevant range",
+      "definition": "The range of activity over which assumed cost behaviour holds."
+    },
+    {
+      "term": "Cost driver",
+      "definition": "A factor whose change causes a change in a cost."
+    },
+    {
+      "term": "Period cost",
+      "definition": "A cost charged to profit or loss in the period incurred and not included in inventory."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Cost build-up",
+      "content": "Prime cost = Direct material + Direct labour + Direct expenses\nProduction cost = Prime cost + Production overheads\nTotal cost = Production cost + Admin, selling and distribution overheads",
+      "when_to_use": "Cost sheets."
+    },
+    {
+      "name": "High-low method",
+      "content": "Variable cost per unit = (Cost at highest activity − Cost at lowest activity) ÷ (Highest − Lowest activity)\nFixed cost = Total cost − Variable cost per unit × Activity",
+      "when_to_use": "Splitting semi-variable costs."
+    },
+    {
+      "name": "Inflation adjustment",
+      "content": "Restated cost = Cost × (Current price index ÷ Index of the cost's period)",
+      "when_to_use": "Before high-low comparisons."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Nadeem Furniture Limited made 2,000 chairs in June 2026. Costs: timber Rs. 3,600,000; fabric Rs. 800,000; wages of carpenters (paid per chair) Rs. 1,400,000; factory supervisor's salary Rs. 180,000; glue and nails Rs. 60,000; factory rent Rs. 250,000; salesmen's salaries Rs. 220,000; delivery to customers Rs. 140,000.\nCalculate prime cost, production cost and total cost per chair.",
+      "solution_steps": [
+        "Direct material = Rs. 3,600,000 (timber) + Rs. 800,000 (fabric) = Rs. 4,400,000.",
+        "Direct labour = Rs. 1,400,000. Prime cost = Rs. 4,400,000 + Rs. 1,400,000 = Rs. 5,800,000.",
+        "Production overheads = Rs. 180,000 (supervisor) + Rs. 60,000 (glue and nails, indirect material) + Rs. 250,000 (rent) = Rs. 490,000.",
+        "Production cost = Rs. 5,800,000 + Rs. 490,000 = Rs. 6,290,000.",
+        "Selling and distribution = Rs. 220,000 + Rs. 140,000 = Rs. 360,000. Total cost = Rs. 6,290,000 + Rs. 360,000 = Rs. 6,650,000.",
+        "Per chair: prime cost Rs. 5,800,000 ÷ 2,000 chairs = Rs. 2,900; production cost Rs. 6,290,000 ÷ 2,000 chairs = Rs. 3,145; total cost Rs. 6,650,000 ÷ 2,000 chairs = Rs. 3,325.",
+        "Second check: Rs. 2,900 + Rs. 245 (overheads per chair) + Rs. 180 (selling per chair) = Rs. 3,325 ✓."
+      ],
+      "final_answer": "Prime cost Rs. 2,900, production cost Rs. 3,145 and total cost Rs. 3,325 per chair.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Machine-related overheads of Qasim Industries Limited for six months of 2026:\n| Month | Machine hours | Overheads (Rs.) |\n| Jan | 9,000 | 1,330,000 |\n| Feb | 14,000 | 1,780,000 |\n| Mar | 8,000 | 1,240,000 |\n| Apr | 12,500 | 1,650,000 |\n| May | 11,000 | 1,520,000 |\n| Jun | 10,000 | 1,410,000 |\nUse the high-low method to estimate the fixed and variable elements, and forecast overheads for 11,500 machine hours.",
+      "solution_steps": [
+        "Highest activity: February, 14,000 hours, Rs. 1,780,000. Lowest activity: March, 8,000 hours, Rs. 1,240,000.",
+        "Variable cost per hour = (Rs. 1,780,000 − Rs. 1,240,000) ÷ (14,000 hours − 8,000 hours) = Rs. 540,000 ÷ 6,000 hours = Rs. 90 per hour.",
+        "Fixed cost = Rs. 1,240,000 − (8,000 hours × Rs. 90) = Rs. 1,240,000 − Rs. 720,000 = Rs. 520,000 per month.",
+        "Check at the high point: Rs. 520,000 + (14,000 hours × Rs. 90) = Rs. 1,780,000 ✓.",
+        "Forecast at 11,500 hours = Rs. 520,000 + (11,500 hours × Rs. 90) = Rs. 520,000 + Rs. 1,035,000 = Rs. 1,555,000.",
+        "Note: the May figure (11,000 hours, Rs. 1,520,000) lies close to the estimate (Rs. 1,510,000), supporting a roughly linear pattern."
+      ],
+      "final_answer": "Variable Rs. 90 per machine hour; fixed Rs. 520,000 a month; forecast Rs. 1,555,000 at 11,500 hours.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Rahim Packaging Limited's factory overheads were Rs. 9,000,000 for 20,000 units in 2025 and Rs. 11,880,000 for 26,000 units in 2026. Prices rose by 10% in 2026. For 2027, prices are expected to rise by 5%, output to be 30,000 units, and an extra shift supervisor costing Rs. 600,000 (at 2026 prices) will be needed above 28,000 units.\nEstimate the 2027 overheads.",
+      "solution_steps": [
+        "Restate 2025 costs to 2026 prices: Rs. 9,000,000 × 1.10 = Rs. 9,900,000.",
+        "Variable cost per unit (2026 prices) = (Rs. 11,880,000 − Rs. 9,900,000) ÷ (26,000 units − 20,000 units) = Rs. 1,980,000 ÷ 6,000 units = Rs. 330 per unit.",
+        "Fixed cost (2026 prices) = Rs. 11,880,000 − (26,000 units × Rs. 330) = Rs. 11,880,000 − Rs. 8,580,000 = Rs. 3,300,000.",
+        "2027 fixed cost including the step = (Rs. 3,300,000 + Rs. 600,000) × 1.05 = Rs. 4,095,000.",
+        "2027 variable cost = 30,000 units × Rs. 330 × 1.05 = 30,000 units × Rs. 346.50 = Rs. 10,395,000.",
+        "Total 2027 overheads = Rs. 4,095,000 + Rs. 10,395,000 = Rs. 14,490,000.",
+        "Second check: without restating for inflation, the variable rate would be (Rs. 11,880,000 − Rs. 9,000,000) ÷ 6,000 units = Rs. 480 per unit, overstating variable cost — which is why prices must be made comparable first."
+      ],
+      "final_answer": "Estimated 2027 overheads Rs. 14,490,000 (fixed Rs. 4,095,000; variable Rs. 10,395,000).",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Picking the highest and lowest costs instead of the highest and lowest activity levels.",
+      "correct_way": "Use the activity extremes; costs follow from them."
+    },
+    {
+      "mistake": "Comparing costs from years with different price levels.",
+      "correct_way": "Restate costs to a common price level before using high-low."
+    },
+    {
+      "mistake": "Treating fixed-salary labour or straight-line depreciation as variable.",
+      "correct_way": "Read the facts: a cost that does not change with output is fixed."
+    },
+    {
+      "mistake": "Including selling or administration costs in inventory.",
+      "correct_way": "Only production costs are product costs."
+    },
+    {
+      "mistake": "Mixing monthly and annual figures.",
+      "correct_way": "Convert all costs to the period asked."
+    },
+    {
+      "mistake": "Applying a fixed/variable percentage to the wrong base.",
+      "correct_way": "Check whether the percentage relates to sales, total cost or a specific cost."
+    }
+  ],
+  "exam_tips": [
+    "Make a classification table (cost, direct/indirect, fixed/variable, reason) before calculating.",
+    "Show the high-low working in three lines: variable rate, fixed cost, forecast.",
+    "Watch for step costs and inflation in multi-year data.",
+    "State the period (month or year) beside every cost figure."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which cost is part of prime cost?",
+      "options": [
+        "Factory supervisor's salary",
+        "Wages of assembly-line workers",
+        "Depreciation of factory machines",
+        "Salary of the sales manager"
+      ],
+      "answer": 1,
+      "explanation": "Prime cost covers direct material, direct labour and direct expenses; assembly workers' wages are direct labour.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "As output rises within the relevant range, the cost per unit of a fixed cost:",
+      "options": [
+        "Rises in proportion to output",
+        "Stays exactly the same",
+        "Rises in steps",
+        "Falls"
+      ],
+      "answer": 3,
+      "explanation": "Total fixed cost is unchanged, so it is spread over more units and the cost per unit falls.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which cost is NOT included in the production cost of finished goods?",
+      "options": [
+        "Delivery costs to customers",
+        "Packing material used in production",
+        "Factory building insurance",
+        "Power for production machines"
+      ],
+      "answer": 0,
+      "explanation": "Delivery to customers is a distribution cost (period cost); the others are production costs.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "An electricity bill with a monthly standing charge plus a charge per unit used is a:",
+      "options": [
+        "Fixed cost",
+        "Variable cost",
+        "Semi-variable cost",
+        "Sunk cost"
+      ],
+      "answer": 2,
+      "explanation": "It has a fixed element (standing charge) and a variable element (usage).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Costs were Rs. 600,000 at 5,000 units and Rs. 840,000 at 9,000 units. The fixed cost is:",
+      "options": [
+        "Rs. 360,000",
+        "Rs. 300,000",
+        "Rs. 240,000",
+        "Rs. 420,000"
+      ],
+      "answer": 1,
+      "explanation": "Variable cost = Rs. 240,000 ÷ 4,000 units = Rs. 60 per unit; fixed = Rs. 600,000 − (5,000 units × Rs. 60) = Rs. 300,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Skilled workers are paid a fixed monthly salary, whatever the level of production. For break-even analysis their pay is:",
+      "options": [
+        "A fixed cost",
+        "A variable cost",
+        "A semi-variable cost",
+        "Excluded as a sunk cost"
+      ],
+      "answer": 0,
+      "explanation": "Pay that does not change with output is fixed, even though the workers are production staff.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Rs. 2 million already spent on market research for a new product is, for the decision to launch it:",
+      "options": [
+        "An opportunity cost",
+        "A relevant cost",
+        "An avoidable cost",
+        "A sunk cost"
+      ],
+      "answer": 3,
+      "explanation": "Past expenditure cannot be changed by the decision, so it is sunk and irrelevant.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The most suitable cost driver for the cost of a purchasing department is:",
+      "options": [
+        "Number of units produced",
+        "Number of purchase orders",
+        "Floor area occupied",
+        "Number of employees"
+      ],
+      "answer": 1,
+      "explanation": "Purchasing work is caused mainly by the number of orders placed.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Before applying the high-low method to costs from two different years, you should first:",
+      "options": [
+        "Restate the costs to the same price level",
+        "Average the two costs",
+        "Add the fixed costs together",
+        "Ignore the activity levels"
+      ],
+      "answer": 0,
+      "explanation": "Inflation makes costs from different years non-comparable until restated.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Costs (at current prices) were Rs. 1,100,000 at 4,000 units and Rs. 1,900,000 at 9,000 units, but fixed costs rise by Rs. 200,000 above 6,000 units. The variable cost per unit is:",
+      "options": [
+        "Rs. 160 per unit",
+        "Rs. 200 per unit",
+        "Rs. 140 per unit",
+        "Rs. 120 per unit"
+      ],
+      "answer": 3,
+      "explanation": "Remove the step: (Rs. 1,900,000 − Rs. 200,000 − Rs. 1,100,000) ÷ 5,000 units = Rs. 120 per unit; ignoring the step gives Rs. 160.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Which is a period cost under absorption costing?",
+      "options": [
+        "Fixed factory rent",
+        "Depreciation of production machines",
+        "Salary of the finance director",
+        "Wages of machine operators"
+      ],
+      "answer": 2,
+      "explanation": "Administration salaries are not production costs, so they are charged to profit or loss as period costs.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A supervisor is needed for every 5,000 units of output. Supervision cost is therefore best described as:",
+      "options": [
+        "A variable cost",
+        "A semi-variable cost",
+        "A stepped fixed cost",
+        "A sunk cost"
+      ],
+      "answer": 2,
+      "explanation": "The cost is fixed over each 5,000-unit range and then jumps to a new level.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain fixed, variable, semi-variable and stepped fixed costs, giving one example of each, and explain the relevant range.",
+      "model_answer": "1. **Variable cost:** total cost changes in proportion to activity; cost per unit is constant (for example raw materials).\n2. **Fixed cost:** total cost is unchanged within the relevant range; cost per unit falls as output rises (for example factory rent).\n3. **Semi-variable cost:** has a fixed and a variable element (for example a phone bill with a line rental and call charges).\n4. **Stepped fixed cost:** fixed over a range of activity, then rises to a new level (for example one supervisor per 10,000 units).\n5. **Relevant range:** the range of activity within which these behaviour patterns are assumed to hold; outside it, costs may behave differently.",
+      "marking_points": [
+        {
+          "point": "Variable",
+          "marks": 1
+        },
+        {
+          "point": "Fixed",
+          "marks": 1
+        },
+        {
+          "point": "Semi-variable",
+          "marks": 1
+        },
+        {
+          "point": "Stepped",
+          "marks": 1
+        },
+        {
+          "point": "Relevant range",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Saba Textiles Limited recorded these quarterly maintenance costs (all at current prices): Q1 2,400 machine hours, Rs. 2,640,000; Q2 3,600 machine hours, Rs. 3,480,000; Q3 3,000 machine hours, Rs. 3,060,000; Q4 4,200 machine hours, Rs. 3,900,000.\nUse the high-low method to find the fixed and variable elements, forecast the cost for 3,800 machine hours, and state two limitations of the method.",
+      "model_answer": "1. High: Q4, 4,200 hours, Rs. 3,900,000; low: Q1, 2,400 hours, Rs. 2,640,000.\n2. Variable cost = (Rs. 3,900,000 − Rs. 2,640,000) ÷ (4,200 hours − 2,400 hours) = Rs. 1,260,000 ÷ 1,800 hours = **Rs. 700 per hour**.\n3. Fixed cost = Rs. 2,640,000 − (2,400 hours × Rs. 700) = **Rs. 960,000 per quarter**.\n4. Forecast at 3,800 hours = Rs. 960,000 + (3,800 hours × Rs. 700) = **Rs. 3,620,000**.\n5. Limitation: it uses only **two observations**, which may be unusual.\n6. Limitation: it assumes a **linear** relationship and ignores the other data points.",
+      "marking_points": [
+        {
+          "point": "High and low points",
+          "marks": 1
+        },
+        {
+          "point": "Variable rate",
+          "marks": 1
+        },
+        {
+          "point": "Fixed cost",
+          "marks": 1
+        },
+        {
+          "point": "Forecast",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 1",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain why correct cost classification matters in management accounting, using these examples: (i) a sales commission of 4% of sales; (ii) depreciation of a machine using the straight-line method; (iii) stores and spares used by the maintenance department; (iv) the salary of a quality inspector in the factory.",
+      "model_answer": "1. Classification decides **inventory values**, **break-even points** and **decisions**; a wrong class distorts all three.\n2. **(i) Sales commission:** variable (it changes with sales) but a **non-production** cost; excluded from inventory, included in variable cost for break-even and contribution.\n3. **(ii) Straight-line depreciation of a machine:** a **fixed production overhead**; included in inventory under absorption costing, but a period cost under marginal costing.\n4. **(iii) Stores and spares for maintenance:** **indirect material**, so part of production overheads, not raw material consumption or prime cost.\n5. **(iv) Quality inspector's salary:** **indirect labour** and **fixed** production overhead; not direct labour.\n6. Errors like treating depreciation as variable, or putting indirect items in prime cost, were reported by the examiners in Spring 2026 and Autumn 2026.",
+      "marking_points": [
+        {
+          "point": "Why it matters",
+          "marks": 1
+        },
+        {
+          "point": "Commission",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation",
+          "marks": 1
+        },
+        {
+          "point": "Stores and spares",
+          "marks": 1
+        },
+        {
+          "point": "Inspector",
+          "marks": 1
+        },
+        {
+          "point": "Link to examiners' findings",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between direct and indirect costs?",
+    "What goes into prime cost?",
+    "How do I tell if a cost is fixed or variable?",
+    "What is a semi-variable cost?",
+    "How does the high-low method work?",
+    "What do I do about inflation in high-low questions?",
+    "What is a cost driver?",
+    "What's the difference between product and period costs?",
+    "What is a sunk cost?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5",
+      "marks": 7,
+      "what_was_tested": "Within a statement of cost of goods manufactured: indirect materials and supervisors' salaries classified as overheads, administrative costs excluded (see T08); 74% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: cost that should NOT be included in a manufacturer's cost of finished goods",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 13,
+      "what_was_tested": "Within a marginal costing profit and loss account: classifying stores and spares as overheads and depreciation and permanent indirect labour as fixed (see T09); 41% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1",
+      "marks": 9,
+      "what_was_tested": "Within a break-even question: fixed-salary labour as fixed, variable overheads 60%, commission and delivery as variable, monthly costs annualised (see T15); 63% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Within a margin of safety question: fixed and variable costs as 40% and 60% of total costs, not of sales (see T15); 38% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Cost classification is mostly tested inside larger questions; the past paper references here point to those questions, which are covered in full in other chapters.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed."
+  ]
+}

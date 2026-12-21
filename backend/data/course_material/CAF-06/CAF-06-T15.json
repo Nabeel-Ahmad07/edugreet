@@ -1,0 +1,826 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T15",
+  "order": 15,
+  "section": "C",
+  "title": "Provisions, contingent liabilities and contingent assets",
+  "standards": [
+    "IAS 37",
+    "IFRIC 1"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "C.4 (P2/T2): Apply the principles and concepts for recognition, measurement and disclosure of Provisions, Contingent liabilities and Contingent assets"
+  ],
+  "summary": "This chapter covers IAS 37 and IFRIC 1: recognition of provisions (legal and constructive obligations), measurement (best estimate, expected value, discounting, reimbursements), future losses, onerous contracts, avoidable costs, restructuring, decommissioning and changes under IFRIC 1, contingent liabilities and assets, and disclosure (including seriously prejudicial information). It is tested in almost every session, often combined with IAS 10.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Provisions: definition and recognition",
+      "content": "IAS 37 covers **provisions, contingent liabilities and contingent assets**. The syllabus asks for their recognition, measurement and disclosure (C.4), and lists **IFRIC 1** (changes in decommissioning liabilities).\n\nA **provision** is a liability of **uncertain timing or amount**.\n\n**Recognise a provision only if all three conditions are met**\n\n1. A **present obligation** (legal or constructive) as a result of a **past event** (the obligating event).\n2. It is **probable** (more likely than not) that an **outflow** of resources will be required to settle it.\n3. A **reliable estimate** can be made of the amount.\n\nIf any condition fails, there is no provision; consider whether a contingent liability must be disclosed.\n\n**Legal and constructive obligations**\n\n- A **legal obligation** arises from a contract, legislation or other operation of law.\n- A **constructive obligation** arises from the entity's actions: an established **pattern of past practice**, **published policies** or a sufficiently specific **current statement** has created a **valid expectation** in others that the entity will meet certain responsibilities.\n\n**Autumn 2026 Q6(i):** there was no legal duty to clean up contamination, but a **published environmental policy** and consistent past practice created a **constructive obligation**, so a provision was needed. Students wrongly said no provision was needed without a legal requirement.\n\n**Spring 2025 Q7(i):** after a factory accident, the entity was not legally obliged to pay compensation, but it had paid in **similar past incidents**, a constructive obligation existing at the year end, even though the payment was announced after the year end.\n\n**Past event.** Only obligations arising from past events **independent of the entity's future actions** are provisions. If the entity can avoid the expenditure by its future conduct (for example by changing how it operates), there is **no present obligation**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R26"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Measuring provisions",
+      "content": "A provision is measured at the **best estimate** of the expenditure required to settle the obligation at the reporting date: the amount the entity would rationally pay to settle it, or to transfer it to a third party.\n\n**Single obligation:** the **most likely outcome**, adjusted if other outcomes are mostly higher or lower.\n\n**Large population (for example warranties):** the **expected value**, weighting outcomes by their probabilities.\n\n**Other measurement rules**\n\n- **Risks and uncertainties** are considered, but they do not justify excessive provisions.\n- **Discounting:** where the time value of money is material, the provision is the **present value** of the expected expenditure, using a **pre-tax** rate. The discount **unwinds** as a finance cost.\n- **Future events** (for example new technology or new legislation) are reflected only if there is sufficient objective evidence they will occur.\n- **Reimbursements** (for example insurance) are recognised as a **separate asset** only when **virtually certain**, and not more than the provision. The expense may be shown net of the reimbursement.\n\n**Changes and use.** Review provisions at each reporting date and adjust to the current best estimate. Use a provision only for the expenditure it was set up for.\n\n**Examiners' comments**\n\n- **Spring 2026 Q7(i):** students used the original offer of Rs. 28 million or the claim of Rs. 40 million, instead of the **revised best estimate of Rs. 22 million** available **before the statements were authorised**. Others said no provision was needed because the case was not finally decided.\n- **Spring 2026 Q7(iii):** students calculated the total expected warranty cost but did not deduct **warranty costs already incurred** in the year.\n- **Autumn 2019 Q7(iv):** an amount already claimed was not deducted in finding the provision.\n- **Autumn 2023 Q7(ii):** students gave the provision figure but did not explain which elements were included or excluded.",
+      "source_ids": [
+        "R2",
+        "R24",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Specific cases: future losses, onerous contracts and avoidable costs",
+      "content": "**Future operating losses:** **no provision**. They do not arise from a past event. They may indicate that assets are impaired.\n\n**Onerous contracts.** A contract is onerous when the **unavoidable costs** of meeting the obligations exceed the economic benefits expected under it.\n\n- Unavoidable costs = the **lower of** the net cost of **fulfilling** the contract and any **compensation or penalties** from failing to fulfil it.\n- The cost of fulfilling includes incremental costs and an allocation of other costs directly related to the contract.\n- Before setting up the provision, recognise any **impairment** of assets dedicated to the contract.\n- **Autumn 2022 Q4(ii):** students did not see the contract as onerous and treated the loss as a future loss; those who did often provided Rs. 150 million instead of the unavoidable cost. **Autumn 2020 Q2:** an aircraft lease that had become onerous was missed.\n\n**Costs avoidable by future action**\n\n- **Autumn 2026 Q6(ii):** new law required fencing, but the cost could be avoided by **changing future operations**, so there was no present obligation and **no provision**. Enactment of legislation alone did not create one.\n- **Spring 2024 Q9(ii):** students provided for a future **engine replacement**; there is no obligation until the replacement is made (it is future capital expenditure).\n- **Autumn 2021 Q8(vi):** a modification cost could be **avoided**, so no provision.\n\n**Repairs and maintenance** of the entity's own assets: no provision, even if required by law at intervals, because the entity could sell the asset and avoid the cost.\n\n**Self-insurance:** no provision for possible future losses.",
+      "source_ids": [
+        "R2",
+        "R10",
+        "R26"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Restructuring",
+      "content": "A **restructuring** is a programme that is planned and controlled by management and materially changes the **scope** of the business or the **manner** in which it is conducted (for example closing a factory, selling a line of business, removing a management layer).\n\n**A constructive obligation to restructure arises only when the entity:**\n\n1. has a **detailed formal plan** identifying at least the business concerned, the main locations, the employees affected (function and approximate number), the expenditure and the timing; **and**\n2. has raised a **valid expectation** in those affected by **starting to implement** the plan or **announcing its main features** to them.\n\nA **board decision alone** before the reporting date does not create an obligation unless it is communicated or implemented.\n\n**What the provision includes: direct expenditure only**\n\n| Include | Exclude |\n|---|---|\n| Redundancy payments | Retraining or relocating continuing staff |\n| Lease termination penalties | Marketing |\n| Costs of closing the site that are necessary for the restructuring | Investment in new systems and distribution networks |\n| | Future operating losses (unless from an onerous contract) |\n| | Gains on expected disposals of assets |\n\n**Examiners' comments**\n\n- **Autumn 2025 Q5(b):** students provided for employee terminations in the year to **30 June 2025**, but the termination plan began **after the reporting date**, so recognition criteria were not met at year end. Students also failed to discuss the effect on the **valuation of inventory**.\n- **Autumn 2026 Q6(iii):** no constructive obligation existed at year end for a closure, but its **communication to employees after the year end** required disclosure as a **material non-adjusting event** (see T16).\n- **Autumn 2019 Q7(ii):** costs other than redundancy payments were included in the restructuring provision.",
+      "source_ids": [
+        "R2",
+        "R22",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Decommissioning and IFRIC 1",
+      "content": "**Decommissioning (restoration) obligations** arise when installing an asset creates a legal or constructive obligation to dismantle it or restore the site.\n\n**Initial recognition**\n\n- Recognise a **provision** at the **present value** of the expected cost.\n- Add the same amount to the **cost of the asset** (IAS 16), and depreciate it over the asset's life.\n- **Unwind** the discount each year: Dr Finance cost; Cr Provision.\n\n**IFRIC 1: changes in an existing decommissioning liability** (from changes in estimated cash flows or in the discount rate)\n\n| Asset model | Treatment of the change |\n|---|---|\n| **Cost model** | Add to or deduct from the **cost of the asset**; a decrease cannot exceed the asset's carrying amount (any excess goes to profit or loss). The adjusted carrying amount is depreciated prospectively |\n| **Revaluation model** | A decrease in the liability is credited to **revaluation surplus** (in OCI), except to the extent it reverses a revaluation deficit previously in profit or loss. An increase is charged to profit or loss, except to the extent of any surplus in respect of that asset |\n\nThe **unwinding** of the discount is always a finance cost in profit or loss.\n\n**Examiners' comments**\n\n- **Spring 2023 Q4:** the **decrease** in the decommissioning liability in 2021 was not taken to the **revaluation surplus**, so the whole revaluation loss in 2022 was wrongly charged to profit or loss; and students gave journals and workings instead of the extracts required.\n- **Spring 2022 Q1:** entries for **depreciation** and **unwinding of interest** were missing.\n- **Spring 2020 Q3:** the PV of the change could be found by discounting the change at 12% for 4.5 years; students used 4 or 5 years.\n- **Autumn 2025 Q6(vi):** an MCQ on IFRIC 1 was among the weakest.",
+      "source_ids": [
+        "R2",
+        "R12",
+        "R8"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Contingent liabilities, contingent assets and disclosure",
+      "content": "**Contingent liability** (not recognised; disclosed unless the possibility of outflow is **remote**):\n\n- a **possible** obligation from past events whose existence will be confirmed only by uncertain future events not wholly within the entity's control; or\n- a **present** obligation that is not recognised because an outflow is **not probable** or the amount **cannot be measured reliably** (rare).\n\n**Contingent asset** (not recognised):\n\n- a possible asset from past events whose existence depends on uncertain future events.\n- **Disclose** when an inflow is **probable**.\n- **Recognise** an asset only when realisation is **virtually certain**; it is then not contingent.\n\n| Likelihood | Liability | Asset |\n|---|---|---|\n| Virtually certain | Provision | Recognise asset |\n| Probable | Provision | Disclose |\n| Possible | Disclose contingent liability | No disclosure |\n| Remote | No disclosure | No disclosure |\n\n**Spring 2025 Q7(ii):** students made a provision for a matter that was a **contingent liability**, requiring disclosure only.\n\n**Disclosure for each class of provision:** carrying amounts at the start and end; additions; amounts used; unused amounts reversed; unwinding of discount; a description of the nature and expected timing; uncertainties; expected reimbursements.\n\n**Seriously prejudicial information.** In extremely rare cases, if disclosure would **seriously prejudice** the entity's position in a dispute, the entity need not disclose the information. It must still disclose the **general nature** of the dispute and the **fact that, and reason why**, the information has not been disclosed. **Spring 2026 Q7(ii):** students did not address this.\n\n**Companies Act link:** the Fourth Schedule requires details of legal proceedings (court or authority, date instituted, parties, facts and relief sought) when describing contingencies (T01).",
+      "source_ids": [
+        "R2",
+        "R24",
+        "R20"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Provision",
+      "definition": "A liability of uncertain timing or amount."
+    },
+    {
+      "term": "Obligating event",
+      "definition": "An event that creates a legal or constructive obligation leaving no realistic alternative but to settle it."
+    },
+    {
+      "term": "Constructive obligation",
+      "definition": "An obligation from an entity's past practice, published policies or specific statements that create a valid expectation in others."
+    },
+    {
+      "term": "Best estimate",
+      "definition": "The amount the entity would rationally pay to settle the obligation at the reporting date or transfer it to a third party."
+    },
+    {
+      "term": "Onerous contract",
+      "definition": "A contract where the unavoidable costs of meeting the obligations exceed the expected economic benefits."
+    },
+    {
+      "term": "Restructuring",
+      "definition": "A management-controlled programme that materially changes the scope of a business or the manner in which it is conducted."
+    },
+    {
+      "term": "Contingent liability",
+      "definition": "A possible obligation depending on uncertain future events, or a present obligation not recognised because outflow is not probable or not measurable."
+    },
+    {
+      "term": "Contingent asset",
+      "definition": "A possible asset whose existence depends on uncertain future events; disclosed when inflow is probable."
+    },
+    {
+      "term": "Virtually certain",
+      "definition": "So likely that any doubt is insignificant; needed to recognise a reimbursement or an asset."
+    },
+    {
+      "term": "IFRIC 1",
+      "definition": "Interpretation on accounting for changes in existing decommissioning, restoration and similar liabilities."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Recognition test",
+      "content": "Present obligation (legal/constructive) from a past event + probable outflow + reliable estimate → provision\nOtherwise → contingent liability disclosure (unless remote)",
+      "when_to_use": "Every IAS 37 question."
+    },
+    {
+      "name": "Measurement",
+      "content": "Single obligation: most likely outcome\nLarge population: expected value = Σ(probability × outcome)\nDiscount if material: PV at pre-tax rate; unwind as finance cost\nWarranty closing provision = total expected cost − costs already incurred",
+      "when_to_use": "Measuring provisions."
+    },
+    {
+      "name": "Onerous contract",
+      "content": "Provision = lower of (cost to fulfil − expected benefits) and (penalty for non-fulfilment)",
+      "when_to_use": "Loss-making contracts."
+    },
+    {
+      "name": "IFRIC 1 (cost model)",
+      "content": "Change in PV of liability → adjust asset cost; depreciate revised carrying amount over remaining life\nUnwinding → finance cost",
+      "when_to_use": "Changes in decommissioning estimates."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "In 2026 Ahsan Electronics Limited sold 10,000 appliances with a one-year warranty. Past experience: 80% need no repair; 15% need minor repairs costing Rs. 2,000 each; 5% need major repairs costing Rs. 10,000 each. By 31 December 2026 it had spent Rs. 1.5 million repairing appliances sold in 2026.\nCalculate the warranty provision at 31 December 2026 and give the journals.",
+      "solution_steps": [
+        "Large population → expected value.",
+        "Expected cost per unit = 15% × 2,000 + 5% × 10,000 = 300 + 500 = Rs. 800. Total = 10,000 × 800 = Rs. 8.0 million.",
+        "Costs already incurred (1.5) are deducted: closing provision = 8.0 − 1.5 = Rs. 6.5 million.",
+        "Journals: Dr Warranty expense 8.0; Cr Provision 8.0. Dr Provision 1.5; Cr Cash 1.5.",
+        "Second check: 6.5 + 1.5 = 8.0 ✓."
+      ],
+      "final_answer": "Warranty expense Rs. 8.0 million; closing provision Rs. 6.5 million.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "On 1 January 2024 Bari Power Limited completed a plant costing Rs. 900 million, life 10 years (cost model). It must dismantle the plant at the end; the cost was estimated at Rs. 200 million. Pre-tax discount rate 10%. On 1 January 2026 the dismantling estimate was revised to Rs. 260 million (rate unchanged).\nCalculate the provision and asset figures for 2024–2026 and give the 2026 journals.",
+      "solution_steps": [
+        "Initial PV = 200 ÷ 1.1¹⁰ = 77.109. Asset = 900 + 77.109 = 977.109; depreciation 97.711 a year.",
+        "Unwinding: 2024 = 7.711 → 84.820; 2025 = 8.482 → 93.302.",
+        "1 January 2026: revised PV (8 years left) = 260 ÷ 1.1⁸ = 121.292. Increase = 121.292 − 93.302 = 27.990, added to the asset (IFRIC 1, cost model).",
+        "Asset carrying amount 1 January 2026 = 977.109 − 2 × 97.711 = 781.687; after the increase, 781.687 + 27.990 = 809.677. Depreciation 2026 = 809.677 ÷ 8 = 101.210.",
+        "Unwinding 2026 = 121.292 × 10% = 12.129; provision 31 December 2026 = 133.421.",
+        "2026 journals: Dr Plant 27.990; Cr Provision 27.990. Dr Finance cost 12.129; Cr Provision 12.129. Dr Depreciation 101.210; Cr Accumulated depreciation 101.210.",
+        "Second check: 133.421 = 260 ÷ 1.1⁷ ✓."
+      ],
+      "final_answer": "2026: depreciation Rs. 101.21m, finance cost Rs. 12.13m; provision Rs. 133.42m at year end; the Rs. 27.99m increase was added to the plant.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Today is 25 February 2027; Chaudhry Industries Limited's statements for the year ended 31 December 2026 are not yet authorised. Discuss each matter:\n(i) A customer sued in October 2026 for Rs. 50 million. At year end lawyers thought losing was probable and estimated Rs. 30 million; on 15 February 2027 the court indicated a settlement of Rs. 24 million, which the company has accepted.\n(ii) The board decided in December 2026 to close a branch; the plan was announced to staff on 10 January 2027. Expected costs: redundancy Rs. 12 million, retraining staff moving to other branches Rs. 3 million.\n(iii) A contract signed in 2026 to supply 10,000 units at Rs. 1,000 each in 2027; the cost to make them is now Rs. 1,150 each. Cancelling the contract would cost a penalty of Rs. 1.2 million.\n(iv) An insurer has agreed in writing to reimburse Rs. 4 million of the claim in (i).",
+      "solution_steps": [
+        "(i) Present obligation from a past event (the dispute) with probable outflow → provision. Information received before authorisation about conditions at year end is an adjusting event, so use the best estimate of Rs. 24 million.",
+        "(ii) At year end there was only a board decision, with no announcement or implementation → no constructive obligation and no provision at 31 December 2026. The announcement on 10 January is a non-adjusting event; disclose if material (estimated direct cost Rs. 12 million; retraining would never be included).",
+        "(iii) Onerous contract: cost to fulfil 11.5m − revenue 10m = net cost 1.5m; penalty 1.2m. Unavoidable cost = lower = Rs. 1.2 million provision (after testing any dedicated assets for impairment).",
+        "(iv) The reimbursement is virtually certain (written agreement), so recognise a separate asset of Rs. 4 million (not more than the provision). The expense may be shown net: 24 − 4 = 20.",
+        "Journals: Dr Legal expense 24; Cr Provision 24. Dr Reimbursement receivable 4; Cr Legal expense 4. Dr Onerous contract expense 1.2; Cr Provision 1.2.",
+        "Disclosures: provisions movement; nature of the claim; closure as non-adjusting event."
+      ],
+      "final_answer": "(i) Provision Rs. 24m; (ii) no provision, disclose the closure (Rs. 12m direct costs) as a non-adjusting event; (iii) onerous contract provision Rs. 1.2m; (iv) separate asset Rs. 4m.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Concluding no provision is needed because there is no legal obligation.",
+      "correct_way": "Check for a constructive obligation from published policies or past practice."
+    },
+    {
+      "mistake": "Providing for costs the entity can avoid by future actions.",
+      "correct_way": "No present obligation exists if the expenditure is avoidable; no provision."
+    },
+    {
+      "mistake": "Ignoring information received after the year end but before authorisation.",
+      "correct_way": "Use it to update the best estimate if it relates to conditions at the year end."
+    },
+    {
+      "mistake": "Not deducting costs already incurred from a warranty provision.",
+      "correct_way": "Closing provision = expected total − costs already met."
+    },
+    {
+      "mistake": "Including retraining, relocation or marketing in a restructuring provision.",
+      "correct_way": "Include only direct costs, such as redundancy and lease termination penalties."
+    },
+    {
+      "mistake": "Providing in full for the loss on an onerous contract when a lower penalty exists.",
+      "correct_way": "Provide for the lower of the net cost to fulfil and the penalty to exit."
+    },
+    {
+      "mistake": "Taking a decommissioning decrease under the revaluation model to profit or loss.",
+      "correct_way": "Credit it to revaluation surplus unless it reverses an earlier deficit in P/L (IFRIC 1)."
+    }
+  ],
+  "exam_tips": [
+    "For each matter, answer: obligation? past event? probable? reliable estimate? then provision, disclosure or nothing.",
+    "Give reasons and quote IAS 37; examiners repeatedly note conclusions without reasoning.",
+    "Use the 'today's date' given to decide what information is available.",
+    "Show the PV, unwinding and depreciation separately in decommissioning questions."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which is NOT a condition for recognising a provision?",
+      "options": [
+        "A present obligation from a past event",
+        "A probable outflow of resources",
+        "A reliable estimate",
+        "Board approval of the expenditure"
+      ],
+      "answer": 3,
+      "explanation": "Board approval alone is not a recognition condition.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A possible obligation whose existence depends on an uncertain future event, with outflow possible but not probable, is:",
+      "options": [
+        "Disclosed as a contingent liability in the notes",
+        "Recognised as a provision within current liabilities",
+        "Ignored entirely without any note disclosure",
+        "Recognised as an intangible asset on the balance sheet"
+      ],
+      "answer": 0,
+      "explanation": "Possible obligations are disclosed unless remote.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Expected future operating losses are:",
+      "options": [
+        "Provided for",
+        "Disclosed as contingent liabilities",
+        "Not provided for",
+        "Recognised in OCI"
+      ],
+      "answer": 2,
+      "explanation": "Future operating losses do not arise from a past event.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A contingent asset is disclosed when the inflow of economic benefits is:",
+      "options": [
+        "Possible",
+        "Probable",
+        "Remote",
+        "Uncertain in amount"
+      ],
+      "answer": 1,
+      "explanation": "Contingent assets are disclosed when probable; recognised only when virtually certain.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An entity has a published policy of cleaning up any contamination it causes, and always has done so, though not legally required. It contaminated land this year. It should:",
+      "options": [
+        "Disclose a contingent liability only because the policy is voluntary",
+        "Do nothing because there is no legal obligation enforceable in court",
+        "Recognise a provision only when the law changes to mandate the cleanup",
+        "Recognise a provision because a constructive obligation exists from past practice"
+      ],
+      "answer": 3,
+      "explanation": "The policy and past practice create a valid expectation, a constructive obligation (Autumn 2026 Q6(i)).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Warranty costs are expected to total Rs. 9 million for this year's sales; Rs. 2 million has already been spent. The closing provision is:",
+      "options": [
+        "Rs. 9 million",
+        "Rs. 7 million",
+        "Rs. 11 million",
+        "Rs. 2 million"
+      ],
+      "answer": 1,
+      "explanation": "Deduct the costs already incurred: 9 − 2 = 7.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "New law requires filters to be fitted by next year; the entity could avoid the cost by stopping that operation. At year end the entity should:",
+      "options": [
+        "Recognise no provision",
+        "Recognise a provision for the filter cost",
+        "Recognise a provision for fines",
+        "Recognise an intangible asset"
+      ],
+      "answer": 0,
+      "explanation": "The cost is avoidable by future action, so there is no present obligation (similar to the fencing matter in Autumn 2026 Q6(ii)).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which cost is included in a restructuring provision?",
+      "options": [
+        "Retraining continuing staff",
+        "Marketing the new structure",
+        "Redundancy payments",
+        "New IT systems"
+      ],
+      "answer": 2,
+      "explanation": "Only direct costs necessarily entailed by the restructuring, such as redundancies, are included.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "An insurance reimbursement for a recognised provision is recognised as an asset when:",
+      "options": [
+        "It is virtually certain",
+        "It is probable",
+        "It is possible",
+        "The claim is filed"
+      ],
+      "answer": 0,
+      "explanation": "Reimbursements are recognised separately only when virtually certain.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Under a contract, revenue is Rs. 20 million, cost to fulfil Rs. 23 million, and the penalty for cancelling Rs. 2.5 million. The provision is:",
+      "options": [
+        "Rs. 3.0 million",
+        "Rs. 23.0 million",
+        "Nil",
+        "Rs. 2.5 million"
+      ],
+      "answer": 3,
+      "explanation": "Unavoidable cost = lower of net cost to fulfil (3.0) and penalty (2.5) = 2.5.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Under the cost model, the PV of a decommissioning liability increases by Rs. 10 million because of a change in estimate. The entity:",
+      "options": [
+        "Charges Rs. 10 million immediately to profit or loss as an operating expense",
+        "Adds Rs. 10 million to the cost of the asset and depreciates it prospectively",
+        "Charges Rs. 10 million to other comprehensive income within equity reserves",
+        "Ignores it until decommissioning occurs at the end of the useful life"
+      ],
+      "answer": 1,
+      "explanation": "IFRIC 1 requires changes to be added to or deducted from the asset cost under the cost model.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Disclosing details of a lawsuit would seriously prejudice the entity's position. IAS 37 allows it to:",
+      "options": [
+        "Omit all mention of the lawsuit",
+        "Recognise no provision even if criteria are met",
+        "Omit the detailed information but disclose the general nature of the dispute and why the information is not given",
+        "Disclose only in the directors' report"
+      ],
+      "answer": 2,
+      "explanation": "The exemption covers the detailed information only; the general nature and the reason must be disclosed (Spring 2026 Q7(ii)).",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the recognition criteria for a provision under IAS 37, including the meaning of a constructive obligation.",
+      "model_answer": "1. A provision is a liability of **uncertain timing or amount**.\n2. **Present obligation** (legal or constructive) as a result of a **past event**.\n3. A **probable** outflow of resources (more likely than not).\n4. A **reliable estimate** of the obligation.\n5. A **constructive obligation** arises from past practice, published policies or a specific current statement that creates a **valid expectation** that the entity will discharge it.\n6. If the criteria are not met, a **contingent liability** is disclosed unless remote; obligations avoidable by future actions are not present obligations.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Present obligation and past event",
+          "marks": 1
+        },
+        {
+          "point": "Probable outflow",
+          "marks": 1
+        },
+        {
+          "point": "Reliable estimate",
+          "marks": 1
+        },
+        {
+          "point": "Constructive obligation",
+          "marks": 1
+        },
+        {
+          "point": "Contingent liability / avoidable",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Today is 28 August 2026. Dera Steel Limited's statements for the year ended 30 June 2026 are being finalised. For each matter, state whether it should recognise a provision, disclose only, or do neither, with reasons:\n(i) In May 2026 a former employee sued for unfair dismissal claiming Rs. 15 million; lawyers say the chance of losing is 30%.\n(ii) New rules in force from 1 July 2027 require noise barriers at the plant; Dera could instead move the noisy process to another site.\n(iii) The company has always refunded dissatisfied customers within 60 days, though not legally required; sales in June 2026 were Rs. 100 million and refunds average 2%.\n(iv) An insurer is likely, but not certain, to pay Rs. 5 million for storm damage in June 2026.",
+      "model_answer": "**(i)** 1. There is a present dispute, but losing is **possible, not probable** (30%) → **no provision**.\n2. **Disclose** a contingent liability (nature, estimated effect of Rs. 15 million, uncertainties), as the outflow is not remote.\n\n**(ii)** 3. No present obligation: the cost can be **avoided** by changing future operations, and the obligating event has not occurred → **no provision**.\n4. No disclosure is required as a contingent liability; it may be mentioned in commitments or the directors' report if relevant.\n\n**(iii)** 5. Past practice creates a **constructive obligation**; the June sales are the past event; refunds are probable and measurable → **provision**.\n6. Measured at 2% × 100 = **Rs. 2 million** (as a refund liability / reduction of revenue under IFRS 15 with IAS 37 principles).\n\n**(iv)** 7. A **contingent asset** with a **probable** inflow → **disclose only**.\n8. It is **not recognised** because receipt is not virtually certain.",
+      "marking_points": [
+        {
+          "point": "(i) No provision",
+          "marks": 1
+        },
+        {
+          "point": "(i) Disclose",
+          "marks": 1
+        },
+        {
+          "point": "(ii) Avoidable",
+          "marks": 1
+        },
+        {
+          "point": "(ii) No disclosure needed",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Constructive obligation",
+          "marks": 1
+        },
+        {
+          "point": "(iii) Amount",
+          "marks": 1
+        },
+        {
+          "point": "(iv) Contingent asset",
+          "marks": 1
+        },
+        {
+          "point": "(iv) Not recognised",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "On 1 January 2022 Gilgit Power Limited installed a plant costing Rs. 500 million with an 8-year life, using the revaluation model. The dismantling cost was estimated at Rs. 120 million, discount rate 10%. On 1 January 2026, after revaluing the plant (surplus balance Rs. 40 million), the estimate was revised down to Rs. 90 million (rate unchanged).\nExplain the treatment of the change under IFRIC 1 and calculate the provision and the amounts recognised in 2026.",
+      "model_answer": "1. Initial PV = 120 ÷ 1.1⁸ = **55.981**, added to the plant.\n2. Provision at 1 January 2026 (after 4 years of unwinding) = 55.981 × 1.1⁴ = **81.962**.\n3. Revised PV (4 years left) = 90 ÷ 1.1⁴ = **61.471**.\n4. Decrease = 81.962 − 61.471 = **20.491**.\n5. Under the **revaluation model**, a decrease in the liability is credited to the **revaluation surplus** (OCI), unless it reverses a deficit previously in P/L; none here.\n6. Journal: Dr Provision 20.491; Cr Revaluation surplus (OCI) 20.491; surplus becomes 60.491.\n7. Unwinding 2026 = 61.471 × 10% = **6.147** (finance cost); provision at 31 December 2026 = **67.618**.\n8. Check: 67.618 = 90 ÷ 1.1³ ✓.",
+      "marking_points": [
+        {
+          "point": "Initial PV",
+          "marks": 1
+        },
+        {
+          "point": "Provision at 1 Jan 2026",
+          "marks": 1
+        },
+        {
+          "point": "Revised PV",
+          "marks": 1
+        },
+        {
+          "point": "Decrease",
+          "marks": 1
+        },
+        {
+          "point": "Revaluation model rule",
+          "marks": 1
+        },
+        {
+          "point": "Journal and surplus",
+          "marks": 1
+        },
+        {
+          "point": "Unwinding and closing",
+          "marks": 1
+        },
+        {
+          "point": "Check",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between a provision and a contingent liability?",
+    "What is a constructive obligation?",
+    "How do I measure a warranty provision?",
+    "Should I use information received after the year end?",
+    "When can I recognise a restructuring provision?",
+    "What is an onerous contract and how is it measured?",
+    "Why can't I provide for future repairs?",
+    "How does IFRIC 1 work for decommissioning changes?",
+    "When is an insurance claim recognised?",
+    "What can I leave out if disclosure would harm my case in court?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6",
+      "marks": 8,
+      "what_was_tested": "For three matters, recognise a provision, disclose only, or neither: constructive obligation from published environmental policy; avoidable fencing cost; closure communicated after year end (disclosure as non-adjusting event); 42% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "Legal claim (best estimate Rs. 22m from information before authorisation), seriously prejudicial disclosure, warranty provision less costs incurred, warranty extension after year end (non-adjusting); 35% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Patent infringement claim and events after the reporting date (4 + 4): restructuring/termination after year end not provided; inventory valuation; 47% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: IFRIC 1 changes in existing decommissioning liabilities (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "Factory accident: voluntary compensation with past practice (constructive obligation), a contingent liability, machinery impairment; 52% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7",
+      "marks": 16,
+      "what_was_tested": "Discuss matters under IAS 37, IAS 10 and IFRS 3: contingent consideration at fair value, present obligation, calculation matter; 23% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Whether provisions are needed (3+3+4+5): no provision for engine replacement; provision based on correspondence after year end; 12% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q7",
+      "marks": 13,
+      "what_was_tested": "Effect of matters on statements: provision elements included and excluded; current/non-current classification; 54% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q4",
+      "marks": 9,
+      "what_was_tested": "IFRIC 1 under the revaluation model: decrease in decommissioning liability to revaluation surplus; extracts; 33% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Comment on management's views: advance as non-monetary item (IAS 21) and an onerous contract (unavoidable cost, not Rs. 150m); 37% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Decommissioning: depreciation and unwinding journals; 49% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q8",
+      "marks": null,
+      "what_was_tested": "IAS 10/IAS 37 discussion: additional penalty not adjusting, rework cost, avoidable modification cost not provided",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "Conclusions with reasons; aircraft lease became an onerous contract",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Part (a): PV of change in decommissioning liability (discount at 12% for 4.5 years)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q7",
+      "marks": null,
+      "what_was_tested": "Restructuring (only redundancy costs), onerous contract and NRV, warranty provision less amounts claimed, contingent liability for early warranty period",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R24",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R25",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R26",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "W2(iii): customer refunds are measured here using IAS 37 principles; under IFRS 15 an expected refund is a refund liability and reduces revenue. Either presentation reaches the same amount.",
+    "Comment-only sessions (Autumn 2019 to Autumn 2021): marks are null.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

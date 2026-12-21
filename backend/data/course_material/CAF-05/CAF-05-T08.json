@@ -1,0 +1,597 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T08",
+  "order": 8,
+  "section": "A",
+  "title": "Job and batch costing and manufacturing accounts",
+  "standards": [
+    "Job costing",
+    "Manufacturing accounts"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "A.e.1 (P2/T2): Prepare manufacturing accounts",
+    "A.a.1 (P2/T1): Identify elements of cost of product, job or services",
+    "A.a.2 (P2/T2): Account for elements of cost to accumulate the cost of product, job or services using absorption, marginal and activity-based costing (job costing)"
+  ],
+  "summary": "This chapter covers job and batch costing: job cost cards, journal entries (WIP by job, transfers, abnormal losses), spoilage, rework and scrap, the statement of cost of goods manufactured and cost of goods sold, job pricing with markup and margin, and practical exam tips.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Job costing: when and how",
+      "content": "**Job costing** is used when each order is **unique** and made to a customer's specification: printing, furniture to order, repairs, construction of small items, audit engagements. Each job is a separate **cost unit** with its own **job cost card** (job cost sheet).\n\n**Job cost card contents**\n\n| Element | Source document |\n|---|---|\n| Direct materials | Material requisitions (less returns) |\n| Direct labour | Time sheets or job cards × rates |\n| Direct expenses | Invoices (for example hire of special equipment for the job) |\n| Production overheads | Predetermined OAR × hours on the job |\n| = **Production cost** | |\n| Administration, selling overheads | Often a percentage of production cost |\n| = **Total cost** | |\n| Profit | Markup on cost or margin on price |\n| = **Price** | |\n\n**Markup versus margin**\n\n- Markup of 25% on cost: price = cost × 1.25.\n- Margin of 25% on price: price = cost ÷ 0.75.\n\n**Direct expenses** are costs other than material and labour that can be traced to one job, such as hiring a special machine, subcontract work or design fees for that order.\n\n**Batch costing** is similar: a batch of identical units is treated as one job, and cost per unit = batch cost ÷ good units.\n\nThe syllabus requires students to **identify elements of cost** (A.a.1), to **accumulate costs of products, jobs or services** (A.a.2) and to **prepare manufacturing accounts** (A.e.1).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Journal entries in job costing",
+      "content": "**Typical entries (integrated system)**\n\n| Event | Debit | Credit |\n|---|---|---|\n| Direct material issued to a job | Work-in-process – Job no. | Raw material inventory |\n| Indirect material issued | Factory overhead control | Raw material inventory |\n| Direct labour charged to a job | Work-in-process – Job no. | Wages / payroll control |\n| Indirect labour | Factory overhead control | Wages / payroll control |\n| Overheads absorbed | Work-in-process – Job no. | Factory overhead applied |\n| Material transferred from one job to another | WIP – receiving job | WIP – sending job |\n| Job completed | Finished goods (or cost of sales if delivered) | WIP – Job no. |\n| Abnormal loss on a job | Profit and loss (abnormal loss) | WIP – Job no. |\n\n**Indirect materials used for one job.** If a cost relates **only** to one job (for example repairing a machine used solely for that job), it can be charged directly to that job; general factory costs (painting the building) are overheads.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q2 (9 marks, 38% pass):** \"Raw material – Job\" was debited instead of \"Work-in-process – Job\"; \"Raw material consumed\" was credited instead of raw material; job numbers were left out of WIP titles; unrequired entries for purchases and wages; reversed entries; opening WIP left out of the completed job's cost; material transferred between jobs not deducted from the sending job; rejected units (an abnormal loss) not separated before transfer to finished goods.\n- **Autumn 2023 Q7 (16 marks, 26% pass):** WIP accounts without job numbers; opening balances missed; units partly completed and transferred were treated as all complete; a fire loss was not calculated or recorded properly.",
+      "source_ids": [
+        "R1",
+        "R7",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Spoilage, rework and scrap in jobs",
+      "content": "**Normal spoilage** is expected in a job (inherent in the process). Its cost stays in the job, so it is spread over the good units; any scrap proceeds **reduce** the job cost.\n\n**Abnormal spoilage** is more than expected. Its cost (less scrap value) is removed from the job and written off:\n\n**Dr Profit and loss (abnormal loss); Cr Work-in-process – Job**\n\n**Spring 2026 Q1(i–ii)** tested costs that are not part of finished goods and the journal entry debiting profit or loss and crediting WIP for an abnormal loss.\n\n**Rework**\n\n- Normal rework for a specific job → added to that job.\n- Normal rework common to all jobs → production overheads.\n- Abnormal rework → profit or loss.\n\n**Calculating cost per good unit**\n\n1. Total job cost before spoilage.\n2. Cost per unit = total ÷ units started.\n3. Abnormal spoilage cost = abnormal units × cost per unit; less its scrap → loss.\n4. Good units' cost = total − abnormal cost − scrap of normal spoilage.\n5. Cost per good unit = step 4 ÷ good units.\n\n**Partial completion.** If some units of a job are finished and transferred while the rest remain in WIP, transfer only the cost of completed units (at cost per unit, or estimated cost where given).",
+      "source_ids": [
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Manufacturing accounts and cost of goods manufactured",
+      "content": "The **statement of cost of goods manufactured (COGM)** summarises production costs for the period (A.e.1).\n\n| Line | Rs. |\n|---|---|\n| Opening raw material | |\n| + Purchases (net of returns and trade discounts, plus carriage inward) | |\n| − Closing raw material | |\n| **= Raw material consumed** | |\n| + Direct labour | |\n| + Direct expenses | |\n| **= Prime cost** | |\n| + Factory overheads (indirect material, indirect labour, factory rent, depreciation of plant, power, etc.) | |\n| **= Total manufacturing cost** | |\n| + Opening WIP − Closing WIP | |\n| **= Cost of goods manufactured** | |\n| + Opening finished goods − Closing finished goods | |\n| **= Cost of goods sold** | |\n\n**Classification rules**\n\n- Indirect materials and factory supervisors' salaries are **factory overheads**, not prime cost.\n- **Administration and selling** expenses are **not** manufacturing costs; they go in the statement of profit or loss.\n- Finished goods inventories belong in **cost of goods sold**, not in COGM.\n\n**Cost of goods manufactured per unit** = COGM ÷ units completed. This figure is used to value closing finished goods (under FIFO, if production costs have changed, closing finished goods are valued at the current period's cost per unit).\n\n**Presentation.** Show three clear subtotals (raw material consumed, prime cost, total manufacturing cost) before adjusting for WIP. Examiners reward a properly laid-out statement more than scattered figures.\n\n**Autumn 2026 Q5 (7 marks, 74% pass):** indirect materials were put in prime cost; supervisors' salaries treated as direct labour; administrative expenses included; finished goods inventories included in COGM.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Building a job price",
+      "content": "**Steps to price a job**\n\n1. **Materials:** quantity × price, adding allowance for normal wastage (input = output ÷ (1 − wastage %)).\n2. **Labour:** hours in each department × rate, including any overtime premium that the customer's deadline causes.\n3. **Overheads:** hours × departmental OAR.\n4. **Production cost** = 1 + 2 + 3 (+ direct expenses).\n5. **Non-production overheads:** usually a percentage of production cost.\n6. **Total cost** and **price** using the required markup or margin.\n\n**Example**\n\n| | Rs. |\n|---|---|\n| Direct material | 250,000 |\n| Labour – Cutting 120 hours × Rs. 500 | 60,000 |\n| Labour – Finishing 80 hours × Rs. 600 | 48,000 |\n| Overheads – Cutting 150 machine hours × Rs. 400 | 60,000 |\n| Overheads – Finishing 80 labour hours × Rs. 300 | 24,000 |\n| **Production cost** | **442,000** |\n| Admin and selling 20% | 88,400 |\n| **Total cost** | **530,400** |\n| Price for 25% margin: Rs. 530,400 ÷ 0.75 | **707,200** |\n\n**Cost-plus pricing** is simple and covers all costs, but ignores what customers will pay and competitors' prices. For special orders, relevant costing (T16) gives the **minimum** price.\n\n**Estimating versus actual.** The quote uses estimated costs; actual costs are collected on the job card as work progresses, so the firm can see whether each job made the expected profit and improve future estimates.\n\n**Service jobs.** The same method applies to services: a consultancy assignment's cost = staff hours × rates + overheads per staff hour + direct expenses (travel).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Job and batch costing in practice",
+      "content": "**Job costing records in practice**\n\n- Each job gets a number when the order is accepted.\n- ERP systems open a WIP sub-account per job; requisitions and time bookings carry the job number.\n- Overheads are absorbed automatically as hours are booked.\n- On completion, the system transfers cost to finished goods or directly to cost of sales.\n\n**Control uses**\n\n- **Comparing actual with estimated cost** for each job shows where quotes were too low.\n- **Profitability by job and customer** guides future pricing.\n- **WIP at period end** = total of costs on uncompleted jobs.\n\n**Batch costing example:** a batch of 2,000 printed boxes costs Rs. 360,000; 50 are spoiled (normal). Cost per good box = Rs. 360,000 ÷ 1,950 boxes = Rs. 184.62.\n\n**Exam tips**\n\n- Always include **job numbers** in WIP account titles.\n- Start with **opening WIP** of each job.\n- Deal with **transfers between jobs** on both jobs.\n- Remove **abnormal losses** before transferring to finished goods.\n- Use **estimated costs to complete** only when the question asks for them.\n- **Autumn 2023 Q7:** examiners noted that a job's sale was recorded without first transferring it from WIP to finished goods, and that prepaid rent and transport were not recorded correctly.\n\n**Job vs process costing**\n\n| Job costing | Process costing |\n|---|---|\n| Unique orders | Continuous identical units |\n| Costs per job | Costs per process, averaged |\n| WIP per job | Equivalent units (T10) |",
+      "source_ids": [
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Job costing",
+      "definition": "A costing method in which costs are collected for each separate customer order."
+    },
+    {
+      "term": "Job cost card",
+      "definition": "A record of all costs charged to a job and its price."
+    },
+    {
+      "term": "Batch costing",
+      "definition": "Treating a batch of identical units as a job and dividing cost by good units."
+    },
+    {
+      "term": "Prime cost",
+      "definition": "Direct material, direct labour and direct expenses."
+    },
+    {
+      "term": "Cost of goods manufactured",
+      "definition": "Total manufacturing cost adjusted for opening and closing WIP."
+    },
+    {
+      "term": "Normal spoilage",
+      "definition": "Expected spoilage whose cost is absorbed by good units."
+    },
+    {
+      "term": "Abnormal spoilage",
+      "definition": "Spoilage above the expected level, written off to profit or loss."
+    },
+    {
+      "term": "Markup",
+      "definition": "Profit expressed as a percentage of cost."
+    },
+    {
+      "term": "Margin",
+      "definition": "Profit expressed as a percentage of selling price."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Raw material consumed",
+      "content": "Opening RM + Purchases − Closing RM",
+      "when_to_use": "COGM statement."
+    },
+    {
+      "name": "Cost of goods manufactured",
+      "content": "Prime cost + Factory overheads + Opening WIP − Closing WIP",
+      "when_to_use": "COGM statement."
+    },
+    {
+      "name": "Cost of goods sold",
+      "content": "COGM + Opening FG − Closing FG",
+      "when_to_use": "Profit statement."
+    },
+    {
+      "name": "Price",
+      "content": "Markup: Price = Cost × (1 + m)\nMargin: Price = Cost ÷ (1 − m)",
+      "when_to_use": "Job pricing."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Mehwish Garments Limited's records for 2026: opening raw material Rs. 800,000; purchases Rs. 5,200,000; closing raw material Rs. 600,000; direct labour Rs. 3,000,000; indirect material Rs. 400,000; indirect labour Rs. 900,000; factory rent Rs. 600,000; plant depreciation Rs. 500,000; factory utilities Rs. 300,000; opening WIP Rs. 700,000; closing WIP Rs. 900,000; opening finished goods Rs. 1,200,000; closing finished goods Rs. 1,500,000; office salaries Rs. 1,000,000.\nPrepare the statement of cost of goods manufactured and find cost of goods sold.",
+      "solution_steps": [
+        "Raw material consumed = Rs. 800,000 + Rs. 5,200,000 − Rs. 600,000 = Rs. 5,400,000.",
+        "Prime cost = Rs. 5,400,000 + Rs. 3,000,000 = Rs. 8,400,000.",
+        "Factory overheads = Rs. 400,000 + Rs. 900,000 + Rs. 600,000 + Rs. 500,000 + Rs. 300,000 = Rs. 2,700,000.",
+        "Total manufacturing cost = Rs. 8,400,000 + Rs. 2,700,000 = Rs. 11,100,000.",
+        "COGM = Rs. 11,100,000 + Rs. 700,000 − Rs. 900,000 = Rs. 10,900,000.",
+        "COGS = Rs. 10,900,000 + Rs. 1,200,000 − Rs. 1,500,000 = Rs. 10,600,000.",
+        "Office salaries (Rs. 1,000,000) are administration expenses and are excluded."
+      ],
+      "final_answer": "COGM Rs. 10,900,000; COGS Rs. 10,600,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Aslam Fabricators Limited is quoting for Job J45: direct material Rs. 250,000; Cutting 120 labour hours at Rs. 500 and 150 machine hours; Finishing 80 labour hours at Rs. 600. OARs: Cutting Rs. 400 per machine hour; Finishing Rs. 300 per labour hour. Administration and selling overheads are 20% of production cost. The company wants a margin of 25% on price.\nCalculate the price.",
+      "solution_steps": [
+        "Labour: 120 hours × Rs. 500 = Rs. 60,000; 80 hours × Rs. 600 = Rs. 48,000.",
+        "Overheads: 150 machine hours × Rs. 400 = Rs. 60,000; 80 labour hours × Rs. 300 = Rs. 24,000.",
+        "Production cost = Rs. 250,000 + Rs. 60,000 + Rs. 48,000 + Rs. 60,000 + Rs. 24,000 = Rs. 442,000.",
+        "Admin and selling = 20% × Rs. 442,000 = Rs. 88,400; total cost Rs. 530,400.",
+        "Price = Rs. 530,400 ÷ 0.75 = Rs. 707,200 (profit Rs. 176,800 = 25% of Rs. 707,200 ✓)."
+      ],
+      "final_answer": "Quote Rs. 707,200.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Rehan Printing Limited's Job K7 is for 400 units. Costs: opening WIP Rs. 300,000; materials Rs. 900,000; labour 1,000 hours at Rs. 400; overheads absorbed at Rs. 250 per labour hour. On inspection 20 units were spoiled: 10 units are normal spoilage and 10 are abnormal. Spoiled units are sold as scrap for Rs. 500 each.\nCalculate the cost of good units and give the journal entries for spoilage and completion.",
+      "solution_steps": [
+        "Total job cost = Rs. 300,000 + Rs. 900,000 + Rs. 400,000 + Rs. 250,000 = Rs. 1,850,000; cost per unit = Rs. 1,850,000 ÷ 400 units = Rs. 4,625.",
+        "Abnormal spoilage cost = 10 units × Rs. 4,625 = Rs. 46,250; scrap 10 units × Rs. 500 = Rs. 5,000; loss Rs. 41,250.",
+        "Normal spoilage scrap = 10 units × Rs. 500 = Rs. 5,000, which reduces the job cost.",
+        "Cost of good units = Rs. 1,850,000 − Rs. 46,250 − Rs. 5,000 = Rs. 1,798,750; per good unit Rs. 1,798,750 ÷ 380 units = Rs. 4,733.55.",
+        "Abnormal: Dr Scrap inventory Rs. 5,000; Dr Profit and loss (abnormal loss) Rs. 41,250; Cr WIP – Job K7 Rs. 46,250.",
+        "Normal scrap: Dr Scrap inventory Rs. 5,000; Cr WIP – Job K7 Rs. 5,000.",
+        "Completion: Dr Finished goods – Job K7 Rs. 1,798,750; Cr WIP – Job K7 Rs. 1,798,750."
+      ],
+      "final_answer": "Good units cost Rs. 1,798,750 (Rs. 4,733.55 each); abnormal loss Rs. 41,250.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Debiting raw material accounts for issues to jobs.",
+      "correct_way": "Debit Work-in-process – Job no.; credit Raw material inventory."
+    },
+    {
+      "mistake": "Omitting job numbers in WIP accounts.",
+      "correct_way": "Each job has its own WIP account title."
+    },
+    {
+      "mistake": "Forgetting opening WIP of a job.",
+      "correct_way": "Start every job's cost with its opening balance."
+    },
+    {
+      "mistake": "Transferring abnormal spoilage to finished goods.",
+      "correct_way": "Remove abnormal losses to profit or loss first."
+    },
+    {
+      "mistake": "Putting indirect materials or supervisors in prime cost.",
+      "correct_way": "They are factory overheads."
+    },
+    {
+      "mistake": "Including administration costs or finished goods in COGM.",
+      "correct_way": "COGM covers manufacturing costs and WIP only."
+    }
+  ],
+  "exam_tips": [
+    "Draw a job cost card for each job before writing entries.",
+    "For transfers between jobs, adjust both job accounts.",
+    "Check whether profit is a markup on cost or a margin on price.",
+    "Keep COGM and COGS as separate statements."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Job costing is most suitable for:",
+      "options": [
+        "A cement plant's daily output",
+        "A furniture maker's custom orders",
+        "An oil refinery's processes",
+        "A bottling line's soft drinks"
+      ],
+      "answer": 1,
+      "explanation": "Job costing suits unique orders made to customer specification.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Direct labour on Job 12 is recorded by debiting:",
+      "options": [
+        "Factory overhead control",
+        "Wages payable account",
+        "Work-in-process – Job 12",
+        "Cost of goods sold"
+      ],
+      "answer": 2,
+      "explanation": "Direct labour is charged to the WIP account of the job.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which item belongs in the cost of goods manufactured?",
+      "options": [
+        "Factory supervisors' salaries",
+        "Office rent for head office",
+        "Sales commission expense",
+        "Opening finished goods"
+      ],
+      "answer": 0,
+      "explanation": "Supervisors' salaries are factory overheads; the others are not manufacturing costs.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Abnormal spoilage on a job is recorded by:",
+      "options": [
+        "Dr WIP; Cr Profit and loss",
+        "Dr Finished goods; Cr WIP",
+        "Dr Overhead control; Cr WIP",
+        "Dr Profit and loss; Cr WIP"
+      ],
+      "answer": 3,
+      "explanation": "Abnormal losses are removed from WIP and written off.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Opening RM Rs. 400,000; purchases Rs. 2,600,000; closing RM Rs. 500,000; direct labour Rs. 1,500,000. Prime cost is:",
+      "options": [
+        "Rs. 4,000,000",
+        "Rs. 4,500,000",
+        "Rs. 3,900,000",
+        "Rs. 4,100,000"
+      ],
+      "answer": 0,
+      "explanation": "RM consumed Rs. 2,500,000 + labour Rs. 1,500,000 = Rs. 4,000,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A job costs Rs. 600,000. The price for a 20% margin on price is:",
+      "options": [
+        "Rs. 720,000",
+        "Rs. 780,000",
+        "Rs. 800,000",
+        "Rs. 750,000"
+      ],
+      "answer": 3,
+      "explanation": "Price = Rs. 600,000 ÷ 0.80 = Rs. 750,000; Rs. 720,000 would be a 20% markup.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Total manufacturing cost Rs. 9,000,000; opening WIP Rs. 500,000; closing WIP Rs. 800,000. COGM is:",
+      "options": [
+        "Rs. 9,300,000",
+        "Rs. 8,700,000",
+        "Rs. 9,800,000",
+        "Rs. 8,200,000"
+      ],
+      "answer": 1,
+      "explanation": "Rs. 9,000,000 + Rs. 500,000 − Rs. 800,000 = Rs. 8,700,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Material worth Rs. 30,000 is moved from Job 5 to Job 8. The entry is:",
+      "options": [
+        "Dr Raw material; Cr WIP – Job 5",
+        "Dr WIP – Job 5; Cr WIP – Job 8",
+        "Dr WIP – Job 8; Cr WIP – Job 5",
+        "Dr WIP – Job 8; Cr Raw material"
+      ],
+      "answer": 2,
+      "explanation": "The receiving job is debited and the sending job credited.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Normal spoilage in a specific job is treated by:",
+      "options": [
+        "Leaving its cost in the job",
+        "Writing it off to profit",
+        "Charging it to overheads",
+        "Adding it to finished goods"
+      ],
+      "answer": 0,
+      "explanation": "Normal spoilage cost is borne by the good units of that job; scrap reduces the job cost.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A job of 200 units costs Rs. 1,000,000; 10 units are abnormal spoilage with no scrap value. The loss is:",
+      "options": [
+        "Rs. 52,632",
+        "Rs. 100,000",
+        "Rs. 50,000",
+        "Rs. 47,500"
+      ],
+      "answer": 2,
+      "explanation": "Cost per unit Rs. 5,000; 10 units × Rs. 5,000 = Rs. 50,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "COGM Rs. 7,200,000; opening FG Rs. 900,000; COGS Rs. 7,500,000. Closing FG is:",
+      "options": [
+        "Rs. 1,200,000",
+        "Rs. 300,000",
+        "Rs. 900,000",
+        "Rs. 600,000"
+      ],
+      "answer": 3,
+      "explanation": "Closing FG = Rs. 7,200,000 + Rs. 900,000 − Rs. 7,500,000 = Rs. 600,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Materials used only to repair a machine dedicated to Job 9 are best charged to:",
+      "options": [
+        "Factory overhead control",
+        "Work-in-process – Job 9",
+        "Administration expenses",
+        "Raw material inventory"
+      ],
+      "answer": 1,
+      "explanation": "A cost caused solely by one job can be traced directly to that job.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain job costing, list the main elements of a job cost card, and distinguish it from process costing.",
+      "model_answer": "1. Job costing collects costs for each **separate customer order**, which is a unique cost unit.\n2. Job cost card elements: **direct material, direct labour, direct expenses**.\n3. Plus **production overheads** absorbed at predetermined rates, then non-production overheads and profit to give the price.\n4. Process costing is used for **continuous production of identical units**; costs are collected by process and averaged over units.\n5. Job costing values WIP job by job; process costing uses **equivalent units**.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Direct elements",
+          "marks": 1
+        },
+        {
+          "point": "Overheads and price",
+          "marks": 1
+        },
+        {
+          "point": "Process costing",
+          "marks": 1
+        },
+        {
+          "point": "WIP difference",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 7,
+      "difficulty": "medium",
+      "question": "Extracts from Daud Ceramics Limited's records for 2026 (Rs.): opening raw material 1,100,000; purchases 6,300,000; carriage inward 200,000; purchase returns 100,000; closing raw material 900,000; direct labour 4,000,000; factory supervisors 800,000; indirect materials 350,000; factory power 650,000; depreciation of plant 700,000; depreciation of office 150,000; opening WIP 600,000; closing WIP 750,000; opening finished goods 1,000,000; closing finished goods 1,400,000.\nPrepare the statement of cost of goods manufactured and calculate cost of goods sold.",
+      "model_answer": "1. Net purchases = Rs. 6,300,000 + Rs. 200,000 − Rs. 100,000 = **Rs. 6,400,000**.\n2. Raw material consumed = Rs. 1,100,000 + Rs. 6,400,000 − Rs. 900,000 = **Rs. 6,600,000**.\n3. Prime cost = Rs. 6,600,000 + Rs. 4,000,000 = **Rs. 10,600,000**.\n4. Factory overheads = Rs. 800,000 + Rs. 350,000 + Rs. 650,000 + Rs. 700,000 = **Rs. 2,500,000** (office depreciation excluded).\n5. Total manufacturing cost = **Rs. 13,100,000**.\n6. COGM = Rs. 13,100,000 + Rs. 600,000 − Rs. 750,000 = **Rs. 12,950,000**.\n7. COGS = Rs. 12,950,000 + Rs. 1,000,000 − Rs. 1,400,000 = **Rs. 12,550,000**.",
+      "marking_points": [
+        {
+          "point": "Net purchases",
+          "marks": 1
+        },
+        {
+          "point": "RM consumed",
+          "marks": 1
+        },
+        {
+          "point": "Prime cost",
+          "marks": 1
+        },
+        {
+          "point": "Factory overheads",
+          "marks": 1
+        },
+        {
+          "point": "Manufacturing cost",
+          "marks": 1
+        },
+        {
+          "point": "COGM",
+          "marks": 1
+        },
+        {
+          "point": "COGS",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Saima Interiors Limited had two jobs in July 2026. Job 31: opening WIP Rs. 420,000; materials issued Rs. 600,000; direct labour 500 hours at Rs. 450, of which 50 hours were overtime worked at the customer's request with a premium of Rs. 225 per hour. Job 32: no opening WIP; materials issued Rs. 380,000, of which Rs. 30,000 was unused and returned to the store; direct labour 300 hours at Rs. 450. Overheads are absorbed at Rs. 300 per labour hour. Job 31 was completed and delivered straight to the customer. Job 32 remains in progress.\nGive the journal entries and the closing WIP of Job 32.",
+      "model_answer": "1. Materials: Dr WIP – Job 31 Rs. 600,000; Dr WIP – Job 32 Rs. 380,000; Cr Raw material Rs. 980,000.\n2. Return: Dr Raw material Rs. 30,000; Cr WIP – Job 32 Rs. 30,000.\n3. Basic labour: Dr WIP – Job 31 Rs. 225,000 (500 hours × Rs. 450); Dr WIP – Job 32 Rs. 135,000 (300 hours × Rs. 450); Cr Wages control Rs. 360,000.\n4. Overtime premium caused by the customer is a direct cost: Dr WIP – Job 31 Rs. 11,250 (50 hours × Rs. 225); Cr Wages control Rs. 11,250.\n5. Overheads: Dr WIP – Job 31 Rs. 150,000 (500 hours × Rs. 300); Dr WIP – Job 32 Rs. 90,000 (300 hours × Rs. 300); Cr Overhead applied Rs. 240,000.\n6. Job 31 total = Rs. 420,000 + Rs. 600,000 + Rs. 225,000 + Rs. 11,250 + Rs. 150,000 = **Rs. 1,406,250**.\n7. Delivery: Dr Cost of goods sold Rs. 1,406,250; Cr WIP – Job 31 Rs. 1,406,250.\n8. Closing WIP – Job 32 = Rs. 380,000 − Rs. 30,000 + Rs. 135,000 + Rs. 90,000 = **Rs. 575,000**.",
+      "marking_points": [
+        {
+          "point": "Materials",
+          "marks": 1
+        },
+        {
+          "point": "Return",
+          "marks": 1
+        },
+        {
+          "point": "Basic labour",
+          "marks": 1
+        },
+        {
+          "point": "Overtime premium",
+          "marks": 1
+        },
+        {
+          "point": "Overheads",
+          "marks": 1
+        },
+        {
+          "point": "Job 31 total",
+          "marks": 1
+        },
+        {
+          "point": "Delivery entry",
+          "marks": 1
+        },
+        {
+          "point": "Job 32 WIP",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    }
+  ],
+  "student_questions": [
+    "When is job costing used instead of process costing?",
+    "What goes on a job cost card?",
+    "What journal entry records materials issued to a job?",
+    "How do I record a transfer of material between jobs?",
+    "How are normal and abnormal spoilage treated in a job?",
+    "What's included in the cost of goods manufactured?",
+    "What's the difference between markup and margin?",
+    "How do I find cost of goods sold from COGM?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2",
+      "marks": 9,
+      "what_was_tested": "Job costing journal entries (WIP by job, material transfer between jobs, abnormal loss on rejected units, indirect materials); 38% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5",
+      "marks": 7,
+      "what_was_tested": "Statement of cost of goods manufactured; 74% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: journal entry debiting profit or loss and crediting WIP for an abnormal loss",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: a cost that is not included in finished goods",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q7",
+      "marks": 16,
+      "what_was_tested": "Job costing: WIP of jobs, fire loss of materials, insurance claim and scrap; 26% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed."
+  ]
+}

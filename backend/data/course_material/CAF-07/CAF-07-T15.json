@@ -1,0 +1,633 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T15",
+  "order": 15,
+  "section": "C",
+  "title": "Budgeting, targets and quantitative techniques",
+  "standards": [
+    "Syllabus C.1"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C.1 (P2/T2): Prepare data and information and apply appropriate technology and techniques to support management decision making, including setting metrics and targets to prepare budget using external and internal analysis and quantitative techniques"
+  ],
+  "summary": "This chapter covers budgeting: purposes, preparation sequence and approaches, budgeting under a limiting factor, budgeted absorption costing profit statements, quantitative forecasting (regression, R², time series, hypothesis testing), setting SMART metrics and targets from external and internal analysis, and using budgets and technology for control and decisions.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Budgeting: purposes and process",
+      "content": "A **budget** is a quantified plan for a future period, usually a year, expressed in financial and non-financial terms.\n\n**Purposes**\n\n- **Planning** – forces management to think ahead about sales, resources and constraints.\n- **Coordination** – aligns sales, production, purchasing, staffing and finance.\n- **Communication** of targets and expectations.\n- **Control** – actual results are compared with budget and variances investigated.\n- **Motivation** – targets can motivate if they are realistic and accepted.\n- **Authorisation** – managers are authorised to incur spending within budget.\n- **Performance evaluation** – basis for appraising managers.\n\n**Budget preparation sequence**\n\n1. Identify the **principal budget factor** (limiting factor) – usually sales demand, but it may be machine capacity, materials or labour.\n2. Prepare the **sales budget** (or the budget for the limiting factor first).\n3. Prepare **production**, **materials usage and purchases**, **labour** and **overhead** budgets.\n4. Prepare **functional cost budgets** (selling, administration).\n5. Prepare the **budgeted statement of profit or loss**, **cash budget** (T16) and **budgeted statement of financial position**.\n6. Review, negotiate and approve; then monitor.\n\n**Approaches**\n\n- **Incremental** – last year's budget adjusted for changes (simple but can carry forward inefficiency).\n- **Zero-based** – every activity justified from zero (thorough but time-consuming).\n- **Rolling** – continuously updated by adding a new period as one ends.\n- **Participative (bottom-up)** vs **imposed (top-down)**.\n\n**Using external and internal analysis.** Sales forecasts should reflect PESTEL, competitive and market analysis (T01-T05) as well as internal capacity – this is the link the syllabus draws between strategic analysis and budgeting.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Budgeting under a limiting factor",
+      "content": "When a resource such as machine hours is **scarce**, the budget must allocate it to maximise contribution.\n\n**Steps**\n\n1. Check whether demand can be met: compare resource **required** for forecast demand with resource **available**. Autumn 2026 examiners reported students preparing the budget on the marketing forecast although it needed **72,000 machine hours against 66,000 available**.\n2. Compute **contribution per unit** for each product.\n3. Compute **contribution per unit of the limiting factor** (for example per machine hour).\n4. **Rank** products by contribution per limiting factor – not by contribution per unit (an Autumn 2026 error).\n5. Allocate the scarce resource in rank order, meeting any minimum or contractual demand first.\n6. Prepare the budgeted statement of profit or loss using the **optimal units**.\n\n**Worked example (own figures).** Machine hours available 50,000.\n\n| | Product A | Product B |\n|---|---|---|\n| Contribution per unit | Rs. 120 | Rs. 150 |\n| Machine hours per unit | 2 | 3 |\n| Contribution per hour | Rs. 60 | Rs. 50 |\n| Rank | 1 | 2 |\n| Demand (units) | 15,000 | 10,000 |\n| Hours for demand | 30,000 | 30,000 |\n\nTotal hours needed 60,000 > 50,000, so machine hours are limiting.\n\n- Make 15,000 A using 30,000 hours.\n- Remaining 20,000 hours ÷ 3 = 6,666 units of B.\n- Contribution = 15,000 × Rs. 120 + 6,666 × Rs. 150 = Rs. 1,800,000 + Rs. 999,900 = **Rs. 2,799,900**.\n\nOld Autumn 2022 examiners noted errors where one product used half the machine hours of another, and where contracted minimum labour hours affected costs.",
+      "source_ids": [
+        "R1",
+        "R13",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Budgeted statement of profit or loss",
+      "content": "Exam questions often require a **budgeted statement of profit or loss** using **absorption costing** (Autumn 2026) or marginal costing.\n\n**Absorption costing layout**\n\n| Item | Rs. |\n|---|---|\n| Sales (optimal units × price) | X |\n| Less cost of sales: opening inventory + production cost (direct materials, direct labour, variable overhead, **absorbed fixed production overhead**) − closing inventory | (X) |\n| ± Under/over-absorbed overhead | X |\n| **Gross profit** | X |\n| Less selling, distribution and administration costs | (X) |\n| **Net profit** | X |\n\n**Common adjustments**\n\n- **Price and cost changes** – apply inflation or contracted increases only where stated (old Autumn 2022: a 12% price increase applied to only some sales).\n- **Normal losses or defective units** included in production cost (old Spring 2024 examiners: students omitted normal defective units, giving wrong selling prices).\n- **Make or buy** where capacity is insufficient – buy externally if cheaper or if capacity is exhausted.\n- **Labour contracts** with minimum hours – pay for minimum hours even if not used; overtime at premium rates.\n\n**Worked fragment.** Fixed production overhead Rs. 6,000,000 absorbed on budgeted production of 200,000 units → Rs. 30 per unit. If optimal production is 180,000 units and fixed overhead is unchanged, absorption at Rs. 30 per unit gives Rs. 5,400,000 absorbed and **Rs. 600,000 under-absorbed**, charged to profit.\n\n**Presentation.** Show workings for units, prices, costs per unit and totals; examiners award many marks for workings even if the final profit differs.",
+      "source_ids": [
+        "R1",
+        "R13",
+        "R9"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Quantitative forecasting techniques",
+      "content": "Budgets rely on forecasts. CAF 7 expects use of **quantitative techniques** and technology.\n\n**Linear regression (least squares)** estimates the relationship y = a + bx:\n\n> b = (nΣxy − ΣxΣy) ÷ (nΣx² − (Σx)²); a = (Σy − bΣx) ÷ n\n\n**Worked example (own figures).** Marketing campaigns (x) and revenue in Rs. million (y): (1, 12), (2, 15), (3, 17), (4, 21), (5, 25).\n\n- n = 5; Σx = 15; Σy = 90; Σxy = 302; Σx² = 55.\n- b = (5 × 302 − 15 × 90) ÷ (5 × 55 − 15²) = (1,510 − 1,350) ÷ (275 − 225) = 160 ÷ 50 = **3.2**.\n- a = (90 − 3.2 × 15) ÷ 5 = (90 − 48) ÷ 5 = **8.4**.\n- Forecast for 6 campaigns: y = 8.4 + 3.2 × 6 = **Rs. 27.6 million**.\n\n**Coefficient of determination (R²)** shows the proportion of variation in y explained by x; an R² of 0.95 means 95% of revenue variation is explained by campaigns. Old Spring 2023 asked students to assess the significance of a regression and interpret R²; many did not attempt it.\n\n**Other techniques**\n\n- **Time series** – trend, seasonal variations and moving averages.\n- **High-low method** – separating fixed and variable costs.\n- **Expected values** – probability-weighted outcomes for uncertain demand.\n- **Hypothesis testing** – testing whether a change (for example a promotion) significantly affected results (old Spring 2022: one-tailed test at 10% significance).\n- **Spreadsheets and data analytics** – what-if analysis, scenario modelling and dashboards.\n\n**Limitations:** relationships may change; correlation is not causation; small samples; extrapolation beyond data range is risky.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Setting metrics and targets",
+      "content": "The syllabus links budgeting with **setting metrics and targets** using external and internal analysis.\n\n**Good targets are SMART**: Specific, Measurable, Achievable, Relevant and Time-bound.\n\n**Types of metrics**\n\n| Perspective | Examples |\n|---|---|\n| Financial | Revenue growth, gross margin, operating profit, ROCE, cash conversion |\n| Customer | Market share, customer satisfaction, retention, delivery time |\n| Internal process | Capacity utilisation, defect rate, cycle time, inventory days |\n| Learning and growth | Training hours, staff turnover, new product introductions |\n\n**Using external analysis**\n\n- Market growth forecasts (PESTEL, economic data) set realistic sales targets.\n- Competitor benchmarks (margins, prices) set cost and margin targets.\n- Regulatory changes set compliance targets.\n\n**Using internal analysis**\n\n- Capacity and limiting factors set production targets.\n- Core competences suggest where stretch targets are realistic.\n- Historical performance gives a baseline.\n\n**Example.** A cereal manufacturer: industry growth 8%; it aims for 10% sales growth through a new product, but machine hours limit output, so it sets a target of 9% growth plus investment in an extra line next year. Margin target 25% based on competitor benchmarks; delivery within 48 hours to 95% of retailers.\n\n**Behavioural aspects.** Targets that are too easy reduce effort; too hard demotivate. Participation improves acceptance, but beware **budgetary slack** (managers understating revenue or overstating costs).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Using budgets for control and decision-making",
+      "content": "**Budgetary control** compares actual results with budget and investigates **variances**.\n\n**Flexible budgets** adjust the budget to the **actual activity level** so that variances reflect efficiency and price rather than volume. For example, if budgeted variable cost is Rs. 50 per unit and 110,000 units are produced instead of 100,000, the flexed variable cost is 110,000 × Rs. 50 = **Rs. 5,500,000**.\n\n**Decision support with budgets**\n\n- **What-if analysis** – testing changes in price, volume or cost.\n- **Scenario budgets** – best, base and worst cases.\n- **Evaluating proposals** – comparing budgets before and after a change (old Spring 2024 required a budgeted P&L before and after the financial controller's suggestions; old Spring 2025 required a budgeted P&L for a new theme park).\n\n**Technology in budgeting**\n\n- Spreadsheets with linked schedules reduce errors and allow rapid recalculation.\n- ERP systems integrate actual data for real-time comparison.\n- Data analytics and dashboards highlight trends and exceptions.\n\n**Worked mini-case.** A company's budget assumes sales of 200,000 units at Rs. 500, variable cost Rs. 300 and fixed costs Rs. 25 million. Budgeted profit = 200,000 × (Rs. 500 − Rs. 300) − Rs. 25,000,000 = Rs. 40,000,000 − Rs. 25,000,000 = **Rs. 15,000,000**. A proposal to cut price to Rs. 470 is expected to raise volume to 240,000 units: profit = 240,000 × Rs. 170 − Rs. 25,000,000 = Rs. 40,800,000 − Rs. 25,000,000 = **Rs. 15,800,000** – a small improvement, but management should consider capacity and risk before accepting.",
+      "source_ids": [
+        "R1",
+        "R11"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Budget",
+      "definition": "Quantified plan for a future period."
+    },
+    {
+      "term": "Principal budget factor",
+      "definition": "Factor limiting activity, determining the first budget prepared."
+    },
+    {
+      "term": "Limiting factor",
+      "definition": "Scarce resource restricting output."
+    },
+    {
+      "term": "Contribution per limiting factor",
+      "definition": "Contribution earned per unit of the scarce resource; used for ranking."
+    },
+    {
+      "term": "Absorption costing",
+      "definition": "Costing that includes fixed production overhead in product cost."
+    },
+    {
+      "term": "Flexible budget",
+      "definition": "Budget adjusted to actual activity levels."
+    },
+    {
+      "term": "Linear regression",
+      "definition": "Statistical method estimating y = a + bx by least squares."
+    },
+    {
+      "term": "Coefficient of determination",
+      "definition": "R²; proportion of variation in y explained by x."
+    },
+    {
+      "term": "Budgetary slack",
+      "definition": "Deliberate understatement of revenue or overstatement of costs in budgets."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Ranking with limiting factor",
+      "content": "Contribution per unit ÷ limiting factor per unit",
+      "when_to_use": "Scarce resources."
+    },
+    {
+      "name": "Regression slope",
+      "content": "b = (nΣxy − ΣxΣy) ÷ (nΣx² − (Σx)²)",
+      "when_to_use": "Forecasting."
+    },
+    {
+      "name": "Regression intercept",
+      "content": "a = (Σy − bΣx) ÷ n",
+      "when_to_use": "Forecasting."
+    },
+    {
+      "name": "Over/under absorption",
+      "content": "Absorbed overhead − actual (budgeted) overhead",
+      "when_to_use": "Absorption costing budgets."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Product X: contribution Rs. 90, 3 labour hours; Product Y: contribution Rs. 80, 2 labour hours. Labour is limited. Rank the products.",
+      "solution_steps": [
+        "X: Rs. 90 ÷ 3 = Rs. 30 per labour hour.",
+        "Y: Rs. 80 ÷ 2 = Rs. 40 per labour hour.",
+        "Rank Y first, then X."
+      ],
+      "final_answer": "Y ranks first (Rs. 40 per hour).",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Using the regression line y = 8.4 + 3.2x (y in Rs. million), forecast revenue for 7 campaigns and explain one limitation.",
+      "solution_steps": [
+        "y = 8.4 + 3.2 × 7 = 8.4 + 22.4 = Rs. 30.8 million.",
+        "Limitation: 7 campaigns is outside the observed data range (1 to 5), so extrapolation may be unreliable."
+      ],
+      "final_answer": "Forecast Rs. 30.8 million; extrapolation risk.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Machine hours available 60,000. Oat Crunch: contribution Rs. 40 per unit, 0.2 hours, demand 150,000; Fruit Flakes: contribution Rs. 30 per unit, 0.125 hours, demand 260,000. Fixed costs Rs. 9,000,000. Determine the optimal plan and profit.",
+      "solution_steps": [
+        "Hours needed: Oat Crunch 150,000 × 0.2 = 30,000 hours; Fruit Flakes 260,000 × 0.125 = 32,500 hours; total 62,500 > 60,000 – limiting.",
+        "Per hour: Oat Crunch Rs. 40 ÷ 0.2 = Rs. 200; Fruit Flakes Rs. 30 ÷ 0.125 = Rs. 240 – Fruit Flakes ranks first.",
+        "Make 260,000 Fruit Flakes (32,500 hours); remaining 27,500 hours ÷ 0.2 = 137,500 units of Oat Crunch.",
+        "Contribution = 260,000 × Rs. 30 + 137,500 × Rs. 40 = Rs. 7,800,000 + Rs. 5,500,000 = Rs. 13,300,000.",
+        "Profit = Rs. 13,300,000 − Rs. 9,000,000 = Rs. 4,300,000."
+      ],
+      "final_answer": "Make 260,000 Fruit Flakes and 137,500 Oat Crunch; profit Rs. 4,300,000.",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Budgeting on forecast demand when a resource is limited.",
+      "correct_way": "Check resource requirements against availability first."
+    },
+    {
+      "mistake": "Ranking products by contribution per unit.",
+      "correct_way": "Rank by contribution per unit of the limiting factor."
+    },
+    {
+      "mistake": "Omitting normal losses or defective units from cost.",
+      "correct_way": "Include them in production cost."
+    },
+    {
+      "mistake": "Applying price increases to all sales when they apply only to some.",
+      "correct_way": "Follow the scenario's conditions."
+    },
+    {
+      "mistake": "Extrapolating regression far beyond the data.",
+      "correct_way": "Note the limitation and use forecasts with caution."
+    }
+  ],
+  "exam_tips": [
+    "Start every budget question by identifying the limiting factor.",
+    "Present unit, price and cost workings clearly.",
+    "Show regression sums in a table before calculating a and b.",
+    "Link targets to external and internal analysis."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "With a single limiting factor, products should be ranked by contribution per:",
+      "options": [
+        "Unit of the limiting factor",
+        "Unit of product",
+        "Rupee of sales",
+        "Unit of fixed cost"
+      ],
+      "answer": 0,
+      "explanation": "Rule.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The factor that limits activity and is budgeted first is the:",
+      "options": [
+        "Fixed overhead",
+        "Principal budget factor",
+        "Cash balance",
+        "Variance"
+      ],
+      "answer": 1,
+      "explanation": "Definition.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A budget built by justifying every activity from scratch is:",
+      "options": [
+        "Incremental",
+        "Rolling",
+        "Zero-based",
+        "Flexible"
+      ],
+      "answer": 2,
+      "explanation": "ZBB.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A budget adjusted to actual output is a:",
+      "options": [
+        "Fixed budget",
+        "Master budget",
+        "Cash budget",
+        "Flexible budget"
+      ],
+      "answer": 3,
+      "explanation": "Flexible.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Contribution Rs. 60, 4 machine hours. Contribution per hour is:",
+      "options": [
+        "Rs. 15",
+        "Rs. 240",
+        "Rs. 64",
+        "Rs. 56"
+      ],
+      "answer": 0,
+      "explanation": "60 ÷ 4.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "R² of 0.81 means:",
+      "options": [
+        "81% of y is profit",
+        "81% of variation in y is explained by x",
+        "The slope is 0.81",
+        "Forecast error is 81%"
+      ],
+      "answer": 1,
+      "explanation": "Interpretation.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Fixed overhead absorbed exceeds actual overhead. The difference is:",
+      "options": [
+        "Under-absorption",
+        "A variable cost",
+        "Over-absorption",
+        "A sales variance"
+      ],
+      "answer": 2,
+      "explanation": "Definition.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A target of 'increase sales' without numbers or timing is not:",
+      "options": [
+        "Relevant",
+        "Financial",
+        "Budgeted",
+        "SMART"
+      ],
+      "answer": 3,
+      "explanation": "Measurable/time-bound.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Σx 10, Σy 50, n 5, b 2. The intercept a is:",
+      "options": [
+        "6",
+        "10",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "(50 − 20) ÷ 5.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Machine hours needed 72,000 vs 66,000 available. The budget should be based on:",
+      "options": [
+        "Marketing forecast units",
+        "Optimal units within capacity",
+        "Last year's units",
+        "Maximum demand"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Managers understating revenue in their budgets create:",
+      "options": [
+        "Flexible budgets",
+        "Zero-based budgets",
+        "Budgetary slack",
+        "Rolling forecasts"
+      ],
+      "answer": 2,
+      "explanation": "Behavioural.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Budget: 200,000 units × Rs. 200 contribution, fixed costs Rs. 30m. Budgeted profit:",
+      "options": [
+        "Rs. 40,000,000",
+        "Rs. 30,000,000",
+        "Rs. 70,000,000",
+        "Rs. 10,000,000"
+      ],
+      "answer": 3,
+      "explanation": "40m − 30m.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain four purposes of budgeting.",
+      "model_answer": "1. Planning future activities and resources.\n2. Coordinating departments.\n3. Control by comparing actual results with budget.\n4. Motivation and performance evaluation through targets.",
+      "marking_points": [
+        {
+          "point": "Planning",
+          "marks": 1
+        },
+        {
+          "point": "Coordination",
+          "marks": 1
+        },
+        {
+          "point": "Control",
+          "marks": 1
+        },
+        {
+          "point": "Motivation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Labour hours available 40,000. Product P: contribution Rs. 100, 4 hours, demand 6,000. Product Q: contribution Rs. 75, 2.5 hours, demand 8,000. Fixed costs Rs. 500,000. Find the optimal plan and profit.",
+      "model_answer": "1. Hours needed: P 24,000; Q 20,000; total 44,000 > 40,000.\n2. Per hour: P Rs. 25; Q Rs. 30 – Q ranks first.\n3. Make 8,000 Q using 20,000 hours.\n4. Remaining 20,000 hours ÷ 4 = 5,000 units of P.\n5. Contribution = 8,000 × Rs. 75 + 5,000 × Rs. 100 = Rs. 600,000 + Rs. 500,000 = **Rs. 1,100,000**.\n6. Profit = Rs. 1,100,000 − Rs. 500,000 = **Rs. 600,000**.",
+      "marking_points": [
+        {
+          "point": "Limiting check",
+          "marks": 1
+        },
+        {
+          "point": "Ranking",
+          "marks": 1
+        },
+        {
+          "point": "Q units",
+          "marks": 1
+        },
+        {
+          "point": "P units",
+          "marks": 1
+        },
+        {
+          "point": "Contribution",
+          "marks": 1
+        },
+        {
+          "point": "Profit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Data on advertising (x, Rs. million) and sales (y, Rs. million): (2, 30), (3, 36), (5, 44), (6, 50). Compute the regression line and forecast sales for advertising of Rs. 4 million.",
+      "model_answer": "1. n is 4; Σx is 16; Σy is 160; Σxy is 60 + 108 + 220 + 300, i.e. 688; Σx² is 4 + 9 + 25 + 36, i.e. 74.\n2. b = (4 × 688 − 16 × 160) ÷ (4 × 74 − 256) = (2,752 − 2,560) ÷ (296 − 256).\n3. b = 192 ÷ 40 = **4.8**.\n4. a = (160 − 4.8 × 16) ÷ 4 = (160 − 76.8) ÷ 4 = **20.8**.\n5. Line: y = 20.8 + 4.8x.\n6. Forecast: 20.8 + 4.8 × 4 = **Rs. 40 million**.",
+      "marking_points": [
+        {
+          "point": "Sums",
+          "marks": 1
+        },
+        {
+          "point": "b formula",
+          "marks": 1
+        },
+        {
+          "point": "b",
+          "marks": 1
+        },
+        {
+          "point": "a",
+          "marks": 1
+        },
+        {
+          "point": "Line",
+          "marks": 1
+        },
+        {
+          "point": "Forecast",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What if there are two limiting factors?",
+    "Should I use absorption or marginal costing in budget questions?",
+    "How do I treat under-absorbed overhead in a budgeted P&L?",
+    "What is the difference between a forecast and a budget?",
+    "How accurate is regression for sales forecasting?",
+    "What is a rolling budget?",
+    "How do contracted minimum labour hours affect the budget?",
+    "Can technology replace budget judgement?",
+    "What makes a target SMART?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7",
+      "marks": 14,
+      "what_was_tested": "Budgeted absorption costing P&L with machine hours as limiting factor and optimal mix (Q7 pass rate 36%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q8",
+      "marks": 15,
+      "what_was_tested": "Budgeted P&L for the first year of a theme park (Q8 pass rate 33%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6",
+      "marks": 13,
+      "what_was_tested": "Budgeted P&L before and after controller's suggestions; normal defective units (Q6 pass rate 50%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q5(a)",
+      "marks": 4,
+      "what_was_tested": "Regression significance and meaning of R² (Q5 pass rate 17%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q5(b)",
+      "marks": 2,
+      "what_was_tested": "Revenue forecast using regression (Q5 pass rate 17%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q7",
+      "marks": 12,
+      "what_was_tested": "Budgeted P&L with machine hours, external purchase and contracted labour",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q9(a)",
+      "marks": 2,
+      "what_was_tested": "Type of hypothesis test (Q9 pass rate 38%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q9(b)",
+      "marks": 7,
+      "what_was_tested": "Conclusion from a hypothesis test at 10% significance (Q9 pass rate 38%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Hypothesis testing is covered briefly because it was examined in the old CAF-6 course; the CAF 7 syllabus refers generally to quantitative techniques.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

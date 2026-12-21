@@ -1,0 +1,649 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T20",
+  "order": 20,
+  "section": "C",
+  "title": "Economic order quantity",
+  "standards": [
+    "EOQ"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "C.f.1 (P2/T2): Calculate EOQ"
+  ],
+  "summary": "This chapter covers the economic order quantity: ordering and holding costs, relevant and irrelevant costs, the EOQ formula and total costs, adjusting demand for yield and losses, sensitivity to cost changes, quantity discounts, assumptions and limitations, and comparing EOQ with current policy.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Inventory costs and the EOQ idea",
+      "content": "Holding inventory involves two groups of costs that move in opposite directions as the order size changes. The syllabus requires students to **calculate EOQ** (C.f.1).\n\n**Ordering costs** (per order): purchasing staff time per order, delivery charges per consignment, inspection of each delivery, transport charges fixed per trip. **More orders → higher ordering cost.**\n\n**Holding (carrying) costs** (per unit per year): financing cost (interest or opportunity cost on money tied up), insurance, deterioration and obsolescence, variable storage costs. **Larger orders → higher average inventory → higher holding cost.**\n\n**Costs that are NOT relevant to EOQ**\n\n- **Fixed** costs that do not change with order size or number of orders (warehouse rent on a fixed lease, salaries of permanent store staff).\n- The **purchase price** itself (unless there are quantity discounts).\n- **Variable transport costs per kg** (they depend on total quantity, not on the number of orders).\n\n**Economic order quantity (EOQ)** is the order size that minimises the total of ordering and holding costs:\n\n**EOQ = √(2 × Co × D ÷ Ch)**\n\n- Co = cost per order;\n- D = annual demand (units);\n- Ch = holding cost per unit per year.\n\nAt the EOQ, **annual ordering cost = annual holding cost**.\n\n**Average inventory** = EOQ ÷ 2 (plus any safety stock).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Calculating EOQ and total costs",
+      "content": "**Example:** annual demand 40,000 units; cost per order Rs. 5,000; holding cost Rs. 100 per unit a year.\n\n- EOQ = √(2 × Rs. 5,000 × 40,000 units ÷ Rs. 100) = √4,000,000 = **2,000 units**.\n- Number of orders = 40,000 units ÷ 2,000 units = **20 orders**.\n- Annual ordering cost = 20 orders × Rs. 5,000 = **Rs. 100,000**.\n- Annual holding cost = (2,000 units ÷ 2) × Rs. 100 = **Rs. 100,000**.\n- Total relevant cost = **Rs. 200,000**.\n\n**Examiners' comments**\n\n- **Spring 2025 Q4 (7 marks, 62% pass):** total ordering and holding costs were put into the formula instead of cost **per order** and **per unit**; annual warehouse rent and the purchase price were wrongly included; inflation was applied to insurance and rent per unit that were not inflation-linked.\n- **Autumn 2024 Q3 (5 marks, 56% pass):** incorrect formulae for ordering costs; the revised insurance cost was **added** to existing total holding costs instead of replacing the old figure; holding cost per unit was wrong.\n\n**Building Co and Ch carefully**\n\n- Co: add every cost incurred **once per order** (clerical cost, delivery charge per consignment, inspection per delivery).\n- Ch: add every cost per unit held per year (financing = interest rate × purchase price; insurance per unit; variable storage per unit).\n- Convert monthly or quarterly rates to **annual**.",
+      "source_ids": [
+        "R10",
+        "R8"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Demand adjustments and sensitivity",
+      "content": "**Annual demand (D)** must reflect what is actually **purchased**:\n\n- If material is used in production at so many kg per unit, D = units × kg per unit.\n- If there is **process yield** or **transit loss**, gross up: D = net requirement ÷ yield.\n- If demand is given monthly, multiply by 12.\n\n**Examiners' comments**\n\n- **Spring 2026 Q2 (6 marks, 83% pass):** demand was not grossed up for the **90% yield**; financing cost was applied to the wrong price; **fixed storage** charges were included in holding costs; variable transport per kg was put in ordering costs; delivery charges per consignment were left out of ordering costs.\n- **Autumn 2022 Q5 (10 marks, 69% pass):** transit loss was ignored in annual requirement (or applied to the order size); purchase cost was computed on order size instead of annual requirement; **safety stock** was left out of holding cost.\n\n**Sensitivity of EOQ.** Because EOQ depends on a square root, it changes less than proportionately:\n\n- If Co rises by 21%, EOQ rises by √1.21 − 1 = **10%**.\n- If D doubles, EOQ rises by √2 − 1 = **41.4%**.\n- If Ch rises by 44%, EOQ falls to EOQ ÷ √1.44 = **EOQ ÷ 1.2** (a 16.7% fall).\n\n**Autumn 2026 Q1(i)** (one of the two weakest MCQs) tested the change in EOQ when costs change by stated percentages. Total cost around the EOQ is also fairly flat, so small deviations from the EOQ cost little.",
+      "source_ids": [
+        "R12",
+        "R4",
+        "R14"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Quantity discounts",
+      "content": "Suppliers often offer lower prices for larger orders. The EOQ formula ignores price, so with discounts compare **total annual cost** including purchase cost.\n\n**Steps**\n\n1. Calculate EOQ at the normal price and its total cost: purchase + ordering + holding.\n2. For each discount threshold above EOQ, calculate total cost **at the threshold quantity** (the minimum order to get the discount).\n3. If holding cost depends on price (for example a percentage financing cost), recalculate Ch at the discounted price.\n4. Choose the quantity with the **lowest total cost**.\n\n**Example:** D = 40,000 units; Co = Rs. 5,000; price Rs. 500; Ch = 20% of price. Discounts: 2% for orders of 5,000 units or more; 3% for 10,000 units or more.\n\n| Order size | Purchase | Ordering | Holding | Total |\n|---|---|---|---|---|\n| 2,000 (EOQ) | Rs. 20,000,000 | Rs. 100,000 | Rs. 100,000 | **Rs. 20,200,000** |\n| 5,000 (price Rs. 490; Ch Rs. 98) | Rs. 19,600,000 | Rs. 40,000 | Rs. 245,000 | **Rs. 19,885,000** |\n| 10,000 (price Rs. 485; Ch Rs. 97) | Rs. 19,400,000 | Rs. 20,000 | Rs. 485,000 | **Rs. 19,905,000** |\n\nBest: order **5,000 units**.\n\n**Autumn 2023 Q3 (8 marks, 54% pass):** annual demand was calculated wrongly; holding cost was based on **order quantity** instead of average inventory; the existing EOQ cost was not calculated for comparison; order quantity was used instead of annual demand when comparing total costs.",
+      "source_ids": [
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Assumptions and limitations of EOQ",
+      "content": "**Assumptions**\n\n- Demand is **known and constant** through the year.\n- Lead time is known and constant (or zero), so new stock arrives exactly when inventory reaches zero (or safety stock).\n- Ordering cost per order and holding cost per unit are **constant**.\n- Purchase price is constant (no discounts) unless analysed separately.\n- No stock-outs.\n- The whole order arrives at once.\n\n**Limitations**\n\n- Demand and lead times vary in practice, requiring **safety stock** (T21).\n- Costs are hard to estimate, especially opportunity costs of capital.\n- Supplier constraints (minimum order sizes, pack sizes, delivery schedules) may override EOQ.\n- Just-in-time (JIT) approaches aim to cut ordering costs so far that very small, frequent deliveries are economic.\n- Storage capacity limits may cap order size.\n\n**Whether to adopt EOQ.** Compare total annual cost of the **current** ordering policy with the total under EOQ (Autumn 2022 Q5 asked this). Include safety stock holding cost under both if it applies.\n\n**JIT link.** If ordering costs can be cut sharply (electronic ordering, long-term supplier agreements, no inspection of trusted deliveries), the EOQ falls, supporting smaller, more frequent deliveries.\n\n**EOQ and inflation.** If costs are expected to rise, use **next year's** cost estimates; apply inflation only to costs that are actually linked to it (Spring 2025 Q4).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique",
+      "content": "**Layout**\n\n| Step | Working |\n|---|---|\n| 1 | Annual demand: units × kg per unit, grossed up for yield or losses |\n| 2 | Cost per order: list each per-order cost |\n| 3 | Holding cost per unit per year: financing (rate × price), insurance, variable storage |\n| 4 | Exclude fixed costs and per-kg transport from Co and Ch |\n| 5 | EOQ = √(2 Co D ÷ Ch) |\n| 6 | Number of orders, ordering cost, holding cost, total |\n| 7 | Compare with current policy or discount options if required |\n\n**Autumn 2020 Q2** (comment-only) required EOQ with consumption per unit of product, excluding a fixed warehouse cost, and converting a monthly finance cost to an annual rate.\n\n**Rounding.** Round EOQ sensibly (to whole units, or to the supplier's pack size if stated). When comparing policies, use the actual order size adopted.\n\n**Checks**\n\n- Ordering cost = holding cost at EOQ (a quick check on arithmetic).\n- Units consistent: kg with Rs. per kg; annual with annual.\n\n**Interpreting the result.** If the current order size is far from the EOQ, explain which cost dominates: very large orders mean heavy holding costs; very small orders mean many orders and high ordering costs. Because the total-cost curve is flat near the EOQ, a convenient round order size close to it is usually acceptable.\n\n**MCQ angles:** basic EOQ; number of orders; effect of a % change in costs or demand; which cost to exclude; total cost at EOQ; discount comparison.",
+      "source_ids": [
+        "R12",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Economic order quantity",
+      "definition": "The order size that minimises total annual ordering and holding costs."
+    },
+    {
+      "term": "Ordering cost",
+      "definition": "A cost incurred each time an order is placed or received."
+    },
+    {
+      "term": "Holding cost",
+      "definition": "The cost of keeping one unit of inventory for a year."
+    },
+    {
+      "term": "Average inventory",
+      "definition": "Half the order quantity, plus any safety stock."
+    },
+    {
+      "term": "Quantity discount",
+      "definition": "A lower unit price offered for orders above a set size."
+    },
+    {
+      "term": "Lead time",
+      "definition": "The time between placing an order and receiving it."
+    },
+    {
+      "term": "Annual demand",
+      "definition": "The total quantity to be purchased in a year."
+    },
+    {
+      "term": "Just-in-time",
+      "definition": "An approach that aims to receive goods only as they are needed."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "EOQ",
+      "content": "EOQ = √(2 × Co × D ÷ Ch)",
+      "when_to_use": "Basic EOQ."
+    },
+    {
+      "name": "Annual costs",
+      "content": "Ordering cost = (D ÷ Q) × Co\nHolding cost = (Q ÷ 2) × Ch (+ safety stock × Ch)",
+      "when_to_use": "Total cost at any order size."
+    },
+    {
+      "name": "Total cost with discounts",
+      "content": "Total = D × Price + (D ÷ Q) × Co + (Q ÷ 2) × Ch",
+      "when_to_use": "Quantity discounts."
+    },
+    {
+      "name": "Sensitivity",
+      "content": "New EOQ = Old EOQ × √(Co factor × D factor ÷ Ch factor)",
+      "when_to_use": "Effect of percentage changes."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Javed Hardware Limited buys 40,000 units of a lock each year. Each order costs Rs. 5,000 to place and receive. Holding cost is Rs. 100 per lock per year.\nCalculate the EOQ, the number of orders and the total annual ordering and holding cost.",
+      "solution_steps": [
+        "EOQ = √(2 × Rs. 5,000 × 40,000 units ÷ Rs. 100) = √4,000,000 = 2,000 units.",
+        "Number of orders = 40,000 units ÷ 2,000 units = 20 orders a year.",
+        "Ordering cost = 20 orders × Rs. 5,000 = Rs. 100,000.",
+        "Holding cost = 2,000 units ÷ 2 × Rs. 100 = Rs. 100,000.",
+        "Total = Rs. 200,000 (ordering equals holding at the EOQ ✓)."
+      ],
+      "final_answer": "EOQ 2,000 units; 20 orders; total cost Rs. 200,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Mansoor Plastics Limited needs 60,000 kg of resin a year. Per order: administration Rs. 2,000 and quality inspection Rs. 4,000. Per kg per year: financing at 15% of the Rs. 400 price, insurance Rs. 12 and deterioration Rs. 8. The warehouse is leased for a fixed Rs. 1,200,000 a year.\n(a) Calculate the EOQ.\n(b) If ordering costs rise by 21% and holding cost stays the same, what is the new EOQ?",
+      "solution_steps": [
+        "Co = Rs. 2,000 + Rs. 4,000 = Rs. 6,000 per order.",
+        "Ch = 15% × Rs. 400 + Rs. 12 + Rs. 8 = Rs. 60 + Rs. 20 = Rs. 80 per kg per year (the fixed lease is excluded).",
+        "(a) EOQ = √(2 × Rs. 6,000 × 60,000 kg ÷ Rs. 80) = √9,000,000 = 3,000 kg.",
+        "Check: orders = 60,000 kg ÷ 3,000 kg = 20 orders; ordering = 20 orders × Rs. 6,000 = Rs. 120,000; holding = 1,500 kg × Rs. 80 = Rs. 120,000 ✓.",
+        "(b) New EOQ = 3,000 kg × √1.21 = 3,000 kg × 1.1 = 3,300 kg (a 10% rise)."
+      ],
+      "final_answer": "EOQ 3,000 kg; after a 21% rise in ordering costs, 3,300 kg.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Javed Hardware (E1) is offered discounts on the Rs. 500 list price: 2% for orders of at least 5,000 units and 3% for at least 10,000 units. Holding cost is 20% of the price paid per unit a year (Rs. 100 at list price); Co is Rs. 5,000.\nWhich order size should be chosen?",
+      "solution_steps": [
+        "At EOQ 2,000 units (list price): purchase 40,000 units × Rs. 500 = Rs. 20,000,000; ordering Rs. 100,000; holding Rs. 100,000; total Rs. 20,200,000.",
+        "At 5,000 units: price Rs. 490; Ch = 20% × Rs. 490 = Rs. 98; purchase 40,000 units × Rs. 490 = Rs. 19,600,000; ordering 8 orders × Rs. 5,000 = Rs. 40,000; holding 2,500 units × Rs. 98 = Rs. 245,000; total Rs. 19,885,000.",
+        "At 10,000 units: price Rs. 485; Ch = Rs. 97; purchase Rs. 19,400,000; ordering 4 orders × Rs. 5,000 = Rs. 20,000; holding 5,000 units × Rs. 97 = Rs. 485,000; total Rs. 19,905,000.",
+        "Lowest total cost: order 5,000 units, saving Rs. 20,200,000 − Rs. 19,885,000 = Rs. 315,000 a year compared with the EOQ.",
+        "Practical checks: storage space for 5,000 units and the risk of obsolescence."
+      ],
+      "final_answer": "Order 5,000 units (total Rs. 19,885,000).",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Putting total annual ordering or holding costs into the formula.",
+      "correct_way": "Use cost per order and holding cost per unit per year."
+    },
+    {
+      "mistake": "Including fixed warehouse rent or the purchase price in EOQ.",
+      "correct_way": "Exclude costs that do not vary with order size or number of orders."
+    },
+    {
+      "mistake": "Treating variable transport per kg as an ordering cost.",
+      "correct_way": "Per-kg costs depend on total quantity, not on orders."
+    },
+    {
+      "mistake": "Forgetting to gross up demand for yield or losses.",
+      "correct_way": "D = net requirement ÷ yield."
+    },
+    {
+      "mistake": "Basing holding cost on the full order quantity.",
+      "correct_way": "Average inventory = Q ÷ 2 (+ safety stock)."
+    },
+    {
+      "mistake": "Ignoring the purchase price when discounts exist.",
+      "correct_way": "Compare total cost including purchases."
+    }
+  ],
+  "exam_tips": [
+    "List Co and Ch items separately with a note on exclusions.",
+    "Check that ordering cost equals holding cost at EOQ.",
+    "For discounts, evaluate each threshold quantity.",
+    "Use square-root factors for percentage changes."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which cost is a holding cost?",
+      "options": [
+        "Clerical cost per order",
+        "Inspection per delivery",
+        "Interest on inventory value",
+        "Delivery charge per order"
+      ],
+      "answer": 2,
+      "explanation": "Financing the value tied up in inventory is a holding cost.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "D = 16,200 units; Co = Rs. 4,000; Ch = Rs. 160. The EOQ is:",
+      "options": [
+        "900 units",
+        "1,200 units",
+        "1,500 units",
+        "600 units"
+      ],
+      "answer": 0,
+      "explanation": "√(2 × 4,000 × 16,200 ÷ 160) = √810,000 = 900 units.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "At the EOQ:",
+      "options": [
+        "Holding cost is zero",
+        "Ordering cost exceeds holding cost",
+        "Purchase cost is minimised",
+        "Ordering cost equals holding cost"
+      ],
+      "answer": 3,
+      "explanation": "Total ordering and holding costs are minimised where the two are equal.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which cost should be excluded from EOQ?",
+      "options": [
+        "Insurance per unit held",
+        "Fixed warehouse lease rent",
+        "Ordering clerk cost per order",
+        "Deterioration per unit held"
+      ],
+      "answer": 1,
+      "explanation": "A fixed lease does not change with order size or orders.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Ordering cost rises by 44% and other factors are unchanged. The EOQ:",
+      "options": [
+        "Rises by 44%",
+        "Rises by 12%",
+        "Rises by 20%",
+        "Falls by 20%"
+      ],
+      "answer": 2,
+      "explanation": "√1.44 = 1.2, so EOQ rises by 20%.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Production needs 27,000 kg of good material; yield is 90%. Annual demand for EOQ is:",
+      "options": [
+        "30,000 kg",
+        "24,300 kg",
+        "27,000 kg",
+        "29,700 kg"
+      ],
+      "answer": 0,
+      "explanation": "27,000 kg ÷ 0.9 = 30,000 kg.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Price Rs. 600; financing 12% a year; insurance Rs. 8 per unit; storage Rs. 20 per unit. Ch is:",
+      "options": [
+        "Rs. 72 per unit",
+        "Rs. 92 per unit",
+        "Rs. 28 per unit",
+        "Rs. 100 per unit"
+      ],
+      "answer": 3,
+      "explanation": "Financing = 12% × Rs. 600 = Rs. 72; Ch = Rs. 72 + Rs. 8 + Rs. 20 = Rs. 100.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "EOQ 2,500 units; D 50,000 units; Co Rs. 3,000. Annual ordering cost is:",
+      "options": [
+        "Rs. 150,000",
+        "Rs. 60,000",
+        "Rs. 75,000",
+        "Rs. 120,000"
+      ],
+      "answer": 1,
+      "explanation": "20 orders × Rs. 3,000 = Rs. 60,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which is an assumption of the EOQ model?",
+      "options": [
+        "Demand is constant and known",
+        "Lead times vary widely",
+        "Discounts are always taken",
+        "Stock-outs are frequent"
+      ],
+      "answer": 0,
+      "explanation": "EOQ assumes constant, known demand.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "D 20,000 units; Co Rs. 2,000; Ch Rs. 50; price Rs. 300. A 1% discount applies at 2,000 units (Ch unchanged). Total cost at 2,000 units is:",
+      "options": [
+        "Rs. 6,000,000",
+        "Rs. 6,040,000",
+        "Rs. 5,940,000",
+        "Rs. 6,010,000"
+      ],
+      "answer": 3,
+      "explanation": "Purchase 20,000 × Rs. 297 = Rs. 5,940,000 + ordering 10 × Rs. 2,000 = Rs. 20,000 + holding 1,000 × Rs. 50 = Rs. 50,000 → Rs. 6,010,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Demand doubles and holding cost per unit doubles. The EOQ:",
+      "options": [
+        "Doubles",
+        "Halves",
+        "Is unchanged",
+        "Rises by 41%"
+      ],
+      "answer": 2,
+      "explanation": "√(2 ÷ 2) = 1, so EOQ is unchanged.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Safety stock of 500 units with Ch Rs. 80 adds to annual holding cost:",
+      "options": [
+        "Rs. 20,000",
+        "Rs. 40,000",
+        "Rs. 80,000",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "explanation": "Safety stock is held all year: 500 units × Rs. 80 = Rs. 40,000.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State five assumptions of the EOQ model.",
+      "model_answer": "1. Annual **demand** is known and constant.\n2. **Lead time** is known and constant, so stock arrives as inventory runs out.\n3. **Ordering cost** per order is constant.\n4. **Holding cost** per unit per year is constant.\n5. **Purchase price** is constant (no quantity discounts) and no stock-outs occur.",
+      "marking_points": [
+        {
+          "point": "Demand",
+          "marks": 1
+        },
+        {
+          "point": "Lead time",
+          "marks": 1
+        },
+        {
+          "point": "Ordering cost",
+          "marks": 1
+        },
+        {
+          "point": "Holding cost",
+          "marks": 1
+        },
+        {
+          "point": "Price/no stock-outs",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Farhan Foods Limited makes 24,000 jars of jam a month, each using 0.5 kg of fruit pulp. Pulp costs Rs. 250 per kg. Per order: purchase officer's time Rs. 1,500 and a laboratory test of each consignment Rs. 3,500. Per kg per year: financing 12% of price and refrigeration Rs. 10. The cold store's rent is fixed at Rs. 2,000,000 a year. Pulp is currently ordered in lots of 24,000 kg.\nCalculate the EOQ and the annual saving compared with the current policy.",
+      "model_answer": "1. Annual demand = 24,000 jars × 12 months × 0.5 kg = **144,000 kg**.\n2. Co = Rs. 1,500 + Rs. 3,500 = **Rs. 5,000** per order.\n3. Ch = 12% × Rs. 250 + Rs. 10 = **Rs. 40** per kg per year (fixed rent excluded).\n4. EOQ = √(2 × Rs. 5,000 × 144,000 kg ÷ Rs. 40) = √36,000,000 = **6,000 kg**.\n5. Cost at EOQ: ordering 24 orders × Rs. 5,000 = Rs. 120,000; holding 3,000 kg × Rs. 40 = Rs. 120,000; total **Rs. 240,000**.\n6. Current: orders = 144,000 kg ÷ 24,000 kg = 6 orders; ordering 6 orders × Rs. 5,000 = **Rs. 30,000**.\n7. Current holding = 12,000 kg × Rs. 40 = **Rs. 480,000**; total **Rs. 510,000**.\n8. Annual saving = Rs. 510,000 − Rs. 240,000 = **Rs. 270,000**.",
+      "marking_points": [
+        {
+          "point": "Demand",
+          "marks": 1
+        },
+        {
+          "point": "Co",
+          "marks": 1
+        },
+        {
+          "point": "Ch",
+          "marks": 1
+        },
+        {
+          "point": "EOQ",
+          "marks": 1
+        },
+        {
+          "point": "EOQ cost",
+          "marks": 1
+        },
+        {
+          "point": "Current ordering",
+          "marks": 1
+        },
+        {
+          "point": "Current holding",
+          "marks": 1
+        },
+        {
+          "point": "Saving",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Kashan Traders Limited buys 12,000 units a year at Rs. 2,000 each. Co is Rs. 6,000; holding cost is 15% of the price paid per unit a year. The supplier offers 2.5% off for orders of at least 2,000 units.\nShould the discount be accepted?",
+      "model_answer": "1. Ch at list price = 15% × Rs. 2,000 = **Rs. 300**; EOQ = √(2 × Rs. 6,000 × 12,000 ÷ Rs. 300) = √480,000 = **693 units**.\n2. Cost at EOQ: purchase Rs. 24,000,000; ordering 12,000 ÷ 693 × Rs. 6,000 = Rs. 103,923; holding 693 ÷ 2 × Rs. 300 = Rs. 103,923; total **Rs. 24,207,846**.\n3. Discount price = Rs. 1,950; Ch = 15% × Rs. 1,950 = **Rs. 292.50**.\n4. At 2,000 units: purchase 12,000 × Rs. 1,950 = Rs. 23,400,000; ordering 6 × Rs. 6,000 = Rs. 36,000; holding 1,000 × Rs. 292.50 = Rs. 292,500; total **Rs. 23,728,500**.\n5. Saving = Rs. 24,207,846 − Rs. 23,728,500 = **Rs. 479,346** a year.\n6. Accept the discount, subject to storage capacity and obsolescence risk.",
+      "marking_points": [
+        {
+          "point": "EOQ",
+          "marks": 1
+        },
+        {
+          "point": "EOQ total",
+          "marks": 1
+        },
+        {
+          "point": "Discount Ch",
+          "marks": 1
+        },
+        {
+          "point": "Discount total",
+          "marks": 1
+        },
+        {
+          "point": "Saving",
+          "marks": 1
+        },
+        {
+          "point": "Decision",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What is the EOQ formula?",
+    "Which costs are ordering costs and which are holding costs?",
+    "Why is warehouse rent excluded from EOQ?",
+    "How do I adjust demand for yield or losses?",
+    "How does a change in costs affect EOQ?",
+    "How do I evaluate a quantity discount?",
+    "What are the assumptions of EOQ?",
+    "How do I compare EOQ with the current ordering policy?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: change in EOQ with percentage changes in costs (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2",
+      "marks": 6,
+      "what_was_tested": "EOQ with demand grossed up for 90% yield, financing cost on price, fixed storage excluded and per-consignment delivery charges; 83% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4",
+      "marks": 7,
+      "what_was_tested": "EOQ for the coming year (ordering cost per order, holding per unit, excluding rent and price, inflation); 62% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q3",
+      "marks": 5,
+      "what_was_tested": "Revised EOQ after a material price increase (holding cost components); 56% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Whether to accept quantity discount offers (EOQ with discounts); 54% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q5",
+      "marks": 10,
+      "what_was_tested": "Whether to adopt the EOQ model (transit loss, purchase cost, safety stock in holding cost); 69% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "EOQ with consumption per unit, fixed warehouse cost excluded, monthly versus annual finance cost",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Autumn-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only session (Autumn 2020): marks are null.",
+    "W3 rounds EOQ to whole units for display; costs use the unrounded EOQ.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

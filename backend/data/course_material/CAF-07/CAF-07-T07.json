@@ -1,0 +1,670 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T07",
+  "order": 7,
+  "section": "A",
+  "title": "Ethical decision-making models: Tucker and AAA",
+  "standards": [
+    "Syllabus A.c.1"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "A.c.1 (P2/T2): Analyze a business situation using ethical-decision making models"
+  ],
+  "summary": "This chapter covers ethical decision-making: end-point and rule ethics, Tucker's 5-question model with the distinction between fairness and rightness, the AAA 7-step model, worked applications of both models and exam technique including internal escalation and clear recommendations.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why structured ethical decision-making matters",
+      "content": "Business decisions often involve conflicts between profit, law, stakeholder interests and moral principles. **Ethical decision-making models** give a structured way to analyse such dilemmas and reach a defensible decision. CAF 7 names two models: **Tucker's 5-question model** and the **American Accounting Association (AAA) 7-step model**.\n\n**Two broad ethical perspectives**\n\n- **End-point (consequentialist / teleological) ethics** – an action is judged by its **outcomes**: the right choice produces the greatest good or least harm for those affected.\n- **Rule (deontological) ethics** – an action is judged by whether it follows **duties, rules and principles**, regardless of outcome (for example 'always tell the truth', 'never endanger safety').\n\nOld Spring 2024 examiners reported that students were unaware of these terms and discussed unrelated ethical principles instead.\n\n**Example.** A manager considers hiding a minor product defect to meet a sales target.\n\n- End-point view: weigh the harm to customers and reputation against the benefit of meeting the target – likely harmful overall.\n- Rule view: hiding defects breaches the duty of honesty – wrong regardless of consequences.\n\n**Stakeholders.** Good ethical analysis identifies all affected parties: shareholders, employees, customers, suppliers, regulators, government clients, community and environment.\n\n**Answering style.** Ethical questions are scenario-based (6 to 10 marks). Marks come from **applying each step or question of the model to the facts** and giving a **clear recommendation**. Generic statements earn little.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Tucker's 5-question model",
+      "content": "**Graham Tucker's model** tests a proposed decision with five questions:\n\n| Question | What to consider |\n|---|---|\n| **Is it profitable?** | Short-term and **long-term** financial effect – including penalties, lost contracts, reputational damage |\n| **Is it legal?** | Compliance with laws and regulations |\n| **Is it fair?** | Does it treat **all affected parties equitably** – customers, employees, regulators, competitors, patients? |\n| **Is it right?** | Is it consistent with broader **ethical and moral principles** – honesty, integrity, duty of care? |\n| **Is it sustainable / environmentally sound?** | Long-term effects on society, environment and the organisation's continuity |\n\n**Fairness vs rightness.** Spring 2026, old Autumn 2025 and old Autumn 2022 examiners all noted students giving interchangeable answers. **Fairness** concerns **equitable treatment of stakeholders**; **rightness** concerns **moral principles** such as honesty and responsibility.\n\n**Profitability must look long term.** Spring 2026 examiners criticised answers that treated non-disclosure as profitable because it avoided an immediate loss; over the long term non-disclosure risks penalties, reputational harm and loss of business.\n\n**Conclude.** After all five questions, give a **clear overall recommendation**. Spring 2026, old Autumn 2025 and old Autumn 2023 examiners noted missing recommendations; old Autumn 2024 examiners wanted analysis of implications and sustainability, not just yes/no answers.\n\n**Strength and limitation.** The model is quick and covers commercial and ethical aspects, but questions may conflict (profitable but not right) and it does not rank them – judgement is still required.",
+      "source_ids": [
+        "R1",
+        "R15",
+        "R13"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Applying Tucker's model: worked example",
+      "content": "**Scenario (own).** MediCare Ltd supplies surgical gloves to public hospitals. A quality check shows that one delivered batch has a slightly higher failure rate than the contract specification, though within international minimums. Recalling it would cost Rs. 18 million. The sales director suggests saying nothing.\n\n**Is it profitable?** Short term, silence saves Rs. 18 million. Long term, discovery could bring contract termination, penalties, blacklisting from public tenders and loss of reputation – far exceeding the recall cost. **Not profitable in the long run.**\n\n**Is it legal?** Supplying goods below contract specification breaches the contract; public procurement rules may impose penalties for concealment. **Not legal / high legal risk.**\n\n**Is it fair?** Hospitals and patients rely on the specification; staff may be exposed to higher risk. Competitors who meet specifications are disadvantaged. **Not fair to stakeholders.**\n\n**Is it right?** Concealment breaches honesty, integrity and the duty of care to patients and medical staff. **Not right.**\n\n**Is it sustainable?** Concealment damages trust and the firm's long-term position; a culture of hiding defects is unsustainable. **Not sustainable.**\n\n**Recommendation.** Disclose the non-compliance to the hospitals, offer replacement of the batch, investigate the cause and strengthen quality control. Although disclosure costs Rs. 18 million now, it protects the company's legal position, reputation and future contracts.\n\nNotice the structure: each question is answered using **scenario facts**, and the conclusion follows from the analysis.",
+      "source_ids": [
+        "R1",
+        "R15"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "The AAA 7-step model",
+      "content": "The **American Accounting Association (AAA)** model provides seven steps:\n\n1. **Determine the facts** – what, who, where, when, how; what do we know and not know?\n2. **Define the ethical issue(s)** – identify stakeholders and the conflict (for example profit vs safety).\n3. **Identify the major principles, rules and values** – integrity, objectivity, legal duties, professional standards, organisational values.\n4. **Specify the alternatives** – list all realistic courses of action, including doing nothing and intermediate options.\n5. **Compare norms, principles and values with the alternatives** – which options are consistent with the principles in step 3?\n6. **Assess the consequences** – short-term and long-term, positive and negative, for each option and stakeholder.\n7. **Make the decision** – choose the option that best satisfies principles and consequences.\n\n**Examiners' points**\n\n- Old Spring 2025: students omitted steps (especially alternatives and matching norms) and mixed content between steps, destroying the logical flow.\n- Autumn 2026: the question specified **four of the seven steps** (identify courses of action, match norms and principles, assess consequences, make the decision). Some students applied all seven, wasting time; others gave generic points not placed under each step. **Answer exactly the steps required.**\n- Autumn 2026: the expected recommendation included **reporting internally first** (escalation to the Board) before disclosing to the government client – internal escalation is the normal ethical approach, allowing correction and limiting damage.\n\n**Comparison with Tucker.** AAA is more detailed and process-based, suitable for complex dilemmas; Tucker is a quicker test of a single proposed action.",
+      "source_ids": [
+        "R1",
+        "R11",
+        "R17"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Applying the AAA model: worked example",
+      "content": "**Scenario (own).** BuildRight Ltd is constructing a government hospital. The site engineer finds that a supplier delivered cement of a lower grade than specified for part of the foundations. Replacing the work would delay completion by six weeks and cost Rs. 25 million. The project manager wants to continue quietly.\n\n**Step 1 – Facts.** Lower-grade cement used in part of foundations; replacement cost Rs. 25 million and six weeks' delay; client is the government; building will serve patients.\n\n**Step 2 – Ethical issue.** Conflict between cost and schedule and the safety of future users and honesty to the client.\n\n**Step 3 – Principles.** Public safety, honesty and integrity, contractual and legal obligations, professional engineering standards.\n\n**Step 4 – Alternatives.**\n(a) Continue and conceal.\n(b) Escalate internally to the Board, commission an independent structural test, then disclose results to the client with a remediation plan.\n(c) Immediately stop and replace without testing.\n\n**Step 5 – Matching principles.** (a) breaches honesty and safety; (b) respects all principles; (c) respects safety but may be unnecessary cost if testing shows the foundations are adequate.\n\n**Step 6 – Consequences.** (a) risk of structural failure, criminal liability, blacklisting; (b) short delay for testing, maintains trust, cost only if remedy needed; (c) certain cost and delay.\n\n**Step 7 – Decision.** Choose (b): report internally first, test independently, disclose to the client and remediate as required, and pursue recovery from the supplier.",
+      "source_ids": [
+        "R1",
+        "R17"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique for ethics questions",
+      "content": "Ethics questions appear in every CAF 7 paper (Spring 2026 Q5: Tucker, 6 marks; Autumn 2026 Q5: AAA, 10 marks) and appeared regularly in the old CAF-6 papers.\n\n**Checklist**\n\n1. **Use the model named** in the requirement and its exact headings (five questions or the specified AAA steps).\n2. **Apply scenario facts** under each heading – amounts, stakeholders, laws, timelines.\n3. **Discuss implications**, not just yes/no – old Autumn 2024 examiners wanted implications, ethical considerations and sustainability analysed; old Autumn 2023 examiners noted missing explanations such as the impact of not acting.\n4. **Keep fairness and rightness distinct** in Tucker.\n5. **Consider long-term consequences** in profitability and sustainability.\n6. **Give a clear recommendation** with practical steps (disclose, escalate, investigate, remediate, strengthen controls).\n\n**Typical recommended actions**\n\n- Escalate internally (line manager, compliance, Board or audit committee).\n- Disclose to affected parties or regulators where required.\n- Correct the problem and compensate if needed.\n- Improve controls and training to prevent recurrence.\n- Document the decision.\n\n**Time allocation.** For a 10-mark AAA question with four steps, about 2 to 3 marks per step; give several scenario-based points per step.\n\n**Common distractions.** The syllabus excludes detailed Code of Ethics principles from CAF 7 ethics questions (those belong to other papers); focus on the models.",
+      "source_ids": [
+        "R1",
+        "R9",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "End-point ethics",
+      "definition": "Judging actions by their outcomes or consequences."
+    },
+    {
+      "term": "Rule ethics",
+      "definition": "Judging actions by adherence to duties, rules and principles."
+    },
+    {
+      "term": "Tucker's 5-question model",
+      "definition": "Tests a decision: profitable, legal, fair, right, sustainable."
+    },
+    {
+      "term": "Fairness (Tucker)",
+      "definition": "Equitable treatment of all affected stakeholders."
+    },
+    {
+      "term": "Rightness (Tucker)",
+      "definition": "Consistency with moral principles such as honesty and integrity."
+    },
+    {
+      "term": "AAA 7-step model",
+      "definition": "Structured process from determining facts to making the decision."
+    },
+    {
+      "term": "Ethical dilemma",
+      "definition": "A situation where values, duties or interests conflict."
+    },
+    {
+      "term": "Internal escalation",
+      "definition": "Reporting a concern to senior management or the Board before external disclosure."
+    },
+    {
+      "term": "Stakeholders",
+      "definition": "Parties affected by or interested in a decision."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Tucker",
+      "content": "Profitable? → Legal? → Fair? → Right? → Sustainable? → Recommendation",
+      "when_to_use": "Tucker questions."
+    },
+    {
+      "name": "AAA",
+      "content": "Facts → Issue → Principles → Alternatives → Compare with principles → Consequences → Decision",
+      "when_to_use": "AAA questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each reasoning as end-point or rule ethics: (a) 'We must report the leak because the law requires it.' (b) 'Reporting the leak will prevent more harm to residents than it costs us.' (c) 'Lying to customers is wrong, whatever the outcome.'",
+      "solution_steps": [
+        "(a) Based on a duty/rule – rule ethics.",
+        "(b) Based on comparing outcomes – end-point ethics.",
+        "(c) Based on a principle regardless of outcome – rule ethics."
+      ],
+      "final_answer": "(a) rule; (b) end-point; (c) rule.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A food company could save Rs. 6 million by not disclosing that a product contains a minor allergen added through a supplier change. Apply the fairness and rightness questions of Tucker's model.",
+      "solution_steps": [
+        "Fairness: customers with allergies are not treated equitably – they bear health risk without information; competitors who label correctly are disadvantaged.",
+        "Rightness: non-disclosure breaches honesty and the duty of care to consumers' health.",
+        "Both indicate the action is unacceptable; labelling should be updated."
+      ],
+      "final_answer": "Not fair and not right – disclose and relabel.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "An IT services firm discovers that a government database it maintains had a security flaw for three months; no breach is confirmed. Using steps 4 to 7 of the AAA model, determine the course of action.",
+      "solution_steps": [
+        "Step 4 alternatives: (a) fix silently; (b) fix, escalate to the Board, investigate and inform the client; (c) inform the client before fixing.",
+        "Step 5 principles: honesty, contractual duty, data protection obligations favour (b) or (c); (a) breaches transparency.",
+        "Step 6 consequences: (a) risk of losing the contract and legal action if later discovered; (b) short-term embarrassment but trust maintained; (c) client informed but flaw still open, increasing risk.",
+        "Step 7 decision: (b) – fix immediately, escalate internally, investigate and disclose to the client with findings and preventive measures."
+      ],
+      "final_answer": "Fix, escalate internally, investigate and disclose to the client.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Giving the same answer for fairness and rightness.",
+      "correct_way": "Fairness is equitable treatment of stakeholders; rightness is moral principle."
+    },
+    {
+      "mistake": "Judging profitability only in the short term.",
+      "correct_way": "Include penalties, reputation and future business."
+    },
+    {
+      "mistake": "Omitting the recommendation.",
+      "correct_way": "Conclude with a clear decision and actions."
+    },
+    {
+      "mistake": "Applying all seven AAA steps when four are specified.",
+      "correct_way": "Answer the steps required, each with scenario-based points."
+    },
+    {
+      "mistake": "Mixing content between AAA steps.",
+      "correct_way": "Keep facts, principles, alternatives and consequences under their own headings."
+    },
+    {
+      "mistake": "Ignoring internal escalation.",
+      "correct_way": "Usually recommend reporting internally first, then disclosure."
+    }
+  ],
+  "exam_tips": [
+    "Use the model's headings exactly as given.",
+    "Write two or three scenario-based points under each heading.",
+    "Include long-term consequences.",
+    "End with a recommendation and practical steps."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which is NOT one of Tucker's five questions?",
+      "options": [
+        "Is it popular?",
+        "Is it legal?",
+        "Is it fair?",
+        "Is it profitable?"
+      ],
+      "answer": 0,
+      "explanation": "Model.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Judging an action by its consequences is:",
+      "options": [
+        "Rule ethics",
+        "End-point ethics",
+        "Legal positivism",
+        "Virtue signalling"
+      ],
+      "answer": 1,
+      "explanation": "Definition.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The first step of the AAA model is to:",
+      "options": [
+        "Make the decision",
+        "Specify alternatives",
+        "Determine the facts",
+        "Assess consequences"
+      ],
+      "answer": 2,
+      "explanation": "Order.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "In Tucker's model, 'Is it right?' concerns:",
+      "options": [
+        "Short-term profit",
+        "Legal compliance only",
+        "Market share",
+        "Moral principles"
+      ],
+      "answer": 3,
+      "explanation": "Rightness.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "In Tucker's model, 'Is it fair?' asks whether the decision:",
+      "options": [
+        "Treats stakeholders equitably",
+        "Maximises profit",
+        "Complies with tax law",
+        "Uses fewer resources"
+      ],
+      "answer": 0,
+      "explanation": "Fairness.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "In the AAA model, listing all possible courses of action is step:",
+      "options": [
+        "Two",
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "answer": 1,
+      "explanation": "Specify alternatives.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Avoiding an immediate loss by hiding a defect is best assessed for profitability by considering:",
+      "options": [
+        "Only this year's profit",
+        "Only competitors' profit",
+        "Long-term penalties and reputation",
+        "Tax savings only"
+      ],
+      "answer": 2,
+      "explanation": "Spring 2026 comment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "'Never endanger public safety, whatever the cost' reflects:",
+      "options": [
+        "End-point ethics",
+        "Profit maximisation",
+        "Cost-benefit analysis",
+        "Rule ethics"
+      ],
+      "answer": 3,
+      "explanation": "Duty-based.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Before disclosing a problem to an external client, the normal ethical step is to:",
+      "options": [
+        "Escalate internally to the Board",
+        "Delete the evidence",
+        "Wait for an audit",
+        "Inform competitors"
+      ],
+      "answer": 0,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Comparing alternatives against principles and values is AAA step:",
+      "options": [
+        "Three",
+        "Five",
+        "Six",
+        "One"
+      ],
+      "answer": 1,
+      "explanation": "Step 5.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A decision that is legal and profitable but unfair to employees under Tucker is:",
+      "options": [
+        "Clearly acceptable",
+        "Automatically illegal",
+        "Questionable and needs judgement",
+        "Sustainable"
+      ],
+      "answer": 2,
+      "explanation": "Conflict.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "The most serious weakness in many candidates' AAA answers was:",
+      "options": [
+        "Excessive calculations",
+        "Use of tables",
+        "Long recommendations",
+        "Mixing ideas across steps"
+      ],
+      "answer": 3,
+      "explanation": "Old Spring 2025 comment.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain Tucker's 5-question model.",
+      "model_answer": "1. Is it profitable? – short and long-term financial impact.\n2. Is it legal? – compliance with laws and regulations.\n3. Is it fair? – equitable treatment of stakeholders.\n4. Is it right? – consistency with moral principles.\n5. Is it sustainable/environmentally sound? – long-term effects on society, environment and the business.",
+      "marking_points": [
+        {
+          "point": "Profitable",
+          "marks": 1
+        },
+        {
+          "point": "Legal",
+          "marks": 1
+        },
+        {
+          "point": "Fair",
+          "marks": 1
+        },
+        {
+          "point": "Right",
+          "marks": 1
+        },
+        {
+          "point": "Sustainable",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "A pharmaceutical company finds that a batch supplied to hospitals has incorrect labels under new regulations. Recall would cost Rs. 10 million. Apply Tucker's model and recommend.",
+      "model_answer": "1. Profitable: saving Rs. 10 million short term, but penalties and loss of contracts long term – not profitable.\n2. Legal: breaches labelling regulations – not legal.\n3. Fair: hospitals and patients rely on correct information – not fair.\n4. Right: concealment breaches honesty and duty of care – not right.\n5. Sustainable: damages trust and long-term business – not sustainable.\n6. Recommendation: disclose, recall/relabel the batch and improve compliance checks.",
+      "marking_points": [
+        {
+          "point": "Profitable",
+          "marks": 1
+        },
+        {
+          "point": "Legal",
+          "marks": 1
+        },
+        {
+          "point": "Fair",
+          "marks": 1
+        },
+        {
+          "point": "Right",
+          "marks": 1
+        },
+        {
+          "point": "Sustainable",
+          "marks": 1
+        },
+        {
+          "point": "Recommendation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "A contractor finds substandard steel in a public school under construction. Fixing it costs Rs. 15 million. Using the AAA steps (identify alternatives, match norms, assess consequences, decide), determine the course of action.",
+      "model_answer": "1. Alternatives: (a) continue and conceal; (b) escalate internally, test, disclose to client and remediate; (c) demolish and rebuild immediately.\n2. Additional alternative: negotiate cost recovery from the steel supplier alongside (b).\n3. Norms: safety of children, honesty, contractual obligations, professional standards.\n4. Matching: (a) breaches safety and honesty; (b) and (c) respect them.\n5. Consequences (a): risk of collapse, liability, blacklisting.\n6. Consequences (b)/(c): cost and delay, but trust and safety preserved; (b) avoids unnecessary demolition if tests show partial remedy suffices.\n7. Decision: option (b).\n8. Implement controls on supplier materials to prevent recurrence.",
+      "marking_points": [
+        {
+          "point": "Alternatives",
+          "marks": 1
+        },
+        {
+          "point": "Supplier recovery",
+          "marks": 1
+        },
+        {
+          "point": "Norms",
+          "marks": 1
+        },
+        {
+          "point": "Matching",
+          "marks": 1
+        },
+        {
+          "point": "Consequences a",
+          "marks": 1
+        },
+        {
+          "point": "Consequences b/c",
+          "marks": 1
+        },
+        {
+          "point": "Decision",
+          "marks": 1
+        },
+        {
+          "point": "Prevention",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What if an action is legal but not right?",
+    "Do I need to apply all seven AAA steps every time?",
+    "How is fairness different from rightness in practice?",
+    "Can doing nothing be an alternative in the AAA model?",
+    "Should the recommendation always be disclosure?",
+    "How many points per Tucker question are needed?",
+    "What is the difference between end-point and rule ethics?",
+    "Is internal escalation always required before external reporting?",
+    "Can Tucker's model be used for environmental decisions?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5",
+      "marks": 10,
+      "what_was_tested": "AAA model (four steps) for a construction company on a government school contract (Q5 pass rate 36%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5",
+      "marks": 6,
+      "what_was_tested": "Tucker model: should a medicine labelling non-compliance be disclosed (Q5 pass rate 60%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q3",
+      "marks": 6,
+      "what_was_tested": "Tucker model on rollout of an AI diagnostic tool (Q3 pass rate 52%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q3",
+      "marks": 10,
+      "what_was_tested": "AAA seven-step model on sustainability claims (Q3 pass rate 39%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q3",
+      "marks": 6,
+      "what_was_tested": "Tucker model applied to a lawyer's suggestion (Q3 pass rate 54%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q5",
+      "marks": 4,
+      "what_was_tested": "End-point ethics and rule ethics (Q5 pass rate 18%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q3",
+      "marks": 6,
+      "what_was_tested": "Tucker model and advice (Q3 pass rate 65%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q3",
+      "marks": 6,
+      "what_was_tested": "Tucker model applied to a scenario",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "The fifth Tucker question is commonly worded 'Is it sustainable / environmentally sound?'; the original Tucker source was not opened.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

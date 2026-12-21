@@ -1,0 +1,560 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T21",
+  "order": 21,
+  "section": "C",
+  "title": "IT general controls",
+  "standards": [
+    "Syllabus C.3"
+  ],
+  "est_hours": 9,
+  "learning_outcomes": [
+    "C.3 (P2/T2): Describe the IT General Controls for managing risks related to confidentiality, integrity and availability"
+  ],
+  "summary": "This chapter covers the meaning and purpose of IT general controls, access controls including authentication, role-based and privileged access, program development controls, change management controls, IT operations controls, and how ITGCs support confidentiality, integrity and availability.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "IT general controls: meaning and purpose",
+      "content": "The syllabus asks students to **describe the IT General Controls for managing risks related to confidentiality, integrity and availability** (C.3).\n\n**IT general controls (ITGCs)** are controls over the **IT environment as a whole** – the infrastructure, processes and people supporting **all applications**. They provide the foundation on which **application controls** (controls built into specific applications, such as input validation in a payroll system) can be relied on.\n\n**ITGCs versus application controls**\n\n| ITGCs | Application controls |\n|---|---|\n| Apply across many systems | Apply within a specific application |\n| E.g. access management, change management, operations, backups | E.g. input validation, matching, calculation checks |\n| Weak ITGCs undermine all applications | Depend on effective ITGCs |\n\n**Purpose of ITGCs**\n\n- maintain the **confidentiality, integrity and availability** of systems and data;\n- ensure **data integrity** and **compliance** with legal and regulatory requirements;\n- **protect against internal and external threats**, including external cyber threats;\n- support **reliable financial reporting** and audit;\n- enhance **stakeholder confidence** by safeguarding sensitive data and supporting privacy.\n\n**Spring 2026 Q1(xii)** (1 mark): the incorrect statement was that ITGCs cannot protect against **external cyber threats**. ITGCs such as access controls, patching and monitoring do protect against external threats.\n\n**Main ITGC categories** (covered in the following sections): access controls (including user authentication, role-based and privileged access), program development controls, change management controls, IT operations controls, and backup, recovery and continuity controls.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Access controls",
+      "content": "**Access controls** ensure only authorised people can access systems and data, protecting **confidentiality and integrity**.\n\n**User authentication**\n\n- unique user IDs; strong passwords; **multi-factor authentication (MFA)**; biometrics;\n- account lockout after failed attempts; session time-outs.\n\n**Role-based access control (RBAC)**\n\n- access rights assigned by **job role**, following **least privilege** and **segregation of duties**;\n- for example, accounts payable clerks can enter invoices but not approve payments.\n\n**User access management**\n\n- formal **joiner-mover-leaver** process: access approved by data owners, changed on role change, removed promptly on leaving;\n- **periodic access reviews** to remove unnecessary rights.\n\n**Privileged access management (PAM)**\n\n- controls over powerful accounts (system administrators, database administrators);\n- administrators use **dedicated administrative accounts**, separate from standard user accounts, for admin tasks;\n- **elevated access granted only for approved tasks** and **revoked immediately** afterwards (\"just-in-time\" access);\n- all privileged activity **logged and periodically reviewed** by security staff;\n- password vaults and session recording.\n\n**Physical access** to data centres and network equipment is also part of access control.\n\n**Autumn 2026 Q1(xv)** (1 mark): a hospital requiring dedicated admin accounts, logging and periodic review of admin activities, and granting elevated access only for approved tasks had implemented **privileged access management**. User authentication, incident management and RBAC were distractors.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Program development controls",
+      "content": "**Program development controls** govern the **acquisition and development of new systems**, ensuring they meet requirements, include appropriate controls and work correctly before going live.\n\n**Key controls (system development life cycle)**\n\n1. **Documented business requirements** approved by users and management.\n2. **Feasibility study and project approval** with a business case.\n3. **User involvement** throughout design and testing.\n4. **Design of controls** (security, validation, audit trails) built into the system.\n5. **Separate development, test and production environments.**\n6. **Testing:** unit, system, integration and **user acceptance testing (UAT)** with users participating.\n7. **Formal acceptance and sign-off** before implementation.\n8. **Data conversion controls** when migrating data (reconciliations).\n9. **Documentation** of programs and user manuals.\n10. **Training** before go-live.\n11. **Post-implementation review.**\n\n**Acquired (off-the-shelf) systems** need vendor due diligence, evaluation against requirements and contract controls.\n\n**Risks addressed:** systems that do not meet needs, lack controls, contain errors, or corrupt data at migration.\n\n**Autumn 2026 Q1(xi)** (1 mark): a company requiring documented business requirements, user participation in testing and formal acceptance before implementing a new inventory system demonstrated **program development controls**.\n\n**Example (own).** A bank developing a new mobile app documents requirements, includes security design, tests in a separate environment with real users, obtains sign-off from business owners and IT security, and trains customer service staff before launch.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Change management controls",
+      "content": "**Change management controls** govern **changes to existing systems** (programs, configurations, databases and infrastructure), ensuring changes are **authorised, tested, approved and documented** before reaching production. They protect **integrity and availability**.\n\n**Change management process**\n\n1. **Change request** documented with reason and expected impact.\n2. **Impact and risk assessment.**\n3. **Authorisation** by the business owner and a change advisory board for significant changes.\n4. **Development in a separate environment** – never directly in production.\n5. **Testing** in a test environment, including user acceptance where relevant.\n6. **Approval for implementation** after successful testing.\n7. **Controlled migration** to production by staff independent of developers (segregation of duties).\n8. **Rollback plan** if the change fails.\n9. **Documentation** and version control of all changes.\n10. **Post-implementation review** and logging.\n\n**Emergency changes** follow a fast-track process with retrospective approval and documentation.\n\n**Risks of weak change management:** unauthorised or fraudulent code changes, untested changes causing errors and outages, data corruption, and undocumented systems that only certain individuals understand.\n\n**Spring 2026 Q1(xiii)** (1 mark): during a cloud migration, developers implemented **code changes directly to production without prior testing and without formal authorisation**. This violated **change management controls**.\n\n**Distinguishing development and change controls.** Program development controls apply to **new systems**; change management controls apply to **modifications** of existing systems.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "IT operations controls",
+      "content": "**IT operations controls** ensure that **day-to-day processing** runs reliably, securely and as scheduled, supporting **availability and integrity**.\n\n**Key IT operations controls**\n\n1. **Job scheduling and batch processing controls:** jobs run in the right order at the right time; failures are detected and resolved.\n2. **System monitoring:** monitoring performance, capacity, availability and security events, with alerts.\n3. **Incident management:** recording, prioritising, resolving and analysing incidents (for example outages or errors) within service levels.\n4. **Problem management:** finding root causes of recurring incidents.\n5. **Backup and recovery:** scheduled backups, off-site storage and restore testing.\n6. **Patch management:** timely application of security and software updates.\n7. **Capacity management:** ensuring adequate resources.\n8. **Environmental controls** in data centres.\n9. **Operator activity logging** and review.\n10. **Service level management** with internal users and vendors.\n\n**Spring 2026 Q1(xiv)** (1 mark): **incident management and system monitoring** are examples of IT operations controls. Options including user authentication or code reviews and RBAC belong to other categories (access and development/change controls).\n\n**Example (own).** A retailer's nightly batch posts store sales to the ERP. An operations team monitors the job; when it fails, an incident is logged, the job is rerun after fixing a data issue, and a problem record identifies the root cause (a faulty store upload) to prevent recurrence.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "ITGCs and the CIA triad; evaluating ITGCs",
+      "content": "**Mapping ITGCs to confidentiality, integrity and availability**\n\n| ITGC | Confidentiality | Integrity | Availability |\n|---|---|---|---|\n| Access controls (authentication, RBAC, PAM) | ✓ Strong | ✓ Prevents unauthorised changes | – |\n| Program development controls | ✓ Security designed in | ✓ Accurate processing | ✓ Reliable systems |\n| Change management | – | ✓ Authorised, tested changes | ✓ Fewer failed changes |\n| IT operations (monitoring, incidents, patching) | ✓ Patching closes vulnerabilities | ✓ Correct processing | ✓ Strong |\n| Backup, recovery and continuity | – | ✓ Restore correct data | ✓ Strong |\n\n**Evaluating ITGCs in a scenario**\n\n1. Identify the **control weakness** (shared admin accounts, changes made directly in production, no restore testing).\n2. Name the **ITGC category** affected.\n3. Explain the **risk** to confidentiality, integrity or availability.\n4. Recommend a **specific control**.\n\n**Examples (own)**\n\n| Weakness | Category | Recommendation |\n|---|---|---|\n| Developers have access to production databases | Change management / access | Segregate duties; controlled migration by operations staff |\n| No review of administrator activity | Privileged access | Log and review admin activities; just-in-time access |\n| Backups never test-restored | Operations / backup | Regular restore tests |\n| New system implemented without user testing | Program development | UAT and formal sign-off |\n\n**Audit relevance.** External auditors test ITGCs because, if they are effective, auditors can rely on automated application controls and system-generated reports in the financial statement audit.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "IT general controls",
+      "definition": "Controls over the IT environment supporting all applications."
+    },
+    {
+      "term": "Application controls",
+      "definition": "Controls built into specific applications, such as input validation."
+    },
+    {
+      "term": "User authentication",
+      "definition": "Verifying a user's identity before granting access."
+    },
+    {
+      "term": "Role-based access control",
+      "definition": "Granting access rights according to job roles."
+    },
+    {
+      "term": "Privileged access management",
+      "definition": "Controls over administrator accounts, including logging and time-limited elevation."
+    },
+    {
+      "term": "Program development controls",
+      "definition": "Controls over acquiring and developing new systems."
+    },
+    {
+      "term": "Change management controls",
+      "definition": "Controls ensuring changes are authorised, tested, approved and documented."
+    },
+    {
+      "term": "IT operations controls",
+      "definition": "Controls over day-to-day processing, monitoring and incidents."
+    },
+    {
+      "term": "User acceptance testing",
+      "definition": "Testing by users to confirm a system meets requirements."
+    },
+    {
+      "term": "Incident management",
+      "definition": "Recording, prioritising and resolving IT incidents."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ITGC categories",
+      "content": "Access (authentication, RBAC, PAM) | Program development | Change management | IT operations | Backup & recovery",
+      "when_to_use": "Classifying controls."
+    },
+    {
+      "name": "Change process",
+      "content": "Request → assess → authorise → develop → test → approve → migrate → document → review",
+      "when_to_use": "Change management answers."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each control: (a) users must enter a password and an OTP; (b) all code changes are tested and approved before moving to production; (c) the IT team monitors servers and resolves logged incidents; (d) users test a new payroll system and sign it off before launch.",
+      "solution_steps": [
+        "(a) Verifying identity: access control (user authentication).",
+        "(b) Controlling changes to existing systems: change management.",
+        "(c) Day-to-day monitoring and incidents: IT operations controls.",
+        "(d) Testing and acceptance of a new system: program development controls."
+      ],
+      "final_answer": "(a) access; (b) change management; (c) operations; (d) program development.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "At a hospital, IT administrators use their normal user accounts with permanent administrator rights, and nobody reviews what they do. Explain the risks and recommend privileged access controls.",
+      "solution_steps": [
+        "Risk: permanent admin rights on everyday accounts increase the damage if an account is phished or misused.",
+        "Risk: without review, unauthorised changes to patient data or systems could go undetected, threatening confidentiality and integrity.",
+        "Control: require dedicated administrative accounts used only for admin tasks.",
+        "Control: grant elevated access only for approved tasks and revoke it immediately afterwards (just-in-time access).",
+        "Control: log all privileged activity and have the IT security team review logs periodically, supported by password vaults and MFA."
+      ],
+      "final_answer": "Use dedicated admin accounts, just-in-time elevation and logged, reviewed privileged activity.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A distribution company's review finds: developers deploy changes directly to the live system; former employees still have active accounts; backups are taken but never restored in tests; and a new warehouse module went live without user testing. Identify the ITGC category, the CIA risk and a recommendation for each.",
+      "solution_steps": [
+        "Direct deployment: change management weakness; risk to integrity and availability from untested or unauthorised changes; require testing in a separate environment, approval and controlled migration by independent staff.",
+        "Active leaver accounts: access control weakness; risk to confidentiality and integrity; link HR exits to immediate account removal and perform periodic access reviews.",
+        "Untested backups: IT operations/backup weakness; risk to availability and integrity if restores fail; perform regular restore tests and document recovery procedures.",
+        "No user testing: program development weakness; risk that the module does not meet requirements or processes data incorrectly; require UAT and formal sign-off for new systems.",
+        "Together these strengthen the reliability of all application controls and financial reporting."
+      ],
+      "final_answer": "Change management, access, operations/backup and program development weaknesses with matching controls.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying ITGCs do not protect against external threats.",
+      "correct_way": "Access, patching and monitoring protect against external threats too."
+    },
+    {
+      "mistake": "Confusing program development with change management.",
+      "correct_way": "Development is for new systems; change management is for modifications."
+    },
+    {
+      "mistake": "Classifying incident management as an access control.",
+      "correct_way": "It is an IT operations control."
+    },
+    {
+      "mistake": "Treating PAM as ordinary user authentication.",
+      "correct_way": "PAM specifically controls privileged accounts."
+    },
+    {
+      "mistake": "Listing ITGCs without linking to CIA risks.",
+      "correct_way": "Explain the confidentiality, integrity or availability risk."
+    },
+    {
+      "mistake": "Ignoring segregation of duties between developers and production.",
+      "correct_way": "Independent migration is a key change control."
+    }
+  ],
+  "exam_tips": [
+    "Learn the clues: 'directly to production without testing' = change management.",
+    "'Documented requirements, user testing, formal acceptance' = program development.",
+    "'Dedicated admin accounts, logged and reviewed' = privileged access management.",
+    "'Incident management and system monitoring' = IT operations."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Implementing code changes directly in production without testing violates:",
+      "options": [
+        "IT operations controls",
+        "Change management controls",
+        "Privileged access controls",
+        "Physical controls"
+      ],
+      "answer": 1,
+      "explanation": "Change management.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Incident management and system monitoring are examples of:",
+      "options": [
+        "IT operations controls",
+        "Program development controls",
+        "Access controls",
+        "Application controls"
+      ],
+      "answer": 0,
+      "explanation": "Operations.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Requiring a password and a one-time code is:",
+      "options": [
+        "Incident management",
+        "Change control",
+        "Multi-factor authentication",
+        "Batch control"
+      ],
+      "answer": 2,
+      "explanation": "MFA.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Controls built into a specific application are:",
+      "options": [
+        "IT general controls",
+        "Physical controls",
+        "Entity-level controls",
+        "Application controls"
+      ],
+      "answer": 3,
+      "explanation": "Application controls.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Documented requirements, user testing and formal acceptance of a new system are:",
+      "options": [
+        "Change management controls",
+        "Program development controls",
+        "IT operations controls",
+        "Role-based access"
+      ],
+      "answer": 1,
+      "explanation": "Development controls.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Dedicated admin accounts with logged, reviewed activity are:",
+      "options": [
+        "Privileged access management",
+        "User authentication only",
+        "Incident management",
+        "Role-based access"
+      ],
+      "answer": 0,
+      "explanation": "PAM.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which statement about ITGCs is NOT correct?",
+      "options": [
+        "They support CIA of data",
+        "They aid regulatory compliance",
+        "They cannot protect against external threats",
+        "They build stakeholder confidence"
+      ],
+      "answer": 2,
+      "explanation": "They do protect against external threats.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Granting access according to job roles is:",
+      "options": [
+        "Change management",
+        "Patch management",
+        "Incident management",
+        "Role-based access control"
+      ],
+      "answer": 3,
+      "explanation": "RBAC.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Applying security updates promptly is part of:",
+      "options": [
+        "Program development",
+        "IT operations controls",
+        "Data classification",
+        "ETL processing"
+      ],
+      "answer": 1,
+      "explanation": "Patch management.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Moving tested changes to production by staff independent of developers supports:",
+      "options": [
+        "Segregation of duties",
+        "Data minimisation",
+        "Vertical scaling",
+        "Normalization"
+      ],
+      "answer": 0,
+      "explanation": "Change control.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Effective ITGCs matter to external auditors because they:",
+      "options": [
+        "Replace substantive testing entirely",
+        "Remove need for evidence",
+        "Allow reliance on automated controls",
+        "Prevent all fraud"
+      ],
+      "answer": 2,
+      "explanation": "Reliance on application controls.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Revoking elevated access immediately after an approved task is:",
+      "options": [
+        "Role-based access",
+        "Account lockout",
+        "Data masking",
+        "Just-in-time privileged access"
+      ],
+      "answer": 3,
+      "explanation": "PAM practice.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the meaning of IT general controls and describe four categories.",
+      "model_answer": "1. **ITGCs** are controls over the IT environment that support all applications and protect confidentiality, integrity and availability.\n2. **Access controls:** authentication, role-based access and privileged access management.\n3. **Program development controls:** requirements, testing and acceptance of new systems.\n4. **Change management controls:** authorising, testing, approving and documenting changes.\n5. **IT operations controls:** scheduling, monitoring, incident management, patching and backups.",
+      "marking_points": [
+        {
+          "point": "Meaning",
+          "marks": 1
+        },
+        {
+          "point": "Access",
+          "marks": 1
+        },
+        {
+          "point": "Development",
+          "marks": 1
+        },
+        {
+          "point": "Change",
+          "marks": 1
+        },
+        {
+          "point": "Operations",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Describe the steps of an effective change management process.",
+      "model_answer": "1. Document a **change request** with reason and impact.\n2. Perform **impact and risk assessment** and obtain **authorisation**.\n3. **Develop in a separate environment**, not production.\n4. **Test** the change, including user acceptance where relevant.\n5. **Approve and migrate** to production through staff independent of developers, with a rollback plan.\n6. **Document** the change and perform **post-implementation review**.",
+      "marking_points": [
+        {
+          "point": "Request",
+          "marks": 1
+        },
+        {
+          "point": "Assess/authorise",
+          "marks": 1
+        },
+        {
+          "point": "Separate development",
+          "marks": 1
+        },
+        {
+          "point": "Testing",
+          "marks": 1
+        },
+        {
+          "point": "Migration",
+          "marks": 1
+        },
+        {
+          "point": "Documentation/review",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain how access controls, change management and IT operations controls each support confidentiality, integrity and availability.",
+      "model_answer": "1. **Access controls** protect **confidentiality** by limiting who can view data.\n2. They protect **integrity** by preventing unauthorised changes, especially through privileged access management.\n3. **Change management** protects **integrity** because only authorised, tested changes reach production.\n4. It protects **availability** by reducing failed changes and providing rollback.\n5. **IT operations controls** protect **availability** through monitoring, incident management and backups.\n6. Patching and correct processing also protect **confidentiality and integrity**.",
+      "marking_points": [
+        {
+          "point": "Access-C",
+          "marks": 1
+        },
+        {
+          "point": "Access-I",
+          "marks": 1
+        },
+        {
+          "point": "Change-I",
+          "marks": 1
+        },
+        {
+          "point": "Change-A",
+          "marks": 1
+        },
+        {
+          "point": "Ops-A",
+          "marks": 1
+        },
+        {
+          "point": "Ops-C/I",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What are IT general controls?",
+    "How are ITGCs different from application controls?",
+    "What is privileged access management?",
+    "What's the difference between program development and change management controls?",
+    "What are examples of IT operations controls?",
+    "Do ITGCs protect against external cyber threats?",
+    "How do ITGCs relate to confidentiality, integrity and availability?",
+    "Why do auditors test ITGCs?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(xi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: documented requirements, user testing and acceptance (program development controls)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(xv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: dedicated admin accounts with logged, time-limited elevated access (privileged access management)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(xii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statement about ITGCs that is NOT correct (no protection against external threats)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(xiii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: code changes implemented directly in production (change management controls)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(xiv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: examples of IT operations controls (incident management and system monitoring)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The grouping of ITGCs into access, program development, change management and operations follows common practice and the categories used in the 2026 MCQs; ICAP's study text may group them differently.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

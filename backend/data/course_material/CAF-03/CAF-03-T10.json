@@ -1,0 +1,535 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T10",
+  "order": 10,
+  "section": "B",
+  "title": "System components, design, scalability and availability",
+  "standards": [
+    "Syllabus B.2"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.2 (P2/T2): Explain the roles and interactions of various IT system components and their impact on organizational efficiency and effectiveness"
+  ],
+  "summary": "This chapter covers how IT components interact in transactions, performance measures and bottlenecks, vertical and horizontal scaling, availability, redundancy, failover and standby sites, and design principles that improve efficiency and effectiveness.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "How IT system components interact",
+      "content": "The syllabus asks students to **explain the roles and interactions of various IT system components and their impact on organizational efficiency and effectiveness** (B.2).\n\n**A typical business transaction passes through several components.** When a customer buys online:\n\n1. The **client device** (phone or PC) sends a request over the **network**.\n2. A **web server** receives the request; a **load balancer** may spread requests across servers.\n3. The **application server** applies business logic (check stock, calculate price).\n4. The **database server** retrieves and updates data through the **DBMS**.\n5. A **payment gateway** (external service) authorises payment through an **API**.\n6. The **operating system** on each server manages hardware resources.\n7. **Security components** (firewalls, authentication) protect each step.\n8. The response returns to the customer, and the ERP updates inventory and accounts.\n\n**Interfaces and integration**\n\n- **APIs (application programming interfaces)** let systems exchange data automatically.\n- **Middleware** connects different applications and databases.\n- **Integration** removes manual re-entry, reducing errors and delays.\n\n**Impact on efficiency and effectiveness**\n\n| Efficiency (doing things right) | Effectiveness (doing the right things) |\n|---|---|\n| Faster processing and automation | Better information for decisions |\n| Fewer errors and less re-keying | Better customer service |\n| Lower operating costs | Supports strategy and new services |\n\nIf any component fails or is too slow, the whole process suffers: a slow database delays every order, and a network outage stops branches trading.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Performance, capacity and bottlenecks",
+      "content": "A system is only as fast as its **slowest component (bottleneck)**.\n\n**Common bottlenecks**\n\n- **CPU** overloaded by too many requests;\n- insufficient **memory**, forcing slow disk use;\n- slow **storage** for heavy database activity;\n- limited **network bandwidth** between sites;\n- inefficient **application code** or missing **database indexes**;\n- **single servers** handling all functions.\n\n**Performance measures**\n\n- **Response time:** how long users wait for a result.\n- **Throughput:** transactions processed per second or hour.\n- **Utilisation:** percentage of capacity used (CPU, memory, bandwidth).\n- **Availability:** percentage of time the system is operational.\n- **Latency:** delay in transmitting data.\n\n**Capacity planning** forecasts future demand (users, transactions, data growth, seasonal peaks) and ensures resources are added in time.\n\n**Example.** An online ticket seller's site slows when tickets for a popular event are released: thousands of users arrive at once, the single server's CPU reaches 100% and transactions fail. Capacity planning would have anticipated the peak and added servers, a load balancer or cloud capacity.\n\n**Monitoring tools** track performance continuously and alert IT staff before users notice problems. Monitoring data also support decisions on upgrading or scaling.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Vertical scaling (scaling up)",
+      "content": "**Scalability** is the ability of a system to handle increasing workload by adding resources.\n\n**Vertical scaling (scaling up)** means **increasing the capacity of a single server** by adding more **processing power, memory or storage**, or replacing it with a bigger machine.\n\n**Advantages**\n\n1. **Simplicity:** easy to understand and implement; no change to application design.\n2. **Fewer dependencies:** one server to manage, easier administration and licensing.\n3. **No need to distribute data** across servers, avoiding synchronisation complexity.\n4. Can give **quick performance gains** for moderate growth.\n\n**Limitations**\n\n1. **Hardware ceiling:** a server can only be upgraded so far; eventually it reaches **maximum capacity**.\n2. **Single point of failure:** if that server fails, the whole service stops.\n3. **Downtime** may be needed for upgrades.\n4. **Rising cost:** high-end hardware becomes increasingly expensive.\n\n**Autumn 2026 Q6(a)(i)** (5 marks, 35% pass for Q6): an online ticketing company ran its application, database and payment services on **one high-specification server** and had **repeatedly upgraded its processing power, memory and storage**. Students had to identify this as **vertical scaling** and give two advantages and two limitations. The examiners noted that some students wrongly identified **horizontal** scaling. They also noted that students did not mention the **simplicity, ease of implementation and fewer dependencies** of vertical scaling.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Horizontal scaling (scaling out)",
+      "content": "**Horizontal scaling (scaling out)** means **adding more servers** (nodes) and distributing the workload across them, usually with a **load balancer**.\n\n**Advantages**\n\n1. **Overcomes single-server limits:** capacity grows by adding servers, almost without a ceiling.\n2. **Improved fault tolerance:** if one server fails, the **workload transfers** to others, so the service continues.\n3. **Handles peak demand:** servers can be added (or removed) as traffic changes, especially in the cloud (**elasticity**).\n4. **Cost-effective:** uses many standard servers rather than one expensive machine.\n5. **Upgrades without downtime:** servers can be updated one at a time.\n\n**Limitations**\n\n- more complex architecture (load balancing, data synchronisation);\n- application must be designed to run across multiple servers;\n- more servers to secure and manage;\n- data consistency can be harder to maintain.\n\n**Comparison**\n\n| Point | Vertical | Horizontal |\n|---|---|---|\n| Method | Bigger server | More servers |\n| Limit | Hardware ceiling | Practically unlimited |\n| Resilience | Single point of failure | Fault tolerant |\n| Complexity | Low | Higher |\n\n**Autumn 2026 Q6(a)(ii)** (4 marks): recommend the best scaling approach for the ticketing company and three advantages. The examiners noted that students did not identify **horizontal scaling**. They also did not explain adding servers to overcome single-server limits, or improved fault tolerance through workload transfer.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Availability, redundancy and failover",
+      "content": "**Availability** is the proportion of time a system is operational and accessible, often expressed as a percentage (for example 99.9% uptime allows about 8.8 hours of downtime a year).\n\n**Redundancy** means having **duplicate components** so that one failure does not stop the service:\n\n- redundant servers (**clustering**), disks (**RAID**), power supplies and network links;\n- **replication** of data to a secondary site in **real time** or near real time.\n\n**Failover** is the **automatic switching** to a standby component when the primary fails. **Failback** returns operations to the primary after repair.\n\n**Types of standby sites**\n\n- **Hot site:** fully equipped, data replicated in real time; switch-over within minutes.\n- **Warm site:** equipment ready, data partly up to date; hours to recover.\n- **Cold site:** space and power only; days to recover.\n\n**Why a backup server alone may not be enough** (Spring 2026 Q4(c), 5 marks, 18% pass for Q4):\n\n- data were copied only **at month-end**, so up to a month of data could be lost;\n- restoration needed **manual intervention by scarce skilled staff**, causing two days of downtime;\n- there was **no automated failover** and no real-time synchronisation.\n\nA properly designed **redundancy and failover mechanism** would replicate data continuously, switch to the backup automatically, and be tested regularly. This minimises downtime and data loss.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Designing efficient and effective systems",
+      "content": "**Design principles that improve efficiency and effectiveness**\n\n1. **Modularity:** independent components that can be changed separately (chapter 9).\n2. **Scalability:** designing for growth through horizontal scaling and cloud elasticity.\n3. **High availability:** redundancy, failover and disaster recovery.\n4. **Integration:** APIs and shared databases to avoid manual re-entry.\n5. **Security by design:** controls built in from the start.\n6. **Usability:** interfaces that reduce user errors and training time.\n7. **Performance monitoring:** continuous tracking and capacity planning.\n8. **Standardisation:** common platforms reduce support costs.\n\n**Single points of failure.** Designers should identify components whose failure stops the whole service (one server, one network link, one key staff member) and remove them through redundancy or cross-training.\n\n**Business continuity link.** Recovery objectives (RTO and RPO, chapter 3) should drive the design: a payment system needing minutes of downtime requires a hot site and real-time replication; a monthly reporting system can accept slower recovery.\n\n**Example (own).** A pharmacy chain moves from a single head-office server to a cloud-hosted, load-balanced application with a replicated database in a second region. During a regional outage, traffic fails over automatically and branches continue dispensing, while monitoring alerts IT staff.\n\n**Cost-benefit.** Higher availability and scalability cost more; organisations should match investment to the business impact of downtime.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Bottleneck",
+      "definition": "The slowest component limiting overall system performance."
+    },
+    {
+      "term": "Throughput",
+      "definition": "Number of transactions processed per period."
+    },
+    {
+      "term": "Scalability",
+      "definition": "Ability to handle increased workload by adding resources."
+    },
+    {
+      "term": "Vertical scaling",
+      "definition": "Increasing the capacity of a single server."
+    },
+    {
+      "term": "Horizontal scaling",
+      "definition": "Adding more servers and distributing workload."
+    },
+    {
+      "term": "Load balancer",
+      "definition": "Device or software spreading requests across servers."
+    },
+    {
+      "term": "Redundancy",
+      "definition": "Duplicate components so one failure does not stop service."
+    },
+    {
+      "term": "Failover",
+      "definition": "Automatic switch to a standby component when the primary fails."
+    },
+    {
+      "term": "Hot site",
+      "definition": "Fully equipped standby site with real-time data replication."
+    },
+    {
+      "term": "Single point of failure",
+      "definition": "A component whose failure stops the whole system."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Scaling comparison",
+      "content": "Vertical: bigger server, simple, hardware ceiling, single point of failure | Horizontal: more servers, fault tolerant, complex",
+      "when_to_use": "Scaling questions."
+    },
+    {
+      "name": "Availability",
+      "content": "Availability % = uptime ÷ total time × 100",
+      "when_to_use": "Measuring availability."
+    },
+    {
+      "name": "Standby sites",
+      "content": "Hot (minutes) → warm (hours) → cold (days)",
+      "when_to_use": "Disaster recovery design."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A company upgrades its only database server from 64 GB to 256 GB of memory and adds faster processors. (a) What scaling approach is this? (b) Give one advantage and one limitation.",
+      "solution_steps": [
+        "(a) Increasing the capacity of a single server is vertical scaling.",
+        "(b) Advantage: simple to implement with no change to the application design.",
+        "(b) Limitation: the server remains a single point of failure and will eventually reach its hardware ceiling."
+      ],
+      "final_answer": "Vertical scaling: simple, but limited and a single point of failure.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A system has availability of 99.5% over a 365-day year. (a) How many hours of downtime does this allow? (b) What would 99.95% allow?",
+      "solution_steps": [
+        "Total hours in a year: 365 days × 24 hours = 8,760 hours.",
+        "(a) Downtime at 99.5%: 8,760 hours × 0.5% = 43.8 hours.",
+        "(b) Downtime at 99.95%: 8,760 hours × 0.05% = 4.38 hours.",
+        "Moving from 99.5% to 99.95% availability reduces permitted downtime by 43.8 hours − 4.38 hours = 39.42 hours, which usually needs redundancy and automated failover."
+      ],
+      "final_answer": "(a) 43.8 hours; (b) 4.38 hours.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "An e-commerce company hosts its website, application and database on one server. During a sale the server crashed for six hours. Recommend a scaling and availability design and explain three advantages.",
+      "solution_steps": [
+        "Recommend horizontal scaling: several web and application servers behind a load balancer, preferably in the cloud.",
+        "Separate the database onto clustered or replicated database servers, with real-time replication to a second site.",
+        "Advantage 1: capacity grows by adding servers during sales, overcoming the single server's hardware limit.",
+        "Advantage 2: fault tolerance – if one server fails, the load balancer transfers traffic to others, so the site stays available.",
+        "Advantage 3: elasticity and cost – servers can be added for peaks and removed afterwards, paying only for what is used; automated failover reduces downtime."
+      ],
+      "final_answer": "Horizontal, load-balanced, replicated design giving capacity, fault tolerance and elastic cost.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Calling repeated upgrades of one server horizontal scaling.",
+      "correct_way": "That is vertical scaling."
+    },
+    {
+      "mistake": "Omitting simplicity and fewer dependencies as advantages of vertical scaling.",
+      "correct_way": "Examiners expected these points."
+    },
+    {
+      "mistake": "Recommending vertical scaling for unlimited peak growth.",
+      "correct_way": "Horizontal scaling overcomes single-server limits."
+    },
+    {
+      "mistake": "Treating a backup server as automatic resilience.",
+      "correct_way": "Without real-time replication and automated failover, downtime and data loss remain."
+    },
+    {
+      "mistake": "Ignoring human dependency in recovery.",
+      "correct_way": "Manual restoration by scarce staff is a single point of failure."
+    },
+    {
+      "mistake": "Describing interactions without impact.",
+      "correct_way": "Link components to efficiency and effectiveness."
+    }
+  ],
+  "exam_tips": [
+    "Identify the current approach from scenario words ('upgraded the server' = vertical).",
+    "Give advantages and limitations in equal numbers when asked.",
+    "Use real-time replication and automated failover in availability answers.",
+    "Show downtime calculations in hours."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Adding memory and processors to one server is:",
+      "options": [
+        "Horizontal scaling",
+        "Vertical scaling",
+        "Load balancing",
+        "Replication"
+      ],
+      "answer": 1,
+      "explanation": "Vertical.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Adding more servers to share workload is:",
+      "options": [
+        "Horizontal scaling",
+        "Vertical scaling",
+        "Normalization",
+        "Virtualization only"
+      ],
+      "answer": 0,
+      "explanation": "Horizontal.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Automatic switching to a standby system is:",
+      "options": [
+        "Failback",
+        "Backup",
+        "Failover",
+        "Archiving"
+      ],
+      "answer": 2,
+      "explanation": "Failover.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A device spreading traffic across servers is a:",
+      "options": [
+        "Router",
+        "Switch",
+        "Firewall",
+        "Load balancer"
+      ],
+      "answer": 3,
+      "explanation": "Load balancer.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A key limitation of vertical scaling is:",
+      "options": [
+        "Complex data sync",
+        "Hardware capacity ceiling",
+        "Many servers to manage",
+        "Need for a load balancer"
+      ],
+      "answer": 1,
+      "explanation": "Hardware ceiling.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A key advantage of horizontal scaling is:",
+      "options": [
+        "Improved fault tolerance",
+        "Simpler design",
+        "Fewer servers",
+        "No network needed"
+      ],
+      "answer": 0,
+      "explanation": "Workload transfers on failure.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A fully equipped site with real-time replicated data is a:",
+      "options": [
+        "Cold site",
+        "Warm site",
+        "Hot site",
+        "Mirror printer"
+      ],
+      "answer": 2,
+      "explanation": "Hot site.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The slowest component limiting overall performance is the:",
+      "options": [
+        "Load balancer",
+        "Hypervisor",
+        "Data mart",
+        "Bottleneck"
+      ],
+      "answer": 3,
+      "explanation": "Bottleneck.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Transactions processed per hour measures:",
+      "options": [
+        "Latency",
+        "Throughput",
+        "Availability",
+        "Utilisation"
+      ],
+      "answer": 1,
+      "explanation": "Throughput.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Month-end backups with manual restore mainly cause:",
+      "options": [
+        "Long downtime and data loss",
+        "Faster recovery",
+        "Lower storage costs only",
+        "Stronger passwords"
+      ],
+      "answer": 0,
+      "explanation": "Spring 2026 Q4(c) theme.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Availability of 99.9% over 8,760 hours allows downtime of about:",
+      "options": [
+        "0.88 hours",
+        "87.6 hours",
+        "8.76 hours",
+        "876 hours"
+      ],
+      "answer": 2,
+      "explanation": "8,760 × 0.1% = 8.76 hours.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A simplicity advantage of vertical scaling is:",
+      "options": [
+        "Unlimited growth",
+        "Automatic fault tolerance",
+        "Distributed data",
+        "Fewer dependencies to manage"
+      ],
+      "answer": 3,
+      "explanation": "One server, fewer dependencies.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain vertical scaling and give two advantages and two limitations.",
+      "model_answer": "1. **Vertical scaling** increases the capacity of a **single server** by adding processing power, memory or storage.\n2. Advantage: **simple** to implement with no change to application design.\n3. Advantage: **fewer dependencies**, so administration is easier.\n4. Limitation: a **hardware ceiling**; the server eventually reaches maximum capacity.\n5. Limitation: a **single point of failure**; if it fails, the service stops.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Advantage 1",
+          "marks": 1
+        },
+        {
+          "point": "Advantage 2",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 1",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Recommend a scaling approach for an online platform facing heavy peak demand on a single maxed-out server, and explain three advantages.",
+      "model_answer": "1. Recommend **horizontal scaling**: add servers behind a load balancer, ideally with cloud elasticity.\n2. It **overcomes single-server capacity limits**, because capacity grows by adding servers.\n3. It improves **fault tolerance**, since workload transfers to other servers if one fails.\n4. It allows **elastic, cost-effective** handling of peaks by adding and removing servers as needed.",
+      "marking_points": [
+        {
+          "point": "Recommendation",
+          "marks": 1
+        },
+        {
+          "point": "Capacity",
+          "marks": 1
+        },
+        {
+          "point": "Fault tolerance",
+          "marks": 1
+        },
+        {
+          "point": "Elasticity/cost",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "A hospital copies data to a backup server 1,000 km away once a month; restoration needs specialist staff. When the main server failed, services were down for two days. Explain why the backup server was insufficient and how redundancy and failover would help.",
+      "model_answer": "1. **Monthly copying** means data entered since the last transfer could be lost (large RPO).\n2. **Manual restoration** depending on scarce skilled staff caused long delays (large RTO).\n3. There was **no automated failover**, so services stopped until staff intervened.\n4. Redundancy with **real-time replication** keeps the backup up to date, minimising data loss.\n5. **Automated failover**, documented procedures and regular testing switch services quickly to the backup, minimising downtime.",
+      "marking_points": [
+        {
+          "point": "Monthly copy",
+          "marks": 1
+        },
+        {
+          "point": "Manual restore",
+          "marks": 1
+        },
+        {
+          "point": "No failover",
+          "marks": 1
+        },
+        {
+          "point": "Replication",
+          "marks": 1
+        },
+        {
+          "point": "Automated failover",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "How do IT components work together in a transaction?",
+    "What is a bottleneck?",
+    "What's the difference between vertical and horizontal scaling?",
+    "When should a company scale horizontally?",
+    "What is a load balancer?",
+    "What is failover?",
+    "Why isn't a backup server enough on its own?",
+    "How do I calculate downtime from an availability percentage?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(a)(i)",
+      "marks": 5,
+      "what_was_tested": "Identify vertical scaling and its advantages and limitations (Q6 pass rate 35%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(a)(ii)",
+      "marks": 4,
+      "what_was_tested": "Recommend horizontal scaling and three advantages",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(c)",
+      "marks": 5,
+      "what_was_tested": "Why a backup server was insufficient; redundancy and failover to minimise downtime (Q4 pass rate 18%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Availability percentages and hot/warm/cold site recovery times are general industry rules of thumb, not ICAP figures.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

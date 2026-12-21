@@ -1,0 +1,515 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T17",
+  "order": 17,
+  "section": "B",
+  "title": "Machine learning and deep learning in analytics",
+  "standards": [
+    "Syllabus B.9"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "B.9 (P1/T1): Understand how AI techniques, such as machine learning and deep learning enhance data analytics and decision-making"
+  ],
+  "summary": "This chapter covers the meaning and process of machine learning, supervised, unsupervised and reinforcement learning, deep learning and neural networks, backpropagation, types of neural networks, how ML enhances analytics and decisions, and its limitations and controls.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Machine learning: meaning and process",
+      "content": "The syllabus asks students to **understand how AI techniques, such as machine learning and deep learning, enhance data analytics and decision-making** (B.9).\n\n**Machine learning (ML)** is a branch of AI in which systems **learn patterns from data** and improve their performance **without being explicitly programmed** with rules for every case.\n\n**Traditional programming versus machine learning**\n\n| Traditional programming | Machine learning |\n|---|---|\n| Humans write rules; computer applies them to data | Computer learns rules (a model) from data and outcomes |\n| Rules must be updated manually | Model can be retrained as new data arrive |\n| Works well for clear, stable logic | Works well for complex patterns (fraud, images, language) |\n\n**The machine learning process**\n\n1. **Define the problem** (for example, predict which customers will default).\n2. **Collect and prepare data**, including cleaning and selecting relevant **features** (input variables).\n3. **Split data** into **training** and **testing** (and validation) sets.\n4. **Train the model** on training data so it learns the relationship between inputs and outcomes.\n5. **Evaluate** the model on unseen test data using measures such as accuracy, precision and error rates.\n6. **Deploy** the model to make predictions on new data.\n7. **Monitor and retrain** as conditions change (model drift).\n\n**Overfitting** occurs when a model learns the training data too closely, including noise, and performs poorly on new data; testing on unseen data helps detect it.\n\n**Example.** A bank trains a model on five years of loan data with features such as income, existing debt and repayment history; it then scores new applicants for default risk.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Types of machine learning",
+      "content": "**1. Supervised learning**\n\n- The model learns from **labelled data** (inputs with known correct outputs).\n- **Classification:** predicting categories (fraud / not fraud; approve / reject).\n- **Regression:** predicting numbers (sales next month, house prices).\n- Examples: credit scoring, spam filters, demand forecasting.\n\n**2. Unsupervised learning**\n\n- The model finds **patterns in unlabelled data**.\n- **Clustering:** grouping similar items (customer segmentation).\n- **Association:** finding items that occur together (market basket analysis).\n- **Anomaly detection:** spotting unusual transactions.\n\n**3. Reinforcement learning**\n\n- An agent learns by **trial and error**, receiving **rewards or penalties** for actions, to maximise long-term reward.\n- Examples: dynamic pricing, robotics, game playing, optimising delivery routes or warehouse robots.\n\n**4. Semi-supervised and self-supervised learning** combine small amounts of labelled data with large unlabelled datasets.\n\n**Matching problems to types**\n\n| Problem | Type |\n|---|---|\n| Predict whether an insurance claim is fraudulent using past labelled claims | Supervised (classification) |\n| Group customers by buying behaviour with no predefined groups | Unsupervised (clustering) |\n| Forecast electricity demand in MW | Supervised (regression) |\n| Teach a robot to pick items efficiently through rewards | Reinforcement learning |\n\n**Common algorithms** include linear and logistic regression, decision trees, random forests, support vector machines, k-means clustering and neural networks.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Deep learning and neural networks",
+      "content": "**Deep learning** is a subset of machine learning using **artificial neural networks with many layers** (\"deep\" networks) to learn complex patterns from large amounts of data, such as images, speech and text.\n\n**Structure of a neural network** (loosely modelled on the human brain)\n\n- **Input layer:** receives the data (for example pixel values or transaction features).\n- **Hidden layers:** neurons (nodes) that transform inputs using **weights**, **biases** and **activation functions**; more layers allow more complex patterns.\n- **Output layer:** produces the prediction (for example \"fraud\" probability).\n\n**How neural networks learn – backpropagation**\n\n1. **Forward pass:** input data move through the layers to produce an output.\n2. **Loss calculation:** a **loss (error) function** measures the difference between predicted and actual output.\n3. **Backward pass (backpropagation):** the error is propagated backwards through the network, calculating how much each weight contributed to it.\n4. **Weight update:** an optimisation method such as **gradient descent** adjusts the weights to reduce the error.\n5. The process repeats over many examples and cycles (**epochs**) until the error is acceptably low.\n\n**Spring 2026 Q5(c)** (5 marks, 32% pass for Q5): explain how neural networks learn and identify four types. The examiners noted that students did not mention **backpropagation**, involving the **forward pass, loss calculation and backward pass**.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Types of neural networks",
+      "content": "| Type | How it works | Typical uses |\n|---|---|---|\n| **Feedforward neural network (multilayer perceptron)** | Data flow one way from input to output | Credit scoring, simple classification |\n| **Convolutional neural network (CNN)** | Uses filters to detect spatial patterns (edges, shapes) | Image and video recognition, document scanning, quality inspection |\n| **Recurrent neural network (RNN)** | Has loops that keep memory of previous inputs, suited to sequences | Time series, speech, text |\n| **Long short-term memory (LSTM)** | A type of RNN that remembers longer-term patterns | Forecasting, language translation |\n| **Transformer networks** | Use \"attention\" to weigh relationships across a whole sequence | Large language models, chatbots, generative AI |\n| **Generative adversarial network (GAN)** | Two networks (generator and discriminator) compete | Creating synthetic images or data |\n| **Autoencoders** | Compress and reconstruct data | Anomaly detection, noise reduction |\n\n**Selecting a network**\n\n- **Images** (cheque scanning, product defects): CNN.\n- **Sequences over time** (sales forecasting, sensor readings): RNN or LSTM.\n- **Language** (chatbots, summarising contracts): transformers.\n- **Synthetic data generation**: GANs.\n\n**Example (own).** An insurer uses a CNN to assess car damage from customers' photos and estimate repair costs, while an LSTM forecasts monthly claims volumes to plan staffing.\n\n**Requirements of deep learning:** very large labelled datasets, high computing power (often GPUs in the cloud), and specialist skills. Models can be hard to interpret.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "How ML and deep learning enhance analytics and decisions",
+      "content": "**Enhancements to data analytics**\n\n1. **Predictive power:** more accurate forecasts of demand, defaults, churn and failures (predictive analytics, chapter 4).\n2. **Prescriptive recommendations:** combined with optimisation, models recommend prices, stock levels and actions.\n3. **Analysing unstructured data:** deep learning reads images, documents, speech and text that traditional analytics cannot.\n4. **Real-time decisions:** models score transactions instantly (fraud alerts, approvals).\n5. **Pattern discovery:** clustering and anomaly detection reveal hidden segments and unusual activity.\n6. **Scale and speed:** analysing millions of records continuously.\n7. **Continuous improvement:** models improve as more data arrive.\n\n**Applications in finance and accounting**\n\n- automated invoice capture and coding using document recognition;\n- anomaly detection in journal entries for audit;\n- cash flow and revenue forecasting;\n- credit risk scoring and collections prioritisation;\n- expense claim fraud detection;\n- sentiment analysis of customer feedback.\n\n**Example (own).** A retailer previously forecast demand using last year's sales plus 5%. An ML model including weather, promotions, holidays and local events reduces forecast error, cutting stock-outs and excess inventory. A reinforcement learning pricing engine then adjusts markdowns daily.\n\n**Decision support versus automation.** ML can **support** human decisions (recommendations reviewed by managers) or **automate** them (instant card fraud blocking). The higher the impact of a decision on people, the stronger the case for human oversight.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Limitations and risks of ML and deep learning",
+      "content": "**Limitations and risks**\n\n- **Data dependency:** models need large volumes of good-quality, representative data; poor data give poor models.\n- **Bias:** models trained on biased historical data can make unfair decisions (for example in hiring or lending).\n- **Lack of explainability:** deep learning models are often \"black boxes\", making it hard to justify decisions to customers, auditors and regulators.\n- **Overfitting and model drift:** models may perform well in testing but deteriorate as conditions change.\n- **Over-reliance:** managers may accept outputs without challenge.\n- **Privacy:** training on personal data raises consent and data protection issues.\n- **Security:** models can be attacked (manipulated inputs, data poisoning).\n- **Cost and skills:** computing power and data scientists are expensive and scarce.\n\n**Controls and good practice**\n\n1. **Data governance:** quality, representativeness and lineage of training data.\n2. **Bias testing** across groups before and after deployment.\n3. **Explainability techniques** and documentation of model logic.\n4. **Human review** of significant or borderline decisions.\n5. **Independent validation** of models and periodic **monitoring and retraining**.\n6. **Access control and change management** over models.\n7. **Ethical review** and clear accountability.\n\n**Example.** An AI procurement tool trained on past purchase data recommends order quantities without explaining its logic, and managers approve them without review. Risks include inherited bias from unrepresentative history and excessive reliance on AI. Mitigation: explainable outputs, formal review of significant orders, and regular comparison of recommendations with actual demand.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Machine learning",
+      "definition": "AI technique where systems learn patterns from data without explicit rules."
+    },
+    {
+      "term": "Supervised learning",
+      "definition": "Learning from labelled data to predict known outcomes."
+    },
+    {
+      "term": "Unsupervised learning",
+      "definition": "Finding patterns in unlabelled data, such as clusters."
+    },
+    {
+      "term": "Reinforcement learning",
+      "definition": "Learning by trial and error using rewards and penalties."
+    },
+    {
+      "term": "Deep learning",
+      "definition": "Machine learning using neural networks with many layers."
+    },
+    {
+      "term": "Neural network",
+      "definition": "A model of connected nodes in input, hidden and output layers."
+    },
+    {
+      "term": "Backpropagation",
+      "definition": "Learning by forward pass, loss calculation and backward pass to adjust weights."
+    },
+    {
+      "term": "Overfitting",
+      "definition": "A model fitting training data too closely and performing poorly on new data."
+    },
+    {
+      "term": "Convolutional neural network",
+      "definition": "A network specialised for images using filters."
+    },
+    {
+      "term": "Model drift",
+      "definition": "Decline in model accuracy as real-world conditions change."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ML types",
+      "content": "Supervised (labelled: classification/regression) | Unsupervised (clustering/association) | Reinforcement (rewards)",
+      "when_to_use": "Matching problems."
+    },
+    {
+      "name": "Backpropagation",
+      "content": "Forward pass → loss calculation → backward pass → weight update (repeat over epochs)",
+      "when_to_use": "How neural networks learn."
+    },
+    {
+      "name": "Network types",
+      "content": "Feedforward, CNN (images), RNN/LSTM (sequences), transformers (language), GAN (generation)",
+      "when_to_use": "Neural network types."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the type of machine learning: (a) predicting whether emails are spam using thousands of labelled emails; (b) grouping customers into segments by buying behaviour; (c) a warehouse robot learning the fastest picking routes through rewards; (d) forecasting next month's sales in rupees.",
+      "solution_steps": [
+        "(a) Labelled outcomes, category prediction: supervised learning (classification).",
+        "(b) No labels, finding groups: unsupervised learning (clustering).",
+        "(c) Learning from rewards: reinforcement learning.",
+        "(d) Labelled history predicting a number: supervised learning (regression)."
+      ],
+      "final_answer": "(a) supervised classification; (b) unsupervised clustering; (c) reinforcement; (d) supervised regression.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Explain how a neural network learns to detect fraudulent card transactions.",
+      "solution_steps": [
+        "Historical transactions labelled 'fraud' or 'genuine' are used, with features such as amount, location, time and merchant type.",
+        "Forward pass: each transaction's features pass through the input, hidden and output layers to produce a fraud probability.",
+        "Loss calculation: a loss function measures how far the predicted probability is from the actual label.",
+        "Backward pass: the error is propagated back through the network to find each weight's contribution, and gradient descent adjusts the weights.",
+        "Repeating this over many transactions and epochs reduces the error; the model is then tested on unseen transactions before deployment."
+      ],
+      "final_answer": "Through backpropagation: forward pass, loss calculation, backward pass and weight updates repeated over many examples.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A lender plans to use a deep learning model to approve loans automatically. Discuss three risks and recommend controls for each.",
+      "solution_steps": [
+        "Bias: historical approvals may reflect unfair treatment of some groups; test outcomes across groups and remove or adjust problematic features.",
+        "Lack of explainability: rejected applicants and regulators may require reasons; use explainability techniques, document model logic, or use a more interpretable model for final decisions.",
+        "Over-reliance and model drift: economic changes may make the model inaccurate while staff stop questioning it; keep human review for borderline and rejected cases, monitor performance and retrain regularly.",
+        "Data privacy and security should also be addressed through consent, access controls and protection against manipulated inputs."
+      ],
+      "final_answer": "Manage bias, explainability and drift/over-reliance through testing, documentation, human review and monitoring.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Explaining neural network learning without backpropagation.",
+      "correct_way": "Describe forward pass, loss calculation and backward pass."
+    },
+    {
+      "mistake": "Calling clustering supervised learning.",
+      "correct_way": "Clustering uses unlabelled data: unsupervised."
+    },
+    {
+      "mistake": "Listing fewer than the required number of network types.",
+      "correct_way": "Name four distinct types when asked."
+    },
+    {
+      "mistake": "Treating ML outputs as always correct.",
+      "correct_way": "Models can be biased, overfitted or drift."
+    },
+    {
+      "mistake": "Confusing AI with ML and deep learning.",
+      "correct_way": "ML is a subset of AI; deep learning is a subset of ML."
+    },
+    {
+      "mistake": "Ignoring data requirements of deep learning.",
+      "correct_way": "Large, good-quality data and computing power are needed."
+    }
+  ],
+  "exam_tips": [
+    "Remember the nesting: AI ⊃ machine learning ⊃ deep learning.",
+    "Use the four backpropagation steps when asked how networks learn.",
+    "Match neural network types to data types (images, sequences, language).",
+    "Balance benefits with risks such as bias and explainability."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Learning from labelled data to predict outcomes is:",
+      "options": [
+        "Unsupervised learning",
+        "Supervised learning",
+        "Reinforcement learning",
+        "Clustering"
+      ],
+      "answer": 1,
+      "explanation": "Supervised.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Neural networks learn mainly through:",
+      "options": [
+        "Backpropagation",
+        "Normalization",
+        "Encryption",
+        "Replication"
+      ],
+      "answer": 0,
+      "explanation": "Backpropagation.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The network type best suited to image recognition is a:",
+      "options": [
+        "RNN",
+        "Autoencoder only",
+        "CNN",
+        "Decision table"
+      ],
+      "answer": 2,
+      "explanation": "CNN.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Grouping customers with no predefined categories is:",
+      "options": [
+        "Regression",
+        "Classification",
+        "Reinforcement",
+        "Clustering"
+      ],
+      "answer": 3,
+      "explanation": "Unsupervised clustering.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Measuring the difference between predicted and actual output is the:",
+      "options": [
+        "Forward pass",
+        "Loss calculation",
+        "Data split",
+        "Deployment"
+      ],
+      "answer": 1,
+      "explanation": "Loss function.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "An agent learning through rewards and penalties uses:",
+      "options": [
+        "Reinforcement learning",
+        "Supervised regression",
+        "Clustering",
+        "Association rules"
+      ],
+      "answer": 0,
+      "explanation": "Reinforcement.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A model performing well on training data but poorly on new data is:",
+      "options": [
+        "Normalized",
+        "Drifted by design",
+        "Overfitted",
+        "Encrypted"
+      ],
+      "answer": 2,
+      "explanation": "Overfitting.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Large language models are mainly based on:",
+      "options": [
+        "CNNs",
+        "Decision trees",
+        "GANs",
+        "Transformer networks"
+      ],
+      "answer": 3,
+      "explanation": "Transformers.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Networks with loops that remember previous inputs are:",
+      "options": [
+        "Feedforward networks",
+        "Recurrent neural networks",
+        "CNNs",
+        "Expert systems"
+      ],
+      "answer": 1,
+      "explanation": "RNNs.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Declining model accuracy as conditions change is:",
+      "options": [
+        "Model drift",
+        "Overfitting at training",
+        "Data masking",
+        "Normalization"
+      ],
+      "answer": 0,
+      "explanation": "Drift.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Adjusting weights to reduce error after backpropagation commonly uses:",
+      "options": [
+        "K-means",
+        "Hashing",
+        "Gradient descent",
+        "Data cleaning"
+      ],
+      "answer": 2,
+      "explanation": "Gradient descent.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A key concern with deep learning in lending decisions is:",
+      "options": [
+        "Too much interpretability",
+        "Small data needs",
+        "Low computing cost",
+        "Lack of explainability"
+      ],
+      "answer": 3,
+      "explanation": "Black box.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain how neural networks learn and identify four types of neural networks.",
+      "model_answer": "1. **Forward pass:** inputs pass through layers to produce an output.\n2. **Loss calculation:** a loss function measures the error against the actual result.\n3. **Backward pass (backpropagation):** the error is sent back and weights are adjusted (e.g. by gradient descent), repeated over many epochs.\n4. Types: **feedforward networks** and **convolutional neural networks (CNNs)**.\n5. Types: **recurrent neural networks (RNNs/LSTMs)** and **transformer networks** (or GANs).",
+      "marking_points": [
+        {
+          "point": "Forward",
+          "marks": 1
+        },
+        {
+          "point": "Loss",
+          "marks": 1
+        },
+        {
+          "point": "Backward",
+          "marks": 1
+        },
+        {
+          "point": "Types 1-2",
+          "marks": 1
+        },
+        {
+          "point": "Types 3-4",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain supervised, unsupervised and reinforcement learning, giving a business example of each.",
+      "model_answer": "1. **Supervised learning:** learns from labelled data to predict outcomes.\n2. Example: credit scoring or fraud classification.\n3. **Unsupervised learning:** finds patterns in unlabelled data.\n4. Example: customer segmentation through clustering.\n5. **Reinforcement learning:** learns by trial and error from rewards.\n6. Example: dynamic pricing or warehouse robot routing.",
+      "marking_points": [
+        {
+          "point": "Supervised",
+          "marks": 1
+        },
+        {
+          "point": "Example",
+          "marks": 1
+        },
+        {
+          "point": "Unsupervised",
+          "marks": 1
+        },
+        {
+          "point": "Example",
+          "marks": 1
+        },
+        {
+          "point": "Reinforcement",
+          "marks": 1
+        },
+        {
+          "point": "Example",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Explain how machine learning and deep learning enhance data analytics and decision-making in an organisation.",
+      "model_answer": "1. **More accurate predictions** of demand, defaults and failures.\n2. **Analysis of unstructured data** such as images, documents and speech using deep learning.\n3. **Real-time decisions**, such as instant fraud scoring.\n4. **Pattern discovery** through clustering and anomaly detection.\n5. **Prescriptive recommendations and continuous improvement** as models learn from new data, while human oversight remains for high-impact decisions.",
+      "marking_points": [
+        {
+          "point": "Prediction",
+          "marks": 1
+        },
+        {
+          "point": "Unstructured data",
+          "marks": 1
+        },
+        {
+          "point": "Real-time",
+          "marks": 1
+        },
+        {
+          "point": "Patterns",
+          "marks": 1
+        },
+        {
+          "point": "Recommendations",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What is the difference between AI, machine learning and deep learning?",
+    "What are the types of machine learning?",
+    "How do neural networks learn?",
+    "What is backpropagation?",
+    "What types of neural network should I know?",
+    "What is overfitting?",
+    "How does machine learning improve decision-making?",
+    "What are the risks of using AI models for decisions?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(c)",
+      "marks": 5,
+      "what_was_tested": "How neural networks learn (backpropagation) and four types of neural networks (Q5 pass rate 32%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The list of neural network types is general; ICAP's study text may list a different set of four types.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

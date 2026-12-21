@@ -1,0 +1,525 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T13",
+  "order": 13,
+  "section": "B",
+  "title": "Enterprise resource planning systems",
+  "standards": [
+    "Syllabus B.5"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.5 (P1/T1): Specify core features and components of ERP systems"
+  ],
+  "summary": "This chapter covers the meaning and core features of ERP, its modules and technical components, on-premise, cloud and hybrid ERP, and the benefits, challenges and implementation stages of ERP.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What an ERP system is",
+      "content": "The syllabus asks students to **specify core features and components of ERP systems** (B.5).\n\n**Enterprise resource planning (ERP)** is an **integrated suite of business applications** that shares a **common database** and supports the organisation's core processes: finance, procurement, inventory, production, sales, human resources and more.\n\n**Before ERP**, organisations often ran separate systems for each department. The same customer or product was stored several times, data were re-keyed between systems, reports conflicted and month-end closing was slow.\n\n**With ERP**, a transaction entered once updates all related modules. For example, a sales order:\n\n1. checks **stock** in the inventory module;\n2. reserves goods and triggers **picking and dispatch**;\n3. raises an **invoice** and posts to **accounts receivable** and the **general ledger**;\n4. updates **sales analytics** and, if stock falls below the reorder level, triggers a **purchase requisition**.\n\n**Core features**\n\n1. **Integration:** modules share data and processes.\n2. **Central database:** one version of master data (customers, suppliers, items, employees).\n3. **Real-time processing and reporting.**\n4. **Standardised business processes** based on built-in best practice.\n5. **Modular structure:** organisations implement the modules they need.\n6. **Workflow and approvals** built into processes.\n7. **Role-based security and audit trails.**\n8. **Scalability** for growth and multiple companies, currencies and locations.\n9. **Configurable** to the organisation's needs without heavy programming.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Components and modules of ERP",
+      "content": "**Typical ERP modules**\n\n| Module | Main functions |\n|---|---|\n| **Financial accounting** | General ledger, payables, receivables, fixed assets, cash management, financial statements |\n| **Management accounting / controlling** | Cost centres, budgets, product costing, profitability analysis |\n| **Procurement (purchasing)** | Requisitions, purchase orders, supplier management, goods receipt, three-way matching |\n| **Inventory and warehouse management** | Stock levels, movements, valuation, locations |\n| **Production / manufacturing** | Bills of materials, production planning, work orders, MRP |\n| **Sales and distribution** | Quotations, sales orders, pricing, shipping, invoicing |\n| **Human resources and payroll** | Employee records, attendance, payroll, recruitment |\n| **Customer relationship management (CRM)** | Leads, customer service, marketing campaigns |\n| **Supply chain management** | Demand planning, logistics |\n| **Business intelligence and reporting** | Dashboards, analytics, management reports |\n\n**Technical components**\n\n- **Central database** holding shared master and transaction data;\n- **application layer** containing business logic of each module;\n- **user interface** (desktop, web, mobile);\n- **integration tools / APIs** to connect with banks, e-commerce sites, tax authorities and other systems;\n- **workflow engine** for approvals;\n- **security and administration** (user roles, access control, logs);\n- **reporting and analytics tools.**\n\n**Example.** In a manufacturing company, the production module uses the bill of materials to calculate material needs, the procurement module raises purchase orders, the inventory module records receipts, and the finance module values stock and pays suppliers, all from the same data.\n\n**Industry versions.** Vendors offer industry-specific ERP versions (for example for retail, pharmaceuticals or banking) with processes and reports suited to that sector, reducing the need for customisation.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "On-premise ERP",
+      "content": "**On-premise ERP** is installed and run on the organisation's **own servers** in its own data centre, managed by its own IT staff. The organisation usually buys **perpetual licences** and pays annual maintenance.\n\n**Distinct features**\n\n1. **Full control** over hardware, software, data and security.\n2. **High degree of customisation** to unique processes.\n3. **Data stored on-site**, which may help meet data-residency or regulatory requirements.\n4. **High upfront capital cost** (hardware, licences, implementation).\n5. **In-house responsibility** for maintenance, upgrades, backups and security.\n6. Can operate **without dependence on internet connectivity** for internal users.\n\n**Advantages**\n\n- control and customisation;\n- data kept within the organisation;\n- suitable for complex or highly regulated businesses.\n\n**Disadvantages**\n\n- large initial investment and longer implementation;\n- need for skilled IT staff;\n- upgrades are complex and often delayed, so organisations fall behind current versions;\n- scalability limited by own hardware.\n\n**Upgrades.** Because upgrades are the organisation's responsibility, many on-premise users run versions several years old, missing new features and security fixes.\n\n**Example.** A large bank runs its ERP on-premise in its own data centre because it wants full control over sensitive financial data and extensive customisation to its processes.\n\n**Spring 2026 Q5(a)** (6 marks, 32% pass for Q5) asked for two distinct features each of on-premise, cloud and hybrid ERP.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Cloud ERP",
+      "content": "**Cloud ERP** is hosted by a **provider** on its infrastructure and accessed over the **internet**, usually as **Software as a Service (SaaS)** on a **subscription** basis.\n\n**Distinct features**\n\n1. **Subscription pricing** (operating expense) with **low upfront cost**.\n2. **Provider manages** infrastructure, maintenance, security patches and **automatic upgrades**.\n3. **Faster deployment** than on-premise, because no hardware must be bought and installed.\n4. **Accessible anywhere** through browsers and mobile apps.\n5. **Scalability:** users and capacity can be added easily.\n6. **Less customisation** than on-premise; configuration within the provider's options.\n\n**Advantages**\n\n- lower initial cost and predictable fees;\n- always on the latest version;\n- suitable for growing and smaller organisations without large IT teams;\n- supports remote work.\n\n**Disadvantages**\n\n- **less direct control** over data and systems, which sit with the provider;\n- dependence on **internet connectivity** and the provider's reliability;\n- data-residency and **privacy concerns**;\n- long-run subscription costs may exceed on-premise costs;\n- limited deep customisation.\n\n**Autumn 2026 Q1(v)** (1 mark): the statement that is NOT correct was that **cloud ERP provides greater control over data than on-premise ERP**. On-premise systems give more control and customisation; cloud ERP is faster to deploy.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Hybrid ERP",
+      "content": "**Hybrid ERP** combines **on-premise and cloud** components. Some modules or data are kept on the organisation's servers, while others run in the cloud, with integration between them.\n\n**Distinct features**\n\n1. **Flexible deployment:** the business chooses which **modules or data to host on-premise** and which to **move to the cloud**, according to **security, performance and compliance** needs.\n2. **Optimised costs:** keeping **mission-critical** systems on-premise while using the **cost advantages of the cloud** for non-core functions.\n3. **Gradual migration:** organisations can move to the cloud in stages.\n4. **Integration requirement:** strong interfaces are needed so data flow correctly between environments.\n\n**Typical arrangement**\n\n- **On-premise:** core finance and manufacturing modules holding sensitive data.\n- **Cloud:** CRM, HR, expense management, e-commerce or regional subsidiaries' systems (\"two-tier ERP\").\n\n**Advantages:** balances control and flexibility; supports compliance; reduces risk of a \"big bang\" migration.\n\n**Disadvantages:** **integration complexity**, two environments to secure and maintain, possible data inconsistency, and need for skills in both.\n\n**Spring 2026 Q5(a):** the examiners noted that students could not explain hybrid ERP's key features: **flexible deployment** (choosing which modules or data to host where) and **optimised costs** (mission-critical systems on-premise, cloud for non-core functions).",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Benefits, challenges and implementation of ERP",
+      "content": "**Benefits of ERP**\n\n- **single source of truth** and consistent reporting;\n- **elimination of duplicate data entry** and fewer errors;\n- **real-time visibility** of inventory, sales and cash;\n- **faster month-end close** and improved financial control;\n- **standardised processes** across locations;\n- **built-in controls** such as approvals, segregation of duties and audit trails;\n- better **customer service** and **decision-making**.\n\n**Challenges and risks**\n\n- **high cost and long implementation** projects that often overrun;\n- **change management:** staff resist new processes;\n- **data migration** errors from legacy systems;\n- **over-customisation** making upgrades difficult;\n- **dependence on the vendor**;\n- business disruption during **go-live**;\n- **skills gaps** in using and supporting the system.\n\n**Implementation stages**\n\n1. Business case and **selection** of ERP and implementation partner.\n2. **Planning** and process design (fit-gap analysis).\n3. **Configuration** and limited customisation.\n4. **Data migration** (cleansing, mapping, reconciliation).\n5. **Testing** (unit, integration, user acceptance).\n6. **Training** and change management.\n7. **Go-live** (big bang, phased or parallel running).\n8. **Post-implementation review** and continuous improvement.\n\n**Example (own).** A pharmaceutical distributor implements ERP in phases: finance and procurement first, then warehousing. Phasing reduces disruption, but interfaces with old systems must work during the transition.\n\n**Go-live approaches.** A big-bang go-live switches everything at once (fast but risky); a phased go-live moves module by module; parallel running operates old and new systems together, which is safest but costly.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ERP",
+      "definition": "An integrated suite of business applications sharing a common database."
+    },
+    {
+      "term": "Module",
+      "definition": "A functional component of an ERP such as finance or procurement."
+    },
+    {
+      "term": "Master data",
+      "definition": "Core shared data such as customers, suppliers, items and employees."
+    },
+    {
+      "term": "On-premise ERP",
+      "definition": "ERP installed on the organisation's own servers."
+    },
+    {
+      "term": "Cloud ERP",
+      "definition": "ERP hosted by a provider and accessed over the internet, usually as SaaS."
+    },
+    {
+      "term": "Hybrid ERP",
+      "definition": "ERP combining on-premise and cloud components."
+    },
+    {
+      "term": "Two-tier ERP",
+      "definition": "A central ERP at head office with simpler, often cloud, ERPs at subsidiaries."
+    },
+    {
+      "term": "Fit-gap analysis",
+      "definition": "Comparing business requirements with ERP standard functions."
+    },
+    {
+      "term": "Data migration",
+      "definition": "Transferring and converting data from legacy systems to the ERP."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ERP deployment comparison",
+      "content": "On-premise: control, customisation, high upfront cost | Cloud: subscription, fast deployment, auto-updates, less control | Hybrid: flexible deployment, optimised costs, integration needs",
+      "when_to_use": "ERP option questions."
+    },
+    {
+      "name": "Implementation stages",
+      "content": "Business case → plan → configure → migrate data → test → train → go-live → review",
+      "when_to_use": "ERP projects."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the ERP module for each activity: (a) recording supplier invoices; (b) calculating employee salaries; (c) planning raw material requirements for production; (d) managing customer leads.",
+      "solution_steps": [
+        "(a) Supplier invoices are recorded in financial accounting (accounts payable), linked to procurement.",
+        "(b) Salaries are calculated in the human resources and payroll module.",
+        "(c) Material requirements are planned in the production/manufacturing module.",
+        "(d) Customer leads are managed in the CRM module."
+      ],
+      "final_answer": "(a) finance/payables; (b) HR/payroll; (c) production; (d) CRM.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A pharmaceutical group wants to keep its regulated manufacturing and finance data under its own control but use modern cloud tools for HR, CRM and expense claims. Recommend an ERP deployment and explain two features and two challenges.",
+      "solution_steps": [
+        "Recommend hybrid ERP.",
+        "Feature 1: flexible deployment – regulated manufacturing and finance stay on-premise, while HR, CRM and expenses run in the cloud.",
+        "Feature 2: optimised costs – mission-critical systems remain on owned infrastructure, while non-core functions use lower-cost subscriptions.",
+        "Challenge 1: integration complexity – interfaces must keep employee, customer and cost data consistent between environments.",
+        "Challenge 2: two environments to secure and maintain, requiring skills in both and careful vendor management."
+      ],
+      "final_answer": "Hybrid ERP: flexible deployment and optimised cost, but integration and dual-management challenges.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A textile company's ERP project is behind schedule: legacy customer data contain duplicates, managers want the ERP changed to match every old process, and staff say they were not trained. Analyse the risks and recommend actions.",
+      "solution_steps": [
+        "Data migration risk: duplicates will corrupt ERP master data; cleanse and de-duplicate before migration, assign data owners and reconcile migrated balances.",
+        "Over-customisation risk: changing the ERP for every old process increases cost, delays and upgrade difficulty; perform fit-gap analysis and adopt standard processes where possible.",
+        "Change management and training risk: untrained staff will make errors and resist the system; run role-based training, appoint super-users and communicate benefits.",
+        "Governance: a steering committee should control scope, monitor the timeline and approve customisations.",
+        "Consider a phased go-live and parallel running for critical processes to reduce disruption."
+      ],
+      "final_answer": "Cleanse data, limit customisation, train users and strengthen project governance.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying cloud ERP gives more control over data than on-premise.",
+      "correct_way": "On-premise gives more control; cloud is faster to deploy."
+    },
+    {
+      "mistake": "Describing hybrid ERP only as 'a mix'.",
+      "correct_way": "Explain flexible deployment and optimised costs."
+    },
+    {
+      "mistake": "Giving the same feature for all three deployment types.",
+      "correct_way": "Give distinct features for each."
+    },
+    {
+      "mistake": "Ignoring data migration in implementation answers.",
+      "correct_way": "Migration quality is critical."
+    },
+    {
+      "mistake": "Recommending heavy customisation.",
+      "correct_way": "Over-customisation increases cost and upgrade problems."
+    },
+    {
+      "mistake": "Confusing ERP modules with separate standalone systems.",
+      "correct_way": "ERP modules share one database."
+    }
+  ],
+  "exam_tips": [
+    "Learn two distinct features for each ERP deployment option.",
+    "Link ERP benefits to integration and a single database.",
+    "Use the implementation stages to structure project questions.",
+    "Recommend a deployment option by weighing control, cost, speed and compliance."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The defining feature of ERP is:",
+      "options": [
+        "Separate databases per department",
+        "Integration through a common database",
+        "Paper-based processing",
+        "Spreadsheet reporting only"
+      ],
+      "answer": 1,
+      "explanation": "Integration.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Cloud ERP is usually paid for through:",
+      "options": [
+        "Subscriptions",
+        "Perpetual licences only",
+        "Hardware purchases",
+        "No payment"
+      ],
+      "answer": 0,
+      "explanation": "SaaS subscriptions.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "ERP installed on the organisation's own servers is:",
+      "options": [
+        "Cloud ERP",
+        "Hybrid ERP",
+        "On-premise ERP",
+        "Two-tier SaaS"
+      ],
+      "answer": 2,
+      "explanation": "On-premise.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Bills of materials and production planning belong to the:",
+      "options": [
+        "HR module",
+        "CRM module",
+        "Finance module",
+        "Manufacturing module"
+      ],
+      "answer": 3,
+      "explanation": "Manufacturing.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which statement about ERP is NOT correct?",
+      "options": [
+        "On-premise allows more customisation",
+        "Cloud gives more data control",
+        "Cloud deploys faster",
+        "Hybrid keeps sensitive data local"
+      ],
+      "answer": 1,
+      "explanation": "On-premise gives more control.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Choosing which modules to host on-premise and which in the cloud is:",
+      "options": [
+        "Flexible deployment",
+        "Normalization",
+        "Data masking",
+        "Vertical scaling"
+      ],
+      "answer": 0,
+      "explanation": "Hybrid feature.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A key benefit of cloud ERP is:",
+      "options": [
+        "Full hardware control",
+        "Unlimited customisation",
+        "Automatic upgrades by the provider",
+        "No internet needed"
+      ],
+      "answer": 2,
+      "explanation": "Provider manages upgrades.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Comparing business requirements with ERP standard functions is:",
+      "options": [
+        "Data migration",
+        "Go-live",
+        "Load testing",
+        "Fit-gap analysis"
+      ],
+      "answer": 3,
+      "explanation": "Fit-gap.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A disadvantage of on-premise ERP is:",
+      "options": [
+        "Low control",
+        "High upfront cost",
+        "No customisation",
+        "Mandatory internet access"
+      ],
+      "answer": 1,
+      "explanation": "Capital cost.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Changing ERP code for every legacy process mainly risks:",
+      "options": [
+        "Difficult upgrades and higher cost",
+        "Faster implementation",
+        "Better integration",
+        "Fewer interfaces"
+      ],
+      "answer": 0,
+      "explanation": "Over-customisation.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A main challenge of hybrid ERP is:",
+      "options": [
+        "No cloud access",
+        "No on-premise data",
+        "Integration complexity",
+        "Single environment only"
+      ],
+      "answer": 2,
+      "explanation": "Two environments.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Three-way matching of order, receipt and invoice is performed in:",
+      "options": [
+        "CRM",
+        "HR",
+        "Manufacturing",
+        "Procurement and payables"
+      ],
+      "answer": 3,
+      "explanation": "Procurement control.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Briefly explain two distinct features each of on-premise ERP, cloud ERP and hybrid ERP.",
+      "model_answer": "1. **On-premise:** full **control** over data, hardware and security.\n2. **On-premise:** high **customisation** but high upfront cost and in-house maintenance.\n3. **Cloud:** **subscription** pricing with low upfront cost.\n4. **Cloud:** provider handles maintenance and **automatic upgrades**, with **faster deployment**.\n5. **Hybrid:** **flexible deployment**, choosing which modules or data to host on-premise or in the cloud.\n6. **Hybrid:** **optimised costs**, keeping mission-critical systems on-premise and using the cloud for non-core functions.",
+      "marking_points": [
+        {
+          "point": "On-premise 1",
+          "marks": 1
+        },
+        {
+          "point": "On-premise 2",
+          "marks": 1
+        },
+        {
+          "point": "Cloud 1",
+          "marks": 1
+        },
+        {
+          "point": "Cloud 2",
+          "marks": 1
+        },
+        {
+          "point": "Hybrid 1",
+          "marks": 1
+        },
+        {
+          "point": "Hybrid 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Explain four core features of ERP systems.",
+      "model_answer": "1. **Integration:** modules share data and processes, so one entry updates all related areas.\n2. **Central database:** one version of master and transaction data.\n3. **Real-time processing and reporting** for current visibility.\n4. **Standardised processes with built-in controls** (workflows, role-based access, audit trails).",
+      "marking_points": [
+        {
+          "point": "Integration",
+          "marks": 1
+        },
+        {
+          "point": "Central database",
+          "marks": 1
+        },
+        {
+          "point": "Real-time",
+          "marks": 1
+        },
+        {
+          "point": "Standard processes/controls",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Discuss five challenges an organisation may face when implementing an ERP system.",
+      "model_answer": "1. **High cost and time overruns** in long projects.\n2. **Data migration** errors from poor-quality legacy data.\n3. **Change resistance** and inadequate **training**.\n4. **Over-customisation**, increasing cost and complicating upgrades.\n5. **Business disruption at go-live** and dependence on the vendor and scarce skills.",
+      "marking_points": [
+        {
+          "point": "Cost/time",
+          "marks": 1
+        },
+        {
+          "point": "Data migration",
+          "marks": 1
+        },
+        {
+          "point": "Change/training",
+          "marks": 1
+        },
+        {
+          "point": "Customisation",
+          "marks": 1
+        },
+        {
+          "point": "Disruption/dependence",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What does ERP stand for and what does it do?",
+    "What are the main ERP modules?",
+    "What's the difference between on-premise and cloud ERP?",
+    "Which ERP option gives more control over data?",
+    "What is hybrid ERP?",
+    "What are the benefits of implementing ERP?",
+    "Why do ERP projects fail?",
+    "What happens during ERP data migration?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statement about ERP types that is NOT correct (cloud gives greater control)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(a)",
+      "marks": 6,
+      "what_was_tested": "Two distinct features each of on-premise, cloud and hybrid ERP (Q5 pass rate 32%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The list of ERP modules is generic; ICAP's study text may use different module names.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

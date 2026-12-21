@@ -1,0 +1,582 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T06",
+  "order": 6,
+  "section": "A",
+  "title": "Earnings per share",
+  "standards": [
+    "IAS 33"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "A.4 (P2/T2): Apply the principles and concepts concerning measurement, retrospective adjustments, presentation and disclosure of basic and diluted earnings per share"
+  ],
+  "summary": "This chapter covers IAS 33: scope, the basic EPS numerator (preference dividends, NCI), the weighted average number of shares (full-price issues, buy-backs, bonus issues, rights issues and their bonus element, changes after the reporting date), diluted EPS (options and warrants under the treasury share method, convertibles, antidilution), retrospective adjustments, presentation and disclosure. EPS was tested in both 2026 sessions (8 marks each); it was not found as a separate question in the earlier FAR-II papers reviewed.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Scope and purpose of IAS 33",
+      "content": "**Earnings per share (EPS)** shows the profit earned for each ordinary share. IAS 33 sets out how to **measure**, **adjust retrospectively**, **present** and **disclose** basic and diluted EPS (A.4).\n\n**Scope.** IAS 33 applies to entities whose ordinary shares (or potential ordinary shares) are **publicly traded**, or that are in the process of issuing them in a public market. Other entities that choose to disclose EPS must follow the standard.\n\n**Key definitions**\n\n- **Ordinary share:** an equity instrument that is subordinate to all other classes of equity.\n- **Potential ordinary share:** a financial instrument or contract that may entitle its holder to ordinary shares, such as **convertible bonds or preference shares**, **share options and warrants**, and shares issuable if conditions are met.\n- **Dilution:** a reduction in EPS (or increase in loss per share) from assuming that potential ordinary shares are converted or exercised.\n- **Antidilution:** an increase in EPS (or reduction in loss per share) from such an assumption. Antidilutive potential shares are **ignored**.\n\n**Two figures**\n\n| | Basic EPS | Diluted EPS |\n|---|---|---|\n| Numerator | Profit attributable to ordinary equity holders of the parent | Basic numerator + after-tax effect of dilutive potential shares |\n| Denominator | Weighted average ordinary shares outstanding | Basic denominator + dilutive potential shares |\n\n**Presentation.** Basic and diluted EPS are shown on the face of the statement of profit or loss, with **equal prominence**, for **every period presented**. This includes negative amounts (loss per share). In consolidated statements EPS uses the profit attributable to **owners of the parent**.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Basic EPS: the numerator",
+      "content": "**Numerator** = profit or loss for the period attributable to **ordinary equity holders of the parent**, after deducting **preference dividends** classified as equity.\n\n**Preference shares**\n\n| Type | Treatment |\n|---|---|\n| **Redeemable** preference shares (a financial liability) | Dividends are already charged in **finance costs**. No further deduction |\n| **Irredeemable, cumulative** (equity) | Deduct the dividend for the period **whether or not declared** |\n| **Irredeemable, non-cumulative** (equity) | Deduct only dividends **declared** for the period |\n\n**Other numerator points**\n\n- In group accounts, deduct the **NCI** share of profit.\n- Arrears of cumulative dividends for **earlier** periods, paid this year, are **not** deducted again.\n- For EPS from **continuing operations**, use profit from continuing operations attributable to ordinary holders.\n\n**Effect of share transactions on the numerator**\n\n- Issues of ordinary shares for cash, bonus issues, rights issues and share options do **not** change the **basic** numerator.\n- Converting a **convertible bond** saves interest (after tax). This affects the numerator only when the conversion is **assumed** for diluted EPS. After actual conversion, the saving is already in the reported profit.\n\n**Autumn 2026 Q4 (8 marks, 63% pass)** asked students to explain how four transactions affected the **numerator and denominator** of both basic and diluted EPS, without calculations. The examiners said that stating only that EPS goes up or down, without saying which adjustment is made to **earnings** or to the **number of shares**, did not answer the requirement.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Basic EPS: weighted average number of shares",
+      "content": "The **denominator** is the **weighted average number of ordinary shares outstanding** during the period.\n\n| Event | Treatment |\n|---|---|\n| **Issue at full market price** (for cash) | Time-weight from the date the cash is receivable |\n| **Share buy-back** | Time-weight the reduction from the buy-back date |\n| **Bonus issue** (capitalisation, share split) | Treat as if it happened at the **start of the earliest period** presented; no time-weighting; restate comparatives |\n| **Share consolidation (reverse split)** | Retrospective, like a bonus issue in reverse |\n| **Rights issue below market price** | Split into a full-price issue (time-weighted) and a **bonus element** (retrospective) |\n| **Rights issue at market price** | No bonus element; time-weight the new shares only |\n| **Shares issued as consideration in a business combination** | Include from the acquisition date |\n| **Contingently issuable shares** | Include from the date all conditions are satisfied |\n\n**Bonus issue after the year end.** If shares change because of a bonus issue, share split or consolidation **after the reporting date but before the statements are authorised**, EPS for **all periods presented** is calculated on the new number of shares, and this fact is disclosed.\n\n**Autumn 2026 Q4 examiners' comments**\n\n- Students assumed a rights issue had a bonus element just because it was called a rights issue. As it was **at market price**, only time-weighting from the issue date was needed.\n- A bonus issue made **after** the reporting date was wrongly left out. It required **retrospective** inclusion in both basic and diluted EPS because it happened before authorisation.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Rights issues: the bonus element",
+      "content": "A rights issue at **below market value** is part issue at full price and part bonus issue.\n\n**Step 1: theoretical ex-rights price (TERP)**\n\nTERP = (market value of shares before the issue + cash raised) ÷ number of shares after the issue.\n\nFor a 1-for-N issue at a subscription price S, with cum-rights price C: TERP = (N × C + S) ÷ (N + 1).\n\n**Step 2: adjustment factor**\n\nFactor = cum-rights price (fair value per share immediately before exercise) ÷ TERP.\n\n**Step 3: weighted average**\n\n- Shares before the issue × **factor** × fraction of the year before the issue.\n- **Plus** shares after the issue × fraction of the year after the issue.\n\n**Step 4: restate comparatives.** Prior-year EPS is **divided by the factor**.\n\n**Example:** 30 million shares at 1 January 2026. On 1 April a 1-for-5 rights issue at Rs. 40 per share; the cum-rights price is Rs. 52.\n\n- TERP = (5 × 52 + 40) ÷ 6 = **Rs. 50**.\n- Factor = 52 ÷ 50 = **1.04**.\n- Weighted average = 30 × 1.04 × 3/12 + 36 × 9/12 = 7.8 + 27 = **34.8 million**.\n- If 2025 EPS was Rs. 5.00, restated 2025 EPS = 5.00 ÷ 1.04 = **Rs. 4.81**.\n\n**Share warrants with a bonus element.** The Spring 2026 examiners said students added **all 300,000** potential shares from warrants to diluted EPS, instead of only the **free (bonus) element**. For options and warrants, only the shares deemed issued for **no consideration** are dilutive (see S5).",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Diluted EPS: options, warrants and convertibles",
+      "content": "Diluted EPS assumes that all **dilutive** potential ordinary shares were converted at the **start of the period**, or at the **issue date** if later.\n\n**Options and warrants (treasury share method)**\n\n- Assume the proceeds are used to buy shares at the **average market price** for the period.\n- Shares deemed issued for no consideration = shares under option × (average market price − exercise price) ÷ average market price.\n- Add **only these incremental shares** to the denominator. The numerator does not change.\n- Options are dilutive only when the exercise price is **below** the average market price.\n- Before exercise, options do **not** affect **basic** EPS. Autumn 2026: students wrongly put them in the basic denominator, and in diluted EPS included all shares under option instead of the incremental shares.\n\n**Convertible bonds**\n\n- **Numerator:** add back the **interest expense** (finance cost recognised) for the period, **net of tax**.\n- **Denominator:** add the shares that would be issued on conversion, **time-weighted** from the issue date if issued during the year.\n- If the terms give several conversion rates, use the **most advantageous to the holder**.\n- **Spring 2026 Q3:** students added a full year's interest saving although the bonds were issued on **1 April 2025**, and often forgot the **tax effect**.\n\n**Convertible preference shares:** add back the preference dividends deducted in the basic numerator; add the conversion shares.\n\n**Antidilution test.** A potential share is dilutive only if including it **reduces** EPS. Compare its incremental earnings per incremental share with basic EPS (more strictly, include the most dilutive first). Ignore antidilutive items.",
+      "source_ids": [
+        "R2",
+        "R4",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Retrospective adjustments, presentation and disclosure",
+      "content": "**Retrospective adjustments**\n\n- **Bonus issues, share splits, consolidations and the bonus element of rights issues** adjust the number of shares for **all periods presented**, including comparatives.\n- Changes after the reporting date but before authorisation are also applied retrospectively, with disclosure.\n- Prior-period EPS is also restated for **correction of prior-period errors** and **changes in accounting policy** applied retrospectively.\n- Diluted EPS of prior periods is **not** restated for later changes in the assumptions (for example later changes in share prices).\n\nSpring 2026 Q1(x) tested EPS reported for 2024, restated in the 2025 statements.\n\n**Presentation**\n\n- Basic and diluted EPS on the face of the statement of profit or loss, for each class of ordinary shares with a different right to profit.\n- If diluted EPS equals basic EPS, a single line (\"basic and diluted\") is allowed.\n- Loss per share is presented as well.\n\n**Disclosure**\n\n1. The amounts used as **numerators**, and a **reconciliation** to profit attributable to the parent.\n2. The weighted average numbers used as **denominators**, and a reconciliation of the basic to the diluted denominator.\n3. Instruments that could dilute EPS in future but were **antidilutive** this period.\n4. Ordinary share transactions **after the reporting date** that would have changed EPS significantly had they happened before the year end.\n\n**Exam technique:** present a workings table of shares (date, event, number, fraction of year, factor, weighted shares). Spring 2026 Q3 had a 73% pass rate, showing that well-set-out workings are reliable marks.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Basic EPS",
+      "definition": "Profit attributable to ordinary equity holders of the parent divided by the weighted average ordinary shares outstanding."
+    },
+    {
+      "term": "Diluted EPS",
+      "definition": "EPS adjusted for the effects of all dilutive potential ordinary shares."
+    },
+    {
+      "term": "Potential ordinary share",
+      "definition": "An instrument or contract that may give its holder ordinary shares, such as convertibles, options and warrants."
+    },
+    {
+      "term": "Dilution",
+      "definition": "A reduction in EPS from assuming conversion or exercise of potential ordinary shares."
+    },
+    {
+      "term": "Antidilution",
+      "definition": "An increase in EPS from assuming conversion or exercise; such instruments are ignored."
+    },
+    {
+      "term": "Theoretical ex-rights price (TERP)",
+      "definition": "The expected share price after a rights issue: (value before issue + cash raised) ÷ shares after issue."
+    },
+    {
+      "term": "Bonus element",
+      "definition": "The part of a rights issue (or warrants) that gives shares for no consideration; treated retrospectively."
+    },
+    {
+      "term": "Treasury share method",
+      "definition": "Assuming option proceeds buy shares at average market price; only the shares issued for no consideration are dilutive."
+    },
+    {
+      "term": "Weighted average shares",
+      "definition": "The number of shares outstanding, adjusted for the time each was outstanding during the period."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Basic EPS",
+      "content": "Profit attributable to ordinary shareholders of the parent (after NCI and equity preference dividends) ÷ Weighted average ordinary shares",
+      "when_to_use": "Every EPS question."
+    },
+    {
+      "name": "Rights issue",
+      "content": "TERP = (N × cum-rights price + subscription price) ÷ (N + 1)\nFactor = cum-rights price ÷ TERP\nWeighted shares = Shares before × factor × months before/12 + Shares after × months after/12\nRestated prior EPS = Prior EPS ÷ factor",
+      "when_to_use": "Rights issues below market price."
+    },
+    {
+      "name": "Options and warrants",
+      "content": "Incremental shares = Shares under option × (Average market price − Exercise price) ÷ Average market price",
+      "when_to_use": "Diluted EPS."
+    },
+    {
+      "name": "Convertible bonds",
+      "content": "Numerator + Finance cost × (1 − tax rate) × months outstanding/12\nDenominator + Conversion shares × months outstanding/12",
+      "when_to_use": "Diluted EPS."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Asad Limited's profit after tax for 2026 was Rs. 150 million. It has Rs. 50 million of 10% irredeemable cumulative preference shares (equity); no preference dividend was declared in 2026. Ordinary shares at 1 January 2026: 40 million. On 1 October 2026, 8 million shares were issued for cash at full market price.\nCalculate basic EPS.",
+      "solution_steps": [
+        "Numerator: cumulative preference dividend is deducted whether or not declared: 50 × 10% = 5. Earnings = 150 − 5 = 145.",
+        "Weighted average shares = 40 + 8 × 3/12 = 42 million.",
+        "Basic EPS = 145 ÷ 42 = Rs. 3.45.",
+        "Second check: 42 × 3.4524 = 145.0 ✓."
+      ],
+      "final_answer": "Basic EPS Rs. 3.45.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Bushra Limited had 30 million ordinary shares at 1 January 2026. On 1 April 2026 it made a 1-for-5 rights issue at Rs. 40; the share price just before the issue was Rs. 52. Profit attributable to ordinary shareholders: 2026 Rs. 174 million; 2025 Rs. 150 million (2025 EPS originally reported Rs. 5.00).\nCalculate basic EPS for 2026 and restated 2025 EPS, and give the journal entry for the rights issue.",
+      "solution_steps": [
+        "New shares = 30 ÷ 5 = 6 million; cash = 6 × 40 = Rs. 240 million. Journal (par Rs. 10): Dr Cash 240; Cr Share capital 60; Cr Share premium 180.",
+        "TERP = (5 × 52 + 40) ÷ 6 = 300 ÷ 6 = Rs. 50. Factor = 52 ÷ 50 = 1.04.",
+        "Weighted average = 30 × 1.04 × 3/12 + 36 × 9/12 = 7.8 + 27.0 = 34.8 million.",
+        "2026 basic EPS = 174 ÷ 34.8 = Rs. 5.00.",
+        "Restated 2025 EPS = 5.00 ÷ 1.04 = Rs. 4.81 (check: 150 ÷ (30 × 1.04) = 150 ÷ 31.2 = 4.81 ✓)."
+      ],
+      "final_answer": "2026 basic EPS Rs. 5.00; restated 2025 EPS Rs. 4.81.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Daud Limited's profit attributable to ordinary shareholders for 2026 is Rs. 90 million; 50 million ordinary shares were in issue all year. On 1 April 2026 it issued Rs. 100 million of convertible bonds, each Rs. 100 convertible into 25 ordinary shares; the finance cost recognised on the bonds in 2026 was Rs. 6.6 million. Tax rate 29%. Employees hold options over 4 million shares at an exercise price of Rs. 30; the average market price in 2026 was Rs. 40.\nCalculate basic and diluted EPS, and show that each instrument is dilutive.",
+      "solution_steps": [
+        "Basic EPS = 90 ÷ 50 = Rs. 1.80.",
+        "Convertible: interest saved after tax = 6.6 × (1 − 0.29) = 4.686. Conversion shares = 100m ÷ 100 × 25 = 25 million, weighted for 9 months = 18.75 million.",
+        "Incremental EPS of the convertible = 4.686 ÷ 18.75 = Rs. 0.25, below basic EPS of 1.80, so dilutive.",
+        "Options: incremental shares = 4 × (40 − 30) ÷ 40 = 1 million; no earnings effect, so dilutive.",
+        "Diluted EPS = (90 + 4.686) ÷ (50 + 18.75 + 1) = 94.686 ÷ 69.75 = Rs. 1.36.",
+        "Second check: 69.75 × 1.3575 = 94.69 ✓."
+      ],
+      "final_answer": "Basic EPS Rs. 1.80; diluted EPS Rs. 1.36. Both the convertible and the options are dilutive.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Putting options into the basic EPS denominator before exercise.",
+      "correct_way": "Options affect only diluted EPS, and only the incremental shares deemed issued for no consideration."
+    },
+    {
+      "mistake": "Treating every rights issue as having a bonus element.",
+      "correct_way": "Only a rights issue below fair value has a bonus element; at market price, just time-weight."
+    },
+    {
+      "mistake": "Leaving out a bonus issue made after the year end.",
+      "correct_way": "If before authorisation, apply it retrospectively to all periods presented."
+    },
+    {
+      "mistake": "Adding back a full year's interest for bonds issued during the year.",
+      "correct_way": "Time-apportion from the issue date and deduct tax."
+    },
+    {
+      "mistake": "Deducting redeemable preference dividends again.",
+      "correct_way": "They are already in finance costs; deduct only equity preference dividends."
+    },
+    {
+      "mistake": "Not restating comparative EPS for bonus issues and rights bonus elements.",
+      "correct_way": "Divide prior-year EPS by the bonus factor."
+    }
+  ],
+  "exam_tips": [
+    "Set out a shares table: date, event, number, months, factor, weighted shares.",
+    "For narrative EPS questions, state the effect on the numerator and denominator of both basic and diluted EPS for each item.",
+    "Test each potential share for dilution and say so.",
+    "Remember tax on interest add-backs."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "IAS 33 requires basic and diluted EPS to be presented:",
+      "options": [
+        "Only in the notes to the financial statements, with the workings",
+        "On the face of the statement of profit or loss with equal prominence",
+        "Only in the directors' report, next to the dividend information",
+        "On the face of the statement of profit or loss, but only if positive"
+      ],
+      "answer": 1,
+      "explanation": "Both are presented on the face of the statement of profit or loss, with equal prominence, including losses per share.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Dividends on redeemable preference shares classified as liabilities are, for basic EPS:",
+      "options": [
+        "Deducted again from profit to reflect the outflow of economic benefits",
+        "Added back to profit because preference shares represent equity claims",
+        "Ignored for basic EPS because they are already included in finance costs",
+        "Deducted only if they have been formally declared by the entity"
+      ],
+      "answer": 2,
+      "explanation": "Such dividends are finance costs already deducted in arriving at profit.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A bonus issue made during the year is treated in the weighted average as if it happened:",
+      "options": [
+        "On the date of issue, weighted to the year end",
+        "At the end of the year in which it is made",
+        "Halfway through the year in which it is made",
+        "At the start of the earliest period presented"
+      ],
+      "answer": 3,
+      "explanation": "A bonus issue brings in no resources, so it is applied retrospectively.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Share options affect:",
+      "options": [
+        "Diluted EPS only, through incremental shares",
+        "Basic EPS only",
+        "Both numerator and denominator of basic EPS",
+        "Neither basic nor diluted EPS"
+      ],
+      "answer": 0,
+      "explanation": "Before exercise options affect only diluted EPS, via shares deemed issued for no consideration.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "1-for-4 rights issue at Rs. 20; cum-rights price Rs. 30. The bonus factor is:",
+      "options": [
+        "1.25",
+        "1.09",
+        "1.07",
+        "1.50"
+      ],
+      "answer": 2,
+      "explanation": "TERP = (4 × 30 + 20) ÷ 5 = 28; factor = 30 ÷ 28 = 1.07.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Options over 2 million shares at Rs. 60; average market price Rs. 80. Incremental shares for diluted EPS:",
+      "options": [
+        "0.5 million",
+        "2.0 million",
+        "1.5 million",
+        "0.67 million"
+      ],
+      "answer": 0,
+      "explanation": "2 × (80 − 60) ÷ 80 = 0.5 million.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A company had 20 million shares at 1 January and bought back 4 million on 1 July. The weighted average for the year is:",
+      "options": [
+        "16 million",
+        "20 million",
+        "24 million",
+        "18 million"
+      ],
+      "answer": 3,
+      "explanation": "20 − 4 × 6/12 = 18 million.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Convertible bonds were issued on 1 April. Finance cost recognised for the year: Rs. 9 million; tax rate 30%. The amount added to the diluted numerator is:",
+      "options": [
+        "Rs. 9.0 million",
+        "Rs. 6.3 million",
+        "Rs. 4.7 million",
+        "Rs. 8.4 million"
+      ],
+      "answer": 1,
+      "explanation": "The finance cost recognised already relates to 9 months: 9 × 70% = 6.3.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Profit after tax Rs. 80 million includes NCI of Rs. 8 million. There are irredeemable non-cumulative preference shares (equity) with no dividend declared. The basic EPS numerator is:",
+      "options": [
+        "Rs. 72 million",
+        "Rs. 80 million",
+        "Rs. 88 million",
+        "Rs. 76 million"
+      ],
+      "answer": 0,
+      "explanation": "Deduct NCI; non-cumulative preference dividends are deducted only when declared: 80 − 8 = 72.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A rights issue is made at the current market price. The correct treatment is:",
+      "options": [
+        "Apply a bonus factor to shares before the issue",
+        "Time-weight the new shares from the issue date only",
+        "Treat the whole issue as a bonus issue",
+        "Ignore it until the following year"
+      ],
+      "answer": 1,
+      "explanation": "There is no bonus element at market price, so only time-weighting applies (tested in Autumn 2026).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A 1-for-1 bonus issue was made on 15 January 2027, before the 2026 statements were authorised. 2026 basic EPS, previously calculated at Rs. 8.00, should be presented as:",
+      "options": [
+        "Rs. 8.00, with a note",
+        "Rs. 16.00",
+        "Rs. 2.67",
+        "Rs. 4.00"
+      ],
+      "answer": 3,
+      "explanation": "The bonus issue after the reporting date but before authorisation is applied retrospectively: shares double, EPS halves to Rs. 4.00.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Basic EPS is Rs. 2.00. A convertible would add Rs. 5 million to earnings and 2 million shares. It is:",
+      "options": [
+        "Dilutive, because the conversion increases the total number of ordinary shares",
+        "Dilutive, because the additional earnings boost the numerator of the ratio",
+        "Antidilutive, because its incremental EPS (Rs. 2.50) exceeds basic EPS",
+        "Ignored for all purposes because convertibles cannot affect ordinary shares"
+      ],
+      "answer": 2,
+      "explanation": "Incremental EPS 5 ÷ 2 = 2.50 > 2.00, so including it would increase EPS; it is antidilutive and excluded from diluted EPS (but disclosed).",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain how each of the following is treated in the weighted average number of shares for basic EPS: (a) an issue at full market price, (b) a bonus issue, (c) a rights issue below market price.",
+      "model_answer": "**(a) Full market price issue**\n1. New resources come in, so the new shares are **time-weighted** from the date the cash is receivable.\n2. Comparatives are **not** restated.\n\n**(b) Bonus issue**\n3. No resources come in; the issue is treated as if it occurred at the **start of the earliest period** presented.\n4. **Comparative** EPS is restated for the bonus.\n\n**(c) Rights issue below market price**\n5. Split into a full-price issue and a **bonus element**; calculate TERP and the factor (cum-rights price ÷ TERP).\n6. Shares before the issue are multiplied by the factor for the period before the issue; new shares are time-weighted; comparatives are divided by the factor.",
+      "marking_points": [
+        {
+          "point": "Full price time-weighted",
+          "marks": 1
+        },
+        {
+          "point": "No restatement",
+          "marks": 1
+        },
+        {
+          "point": "Bonus retrospective",
+          "marks": 1
+        },
+        {
+          "point": "Comparatives restated",
+          "marks": 1
+        },
+        {
+          "point": "TERP and factor",
+          "marks": 1
+        },
+        {
+          "point": "Weighting and restatement",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Kabir Limited, a listed company with a 31 December year end, is preparing EPS for 2026. Explain how each item affects the numerator and denominator of basic and diluted EPS (no calculations are needed):\n(i) A buy-back of 2 million ordinary shares on 1 May 2026.\n(ii) Share options granted to directors on 1 July 2026, exercisable from 2028, at an exercise price below the average market price.\n(iii) A 2-for-1 share split on 20 January 2027, before the statements were authorised.\n(iv) 8% cumulative convertible preference shares (classified as equity) issued on 1 October 2026.",
+      "model_answer": "**(i) Buy-back**\n1. No numerator effect; the shares bought back are removed from the denominator, **time-weighted** from 1 May, for both basic and diluted EPS.\n\n**(ii) Options**\n2. **Basic:** no effect on numerator or denominator, because the options have not been exercised.\n3. **Diluted:** no numerator effect; add the **incremental shares** deemed issued for no consideration, time-weighted from 1 July.\n\n**(iii) Share split after the year end**\n4. No numerator effect.\n5. The split happened before authorisation, so the denominator is increased **retrospectively** for basic and diluted EPS for **all periods presented**, with disclosure.\n\n**(iv) Convertible preference shares**\n6. **Basic numerator:** deduct the cumulative preference dividend for the **3 months** outstanding, whether or not declared; no denominator effect.\n7. **Diluted numerator:** add back that preference dividend.\n8. **Diluted denominator:** add the conversion shares weighted for 3 months, if dilutive.",
+      "marking_points": [
+        {
+          "point": "Buy-back time-weighted",
+          "marks": 1
+        },
+        {
+          "point": "Options basic",
+          "marks": 1
+        },
+        {
+          "point": "Options diluted",
+          "marks": 1
+        },
+        {
+          "point": "Split no numerator effect",
+          "marks": 1
+        },
+        {
+          "point": "Split retrospective",
+          "marks": 1
+        },
+        {
+          "point": "Preference dividend deducted in basic",
+          "marks": 1
+        },
+        {
+          "point": "Dividend added back in diluted",
+          "marks": 1
+        },
+        {
+          "point": "Conversion shares if dilutive",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Farah Limited: ordinary shares at 1 January 2026, 60 million. 1 March 2026: 12 million shares issued at full market price. 1 July 2026: 1-for-6 rights issue at Rs. 42 when the cum-rights price was Rs. 56. Profit for 2026 attributable to ordinary shareholders Rs. 330 million. 2025 EPS reported: Rs. 4.90. Share options over 6 million shares at Rs. 45 (average market price Rs. 60) were outstanding all year.\nCalculate basic and diluted EPS for 2026 and restated 2025 EPS.",
+      "model_answer": "1. Shares before the rights issue = 60 + 12 = 72m; rights shares = 72 ÷ 6 = **12m**; after = 84m.\n2. TERP = (6 × 56 + 42) ÷ 7 = 378 ÷ 7 = **Rs. 54**; factor = 56 ÷ 54 = **1.0370**.\n3. Weighted average: 60 × 1.0370 × 2/12 = 10.370; 72 × 1.0370 × 4/12 = 24.889; 84 × 6/12 = 42.000.\n4. Total = **77.259m** shares.\n5. Basic EPS = 330 ÷ 77.259 = **Rs. 4.27**.\n6. Options: incremental shares = 6 × (60 − 45) ÷ 60 = **1.5m**; dilutive (no earnings effect).\n7. Diluted EPS = 330 ÷ (77.259 + 1.5) = 330 ÷ 78.759 = **Rs. 4.19**.\n8. Restated 2025 EPS = 4.90 ÷ 1.0370 = **Rs. 4.73**.",
+      "marking_points": [
+        {
+          "point": "Rights shares",
+          "marks": 1
+        },
+        {
+          "point": "TERP and factor",
+          "marks": 1
+        },
+        {
+          "point": "Weighting of periods",
+          "marks": 1
+        },
+        {
+          "point": "Weighted total",
+          "marks": 1
+        },
+        {
+          "point": "Basic EPS",
+          "marks": 1
+        },
+        {
+          "point": "Incremental option shares",
+          "marks": 1
+        },
+        {
+          "point": "Diluted EPS",
+          "marks": 1
+        },
+        {
+          "point": "Restated 2025 EPS",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between basic and diluted EPS?",
+    "How do I treat a bonus issue in the weighted average?",
+    "How do I calculate the rights issue bonus factor?",
+    "Does a rights issue at market price need a bonus factor?",
+    "Why are only some option shares included in diluted EPS?",
+    "What do I add back for convertible bonds?",
+    "What is antidilution?",
+    "How do I restate last year's EPS?",
+    "What happens if there's a bonus issue after the year end?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Explain the effect of four transactions on the numerator and denominator of basic and diluted EPS (rights issue at market price, share options, bonus issue after the reporting date, others); no calculations; 63% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Compute basic and diluted EPS: share warrants (bonus element only), convertible bonds issued 1 April 2025 (time-apportioned interest net of tax); 73% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(x)",
+      "marks": 1,
+      "what_was_tested": "MCQ: 2024 EPS restated in the following year's statements",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "In E3 the finance cost on the convertible is given; the split of a convertible into liability and equity components (IAS 32) is outside the CAF 6 references and was not used.",
+    "No separate EPS question was found in the CAF-5 FAR-II papers from Autumn 2022 to Autumn 2025 reviewed for this file; EPS may have appeared in other parts or sessions not checked.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared."
+  ]
+}

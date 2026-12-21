@@ -49,5 +49,21 @@ concept = ("Which item is a liability under the Conceptual Framework?",
             "A non-cancellable contract to buy electricity at market rates", "A remote regulatory penalty"], 1,
            "A liability is a present obligation from a past event. The advance received creates one.")
 check("a conceptual question with amounts in its options passes", not defects(*concept), defects(*concept))
+short = ("Goods bought from a subsidiary for Rs. 50 million at 25% mark-up are 40% unsold. What is the URP?",
+         ["Rs. 5.0 million", "Rs. 4.0 million", "Rs. 2.5 million", "Rs. 10.0 million"], 1,
+         "Goods held = 50 × 40% = 20; URP = 20 × 25/125 = 4. Rs. 5 million wrongly applies 25% to the selling price.")
+check("a working in millions that leaves the unit out passes", not defects(*short), defects(*short))
+check("the same question with the wrong option marked correct is caught", bool(defects(short[0], short[1], 2, short[3])))
+check("'lets' as an ordinary verb passes", not defects("A manager lets a supplier pay for a holiday. What is at risk?",
+                                                       ["Objectivity", "Integrity", "Secrecy", "Skill"], 0, "Objectivity."))
+check("'wait' and 'I will' inside law options pass", not defects(
+    "Which is a valid promissory note?", ["I owe Asad Rs. 50,000", "I promise to pay Asad Rs. 50,000",
+    "I will pay Asad Rs. 50,000 if I win", "Must wait for the due date"], 1, "Only the second is an unconditional promise."))
+r = defects(q, o, a, e + " I will now check the figures.")
+check("'I will' in the working is caught", any("scratch" in x for x in r), r)
+check("'from scratch' in a question passes", not defects("A budget built by justifying every activity from scratch is:",
+    ["Incremental", "Rolling", "Zero-based", "Flexible"], 2, "Zero-based budgeting."))
+r = defects(q, o, a, e + " Scratch: recheck later.")
+check("'scratch' in the working is caught", any("scratch" in x for x in r), r)
 print(f"\n{fails} FAILED" if fails else "\nALL PASSED")
 sys.exit(1 if fails else 0)

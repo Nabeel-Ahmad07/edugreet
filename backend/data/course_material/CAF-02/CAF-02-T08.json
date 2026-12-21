@@ -1,0 +1,679 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T08",
+  "order": 8,
+  "section": "B",
+  "title": "Income from business I: chargeability, deductions and inadmissible expenses",
+  "standards": [
+    "Syllabus B.b.1"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources"
+  ],
+  "summary": "This chapter covers what is chargeable under income from business, the general deduction rule, inadmissible deductions under section 21 (taxes, withholding failures, fines, personal expenses, provisions, AOP payments, capital expenditure, cash payments, non-NTN purchases, integration and cash receipt rules) and the business income computation layout.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What is chargeable as income from business",
+      "content": "**Section 18** charges the following under **Income from Business**:\n\n- the **profits and gains** of any business carried on by a person at any time in the tax year;\n- income from the sale of goods or provision of services to members by a trade, professional or similar association;\n- the **fair market value of any benefit or perquisite**, in cash or kind, received from a business or profession;\n- management fees received;\n- amounts received on **termination or modification** of a business contract;\n- amounts **recovered** in respect of an expense or loss previously allowed as a deduction (for example **bad debts recovered** and insurance compensation for stock previously expensed).\n\n**Business** includes any trade, commerce, manufacture, profession, vocation or adventure in the nature of trade, but **not employment**.\n\n**After discontinuance.** Amounts received after a business ends, relating to it, are still business income in the year received. The old Spring 2019 examiners noted that recoveries after discontinuance were business income.\n\n**Method of accounting.** Individuals may use cash or accrual basis; companies use accrual. The method must be consistent; a change needs the Commissioner's approval, with adjustments to prevent amounts being taxed twice or not at all.\n\n**Starting point in exams.** Most questions give the **accounting profit**. You adjust it by:\n\n1. adding back expenses that are inadmissible or treated differently for tax;\n2. deducting income not taxable under business (taxed under another head or exempt);\n3. deducting tax-allowable amounts not in the accounts (tax depreciation, allowances).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "General deductions: section 20",
+      "content": "**Section 20(1)** allows a deduction for any expenditure **incurred wholly and exclusively for the purposes of business**, subject to section 21 and other limits.\n\n**Typical admissible expenses**\n\n- cost of goods sold, raw materials and production costs;\n- salaries of employees, rent, utilities and repairs of business premises;\n- advertising, marketing and selling expenses;\n- interest on loans used for business;\n- bad debts written off that were previously included in income (section 29);\n- legal and professional fees connected with the business;\n- **damages** paid in the ordinary course of business (Autumn 2026 examiners confirmed damages were admissible).\n\n**Capital vs revenue.** Capital expenditure (acquiring an enduring asset) is not deducted under section 20; it is recovered through depreciation, initial allowance or amortisation (T09). Expenditure on land is never deductible.\n\n**Expenditure partly for business.** Only the business portion is deductible (for example, a vehicle 80% used for business).\n\n**Expenses relating to other heads.** Costs incurred to earn rent, dividends or capital gains are not deductible from business income; they belong to the relevant head.\n\n**Scientific research.** Revenue expenditure on scientific research in Pakistan for the business is deductible (section 26), but equipment bought for research is capital. The Autumn 2026 examiners noted students did not separate revenue and capital research costs.\n\n**Advance tax and accounting adjustments.** Advances received from customers (deferred income) are not removed or added unless the accounting treatment differs from what is earned; the Autumn 2026 marking eliminated an advance included in sales.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R16"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Inadmissible deductions: taxes and failure to withhold",
+      "content": "**Section 21** lists deductions that are **not allowed**. The most tested items come first.\n\n**(a) Taxes on profits** – income tax paid or payable is not deductible.\n\n**(b) Tax deducted from the person's own income** – not deductible.\n\n**(c) Expenditure from which tax was required to be withheld but was not deducted and paid.** If a payment (for example for supplies, services, rent or contracts) required withholding under the ITO and the person failed to deduct or deposit the tax, the expense is disallowed. For **purchases of raw materials and finished goods**, the disallowance is capped at **20% of the amount** of such purchases. If the tax is later recovered from the person under sections 161/162, it is treated as paid.\n\nExaminers of the old Spring 2025 and Autumn 2025 papers noted that students disallowed the full purchase instead of 20%, or disallowed other expenses at 20% instead of in full.\n\n**Example.** A trader bought raw materials of Rs. 5,000,000 without withholding required tax and paid advertising of Rs. 800,000 also without withholding.\n\n- Raw materials: disallow 20% × Rs. 5,000,000 = **Rs. 1,000,000**.\n- Advertising: disallow **Rs. 800,000** in full.\n\n**(ca) Commission** on Third Schedule supplies above 0.2% of the value is disallowed unless the recipient is on the Active Taxpayers' List.\n\n**(d) Entertainment** beyond prescribed limits.\n\n**(e) Contributions to unrecognised or unapproved funds** (provident, gratuity, pension, superannuation).\n\n**(ea)** More than **50%** of a contribution to an approved gratuity, pension or superannuation fund in specified cases.\n\n**(f)** Contributions to employee funds unless arrangements for deduction of tax under section 149 are made.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R10",
+        "R12"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Inadmissible deductions: fines, personal, reserves, capital and AOP payments",
+      "content": "**(g) Fines and penalties** for violation of any law, rule or regulation – disallowed. In Autumn 2026, a penalty under the ITO was added back, whereas commercial damages were allowed.\n\n**(h) Personal expenditure** – disallowed. Examples: proprietor's own health insurance, household bills, **interest on a personal loan** (for example a loan for a son's education or a wife's car), proprietor's drawings.\n\n**(i) Reserves and provisions** – amounts carried to a reserve or capitalised are disallowed. General provisions for doubtful debts, obsolete stock or warranties are added back; actual write-offs are allowed when conditions are met.\n\n**(j) Payments by an AOP to its members** – **profit on debt, brokerage, commission, salary or other remuneration** paid by an AOP to a member is not deductible. The old Spring 2020 examiners noted that partners' salaries and interest are added back; they form part of the member's share of profit.\n\n**(n) Capital expenditure** – disallowed, except as allowed under Division III (depreciation, initial allowance, amortisation, pre-commencement expenditure).\n\n**(o) Promotional expenditure of pharmaceutical businesses** above **10% of turnover**.\n\n**(p) Utility bills** beyond prescribed limits for mixed use.\n\n**Summary of common add-backs**\n\n| Expense | Reason |\n|---|---|\n| Income tax and penalties | s21(a), (g) |\n| Drawings, personal insurance | s21(h) |\n| Provision for bad debts | s21(i) |\n| Partner's salary or interest | s21(j) |\n| Purchase of machine expensed | s21(n) |\n| Donation | Not business; credit under s61 |\n\n**Donations** are not deductible from business income; individuals obtain a **tax credit** instead (T13).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R16",
+        "R4"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Cash payments: section 21(l) and (m)",
+      "content": "**Section 21(l)** disallows expenditure under a **single account head** that, **in aggregate**, exceeds **Rs. 250,000** in the tax year, if paid **otherwise than** by crossed cheque, crossed bank draft, crossed pay order or other crossed banking instrument from the person's **business bank account**. Online transfers between business accounts and credit card payments are acceptable if verifiable.\n\n**Exceptions** (no disallowance):\n\n- expenditure not exceeding **Rs. 25,000** per transaction;\n- **utility bills**;\n- **freight** charges;\n- **travel fare**;\n- postage;\n- payments of taxes, duties, fees, fines and other statutory obligations.\n\n**Section 21(m)** disallows **salary exceeding Rs. 32,000 per month** paid other than by crossed cheque, direct bank transfer or digital means.\n\n**Autumn 2026 application**\n\n- Cash salary of Rs. 50,000 per month: exceeds Rs. 32,000, so disallowed.\n- Electricity bill paid in cash: a **utility bill**, so excepted from section 21(l) even though the account head exceeded Rs. 250,000.\n- Rent paid from the proprietor's **personal** bank account: not from a business account, so disallowed under section 21(l).\n\n**Example.** Repairs paid in cash during the year: ten payments of Rs. 30,000 each (total Rs. 300,000). The account head total exceeds Rs. 250,000 and each payment exceeds Rs. 25,000, so **Rs. 300,000** is disallowed.\n\n**Purchases by cash cheque.** An asset partly paid by a cash (bearer) cheque may lose eligibility for depreciation. Spring 2026 examiners explained this for a delivery vehicle.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R16"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Documentation-based disallowances: section 21(q), (r) and (s)",
+      "content": "Recent Finance Acts added disallowances designed to push businesses into the documented economy.\n\n**Section 21(q) – purchases from non-NTN holders.** **10%** of expenditure attributable to purchases from persons who do not hold a National Tax Number (NTN) is disallowed. For agricultural produce, only purchases through middlemen are covered, not direct purchases from growers. Spring 2026 examiners applied a 10% disallowance to purchases from wholesalers without NTN.\n\n**Section 21(r) – failure to integrate.** A person required to integrate with the FBR's system (for example a Tier-1 retailer with point-of-sale integration, or a person required to install an electronic resource) who fails to do so faces a disallowance. Under the **Finance Act 2026** text applying to **tax year 2027**, the disallowance is **3% of expenditure claimed**. For **tax year 2026** (the basis of the 2026 papers), the disallowance was expenditure attributable to sales, capped at **8%** of the allowable deduction; Autumn 2026 examiners applied the 8% figure.\n\n**Section 21(s) – cash receipts.** **50%** of expenditure claimed in respect of a sale is disallowed where payment of more than **Rs. 200,000** against a **single invoice** is received other than through a banking channel or digital means. Spring 2026 examiners noted that no adjustment was needed where all cash invoices were below Rs. 200,000.\n\n**Example (tax year 2027).** A retailer required to integrate fails to do so and claims expenditure of Rs. 40,000,000. Disallowance = 3% × Rs. 40,000,000 = **Rs. 1,200,000**.\n\nSince these rules change often, always apply the figures in the question paper.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R14",
+        "R16"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Business income computation layout",
+      "content": "**Format**\n\n| Item | Rs. |\n|---|---|\n| Accounting profit | X |\n| **Add:** accounting depreciation, amortisation, loss on disposal | X |\n| Inadmissible expenses (s21) | X |\n| Capital expenditure expensed | X |\n| Provisions not allowed | X |\n| **Less:** income under other heads or exempt (rent, dividends, capital gains, profit on debt) | (X) |\n| Tax depreciation, initial allowance, amortisation | (X) |\n| Tax gain/(loss) on disposals | X/(X) |\n| **Income from business** | **X** |\n| Less brought-forward business loss / unabsorbed depreciation (T14) | (X) |\n\n**Mini-example (tax year 2027).** Accounting profit Rs. 6,000,000 includes: accounting depreciation Rs. 900,000; provision for doubtful debts Rs. 200,000; income tax paid Rs. 300,000; dividend received Rs. 150,000. Tax depreciation is Rs. 1,100,000.\n\n- Add back: Rs. 900,000 + Rs. 200,000 + Rs. 300,000 = Rs. 1,400,000.\n- Deduct: dividend Rs. 150,000 + tax depreciation Rs. 1,100,000 = Rs. 1,250,000.\n- Income from business = Rs. 6,000,000 + Rs. 1,400,000 − Rs. 1,250,000 = **Rs. 6,150,000**.\n\n**Stock-in-trade.** Accounting adjustments to net realisable value are usually allowed; the old Autumn 2024 examiners allowed an NRV write-down but disallowed a penalty for late advance tax and interest on a personal loan.\n\n**Presentation.** Give each adjustment a one-line reason – most marks are for the reasons.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R8"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Business",
+      "definition": "Any trade, commerce, manufacture, profession, vocation or adventure in the nature of trade, excluding employment."
+    },
+    {
+      "term": "Wholly and exclusively",
+      "definition": "Test for deductibility: expenditure incurred solely for business purposes (s20)."
+    },
+    {
+      "term": "Inadmissible deduction",
+      "definition": "Expenditure disallowed by s21 even if incurred in business."
+    },
+    {
+      "term": "Withholding failure disallowance",
+      "definition": "Disallowance of expenditure where required tax was not deducted and paid; 20% cap for raw materials and goods."
+    },
+    {
+      "term": "Single account head",
+      "definition": "Account category used to aggregate cash payments for the Rs. 250,000 test under s21(l)."
+    },
+    {
+      "term": "Capital expenditure",
+      "definition": "Expenditure on enduring assets; recovered through depreciation or amortisation, not s20."
+    },
+    {
+      "term": "NTN",
+      "definition": "National Tax Number; purchases from non-holders lead to a 10% disallowance."
+    },
+    {
+      "term": "Amounts recovered",
+      "definition": "Receipts relating to expenses or losses previously deducted; taxable business income."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Business income",
+      "content": "Accounting profit + inadmissible/accounting items − other-head/exempt income − tax allowances ± tax disposal results",
+      "when_to_use": "Every business computation."
+    },
+    {
+      "name": "Withholding disallowance",
+      "content": "Raw materials & goods: 20% of purchases; other expenses: 100%",
+      "when_to_use": "Tax not withheld."
+    },
+    {
+      "name": "Cash payment test",
+      "content": "Same account head > Rs. 250,000 in aggregate via non-banking channel → disallow (exceptions apply)",
+      "when_to_use": "s21(l)."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "State whether each item is deductible against business income: (a) proprietor's family medical insurance Rs. 120,000; (b) penalty for late filing of sales tax return Rs. 50,000; (c) staff salaries paid by bank transfer Rs. 3,000,000; (d) provision for obsolete stock Rs. 400,000.",
+      "solution_steps": [
+        "(a) Personal expense: not deductible (s21(h)).",
+        "(b) Penalty for violation of law: not deductible (s21(g)).",
+        "(c) Business expense paid through bank: deductible Rs. 3,000,000.",
+        "(d) General provision: not deductible (s21(i))."
+      ],
+      "final_answer": "Only (c) is deductible.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A manufacturer did not withhold tax on: raw material purchases Rs. 12,000,000; transport services Rs. 1,500,000; rent of factory Rs. 900,000. Compute the disallowance under section 21(c).",
+      "solution_steps": [
+        "Raw material purchases: disallowance capped at 20% × Rs. 12,000,000 = Rs. 2,400,000.",
+        "Transport services: full disallowance Rs. 1,500,000.",
+        "Factory rent: full disallowance Rs. 900,000.",
+        "Total disallowance = Rs. 2,400,000 + Rs. 1,500,000 + Rs. 900,000 = Rs. 4,800,000."
+      ],
+      "final_answer": "Disallowance Rs. 4,800,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Zahid's restaurant profit for tax year 2027 is Rs. 9,000,000 after charging: accounting depreciation Rs. 1,200,000; cash salary to a chef Rs. 45,000 per month; repairs paid in cash Rs. 280,000 (each payment above Rs. 25,000); electricity paid in cash Rs. 600,000; donation Rs. 100,000; purchases from non-NTN suppliers Rs. 4,000,000 (non-agricultural). Profit includes gain on listed shares Rs. 500,000. Tax depreciation is Rs. 1,500,000. Compute income from business.",
+      "solution_steps": [
+        "Add accounting depreciation Rs. 1,200,000.",
+        "Chef's salary exceeds Rs. 32,000 per month in cash: add Rs. 45,000 × 12 = Rs. 540,000 (s21(m)).",
+        "Cash repairs exceed Rs. 250,000 under one head: add Rs. 280,000 (s21(l)).",
+        "Electricity is a utility bill: no adjustment.",
+        "Donation: add Rs. 100,000 (credit under s61 instead).",
+        "Non-NTN purchases: add 10% × Rs. 4,000,000 = Rs. 400,000 (s21(q)).",
+        "Deduct share gain Rs. 500,000 (capital gains head) and tax depreciation Rs. 1,500,000.",
+        "Income from business = Rs. 9,000,000 + Rs. 1,200,000 + Rs. 540,000 + Rs. 280,000 + Rs. 100,000 + Rs. 400,000 − Rs. 500,000 − Rs. 1,500,000 = Rs. 9,520,000."
+      ],
+      "final_answer": "Income from business Rs. 9,520,000.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Disallowing all raw material purchases where tax was not withheld.",
+      "correct_way": "Disallow only 20% of raw material and goods purchases; other expenses in full."
+    },
+    {
+      "mistake": "Disallowing cash utility bills under s21(l).",
+      "correct_way": "Utility bills, freight, travel fare and statutory payments are excepted."
+    },
+    {
+      "mistake": "Deducting partners' salaries in AOP computations.",
+      "correct_way": "Payments by an AOP to members are disallowed under s21(j)."
+    },
+    {
+      "mistake": "Deducting donations from business income.",
+      "correct_way": "Individuals get a tax credit under s61 instead."
+    },
+    {
+      "mistake": "Leaving dividend or capital gains inside business income.",
+      "correct_way": "Remove them and tax under the correct head or regime."
+    },
+    {
+      "mistake": "Using tax year 2026 figures for s21(r) in tax year 2027.",
+      "correct_way": "Apply the figure given in the paper; FA 2026 changed it to 3%."
+    }
+  ],
+  "exam_tips": [
+    "Write a reason with each add-back and deduction; reasons earn most of the marks.",
+    "Group adjustments: add-backs, deductions, then allowances.",
+    "Check every cash payment against Rs. 25,000, Rs. 250,000 and Rs. 32,000 thresholds.",
+    "Separate amounts belonging to other heads before computing business income."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Income tax paid by a business is:",
+      "options": [
+        "Not deductible",
+        "Fully deductible",
+        "Deductible at 50%",
+        "Deductible if paid on time"
+      ],
+      "answer": 0,
+      "explanation": "s21(a).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Damages paid to a customer in the ordinary course of business are:",
+      "options": [
+        "Not deductible",
+        "Deductible",
+        "Capital expenditure",
+        "Added to salary"
+      ],
+      "answer": 1,
+      "explanation": "Business expense.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Salary paid by an AOP to its partner is:",
+      "options": [
+        "Deductible",
+        "Deductible up to 50%",
+        "Not deductible",
+        "Taxed as salary of partner"
+      ],
+      "answer": 2,
+      "explanation": "s21(j).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Salary above what monthly amount must be paid through banking channels?",
+      "options": [
+        "Rs. 25,000",
+        "Rs. 50,000",
+        "Rs. 100,000",
+        "Rs. 32,000"
+      ],
+      "answer": 3,
+      "explanation": "s21(m).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Raw material purchases Rs. 8,000,000 without required withholding give a disallowance of:",
+      "options": [
+        "Rs. 1,600,000",
+        "Rs. 8,000,000",
+        "Rs. 800,000",
+        "Rs. 400,000"
+      ],
+      "answer": 0,
+      "explanation": "20% cap.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Electricity bills paid in cash totalling Rs. 400,000 are:",
+      "options": [
+        "Disallowed in full",
+        "Allowed as utility bills",
+        "Disallowed above Rs. 250,000",
+        "Disallowed at 10%"
+      ],
+      "answer": 1,
+      "explanation": "Exception under s21(l).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Purchases of Rs. 3,000,000 from suppliers without NTN lead to a disallowance of:",
+      "options": [
+        "Rs. 3,000,000",
+        "Rs. 600,000",
+        "Rs. 300,000",
+        "Rs. 90,000"
+      ],
+      "answer": 2,
+      "explanation": "10% under s21(q).",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A general provision for doubtful debts is:",
+      "options": [
+        "Deductible when made",
+        "Deductible at 50%",
+        "Taxable income",
+        "Added back under s21(i)"
+      ],
+      "answer": 3,
+      "explanation": "Reserves and provisions.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Bad debts recovered that were previously allowed are:",
+      "options": [
+        "Business income",
+        "Exempt",
+        "Capital gains",
+        "Income from other sources"
+      ],
+      "answer": 0,
+      "explanation": "Amounts recovered (s18).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Under section 21(s), 50% of expenditure is disallowed for a sale where cash received against one invoice exceeds:",
+      "options": [
+        "Rs. 100,000",
+        "Rs. 200,000",
+        "Rs. 250,000",
+        "Rs. 500,000"
+      ],
+      "answer": 1,
+      "explanation": "Threshold Rs. 200,000.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Rent paid from the proprietor's personal bank account, Rs. 600,000 for the year, is:",
+      "options": [
+        "Allowed as paid by cheque",
+        "Allowed as rent is excepted",
+        "Disallowed under s21(l)",
+        "Allowed up to Rs. 250,000"
+      ],
+      "answer": 2,
+      "explanation": "Must be from the business bank account.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "For tax year 2027, a person failing to integrate as required faces disallowance of:",
+      "options": [
+        "8% of allowable deductions",
+        "20% of purchases",
+        "10% of turnover",
+        "3% of expenditure claimed"
+      ],
+      "answer": 3,
+      "explanation": "Finance Act 2026 text of s21(r).",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "List four types of expenditure that are not deductible in computing income from business under section 21.",
+      "model_answer": "1. Taxes on profits, such as income tax.\n2. Fines and penalties for violation of law.\n3. Personal expenditure of the taxpayer.\n4. Profit on debt, salary or commission paid by an AOP to its members.",
+      "marking_points": [
+        {
+          "point": "Taxes",
+          "marks": 1
+        },
+        {
+          "point": "Fines",
+          "marks": 1
+        },
+        {
+          "point": "Personal",
+          "marks": 1
+        },
+        {
+          "point": "AOP payments",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain the conditions under which cash payments are disallowed under section 21(l) and (m), with the exceptions.",
+      "model_answer": "1. Expenditure under a single account head exceeding Rs. 250,000 in aggregate in the year, not paid by crossed instrument or online transfer from the business bank account, is disallowed.\n2. Exceptions: payments not exceeding Rs. 25,000 each.\n3. Further exceptions: utility bills, freight, travel fare, postage, taxes, duties, fees and fines.\n4. Online transfers between business accounts and credit card payments are acceptable if verifiable.\n5. Salary above Rs. 32,000 per month paid other than through banking channels or digital means is disallowed.",
+      "marking_points": [
+        {
+          "point": "Rs. 250,000 rule",
+          "marks": 1
+        },
+        {
+          "point": "Rs. 25,000 exception",
+          "marks": 1
+        },
+        {
+          "point": "Other exceptions",
+          "marks": 1
+        },
+        {
+          "point": "Acceptable channels",
+          "marks": 1
+        },
+        {
+          "point": "Salary rule",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Accounting profit Rs. 5,000,000 is after charging: income tax Rs. 400,000; partner's interest (AOP) Rs. 300,000; purchase of a laptop Rs. 250,000; advertising without required withholding Rs. 150,000; and includes rent from a building Rs. 600,000. Tax depreciation on the laptop is Rs. 75,000. Compute income from business of the AOP.",
+      "model_answer": "Accounting profit **Rs. 5,000,000**\nAdd income tax (s21(a)) **Rs. 400,000**\nAdd partner's interest (s21(j)) **Rs. 300,000**\nAdd laptop – capital (s21(n)) **Rs. 250,000**\nAdd advertising – tax not withheld (s21(c)) **Rs. 150,000**\nLess rent – income from property **(Rs. 600,000)**; less tax depreciation **(Rs. 75,000)**\nIncome from business = **Rs. 5,425,000**",
+      "marking_points": [
+        {
+          "point": "Income tax",
+          "marks": 1
+        },
+        {
+          "point": "Partner's interest",
+          "marks": 1
+        },
+        {
+          "point": "Laptop capital",
+          "marks": 1
+        },
+        {
+          "point": "Advertising",
+          "marks": 1
+        },
+        {
+          "point": "Rent removed and depreciation",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Is zakat paid by a business deductible against business income?",
+    "Can a sole proprietor deduct his own salary?",
+    "How is the Rs. 250,000 limit applied to many small cash payments?",
+    "Are actual bad debts written off deductible?",
+    "Is interest on a loan for a business vehicle deductible?",
+    "What if withholding tax is deposited late but before return filing?",
+    "Does the 10% non-NTN disallowance apply to imports?",
+    "Is entertainment of clients deductible?",
+    "Is advance received from customers taxable when received?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Cash salary, electricity paid in cash and rent paid from personal account (s21) (Q4 pass rate 51%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7",
+      "marks": 18,
+      "what_was_tested": "Sole proprietor manufacturer: advance in sales, damages, ITO penalty, scientific research, personal loan interest (Q7 pass rate 58%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 17,
+      "what_was_tested": "Restaurant: cash/card sales, purchases without NTN, cash freight, no WHT on marketing (Q7 pass rate 33%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1",
+      "marks": 16,
+      "what_was_tested": "AOP revised computation: withholding disallowance, capital expenditure, bad debts on supplier advance (Q1 pass rate 27%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1",
+      "marks": 18,
+      "what_was_tested": "Sole proprietor: sales incl. sales tax, insurance compensation, commission by bearer cheque, security deposit, proprietor's health insurance (Q1 pass rate 28%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q5",
+      "marks": 19,
+      "what_was_tested": "Sole proprietor manufacturer: advance, NRV adjustment, penalty, personal loan interest (Q5 pass rate 41%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Withholding non-deduction disallowance capped at 20% (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "20% of raw material inadmissible for failure to withhold (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf"
+    },
+    {
+      "session": "Spring 2019",
+      "question_no": "Q2(a)(ii)",
+      "marks": null,
+      "what_was_tested": "Amounts recovered after discontinuance are business income (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Section 18 items are summarised; the full 2026 wording of s18 was not re-read.",
+    "Section 21(r) for tax year 2027 is stated from the FBR text amended to 30 June 2026 (3% of expenditure claimed); the exact class of persons covered was summarised, not quoted.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

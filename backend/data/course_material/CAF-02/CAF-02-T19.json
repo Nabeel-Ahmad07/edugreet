@@ -1,0 +1,662 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T19",
+  "order": 19,
+  "section": "D",
+  "title": "Sales tax: scope, taxable supplies and value of supply",
+  "standards": [
+    "Syllabus D.a.1"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "D.a.1 (P2/T2): Calculate sales tax (output and input) on taxable supplies (including zero-rated and exempt supplies)"
+  ],
+  "summary": "This chapter covers the framework of the Sales Tax Act 1990 (as amended to 30 June 2026), key definitions (supply, taxable supply, taxable activity, persons in the chain), the scope of tax under section 3 at 18%, and the value of supply rules including open market price, discounts, imports and special cases, with an output tax computation.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The Sales Tax Act framework",
+      "content": "Federal sales tax on **goods** is levied under the **Sales Tax Act, 1990 (STA)**, administered by the FBR. Sales tax on **services** is provincial (T02). This chapter uses the FBR text amended up to **30 June 2026** (Finance Act 2026).\n\n**How sales tax works.** It is a value-added tax. A registered person charges **output tax** on taxable supplies and deducts **input tax** paid on purchases used for taxable supplies. The net amount is paid to the government each **tax period** (usually a month). The final consumer bears the tax.\n\n**Main parts of the syllabus**\n\n- Chapter I: definitions (section 2).\n- Chapter II: scope and payment of tax (sections 3 to 13), including zero rating, exemption, input tax, refunds.\n- Chapter III: registration (sections 14 to 21).\n- Chapter IV: book keeping and invoicing (sections 22 to 25).\n- Chapter V: returns (sections 26 to 31).\n- Section 73: payments through banking channels.\n- Sales Tax Rules, 2006 (Chapters I to IV and XVII) and basic concepts of the Third, Fifth, Sixth and Eighth Schedules.\n\n**Flow of tax – illustration**\n\n| Stage | Sale price (excl. tax) | Output tax 18% | Input tax | Net paid |\n|---|---|---|---|---|\n| Manufacturer | Rs. 100,000 | Rs. 18,000 | Rs. 0 | Rs. 18,000 |\n| Wholesaler | Rs. 130,000 | Rs. 23,400 | Rs. 18,000 | Rs. 5,400 |\n| Retailer | Rs. 160,000 | Rs. 28,800 | Rs. 23,400 | Rs. 5,400 |\n| **Total to government** | | | | **Rs. 28,800** |\n\nThe total equals 18% of the final price, collected in stages.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Key definitions: supply, taxable supply and taxable activity",
+      "content": "**Supply (section 2(33))** means a **sale or other transfer of the right to dispose of goods** as owner, including under a hire purchase agreement, and also includes:\n\n- putting goods to **private, business or non-business use** (self-supply);\n- **auction or disposal** of goods to satisfy a debt owed by a person;\n- **possession of taxable goods** held immediately before a person ceases to be registered;\n- in specified cases, transfers without consideration.\n\n**Taxable supply (section 2(41))** means a supply of taxable goods made by an importer, manufacturer, wholesaler (including dealer), distributor or retailer, other than an **exempt supply**, and includes a **zero-rated** supply.\n\n**Taxable activity (section 2(35))** means any economic activity carried on by a person, whether or not for profit, including:\n\n- an activity carried on in the form of a business, trade or manufacture;\n- supply of goods, rendering of services, or both;\n- a one-off adventure in the nature of trade.\n\nIt **excludes** activities of an employee providing services to an employer, and private recreational pursuits or hobbies of an individual.\n\n**Old Spring 2024 Q6(a)** asked whether activities were taxable activities: salary (no – employment), consultancy to a brother (economic activity), hobby (no), tuition and a homemaker's stall (assessed on facts – regular economic activity is taxable activity).\n\n**Goods** include every kind of movable property other than actionable claims, money, stocks, shares and securities.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Persons in the supply chain",
+      "content": "Several definitions in section 2 identify the persons involved:\n\n- **Registered person** – a person registered or liable to be registered under the Act. A person liable to register but not registered is still treated as liable to pay tax.\n- **Manufacturer or producer** – a person engaged in production or manufacture of goods, including assembling, processing, packaging, labelling and similar operations; it includes a person who gets goods manufactured by another on his behalf.\n- **Cottage industry** – a small manufacturing unit meeting conditions (not in an industrial zone, limited electricity usage and annual turnover); exempt from registration as a manufacturer.\n- **Importer** – a person who imports goods.\n- **Wholesaler** – includes a dealer and distributor who supplies goods to retailers or others for resale.\n- **Retailer** – a person supplying goods to the general public for consumption; **Tier-1 retailers** (large retailers meeting criteria such as national chains, large shops, air-conditioned shops) must integrate point-of-sale systems with the FBR.\n- **Associated persons** – persons whose relationship is such that one may act in accordance with the other's intentions (for example relatives, partners, a company and its controlling shareholder).\n- **Active taxpayer** – a person on the FBR's Active Taxpayers' List.\n\n**Why it matters.** The status of the supplier and buyer affects registration, further tax (T20), retail price taxation and input tax eligibility (T21). For example, the old Spring 2025 examiners noted that **no further tax** applies to supplies to a cottage industry in certain cases, and that Tier-1 and non-Tier-1 retailers are treated differently.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Scope of tax: section 3",
+      "content": "**Section 3(1)** charges sales tax at **18%** of the **value** of:\n\n- **(a)** taxable supplies made by a **registered person** in the course or furtherance of any **taxable activity** carried on by him; and\n- **(b)** goods **imported** into Pakistan, irrespective of their final destination in Pakistan.\n\n**Other charging provisions in section 3**\n\n- **3(1A) further tax** – 4% extra on supplies to unregistered persons or persons not on the ATL (T20).\n- **3(1B)** – goods in the **Tenth Schedule** taxed on production capacity or a fixed basis.\n- **3(2)(a)** – **Third Schedule** goods taxed at 18% of the **retail price** printed on the package (T20).\n- **3(2)(b) and other provisions** – reduced or higher rates for goods in the Eighth Schedule and specified goods.\n- **3(3)** – liability to pay tax is that of the **supplier** for supplies and the **importer** for imports; the Federal Government may require the **recipient** to withhold or pay tax in specified cases (withholding agents, Eleventh Schedule).\n- **3(5)** – goods notified as exempt from input adjustment and similar provisions.\n\n**Who pays.** For domestic supplies, the registered supplier charges and deposits tax with the return. For imports, tax is collected at import stage with customs duty.\n\n**Example.** A registered manufacturer sells goods for Rs. 2,000,000 (excluding tax). Output tax = 18% × Rs. 2,000,000 = **Rs. 360,000**. An unregistered trader making the same sale is not charged under 3(1)(a) unless he is liable to be registered – in that case he is treated as liable for tax and penalties.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Value of supply: section 2(46)",
+      "content": "**Value of supply** (section 2(46)) is the base on which tax is charged.\n\n**(a) General rule.** The consideration in money, **including all federal and provincial duties and taxes**, received by the supplier, but **excluding** the sales tax itself.\n\n**Special rules**\n\n| Situation | Value |\n|---|---|\n| Consideration in **kind** or partly in kind | **Open market price** (OMP) excluding tax |\n| Supply to an **associated person** for no or lower consideration | OMP excluding tax |\n| Supply to the general public on **instalments** at a price above OMP | OMP excluding tax |\n| **Trade discount** | Discounted price excluding tax, if shown on the invoice and in line with normal practice |\n| Special transactions where value is hard to find | OMP |\n| **Imported goods** (not Third Schedule) | Customs value under section 25 of the Customs Act **plus customs duty and federal excise duty** |\n| Value incorrectly declared | Value fixed by a **Valuation Committee** |\n| Third Schedule goods | Retail price (T20) |\n\n**Examiners' observations**\n\n- Old Spring 2025: a discount to an associate was not acceptable; value was OMP.\n- Old Autumn 2021: free replacements and open market price questions.\n- Old Spring 2022: a discount **not shown on the invoice** was not deductible.\n\n**Example.** A supply to an associated company for Rs. 700,000 where OMP is Rs. 1,000,000: value = Rs. 1,000,000; output tax = 18% × Rs. 1,000,000 = **Rs. 180,000**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Value in special cases",
+      "content": "Exam questions apply the value rules to practical situations.\n\n**Self-supply and personal use.** Goods taken by the owner for personal use are a **supply**; value is the OMP. Old Spring 2025 and Autumn 2025 examiners: own use and advance-related transactions were taxable.\n\n**Free samples and promotional goods.** Goods given free are a supply; tax is charged on the OMP (old Autumn 2025: free promotional goods taxable; old Autumn 2023: free glass bottles taxable).\n\n**Warranty replacements.** Replacement under warranty, where the original sale price already covered it, is **not** a separate taxable supply (old Autumn 2025).\n\n**Insurance claims and auctions.** When goods are surrendered to an insurer for disposal, it is a supply (old Spring 2025); auction of pledged goods to satisfy a debt is a supply at the auction value.\n\n**Gift vouchers.** Spring 2026 examiners noted that issuing **gift vouchers** did not create output tax at that point; tax arises when goods are supplied.\n\n**Imports.** Value includes customs value, customs duty and federal excise duty; it excludes sales tax and income tax collected at import.\n\n**Example.** Imported goods: customs value Rs. 5,000,000; customs duty 20%; no excise.\n\n- Customs duty = Rs. 1,000,000.\n- Value for sales tax = Rs. 6,000,000.\n- Sales tax = 18% × Rs. 6,000,000 = **Rs. 1,080,000**.\n\n**Example (in kind).** Goods supplied in exchange for raw material worth Rs. 400,000; OMP of goods Rs. 450,000. Value = Rs. 450,000; tax = **Rs. 81,000**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11",
+        "R13"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Output tax computation",
+      "content": "**Facts (tax period July 2026).** Zaib Industries (registered manufacturer) has:\n\n1. Supplies to registered distributors: Rs. 10,000,000 (excluding tax), after a trade discount of Rs. 500,000 shown on invoices.\n2. Supply to an associated company for Rs. 1,200,000; OMP Rs. 1,500,000.\n3. Goods taken by the owner for home use: cost Rs. 150,000; OMP Rs. 200,000.\n4. Free samples to doctors: OMP Rs. 100,000.\n5. Supply in exchange for packing material worth Rs. 300,000; OMP of goods Rs. 320,000.\n6. Gift vouchers sold Rs. 250,000 (no goods yet supplied).\n\n**Output tax**\n\n| Item | Value (Rs.) | Tax 18% (Rs.) |\n|---|---|---|\n| Distributors (net of invoice discount) | 10,000,000 | 1,800,000 |\n| Associated company at OMP | 1,500,000 | 270,000 |\n| Own use at OMP | 200,000 | 36,000 |\n| Free samples at OMP | 100,000 | 18,000 |\n| Barter at OMP | 320,000 | 57,600 |\n| Gift vouchers | – | – |\n| **Total** | **12,120,000** | **2,181,600** |\n\n(Further tax on supplies to unregistered persons and Third Schedule goods are covered in T20.)\n\n**Presentation tips.** State the rule for each line in a few words; examiners give marks for the reason as well as the amount.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Supply",
+      "definition": "Sale or other transfer of the right to dispose of goods as owner, including self-supply (s2(33))."
+    },
+    {
+      "term": "Taxable supply",
+      "definition": "Supply of taxable goods by specified persons, other than exempt, including zero-rated (s2(41))."
+    },
+    {
+      "term": "Taxable activity",
+      "definition": "Economic activity, whether or not for profit, excluding employment and hobbies (s2(35))."
+    },
+    {
+      "term": "Value of supply",
+      "definition": "Consideration in money including duties but excluding sales tax, or OMP in special cases (s2(46))."
+    },
+    {
+      "term": "Open market price",
+      "definition": "Price of a supply between unrelated persons in the open market."
+    },
+    {
+      "term": "Associated persons",
+      "definition": "Persons who may act in accordance with each other's intentions."
+    },
+    {
+      "term": "Output tax",
+      "definition": "Sales tax charged on taxable supplies."
+    },
+    {
+      "term": "Input tax",
+      "definition": "Sales tax paid on purchases and imports."
+    },
+    {
+      "term": "Cottage industry",
+      "definition": "Small manufacturing unit meeting conditions; exempt from registration."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Output tax",
+      "content": "Value of supply × 18% (standard rate)",
+      "when_to_use": "Domestic supplies."
+    },
+    {
+      "name": "Import value",
+      "content": "Customs value + customs duty + federal excise",
+      "when_to_use": "Imported goods (non-Third Schedule)."
+    },
+    {
+      "name": "Special values",
+      "content": "Kind/associate/instalment above OMP → OMP; invoice trade discount → discounted price",
+      "when_to_use": "Value adjustments."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Is each a taxable activity? (a) a salaried bank officer's job; (b) a woman regularly selling home-made pickles at a weekly market; (c) a retired person painting as a hobby; (d) a one-off purchase and resale of 1,000 bags of cement for profit.",
+      "solution_steps": [
+        "(a) Employment – excluded.",
+        "(b) Regular economic activity – taxable activity.",
+        "(c) Private hobby – excluded.",
+        "(d) Adventure in the nature of trade – taxable activity."
+      ],
+      "final_answer": "(b) and (d) are taxable activities.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Compute output tax: (a) sale for Rs. 900,000 including provincial duty Rs. 50,000 (excluding sales tax); (b) sale to brother's company for Rs. 400,000, OMP Rs. 600,000; (c) sale with cash discount of Rs. 30,000 not shown on invoice; invoice value Rs. 300,000.",
+      "solution_steps": [
+        "(a) Value includes duties: Rs. 900,000 × 18% = Rs. 162,000.",
+        "(b) Associate below OMP: Rs. 600,000 × 18% = Rs. 108,000.",
+        "(c) Discount not on invoice is ignored: Rs. 300,000 × 18% = Rs. 54,000.",
+        "Total = Rs. 324,000."
+      ],
+      "final_answer": "Output tax Rs. 324,000.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "An importer clears goods with customs value Rs. 8,000,000, customs duty 15%, regulatory duty Rs. 400,000 and federal excise duty Rs. 200,000. It then sells half to a registered dealer for Rs. 6,000,000 and uses goods worth (OMP) Rs. 500,000 as free gifts to customers. Compute import-stage sales tax and output tax.",
+      "solution_steps": [
+        "Customs duty = 15% × Rs. 8,000,000 = Rs. 1,200,000.",
+        "Import value = Rs. 8,000,000 + Rs. 1,200,000 + Rs. 400,000 (regulatory duty, a customs duty) + Rs. 200,000 = Rs. 9,800,000.",
+        "Import sales tax = 18% × Rs. 9,800,000 = Rs. 1,764,000 (input tax).",
+        "Output tax on sale = 18% × Rs. 6,000,000 = Rs. 1,080,000; on free gifts = 18% × Rs. 500,000 = Rs. 90,000.",
+        "Total output tax = Rs. 1,170,000."
+      ],
+      "final_answer": "Import tax Rs. 1,764,000; output tax Rs. 1,170,000.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Excluding provincial duties from value.",
+      "correct_way": "Value includes all federal and provincial duties and taxes, except sales tax."
+    },
+    {
+      "mistake": "Accepting below-market prices to associates.",
+      "correct_way": "Use open market price."
+    },
+    {
+      "mistake": "Deducting discounts not shown on invoices.",
+      "correct_way": "Only invoice-shown trade discounts in normal practice are deducted."
+    },
+    {
+      "mistake": "Ignoring self-supply and free samples.",
+      "correct_way": "They are supplies valued at OMP."
+    },
+    {
+      "mistake": "Charging tax when gift vouchers are sold.",
+      "correct_way": "Tax arises when goods are supplied."
+    },
+    {
+      "mistake": "Calling employment a taxable activity.",
+      "correct_way": "Employment and hobbies are excluded."
+    }
+  ],
+  "exam_tips": [
+    "Write the value rule beside each item before computing tax.",
+    "Separate import-stage tax (input) from output tax.",
+    "Check supplier and buyer status for further tax and Third Schedule rules (T20).",
+    "Show totals of value and tax in a table."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The standard rate of sales tax under section 3(1) is:",
+      "options": [
+        "18%",
+        "17%",
+        "16%",
+        "15%"
+      ],
+      "answer": 0,
+      "explanation": "Finance (Supplementary) Act 2023 and current text.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which is excluded from taxable activity?",
+      "options": [
+        "One-off trading venture",
+        "Services by an employee to employer",
+        "Manufacturing",
+        "Retail trade"
+      ],
+      "answer": 1,
+      "explanation": "s2(35).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Value of supply excludes:",
+      "options": [
+        "Federal excise duty",
+        "Provincial duties",
+        "Sales tax",
+        "Customs duty on imports"
+      ],
+      "answer": 2,
+      "explanation": "s2(46)(a).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Under the constitutional division, tax on services is imposed by:",
+      "options": [
+        "The FBR under STA",
+        "Customs authorities",
+        "Local governments",
+        "The provinces"
+      ],
+      "answer": 3,
+      "explanation": "Constitutional division.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A supply to an associate below market price is valued at:",
+      "options": [
+        "Open market price",
+        "Actual price",
+        "Cost",
+        "Average price"
+      ],
+      "answer": 0,
+      "explanation": "s2(46).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Goods taken by the owner for personal use are:",
+      "options": [
+        "Not a supply",
+        "A taxable supply at OMP",
+        "Exempt",
+        "Zero-rated"
+      ],
+      "answer": 1,
+      "explanation": "Self-supply.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A trade discount is deducted from value only if:",
+      "options": [
+        "Paid in cash",
+        "Agreed verbally",
+        "Shown on invoice and normal",
+        "Approved by FBR"
+      ],
+      "answer": 2,
+      "explanation": "s2(46)(b).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Import value for sales tax includes customs value plus:",
+      "options": [
+        "Income tax at import",
+        "Sales tax at import",
+        "Freight after import",
+        "Customs duty and FED"
+      ],
+      "answer": 3,
+      "explanation": "s2(46)(d).",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A small unit meeting conditions exempting it from registration as manufacturer is a:",
+      "options": [
+        "Cottage industry",
+        "Tier-1 retailer",
+        "Distributor",
+        "Wholesaler"
+      ],
+      "answer": 0,
+      "explanation": "Definition.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Replacement of defective goods under warranty covered by the original price is:",
+      "options": [
+        "A taxable supply at OMP",
+        "Not a separate taxable supply",
+        "Zero-rated",
+        "Subject to further tax"
+      ],
+      "answer": 1,
+      "explanation": "Old Autumn 2025 comment.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Goods sold for Rs. 500,000 plus raw material worth Rs. 100,000; OMP Rs. 650,000. Value is:",
+      "options": [
+        "Rs. 500,000",
+        "Rs. 600,000",
+        "Rs. 650,000",
+        "Rs. 550,000"
+      ],
+      "answer": 2,
+      "explanation": "Partly in kind → OMP.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Auction of pledged goods to satisfy a debt is:",
+      "options": [
+        "Exempt",
+        "Not a supply",
+        "Zero-rated",
+        "A supply"
+      ],
+      "answer": 3,
+      "explanation": "s2(33).",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Define 'taxable activity' and state what it excludes.",
+      "model_answer": "1. Any economic activity carried on by a person, whether or not for profit.\n2. Includes business, trade, manufacture, supply of goods or services and one-off adventures in the nature of trade.\n3. Excludes activities of an employee providing services to an employer.\n4. Excludes private recreational pursuits or hobbies of an individual.",
+      "marking_points": [
+        {
+          "point": "Economic activity",
+          "marks": 1
+        },
+        {
+          "point": "Inclusions",
+          "marks": 1
+        },
+        {
+          "point": "Employment excluded",
+          "marks": 1
+        },
+        {
+          "point": "Hobbies excluded",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain the rules for determining the value of supply in five different situations.",
+      "model_answer": "1. General: consideration in money including duties and taxes, excluding sales tax.\n2. Consideration in kind: open market price.\n3. Associated persons at nil or lower consideration: open market price.\n4. Trade discount: discounted price if shown on invoice and normal.\n5. Imports: customs value plus customs duty and federal excise.",
+      "marking_points": [
+        {
+          "point": "General",
+          "marks": 1
+        },
+        {
+          "point": "Kind",
+          "marks": 1
+        },
+        {
+          "point": "Associates",
+          "marks": 1
+        },
+        {
+          "point": "Discount",
+          "marks": 1
+        },
+        {
+          "point": "Imports",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A registered manufacturer's July supplies: registered buyers Rs. 5,000,000; associate Rs. 800,000 (OMP Rs. 1,000,000); owner's use OMP Rs. 150,000; free samples OMP Rs. 50,000; supplies with cash discount Rs. 100,000 not on invoice on invoice value Rs. 2,000,000. Compute output tax.",
+      "model_answer": "1. Registered buyers: 18% × Rs. 5,000,000 = **Rs. 900,000**.\n2. Associate at OMP: 18% × Rs. 1,000,000 = **Rs. 180,000**.\n3. Owner's use: 18% × Rs. 150,000 = **Rs. 27,000**.\n4. Free samples: 18% × Rs. 50,000 = **Rs. 9,000**.\n5. Discount not on invoice ignored: 18% × Rs. 2,000,000 = **Rs. 360,000**.\n6. Total output tax = **Rs. 1,476,000**.",
+      "marking_points": [
+        {
+          "point": "Registered",
+          "marks": 1
+        },
+        {
+          "point": "Associate",
+          "marks": 1
+        },
+        {
+          "point": "Own use",
+          "marks": 1
+        },
+        {
+          "point": "Samples",
+          "marks": 1
+        },
+        {
+          "point": "Discount",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Are shares and securities goods for sales tax?",
+    "Is a homemaker selling occasionally to friends carrying on a taxable activity?",
+    "Who decides the open market price?",
+    "Is regulatory duty included in import value?",
+    "Does sales tax apply to second-hand goods?",
+    "Is barter trade taxable?",
+    "Are gift vouchers ever taxable?",
+    "What is a Valuation Committee?",
+    "Is a free gift to an employee a supply?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: value of supply of Third Schedule cement",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 17,
+      "what_was_tested": "Sales tax return: supply to local government at correct value, gift vouchers not subject to output tax (Q8 pass rate 49%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6",
+      "marks": 17,
+      "what_was_tested": "ST return: free promotional goods, warranty replacement, personal use (Q6 pass rate 67%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6",
+      "marks": 15,
+      "what_was_tested": "ST computation: associate discount, insurance claim, auction of pledged goods, own use (Q6 pass rate 73%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(a)",
+      "marks": 5,
+      "what_was_tested": "Whether activities are taxable activities (Q6 pass rate 27%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q7",
+      "marks": null,
+      "what_was_tested": "Free glass bottles taxable (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q5(a)",
+      "marks": null,
+      "what_was_tested": "Discount not shown on invoice (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q6(a)",
+      "marks": null,
+      "what_was_tested": "Open market price and free replacement (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Autumn-2021.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Sales Tax Act, 1990 - amended up to 30 June 2026 (includes Finance Act 2026)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Section 2 clause numbers other than (44) and (46) (e.g. 'supply' as 2(33), 'taxable activity' as 2(35), 'taxable supply' as 2(41)) are cited from general knowledge and were not re-checked in the 2026 text.",
+    "Cottage industry and Tier-1 retailer criteria are described without figures; they were not extracted.",
+    "Treatment of regulatory duty as part of import value in E3 assumes it is a customs duty levied under the Customs Act.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

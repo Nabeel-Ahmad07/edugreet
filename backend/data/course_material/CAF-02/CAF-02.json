@@ -1,0 +1,679 @@
+{
+  "course_code": "CAF-02",
+  "course_name": "Taxation Principles and Compliance",
+  "education_scheme": "ICAP Education Scheme 2025 (syllabus effective from Spring 2027)",
+  "syllabus_url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+  "exam_format": {
+    "duration_minutes": 195,
+    "total_marks": 100,
+    "passing_marks": null,
+    "question_types": [
+      "Paper-based exam of 3 hours 15 minutes including 15 minutes reading time; eight compulsory questions (Spring and Autumn 2026 CAF 2 papers)",
+      "Section A, Question 1: multiple-choice questions worth 1 to 2 marks each (about 10-11 marks in total)",
+      "Questions 2-6: salary, administration, business, residence, ethics/constitution, AOP and sales tax concepts in 3-10 mark parts",
+      "Section B, Questions 7-8: a 17-18 mark income from business / taxable income computation and a 17-18 mark sales tax return computation",
+      "Tax rates are printed on the last page of the paper; the 2026 papers used tax year 2026 rates"
+    ]
+  },
+  "syllabus_sections": [
+    {
+      "section": "A",
+      "title": "Objective, System, Constitutional Provisions and Ethics",
+      "weight_percent": "5-10",
+      "learning_outcomes": [
+        "A.a.1 (P1/T1): Discuss the implication of direct and indirect taxation",
+        "A.b.1 (P1/T1): Describe Federal Consolidated Fund and Public Account",
+        "A.b.2 (P1/T1): Describe Provincial Consolidated Fund and Public Account",
+        "A.b.3 (P1/T1): Discuss taxes that can be raised under the authority of Parliament",
+        "A.b.4 (P1/T1): Describe the powers of provincial assemblies in respect of provincial taxes",
+        "A.c.1 (P1/T1): Discuss the objectives and rights of the state to tax its citizens excluding canons of taxation",
+        "A.c.2 (P1/T1): Discuss morality behind compliance with tax laws by taxpayers and tax practitioners",
+        "A.c.3 (P1/T1): Describe the powers vs ethical responsibilities of tax implementation authorities",
+        "A.c.4 (P1/T1): Discuss pillars of tax administration, namely; fairness, transparency, equity and accountability",
+        "A.c.5 (P1/T1): Explain the basic difference between evasion and avoidance of tax"
+      ]
+    },
+    {
+      "section": "B",
+      "title": "Income Tax Laws – Chargeability",
+      "weight_percent": "50-60",
+      "learning_outcomes": [
+        "B.a.1 (P2/T2): Describe the central concepts and scope of income",
+        "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources",
+        "B.b.2 (P2/T2): Apply the provisions relating to carry forward, deductible allowances, set-off of losses, tax credit and tax exemptions / concessions"
+      ]
+    },
+    {
+      "section": "C",
+      "title": "Income Tax – Administration and Compliance",
+      "weight_percent": "10-15",
+      "learning_outcomes": [
+        "C.a.1 (P2/T2): Explain tax compliance requirements and related submissions",
+        "C.a.2 (P2/T2): Identify persons required to furnish a return of income and wealth statement",
+        "C.a.3 (P2/T2): Explain the provisions of law relating to the method of filing, revision, due dates for filing and extension in the date for filing of return / statement",
+        "C.a.4 (P2/T2): Prepare return of income and wealth statement along with its reconciliation",
+        "C.a.5 (P2/T2): Explain the provisions of law relating to various types of assessment",
+        "C.a.6 (P2/T2): Discuss the provisions of law relating to audit of income tax affairs of a person and retention period of records",
+        "C.a.7 (P2/T2): Describe procedure involved in appeals before various appellate authorities i.e. Commissioner (Appeals), Appellate Tribunal and High Court",
+        "C.a.8 (P2/T2): State provisions of law relating to alternative dispute resolution"
+      ]
+    },
+    {
+      "section": "D",
+      "title": "Sales Tax Laws",
+      "weight_percent": "20-30",
+      "learning_outcomes": [
+        "D.a.1 (P2/T2): Calculate sales tax (output and input) on taxable supplies (including zero-rated and exempt supplies)",
+        "D.a.2 (P2/T2): Discuss the time and manner of sales tax liability and its payment",
+        "D.a.3 (P2/T2): Calculate apportionment of input tax and carry forward / refund thereof",
+        "D.b.1 (P2/T2): Describe the types, requirements and procedures involved for registration, de-registration and returns",
+        "D.c.1 (P2/T2): List the records to be kept by a registered person and explain the related retention requirements and procedures involved in the audit",
+        "D.c.2 (P1/T1): State the significance of tax invoice, debit and credit notes and their related requirements",
+        "D.c.3 (P2/T2): Explain the procedure for the destruction of goods"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "topic_id": "CAF-02-T01",
+      "order": 1,
+      "section": "A",
+      "title": "Taxation basics: direct and indirect taxes, objectives of taxation, evasion and avoidance",
+      "standards": [
+        "Syllabus A.a.1",
+        "Syllabus A.c.1",
+        "Syllabus A.c.5"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-02-T02",
+      "order": 2,
+      "section": "A",
+      "title": "Constitutional framework: consolidated funds, public accounts and taxing powers",
+      "standards": [
+        "Syllabus A.b.1",
+        "Syllabus A.b.2",
+        "Syllabus A.b.3",
+        "Syllabus A.b.4"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-02-T03",
+      "order": 3,
+      "section": "A",
+      "title": "Tax morality, ethics of practitioners and authorities, and pillars of tax administration",
+      "standards": [
+        "Syllabus A.c.2",
+        "Syllabus A.c.3",
+        "Syllabus A.c.4"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-02-T04",
+      "order": 4,
+      "section": "B",
+      "title": "Central concepts: persons, tax year, residence, heads of income and scope of income",
+      "standards": [
+        "Syllabus B.a.1"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-02-T05",
+      "order": 5,
+      "section": "B",
+      "title": "Income from salary I: salary, allowances and perquisites",
+      "standards": [
+        "Syllabus B.b.1"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-02-T06",
+      "order": 6,
+      "section": "B",
+      "title": "Income from salary II: employee share schemes, terminal benefits, funds and averaging",
+      "standards": [
+        "Syllabus B.b.1"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-02-T07",
+      "order": 7,
+      "section": "B",
+      "title": "Income from property",
+      "standards": [
+        "Syllabus B.b.1"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-02-T08",
+      "order": 8,
+      "section": "B",
+      "title": "Income from business I: chargeability, deductions and inadmissible expenses",
+      "standards": [
+        "Syllabus B.b.1"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-02-T09",
+      "order": 9,
+      "section": "B",
+      "title": "Income from business II: depreciation, initial allowance, intangibles and disposal of assets",
+      "standards": [
+        "Syllabus B.b.1"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-02-T10",
+      "order": 10,
+      "section": "B",
+      "title": "Income from business III: speculation business, AOPs and minimum tax",
+      "standards": [
+        "Syllabus B.b.1"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-02-T11",
+      "order": 11,
+      "section": "B",
+      "title": "Capital gains",
+      "standards": [
+        "Syllabus B.b.1"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-02-T12",
+      "order": 12,
+      "section": "B",
+      "title": "Income from other sources, gifts and dividends",
+      "standards": [
+        "Syllabus B.b.1"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-02-T13",
+      "order": 13,
+      "section": "B",
+      "title": "Exemptions, deductible allowances and tax credits",
+      "standards": [
+        "Syllabus B.b.2"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-02-T14",
+      "order": 14,
+      "section": "B",
+      "title": "Set-off and carry forward of losses",
+      "standards": [
+        "Syllabus B.b.2"
+      ],
+      "est_hours": 4
+    },
+    {
+      "topic_id": "CAF-02-T15",
+      "order": 15,
+      "section": "B",
+      "title": "Computing taxable income and tax: rates, final and normal tax, foreign-source income",
+      "standards": [
+        "Syllabus B.b.1",
+        "Syllabus B.b.2"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-02-T16",
+      "order": 16,
+      "section": "C",
+      "title": "Returns of income, wealth statements and reconciliation",
+      "standards": [
+        "Syllabus C.a.1",
+        "Syllabus C.a.2",
+        "Syllabus C.a.3",
+        "Syllabus C.a.4"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-02-T17",
+      "order": 17,
+      "section": "C",
+      "title": "Assessments, audit and record retention",
+      "standards": [
+        "Syllabus C.a.5",
+        "Syllabus C.a.6"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-02-T18",
+      "order": 18,
+      "section": "C",
+      "title": "Appeals and alternative dispute resolution",
+      "standards": [
+        "Syllabus C.a.7",
+        "Syllabus C.a.8"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-02-T19",
+      "order": 19,
+      "section": "D",
+      "title": "Sales tax: scope, taxable supplies and value of supply",
+      "standards": [
+        "Syllabus D.a.1"
+      ],
+      "est_hours": 7
+    },
+    {
+      "topic_id": "CAF-02-T20",
+      "order": 20,
+      "section": "D",
+      "title": "Sales tax: rates, zero rating, exemption, further tax and Third Schedule goods",
+      "standards": [
+        "Syllabus D.a.1"
+      ],
+      "est_hours": 6
+    },
+    {
+      "topic_id": "CAF-02-T21",
+      "order": 21,
+      "section": "D",
+      "title": "Sales tax: time of supply, payment, input tax, apportionment and refunds",
+      "standards": [
+        "Syllabus D.a.2",
+        "Syllabus D.a.3"
+      ],
+      "est_hours": 8
+    },
+    {
+      "topic_id": "CAF-02-T22",
+      "order": 22,
+      "section": "D",
+      "title": "Sales tax: registration, de-registration and returns",
+      "standards": [
+        "Syllabus D.b.1"
+      ],
+      "est_hours": 5
+    },
+    {
+      "topic_id": "CAF-02-T23",
+      "order": 23,
+      "section": "D",
+      "title": "Sales tax: records, tax invoices, debit and credit notes, audit and destruction of goods",
+      "standards": [
+        "Syllabus D.c.1",
+        "Syllabus D.c.2",
+        "Syllabus D.c.3"
+      ],
+      "est_hours": 7
+    }
+  ],
+  "past_paper_analysis": [
+    {
+      "topic_id": "CAF-02-T01",
+      "sessions_tested": [
+        "Spring 2026 Q5(b)(i) (2 marks)",
+        "Spring 2026 Q5(b)(ii) (4 marks)",
+        "Autumn 2025 Q8(a) (5 marks)",
+        "Spring 2025 Q8(a) (3 marks)",
+        "Autumn 2024 Q8(b) (4 marks)",
+        "Spring 2024 Q8(b) (4 marks)"
+      ],
+      "typical_marks": "3-5 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Short written questions (2-5 marks) defining evasion and avoidance and classifying situations with reasons, or discussing direct/indirect taxes and characteristics of the tax system; reasons carry most marks."
+    },
+    {
+      "topic_id": "CAF-02-T02",
+      "sessions_tested": [
+        "Autumn 2026 Q5(b) (4 marks)"
+      ],
+      "typical_marks": "4-4 marks for written questions",
+      "how_it_is_tested": "Listing taxes Parliament may levy (Fourth Schedule) and describing consolidated funds/public accounts (3-4 marks); Autumn 2026 answers were incomplete (Q5 pass 13%)."
+    },
+    {
+      "topic_id": "CAF-02-T03",
+      "sessions_tested": [
+        "Autumn 2026 Q5(c) (3 marks)",
+        "Spring 2026 Q1(iv) (1 mark)",
+        "Autumn 2025 Q8(b) (5 marks)",
+        "Spring 2025 Q8(b) (4 marks)",
+        "Autumn 2024 Q8(a) (4 marks)",
+        "Spring 2024 Q8(a) (4 marks)"
+      ],
+      "typical_marks": "3-5 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Code of Ethics s604 safeguards and prohibitions for tax services to audit clients, pillars of tax administration and responsibilities of authorities (3-5 marks) plus an MCQ; examiners want specific Code safeguards."
+    },
+    {
+      "topic_id": "CAF-02-T04",
+      "sessions_tested": [
+        "Spring 2026 Q5(a) (4 marks)",
+        "Spring 2025 Q3(b) (4 marks)",
+        "Autumn 2024 Q2(a) (4 marks)",
+        "Spring 2024 Q3(a) (4 marks)",
+        "Autumn 2019 Q3(a) (marks not available)"
+      ],
+      "typical_marks": "4-4 marks for written questions",
+      "how_it_is_tested": "Residential status scenarios (4 marks) applying all s82 tests, classification of persons and public/private company status; students often apply only the 183-day test."
+    },
+    {
+      "topic_id": "CAF-02-T05",
+      "sessions_tested": [
+        "Autumn 2026 Q2 (10 marks)",
+        "Spring 2026 Q2 (10 marks)",
+        "Autumn 2025 Q5(a) (7 marks)",
+        "Spring 2025 Q2(b) (7 marks)",
+        "Autumn 2024 Q1 (7 marks)",
+        "Spring 2024 Q2(a) (5 marks)",
+        "Autumn 2023 Q1 (marks not available)",
+        "Spring 2023 Q1 (marks not available)",
+        "Autumn 2020 Q1 (marks not available)"
+      ],
+      "typical_marks": "5-10 marks for written questions",
+      "how_it_is_tested": "A 7-10 mark salary computation every session (accommodation at higher of 45% of basic and fair rent, vehicles, loans, waivers, allowances, months of service)."
+    },
+    {
+      "topic_id": "CAF-02-T06",
+      "sessions_tested": [
+        "Autumn 2026 Q2 (10 marks)",
+        "Autumn 2026 Q6(b) (5 marks)",
+        "Spring 2026 Q2 (10 marks)",
+        "Spring 2025 Q2(b) (7 marks)",
+        "Autumn 2024 Q1 (7 marks)",
+        "Spring 2024 Q2(b) (2 marks)",
+        "Spring 2022 Q1(b) (marks not available)",
+        "Spring 2021 Q1(a) (marks not available)",
+        "Spring 2020 Q5(b) (marks not available)"
+      ],
+      "typical_marks": "5-10 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Salary computations include ESS, provident funds, gratuity, redundancy averaging and pension; ESS timing and the s12(6) averaging comparison are common pitfalls."
+    },
+    {
+      "topic_id": "CAF-02-T07",
+      "sessions_tested": [
+        "Autumn 2026 Q1(viii) (2 marks)",
+        "Spring 2026 Q4(i) (5 marks)",
+        "Spring 2026 Q6(b) (7 marks)",
+        "Autumn 2025 Q2(a) (11 marks)",
+        "Autumn 2024 Q4(a) (10 marks)",
+        "Autumn 2023 Q2 (marks not available)",
+        "Autumn 2022 Q3(b) (marks not available)",
+        "Autumn 2019 Q2(a) (marks not available)"
+      ],
+      "typical_marks": "5-11 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Property income within larger questions or standalone (5-11 marks): non-adjustable deposits, 1/5 repairs allowance (buildings only), 4% collection cap, fair rent, change of use."
+    },
+    {
+      "topic_id": "CAF-02-T08",
+      "sessions_tested": [
+        "Autumn 2026 Q4 (8 marks)",
+        "Autumn 2026 Q7 (18 marks)",
+        "Spring 2026 Q7 (17 marks)",
+        "Autumn 2025 Q1 (16 marks)",
+        "Spring 2025 Q1 (18 marks)",
+        "Autumn 2024 Q5 (19 marks)",
+        "Autumn 2022 Q1 (marks not available)",
+        "Spring 2021 Q3 (marks not available)",
+        "Spring 2019 Q2(a)(ii) (marks not available)"
+      ],
+      "typical_marks": "8-19 marks for written questions",
+      "how_it_is_tested": "A 16-19 mark business income computation in nearly every paper (s21 disallowances, withholding failures, cash payments, non-NTN purchases) plus 8-mark short scenarios."
+    },
+    {
+      "topic_id": "CAF-02-T09",
+      "sessions_tested": [
+        "Autumn 2026 Q4(ii) (4 marks)",
+        "Autumn 2026 Q7 (18 marks)",
+        "Spring 2026 Q4(ii) (3 marks)",
+        "Spring 2026 Q4(iii) (3 marks)",
+        "Autumn 2025 Q1 (16 marks)",
+        "Spring 2025 Q1 (18 marks)",
+        "Autumn 2024 Q3 (11 marks)",
+        "Autumn 2019 Q3(c) (marks not available)"
+      ],
+      "typical_marks": "3-18 marks for written questions",
+      "how_it_is_tested": "Depreciation, initial allowance, intangibles (15-year default) and disposals inside business computations, plus 3-4 mark disposal scenarios with low pass rates."
+    },
+    {
+      "topic_id": "CAF-02-T10",
+      "sessions_tested": [
+        "Spring 2026 Q6 (10 marks)",
+        "Autumn 2025 Q2(b) (5 marks)",
+        "Autumn 2025 Q1 (16 marks)",
+        "Spring 2025 Q1 (18 marks)",
+        "Spring 2025 Q2(a) (11 marks)",
+        "Spring 2024 Q1 (17 marks)",
+        "Spring 2023 Q4(a) (marks not available)",
+        "Spring 2021 Q2 (marks not available)",
+        "Spring 2020 Q2 (marks not available)"
+      ],
+      "typical_marks": "5-18 marks for written questions",
+      "how_it_is_tested": "AOP and members computations (10-18 marks) with partner payments added back, rate-purpose inclusion and minimum tax; speculation business distinctions (5 marks)."
+    },
+    {
+      "topic_id": "CAF-02-T11",
+      "sessions_tested": [
+        "Autumn 2026 Q1(ii) (1 mark)",
+        "Spring 2026 Q1(ii) (2 marks)",
+        "Spring 2026 Q7 (17 marks)",
+        "Spring 2025 Q2(a) (11 marks)",
+        "Spring 2025 Q4(a)(i) (3 marks)",
+        "Autumn 2024 Q3 (11 marks)",
+        "Spring 2024 Q4(a) (8 marks)",
+        "Spring 2024 Q4(b) (3 marks)",
+        "Spring 2020 Q4(b) (marks not available)"
+      ],
+      "typical_marks": "3-17 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Capital gains on disposals (8-11 marks) and MCQs on capital asset exclusions, s38(5) losses, gifts and insurance claims; separate-block rates for securities and property."
+    },
+    {
+      "topic_id": "CAF-02-T12",
+      "sessions_tested": [
+        "Autumn 2026 Q6(b) (5 marks)",
+        "Autumn 2026 Q1(i) (1 mark)",
+        "Spring 2026 Q6(b) (7 marks)",
+        "Spring 2026 Q7 (17 marks)",
+        "Autumn 2025 Q4(a) (5 marks)",
+        "Autumn 2025 Q5(b) (3 marks)",
+        "Autumn 2025 Q2(a) (11 marks)",
+        "Spring 2024 Q1(b) (marks not available)",
+        "Spring 2021 Q4(a) (marks not available)",
+        "Spring 2019 Q5(b) (marks not available)"
+      ],
+      "typical_marks": "3-17 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Other sources items inside computations: gross-up of dividends/profit on debt, zakat, sub-lease rent, gifts and dividend definitions (3-5 marks)."
+    },
+    {
+      "topic_id": "CAF-02-T13",
+      "sessions_tested": [
+        "Autumn 2026 Q6(a)(i) (4 marks)",
+        "Autumn 2026 Q6(a)(ii) (3 marks)",
+        "Spring 2026 Q1(v) (1 mark)",
+        "Spring 2026 Q2 (10 marks)",
+        "Autumn 2025 Q3(b) (4 marks)",
+        "Spring 2025 Q5(a) (4 marks)",
+        "Spring 2025 Q5(b) (3 marks)",
+        "Autumn 2023 Q4(b) (marks not available)",
+        "Autumn 2020 Q3(b) (marks not available)"
+      ],
+      "typical_marks": "3-10 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Exemptions for returning expatriates, short-term residents and foreign officials (3-4 marks), and tax credits (donations, pension) inside salary/business computations."
+    },
+    {
+      "topic_id": "CAF-02-T14",
+      "sessions_tested": [
+        "Spring 2026 Q7 (17 marks)",
+        "Spring 2026 Q1(iii) (1 mark)",
+        "Autumn 2025 Q4(b) (6 marks)",
+        "Spring 2025 Q4(a)(ii) (6 marks)",
+        "Autumn 2024 Q5 (19 marks)",
+        "Spring 2024 Q5(b) (3 marks)",
+        "Autumn 2021 Q2(b) (marks not available)"
+      ],
+      "typical_marks": "3-19 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Loss set-off and carry forward inside business computations (lapse, order of depreciation) and true/false or explanation questions (3-6 marks)."
+    },
+    {
+      "topic_id": "CAF-02-T15",
+      "sessions_tested": [
+        "Autumn 2026 Q6(a)(ii) (3 marks)",
+        "Autumn 2026 Q6(b) (5 marks)",
+        "Spring 2026 Q7 (17 marks)",
+        "Autumn 2025 Q5(a) (7 marks)",
+        "Autumn 2024 Q3 (11 marks)",
+        "Spring 2024 Q5(a) (5 marks)",
+        "Spring 2024 Q1 (17 marks)",
+        "Autumn 2022 Q5(b) (marks not available)",
+        "Autumn 2019 Q4(b) (marks not available)"
+      ],
+      "typical_marks": "3-17 marks for written questions",
+      "how_it_is_tested": "Every computation ends with rates, surcharge, credits, separate blocks and withholding; foreign tax credit and NTR vs final tax are frequently tested."
+    },
+    {
+      "topic_id": "CAF-02-T16",
+      "sessions_tested": [
+        "Autumn 2026 Q1(vii) (1.5 marks)",
+        "Spring 2026 Q3(a) (6 marks)",
+        "Spring 2026 Q1(vi) (1 mark)",
+        "Autumn 2025 Q3(c)(i) (2 marks)",
+        "Spring 2025 Q4(b) (4 marks)",
+        "Autumn 2024 Q2(b) (7 marks)",
+        "Spring 2023 Q5(b) (marks not available)",
+        "Autumn 2021 Q3(b) (marks not available)",
+        "Spring 2020 Q3(b) (marks not available)",
+        "Spring 2019 Q3(a) (marks not available)"
+      ],
+      "typical_marks": "4-7 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Due dates (6 marks in Spring 2026, 17% pass), who must file returns and wealth statements, wealth reconciliation and revised returns; MCQs on filing obligations."
+    },
+    {
+      "topic_id": "CAF-02-T17",
+      "sessions_tested": [
+        "Autumn 2026 Q3(b) (4 marks)",
+        "Autumn 2026 Q1(v) (1 mark)",
+        "Spring 2026 Q3(b)(i) (2 marks)",
+        "Spring 2026 Q3(b)(ii) (4 marks)",
+        "Autumn 2025 Q3(a)(i) (3 marks)",
+        "Autumn 2023 Q5(c) (marks not available)",
+        "Autumn 2022 Q5(a)(i) (marks not available)",
+        "Autumn 2019 Q4(a) (marks not available)"
+      ],
+      "typical_marks": "3-4 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Assessment time limits and validity (2-4 marks), provisional assessments (Autumn 2026, 11% pass) and audit; examiners want exact dates and sections."
+    },
+    {
+      "topic_id": "CAF-02-T18",
+      "sessions_tested": [
+        "Autumn 2026 Q3(a) (5 marks)",
+        "Spring 2026 Q3(b)(ii) (4 marks)",
+        "Spring 2024 Q3(b) (5 marks)",
+        "Spring 2023 Q5(a) (marks not available)",
+        "Autumn 2020 Q3(a) (marks not available)",
+        "Spring 2019 Q4(a) (marks not available)"
+      ],
+      "typical_marks": "4-5 marks for written questions",
+      "how_it_is_tested": "Appeal remedies and time limits, ATIR member eligibility (5 marks, 11% pass) and ADR offers (5 marks)."
+    },
+    {
+      "topic_id": "CAF-02-T19",
+      "sessions_tested": [
+        "Autumn 2026 Q1(iii) (1 mark)",
+        "Spring 2026 Q8 (17 marks)",
+        "Autumn 2025 Q6 (17 marks)",
+        "Spring 2025 Q6 (15 marks)",
+        "Spring 2024 Q6(a) (5 marks)",
+        "Autumn 2023 Q7 (marks not available)",
+        "Spring 2022 Q5(a) (marks not available)",
+        "Autumn 2021 Q6(a) (marks not available)"
+      ],
+      "typical_marks": "5-17 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Value of supply rules (OMP, associates, discounts, free samples, own use) inside 15-20 mark sales tax return questions and taxable activity scenarios."
+    },
+    {
+      "topic_id": "CAF-02-T20",
+      "sessions_tested": [
+        "Autumn 2026 Q5(d) (3 marks)",
+        "Autumn 2026 Q8 (18 marks)",
+        "Spring 2026 Q8 (17 marks)",
+        "Spring 2026 Q1(vii) (1.5 marks)",
+        "Spring 2026 Q1(viii) (1.5 marks)",
+        "Spring 2026 Q5(c) (3 marks)",
+        "Autumn 2025 Q6 (17 marks)",
+        "Spring 2025 Q6 (15 marks)",
+        "Autumn 2024 Q6 (20 marks)",
+        "Spring 2024 Q6(b) (5 marks)",
+        "Spring 2019 Q6(b) (marks not available)"
+      ],
+      "typical_marks": "3-20 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Zero rating and its exceptions, exempt supplies, further tax, Third Schedule retail price and joint liability, in return computations and 1.5-3 mark questions."
+    },
+    {
+      "topic_id": "CAF-02-T21",
+      "sessions_tested": [
+        "Autumn 2026 Q8 (18 marks)",
+        "Spring 2026 Q8 (17 marks)",
+        "Autumn 2025 Q6 (17 marks)",
+        "Spring 2025 Q6 (15 marks)",
+        "Spring 2025 Q7(a) (6 marks)",
+        "Autumn 2024 Q6 (20 marks)",
+        "Spring 2024 Q7 (16 marks)",
+        "Spring 2023 Q6(a) (marks not available)",
+        "Spring 2021 Q7(a)(i) (marks not available)",
+        "Spring 2020 Q7(b)(iii) (marks not available)"
+      ],
+      "typical_marks": "6-20 marks for written questions",
+      "how_it_is_tested": "A 15-20 mark sales tax return each paper: time of supply, admissible/inadmissible input, s73, 180-day reversal, apportionment and refunds."
+    },
+    {
+      "topic_id": "CAF-02-T22",
+      "sessions_tested": [
+        "Autumn 2026 Q1(iv) (1 mark)",
+        "Autumn 2026 Q5(a) (5 marks)",
+        "Autumn 2025 Q7 (5 marks)",
+        "Autumn 2025 Q3(c)(ii) (4 marks)",
+        "Spring 2025 Q7(b) (3 marks)",
+        "Autumn 2024 Q7(a) (4 marks)",
+        "Spring 2024 Q6(c) (4 marks)",
+        "Autumn 2020 Q6 (marks not available)",
+        "Spring 2020 Q7(a)(i) (marks not available)"
+      ],
+      "typical_marks": "3-5 marks for written questions; 1-2 mark MCQs",
+      "how_it_is_tested": "Registration categories, temporary registration, suspension/blacklisting, nil returns and non-filing consequences (3-5 marks), often with low pass rates."
+    },
+    {
+      "topic_id": "CAF-02-T23",
+      "sessions_tested": [
+        "Autumn 2026 Q8 (18 marks)",
+        "Autumn 2025 Q6 (17 marks)",
+        "Spring 2025 Q7(a) (6 marks)",
+        "Autumn 2024 Q7(b) (5 marks)",
+        "Spring 2024 Q6(c) (4 marks)",
+        "Spring 2021 Q7(b) (marks not available)",
+        "Spring 2020 Q7 (marks not available)",
+        "Autumn 2019 Q6(b) (marks not available)"
+      ],
+      "typical_marks": "4-18 marks for written questions",
+      "how_it_is_tested": "Debit and credit notes, destruction of goods and record requirements in return questions and short narrative questions (4-5 marks)."
+    }
+  ],
+  "unverified": [
+    "Passing marks are not stated in the syllabus pages read. The study text, model paper and suggested answers are behind the ICAP student login and were not read.",
+    "Exam format is taken from the Spring 2026 and Autumn 2026 CAF 2 Taxation Principles and Compliance papers; it is not confirmed for Spring 2027.",
+    "Older papers are from the previous scheme's CAF-2 Tax Practices (Spring 2024 to Autumn 2025 papers opened; 2022-2023 papers not found on ICAP's site). Examiners' comments opened: Spring 2019 to Autumn 2026; for 2019-2023 only comments were available, so marks are null.",
+    "Pass rates quoted are for whole questions, from the examiners' comments for each session.",
+    "Topic hours are my own allocation within the syllabus ranges (A 12 h, B 62 h, C 18 h, D 33 h; total 125 h).",
+    "Law versions: FBR texts of the Income Tax Ordinance 2001 and Sales Tax Act 1990 amended up to 30 June 2026 (Finance Act 2026; tax year 2027); Constitution of Pakistan on Pakistan Code (including the 27th Amendment, 2025); ICAP Code of Ethics (Revised 2024). Income Tax Rules 2002 and Sales Tax Rules 2006 were not opened. Which tax year ICAP will use for Spring 2027 was not confirmed."
+  ]
+}

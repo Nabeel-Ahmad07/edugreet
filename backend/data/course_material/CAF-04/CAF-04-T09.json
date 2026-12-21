@@ -1,0 +1,631 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T09",
+  "order": 9,
+  "section": "B",
+  "title": "Breach of contract and compensation",
+  "standards": [
+    "Contract Act, 1872: sections 73 to 75"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.6 (P2/T2): Discuss consequences of breach of contract"
+  ],
+  "summary": "This chapter covers the consequences of breach under sections 73 to 75 of the Contract Act, 1872: actual and anticipatory breach, remedies, compensation for natural and known losses, remoteness and mitigation, named sums and penalties under section 74, compensation after rightful rescission, and a structure for remedy questions with calculations.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Breach of contract and the remedies available",
+      "content": "The syllabus asks students to **discuss consequences of breach of contract** (B.6).\n\n**Breach** occurs when a party fails or refuses to perform his promise when due, performs defectively, or disables himself from performing.\n\n| Type | Meaning |\n|---|---|\n| **Actual breach** | Non-performance or defective performance on the due date |\n| **Anticipatory breach** | Refusal to perform, or disabling oneself, **before** the due date (section 39): the promisee may rescind at once or wait for the due date |\n\n**Remedies for breach**\n\n1. **Rescission** of the contract and release from further obligations (sections 39, 53, 55 and 64).\n2. **Compensation (damages)** for loss caused (section 73), including after rightful rescission (section 75).\n3. **Liquidated damages or penalty** where the contract names a sum (section 74).\n4. **Quantum meruit**: payment for work done where the other party's breach prevents completion (general legal principle).\n5. **Specific performance** or **injunction** under the Specific Relief Act, 1877, where compensation is not adequate (outside the syllabus sections; mentioned for completeness).\n\n**Choosing remedies in exams.** Questions often ask for \"the remedies available to X\". Identify the breach first, then list the realistic remedies with the section for each, and show any amounts in rupees.\n\n**Comment-only session:** **Autumn 2020 Q3(b)** examiners said students were unaware of the buyer's rights when supply was not made within the stipulated time.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Compensation for loss (section 73)",
+      "content": "**Section 73:** when a contract is broken, the party who suffers is entitled to receive from the party in breach **compensation for any loss or damage**:\n\n1. which **naturally arose in the usual course of things** from the breach; or\n2. which the parties **knew, when they made the contract**, to be **likely to result** from the breach.\n\n**No compensation** is given for **remote and indirect** loss or damage.\n\n**Second paragraph:** the same rules apply to failure to discharge an obligation **resembling those created by contract** (quasi-contracts, T08).\n\n**Explanation – mitigation:** in estimating loss, the **means that existed of remedying the inconvenience** caused by the non-performance must be taken into account. The injured party must take **reasonable steps to reduce his loss** and cannot claim loss he could reasonably have avoided.\n\n**Measure of damages for non-delivery of goods (common approach):** the difference between the **contract price** and the **market price** on the date of breach (cost of buying substitutes), plus any other natural loss.\n\n**Example:** a supplier fails to deliver 1,000 kg of cotton at Rs. 400 per kg. The buyer buys elsewhere at Rs. 460 per kg. Natural loss = 1,000 kg × (Rs. 460 − Rs. 400) = Rs. 60,000.\n\n**Special (knowledge-based) loss.** If the buyer told the seller at the time of contracting that the cotton was needed for an export order with a profit of Rs. 500,000, loss of that profit may also be recoverable, because the seller knew it was likely.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Remoteness, special losses and mitigation",
+      "content": "**Two limbs of section 73**\n\n| Limb | Recoverable loss | Example |\n|---|---|---|\n| **First (natural loss)** | Loss arising in the **usual course of things** | Extra cost of buying replacement goods |\n| **Second (special loss)** | Loss the parties **knew was likely** when contracting | Lost profit on a specific resale contract disclosed to the seller |\n\n**Remote loss** (unusual, not known to the defendant) is not recoverable, however real.\n\n**Mitigation in practice**\n\n- A buyer facing non-delivery should **buy substitutes** at a reasonable price rather than let losses mount.\n- A seller whose buyer refuses goods should **resell** them at a reasonable price.\n- Reasonable **costs of mitigation** (transport, handling) can be added to the claim.\n\n**Spring 2025 Q8(a):** examiners said students wrongly concluded the seller was in breach when it was the **restaurant's breach** that made the contract voidable at the seller's option; the seller could claim damages including the **return delivery charges**, which naturally resulted from the restaurant's failure.\n\n**Spring 2026 Q5(b)** (a partnership question) illustrates mitigation outside sale: a partner who sold goods at a discount to reduce the firm's loss acted prudently and was entitled to reimbursement of transport costs.\n\n**Non-pecuniary loss.** Compensation for mental distress is generally not given in commercial contracts (general principle).",
+      "source_ids": [
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Liquidated damages and penalties (section 74)",
+      "content": "**Section 74:** when a contract is broken and:\n\n- a **sum is named** in the contract as the amount to be paid in case of breach; or\n- the contract contains **any other stipulation by way of penalty**,\n\nthe injured party is entitled, **whether or not actual damage or loss is proved**, to receive from the party in breach **reasonable compensation not exceeding the amount so named** or the penalty stipulated.\n\n**Effect in Pakistan**\n\n- The court does **not** distinguish strictly between \"liquidated damages\" and \"penalty\": in both cases it awards **reasonable compensation**, with the **named sum as the upper limit**.\n- The claimant need not prove the exact loss, but the court will consider what is reasonable.\n- A stipulation for **increased interest from the date of default** may be treated as a penalty.\n\n**Example:** a supplier agrees to pay Rs. 50,000 per day of delay, up to Rs. 500,000. Delivery is 4 days late and the buyer's actual loss is about Rs. 120,000. The court may award reasonable compensation, not exceeding Rs. 200,000 (4 days × Rs. 50,000), for example around Rs. 120,000.\n\n**Examiners' comments**\n\n- **Spring 2026 MCQ (viii)** (2 marks) tested compensation for a delayed paint supply with a stipulated amount.\n- **Autumn 2023 Q4(a)** (3 marks, 18% pass): how compensation would be determined in several default situations.\n- **Autumn 2020 Q3(c)** (comment-only): whether a penalty could be claimed.",
+      "source_ids": [
+        "R2",
+        "R11",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Compensation after rightful rescission (section 75)",
+      "content": "**Section 75:** a person who **rightfully rescinds** a contract is entitled to **compensation for any damage** he has sustained through the **non-fulfilment** of the contract.\n\n**Why it matters.** Rescinding does not mean giving up the claim for loss. A buyer who rejects late goods where time was essential (section 55) can also claim the extra cost of buying elsewhere.\n\n**Combining sections**\n\n| Situation | Rescission right | Compensation |\n|---|---|---|\n| Other party refuses to perform wholly | Section 39 | Sections 73 and 75 |\n| Other party prevents performance | Section 53 | Section 53 and 75 |\n| Time essential, performance late | Section 55 | Section 75 |\n| Consent caused by fraud or misrepresentation | Section 19 | Section 75 (and restoration under 64) |\n\n**Restoration on rescission.** A party who rescinds a voidable contract must **restore benefits received** (section 64).\n\n**Autumn 2026 Q3(a)** (6 marks, 33% pass): examiners expected students to see that if the delay was attributable to the buyer, the supplier could **rescind and claim compensation** for losses from non-performance; equally, a buyer facing a supplier's delay where time was essential could rescind and claim the extra cost of an alternative supplier.\n\n**Example:** a buyer rightfully rescinds a contract for a machine at Rs. 100 million when delivery fails, and buys a similar machine immediately for Rs. 115 million. Natural loss = Rs. 115 million − Rs. 100 million = Rs. 15 million, plus any other natural or known losses.",
+      "source_ids": [
+        "R2",
+        "R13"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Answering remedy questions",
+      "content": "**A structure that earns marks**\n\n1. **Identify the breach:** who failed to do what, and when (actual or anticipatory).\n2. **Is time of the essence?** If yes, the injured party may rescind (section 55); if not, only compensation.\n3. **State the options:** rescind, or affirm and claim compensation; refuse further performance; withhold reciprocal performance (sections 51 and 54).\n4. **Measure compensation:** natural loss and known special loss (section 73), less amounts that could have been avoided by mitigation.\n5. **Check for a named sum** (section 74): reasonable compensation up to that limit.\n6. **Conclude** with the amount and the best course of action.\n\n**Calculation layout (original example)**\n\n| Item | Rs. |\n|---|---|\n| Market price of substitute goods | 2,300,000 |\n| Less contract price | (2,000,000) |\n| Natural loss (difference) | 300,000 |\n| Add extra transport to buy substitutes | 25,000 |\n| Add disclosed lost profit on resale contract | 150,000 |\n| **Total compensation claimed** | **475,000** |\n\n**Autumn 2023 Q4(b)** (4 marks) asked for the remedies available to a client for defective work; **Autumn 2024 Q7(a)** (5 marks, 18% pass) asked for a party's position and remedies after non-performance.",
+      "source_ids": [
+        "R5",
+        "R7"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Breach of contract",
+      "definition": "Failure or refusal to perform a contractual promise when due, or defective performance."
+    },
+    {
+      "term": "Anticipatory breach",
+      "definition": "A refusal to perform, or disabling oneself from performing, before performance is due."
+    },
+    {
+      "term": "Compensation (damages)",
+      "definition": "Money awarded for loss caused by a breach."
+    },
+    {
+      "term": "Natural loss",
+      "definition": "Loss arising in the usual course of things from the breach."
+    },
+    {
+      "term": "Remote loss",
+      "definition": "Unusual loss not foreseeable in the usual course or known at contracting; not recoverable."
+    },
+    {
+      "term": "Mitigation",
+      "definition": "Reasonable steps an injured party must take to reduce his loss."
+    },
+    {
+      "term": "Liquidated damages / penalty",
+      "definition": "A sum named in the contract for breach; under section 74 the court awards reasonable compensation up to that sum."
+    },
+    {
+      "term": "Rescission",
+      "definition": "Termination of the contract by the injured party in response to a breach."
+    },
+    {
+      "term": "Quantum meruit",
+      "definition": "A claim for a reasonable sum for work done when the contract is ended by the other party's breach."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Section 73",
+      "content": "Compensation = natural loss + loss known to be likely at contracting − avoidable loss (mitigation); no remote loss",
+      "when_to_use": "Measuring damages."
+    },
+    {
+      "name": "Non-delivery measure",
+      "content": "Loss = (Market price at breach − Contract price) × quantity + other natural costs",
+      "when_to_use": "Sale of goods claims."
+    },
+    {
+      "name": "Section 74",
+      "content": "Compensation = reasonable amount ≤ sum named (no need to prove exact loss)",
+      "when_to_use": "Contracts with a named sum."
+    },
+    {
+      "name": "Section 75",
+      "content": "Rightful rescission + compensation for damage from non-fulfilment (restore benefits under s64)",
+      "when_to_use": "Rescission with damages."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Ali Mills agrees to supply 2,000 metres of cloth to Babar Garments at Rs. 350 per metre on 1 May. Ali Mills fails to deliver. On 1 May the market price is Rs. 410 per metre, and Babar buys elsewhere.\nCalculate Babar's compensation.",
+      "solution_steps": [
+        "The loss arises naturally from non-delivery (section 73, first limb).",
+        "Loss per metre: Rs. 410 − Rs. 350 = Rs. 60 per metre.",
+        "Compensation: 2,000 metres × Rs. 60 = Rs. 120,000."
+      ],
+      "final_answer": "Babar is entitled to Rs. 120,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A contract for a shop renovation worth Rs. 3,000,000 states that the contractor will pay Rs. 40,000 for each day of delay. The work is 10 days late. The owner proves a loss of rental income of Rs. 250,000.\nWhat compensation can the owner recover?",
+      "solution_steps": [
+        "The contract names a sum payable on breach, so section 74 applies.",
+        "The upper limit is 10 days × Rs. 40,000 = Rs. 400,000.",
+        "The owner is entitled to reasonable compensation not exceeding Rs. 400,000, whether or not exact loss is proved.",
+        "With proven loss of Rs. 250,000, a court would likely award about Rs. 250,000 as reasonable compensation, and in any case not more than Rs. 400,000."
+      ],
+      "final_answer": "Reasonable compensation (likely about Rs. 250,000), capped at Rs. 400,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Daud Engineering agrees to deliver a custom packing machine to Eman Foods for Rs. 8,000,000 by 1 June. At signing, Eman explains that the machine is needed for a new export contract earning profit of Rs. 1,200,000 in June. Daud fails to deliver. On 1 June Eman rescinds and orders a similar machine for Rs. 8,700,000, delivered on 20 June; because of the delay Eman loses half of the June export profit. Eman also claims Rs. 900,000 for a general fall in its share price.\nCalculate the compensation Eman can recover.",
+      "solution_steps": [
+        "Eman rightfully rescinds for non-delivery and may claim compensation (section 75).",
+        "Natural loss (first limb): extra cost of the substitute machine: Rs. 8,700,000 − Rs. 8,000,000 = Rs. 700,000.",
+        "Special loss (second limb): the export profit was disclosed at signing, so the lost half is recoverable: 50% × Rs. 1,200,000 = Rs. 600,000.",
+        "Eman mitigated by ordering a substitute promptly; without it, the whole Rs. 1,200,000 profit might have been lost.",
+        "The fall in share price is remote and indirect, and was not in the parties' contemplation: Rs. 900,000 is not recoverable.",
+        "Total compensation: Rs. 700,000 + Rs. 600,000 = Rs. 1,300,000."
+      ],
+      "final_answer": "Eman can recover Rs. 1,300,000; the Rs. 900,000 share-price claim fails.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Claiming remote losses such as general reputation or share price falls.",
+      "correct_way": "Only natural or known-at-contracting losses are recoverable (section 73)."
+    },
+    {
+      "mistake": "Ignoring the duty to mitigate.",
+      "correct_way": "Deduct losses the claimant could reasonably have avoided."
+    },
+    {
+      "mistake": "Awarding the full named sum automatically.",
+      "correct_way": "Section 74 gives reasonable compensation up to the named sum."
+    },
+    {
+      "mistake": "Assuming rescission ends the right to damages.",
+      "correct_way": "Section 75 preserves compensation after rightful rescission."
+    },
+    {
+      "mistake": "Forgetting to restore benefits on rescission.",
+      "correct_way": "Section 64 requires restoration of benefits received."
+    },
+    {
+      "mistake": "Listing remedies without linking them to the facts.",
+      "correct_way": "Identify the breach first and show amounts."
+    }
+  ],
+  "exam_tips": [
+    "Identify the breach and whether time was of the essence.",
+    "Split damages into natural loss and known special loss.",
+    "Show calculations in rupees line by line.",
+    "Mention mitigation and any section 74 cap."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under section 73, compensation is not given for loss that is:",
+      "options": [
+        "Natural in the usual course",
+        "Known to be likely at contracting",
+        "Remote and indirect",
+        "Caused by non-delivery"
+      ],
+      "answer": 2,
+      "explanation": "Remote and indirect loss is excluded.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A party refuses to perform before the due date. This is:",
+      "options": [
+        "Anticipatory breach",
+        "Supervening impossibility",
+        "Novation",
+        "Remission"
+      ],
+      "answer": 0,
+      "explanation": "Refusal before the due date is anticipatory breach (section 39).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A party who rightfully rescinds a contract:",
+      "options": [
+        "Loses all claims",
+        "May claim compensation",
+        "Must pay a penalty",
+        "Must perform anyway"
+      ],
+      "answer": 1,
+      "explanation": "Section 75 allows compensation after rightful rescission.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The rule that a claimant must take reasonable steps to reduce his loss is:",
+      "options": [
+        "Remoteness",
+        "Privity",
+        "Novation",
+        "Mitigation"
+      ],
+      "answer": 3,
+      "explanation": "The explanation to section 73 takes account of means to remedy the inconvenience.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Contract price Rs. 500 per unit; market price at breach Rs. 560; 3,000 units not delivered. Natural loss is:",
+      "options": [
+        "Rs. 180,000",
+        "Rs. 1,680,000",
+        "Rs. 150,000",
+        "Rs. 60,000"
+      ],
+      "answer": 0,
+      "explanation": "3,000 units × (Rs. 560 − Rs. 500) = Rs. 180,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A contract names Rs. 300,000 as payable on breach; actual loss is Rs. 80,000. The court will award:",
+      "options": [
+        "Exactly Rs. 300,000",
+        "Nothing without full proof",
+        "Reasonable compensation up to Rs. 300,000",
+        "Double the actual loss"
+      ],
+      "answer": 2,
+      "explanation": "Section 74: reasonable compensation not exceeding the named sum.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A seller is told at contracting that goods are for a specific resale earning Rs. 400,000 profit. On non-delivery, this profit is:",
+      "options": [
+        "Remote and irrecoverable",
+        "Recoverable as known special loss",
+        "Recoverable only as a penalty",
+        "Recoverable only if in writing"
+      ],
+      "answer": 1,
+      "explanation": "Second limb of section 73: loss known to be likely at contracting.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Under section 74, the claimant must prove actual loss:",
+      "options": [
+        "Exactly, to the rupee",
+        "Only above the named sum",
+        "Before rescinding",
+        "Not necessarily"
+      ],
+      "answer": 3,
+      "explanation": "Compensation is available whether or not actual damage is proved.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A buyer delays buying substitutes for weeks while prices rise. His claim for the extra rise is likely:",
+      "options": [
+        "Reduced for failure to mitigate",
+        "Increased as a penalty",
+        "Fully allowed",
+        "Converted to a wager"
+      ],
+      "answer": 0,
+      "explanation": "Losses that could reasonably have been avoided are not recoverable.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A buyer rescinds for fraud and claims compensation. He must also:",
+      "options": [
+        "Pay a penalty",
+        "Restore benefits received",
+        "Affirm the contract first",
+        "Give 90 days' notice"
+      ],
+      "answer": 1,
+      "explanation": "Section 64 requires restoration of benefits on rescission.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Section 73 compensation rules also apply to:",
+      "options": [
+        "Wagering agreements",
+        "Void agreements only",
+        "Agreements in restraint of trade",
+        "Obligations resembling contracts"
+      ],
+      "answer": 3,
+      "explanation": "The second paragraph of section 73 covers quasi-contractual obligations.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A clause raises interest from 12% to 30% from the date of default. Under section 74 this may be:",
+      "options": [
+        "A valid liquidated sum",
+        "Void as a wager",
+        "Treated as a penalty",
+        "Treated as consideration"
+      ],
+      "answer": 2,
+      "explanation": "Section 74 notes that increased interest from default may be a penalty.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the rules for the award of compensation for breach of contract under section 73 of the Contract Act, 1872.",
+      "model_answer": "1. The injured party is entitled to compensation for loss which **naturally arose in the usual course of things** from the breach.\n2. He may also recover loss which the parties **knew, when they made the contract**, to be **likely** to result.\n3. **Remote and indirect** loss is not recoverable.\n4. The **means of remedying** the inconvenience must be considered: the injured party must **mitigate** his loss.\n5. The same rules apply to failure to discharge obligations **resembling those created by contract**.",
+      "marking_points": [
+        {
+          "point": "Natural loss",
+          "marks": 1
+        },
+        {
+          "point": "Known loss",
+          "marks": 1
+        },
+        {
+          "point": "Remote excluded",
+          "marks": 1
+        },
+        {
+          "point": "Mitigation",
+          "marks": 1
+        },
+        {
+          "point": "Quasi-contracts",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Farhan agreed to supply 600 office chairs to Gul Tower by 1 March for Rs. 7,200,000. The contract states that Farhan will pay Rs. 25,000 per day of delay, capped at Rs. 750,000. Farhan delivers on 21 March. Gul Tower proves extra rent paid for temporary furniture of Rs. 300,000.\nAdvise Gul Tower on the compensation it can claim.",
+      "model_answer": "1. The contract names a sum payable on breach, so **section 74** applies.\n2. Delay = 20 days; the named amount is 20 days × Rs. 25,000 = **Rs. 500,000** (below the Rs. 750,000 cap).\n3. Gul Tower is entitled to **reasonable compensation not exceeding Rs. 500,000**.\n4. It need not prove exact loss, but its proven loss of **Rs. 300,000** guides what is reasonable.\n5. A court is likely to award about **Rs. 300,000**, and certainly not more than Rs. 500,000.\n6. Gul Tower accepted the chairs late; if time was of the essence it should have given **notice at acceptance** to keep its claim (section 55).",
+      "marking_points": [
+        {
+          "point": "Section 74",
+          "marks": 1
+        },
+        {
+          "point": "Named amount",
+          "marks": 1
+        },
+        {
+          "point": "Reasonable compensation",
+          "marks": 1
+        },
+        {
+          "point": "Proof not essential",
+          "marks": 1
+        },
+        {
+          "point": "Likely award",
+          "marks": 1
+        },
+        {
+          "point": "Section 55 notice",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Haider Exports agreed to buy 50 tonnes of rice from Iqbal Mills at Rs. 180,000 per tonne for delivery on 15 August, telling Iqbal that the rice was for a shipment under a contract earning Rs. 1,000,000 profit. Iqbal refused to deliver on 15 August. The market price was Rs. 195,000 per tonne. Haider waited two weeks, then bought at Rs. 205,000 per tonne, and lost the export contract entirely.\nCalculate and explain Haider's recoverable compensation.",
+      "model_answer": "1. Iqbal's refusal is a breach; Haider may claim compensation under **section 73**.\n2. **Natural loss** is measured at the date of breach: 50 tonnes × (Rs. 195,000 − Rs. 180,000) = **Rs. 750,000**.\n3. The further rise to Rs. 205,000 per tonne arose from Haider's **two-week delay**: 50 tonnes × Rs. 10,000 = **Rs. 500,000**, which is **not recoverable** for failure to **mitigate**.\n4. The export profit was **disclosed at contracting**, so it is a known special loss under the second limb.\n5. However, if prompt purchase on 15 August would have saved the export contract, the lost Rs. 1,000,000 may be reduced or refused on mitigation grounds; if the shipment would have been lost anyway, it is recoverable.\n6. Minimum recoverable: **Rs. 750,000**; maximum (if the export loss is held unavoidable): Rs. 750,000 + Rs. 1,000,000 = **Rs. 1,750,000**.",
+      "marking_points": [
+        {
+          "point": "Breach and section 73",
+          "marks": 1
+        },
+        {
+          "point": "Natural loss",
+          "marks": 1
+        },
+        {
+          "point": "Mitigation deduction",
+          "marks": 1
+        },
+        {
+          "point": "Known special loss",
+          "marks": 1
+        },
+        {
+          "point": "Mitigation on profit",
+          "marks": 1
+        },
+        {
+          "point": "Range of recovery",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "What remedies are available for breach of contract?",
+    "What is the difference between natural and special loss?",
+    "Why can't remote losses be claimed?",
+    "What does the duty to mitigate mean?",
+    "How does section 74 treat a sum named for breach?",
+    "Can a party rescind and still claim damages?",
+    "How do I calculate damages for non-delivery?",
+    "What is anticipatory breach?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(a)",
+      "marks": 6,
+      "what_was_tested": "Remedies after a supplier's delay where time was essential (rescission and compensation); 33% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(viii)",
+      "marks": 2,
+      "what_was_tested": "MCQ: compensation for delay in supplying paint where a sum was stipulated",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q8(a)",
+      "marks": null,
+      "what_was_tested": "Restaurant's breach: seller's right to damages including return delivery charges (part of Q8)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7(a)",
+      "marks": 5,
+      "what_was_tested": "Supplier's position and buyer's remedies after non-performance; 18% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q4",
+      "marks": 7,
+      "what_was_tested": "Determining compensation after default under a stipulated amount (3) and remedies for defective work (4); 18% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Rights if supply not made in time and possibility of claiming a penalty",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Autumn-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Contract Act, 1872 (Act IX of 1872), text on Pakistan Code (latest amendment cited in the text: 1981)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a50%3D-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Specific performance, injunction (Specific Relief Act, 1877), quantum meruit, the market-price measure of damages and the rule against damages for mental distress come from general legal principles; those sources were not opened and are outside the syllabus section list.",
+    "Spring 2025 Q8(a) marks were not separately extracted, so they are recorded as null.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

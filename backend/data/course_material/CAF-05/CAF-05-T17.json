@@ -1,0 +1,701 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T17",
+  "order": 17,
+  "section": "C",
+  "title": "Limiting factors, product mix and make-or-buy",
+  "standards": [
+    "Make or buy decision",
+    "Product mix"
+  ],
+  "est_hours": 10,
+  "learning_outcomes": [
+    "C.c.1 (P2/T2): Analyze incremental cost-benefit and contribution margin to take product mix, make or buy decision"
+  ],
+  "summary": "This chapter covers limiting factor analysis and product mix (ranking by contribution per scarce resource, committed orders, set-up time, yield, overtime), make-or-buy decisions with and without capacity limits, integrated decisions where buying frees capacity, shadow prices and non-financial factors.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Limiting factors and contribution per unit of scarce resource",
+      "content": "A **limiting factor** (key factor, scarce resource) is a resource whose shortage stops the business from meeting all demand: labour hours, machine hours, a raw material, or factory space. The syllabus requires students to **analyse incremental cost-benefit and contribution margin to take product mix and make-or-buy decisions** (C.c.1).\n\n**Rule:** to maximise profit when one resource is scarce, rank products by **contribution per unit of the limiting factor**, and produce in that order until the resource runs out. Fixed costs do not change, so they are ignored in ranking.\n\n**Steps**\n\n1. Check whether the resource really is limiting: required (for full demand) vs available.\n2. Contribution per unit of each product.\n3. Limiting factor used per unit.\n4. Contribution per unit of limiting factor → **rank**.\n5. Allocate the resource by rank; the last product gets what is left.\n6. Calculate total contribution and profit (less fixed costs).\n\n**Example:** contribution per unit A Rs. 600, B Rs. 900, C Rs. 750; labour hours per unit 2, 4, 3 → per hour Rs. 300, Rs. 225, Rs. 250. Ranking: **A, C, B** (B has the highest contribution per unit but the lowest per hour).\n\n**Spring 2023 Q5 (10 marks, 58% pass):** the hours required for each product were calculated wrongly; products were ranked by contribution **per unit** instead of **per hour**; contribution was given when product-wise **profit** was required.\n\n**Minimum commitments.** If some products must be supplied to contracted customers, allocate the resource to those first, then rank the rest.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Product mix with more complex data",
+      "content": "Real questions add complications:\n\n- **Several products share a resource** and have demand limits.\n- **Set-up time** reduces available machine hours each time production switches (Spring 2024 Q4).\n- **Idle labour** cost when output is restricted.\n- **Yield and wastage**, so material per good unit is higher.\n- **Overtime** to expand capacity at a higher rate.\n\n**Spring 2024 Q4 (10 marks, 3% pass):** examiners said students compared contribution margin % or contribution per kg, ignoring different **production times**; capacities based on the limiting factor were not calculated; machine **set-up and revert-back time** was ignored; idle labour hours and their cost were missed; variable cost was wrong; fixed costs were included in contribution.\n\n**Autumn 2025 Q3 (9 marks, 8% pass):** replacing product Alpha by Beta. Examiners noted the capacity limit of 264,000 labour hours was ignored (it was assumed all Alpha could become Beta); 1 kg of Alpha gives **1.1 kg** of Beta; a waste **disposal cost** was treated as sale proceeds; the conclusion was based on contribution **per kg** instead of **total contribution**.\n\n**Two or more limiting factors.** If more than one resource is scarce at the same time, simple ranking does not work and linear programming is needed. At CAF level, first check which resource actually binds by comparing required and available amounts for each.\n\n**Overtime decision.** Extra hours at a premium are worth buying if the contribution per hour (before labour) of the next product exceeds the overtime cost per hour.",
+      "source_ids": [
+        "R9",
+        "R13"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Make-or-buy without a limiting factor",
+      "content": "**Make-or-buy (outsourcing)** decisions compare the **relevant cost of making** with the **price of buying**.\n\n**Relevant cost of making**\n\n- Variable production costs (materials, direct labour if variable, variable overheads).\n- **Avoidable (specific) fixed costs** that stop if the item is bought (supervisor, machine lease).\n- **Opportunity costs** of the capacity used (if it could be used for something else).\n\n**Not relevant:** absorbed general fixed overheads that continue.\n\n**Example:** component K: variable cost Rs. 420 per unit; fixed overhead absorbed Rs. 150 per unit; bought-in price Rs. 500; 10,000 units a year; a supervisor (Rs. 900,000 a year) is avoidable if K is bought.\n\n- Make: 10,000 units × Rs. 420 + Rs. 900,000 = Rs. 5,100,000.\n- Buy: 10,000 units × Rs. 500 = Rs. 5,000,000.\n- **Buy** saves Rs. 100,000 a year (the absorbed Rs. 150 per unit is irrelevant).\n\n**Freed capacity.** If buying frees capacity that can earn contribution elsewhere, that contribution is a further benefit of buying.\n\n**Non-financial factors**\n\n- Supplier **reliability**, quality and delivery.\n- **Confidentiality** and loss of know-how.\n- Flexibility and dependence on one supplier.\n- Effect on employees (redundancies) and morale.\n- Price stability over the contract period.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Make-or-buy with a limiting factor",
+      "content": "When in-house capacity is limited, the company must buy some items. To minimise cost, buy the items with the **lowest extra cost of buying per unit of limiting factor saved**.\n\n**Steps**\n\n1. Hours required to make everything vs hours available → **shortfall**.\n2. For each item: extra cost of buying = buy price − variable cost of making.\n3. Extra cost per hour saved = extra cost ÷ hours per unit.\n4. **Buy first** the item with the **lowest** extra cost per hour, until the shortfall is covered.\n\n**Equivalent view for selling products:** if products can either be made or bought in for resale, rank by **contribution per hour from making compared with buying**.\n\n**Examiners' comments**\n\n- **Autumn 2024 Q8 (18 marks, 38% pass):** products were ranked on contribution margin, contribution per limiting factor or extra charge per unit, instead of **extra charge per limiting factor**; required hours were calculated by dividing production by hours per unit; total instead of variable overheads were used; in part (b), benefits of outsourcing assumed the **entire** production would be outsourced.\n- **Spring 2023 Q6 (7 marks, 40% pass):** the difference in contribution between making and buying was ignored or wrong; ranking used the difference per **unit** instead of per **hour**.\n- **Autumn 2022 Q9 (14 marks, 17% pass):** full capacity and the shortfall of machine hours were not calculated; ranking used contribution per unit instead of incremental contribution from in-house production; priority was not given to **local orders** as required.",
+      "source_ids": [
+        "R11",
+        "R7",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Integrated decisions and labour constraints",
+      "content": "Some questions combine make-or-buy with product mix: buying a component frees hours to make more of a profitable final product.\n\n**Spring 2026 Q8 (18 marks, 4% pass)**, a make-or-buy decision for a component under limiting labour hours, was the paper's weakest question. Examiners said:\n\n- fixed overheads were included in the **variable** cost of the final product;\n- the **extra units** of the final product that could be made if the component were bought were not calculated;\n- the same sales quantity was used under both options;\n- labour hours for **assembling** the final product were ignored;\n- labour hours per unit of raw material were computed wrongly;\n- only one unit of the component was costed when **two** were needed per product;\n- in part (b), financial instead of **non-financial** factors were discussed.\n\n**Autumn 2026 Q1(iii)** (2 marks) tested which product to outsource with limited labour hours.\n\n**Approach for integrated questions**\n\n1. Hours per unit of the final product under \"make component\" and \"buy component\".\n2. Maximum output of the final product under each option (limited by hours or demand).\n3. Contribution under each option (include component purchase cost under \"buy\").\n4. Compare total contribution (fixed costs unchanged).\n5. Add non-financial factors.\n\n**Autumn 2026 Q9** (discontinuation options) also required labour split into normal and overtime hours against a 40,000-hour normal limit, and idle hours paid at a stated rate.",
+      "source_ids": [
+        "R15",
+        "R17"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique and checks",
+      "content": "**Checklist**\n\n- Is the resource really limiting? (Required vs available.)\n- Contribution per unit uses **variable** costs only.\n- Rank by contribution (or extra buy cost) **per unit of the limiting factor**.\n- Allocate committed orders first.\n- Check demand limits for each product.\n- Total contribution − fixed costs = profit.\n- State non-financial factors when asked.\n\n**Comment-only sessions:** **Autumn 2021 Q2** involved ranking by contribution per unit of a scarce chemical, make-or-buy, priority contracts and non-financial points; **Spring 2020 Q2** involved a labour supply constraint (efficiency up 15% against demand up 25%) leading to a production-versus-import decision, with sales commission on revenue.\n\n**Presentation table**\n\n| Product | Contribution/unit | Hours/unit | Contribution/hour | Rank | Units made | Hours used | Contribution |\n|---|---|---|---|---|---|---|---|\n\n**Shadow price (dual price).** The contribution earned from one extra unit of the limiting factor, at the margin, equals the contribution per unit of limiting factor of the **last product** being made (the marginal product). The business should pay up to this amount above the normal cost for extra units of the scarce resource.\n\n**Non-financial factors in product mix:** customer relationships (stopping a product may lose customers who buy others), complementary products, market share and long-term strategy.",
+      "source_ids": [
+        "R3",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Limiting factor",
+      "definition": "A scarce resource that restricts the activity of the business."
+    },
+    {
+      "term": "Contribution per limiting factor",
+      "definition": "Contribution per unit divided by the limiting factor used per unit."
+    },
+    {
+      "term": "Make-or-buy decision",
+      "definition": "A choice between producing an item internally and buying it from an outside supplier."
+    },
+    {
+      "term": "Avoidable fixed cost",
+      "definition": "A fixed cost that would cease if an activity stopped."
+    },
+    {
+      "term": "Extra cost of buying",
+      "definition": "Buy price minus the variable cost of making."
+    },
+    {
+      "term": "Shadow price",
+      "definition": "The extra contribution from one more unit of a scarce resource."
+    },
+    {
+      "term": "Outsourcing",
+      "definition": "Transferring an internal activity to an external supplier."
+    },
+    {
+      "term": "Set-up time",
+      "definition": "Time lost when a machine is prepared to switch between products."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Ranking",
+      "content": "Contribution per limiting factor = Contribution per unit ÷ Limiting factor per unit",
+      "when_to_use": "Product mix."
+    },
+    {
+      "name": "Make-or-buy",
+      "content": "Relevant cost of making = Variable cost + Avoidable fixed costs + Opportunity cost",
+      "when_to_use": "Make-or-buy without constraints."
+    },
+    {
+      "name": "Buying with a constraint",
+      "content": "Extra cost per hour saved = (Buy price − Variable cost of making) ÷ Hours per unit",
+      "when_to_use": "Choosing what to buy."
+    },
+    {
+      "name": "Shortfall",
+      "content": "Shortfall = Hours required − Hours available",
+      "when_to_use": "Checking the constraint."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Zeeshan Toys Limited makes A, B and C. Contribution per unit: A Rs. 600, B Rs. 900, C Rs. 750. Labour hours per unit: A 2, B 4, C 3. Monthly demand: A 3,000 units, B 2,000 units, C 2,500 units. Labour available: 20,000 hours. Fixed costs Rs. 3,500,000 a month.\nDetermine the optimal production plan and profit.",
+      "solution_steps": [
+        "Hours needed for full demand = 3,000 units × 2 hours + 2,000 units × 4 hours + 2,500 units × 3 hours = 6,000 + 8,000 + 7,500 = 21,500 hours > 20,000 hours, so labour is limiting.",
+        "Contribution per hour: A Rs. 300; B Rs. 225; C Rs. 250 → rank A, C, B.",
+        "A: 3,000 units use 6,000 hours; C: 2,500 units use 7,500 hours; remaining 6,500 hours give B 6,500 hours ÷ 4 hours = 1,625 units.",
+        "Contribution = 3,000 units × Rs. 600 + 2,500 units × Rs. 750 + 1,625 units × Rs. 900 = Rs. 1,800,000 + Rs. 1,875,000 + Rs. 1,462,500 = Rs. 5,137,500.",
+        "Profit = Rs. 5,137,500 − Rs. 3,500,000 = Rs. 1,637,500."
+      ],
+      "final_answer": "Make 3,000 A, 2,500 C and 1,625 B; profit Rs. 1,637,500.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Hira Motors Limited makes component K: variable cost Rs. 420 per unit; fixed overheads absorbed Rs. 150 per unit. An outside supplier offers K at Rs. 500. Annual need is 10,000 units. If K is bought, a supervisor costing Rs. 900,000 a year will be made redundant (no redundancy cost), and the freed space can be rented out for Rs. 300,000 a year.\nShould Hira make or buy K?",
+      "solution_steps": [
+        "Relevant cost of making = 10,000 units × Rs. 420 + Rs. 900,000 = Rs. 5,100,000.",
+        "Opportunity cost of space (rent forgone if K is made) = Rs. 300,000; total cost of making = Rs. 5,400,000.",
+        "Cost of buying = 10,000 units × Rs. 500 = Rs. 5,000,000.",
+        "Buying saves Rs. 5,400,000 − Rs. 5,000,000 = Rs. 400,000 a year.",
+        "The absorbed Rs. 150 per unit (Rs. 1,500,000) is general overhead that continues and is ignored.",
+        "Non-financial checks: supplier quality and reliability, and staff morale after the redundancy."
+      ],
+      "final_answer": "Buy K: annual saving Rs. 400,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Mubashir Electronics Limited needs components X 4,000 units, Y 3,000 units and Z 5,000 units. Variable cost of making: X Rs. 300, Y Rs. 500, Z Rs. 400. Supplier prices: X Rs. 380, Y Rs. 560, Z Rs. 520. Machine hours per unit: X 2, Y 1, Z 4. Only 20,000 machine hours are available.\nWhich components should be bought, and what is the total cost?",
+      "solution_steps": [
+        "Hours required = 4,000 units × 2 hours + 3,000 units × 1 hour + 5,000 units × 4 hours = 8,000 + 3,000 + 20,000 = 31,000 hours; shortfall = 11,000 hours.",
+        "Extra cost of buying per unit: X Rs. 80; Y Rs. 60; Z Rs. 120.",
+        "Extra cost per hour saved: X Rs. 80 ÷ 2 hours = Rs. 40; Y Rs. 60 ÷ 1 hour = Rs. 60; Z Rs. 120 ÷ 4 hours = Rs. 30 → buy Z first.",
+        "Units of Z to buy = 11,000 hours ÷ 4 hours = 2,750 units; make 2,250 units of Z.",
+        "Cost: make X 4,000 units × Rs. 300 = Rs. 1,200,000; make Y 3,000 units × Rs. 500 = Rs. 1,500,000; make Z 2,250 units × Rs. 400 = Rs. 900,000; buy Z 2,750 units × Rs. 520 = Rs. 1,430,000.",
+        "Total cost = Rs. 5,030,000 (extra cost of buying = 2,750 units × Rs. 120 = Rs. 330,000 above making everything).",
+        "Check: buying all X (8,000 hours saved) plus all Y (3,000 hours saved) would also cover 11,000 hours but cost 4,000 units × Rs. 80 + 3,000 units × Rs. 60 = Rs. 500,000 extra, more than Rs. 330,000."
+      ],
+      "final_answer": "Buy 2,750 units of Z; total cost Rs. 5,030,000.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Ranking by contribution per unit instead of per limiting factor.",
+      "correct_way": "Divide contribution by the scarce resource used per unit."
+    },
+    {
+      "mistake": "Including fixed costs in contribution.",
+      "correct_way": "Use variable costs only; fixed costs are unchanged."
+    },
+    {
+      "mistake": "Calculating hours as production ÷ hours per unit.",
+      "correct_way": "Hours = units × hours per unit."
+    },
+    {
+      "mistake": "Ranking components to buy by extra cost per unit.",
+      "correct_way": "Rank by extra cost per hour saved."
+    },
+    {
+      "mistake": "Ignoring set-up time, assembly hours or yield.",
+      "correct_way": "Adjust available hours and quantities before ranking."
+    },
+    {
+      "mistake": "Using the same sales volume under both make and buy options.",
+      "correct_way": "Recalculate output when buying frees capacity."
+    }
+  ],
+  "exam_tips": [
+    "Always prove the resource is limiting first.",
+    "Lay out a ranking table with all columns.",
+    "Allocate committed orders before ranking the rest.",
+    "Add two or three non-financial factors."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "With one scarce resource, products should be ranked by contribution per:",
+      "options": [
+        "Unit of product",
+        "Unit of limiting factor",
+        "Rupee of sales",
+        "Unit of fixed cost"
+      ],
+      "answer": 1,
+      "explanation": "This maximises contribution from the scarce resource.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "In a make-or-buy decision, which cost is NOT relevant?",
+      "options": [
+        "Variable cost of making",
+        "Avoidable supervisor cost",
+        "Supplier's purchase price",
+        "General overheads absorbed"
+      ],
+      "answer": 3,
+      "explanation": "Absorbed general overheads continue whichever option is chosen.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Product P earns Rs. 800 contribution and uses 4 kg of scarce material. Contribution per kg is:",
+      "options": [
+        "Rs. 3,200 per kg",
+        "Rs. 800 per kg",
+        "Rs. 200 per kg",
+        "Rs. 400 per kg"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 800 ÷ 4 kg = Rs. 200 per kg.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Which is a non-financial factor in outsourcing?",
+      "options": [
+        "Supplier reliability",
+        "Variable cost saving",
+        "Avoidable fixed costs",
+        "Contribution per hour"
+      ],
+      "answer": 0,
+      "explanation": "Reliability and quality of the supplier are non-financial considerations.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "M: contribution Rs. 500, 2 hours; N: Rs. 900, 4 hours; O: Rs. 700, 2.5 hours. The ranking is:",
+      "options": [
+        "N, O, M",
+        "O, M, N",
+        "M, N, O",
+        "O, N, M"
+      ],
+      "answer": 1,
+      "explanation": "Per hour: M Rs. 250, N Rs. 225, O Rs. 280 → O, M, N.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Extra cost of buying: R Rs. 90 (3 hours), S Rs. 50 (1 hour). To cover a shortfall of hours, buy first:",
+      "options": [
+        "R, as it saves more per unit",
+        "S, as its cost per unit is lower",
+        "S, lower extra cost per hour",
+        "R, lower extra cost per hour"
+      ],
+      "answer": 3,
+      "explanation": "R costs Rs. 30 per hour saved, S Rs. 50: buy R first.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Variable cost of making Rs. 650; avoidable fixed cost Rs. 400,000 for 8,000 units; buy price Rs. 690. Buying instead of making:",
+      "options": [
+        "Saves Rs. 80,000",
+        "Costs Rs. 320,000 more",
+        "Saves Rs. 400,000",
+        "Costs Rs. 80,000 more"
+      ],
+      "answer": 0,
+      "explanation": "Make Rs. 5,200,000 + Rs. 400,000 = Rs. 5,600,000; buy Rs. 5,520,000; saving Rs. 80,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A machine has 2,000 hours; each product change needs 10 set-up hours and there are 12 changes. Productive hours are:",
+      "options": [
+        "2,000 hours",
+        "1,988 hours",
+        "1,880 hours",
+        "1,800 hours"
+      ],
+      "answer": 2,
+      "explanation": "2,000 hours − 12 × 10 hours = 1,880 hours.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The last product made earns Rs. 180 per labour hour. Paying extra for overtime is worthwhile if the premium per hour is below:",
+      "options": [
+        "Rs. 180 per hour",
+        "Rs. 90 per hour",
+        "Rs. 360 per hour",
+        "Zero per hour"
+      ],
+      "answer": 0,
+      "explanation": "The shadow price of labour equals the marginal product's contribution per hour.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Buying a component frees 3 hours per final product. The final product has spare demand. The decision should compare:",
+      "options": [
+        "Component cost per unit only",
+        "Absorbed overheads per unit",
+        "Total contribution under each option",
+        "Sales value per unit only"
+      ],
+      "answer": 2,
+      "explanation": "Extra output from freed hours changes total contribution, which must be compared.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Hours required 30,000; available 26,000; demand-limited product F needs 2 hours per unit and is ranked last. Units of F lost are:",
+      "options": [
+        "4,000 units",
+        "1,000 units",
+        "8,000 units",
+        "2,000 units"
+      ],
+      "answer": 3,
+      "explanation": "Shortfall 4,000 hours ÷ 2 hours = 2,000 units of F.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "1 kg of Alpha makes 1.1 kg of Beta. To make 22,000 kg of Beta, Alpha needed is:",
+      "options": [
+        "24,200 kg",
+        "20,000 kg",
+        "22,000 kg",
+        "19,800 kg"
+      ],
+      "answer": 1,
+      "explanation": "22,000 kg ÷ 1.1 = 20,000 kg.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "List five non-financial factors a company should consider before outsourcing a component.",
+      "model_answer": "1. **Quality** of the supplier's product.\n2. **Reliability** of delivery and supply continuity.\n3. **Confidentiality** of designs and loss of in-house know-how.\n4. **Dependence** on one supplier and future price increases.\n5. Effect on **employees** (redundancies, morale) and on reputation.",
+      "marking_points": [
+        {
+          "point": "Quality",
+          "marks": 1
+        },
+        {
+          "point": "Reliability",
+          "marks": 1
+        },
+        {
+          "point": "Confidentiality",
+          "marks": 1
+        },
+        {
+          "point": "Dependence",
+          "marks": 1
+        },
+        {
+          "point": "Employees",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Sundas Garments Limited makes three products. Data per unit: Shirt price Rs. 2,000, variable cost Rs. 1,200, machine hours 0.5; Trouser price Rs. 3,000, variable cost Rs. 1,950, machine hours 1.0; Jacket price Rs. 6,000, variable cost Rs. 4,200, machine hours 2.0. Monthly demand: shirts 8,000; trousers 5,000; jackets 2,000. A contract requires at least 1,000 jackets. Machine hours available: 11,000. Fixed costs Rs. 4,000,000.\nCalculate the optimal production plan and profit.",
+      "model_answer": "1. Contribution: shirt **Rs. 800**; trouser **Rs. 1,050**; jacket **Rs. 1,800**.\n2. Per machine hour: shirt Rs. 1,600; trouser Rs. 1,050; jacket Rs. 900 → rank **shirt, trouser, jacket**.\n3. Hours for full demand = 4,000 + 5,000 + 4,000 = 13,000 hours > 11,000 hours: machine hours limiting.\n4. Contract first: 1,000 jackets × 2 hours = **2,000 hours**; 9,000 hours left.\n5. Shirts 8,000 × 0.5 hours = **4,000 hours**; 5,000 hours left.\n6. Trousers 5,000 × 1 hour = **5,000 hours**; nil left, so no extra jackets.\n7. Contribution = 8,000 × Rs. 800 + 5,000 × Rs. 1,050 + 1,000 × Rs. 1,800 = Rs. 6,400,000 + Rs. 5,250,000 + Rs. 1,800,000 = **Rs. 13,450,000**.\n8. Profit = Rs. 13,450,000 − Rs. 4,000,000 = **Rs. 9,450,000**.",
+      "marking_points": [
+        {
+          "point": "Contributions",
+          "marks": 1
+        },
+        {
+          "point": "Ranking",
+          "marks": 1
+        },
+        {
+          "point": "Limiting check",
+          "marks": 1
+        },
+        {
+          "point": "Contract first",
+          "marks": 1
+        },
+        {
+          "point": "Shirts",
+          "marks": 1
+        },
+        {
+          "point": "Trousers",
+          "marks": 1
+        },
+        {
+          "point": "Contribution",
+          "marks": 1
+        },
+        {
+          "point": "Profit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Waqas Appliances Limited makes a fan that sells for Rs. 9,000. Each fan needs one motor. Making a motor takes 3 labour hours and Rs. 1,500 of variable cost; buying it costs Rs. 2,600. Assembling the fan takes 2 labour hours, with other variable costs of Rs. 3,000 per fan. Labour is paid Rs. 400 per hour (variable) and only 30,000 hours are available. Demand is 9,000 fans.\nShould the company make or buy motors? (Show fans produced and contribution under each option.)",
+      "model_answer": "1. Make: hours per fan = 3 hours + 2 hours = **5 hours**; fans = 30,000 hours ÷ 5 hours = **6,000 fans** (below demand).\n2. Make: variable cost per fan = Rs. 1,500 + Rs. 3,000 + 5 hours × Rs. 400 = **Rs. 6,500**; contribution Rs. 2,500 per fan.\n3. Make: total contribution = 6,000 fans × Rs. 2,500 = **Rs. 15,000,000**.\n4. Buy: hours per fan = **2 hours**; fans = 30,000 hours ÷ 2 hours = 15,000 fans, limited by demand to **9,000 fans**.\n5. Buy: variable cost per fan = Rs. 2,600 + Rs. 3,000 + 2 hours × Rs. 400 = **Rs. 6,400**; contribution Rs. 2,600 per fan.\n6. Buy: total contribution = 9,000 fans × Rs. 2,600 = **Rs. 23,400,000**.\n7. Buying motors increases contribution by **Rs. 8,400,000**; buy, subject to supplier quality and reliability.",
+      "marking_points": [
+        {
+          "point": "Make hours and output",
+          "marks": 1
+        },
+        {
+          "point": "Make unit contribution",
+          "marks": 1
+        },
+        {
+          "point": "Make total",
+          "marks": 1
+        },
+        {
+          "point": "Buy output",
+          "marks": 1
+        },
+        {
+          "point": "Buy unit contribution",
+          "marks": 1
+        },
+        {
+          "point": "Buy total",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "How do I know if a resource is a limiting factor?",
+    "How do I rank products when labour hours are scarce?",
+    "How do I handle minimum contract quantities?",
+    "Which costs are relevant in a make-or-buy decision?",
+    "How do I decide which components to buy when capacity is short?",
+    "What happens when buying a component frees capacity?",
+    "What is a shadow price?",
+    "What non-financial factors matter in outsourcing?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iii)",
+      "marks": 2,
+      "what_was_tested": "MCQ: which product to outsource with limiting labour hours",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Make or buy component X with limiting labour hours (15) and non-financial factors (3); 4% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q3",
+      "marks": 9,
+      "what_was_tested": "Replacing product Alpha by Beta with limited labour hours, yield 1.1 kg and waste disposal cost (total contribution); 8% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Make or buy / outsourcing quantities to maximise profit (14) and non-financial factors (4); 38% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q4",
+      "marks": 10,
+      "what_was_tested": "Product mix with limiting machine and labour hours, set-up time and idle labour; 3% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q5",
+      "marks": 10,
+      "what_was_tested": "Limiting factor (labour hours) and product-wise profit; 58% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6",
+      "marks": 7,
+      "what_was_tested": "Producing versus buying a shortfall from another manufacturer to maximise profit; 40% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q9",
+      "marks": 14,
+      "what_was_tested": "In-house production versus outsourcing to maximise profit (10) and four non-financial considerations (4); 17% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "Ranking by contribution per limiting factor (chemical), make or buy, priority contracts and non-financial points",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "Labour supply constraint leading to a production versus import decision",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2020/CAF-3-CMA-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-CMA-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only sessions (Autumn 2021, Spring 2020): marks are null.",
+    "Linear programming for two or more binding constraints is mentioned for context; its examinability at CAF 5 was not confirmed.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

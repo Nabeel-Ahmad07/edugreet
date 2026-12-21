@@ -1,0 +1,650 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T16",
+  "order": 16,
+  "section": "C",
+  "title": "Relevant costing and special orders",
+  "standards": [
+    "Special orders"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C.b.1 (P2/T2): Analyze incremental cost-benefit and contribution margin for a special order"
+  ],
+  "summary": "This chapter covers relevant costing and special orders: relevant and irrelevant costs, opportunity costs, relevant costs of materials, labour, overheads and machines, minimum and maximum prices, spare versus full capacity, non-financial factors and exam layout.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Relevant costing principles",
+      "content": "Short-term decisions should be based on **relevant costs and revenues**: future, incremental cash flows that differ between the options. The syllabus requires students to **analyse incremental cost-benefit and contribution margin for a special order** (C.b.1), and the same principles underlie all the decision topics in Section C.\n\n**A relevant cost is**\n\n- **Future:** past costs cannot be changed.\n- **Incremental (differential):** it changes because of the decision.\n- **Cash flow:** depreciation and absorbed overheads are not cash flows.\n\n**Irrelevant costs**\n\n| Type | Example |\n|---|---|\n| **Sunk costs** | Market research already paid; machine bought last year |\n| **Committed costs** | Lease payments that must be paid anyway |\n| **Non-cash items** | Depreciation, notional rent with no alternative use |\n| **Allocated/absorbed fixed overheads** | Factory rent shared to the order that will not change |\n| **Costs common to all options** | Salaries of staff kept whatever is decided |\n\n**Opportunity cost** is the benefit forgone by using a resource in one way instead of its best alternative. It is relevant (for example a machine that could otherwise be sold or rented out).\n\n**Incremental fixed costs** (extra supervision, hire of special equipment) are relevant even though they are \"fixed\".\n\n**Presentation:** list each item with a note explaining why it is included or excluded; examiners reward the reasoning as well as the number.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Relevant cost of materials",
+      "content": "**Decision tree for materials**\n\n1. Material not in inventory → **current purchase price**.\n2. Material in inventory and **regularly used** (will be replaced) → **replacement cost**.\n3. Material in inventory, **not regularly used**, no plan to replace → **higher of** scrap (resale) value and value in an alternative use (for example saving on a substitute).\n4. Part in inventory, part to buy → inventory portion as above; the rest at current price.\n\nThe **original (historical) cost** is sunk and never relevant.\n\n**Example:** an order needs 2,000 kg of M and 500 kg of N. M is in regular use: 1,200 kg in inventory (cost Rs. 300; replacement Rs. 350 per kg). N: 500 kg in inventory (cost Rs. 400 per kg), no longer used; it can be sold for Rs. 120 per kg or used instead of another material, saving Rs. 150 per kg.\n\n- M: 2,000 kg × Rs. 350 = **Rs. 700,000** (all valued at replacement).\n- N: 500 kg × Rs. 150 = **Rs. 75,000** (best alternative forgone).\n\n**Wastage and losses.** If 3% of input is lost, material required = output requirement ÷ 0.97.\n\n**Examiners' comments**\n\n- **Spring 2022 Q7 (20 marks, 10% pass):** proceeds from selling raw material instead of using it were not deducted as an **opportunity cost**; scrap proceeds and costs of defective units were wrongly treated as relevant.\n- **Spring 2026 Q3 (10 marks, 13% pass):** the 3% normal processing loss was ignored when working out raw material X needed.",
+      "source_ids": [
+        "R4",
+        "R12"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Relevant cost of labour and overheads",
+      "content": "**Labour**\n\n| Situation | Relevant cost |\n|---|---|\n| Spare capacity, workers paid anyway (idle time) | **Nil** (or only extra amounts actually paid) |\n| Extra hours paid at overtime | Overtime cost of the extra hours |\n| New temporary workers hired | Their wages |\n| Labour **fully employed** and moved from other work | Wage rate **+ contribution forgone** per hour on the displaced work |\n| Partly paid idle workers (for example 90% paid when idle) | The **extra** 10% only |\n\n**Overheads**\n\n- **Variable overheads** that rise with hours or units are relevant.\n- **Fixed overheads absorbed** at a rate are irrelevant unless total fixed costs change.\n- **Specific incremental fixed costs** (extra supervisor, equipment hire, insurance for the order) are relevant.\n\n**Examiners' comments**\n\n- **Autumn 2023 Q8 (15 marks, 17% pass):** very few students correctly costed labour hours that would otherwise be **idle** but were used for an export order; many tried to compute total revenues and costs instead of the shorter **incremental** approach; quarterly data were wrongly annualised.\n- **Spring 2021 Q6(a):** idle labour hours were not deducted from skilled hours when calculating relevant labour cost; only 75% of fixed overheads were attributable, but all were included.\n- **Autumn 2024 Q4:** idle labour was costed at 90% instead of the incremental 10%.\n- **Spring 2022 Q7:** the whole supervisor's salary was treated as relevant instead of the **incremental** amount.",
+      "source_ids": [
+        "R8",
+        "R2",
+        "R10"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Non-current assets and other items",
+      "content": "**Machinery and equipment**\n\n| Situation | Relevant cost |\n|---|---|\n| Existing machine with no alternative use and no extra wear cost | Nil (depreciation is not relevant) |\n| Machine would otherwise be sold | Fall in its resale value caused by the order (sell now vs sell later) |\n| Machine could be rented out | Rental income forgone |\n| New machine bought for the order | Purchase cost − resale value at the end |\n| Extra running and maintenance costs | Relevant |\n\n**Example:** a special machine bought last year for Rs. 2,000,000 (sunk) could be sold today for Rs. 600,000, or for Rs. 450,000 after the order. Relevant cost = **Rs. 150,000**.\n\n**Other items**\n\n- **Past design or research costs:** sunk.\n- **Interest on extra working capital** (inventory, receivables) is relevant if it is incremental.\n- **Lost sales** of other products (cannibalisation) are relevant opportunity costs.\n- **Penalties** avoided or incurred, contract **termination costs** and **relocation allowances** are relevant if they result from the decision.\n\n**Committed versus discretionary.** A cost already contracted (rent for the year) is committed and irrelevant; a cost that can still be avoided is relevant.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Special orders and minimum prices",
+      "content": "**Special order decisions:** whether to accept a one-off order, often at a price below the normal price.\n\n**Minimum price** = total relevant cost of the order (the price at which the company is no better or worse off). Any amount above this increases profit.\n\n**Approach**\n\n1. List each resource: materials, labour, overheads, machines, other costs.\n2. Find the relevant cost of each, with reasons.\n3. Total = minimum price.\n4. Compare with the offered price (or add the required margin).\n5. Consider **non-financial factors**.\n\n**Spare capacity versus full capacity.** With spare capacity, relevant costs are usually just variable costs plus specific fixed costs. At full capacity, contribution forgone on displaced work must be added.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q6 (8 marks, 64% pass):** material excluding wastage was found by multiplying by 95% instead of dividing by 105%; the whole previous material cost was cut by 10% instead of only the wastage; learning was applied beyond the batch where it stopped; the 30% minimum contribution margin was not used for the conclusion.\n- **Spring 2023 Q1 (10 marks):** the minimum bid price with learning and wastage reduction; variable overheads were based on first-batch hours only.\n\n**Non-financial factors in special orders**\n\n- Effect on **regular customers** if they learn of a lower price.\n- Possibility of **repeat business** or entering a new market.\n- **Capacity** and delivery risk for existing orders.\n- **Credit risk** of the new customer.\n- Impact on staff (overtime fatigue) and quality.",
+      "source_ids": [
+        "R14",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique and common traps",
+      "content": "**Layout**\n\n| Item | Relevant cost (Rs.) | Note |\n|---|---|---|\n| Material M | | Replacement cost (regularly used) |\n| Material N | | Saving on substitute (best alternative) |\n| Skilled labour | | Wage + contribution forgone |\n| Semi-skilled labour | | Overtime only (idle hours free) |\n| Variable overheads | | Per labour hour |\n| Fixed overheads absorbed | Nil | No change in total |\n| Machine | | Fall in resale value |\n| Design study | Nil | Sunk |\n| **Minimum price** | | |\n\n**Common traps**\n\n- Using **historical cost** of inventory.\n- Including **absorbed fixed overheads**.\n- Ignoring **opportunity costs** (contribution forgone, resale or rental forgone).\n- Counting idle labour that is paid anyway.\n- Forgetting wastage or normal loss.\n- Mixing time periods (quarterly vs annual, monthly vs annual).\n\n**Spring 2026 Q3** asked for the **maximum** price per kg the company could pay for material X while achieving a required profit increase. Examiners said only sales of the displaced products were reduced (their cost savings ignored); extra normal hours freed by lower production were ignored; supervisors' salaries were computed for one month instead of a year; all hours were costed at the normal rate, ignoring overtime.\n\n**Working backwards.** For a maximum price: required profit + other relevant costs − revenue gained = maximum material cost; divide by kilograms needed (after allowing for loss).",
+      "source_ids": [
+        "R12",
+        "R8"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Relevant cost",
+      "definition": "A future, incremental cash flow that differs between decision options."
+    },
+    {
+      "term": "Sunk cost",
+      "definition": "A cost already incurred that cannot be recovered."
+    },
+    {
+      "term": "Committed cost",
+      "definition": "A future cost that cannot be avoided because of an existing commitment."
+    },
+    {
+      "term": "Opportunity cost",
+      "definition": "The benefit forgone by choosing one use of a resource over the best alternative."
+    },
+    {
+      "term": "Incremental cost",
+      "definition": "The additional cost caused by a decision."
+    },
+    {
+      "term": "Avoidable cost",
+      "definition": "A cost that would not be incurred if an activity stopped."
+    },
+    {
+      "term": "Minimum price",
+      "definition": "The price equal to the total relevant cost of an order."
+    },
+    {
+      "term": "Replacement cost",
+      "definition": "The current cost of buying a resource to replace one used."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Materials",
+      "content": "Regularly used: Replacement cost\nNot used: Higher of resale value and alternative-use value",
+      "when_to_use": "Material relevant cost."
+    },
+    {
+      "name": "Scarce labour",
+      "content": "Relevant cost per hour = Wage rate + Contribution forgone per hour",
+      "when_to_use": "Labour moved from other work."
+    },
+    {
+      "name": "Machine",
+      "content": "Relevant cost = Resale value now − Resale value after the order (+ extra running costs)",
+      "when_to_use": "Existing machines."
+    },
+    {
+      "name": "Minimum price",
+      "content": "Minimum price = Σ Relevant costs of the order",
+      "when_to_use": "Special orders."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Ahmed Industries Limited is pricing an order needing 2,000 kg of material M and 500 kg of material N. M is regularly used: 1,200 kg are in inventory at a cost of Rs. 300 per kg; the replacement cost is Rs. 350 per kg. N: 500 kg are in inventory at a cost of Rs. 400 per kg; N is no longer used and can be sold for Rs. 120 per kg or used in place of another material, saving Rs. 150 per kg.\nCalculate the relevant cost of materials.",
+      "solution_steps": [
+        "M is regularly used, so all 2,000 kg are valued at replacement cost: 2,000 kg × Rs. 350 = Rs. 700,000.",
+        "The historical cost of Rs. 300 per kg is sunk and ignored.",
+        "N's best alternative is the substitute saving of Rs. 150 per kg (higher than the resale value of Rs. 120 per kg): 500 kg × Rs. 150 = Rs. 75,000.",
+        "Total relevant material cost = Rs. 700,000 + Rs. 75,000 = Rs. 775,000."
+      ],
+      "final_answer": "Relevant material cost Rs. 775,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "The same order needs 800 skilled hours and 500 semi-skilled hours. Skilled workers (Rs. 500 per hour) are fully employed on a product earning contribution of Rs. 200 per hour after labour cost. Semi-skilled workers (Rs. 500 per hour) have 300 idle hours this month, paid anyway; extra hours are paid at overtime of Rs. 750 per hour. Variable overheads are Rs. 100 per labour hour; fixed overheads are absorbed at Rs. 250 per labour hour.\nCalculate the relevant labour and overhead costs.",
+      "solution_steps": [
+        "Skilled: 800 hours × (Rs. 500 + Rs. 200) = Rs. 560,000 (wage plus contribution forgone on displaced work).",
+        "Semi-skilled: 300 idle hours cost nothing extra; 200 hours at overtime: 200 hours × Rs. 750 = Rs. 150,000.",
+        "Variable overheads: (800 hours + 500 hours) × Rs. 100 = Rs. 130,000.",
+        "Fixed overheads absorbed (1,300 hours × Rs. 250 = Rs. 325,000) are not incremental: relevant cost nil.",
+        "Total relevant labour and overheads = Rs. 560,000 + Rs. 150,000 + Rs. 130,000 = Rs. 840,000."
+      ],
+      "final_answer": "Relevant labour and overheads Rs. 840,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Continuing E1 and E2, the order (1,000 units) also needs: a special machine bought last year for Rs. 2,000,000, which could be sold now for Rs. 600,000 or for Rs. 450,000 after the order; a design study already completed for Rs. 80,000; and a supervisor (already employed) who would receive an extra allowance of Rs. 40,000.\nCalculate the minimum price per unit and list two non-financial factors.",
+      "solution_steps": [
+        "Materials (E1): Rs. 775,000.",
+        "Labour and overheads (E2): Rs. 840,000.",
+        "Machine: Rs. 600,000 − Rs. 450,000 = Rs. 150,000 fall in resale value; the Rs. 2,000,000 cost is sunk.",
+        "Design study Rs. 80,000: sunk, nil. Supervisor: only the extra allowance of Rs. 40,000 is relevant.",
+        "Total relevant cost = Rs. 775,000 + Rs. 840,000 + Rs. 150,000 + Rs. 40,000 = Rs. 1,805,000.",
+        "Minimum price = Rs. 1,805,000 ÷ 1,000 units = Rs. 1,805 per unit.",
+        "Non-financial: regular customers may demand similar prices; the order may lead to repeat business in a new market."
+      ],
+      "final_answer": "Minimum price Rs. 1,805,000 (Rs. 1,805 per unit).",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using the historical cost of material in inventory.",
+      "correct_way": "Use replacement cost or the best alternative value."
+    },
+    {
+      "mistake": "Including absorbed fixed overheads.",
+      "correct_way": "Only incremental fixed costs are relevant."
+    },
+    {
+      "mistake": "Costing idle labour that is paid anyway.",
+      "correct_way": "Idle paid hours have nil relevant cost (or only extra amounts)."
+    },
+    {
+      "mistake": "Ignoring contribution forgone on displaced work.",
+      "correct_way": "Add it to the wage rate for scarce labour."
+    },
+    {
+      "mistake": "Including sunk research or design costs.",
+      "correct_way": "Past costs are irrelevant."
+    },
+    {
+      "mistake": "Taking the whole salary of an existing employee.",
+      "correct_way": "Include only the incremental amount."
+    }
+  ],
+  "exam_tips": [
+    "Write a note beside every item saying why it is relevant or not.",
+    "Check each material against the decision tree.",
+    "Separate idle, overtime and displaced labour hours.",
+    "Finish with non-financial factors."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which cost is relevant to a decision to accept an order?",
+      "options": [
+        "Market research already paid",
+        "Depreciation on an existing machine",
+        "Extra material to be purchased",
+        "Rent shared to the order"
+      ],
+      "answer": 2,
+      "explanation": "Only future incremental cash flows are relevant.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A cost already incurred that cannot be recovered is:",
+      "options": [
+        "A sunk cost",
+        "An opportunity cost",
+        "An incremental cost",
+        "An avoidable cost"
+      ],
+      "answer": 0,
+      "explanation": "Sunk costs are past and irrelevant.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Material in inventory that is regularly used should be valued at:",
+      "options": [
+        "Historical cost",
+        "Scrap value",
+        "Average cost",
+        "Replacement cost"
+      ],
+      "answer": 3,
+      "explanation": "Using it means it must be replaced at current price.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Workers paid for idle time have a relevant cost of:",
+      "options": [
+        "Their full wage rate",
+        "Nil for those hours",
+        "Overtime rate only",
+        "Half the wage rate"
+      ],
+      "answer": 1,
+      "explanation": "They are paid anyway, so using them costs nothing extra.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Obsolete material cost Rs. 900,000; resale value Rs. 250,000; it could replace material costing Rs. 300,000 in another job. Its relevant cost is:",
+      "options": [
+        "Rs. 250,000",
+        "Rs. 900,000",
+        "Rs. 300,000",
+        "Rs. 550,000"
+      ],
+      "answer": 2,
+      "explanation": "The best alternative is the Rs. 300,000 saving.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Skilled labour paid Rs. 600 per hour is moved from work earning Rs. 250 contribution per hour after labour. Relevant cost per hour is:",
+      "options": [
+        "Rs. 600 per hour",
+        "Rs. 250 per hour",
+        "Rs. 350 per hour",
+        "Rs. 850 per hour"
+      ],
+      "answer": 3,
+      "explanation": "Wage Rs. 600 + contribution forgone Rs. 250 = Rs. 850.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A machine could be sold now for Rs. 800,000 or for Rs. 550,000 after an order. Its relevant cost is:",
+      "options": [
+        "Rs. 250,000",
+        "Rs. 550,000",
+        "Rs. 800,000",
+        "Rs. 1,350,000"
+      ],
+      "answer": 0,
+      "explanation": "The fall in resale value caused by the order is Rs. 250,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Idle workers receive 75% of pay. Using 2,000 idle hours at Rs. 400 per hour has a relevant cost of:",
+      "options": [
+        "Rs. 800,000",
+        "Rs. 200,000",
+        "Rs. 600,000",
+        "Rs. 0 for those hours"
+      ],
+      "answer": 1,
+      "explanation": "Only the extra 25% is incremental: 2,000 hours × Rs. 400 × 25% = Rs. 200,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "With spare capacity, the minimum price for a special order usually equals:",
+      "options": [
+        "Variable costs plus specific fixed costs",
+        "Full absorption cost plus profit",
+        "Normal selling price",
+        "Fixed costs per unit only"
+      ],
+      "answer": 0,
+      "explanation": "Only incremental costs need to be covered.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "An order needs 1,000 kg of output; 4% of input is lost. Material costs Rs. 192 per kg of input. The relevant material cost is:",
+      "options": [
+        "Rs. 192,000",
+        "Rs. 199,680",
+        "Rs. 184,320",
+        "Rs. 200,000"
+      ],
+      "answer": 3,
+      "explanation": "Input = 1,000 kg ÷ 0.96 = 1,041.67 kg × Rs. 192 = Rs. 200,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A supervisor earning Rs. 150,000 a month will spend half her time on an order and receive an extra Rs. 20,000. The relevant cost is:",
+      "options": [
+        "Rs. 95,000",
+        "Rs. 20,000",
+        "Rs. 170,000",
+        "Rs. 75,000"
+      ],
+      "answer": 1,
+      "explanation": "Her salary is paid anyway; only the Rs. 20,000 extra is incremental.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which item is an opportunity cost in a special order decision?",
+      "options": [
+        "Absorbed factory overheads",
+        "Original cost of old material",
+        "Rental income forgone on a machine",
+        "Last year's design expenses"
+      ],
+      "answer": 2,
+      "explanation": "Rental income lost by using the machine for the order is a benefit forgone.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain what makes a cost relevant to a decision and give an example of three types of irrelevant cost.",
+      "model_answer": "1. A relevant cost is a **future** cost.\n2. It is **incremental**: it changes as a result of the decision.\n3. It is a **cash flow** (not depreciation or an absorbed overhead).\n4. Irrelevant examples: **sunk costs** (research already done) and **committed costs** (lease payments due anyway).\n5. Irrelevant example: **absorbed fixed overheads** that do not change in total.",
+      "marking_points": [
+        {
+          "point": "Future",
+          "marks": 1
+        },
+        {
+          "point": "Incremental",
+          "marks": 1
+        },
+        {
+          "point": "Cash flow",
+          "marks": 1
+        },
+        {
+          "point": "Sunk and committed",
+          "marks": 1
+        },
+        {
+          "point": "Absorbed overheads",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Faheem Engineering Limited is asked to quote for a one-off job:\n- Material X: 600 kg needed; 400 kg in inventory (cost Rs. 220 per kg; resale Rs. 180 per kg; X is not used elsewhere); the rest must be bought at Rs. 260 per kg.\n- Material Y: 300 kg needed, regularly used; in inventory at Rs. 500 per kg; replacement Rs. 540 per kg.\n- Labour: 400 hours; workers have 250 idle hours paid anyway; the rest at overtime of Rs. 600 per hour.\n- Variable overheads Rs. 80 per labour hour; fixed overheads absorbed at Rs. 200 per labour hour.\n- Consultant's feasibility report already paid Rs. 50,000.\nCalculate the minimum price.",
+      "model_answer": "1. Material X in inventory: 400 kg × Rs. 180 resale forgone = **Rs. 72,000**.\n2. Material X to buy: 200 kg × Rs. 260 = **Rs. 52,000**.\n3. Material Y: 300 kg × Rs. 540 replacement = **Rs. 162,000**.\n4. Labour: 250 idle hours nil; 150 hours × Rs. 600 = **Rs. 90,000**.\n5. Variable overheads: 400 hours × Rs. 80 = **Rs. 32,000**.\n6. Fixed overheads absorbed: **nil** (no change in total).\n7. Feasibility report: **nil** (sunk).\n8. Minimum price = Rs. 72,000 + Rs. 52,000 + Rs. 162,000 + Rs. 90,000 + Rs. 32,000 = **Rs. 408,000**.",
+      "marking_points": [
+        {
+          "point": "X in inventory",
+          "marks": 1
+        },
+        {
+          "point": "X to buy",
+          "marks": 1
+        },
+        {
+          "point": "Y",
+          "marks": 1
+        },
+        {
+          "point": "Labour",
+          "marks": 1
+        },
+        {
+          "point": "VOH",
+          "marks": 1
+        },
+        {
+          "point": "Fixed OH",
+          "marks": 1
+        },
+        {
+          "point": "Sunk report",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A company working at full capacity receives a special order at a price below its normal price. Explain the financial and non-financial factors it should consider before accepting.",
+      "model_answer": "1. Financial: the price must cover all **incremental costs** of the order.\n2. Financial: at full capacity, add the **contribution forgone** on regular work displaced (or the cost of overtime/subcontracting).\n3. Financial: include **specific fixed costs** and any opportunity costs of assets used.\n4. Non-financial: **regular customers** may demand the same low price.\n5. Non-financial: the order may bring **repeat business** or entry to a new market.\n6. Non-financial: risk to **delivery and quality** of existing orders, and staff fatigue from overtime.",
+      "marking_points": [
+        {
+          "point": "Incremental costs",
+          "marks": 1
+        },
+        {
+          "point": "Contribution forgone",
+          "marks": 1
+        },
+        {
+          "point": "Specific costs",
+          "marks": 1
+        },
+        {
+          "point": "Customer reaction",
+          "marks": 1
+        },
+        {
+          "point": "Repeat business",
+          "marks": 1
+        },
+        {
+          "point": "Capacity risk",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What makes a cost relevant?",
+    "How do I value material already in inventory?",
+    "What's the relevant cost of labour that's fully employed?",
+    "Are absorbed fixed overheads relevant?",
+    "How do I treat a machine used for an order?",
+    "How do I find the minimum price for a special order?",
+    "What non-financial factors matter for special orders?",
+    "How do I calculate the maximum price I can pay for a material?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6",
+      "marks": 8,
+      "what_was_tested": "Special order with learning curve in batches, wastage and a minimum 30% contribution margin; 64% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3",
+      "marks": 10,
+      "what_was_tested": "New product: maximum cost per kg of material for a required profit increase, with limiting labour hours, overtime, 3% normal loss and annual supervision; 13% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q8",
+      "marks": 15,
+      "what_was_tested": "Export order using limited raw material and idle labour (incremental analysis, quarterly data); 17% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q1",
+      "marks": 10,
+      "what_was_tested": "Minimum bid price with learning curve and wastage reduction; 51% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q7",
+      "marks": 20,
+      "what_was_tested": "Relevant costs of two options (material sale as opportunity cost, termination penalty, incremental supervision); 10% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q6(a)",
+      "marks": null,
+      "what_was_tested": "Relevant cost of a multi-year contract (material options, learning, idle labour, outsourcing, 75% attributable fixed overheads)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q7",
+      "marks": null,
+      "what_was_tested": "Relevant costs with extra wastage from a new supplier, production increase and labour substitution",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2021/CAF-3-CMA-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only session items (Spring 2021): marks are null.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

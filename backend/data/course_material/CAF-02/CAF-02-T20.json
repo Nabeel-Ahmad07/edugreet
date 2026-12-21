@@ -1,0 +1,696 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T20",
+  "order": 20,
+  "section": "D",
+  "title": "Sales tax: rates, zero rating, exemption, further tax and Third Schedule goods",
+  "standards": [
+    "Syllabus D.a.1"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "D.a.1 (P2/T2): Calculate sales tax (output and input) on taxable supplies (including zero-rated and exempt supplies)"
+  ],
+  "summary": "This chapter covers the categories of supply and rates: standard rate, change in rate, zero rating under section 4 and its exceptions, exemption under section 13, further tax under section 3(1A), Third Schedule retail price taxation, Eighth Schedule reduced rates, withholding and special procedures, and joint and several liability, with a mixed supplies computation.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Categories of supply and rates",
+      "content": "For sales tax purposes, supplies fall into four broad categories:\n\n| Category | Rate | Input tax |\n|---|---|---|\n| **Standard-rated** taxable supply | 18% of value (s3(1)) | Claimable |\n| **Reduced or special rate** (Eighth Schedule) | Lower rate (e.g. 7% on specified agricultural machinery) | Usually restricted where the Schedule says so |\n| **Zero-rated** supply (s4, Fifth Schedule) | 0% | **Claimable and refundable** |\n| **Exempt** supply (s13, Sixth Schedule) | No tax | **Not claimable** |\n\n**Third Schedule goods** are taxed at 18% of the **printed retail price** rather than the sale price (S5).\n\n**Tenth Schedule goods** are taxed on production capacity or a fixed basis (s3(1B)).\n\n**Change in rate (section 5).** If the rate changes:\n\n- a taxable supply is charged at the rate in force at the **time of supply** (T21);\n- imports are charged at the rate in force on the date the **goods declaration** is presented (for home consumption) or presented for clearance from a warehouse.\n\n**Why the category matters**\n\n- It decides the output tax charged.\n- It decides whether **input tax** can be claimed: allowed for taxable (including zero-rated) supplies, not for exempt supplies (T21).\n- A person making both taxable and exempt supplies must **apportion** input tax.\n\n**Example.** A manufacturer sells standard-rated goods of Rs. 3,000,000, exports goods of Rs. 2,000,000 and sells exempt goods of Rs. 1,000,000. Output tax = 18% × Rs. 3,000,000 = **Rs. 540,000**; exports are 0%; exempt sales carry no tax.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Zero rating: section 4",
+      "content": "**Section 4** charges the following at **zero per cent**:\n\n- **(a)** goods **exported**, or goods specified in the **Fifth Schedule** (for example supplies to export processing zones in specified cases, supplies of specified raw materials to exporters under schemes, and other listed items);\n- **(b)** supply of **stores and provisions** for consumption aboard a conveyance proceeding to a **destination outside Pakistan** (section 24 of the Customs Act);\n- **(c)** other goods notified by the Federal Government for national security, natural disaster, food security emergencies, or international agreements.\n\n**Exceptions (proviso).** Zero rating does **not** apply to goods that:\n\n- are exported but have been or are intended to be **re-imported** into Pakistan;\n- have been entered for export but are **not exported**; or\n- are exported to a country specified by the Federal Government by notification.\n\nThe Federal Government may also **restrict input tax credit** on zero-rated supplies of goods otherwise chargeable.\n\n**Autumn 2026 Q5(d)** asked for the exceptions to zero rating of exports; examiners noted students did not list all of them.\n\n**Spring 2026 points**\n\n- Supplies on board an aircraft flying to **Italy** were zero-rated (stores for a conveyance going abroad).\n- A supply to a factory in an **export processing zone** was **not** zero-rated on the facts given.\n\n**Old Autumn 2025:** supplies on board a plane to **Lahore** were not zero-rated – the destination was domestic.\n\n**Effect.** The supplier charges 0% but can claim input tax on related purchases and obtain a **refund** of excess input tax (T21).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R16",
+        "R14"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Exempt supplies: section 13 and the Sixth Schedule",
+      "content": "**Section 13** exempts supplies and imports of goods specified in the **Sixth Schedule** (for example many unprocessed food items, specified medicines, books and educational materials, and goods for specified bodies), subject to conditions in the Schedule. The Federal Government may also exempt goods by notification in specified circumstances.\n\n**Consequences of exemption**\n\n- No output tax is charged on the supply.\n- **Input tax** attributable to exempt supplies **cannot be claimed** (section 8(1)(a) and section 8(2)).\n- A person making **only exempt supplies** need not register, and may be **de-registered** (old Spring 2019 examiners).\n- Exempt supplies are still recorded in the return.\n\n**Zero-rated vs exempt**\n\n| Point | Zero-rated | Exempt |\n|---|---|---|\n| Output tax | 0% | None |\n| Input tax | Claimable; refund | Not claimable |\n| Registration | Needed for refund | Not required if only exempt |\n| Effect on price | Removes all tax | Hidden input tax stays in cost |\n\n**Withdrawal of exemption.** If an exemption is withdrawn, supplies made after the change are taxable. Old Autumn 2025 and Autumn 2026 examiners noted that an **advance** received for goods whose exemption was later withdrawn became taxable under the time of supply rules.\n\n**Example.** A supplier of exempt goods buys packing material with input tax of Rs. 90,000. This tax cannot be claimed and becomes part of the cost of the goods.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R12",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Further tax on supplies to unregistered persons: section 3(1A)",
+      "content": "**Section 3(1A)** charges **further tax at 4%** of the value where taxable supplies are made to a person who has **not obtained registration** or is **not an active taxpayer**. It is **in addition** to the normal rate under section 3(1), (1B), (2), (5), (6) and section 4.\n\n**Exceptions**\n\n- The Federal Government may notify supplies on which further tax is not charged (for example certain essential goods, or supplies to end consumers by specified retailers).\n- Further tax is generally **not** charged on supplies to **end consumers** (unregistered individuals buying for own consumption) where notified, and is not charged on supplies of **exempt** goods.\n- Supplies to **government** bodies were not subject to further tax in Spring 2026.\n\n**Examiners' points**\n\n- Spring 2026: further tax applied to supplies to **unregistered wholesalers**, not to the local government.\n- Autumn 2026: further tax applied to **unregistered distributors** for taxable goods, not exempt goods.\n- Old Spring 2025: no further tax to a **cottage industry** buyer in the facts given; further tax at 4% to be computed separately.\n- Old Autumn 2025: no further tax on supplies to unregistered **end consumers**.\n\n**Input tax link.** Inputs attributable to supplies to unregistered distributors whose invoices do not bear NIC/NTN are inadmissible pro rata (section 8(1)(m), T21).\n\n**Example.** Supply to an unregistered distributor for Rs. 1,000,000 (excluding tax).\n\n- Normal tax = 18% × Rs. 1,000,000 = Rs. 180,000.\n- Further tax = 4% × Rs. 1,000,000 = Rs. 40,000.\n- Total tax = **Rs. 220,000**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R14",
+        "R16",
+        "R10"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Third Schedule goods: retail price taxation",
+      "content": "**Section 3(2)(a)** taxes goods in the **Third Schedule** (branded consumer goods such as beverages, cosmetics, detergents, packaged foods, cement and others listed) at **18% of the retail price**, rather than the supplier's sale price.\n\n**Requirements**\n\n- The **manufacturer** (or importer for imported goods) must print the **retail price**, including sales tax, **legibly, prominently and indelibly** on each article, packet or container.\n- If goods are also in the **Eighth Schedule**, the rate there applies on the retail price.\n- The Board may add goods to or remove goods from the Third Schedule.\n\n**Computing tax.** If the printed retail price includes tax, tax = retail price × 18/118. If the question gives the retail price excluding tax, tax = retail price × 18%.\n\n**Examiners' points**\n\n- Spring 2026 and old Autumn 2024/2025: Third Schedule supplies must be taxed at **retail price**, not at the manufacturer's sale price; students often used the sale price.\n- Spring 2026: for **imported** Third Schedule goods, the examiners' working valued them by reference to customs value (130% of customs value in that question) where retail price was not applicable at import.\n- Old Spring 2024: a Third Schedule supply to an unregistered person attracted tax on retail price plus consideration of further tax.\n\n**Example.** A manufacturer sells 10,000 bottles of shampoo to a distributor at Rs. 300 each. Printed retail price is Rs. 472 per bottle including tax.\n\n- Retail value including tax = 10,000 × Rs. 472 = Rs. 4,720,000.\n- Sales tax = Rs. 4,720,000 × 18/118 = **Rs. 720,000**.\n- Tax on sale price would have been only 18% × Rs. 3,000,000 = Rs. 540,000.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R14",
+        "R8"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Reduced rates, withholding and special procedures",
+      "content": "**Eighth Schedule – reduced rates.** Certain goods are taxed at reduced rates, sometimes with conditions (for example agricultural machinery at 7%). Input tax on purchases of such goods by a buyer may be restricted (section 8(1)(k): no input tax on agricultural machinery taxed at 7%).\n\n**Withholding of sales tax (Eleventh Schedule).** Specified buyers (government departments, autonomous bodies, large companies acting as withholding agents) withhold part of the sales tax charged by the supplier and pay it directly. The supplier records the withholding in its return.\n\n**Special procedures.** For particular sectors – such as retailers paying through electricity bills, cottage industries selling online, steel, mobile phones or e-commerce – the FBR prescribes special procedures in the Sales Tax Rules.\n\n**Spring 2026 MCQ (vii).** A cottage industry selling **online on cash on delivery** had **2%** sales tax withheld by the courier/marketplace, which was treated as a **final discharge** of its liability under the special procedure – examiners reported this as a fairly technical point.\n\n**Joint and several liability (section 8A).** A registered buyer who knows or has reasonable grounds to suspect that tax will go unpaid in the supply chain is **jointly and severally liable** with the supplier; the burden of proof is on the department (Spring 2026 MCQ (viii); old Spring 2024 Q6(b)(i)).\n\n**Old Autumn 2022** examiners asked about exceptions and special cases; students omitted the Board's power to exclude goods.\n\n**Summary.** Always check whether goods are standard-rated, Third Schedule, Eighth Schedule, zero-rated or exempt, and whether the buyer is registered, before computing tax.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R14",
+        "R4"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Mixed supplies computation",
+      "content": "**Facts (August 2026).** Alpha Ltd, a registered manufacturer, makes these supplies (values exclude tax unless stated):\n\n1. Standard-rated goods to registered buyers: Rs. 8,000,000.\n2. Standard-rated goods to unregistered wholesalers: Rs. 2,000,000.\n3. Exports: Rs. 5,000,000.\n4. Exempt goods: Rs. 1,500,000.\n5. Third Schedule goods: sale price Rs. 1,000,000; printed retail price including tax Rs. 1,770,000.\n6. Supply to a goods carrier vessel leaving Karachi for Dubai (stores): Rs. 300,000.\n\n**Output tax**\n\n| Item | Working | Tax (Rs.) |\n|---|---|---|\n| Registered buyers | 18% × Rs. 8,000,000 | 1,440,000 |\n| Unregistered wholesalers | 18% × Rs. 2,000,000 | 360,000 |\n| Further tax | 4% × Rs. 2,000,000 | 80,000 |\n| Exports | 0% | 0 |\n| Exempt goods | No tax | 0 |\n| Third Schedule | Rs. 1,770,000 × 18/118 | 270,000 |\n| Stores on vessel to Dubai | 0% (s4(b)) | 0 |\n| **Total output tax** | | **2,150,000** |\n\n**Input tax implications.** Inputs for exports and the vessel stores are claimable (and refundable); inputs for exempt goods are not; common inputs are apportioned (T21). The refund claim for export-related input is filed separately and processed under section 10.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Zero-rated supply",
+      "definition": "Supply taxed at 0% with input tax claimable and refundable (s4)."
+    },
+    {
+      "term": "Exempt supply",
+      "definition": "Supply on which no tax is charged and input tax is not claimable (s13)."
+    },
+    {
+      "term": "Further tax",
+      "definition": "Additional 4% on supplies to unregistered or inactive persons (s3(1A))."
+    },
+    {
+      "term": "Third Schedule",
+      "definition": "Goods taxed at 18% of printed retail price (s3(2)(a))."
+    },
+    {
+      "term": "Retail price",
+      "definition": "Price at which goods are sold to the consumer, including tax, printed on the package."
+    },
+    {
+      "term": "Fifth Schedule",
+      "definition": "List of zero-rated supplies."
+    },
+    {
+      "term": "Sixth Schedule",
+      "definition": "List of exempt supplies."
+    },
+    {
+      "term": "Eighth Schedule",
+      "definition": "List of goods taxed at reduced rates."
+    },
+    {
+      "term": "Joint and several liability",
+      "definition": "Buyer's liability with supplier for unpaid tax where buyer knew or suspected non-payment (s8A)."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Tax on tax-inclusive retail price",
+      "content": "Retail price incl. tax × 18/118",
+      "when_to_use": "Third Schedule goods."
+    },
+    {
+      "name": "Further tax",
+      "content": "4% × value, in addition to normal tax",
+      "when_to_use": "Supplies to unregistered/inactive persons."
+    },
+    {
+      "name": "Category check",
+      "content": "Standard 18% / Third Schedule / Eighth Schedule / zero-rated / exempt",
+      "when_to_use": "Every supply."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "State the treatment: (a) export of textiles to the UK; (b) goods exported but intended to be re-imported for repair; (c) stores supplied to a PIA flight to Jeddah; (d) stores supplied to a flight to Islamabad.",
+      "solution_steps": [
+        "(a) Export – zero-rated.",
+        "(b) Exception to zero rating – standard rate applies.",
+        "(c) Stores for a conveyance going abroad – zero-rated.",
+        "(d) Domestic destination – standard rate."
+      ],
+      "final_answer": "(a) and (c) zero-rated; (b) and (d) taxable at 18%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Supplies of taxable goods for September 2026: registered retailers Rs. 4,000,000; unregistered distributors Rs. 1,500,000; unregistered end consumers (further tax not applicable by notification) Rs. 500,000; exempt goods to unregistered distributors Rs. 300,000. Compute output tax.",
+      "solution_steps": [
+        "Registered: 18% × Rs. 4,000,000 = Rs. 720,000.",
+        "Unregistered distributors: 18% × Rs. 1,500,000 = Rs. 270,000; further tax 4% × Rs. 1,500,000 = Rs. 60,000.",
+        "End consumers: 18% × Rs. 500,000 = Rs. 90,000; no further tax.",
+        "Exempt goods: no tax and no further tax.",
+        "Total = Rs. 720,000 + Rs. 270,000 + Rs. 60,000 + Rs. 90,000 = Rs. 1,140,000."
+      ],
+      "final_answer": "Output tax Rs. 1,140,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A detergent manufacturer supplies 50,000 packs to registered distributors at Rs. 200 each and 10,000 packs to unregistered distributors at Rs. 200 each. Printed retail price is Rs. 295 per pack including tax. Compute tax including further tax (assume further tax on value of supply at sale price).",
+      "solution_steps": [
+        "Retail value of all packs incl. tax = 60,000 × Rs. 295 = Rs. 17,700,000.",
+        "Sales tax at retail price = Rs. 17,700,000 × 18/118 = Rs. 2,700,000.",
+        "Further tax on unregistered supplies = 4% × (10,000 × Rs. 200) = 4% × Rs. 2,000,000 = Rs. 80,000.",
+        "Total = Rs. 2,780,000."
+      ],
+      "final_answer": "Total sales tax Rs. 2,780,000 (base for further tax as assumed).",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Taxing Third Schedule goods at the sale price.",
+      "correct_way": "Use the printed retail price."
+    },
+    {
+      "mistake": "Claiming input tax for exempt supplies.",
+      "correct_way": "Input attributable to exempt supplies is inadmissible."
+    },
+    {
+      "mistake": "Zero-rating supplies to flights within Pakistan.",
+      "correct_way": "Only stores for conveyances going abroad are zero-rated."
+    },
+    {
+      "mistake": "Charging further tax on exempt goods or end consumers.",
+      "correct_way": "Further tax applies to taxable supplies to unregistered/inactive persons, subject to notified exclusions."
+    },
+    {
+      "mistake": "Listing only one exception to zero rating.",
+      "correct_way": "List re-import, not exported, and notified countries."
+    },
+    {
+      "mistake": "Assuming EPZ supplies are always zero-rated.",
+      "correct_way": "Check the Fifth Schedule conditions and facts."
+    }
+  ],
+  "exam_tips": [
+    "Classify each supply before computing tax.",
+    "For Third Schedule items, show retail price × 18/118 when the price includes tax.",
+    "Compute further tax on a separate line.",
+    "Link zero rating and exemption to input tax consequences."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Export of goods is:",
+      "options": [
+        "Zero-rated",
+        "Exempt",
+        "Taxed at 18%",
+        "Taxed at 4%"
+      ],
+      "answer": 0,
+      "explanation": "s4(a).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Further tax on supplies to unregistered persons is:",
+      "options": [
+        "2%",
+        "4%",
+        "3%",
+        "6%"
+      ],
+      "answer": 1,
+      "explanation": "s3(1A).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Input tax attributable to exempt supplies is:",
+      "options": [
+        "Refundable",
+        "Claimable in full",
+        "Not claimable",
+        "Claimable at 90%"
+      ],
+      "answer": 2,
+      "explanation": "s8.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Third Schedule goods are taxed on:",
+      "options": [
+        "Cost",
+        "Sale price",
+        "Wholesale price",
+        "Printed retail price"
+      ],
+      "answer": 3,
+      "explanation": "s3(2)(a).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Retail price incl. tax Rs. 236,000 on Third Schedule goods. Tax is:",
+      "options": [
+        "Rs. 36,000",
+        "Rs. 42,480",
+        "Rs. 40,000",
+        "Rs. 18,000"
+      ],
+      "answer": 0,
+      "explanation": "× 18/118.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Goods entered for export but not exported are:",
+      "options": [
+        "Zero-rated",
+        "Taxable at standard rate",
+        "Exempt",
+        "Subject to further tax only"
+      ],
+      "answer": 1,
+      "explanation": "Proviso to s4.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Imported goods are taxed at the rate in force on the date:",
+      "options": [
+        "Goods arrive",
+        "Invoice is issued",
+        "Goods declaration is presented",
+        "Payment is made"
+      ],
+      "answer": 2,
+      "explanation": "s5.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A buyer who suspects the supplier will not pay tax may become:",
+      "options": [
+        "Exempt",
+        "Entitled to refund",
+        "Liable to further tax",
+        "Jointly and severally liable"
+      ],
+      "answer": 3,
+      "explanation": "s8A.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A person making only exempt supplies:",
+      "options": [
+        "Need not register",
+        "Must register",
+        "Must charge further tax",
+        "Gets refunds"
+      ],
+      "answer": 0,
+      "explanation": "Registration.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Stores supplied to a ship sailing from Karachi to Gwadar are:",
+      "options": [
+        "Zero-rated",
+        "Taxable at standard rate",
+        "Exempt",
+        "Third Schedule"
+      ],
+      "answer": 1,
+      "explanation": "Domestic destination.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Supply Rs. 2,000,000 to an inactive registered person. Total tax including further tax:",
+      "options": [
+        "Rs. 360,000",
+        "Rs. 400,000",
+        "Rs. 440,000",
+        "Rs. 320,000"
+      ],
+      "answer": 2,
+      "explanation": "18% + 4%.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Input tax on agricultural machinery taxed at 7% under the Eighth Schedule is:",
+      "options": [
+        "Claimable in full",
+        "Claimable at 7%",
+        "Refundable",
+        "Not claimable by the buyer"
+      ],
+      "answer": 3,
+      "explanation": "s8(1)(k).",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "State the exceptions to zero rating of exported goods under section 4.",
+      "model_answer": "1. Goods exported but re-imported or intended to be re-imported.\n2. Goods entered for export but not exported.\n3. Goods exported to countries notified by the Federal Government.\n4. The Federal Government may restrict input credit on zero-rated supplies.",
+      "marking_points": [
+        {
+          "point": "Re-import",
+          "marks": 1
+        },
+        {
+          "point": "Not exported",
+          "marks": 1
+        },
+        {
+          "point": "Notified countries",
+          "marks": 1
+        },
+        {
+          "point": "Restriction of credit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Distinguish between zero-rated and exempt supplies.",
+      "model_answer": "1. Zero-rated supplies are taxed at 0%; exempt supplies are not taxed.\n2. Input tax on zero-rated supplies is claimable; on exempt supplies it is not.\n3. Excess input on zero-rated supplies is refundable.\n4. A person making only exempt supplies need not register.\n5. Zero rating removes all tax from the price; exemption leaves input tax in cost.",
+      "marking_points": [
+        {
+          "point": "Rate",
+          "marks": 1
+        },
+        {
+          "point": "Input",
+          "marks": 1
+        },
+        {
+          "point": "Refund",
+          "marks": 1
+        },
+        {
+          "point": "Registration",
+          "marks": 1
+        },
+        {
+          "point": "Price effect",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A manufacturer's October supplies: registered buyers Rs. 6,000,000; unregistered distributors Rs. 1,000,000; exports Rs. 3,000,000; exempt goods Rs. 800,000; Third Schedule goods with printed retail price incl. tax Rs. 1,180,000 (sale price Rs. 700,000). Compute output tax.",
+      "model_answer": "1. Registered: 18% × Rs. 6,000,000 = **Rs. 1,080,000**.\n2. Unregistered: 18% × Rs. 1,000,000 = **Rs. 180,000**.\n3. Further tax: 4% × Rs. 1,000,000 = **Rs. 40,000**.\n4. Exports zero-rated; exempt goods no tax.\n5. Third Schedule: Rs. 1,180,000 × 18/118 = **Rs. 180,000**.\n6. Total = **Rs. 1,480,000**.",
+      "marking_points": [
+        {
+          "point": "Registered",
+          "marks": 1
+        },
+        {
+          "point": "Unregistered",
+          "marks": 1
+        },
+        {
+          "point": "Further tax",
+          "marks": 1
+        },
+        {
+          "point": "Zero/exempt",
+          "marks": 1
+        },
+        {
+          "point": "Third Schedule",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Is further tax claimable as input tax by the buyer?",
+    "Who prints the retail price on imported Third Schedule goods?",
+    "Can a zero-rated supplier be refused a refund?",
+    "Is supply to an EPZ unit always zero-rated?",
+    "How do I know if goods are in the Sixth Schedule?",
+    "Does further tax apply to supplies to government departments?",
+    "What happens if the retail price is not printed?",
+    "Can an exempt supplier voluntarily register?",
+    "Is the 2% withheld from online cottage industry sales the final tax?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5(d)",
+      "marks": 3,
+      "what_was_tested": "Exceptions to zero rating of exports (Q5 pass rate 13%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Further tax on unregistered distributors (not exempt goods), exempt goods after withdrawal, exports (Q8 pass rate 43%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 17,
+      "what_was_tested": "Third Schedule at retail price, imported Third Schedule goods, flight to Italy zero-rated, EPZ supply, further tax on unregistered wholesalers (Q8 pass rate 49%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: cottage industry online COD 2% withholding as final discharge",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(viii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: joint and several liability under s8A",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(c)",
+      "marks": 3,
+      "what_was_tested": "Supplies to registered vs unregistered persons (Q5 pass rate 60%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6",
+      "marks": 17,
+      "what_was_tested": "Third Schedule, flight to Lahore not zero-rated, no further tax on end consumers (Q6 pass rate 67%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6",
+      "marks": 15,
+      "what_was_tested": "Cottage industry further tax, exports (Q6 pass rate 73%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6",
+      "marks": 20,
+      "what_was_tested": "Detergent at retail price, imported shampoo retail price (Q6 pass rate 42%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(b)",
+      "marks": 5,
+      "what_was_tested": "Joint and several liability; Third Schedule supply to unregistered person (Q6 pass rate 27%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2019",
+      "question_no": "Q6(b)",
+      "marks": null,
+      "what_was_tested": "De-registration when supplies become exempt (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Sales Tax Act, 1990 - amended up to 30 June 2026 (includes Finance Act 2026)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2022/CAF-2-TAX-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Schedule item lists are excluded from the syllabus and were not opened; examples of goods are illustrative.",
+    "The 130% of customs value used in the Spring 2026 marking for imported Third Schedule goods is quoted from the examiners' comments; its basis was not checked.",
+    "Exclusions from further tax (end consumers, government) depend on notifications that were not opened.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

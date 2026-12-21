@@ -1,0 +1,512 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T09",
+  "order": 9,
+  "section": "B",
+  "title": "IT architecture: hardware, software and networks",
+  "standards": [
+    "Syllabus B.1"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "B.1 (P2/T2): Describe the fundamental architecture of IT systems within an organization, including hardware, software, and networks"
+  ],
+  "summary": "This chapter covers the layers and models of IT architecture, hardware components, system and application software, network types and components, monolithic and modular system design, and evaluating an organisation's architecture.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "IT architecture and its layers",
+      "content": "The syllabus asks students to **describe the fundamental architecture of IT systems within an organization, including hardware, software, and networks** (B.1).\n\n**IT architecture** is the overall design of an organisation's technology: the **hardware, software, networks, data and people** that work together to capture, process, store and communicate information, and how they are arranged and connected.\n\n**Layers of an organisation's IT architecture**\n\n| Layer | Examples |\n|---|---|\n| **Hardware / infrastructure** | Servers, PCs, mobile devices, storage, network equipment, data centres |\n| **System software** | Operating systems, virtualisation, database management systems, utilities |\n| **Application software** | ERP, accounting, payroll, CRM, email, office tools |\n| **Data** | Databases, warehouses, files |\n| **Networks and communication** | LANs, WANs, internet links, wireless, VPNs |\n| **People and processes** | IT staff, users, policies and procedures |\n\n**Architecture models**\n\n- **Centralised:** processing on a central computer or data centre; easier control, single point of failure.\n- **Decentralised / distributed:** processing spread across locations; resilient and responsive but harder to control.\n- **Client-server:** clients (PCs, apps) request services from servers (database, application, web servers).\n- **Multi-tier (three-tier):** presentation layer (user interface), application (business logic) and data layers separated, improving scalability and security.\n- **Cloud-based:** infrastructure or applications provided by external providers over the internet (chapter 14).\n\n**Why architecture matters.** A well-designed architecture supports business strategy, scalability, security, availability and cost control. Poor architecture (for example, an ageing monolithic system on outdated hardware) creates risk and slows change.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Hardware components",
+      "content": "**Hardware** is the physical equipment of an IT system.\n\n**Processing and memory**\n\n- **Central processing unit (CPU):** executes instructions; speed and number of cores affect performance.\n- **Memory (RAM):** temporary, fast working storage for running programs and data.\n- **Graphics processing units (GPUs):** parallel processors used for graphics and increasingly for AI workloads.\n\n**Storage devices**\n\n- **Hard disk drives (HDD):** high capacity, lower cost, slower.\n- **Solid-state drives (SSD):** faster, more durable, higher cost per gigabyte.\n- **Storage arrays, NAS and SAN** for shared enterprise storage (chapter 3).\n\n**Input and output devices**\n\n- input: keyboards, scanners, barcode readers, sensors, cameras, biometric readers;\n- output: monitors, printers, speakers, actuators.\n\n**Servers and end-user devices**\n\n- **Servers:** powerful computers providing services such as databases, applications, email, file storage and web hosting; often rack-mounted in data centres.\n- **End-user devices:** desktops, laptops, tablets and smartphones.\n- **Specialised devices:** point-of-sale terminals, ATMs, IoT sensors.\n\n**Data centre infrastructure**\n\n- racks, power supplies, **uninterruptible power supplies (UPS)** and generators;\n- cooling and fire suppression;\n- physical security (access control, CCTV).\n\n**Example.** A hospital group's head office data centre contains application and database servers, a SAN for patient records, UPS units, generators and air conditioning; branches use PCs, barcode scanners and printers connected over the network.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Software: system software and application software",
+      "content": "**System software** manages hardware and provides a platform for other software.\n\n- **Operating system (OS):** e.g. Windows, Linux, macOS, Android. Acts as the **interface between hardware and application software**; manages memory, processes, files, devices and security.\n- **Utility software:** antivirus, backup, compression, disk management.\n- **Device drivers:** let the OS communicate with hardware.\n- **Virtualisation software (hypervisors):** run several virtual machines on one physical server.\n- **Database management systems** and middleware are often grouped with system software.\n\n**Application software** performs specific tasks for users and the business.\n\n- **Enterprise applications:** ERP, CRM, supply chain, hospital or banking systems.\n- **Functional applications:** accounting, payroll, inventory.\n- **Productivity tools:** word processing, spreadsheets, email.\n- **Bespoke (custom-built)** versus **off-the-shelf** packages.\n\n**Relationship.** Applications run **on top of** the operating system, which runs on the hardware. A failure or weakness at a lower layer affects everything above it.\n\n**Spring 2026 Q4(a)** (4 marks, 18% pass for Q4): a hospital group's integrated application ran on application and database servers using Linux. Students had to identify the system and application software and explain their roles. The examiners noted that students **wrongly classified Linux as application software** and the hospital application as operating software. They also failed to state that the OS acts as the **interface between hardware and application software**.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Networks: types and components",
+      "content": "A **network** links devices so they can share data, applications and resources.\n\n**Types of network**\n\n| Network | Scope | Example |\n|---|---|---|\n| **LAN (local area network)** | One building or site | Office PCs and printers |\n| **WAN (wide area network)** | Across cities or countries | Linking a bank's branches to head office |\n| **MAN (metropolitan area network)** | A city | Campus networks across a city |\n| **WLAN (wireless LAN)** | Wireless within a site | Office Wi-Fi |\n| **VPN (virtual private network)** | Secure tunnel over public internet | Remote staff accessing systems |\n| **Intranet / extranet** | Private networks for staff / for partners | Internal portal; supplier portal |\n\n**Network components**\n\n- **Routers:** connect networks and direct traffic between them (e.g. to the internet).\n- **Switches:** connect devices within a LAN and forward data to the right device.\n- **Firewalls:** filter traffic according to security rules.\n- **Wireless access points.**\n- **Cabling** (copper, fibre optic) and wireless links.\n- **Network interface cards** in devices.\n- **Load balancers:** spread traffic across servers.\n\n**Network topologies:** star (devices connect to a central switch; most common), bus, ring and mesh (multiple paths, highly resilient).\n\n**Protocols** such as **TCP/IP** define how data are addressed and transmitted.\n\n**Example.** A retail chain connects store LANs to a head-office data centre via a WAN, with a backup 4G link; staff working from home use a VPN; firewalls protect the boundary between the internal network and the internet.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Monolithic and modular system architecture",
+      "content": "**Monolithic architecture**\n\n- The application is built as **one tightly integrated unit**: user interface, business logic and data access are combined.\n- Changing one part may require testing and redeploying the **whole system**.\n- Advantages: simple to develop at first and fast internal communication.\n- Disadvantages: **changes and upgrades are complex** and can cause **unexpected issues** elsewhere; hard to scale individual functions; a fault in one part can bring down everything.\n\n**Modular architecture**\n\n- The system is divided into **separate modules** (for example patient registration, billing, pharmacy, reporting), each performing a defined function.\n- **Each module operates independently** through defined interfaces, so **changes in one module have minimal impact** on the others.\n- **Microservices** take this further: small, independently deployable services communicating through APIs.\n\n**Advantages of modular design**\n\n1. **Easier maintenance and updates** without significant downtime or disruption.\n2. **Flexibility:** add, replace or upgrade modules as needs change.\n3. **Scalability:** scale only the busy modules.\n4. **Fault isolation:** a fault in one module is less likely to stop the whole system.\n5. **Parallel development** by different teams.\n6. **Reusability** of modules.\n\n**Spring 2026 Q4(b)** (4 marks): explain modular design with reference to the latest version of a hospital application and give two advantages. The examiners noted that students missed the key point that **each component operates independently**, so changes in one module have minimal impact, making the system easier to maintain without downtime.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Evaluating an organisation's IT architecture",
+      "content": "When reviewing an IT architecture, consider:\n\n1. **Alignment with business needs:** does the architecture support current operations and growth?\n2. **Age and support:** are hardware and software still supported by vendors? Outdated versions may lack security patches.\n3. **Scalability:** can it handle more users, branches and data?\n4. **Availability and resilience:** are there single points of failure? Are backups, redundancy and failover in place?\n5. **Security:** access controls, network segmentation, encryption, monitoring.\n6. **Integration:** do systems share data smoothly or rely on manual re-entry?\n7. **Skills:** does the organisation have staff able to run and recover the systems?\n8. **Cost:** total cost of ownership, including maintenance and energy.\n\n**Applying to a scenario (based on the Spring 2026 hospital case):**\n\n| Weakness | Risk | Improvement |\n|---|---|---|\n| Old monolithic application, three versions behind | Complex changes, unsupported software | Upgrade to modular version with suitable hardware |\n| Backup server updated monthly | Large data loss | Real-time or frequent replication |\n| Manual restoration requiring specialist staff | Long downtime | Automated failover, documented procedures, cross-training |\n| Single primary server | Single point of failure | Redundant servers and clustering |\n\n**Answer tip.** Link each recommendation to a specific weakness in the scenario. Examiners have repeatedly criticised generic lists that are not tied to the facts.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "IT architecture",
+      "definition": "The overall design of an organisation's hardware, software, networks and data."
+    },
+    {
+      "term": "Operating system",
+      "definition": "System software managing hardware and acting as the interface to applications."
+    },
+    {
+      "term": "Application software",
+      "definition": "Software performing specific business or user tasks."
+    },
+    {
+      "term": "Server",
+      "definition": "A computer providing services such as databases or applications to clients."
+    },
+    {
+      "term": "LAN",
+      "definition": "A network within one building or site."
+    },
+    {
+      "term": "WAN",
+      "definition": "A network linking sites across cities or countries."
+    },
+    {
+      "term": "Firewall",
+      "definition": "A device or software filtering network traffic using security rules."
+    },
+    {
+      "term": "Monolithic architecture",
+      "definition": "A tightly integrated single-unit application."
+    },
+    {
+      "term": "Modular architecture",
+      "definition": "A system divided into independent modules with defined interfaces."
+    },
+    {
+      "term": "Client-server",
+      "definition": "Model where clients request services from servers."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Software layers",
+      "content": "Hardware → Operating system (system software) → Application software",
+      "when_to_use": "Classifying software."
+    },
+    {
+      "name": "Network types",
+      "content": "LAN (site), WAN (wide area), WLAN (wireless), VPN (secure tunnel)",
+      "when_to_use": "Describing networks."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each item as system or application software: (a) Linux; (b) a payroll package; (c) antivirus software; (d) the company's ERP system; (e) a printer driver.",
+      "solution_steps": [
+        "(a) Linux is an operating system: system software.",
+        "(b) Payroll performs a business task: application software.",
+        "(c) Antivirus is a utility: system software.",
+        "(d) ERP supports business processes: application software.",
+        "(e) A driver lets the OS control hardware: system software."
+      ],
+      "final_answer": "System: (a), (c), (e); application: (b), (d).",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A textile company has a head office in Faisalabad, a factory nearby and 20 retail outlets nationwide. Describe the network architecture it needs.",
+      "solution_steps": [
+        "Each site needs a LAN connecting PCs, point-of-sale terminals and printers through switches, with Wi-Fi access points where needed.",
+        "A WAN (leased lines or secure internet links) connects outlets and the factory to the head office data centre.",
+        "Routers connect each LAN to the WAN and the internet; firewalls protect each boundary.",
+        "Remote staff and managers use a VPN to access systems securely.",
+        "Backup links (e.g. 4G) at outlets maintain sales processing if the main link fails."
+      ],
+      "final_answer": "Site LANs linked by a WAN, with routers, firewalls, VPN for remote access and backup links.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A bank runs a 12-year-old monolithic core banking application. Every change takes months of testing, and an error in the loan screens last year stopped deposits processing too. Explain the problems of the monolithic design and how a modular design would help.",
+      "solution_steps": [
+        "In a monolithic design all functions are tightly integrated, so a change to one area (loans) requires testing and redeploying the whole system, causing long delays.",
+        "A fault in one part can affect unrelated functions, as when the loan screen error stopped deposits.",
+        "It is hard to scale individual services such as mobile banking without scaling everything.",
+        "A modular design separates loans, deposits, payments and reporting into independent modules with defined interfaces.",
+        "Changes in one module have minimal impact on others, faults are isolated, busy modules can be scaled separately and updates can be made with less downtime."
+      ],
+      "final_answer": "Monolithic design causes slow change and spreading faults; modular design isolates changes and faults and eases scaling.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Classifying the operating system as application software.",
+      "correct_way": "The OS is system software."
+    },
+    {
+      "mistake": "Omitting the OS's role as interface between hardware and applications.",
+      "correct_way": "State this role explicitly."
+    },
+    {
+      "mistake": "Describing modular design without independence of modules.",
+      "correct_way": "Stress that modules operate independently."
+    },
+    {
+      "mistake": "Confusing routers and switches.",
+      "correct_way": "Routers connect networks; switches connect devices within a LAN."
+    },
+    {
+      "mistake": "Giving generic architecture improvements.",
+      "correct_way": "Link each to a weakness in the scenario."
+    },
+    {
+      "mistake": "Treating a backup server as full resilience.",
+      "correct_way": "Resilience also needs replication and failover."
+    }
+  ],
+  "exam_tips": [
+    "Name each software item and its category before explaining its role.",
+    "Use the layers model to structure architecture answers.",
+    "Give two clear advantages when asked about modular design.",
+    "Tie recommendations to scenario facts."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Linux is an example of:",
+      "options": [
+        "Application software",
+        "System software",
+        "A database",
+        "A network"
+      ],
+      "answer": 1,
+      "explanation": "Operating system.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A network within one office building is a:",
+      "options": [
+        "LAN",
+        "WAN",
+        "MAN",
+        "VPN"
+      ],
+      "answer": 0,
+      "explanation": "LAN.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Fast, temporary working storage for running programs is:",
+      "options": [
+        "Hard disk",
+        "Tape",
+        "RAM",
+        "SSD archive"
+      ],
+      "answer": 2,
+      "explanation": "RAM.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A device filtering traffic based on security rules is a:",
+      "options": [
+        "Switch",
+        "Printer",
+        "Scanner",
+        "Firewall"
+      ],
+      "answer": 3,
+      "explanation": "Firewall.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "The operating system's main role is to:",
+      "options": [
+        "Prepare monthly payroll",
+        "Link hardware and applications",
+        "Replace all databases",
+        "Design company networks"
+      ],
+      "answer": 1,
+      "explanation": "Interface role.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "In modular architecture, changes in one module:",
+      "options": [
+        "Have minimal impact on others",
+        "Always stop the system",
+        "Require full redeployment",
+        "Are impossible"
+      ],
+      "answer": 0,
+      "explanation": "Modules are independent.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Remote staff securely accessing office systems over the internet use a:",
+      "options": [
+        "LAN",
+        "Switch",
+        "VPN",
+        "Printer server"
+      ],
+      "answer": 2,
+      "explanation": "VPN.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Separating presentation, business logic and data layers is:",
+      "options": [
+        "Monolithic design",
+        "Peer-to-peer",
+        "Mainframe batch",
+        "Three-tier architecture"
+      ],
+      "answer": 3,
+      "explanation": "Multi-tier.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A disadvantage of monolithic systems is that:",
+      "options": [
+        "They have no interfaces",
+        "Upgrades are complex and risky",
+        "They cannot store data",
+        "They need no testing"
+      ],
+      "answer": 1,
+      "explanation": "Tight integration.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Directing traffic between different networks is the role of a:",
+      "options": [
+        "Router",
+        "Switch",
+        "Monitor",
+        "Hypervisor"
+      ],
+      "answer": 0,
+      "explanation": "Router.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Software running several virtual machines on one server is a:",
+      "options": [
+        "Driver",
+        "Compiler",
+        "Hypervisor",
+        "Spreadsheet"
+      ],
+      "answer": 2,
+      "explanation": "Virtualisation.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Vendor support ending for an old application mainly creates the risk of:",
+      "options": [
+        "Too many updates",
+        "Faster processing",
+        "Lower costs",
+        "Unpatched security weaknesses"
+      ],
+      "answer": 3,
+      "explanation": "No security patches.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Distinguish system software from application software, giving two examples of each.",
+      "model_answer": "1. **System software** manages hardware and provides a platform; the OS is the **interface between hardware and applications**.\n2. Examples: operating systems (Windows, Linux) and utilities (antivirus, backup).\n3. **Application software** performs specific business or user tasks and runs on top of the OS.\n4. Examples: ERP and payroll systems.",
+      "marking_points": [
+        {
+          "point": "System definition",
+          "marks": 1
+        },
+        {
+          "point": "System examples",
+          "marks": 1
+        },
+        {
+          "point": "Application definition",
+          "marks": 1
+        },
+        {
+          "point": "Application examples",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Explain modular system design and state two advantages.",
+      "model_answer": "1. A modular system is divided into **separate modules**, each performing a defined function.\n2. Each module **operates independently** through defined interfaces, so changes in one have minimal impact on others.\n3. Advantage: **easier maintenance and upgrades** with less downtime.\n4. Advantage: **scalability and fault isolation**, scaling or fixing one module without affecting the rest.",
+      "marking_points": [
+        {
+          "point": "Concept",
+          "marks": 1
+        },
+        {
+          "point": "Independence",
+          "marks": 1
+        },
+        {
+          "point": "Advantage 1",
+          "marks": 1
+        },
+        {
+          "point": "Advantage 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Describe four types of network and four network components used in an organisation.",
+      "model_answer": "1. **LAN:** connects devices within one site.\n2. **WAN:** links sites across cities or countries.\n3. **WLAN** (wireless LAN) and **VPN** (secure tunnel for remote access).\n4. **Routers** connect networks and direct traffic; **switches** connect devices within a LAN.\n5. **Firewalls** filter traffic using security rules.\n6. **Wireless access points** and **load balancers** support connectivity and spread traffic across servers.",
+      "marking_points": [
+        {
+          "point": "LAN",
+          "marks": 1
+        },
+        {
+          "point": "WAN",
+          "marks": 1
+        },
+        {
+          "point": "WLAN/VPN",
+          "marks": 1
+        },
+        {
+          "point": "Routers/switches",
+          "marks": 1
+        },
+        {
+          "point": "Firewalls",
+          "marks": 1
+        },
+        {
+          "point": "Other components",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What is meant by IT architecture?",
+    "Is an operating system application software?",
+    "What does an operating system do?",
+    "What is the difference between a LAN and a WAN?",
+    "What do routers, switches and firewalls do?",
+    "What is the difference between monolithic and modular systems?",
+    "Why is modular design easier to maintain?",
+    "How should I evaluate an organisation's IT architecture?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(a)",
+      "marks": 4,
+      "what_was_tested": "System software and application software in a hospital's IT environment and their roles (Q4 pass rate 18%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(b)",
+      "marks": 4,
+      "what_was_tested": "Modular system design and two advantages",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The evaluation table in S6 is my own analysis of the Spring 2026 Q4 scenario, informed by the examiners' comments; it is not ICAP's suggested answer.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

@@ -1,0 +1,837 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T07",
+  "order": 7,
+  "section": "B",
+  "title": "Income taxes: current and deferred tax",
+  "standards": [
+    "IAS 12"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B.1 (P2/T2): Apply the principles and concepts for recognition, measurement and disclosure of current tax and deferred tax asset and liability (excluding business combinations)"
+  ],
+  "summary": "This chapter covers IAS 12: current tax, tax bases and temporary differences, recognition of deferred tax liabilities and assets (including unused losses), measurement and rate changes, recognition in profit or loss or OCI, the taxation note and tax rate reconciliation, and combined items (leases, financial instruments, investment property, rent and development costs). It is tested in almost every session for 10-18 marks. Tax rules and rates are taken from each question; no Pakistani tax statute is applied.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Current tax",
+      "content": "IAS 12 *Income Taxes* covers **current tax** and **deferred tax**. The syllabus asks for recognition, measurement and disclosure of current and deferred tax assets and liabilities, **excluding business combinations** (B.1).\n\n**Current tax** is the income tax payable (or recoverable) on the **taxable profit (tax loss)** for the period.\n\n**Computing taxable profit from accounting profit**\n\n| | Rs. |\n|---|---|\n| Accounting profit before tax | X |\n| + Expenses not deductible (for example penalties, some entertainment) | X |\n| − Income not taxable (exempt income, fair value gains not taxed) | (X) |\n| + Accounting depreciation − tax depreciation | ± X |\n| + Provisions charged − amounts paid (where tax relief is on payment) | ± X |\n| − Income accrued but taxable on receipt (+ amounts received) | ± X |\n| **Taxable profit** | **X** |\n| Current tax = taxable profit × current rate | X |\n\n**Recognition**\n\n- Current tax for current and prior periods is a **liability** to the extent unpaid, and an **asset** if overpaid.\n- **Prior-year adjustments** (under- or over-provision from last year) go into this year's current tax expense and are shown separately in the tax note.\n- Current tax is recognised in **profit or loss**, unless it relates to items in OCI or equity.\n\n**Measurement:** use the rates and laws **enacted or substantively enacted** by the reporting date.\n\n**Note on tax law:** CAF 6 questions give the tax rules and rates to apply (for example, rental income taxable on receipt, development costs deductible when paid, a special rate on certain income). This chapter does not apply the Income Tax Ordinance, 2001 directly; follow the rules given in each question.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Tax base and temporary differences",
+      "content": "**Deferred tax** arises from **temporary differences**: differences between the **carrying amount** of an asset or liability and its **tax base**.\n\n**Tax base**\n\n- **Asset:** the amount that will be **deductible** for tax against future taxable economic benefits when the carrying amount is recovered. If the benefits are not taxable, the tax base equals the carrying amount.\n- **Liability:** carrying amount **less** any amount that will be **deductible** for tax in future. For **income received in advance**, it is carrying amount less revenue that will not be taxed in future.\n\n**Two kinds of temporary difference**\n\n| Situation | Type | Deferred tax |\n|---|---|---|\n| Asset carrying amount > tax base | **Taxable** | Liability (DTL) |\n| Asset carrying amount < tax base | Deductible | Asset (DTA) |\n| Liability carrying amount > tax base | **Deductible** | Asset (DTA) |\n| Liability carrying amount < tax base | Taxable | Liability (DTL) |\n\n**Common examples**\n\n| Item | Temporary difference |\n|---|---|\n| Tax depreciation faster than accounting depreciation | Taxable (DTL) |\n| Upward revaluation of PPE, not taxed until sale | Taxable (DTL), charged to **OCI** |\n| Warranty or other provision deductible when paid | Deductible (DTA) |\n| Interest or rent receivable, taxable on receipt | Taxable (DTL) |\n| Income received in advance, taxed on receipt | Deductible (DTA) |\n| Development costs capitalised, deducted when paid | Taxable on the asset; an unpaid liability for them is deductible |\n| Unused tax losses and credits | Deductible (DTA, if recoverable) |\n\n**Autumn 2023 Q1 (10 marks):** students used the wrong **tax base** for investment property (Rs. 610 million instead of Rs. 450 million) and assumed the tax base of penalties was nil, when it was Rs. 42 million. A penalty that will never be deductible has a tax base equal to its carrying amount, so there is no temporary difference.",
+      "source_ids": [
+        "R2",
+        "R14"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Recognising deferred tax liabilities and assets",
+      "content": "**Deferred tax liabilities** are recognised for **all taxable temporary differences**, except:\n\n- the initial recognition of **goodwill**;\n- the initial recognition of an asset or liability in a transaction that is not a business combination and affects neither accounting nor taxable profit (and does not give rise to equal taxable and deductible differences); and\n- certain investments in subsidiaries and associates where the investor controls the timing of reversal (outside the CAF 6 outcome).\n\n**Deferred tax assets** are recognised for deductible temporary differences, **unused tax losses** and **unused tax credits** only **to the extent that it is probable** that taxable profit will be available to use them.\n\n**Evidence of future taxable profit**\n\n- Taxable temporary differences that will reverse in the same periods (an existing DTL).\n- Forecast taxable profits, judged with caution when there is a history of recent losses.\n- Tax planning opportunities.\n\n**Unused tax losses.** If management expects to use only part of the losses, recognise a DTA only on that part. **Spring 2026 Q9:** students recognised deferred tax on the whole loss of **Rs. 351 million**, although management expected **Rs. 79 million** not to be used.\n\n**Review.** The carrying amount of a DTA is **reviewed** at each reporting date and reduced if recovery is no longer probable. Unrecognised DTAs are reassessed and recognised if recovery becomes probable.\n\n**Autumn 2025 Q4:** students treated deferred tax on a **government grant** as an asset. The examiners said it gave rise to a **liability**, because it created taxable temporary differences in future periods.",
+      "source_ids": [
+        "R2",
+        "R24"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Measurement and changes in tax rates",
+      "content": "**Measurement rules**\n\n- Deferred tax is measured at the rates expected to apply **when the asset is realised or the liability settled**, based on rates **enacted or substantively enacted** by the reporting date.\n- It reflects the **manner of recovery** expected (for example, a special rate for income of a particular type).\n- Deferred tax is **not discounted**.\n\n**Change in tax rate**\n\n1. Measure the **closing** temporary differences at the **new rate** if it is enacted or substantively enacted and applies to the periods of reversal.\n2. The effect of remeasuring the **opening** deferred tax balance goes to profit or loss, unless the balance relates to items in OCI or equity, in which case it goes there.\n3. In the tax rate reconciliation, show the rate change effect as a **separate line**.\n\n**Spring 2026 Q9:** a rate of **25%** was substantively enacted before the year end and effective from 1 January 2026. Deferred tax at 31 December 2025 had to be measured at 25%, not 30%.\n\n**Autumn 2026 Q2:** the rate fell from 30% to 27%. The revised rate applied to current tax and closing deferred tax. Remeasuring the opening deferred tax gave a benefit of **Rs. 2.40 million**, which had to be shown separately in the reconciliation.\n\n**Different rates for different items.** Autumn 2025 Q4 used a special rate of **20%** for unearned commission and the normal rate of **30%** for other differences. Students applied 28% to the rest, a rate the question did not give. Read which rate applies to which item.\n\n**Spring 2025 Q8:** the rate-change effect was applied to Rs. 79 million (net opening DTL) instead of the PPE difference of Rs. 84 million, because a tax credit in the opening balance was not affected by the rate.",
+      "source_ids": [
+        "R2",
+        "R26",
+        "R24"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Where deferred tax is recognised: profit or loss, OCI or equity",
+      "content": "Deferred tax follows the item that created it.\n\n| Item | Deferred tax recognised in |\n|---|---|\n| Accelerated tax depreciation, provisions, accruals | Profit or loss |\n| **Revaluation surplus on PPE** (IAS 16) | **OCI**, reducing the surplus |\n| Fair value changes on **FVOCI** investments | OCI |\n| Fair value gains on **FVTPL** investments and investment property (fair value model) | Profit or loss |\n| Correction of errors or retrospective policy changes | Opening retained earnings |\n\n**Autumn 2026 Q2:** students omitted deferred tax on a land revaluation because the gain was taxable only on disposal. That is exactly why a taxable temporary difference exists. When recognised, it was sometimes charged to profit or loss instead of **OCI**. The required DTL was **Rs. 16.20 million**.\n\n**Spring 2023 Q9 and Autumn 2025 Q4:** students did not split deferred tax between profit or loss and OCI. Autumn 2025: deferred tax on the revaluation was calculated **separately**, although the PPE carrying amount already included the surplus. The total DTL on PPE was then split into the P/L part (depreciation differences) and the OCI part (revaluation).\n\n**Journal entries**\n\n- Increase in DTL from depreciation differences: Dr Deferred tax expense (P/L); Cr Deferred tax liability.\n- DTL on revaluation: Dr OCI (revaluation surplus); Cr Deferred tax liability.\n\n**Autumn 2024 Q4 (4 marks):** students had to state whether the deferred tax on financial assets went to profit or loss or outside profit or loss. **55%** scored nothing, and most did not answer that part at all.",
+      "source_ids": [
+        "R2",
+        "R26",
+        "R12"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "The taxation note and tax rate reconciliation",
+      "content": "**Taxation note (profit or loss)**\n\n| | Rs. |\n|---|---|\n| Current tax – for the year | X |\n| Current tax – prior years | X |\n| Deferred tax – origination and reversal of temporary differences | X |\n| Deferred tax – effect of change in tax rate | X |\n| **Tax expense** | **X** |\n\n**Tax rate reconciliation (numerical)**\n\n| | Rs. |\n|---|---|\n| Accounting profit × applicable rate | X |\n| Tax effect of non-deductible expenses | + X |\n| Tax effect of exempt income | − X |\n| Income taxed at a different (lower or higher) rate | ± X |\n| Tax losses for which no DTA is recognised | + X |\n| Effect of change in tax rate on deferred tax | ± X |\n| Prior year tax | ± X |\n| **Tax expense** | **X** |\n\nThe reconciliation can also be shown as rates (percentages). It explains why the effective rate differs from the applicable rate.\n\n**Other disclosures:** deferred tax balances by type of temporary difference and their movement; the amount of deductible differences and losses for which **no** DTA is recognised; tax relating to OCI items.\n\n**Examiners' comments**\n\n- **Spring 2024 Q7:** the reconciliation left out tax losses with no DTA and prior-year tax; exempt interest was computed on the wrong amount.\n- **Autumn 2022 Q9:** the rate-change effect was shown as a deduction instead of an addition; a fair value gain was not excluded from deferred tax charged to profit or loss.\n- **Spring 2022 Q7:** a revaluation loss taken to the revaluation surplus was not excluded from deferred tax in profit or loss.\n\n**Presentation:** DTA and DTL are offset only if there is a legal right of set-off and they relate to the same tax authority. Deferred tax is **non-current**.",
+      "source_ids": [
+        "R2",
+        "R16",
+        "R10"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Special items: leases, financial instruments, contracts and development costs",
+      "content": "Recent papers combine IAS 12 with other standards.\n\n**Leases (lessee).** If tax relief is given on lease **payments**, the right-of-use asset (tax base nil) gives a **taxable** difference and the lease liability (tax base nil) gives a **deductible** difference. **Spring 2025 Q8:** students left **initial direct costs** out of the right-of-use asset because of the tax rules. The accounting carrying amount includes them, whatever the tax treatment. Guaranteed residual values were also handled wrongly.\n\n**Customer contract with a financing component.** Revenue and interest under IFRS 15 may differ from the amount taxed, so a receivable or contract balance can have a temporary difference. Spring 2025 Q8: students did not spot this.\n\n**Bonds and other financial assets.** The carrying amount at amortised cost or fair value is compared with the tax base (often cost, with income taxed on receipt). Autumn 2024 Q4 and Spring 2025 Q8 tested this.\n\n**Investment property under the fair value model.** A fair value gain is in accounting profit but not taxable now, so it is **deducted** in computing taxable profit and creates a DTL. **Spring 2026 Q9:** students also left out **tax depreciation** on investment property.\n\n**Rental income taxable on receipt.** Rent receivable has a tax base of nil, a taxable difference. Spring 2026 Q9: no rent was received in the first year, so all accounting rent income was deducted in the tax computation.\n\n**Development costs deductible on payment.** The capitalised asset has a tax base of nil (taxable difference), and an **unpaid** liability for development costs has a tax base of nil (deductible difference). Spring 2026 Q9: students missed both.",
+      "source_ids": [
+        "R2",
+        "R20",
+        "R24"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Current tax",
+      "definition": "Income tax payable or recoverable on the taxable profit or loss of the period."
+    },
+    {
+      "term": "Deferred tax",
+      "definition": "Tax payable or recoverable in future periods on temporary differences, unused losses and unused credits."
+    },
+    {
+      "term": "Tax base",
+      "definition": "The amount attributed to an asset or liability for tax purposes."
+    },
+    {
+      "term": "Temporary difference",
+      "definition": "A difference between the carrying amount of an asset or liability and its tax base."
+    },
+    {
+      "term": "Taxable temporary difference",
+      "definition": "A temporary difference that will increase taxable profit in future; gives a deferred tax liability."
+    },
+    {
+      "term": "Deductible temporary difference",
+      "definition": "A temporary difference that will reduce taxable profit in future; gives a deferred tax asset."
+    },
+    {
+      "term": "Substantively enacted",
+      "definition": "A tax rate or law whose enactment is virtually complete by the reporting date."
+    },
+    {
+      "term": "Tax rate reconciliation",
+      "definition": "A note explaining the relationship between tax expense and accounting profit multiplied by the applicable rate."
+    },
+    {
+      "term": "Unused tax losses",
+      "definition": "Tax losses carried forward; recognised as a deferred tax asset only to the extent probable of recovery."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Temporary difference and deferred tax",
+      "content": "Asset: carrying amount − tax base > 0 → DTL; < 0 → DTA\nLiability: carrying amount − tax base > 0 → DTA; < 0 → DTL\nDeferred tax = temporary difference × rate expected at reversal",
+      "when_to_use": "Every deferred tax computation."
+    },
+    {
+      "name": "Deferred tax charge",
+      "content": "Closing net DTL (at new rate) − opening net DTL = total movement\nSplit: P/L part and OCI part (revaluations, FVOCI)",
+      "when_to_use": "Taxation note."
+    },
+    {
+      "name": "Rate change effect",
+      "content": "Opening temporary differences × (new rate − old rate)",
+      "when_to_use": "Reconciliation line."
+    },
+    {
+      "name": "Reconciliation",
+      "content": "PBT × rate\n± non-deductible / exempt items × rate\n± items at different rates\n+ losses with no DTA\n± rate change on deferred tax\n± prior year\n= tax expense",
+      "when_to_use": "Taxation note."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "At 31 December 2026, Ghazi Limited has: plant with a carrying amount of Rs. 800 million and a tax written-down value of Rs. 560 million; a warranty provision of Rs. 50 million (tax relief when paid); and penalties payable of Rs. 6 million (never deductible). The tax rate is 30%.\nCalculate the deferred tax balances.",
+      "solution_steps": [
+        "Plant: carrying 800 − tax base 560 = 240 taxable → DTL 240 × 30% = 72.",
+        "Warranty provision: liability carrying 50, tax base 50 − 50 = 0 → deductible 50 → DTA 15.",
+        "Penalties: never deductible, so tax base = carrying amount 6 → no temporary difference.",
+        "Net deferred tax liability = 72 − 15 = Rs. 57 million (offset if same authority and legal right).",
+        "Second check: net temporary difference (240 − 50) × 30% = 57 ✓."
+      ],
+      "final_answer": "DTL Rs. 72 million on plant, DTA Rs. 15 million on the warranty provision, net DTL Rs. 57 million; no deferred tax on penalties.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Haris Limited, year ended 31 December 2026: profit before tax Rs. 400 million, including non-deductible penalties of Rs. 20 million and exempt income of Rs. 30 million. Accounting depreciation Rs. 60 million; tax depreciation Rs. 90 million. Warranty provision: opening Rs. 40 million, charge Rs. 35 million, paid Rs. 20 million, closing Rs. 55 million (relief on payment). Opening taxable difference on PPE: Rs. 200 million. Current tax rate 30%. During 2026 a rate of 28% was enacted for 2027 onwards, when all differences will reverse.\nPrepare the taxation note, the tax rate reconciliation and the journal entries.",
+      "solution_steps": [
+        "Taxable profit = 400 + 20 − 30 + 60 − 90 + (35 − 20) = 375. Current tax = 375 × 30% = 112.5.",
+        "Opening net DTL = 200 × 30% − 40 × 30% = 60 − 12 = 48.",
+        "Closing PPE difference = 200 + (90 − 60) = 230. Closing net DTL = 230 × 28% − 55 × 28% = 64.4 − 15.4 = 49.0.",
+        "Deferred tax expense = 49.0 − 48.0 = 1.0. Tax expense = 112.5 + 1.0 = 113.5.",
+        "Note: current tax 112.5; deferred tax – temporary differences (15 × 28% = 4.2); deferred tax – rate change (160 × −2% = −3.2); total 113.5.",
+        "Reconciliation: 400 × 30% = 120.0; non-deductible 20 × 30% = +6.0; exempt −30 × 30% = −9.0; rate change on opening differences 160 × (28% − 30%) = −3.2; current-year differences measured at 28% not 30%: 15 × −2% = −0.3; total 113.5.",
+        "Journals: Dr Current tax expense 112.5; Cr Tax payable 112.5. Dr Deferred tax expense 1.0; Cr Deferred tax liability 1.0.",
+        "Second check: 120 + 6 − 9 − 3.2 − 0.3 = 113.5 ✓; 4.2 − 3.2 = 1.0 ✓."
+      ],
+      "final_answer": "Tax expense Rs. 113.5 million (current Rs. 112.5m, deferred Rs. 1.0m, including a Rs. 3.2m benefit from the rate change); closing net DTL Rs. 49 million.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Jamil Limited began operations in 2026. At 31 December 2026 (tax rate 25%, enacted):\n(i) Land revalued to Rs. 500 million during 2026; cost (tax base) Rs. 380 million; gain taxable only on sale.\n(ii) Investment property at fair value Rs. 260 million; tax base Rs. 200 million.\n(iii) Rent receivable Rs. 18 million, taxable on receipt.\n(iv) Development costs capitalised Rs. 90 million, amortised Rs. 10 million; tax relief when paid; Rs. 70 million paid and Rs. 20 million still payable.\n(v) Unused tax losses Rs. 300 million, of which management expects to use Rs. 220 million.\nCalculate the deferred tax balances, the amounts in profit or loss and OCI, and give the journal entry.",
+      "solution_steps": [
+        "(i) Land: 500 − 380 = 120 taxable → DTL 30, to OCI (revaluation).",
+        "(ii) Investment property: 260 − 200 = 60 taxable → DTL 15, to P/L.",
+        "(iii) Rent receivable: tax base 0 → 18 taxable → DTL 4.5, P/L.",
+        "(iv) Development asset: carrying 80, tax base 0 (relief is through payments) → 80 taxable → DTL 20. Payable for development: carrying 20, tax base 0 → 20 deductible → DTA 5. Both P/L.",
+        "(v) Losses: DTA only on the probable part: 220 × 25% = 55, P/L.",
+        "Total DTL = 30 + 15 + 4.5 + 20 = 69.5; total DTA = 5 + 55 = 60; net DTL = 9.5.",
+        "Opening balances are nil. OCI: deferred tax expense 30. P/L: (15 + 4.5 + 20) − (5 + 55) = −20.5, a deferred tax income.",
+        "Journal: Dr OCI (revaluation surplus) 30; Cr Deferred tax income (P/L) 20.5; Cr Deferred tax liability (net) 9.5.",
+        "Second check: 30 − 20.5 = 9.5 ✓; unrecognised losses 80 are disclosed."
+      ],
+      "final_answer": "Net DTL Rs. 9.5 million: Rs. 30 million charged to OCI and Rs. 20.5 million credited to profit or loss; DTA on losses limited to Rs. 55 million, with Rs. 80 million of losses unrecognised and disclosed.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Ignoring deferred tax on a revaluation because the gain is taxed only on sale.",
+      "correct_way": "That is a taxable temporary difference; recognise the DTL and charge it to OCI."
+    },
+    {
+      "mistake": "Recognising a DTA on all unused losses.",
+      "correct_way": "Recognise it only to the extent future taxable profit is probable."
+    },
+    {
+      "mistake": "Measuring deferred tax at the old rate when a new rate is substantively enacted.",
+      "correct_way": "Use the rate expected on reversal, enacted or substantively enacted at the reporting date."
+    },
+    {
+      "mistake": "Leaving the rate change out of the reconciliation.",
+      "correct_way": "Show the effect on opening deferred tax as a separate line."
+    },
+    {
+      "mistake": "Charging all deferred tax to profit or loss.",
+      "correct_way": "Split between P/L and OCI (or equity) according to the underlying item."
+    },
+    {
+      "mistake": "Treating penalties that are never deductible as temporary differences.",
+      "correct_way": "Permanent items affect current tax and the reconciliation, not deferred tax."
+    }
+  ],
+  "exam_tips": [
+    "Build a table: item, carrying amount, tax base, temporary difference, DTL/DTA, P/L or OCI.",
+    "Start the reconciliation with PBT × rate and make sure it ends at the tax expense.",
+    "Check which rate applies to which item and from which date.",
+    "State where each deferred tax amount is recognised when asked, even if the calculation is correct."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A machine has a carrying amount of Rs. 100 million and a tax base of Rs. 70 million. At 30%, this gives:",
+      "options": [
+        "A DTA of Rs. 9 million",
+        "A DTL of Rs. 9 million",
+        "A DTL of Rs. 30 million",
+        "No deferred tax"
+      ],
+      "answer": 1,
+      "explanation": "Carrying amount exceeds tax base by 30: taxable difference × 30% = DTL 9.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A warranty provision of Rs. 40 million is deductible for tax when paid. At 25% it gives:",
+      "options": [
+        "A DTA of Rs. 10 million",
+        "A DTL of Rs. 10 million",
+        "No deferred tax",
+        "Current tax of Rs. 10 million"
+      ],
+      "answer": 0,
+      "explanation": "The liability's tax base is nil, so a deductible difference of 40 × 25% = DTA 10.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Deferred tax is measured using:",
+      "options": [
+        "The rate in force when the difference arose",
+        "The average rate of the last five years",
+        "Rates enacted or substantively enacted at the reporting date for the period of reversal",
+        "Discounted rates"
+      ],
+      "answer": 2,
+      "explanation": "IAS 12 uses rates expected on reversal, enacted or substantively enacted; deferred tax is not discounted.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Deferred tax on an upward revaluation of PPE is recognised in:",
+      "options": [
+        "Profit or loss",
+        "Share premium",
+        "Retained earnings directly",
+        "Other comprehensive income"
+      ],
+      "answer": 3,
+      "explanation": "Deferred tax follows the revaluation surplus, which is in OCI.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An entity has unused tax losses of Rs. 200 million but expects to use only Rs. 120 million. At 30% the DTA is:",
+      "options": [
+        "Rs. 60 million",
+        "Rs. 24 million",
+        "Rs. 36 million",
+        "Nil"
+      ],
+      "answer": 2,
+      "explanation": "Recognise only the probable part: 120 × 30% = 36.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Opening net DTL was based on taxable differences of Rs. 150 million at 30%. The rate is cut to 27%. The effect of the rate change is:",
+      "options": [
+        "Rs. 4.5 million credit to tax expense",
+        "Rs. 4.5 million debit to tax expense",
+        "Rs. 40.5 million credit",
+        "No effect until reversal"
+      ],
+      "answer": 0,
+      "explanation": "150 × (27% − 30%) = −4.5, a reduction in the liability and a credit (benefit) in tax expense.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Interest receivable of Rs. 12 million is taxed when received. Its tax base is:",
+      "options": [
+        "Rs. 12 million",
+        "Rs. 6 million",
+        "Rs. 24 million",
+        "Nil"
+      ],
+      "answer": 3,
+      "explanation": "Future receipt will be fully taxed, so nothing is deductible: tax base nil, giving a taxable difference.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Accounting profit Rs. 500 million includes exempt income of Rs. 40 million and non-deductible expenses of Rs. 10 million. There are no temporary differences. Taxable profit is:",
+      "options": [
+        "Rs. 530 million",
+        "Rs. 470 million",
+        "Rs. 550 million",
+        "Rs. 450 million"
+      ],
+      "answer": 1,
+      "explanation": "500 − 40 + 10 = 470.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "In a tax rate reconciliation, the tax effect of exempt income is:",
+      "options": [
+        "Added to PBT × rate",
+        "Shown as deferred tax",
+        "Deducted from PBT × rate",
+        "Ignored"
+      ],
+      "answer": 2,
+      "explanation": "Exempt income is in accounting profit but not taxed, so it reduces tax below PBT × rate.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "PPE carrying amount Rs. 900 million includes a revaluation surplus of Rs. 150 million; tax base Rs. 600 million; rate 30%. The DTL and the amount in OCI are:",
+      "options": [
+        "DTL Rs. 90 million; OCI Rs. 45 million",
+        "DTL Rs. 135 million; OCI Rs. 45 million",
+        "DTL Rs. 90 million; OCI nil",
+        "DTL Rs. 45 million; OCI Rs. 45 million"
+      ],
+      "answer": 0,
+      "explanation": "Difference 300 × 30% = 90 in total, of which 150 × 30% = 45 relates to the revaluation (OCI). Calculating the revaluation separately on top would double count.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A lessee gets tax relief on lease payments. At year end the right-of-use asset is Rs. 80 million and the lease liability Rs. 85 million. At 30% the net deferred tax is:",
+      "options": [
+        "DTL Rs. 24 million",
+        "DTA Rs. 25.5 million",
+        "No deferred tax",
+        "DTA Rs. 1.5 million"
+      ],
+      "answer": 3,
+      "explanation": "Both tax bases are nil: taxable 80 and deductible 85, net deductible 5 × 30% = DTA 1.5.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which of the following does NOT give rise to a deferred tax liability?",
+      "options": [
+        "Accelerated tax depreciation",
+        "Initial recognition of goodwill",
+        "Rent receivable taxed on receipt",
+        "Upward revaluation of land taxed on sale"
+      ],
+      "answer": 1,
+      "explanation": "IAS 12 prohibits a DTL on the initial recognition of goodwill; the others create taxable temporary differences.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain when deferred tax assets are recognised under IAS 12, including for unused tax losses, and how they are reviewed.",
+      "model_answer": "1. A DTA is recognised for **deductible temporary differences**, unused tax **losses** and unused tax **credits**.\n2. Recognition is limited to the extent it is **probable** that taxable profit will be available to use them.\n3. Evidence includes existing **taxable temporary differences** reversing in the same periods, forecast profits and tax planning opportunities.\n4. For **unused losses**, a history of recent losses requires convincing other evidence; recognise only the part expected to be used.\n5. The carrying amount of DTAs is **reviewed** at each reporting date and reduced if recovery is no longer probable.\n6. Previously unrecognised DTAs are **reassessed** and recognised when recovery becomes probable; unrecognised amounts are disclosed.",
+      "marking_points": [
+        {
+          "point": "Sources of DTA",
+          "marks": 1
+        },
+        {
+          "point": "Probability test",
+          "marks": 1
+        },
+        {
+          "point": "Evidence",
+          "marks": 1
+        },
+        {
+          "point": "Unused losses partial recognition",
+          "marks": 1
+        },
+        {
+          "point": "Review and write-down",
+          "marks": 1
+        },
+        {
+          "point": "Reassessment and disclosure",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Kashif Limited (31 December 2026; tax rate 30% throughout):\n(i) Land revalued from Rs. 300 million (cost and tax base) to Rs. 360 million on 31 December 2026.\n(ii) Plant: carrying amount Rs. 420 million; tax base Rs. 300 million (opening taxable difference Rs. 100 million).\n(iii) Equity investment at FVOCI: cost and tax base Rs. 50 million; fair value Rs. 58 million (opening fair value Rs. 50 million).\n(iv) Income received in advance Rs. 10 million, taxed on receipt (opening nil).\nCalculate the deferred tax for each item, the closing net DTL, and the deferred tax charged to profit or loss and to OCI.",
+      "model_answer": "1. Land: 360 − 300 = 60 taxable → **DTL 18**, to **OCI**.\n2. Plant: 420 − 300 = 120 taxable → **DTL 36**; movement from 30 (100 × 30%) = **6**, to P/L.\n3. FVOCI investment: 58 − 50 = 8 taxable → **DTL 2.4**, to **OCI**.\n4. Income in advance: liability 10, tax base 0 → deductible 10 → **DTA 3**, credited to P/L.\n5. Closing net DTL = 18 + 36 + 2.4 − 3 = **53.4**.\n6. Opening net DTL = 30.\n7. Charged to **P/L** = 6 − 3 = **3.0**.\n8. Charged to **OCI** = 18 + 2.4 = **20.4**; check 30 + 3 + 20.4 = 53.4 ✓.",
+      "marking_points": [
+        {
+          "point": "Land DTL to OCI",
+          "marks": 1
+        },
+        {
+          "point": "Plant DTL",
+          "marks": 1
+        },
+        {
+          "point": "FVOCI DTL to OCI",
+          "marks": 1
+        },
+        {
+          "point": "Income in advance DTA",
+          "marks": 1
+        },
+        {
+          "point": "Closing net DTL",
+          "marks": 1
+        },
+        {
+          "point": "Opening balance",
+          "marks": 1
+        },
+        {
+          "point": "P/L charge",
+          "marks": 1
+        },
+        {
+          "point": "OCI charge with check",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 10,
+      "difficulty": "hard",
+      "question": "Latif Limited, year ended 31 December 2026. Profit before tax Rs. 250 million, which includes: exempt dividend income Rs. 25 million; donations of Rs. 5 million that are not deductible; commission income of Rs. 40 million taxed at a special rate of 20%. Accounting depreciation exceeds tax depreciation by Rs. 30 million. Prior year current tax was under-provided by Rs. 2 million. Normal rate 30%. Opening net DTL: Rs. 45 million (all on PPE, at 30%). No rate change.\nPrepare the taxation note and a numerical reconciliation between tax expense and accounting profit.",
+      "model_answer": "1. Taxable profit at the normal rate = 250 − 25 + 5 − 40 + 30 = **220**; tax at 30% = **66.0**.\n2. Commission at 20% = 40 × 20% = **8.0**.\n3. Current tax for the year = 66.0 + 8.0 = **74.0**; prior year under-provision **2.0**.\n4. PPE difference: opening 45 ÷ 30% = 150; accounting depreciation higher by 30, so it falls to **120**; closing DTL = 36.\n5. Deferred tax = 36 − 45 = **(9.0)** credit.\n6. **Tax expense** = 74.0 + 2.0 − 9.0 = **67.0**.\n7. Reconciliation: 250 × 30% = **75.0**.\n8. Exempt dividend 25 × 30% = **(7.5)**; non-deductible donations 5 × 30% = **+1.5**.\n9. Commission at lower rate 40 × (20% − 30%) = **(4.0)**; prior year **+2.0**.\n10. Total = 75.0 − 7.5 + 1.5 − 4.0 + 2.0 = **67.0** ✓ (effective rate 26.8%).",
+      "marking_points": [
+        {
+          "point": "Taxable profit at normal rate",
+          "marks": 1
+        },
+        {
+          "point": "Special rate tax",
+          "marks": 1
+        },
+        {
+          "point": "Current and prior year",
+          "marks": 1
+        },
+        {
+          "point": "Closing PPE difference",
+          "marks": 1
+        },
+        {
+          "point": "Deferred tax credit",
+          "marks": 1
+        },
+        {
+          "point": "Tax expense",
+          "marks": 1
+        },
+        {
+          "point": "PBT × rate",
+          "marks": 1
+        },
+        {
+          "point": "Exempt and non-deductible",
+          "marks": 1
+        },
+        {
+          "point": "Rate differential and prior year",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliation agrees",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between current and deferred tax?",
+    "How do I work out the tax base of an asset?",
+    "When does a provision create a deferred tax asset?",
+    "Why is there deferred tax on a revaluation if I'm not selling the asset?",
+    "Can I recognise a deferred tax asset on all my tax losses?",
+    "Which tax rate do I use if the rate changes?",
+    "How do I prepare a tax rate reconciliation?",
+    "Where does deferred tax on FVOCI investments go?",
+    "How does a lease create deferred tax?",
+    "Do penalties create deferred tax?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2",
+      "marks": 10,
+      "what_was_tested": "Taxation note with reconciliation and deferred tax per temporary difference: rate cut from 30% to 27% (opening remeasurement benefit Rs. 2.40m), land revaluation DTL Rs. 16.20m in OCI; 76% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Taxation note and reconciliation (10) and deferred tax per temporary difference (5): investment property fair value gain and tax depreciation, rent taxable on receipt, development costs deductible on payment, rate 25% substantively enacted, DTA on losses limited to the usable part; 38% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q4",
+      "marks": 9,
+      "what_was_tested": "Deferred tax computation and journal entry: revaluation already in PPE carrying amount, special 20% rate on unearned commission, government grant DTL, OCI portion; 48% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Taxation note (14) and deferred tax (4): rate change on PPE difference Rs. 84m, lease initial direct costs and guaranteed residual value, financing component in a customer contract, bond; 31% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q4",
+      "marks": 4,
+      "what_was_tested": "Deferred tax on financial assets from Q3 and whether it goes to profit or loss or outside profit or loss; 20% pass, 55% scored nil",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: scenario that does NOT result in a deferred tax liability (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q7",
+      "marks": 17,
+      "what_was_tested": "Taxation note and reconciliation (12) and deferred tax (5): unrecognised losses, prior year tax, exempt interest, excess tax WDV on disposal, DTL on PPE and stores and spares; 65% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q1",
+      "marks": 10,
+      "what_was_tested": "Deferred tax computation: tax base of investment property Rs. 450m, penalties tax base; 52% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Discuss deferred tax for a first-year company's matters, including P/L and OCI split and DTA recognition; 34% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q9",
+      "marks": 16,
+      "what_was_tested": "Taxation note and reconciliation (8) and deferred tax (8): fair value gain, rate change, exchange gain, equity investment, decommissioning provision; 52% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q7",
+      "marks": 17,
+      "what_was_tested": "Taxation note (10) and deferred tax (7): revaluation loss to surplus excluded from P/L deferred tax, unused losses, fair value gain, opening differences; 46% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q7",
+      "marks": null,
+      "what_was_tested": "Taxation note: prior year tax, entertainment, warranty, rate change from 35%, deferred tax on dividend receivable, right-of-use asset and lease liability",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q8",
+      "marks": null,
+      "what_was_tested": "Current and deferred tax: liabilities outstanding more than 3 years, unearned commission, donations, interest taxed on receipt, NRV adjustment",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q8",
+      "marks": null,
+      "what_was_tested": "Tax reconciliation: lower rate on dividends",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q7",
+      "marks": null,
+      "what_was_tested": "Statement of profit or loss with tax: doubtful debts, deferred tax on revaluation surplus, lower rate on dividends, borrowing cost capitalised, dividend receivable",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R24",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R25",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R26",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Tax law: no Pakistani tax statute (such as the Income Tax Ordinance, 2001) or tax year is applied in this chapter. CAF 6 questions supply the tax rules and rates; the rates in the examples (25%, 28%, 30%, 20%) are illustrative and are not the current statutory rates.",
+    "Investments in subsidiaries and associates (outside basis differences) and business combinations are excluded from the syllabus outcome and are mentioned only in outline.",
+    "Comment-only sessions (Spring 2020 to Autumn 2021): marks are null.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

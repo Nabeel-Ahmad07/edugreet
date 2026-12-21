@@ -1,0 +1,562 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T06",
+  "order": 6,
+  "section": "A",
+  "title": "Database management systems: components, architecture and ACID",
+  "standards": [
+    "Syllabus A.5",
+    "Syllabus A.6"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "A.5 (P2/T2): Discuss database management, including database normalization, data warehousing, and the concepts of ETL (Extract, Transform, Load)",
+    "A.6 (P1/T1): Understand various database management systems, including Relational Database Management Systems (RDBMS), NoSQL, Object Databases, and Graph Databases"
+  ],
+  "summary": "This chapter covers databases and DBMSs, the functions and components of a DBMS, the three-level ANSI/SPARC architecture and how to use it to resolve issues, logical and physical data independence, and transactions and the ACID properties.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Databases and database management systems",
+      "content": "The syllabus asks students to **discuss database management** (A.5) and to **understand various database management systems** (A.6). This chapter covers what a DBMS is, its components, the three-level architecture, data independence and the ACID properties.\n\n**A database** is an organised collection of related data stored so that it can be accessed, managed and updated efficiently.\n\n**A database management system (DBMS)** is software that **creates, stores, retrieves, updates and controls access** to databases, acting as the interface between users or applications and the stored data.\n\n**Problems of the file-based approach that a DBMS solves**\n\n| File-based problem | DBMS solution |\n|---|---|\n| Data redundancy: same data in many files | Central, shared data |\n| Inconsistency between copies | One version updated once |\n| Program-data dependence | Data independence |\n| Poor security | Central access control |\n| Difficult concurrent access | Transaction and concurrency control |\n| Limited recovery | Backup and recovery features |\n\n**Functions of a DBMS**\n\n1. Data definition (creating structures using a data definition language).\n2. Data manipulation (insert, update, delete, query using a data manipulation language such as SQL).\n3. Security and authorisation.\n4. Integrity enforcement (keys, constraints).\n5. Concurrency control for many simultaneous users.\n6. Backup and recovery.\n7. Maintaining the **data dictionary** (metadata).\n\n**Database administrator (DBA).** The DBA designs, implements, secures, tunes and backs up the database and manages schema changes and user access.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Components of a DBMS",
+      "content": "A DBMS has several components that work together:\n\n1. **Database engine (storage engine)** – the core service that stores, retrieves and updates data on disk.\n2. **Query processor** – interprets queries (for example SQL), checks them, optimises the execution plan and runs them through the engine.\n3. **Transaction manager** – ensures transactions follow the ACID properties, controls concurrent access (locking) and handles commit and rollback.\n4. **Data dictionary / metadata catalogue** – stores definitions of tables, fields, data types, relationships, users and permissions.\n5. **Storage manager / buffer manager** – manages how data are held in memory and on disk.\n6. **Security and authorisation manager** – controls user accounts and privileges.\n7. **Backup and recovery manager** – supports restoring data after failures, using logs.\n8. **Interfaces and utilities** – tools for users, developers and administrators (report writers, import/export, monitoring).\n\n**What is NOT a DBMS component.** The **operating system** (for example Windows or Linux) is **system software** on which the DBMS runs. The DBMS depends on it for file and memory management, but it is not part of the DBMS.\n\n**Autumn 2026 Q1(vi)** (1 mark) asked which item is NOT a component of a DBMS. The answer was the operating system; query processor, transaction manager and database engine are components.\n\n**Example.** When a bank teller transfers Rs. 50,000, the query processor parses the request, the transaction manager makes sure both the debit and the credit are completed or neither is, and the database engine writes the changes to storage.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Three-level ANSI/SPARC architecture",
+      "content": "The **ANSI/SPARC architecture** separates the database into **three levels (schemas)** so that users, the logical design and physical storage can change independently.\n\n**1. External level (external schemas / user views)**\n\n- How **individual users or applications see** the data.\n- Each user group has a **view** showing only the data it needs.\n- Supports **security** by hiding sensitive fields, and **customised presentation**.\n- Characteristics: many external schemas; user-specific; derived from the conceptual level.\n\n**2. Conceptual level (conceptual / logical schema)**\n\n- The **overall logical structure** of the entire database for the organisation.\n- Defines **entities, attributes, relationships, data types and integrity constraints** (keys, rules).\n- Characteristics: one conceptual schema; independent of storage details; managed by the DBA.\n\n**3. Internal level (internal / physical schema)**\n\n- How data are **physically stored** on storage devices.\n- Covers **file structures, indexes, storage allocation, compression and encryption** of stored data.\n- Characteristics: one internal schema; concerned with performance and storage efficiency; hidden from users.\n\n**Mappings** between levels (external–conceptual and conceptual–internal) allow changes at one level without affecting others.\n\n**Spring 2026 Q2(a)(ii)** (6 marks, 28% pass for Q2): explain each identified level and give two characteristics. The examiners noted that students **interchanged the external and internal levels**, losing the marks.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Using the architecture to solve problems",
+      "content": "Scenario questions give issues and ask at which level the DBA should act, and what corrective action to take.\n\n| Issue | Level | Corrective action |\n|---|---|---|\n| Two passengers booked the same seat without an error | **Conceptual** | Add an integrity constraint (e.g. unique key on flight and seat) so duplicates are rejected |\n| A junior employee can see senior staff's pay rates | **External** | Redesign user views and role-based permissions so the view hides pay fields |\n| No field exists to record a new data item (e.g. meal preference) | **Conceptual** | Modify the logical schema to add the attribute, then update relevant external views |\n| Sensitive data stored unencrypted | **Internal** | Apply encryption to stored data (encryption at rest) in the physical schema |\n| Queries are slow because there is no index | **Internal** | Create indexes or reorganise storage |\n| A department needs a report layout combining fields differently | **External** | Create a new user view |\n\n**Spring 2026 Q2(a)(i)** (6 marks): students correctly identified the levels for an airline's issues but **did not suggest corrective actions**, which were required for full marks.\n\n**Answer method**\n\n1. Identify whether the issue concerns **what users see** (external), **the logical design and rules** (conceptual) or **physical storage** (internal).\n2. State the level.\n3. Give a specific corrective action.\n4. Where relevant, mention the knock-on change at another level (for example, a new attribute must also be added to the relevant user views).",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Data independence",
+      "content": "**Data independence** is the ability to change the schema at one level **without having to change the schema at the next higher level** or the application programs.\n\n**Logical data independence**\n\n- The ability to change the **conceptual schema** (for example add a new attribute or table, split a table) **without changing external schemas or application programs**.\n- Achieved through the **external–conceptual mapping**.\n- Benefits: the database can **evolve with business needs**; existing applications and reports keep working; lower maintenance cost and less disruption.\n- It is harder to achieve than physical independence because applications are closely tied to the logical structure.\n\n**Physical data independence**\n\n- The ability to change the **internal schema** (storage devices, file organisation, indexes, compression) **without changing the conceptual schema** or applications.\n- Achieved through the **conceptual–internal mapping**.\n- Benefits: **performance tuning** (new indexes), **improved scalability** (moving to faster or larger storage), **cost efficiency** (cheaper storage tiers), and technology upgrades without rewriting programs.\n\n**Autumn 2026 Q3(a)** (6 marks, 20% pass for Q3): explain both types and their benefits. The examiners noted that some students wrongly described logical independence as changing the conceptual schema **by updating external schemas and modifying programs**, which is the opposite of independence. Students also omitted the benefits of physical independence.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Transactions and the ACID properties",
+      "content": "A **transaction** is a logical unit of work, such as transferring money between accounts, that must be processed reliably. DBMSs guarantee the **ACID** properties:\n\n1. **Atomicity** – a transaction is **all or nothing**. If any part fails, the whole transaction is rolled back (a transfer cannot debit one account without crediting the other).\n2. **Consistency** – a transaction moves the database from one **valid state to another**, respecting all **rules and constraints**. Transactions breaking a rule are rejected.\n3. **Isolation** – concurrent transactions do not interfere; each behaves as if it ran alone (two clerks cannot sell the last unit of stock twice).\n4. **Durability** – once committed, changes **survive failures** such as power loss, using logs and storage.\n\n**Applying ACID**\n\n| Scenario | Property |\n|---|---|\n| Approved claim of Rs. 150,000 exceeds a policy limit of Rs. 100,000 and the DBMS blocks it | Consistency |\n| A system crash mid-transfer leaves neither account changed | Atomicity |\n| Two agents booking the last seat at the same time cannot both succeed | Isolation |\n| A confirmed order remains recorded after a power failure | Durability |\n\n**Autumn 2026 Q1(vii)** (1 mark): the DBMS rejecting a claim amount above the coverage limit demonstrated **consistency**.\n\n**Concurrency control** uses **locking** and time-stamping to achieve isolation, while **transaction logs** support atomicity (rollback) and durability (recovery).",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Database management system",
+      "definition": "Software that creates, stores, retrieves, updates and controls access to databases."
+    },
+    {
+      "term": "Query processor",
+      "definition": "DBMS component that interprets, optimises and executes queries."
+    },
+    {
+      "term": "Transaction manager",
+      "definition": "DBMS component that enforces ACID properties and concurrency control."
+    },
+    {
+      "term": "Data dictionary",
+      "definition": "Catalogue of metadata about database structures and users."
+    },
+    {
+      "term": "External level",
+      "definition": "User views of the database."
+    },
+    {
+      "term": "Conceptual level",
+      "definition": "The overall logical structure, entities, relationships and constraints."
+    },
+    {
+      "term": "Internal level",
+      "definition": "Physical storage structures, indexes and encryption."
+    },
+    {
+      "term": "Logical data independence",
+      "definition": "Changing the conceptual schema without changing external schemas or programs."
+    },
+    {
+      "term": "Physical data independence",
+      "definition": "Changing the internal schema without changing the conceptual schema."
+    },
+    {
+      "term": "ACID",
+      "definition": "Atomicity, consistency, isolation and durability of transactions."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Three levels",
+      "content": "External (user views) → Conceptual (logical structure, constraints) → Internal (physical storage)",
+      "when_to_use": "Locating the level for a change."
+    },
+    {
+      "name": "Data independence",
+      "content": "Logical: conceptual change, external unaffected; Physical: internal change, conceptual unaffected",
+      "when_to_use": "Explaining independence."
+    },
+    {
+      "name": "ACID",
+      "content": "Atomicity (all or nothing), Consistency (rules kept), Isolation (no interference), Durability (survives failure)",
+      "when_to_use": "Transaction scenarios."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the ACID property: (a) a funds transfer fails halfway and both accounts revert; (b) two cashiers cannot sell the same concert seat; (c) a completed sale remains after a power cut; (d) a date of birth in the future is rejected by a rule.",
+      "solution_steps": [
+        "(a) All or nothing: atomicity.",
+        "(b) Concurrent transactions do not interfere: isolation.",
+        "(c) Committed changes survive failures: durability.",
+        "(d) Rules and constraints are enforced: consistency."
+      ],
+      "final_answer": "(a) atomicity; (b) isolation; (c) durability; (d) consistency.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A university's DBMS has these issues: (i) students can see other students' marks through the student portal; (ii) there is no field to record students' scholarship status; (iii) the student table is stored without encryption; (iv) two students were given the same roll number. Identify the level for each fix and suggest corrective action.",
+      "solution_steps": [
+        "(i) External level: redesign the student portal view so each student sees only their own marks, supported by role-based permissions.",
+        "(ii) Conceptual level: add a scholarship status attribute to the logical schema, then include it in relevant views.",
+        "(iii) Internal level: apply encryption at rest to the stored student data.",
+        "(iv) Conceptual level: define the roll number as a unique primary key so duplicates are rejected."
+      ],
+      "final_answer": "External for views; conceptual for new attributes and unique keys; internal for encryption.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A retailer plans to (a) move its database to faster solid-state storage and add indexes, and (b) split its customer table into 'customer details' and 'customer addresses'. Explain which type of data independence each change relies on and the benefits to the business.",
+      "solution_steps": [
+        "(a) Changing storage devices and indexes alters the internal schema; physical data independence means the conceptual schema and applications do not change.",
+        "Benefits of (a): faster queries (performance tuning), easier growth (scalability) and freedom to choose cost-effective storage without rewriting programs.",
+        "(b) Splitting a table alters the conceptual schema; logical data independence means external views can be remapped so existing reports and applications continue to see 'customer' data as before.",
+        "Benefits of (b): the database can evolve to meet new needs (for example multiple addresses per customer) with minimal disruption and lower maintenance cost.",
+        "Logical independence is harder to achieve, so the DBA must carefully update the external–conceptual mappings."
+      ],
+      "final_answer": "(a) physical independence – performance, scalability, cost; (b) logical independence – evolution without disrupting applications.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Interchanging the external and internal levels.",
+      "correct_way": "External is user views; internal is physical storage."
+    },
+    {
+      "mistake": "Identifying the level without a corrective action.",
+      "correct_way": "Give a specific action for each issue."
+    },
+    {
+      "mistake": "Calling the operating system a DBMS component.",
+      "correct_way": "It is system software on which the DBMS runs."
+    },
+    {
+      "mistake": "Describing logical independence as changing programs.",
+      "correct_way": "Independence means programs and external schemas need not change."
+    },
+    {
+      "mistake": "Omitting benefits of data independence.",
+      "correct_way": "Mention performance tuning, scalability, cost and evolution."
+    },
+    {
+      "mistake": "Confusing consistency with isolation.",
+      "correct_way": "Consistency enforces rules; isolation prevents interference."
+    }
+  ],
+  "exam_tips": [
+    "Remember: External = users, Conceptual = logic and rules, Internal = storage.",
+    "Use a table: issue, level, corrective action.",
+    "Define each type of independence by which schema changes and which does not.",
+    "Link each ACID property to a short business example."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The level describing how users see the data is the:",
+      "options": [
+        "Internal level",
+        "External level",
+        "Conceptual level",
+        "Physical level"
+      ],
+      "answer": 1,
+      "explanation": "External views.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which is NOT a component of a DBMS?",
+      "options": [
+        "Operating system",
+        "Query processor",
+        "Transaction manager",
+        "Database engine"
+      ],
+      "answer": 0,
+      "explanation": "The OS is system software.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A transfer that fails halfway is fully reversed. This is:",
+      "options": [
+        "Durability",
+        "Isolation",
+        "Atomicity",
+        "Consistency"
+      ],
+      "answer": 2,
+      "explanation": "All or nothing.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Indexes and file organisation are defined at the:",
+      "options": [
+        "External level",
+        "Conceptual level",
+        "User view level",
+        "Internal level"
+      ],
+      "answer": 3,
+      "explanation": "Internal level.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A DBMS rejects a claim exceeding the policy limit. This shows:",
+      "options": [
+        "Atomicity",
+        "Consistency",
+        "Isolation",
+        "Durability"
+      ],
+      "answer": 1,
+      "explanation": "Rules enforced.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A junior employee can view senior pay rates. The fix is at the:",
+      "options": [
+        "External level",
+        "Internal level",
+        "Hardware level",
+        "Network level"
+      ],
+      "answer": 0,
+      "explanation": "Redesign user views.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Adding indexes without changing applications relies on:",
+      "options": [
+        "Logical data independence",
+        "Referential integrity",
+        "Physical data independence",
+        "Atomicity"
+      ],
+      "answer": 2,
+      "explanation": "Internal change only.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The DBMS component storing metadata about tables and users is the:",
+      "options": [
+        "Query optimiser",
+        "Buffer",
+        "Operating system",
+        "Data dictionary"
+      ],
+      "answer": 3,
+      "explanation": "Data dictionary.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Storing data unencrypted should be corrected at the:",
+      "options": [
+        "External level",
+        "Internal level",
+        "Conceptual level",
+        "Application level"
+      ],
+      "answer": 1,
+      "explanation": "Encryption at rest is physical.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Adding a new attribute without changing existing reports relies on:",
+      "options": [
+        "Logical data independence",
+        "Physical data independence",
+        "Durability",
+        "Data masking"
+      ],
+      "answer": 0,
+      "explanation": "Conceptual change only.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Two passengers book the same seat without error. The fix is at the:",
+      "options": [
+        "External level",
+        "Internal level",
+        "Conceptual level",
+        "Presentation level"
+      ],
+      "answer": 2,
+      "explanation": "Add an integrity constraint in the logical schema.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Locking is used by a DBMS mainly to achieve:",
+      "options": [
+        "Durability",
+        "Atomicity",
+        "Consistency",
+        "Isolation"
+      ],
+      "answer": 3,
+      "explanation": "Concurrency control.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the three levels of the ANSI/SPARC DBMS architecture and give two characteristics of each.",
+      "model_answer": "1. **External level:** user views of the data, showing each group only what it needs.\n2. Characteristics: many external schemas; supports security and customised presentation.\n3. **Conceptual level:** overall logical structure of the database (entities, relationships, constraints).\n4. Characteristics: one schema for the organisation; independent of physical storage.\n5. **Internal level:** physical storage of data (files, indexes, encryption).\n6. Characteristics: one internal schema; focused on performance and storage efficiency, hidden from users.",
+      "marking_points": [
+        {
+          "point": "External",
+          "marks": 1
+        },
+        {
+          "point": "External characteristics",
+          "marks": 1
+        },
+        {
+          "point": "Conceptual",
+          "marks": 1
+        },
+        {
+          "point": "Conceptual characteristics",
+          "marks": 1
+        },
+        {
+          "point": "Internal",
+          "marks": 1
+        },
+        {
+          "point": "Internal characteristics",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain logical and physical data independence and the benefits of each to a business.",
+      "model_answer": "1. **Logical data independence:** changing the conceptual schema without changing external schemas or programs.\n2. It relies on the external–conceptual mapping and is harder to achieve.\n3. Benefits: the database **evolves with business needs** while existing applications keep working, lowering maintenance and disruption.\n4. **Physical data independence:** changing the internal schema (storage, indexes) without changing the conceptual schema.\n5. It relies on the conceptual–internal mapping.\n6. Benefits: **performance tuning, scalability and cost efficiency**, and technology upgrades without rewriting programs.",
+      "marking_points": [
+        {
+          "point": "Logical definition",
+          "marks": 1
+        },
+        {
+          "point": "Logical mapping",
+          "marks": 1
+        },
+        {
+          "point": "Logical benefits",
+          "marks": 1
+        },
+        {
+          "point": "Physical definition",
+          "marks": 1
+        },
+        {
+          "point": "Physical mapping",
+          "marks": 1
+        },
+        {
+          "point": "Physical benefits",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 4,
+      "difficulty": "hard",
+      "question": "Explain the ACID properties of database transactions with an example of each.",
+      "model_answer": "1. **Atomicity:** all or nothing, e.g. a transfer fully completes or fully reverses.\n2. **Consistency:** rules are maintained, e.g. a payment exceeding a limit is rejected.\n3. **Isolation:** concurrent transactions do not interfere, e.g. the last item cannot be sold twice.\n4. **Durability:** committed changes survive failures, e.g. a confirmed order remains after a power cut.",
+      "marking_points": [
+        {
+          "point": "Atomicity",
+          "marks": 1
+        },
+        {
+          "point": "Consistency",
+          "marks": 1
+        },
+        {
+          "point": "Isolation",
+          "marks": 1
+        },
+        {
+          "point": "Durability",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What does a DBMS actually do?",
+    "What are the components of a DBMS?",
+    "Is the operating system part of a DBMS?",
+    "How do I remember the three ANSI/SPARC levels?",
+    "At which level should encryption be applied?",
+    "What is the difference between logical and physical data independence?",
+    "What does ACID stand for?",
+    "How do I tell consistency from atomicity in an MCQ?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: item that is NOT a component of a DBMS (operating system)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: ACID property demonstrated when a DBMS blocks a claim over the limit (consistency)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(a)",
+      "marks": 6,
+      "what_was_tested": "Two types of data independence and their benefits (Q3 pass rate 20%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2(a)(i)",
+      "marks": 6,
+      "what_was_tested": "DBMS architecture level for each reported issue and corrective action (Q2 pass rate 28%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2(a)(ii)",
+      "marks": 6,
+      "what_was_tested": "Explain each identified level and two characteristics",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The corrective actions in the architecture table are my own suggestions; ICAP's suggested answers for Spring 2026 Q2(a) were not available.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

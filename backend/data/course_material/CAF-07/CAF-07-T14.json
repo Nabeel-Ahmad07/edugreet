@@ -1,0 +1,515 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T14",
+  "order": 14,
+  "section": "B",
+  "title": "Commodity and security forwards and futures",
+  "standards": [
+    "Syllabus B.4"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.4 (P2/T2): Apply risk management techniques including financial risk management on business entities"
+  ],
+  "summary": "This chapter covers commodity and security price risk, forward contracts, futures mechanics (contract size, margins, close-out, basis), worked commodity and share futures hedges, and choosing between forwards, futures and not hedging.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Commodity and security price risk",
+      "content": "**Commodity price risk** affects businesses that buy or sell raw materials or produce whose prices fluctuate – cotton for textile mills, wheat for flour mills, rice for traders, crude oil and fuel for transport companies, metals for manufacturers, sugar for beverage makers.\n\n**Security (equity) price risk** affects holders of shares or other securities whose value may fall, and investors planning to buy securities whose price may rise.\n\n**Who is exposed and how**\n\n| Party | Exposure | Fear |\n|---|---|---|\n| Producer / seller of a commodity (rice trader with future harvest) | Long the commodity | **Price fall** |\n| Buyer / user of a commodity (flour mill buying wheat) | Short the commodity | **Price rise** |\n| Investor holding shares | Long securities | **Price fall** |\n| Investor planning to buy shares | Short securities | **Price rise** |\n\n**Hedging instruments in the syllabus** (excluding hedge efficiency):\n\n- **Forward contracts** – private agreements to buy or sell a quantity at a fixed price on a future date.\n- **Futures contracts** – standardised exchange-traded contracts, for example commodity futures on the Pakistan Mercantile Exchange (PMEX) or deliverable and cash-settled futures on shares or indices on the Pakistan Stock Exchange.\n\n**Basic hedging rule**\n\n- If you will **sell** the asset later → **sell** forward/futures now.\n- If you will **buy** the asset later → **buy** forward/futures now.\n\nGains on the hedge offset losses on the physical position, and vice versa.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Forward contracts on commodities and securities",
+      "content": "A **commodity forward** is a bilateral agreement between, for example, a farmer or trader and a processor to deliver a specified quantity and quality at an agreed price on a future date.\n\n**Features**\n\n- Fully **tailored** quantity, quality, date and location.\n- **No upfront payment** (usually).\n- **Binding** – both parties must perform.\n- **Counterparty (credit) risk** – the other party may default if prices move against it.\n- **Not easily cancelled or traded**.\n\n**Worked example (own figures).** A rice trader expects to have 40 metric tons (MT) of rice in five months. A mill offers a forward at **PKR 92,000 per MT**.\n\n- Forward proceeds = 40 MT × PKR 92,000 = **Rs. 3,680,000**, fixed.\n- If the spot price falls to PKR 85,000, the trader is protected (spot value would be Rs. 3,400,000).\n- If the spot price rises to PKR 99,000, the trader still receives Rs. 3,680,000 and **forgoes** Rs. 280,000 of upside.\n\n**Security forwards.** An investor can agree to sell shares at a fixed price on a future date with a broker or counterparty, locking in value. In practice, exchange-traded **deliverable futures** are more common for shares.\n\n**When forwards suit:** non-standard quantities, specific qualities, long-term supply relationships, counterparties with good credit standing.\n\n**Exam point.** Compute the fixed outcome and compare with expected spot outcomes and with futures; mention counterparty risk in the evaluation.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Futures contracts: mechanics",
+      "content": "A **futures contract** is a standardised agreement traded on an exchange to buy or sell a set quantity of an asset at a specified price on a future date.\n\n**Key mechanics**\n\n- **Contract size** is standard (for example 1 MT of rice per contract, 100 shares per contract, a fixed number of ounces of gold).\n- **Number of contracts** = exposure quantity ÷ contract size, rounded to whole contracts. Old Autumn 2023 examiners noted students failed to recognise the **1-ton contract size** and that **26 contracts** were needed for about 25.59 MT.\n- **Margin**: initial margin deposited; positions are **marked to market** daily with variation margin.\n- **Clearing house** guarantees performance, reducing counterparty risk.\n- Most futures are **closed out** before maturity by taking an opposite position; the physical asset is bought or sold in the spot market.\n\n**Hedge outcome**\n\n> Net result = spot transaction + gain or loss on futures (close-out price vs opening price)\n\n**Basis.** The difference between spot and futures prices; it narrows as maturity approaches. Imperfect matching causes **basis risk** (hedge efficiency calculations are excluded from the syllabus).\n\n**Advantages of futures:** liquidity, low counterparty risk, easy to close. **Disadvantages:** standard sizes and dates, margin calls require cash, possible over- or under-hedging because of rounding, basis risk.\n\n**Example.** A flour mill needing 500 MT of wheat **buys** 500 wheat futures (1 MT each). If wheat prices rise, the gain on futures offsets the higher spot purchase cost.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Futures hedge: worked example",
+      "content": "**Scenario (own figures).** On 1 August a rice trader expects 30.4 MT of rice available for sale on 31 January. Futures (contract size 1 MT) for January delivery trade at **PKR 90,500 per MT**. A forward is also available at **PKR 89,800 per MT**. On 31 January, spot is expected to be **PKR 86,000 per MT** and January futures **PKR 86,300 per MT**.\n\n**Futures hedge**\n\n- Contracts = 30.4 ÷ 1 = 30.4 → **31 contracts** (rounded up) sold at PKR 90,500.\n- Close out by buying 31 contracts at PKR 86,300.\n- Gain = (90,500 − 86,300) × 31 = PKR 4,200 × 31 = **Rs. 130,200**.\n- Spot sale = 30.4 MT × PKR 86,000 = **Rs. 2,614,400**.\n- Net = Rs. 2,614,400 + Rs. 130,200 = **Rs. 2,744,600**, i.e. PKR 90,283 per MT.\n\n**Forward hedge**\n\n- 30.4 MT × PKR 89,800 = **Rs. 2,729,920**.\n\n**No hedge**: Rs. 2,614,400.\n\n**Comparison**\n\n| Strategy | Proceeds (Rs.) |\n|---|---|\n| Futures | 2,744,600 |\n| Forward | 2,729,920 |\n| No hedge | 2,614,400 |\n\n**Recommendation.** Futures give the highest expected proceeds and lower counterparty risk, but involve margin calls and slight over-hedging (31 contracts for 30.4 MT). The forward gives a certain price without margin requirements. Given the expected price fall, hedging is clearly better than not hedging; the trader should consider cash for margins when choosing.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Security futures and hedging share portfolios",
+      "content": "**Single-stock futures** and **index futures** let investors hedge equity price risk.\n\n**Hedging an existing holding (fear of price fall)**\n\n- **Sell** futures on the shares (or on the index for a diversified portfolio).\n- If prices fall, the futures gain offsets the loss in value of shares.\n\n**Hedging a planned purchase (fear of price rise)**\n\n- **Buy** futures now; if prices rise, the futures gain offsets the higher purchase price.\n\n**Worked example (own figures).** An investor holds 50,000 shares of a cement company at PKR 120 and fears a fall over the next month. One-month stock futures trade at PKR 121 (contract size 500 shares).\n\n- Contracts = 50,000 ÷ 500 = **100 contracts**; sell at PKR 121.\n- After a month the share price is PKR 108 and futures PKR 108.50.\n- Loss on shares = (120 − 108) × 50,000 = **Rs. 600,000**.\n- Gain on futures = (121 − 108.50) × 500 × 100 = PKR 12.50 × 50,000 = **Rs. 625,000**.\n- Net effect = **+Rs. 25,000** – the hedge more than offsets the loss.\n\n**Security forwards** can lock in a sale price privately, with counterparty risk.\n\n**Considerations**\n\n- Hedging removes upside as well as downside.\n- Index futures hedge market (systematic) risk, not company-specific risk (linking to T10).\n- Margin requirements and daily settlement affect cash flow.\n\nThe syllabus covers **forwards and futures** for securities; options on shares are not listed for this topic.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Choosing between forwards, futures and no hedge",
+      "content": "| Feature | Forward | Futures | No hedge |\n|---|---|---|---|\n| Price certainty | Yes | Approximately (basis risk) | No |\n| Flexibility in terms | High (tailored) | Low (standard) | — |\n| Counterparty risk | Yes | Low (clearing house) | — |\n| Upfront cash | Usually none | Margin deposits | None |\n| Liquidity / early exit | Poor | Good | — |\n| Upside retained | No | No | Yes |\n\n**Decision factors**\n\n1. **Expected price movement and risk appetite** – if adverse movements would threaten profitability, hedge.\n2. **Exact quantity and timing** – non-standard needs favour forwards.\n3. **Counterparty creditworthiness** – weak counterparties favour exchange futures.\n4. **Cash flow** – margin calls on futures require liquidity.\n5. **Cost** – brokerage, bid–ask spreads, opportunity cost of margins.\n\n**Old Autumn 2023 lesson.** After computing outcomes, students had to **suggest the optimal strategy with justification**. Examiners noted errors in contract numbers and in using the correct spot and forward rates; the recommendation must follow from consistent workings.\n\n**Practical example of judgement.** A sugar mill buying raw sugar in non-standard lots from a reliable long-term supplier may prefer a forward; a trader with standard lots and concerns about counterparties may prefer PMEX futures.\n\n**Summary rule.** Sell to protect against price falls; buy to protect against price rises; compute net outcomes; compare; recommend with reasons.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Commodity price risk",
+      "definition": "Risk from changes in prices of raw materials or produce."
+    },
+    {
+      "term": "Equity price risk",
+      "definition": "Risk from changes in share prices."
+    },
+    {
+      "term": "Forward contract",
+      "definition": "Tailored private agreement to trade an asset at a fixed future price."
+    },
+    {
+      "term": "Futures contract",
+      "definition": "Standardised exchange-traded agreement to trade an asset at a future date."
+    },
+    {
+      "term": "Contract size",
+      "definition": "Standard quantity covered by one futures contract."
+    },
+    {
+      "term": "Margin",
+      "definition": "Deposit required to hold futures, adjusted daily (mark-to-market)."
+    },
+    {
+      "term": "Close out",
+      "definition": "Taking an opposite futures position to cancel the original one."
+    },
+    {
+      "term": "Basis",
+      "definition": "Difference between spot and futures prices."
+    },
+    {
+      "term": "Clearing house",
+      "definition": "Exchange body that guarantees futures contracts."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Number of futures contracts",
+      "content": "Exposure quantity ÷ contract size (rounded to whole contracts)",
+      "when_to_use": "Futures hedges."
+    },
+    {
+      "name": "Futures gain (seller)",
+      "content": "(Opening futures price − closing futures price) × contracts × contract size",
+      "when_to_use": "Short hedges."
+    },
+    {
+      "name": "Net hedged outcome",
+      "content": "Spot transaction value ± futures gain/loss",
+      "when_to_use": "Comparing strategies."
+    },
+    {
+      "name": "Forward outcome",
+      "content": "Quantity × forward price",
+      "when_to_use": "Forward hedges."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "State whether each party should buy or sell futures: (a) a cotton grower with a crop to sell in four months; (b) a textile mill that must buy cotton in four months; (c) a fund holding a portfolio of PSX shares fearing a market fall.",
+      "solution_steps": [
+        "(a) Will sell cotton → sell cotton futures now.",
+        "(b) Will buy cotton → buy cotton futures now.",
+        "(c) Holds shares and fears a fall → sell index futures now."
+      ],
+      "final_answer": "(a) sell; (b) buy; (c) sell.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A flour mill will buy 250 MT of wheat in three months. Futures (1 MT each) are at PKR 105,000. At purchase date, spot is PKR 112,000 and futures PKR 111,500. Compute the net cost.",
+      "solution_steps": [
+        "Buy 250 contracts at PKR 105,000.",
+        "Close out by selling at PKR 111,500: gain = (111,500 − 105,000) × 250 = Rs. 1,625,000.",
+        "Spot purchase = 250 × PKR 112,000 = Rs. 28,000,000.",
+        "Net cost = Rs. 28,000,000 − Rs. 1,625,000 = Rs. 26,375,000 (PKR 105,500 per MT)."
+      ],
+      "final_answer": "Net cost Rs. 26,375,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A trader expects 15.6 MT of maize in four months. Futures (1 MT) at PKR 70,000; forward at PKR 69,200. Expected spot at sale PKR 64,000 and futures PKR 64,400. Compare futures, forward and no hedge.",
+      "solution_steps": [
+        "Futures: 15.6 MT needs 16 contracts sold at PKR 70,000; gain = (70,000 − 64,400) × 16 = Rs. 89,600; spot sale = 15.6 × 64,000 = Rs. 998,400; net = Rs. 1,088,000.",
+        "Forward: 15.6 × PKR 69,200 = Rs. 1,079,520.",
+        "No hedge: Rs. 998,400.",
+        "Futures give the highest expected proceeds but involve margins and slight over-hedging; forward gives certainty with counterparty risk."
+      ],
+      "final_answer": "Futures Rs. 1,088,000; forward Rs. 1,079,520; no hedge Rs. 998,400.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Buying futures to hedge a future sale.",
+      "correct_way": "Sellers of the asset sell futures; buyers buy futures."
+    },
+    {
+      "mistake": "Ignoring the standard contract size.",
+      "correct_way": "Divide exposure by contract size and round to whole contracts."
+    },
+    {
+      "mistake": "Using the forward price for the spot transaction in a futures hedge.",
+      "correct_way": "Use the spot price at the transaction date plus the futures gain or loss."
+    },
+    {
+      "mistake": "Ignoring counterparty risk and margins in recommendations.",
+      "correct_way": "Discuss both when choosing forward vs futures."
+    },
+    {
+      "mistake": "Giving a recommendation not supported by workings.",
+      "correct_way": "Base the choice on computed outcomes and qualitative factors."
+    }
+  ],
+  "exam_tips": [
+    "Write the hedge set-up: buy/sell, number of contracts, price.",
+    "Show spot outcome and futures gain separately, then net.",
+    "Compare all strategies in one table.",
+    "Justify the recommendation with risk and practical factors."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A producer fearing a fall in commodity prices should:",
+      "options": [
+        "Sell futures",
+        "Buy futures",
+        "Buy call options",
+        "Do nothing"
+      ],
+      "answer": 0,
+      "explanation": "Short hedge.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Futures contracts are guaranteed by the:",
+      "options": [
+        "Seller's bank",
+        "Clearing house",
+        "Government",
+        "Buyer's broker only"
+      ],
+      "answer": 1,
+      "explanation": "Exchange.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A key risk of forward contracts is:",
+      "options": [
+        "Margin calls",
+        "Standard sizes",
+        "Counterparty default",
+        "High liquidity"
+      ],
+      "answer": 2,
+      "explanation": "Bilateral.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Exposure 18.3 MT with 1 MT contracts needs:",
+      "options": [
+        "18 contracts",
+        "18.3 contracts",
+        "20 contracts",
+        "19 contracts"
+      ],
+      "answer": 3,
+      "explanation": "Round up.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Sold futures at 50,000; closed at 46,000; 10 contracts of 1 unit. Gain is:",
+      "options": [
+        "Rs. 40,000",
+        "Rs. 4,000",
+        "Rs. 460,000",
+        "Rs. 500,000"
+      ],
+      "answer": 0,
+      "explanation": "4,000 × 10.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "An investor planning to buy shares next month and fearing a rise should:",
+      "options": [
+        "Sell stock futures",
+        "Buy stock futures",
+        "Sell index futures",
+        "Sell shares short"
+      ],
+      "answer": 1,
+      "explanation": "Long hedge.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Daily settlement of futures gains and losses is called:",
+      "options": [
+        "Netting",
+        "Hedging",
+        "Marking to market",
+        "Leading"
+      ],
+      "answer": 2,
+      "explanation": "Mechanics.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A firm needing non-standard quantities from a reliable supplier may prefer:",
+      "options": [
+        "Index futures",
+        "Exchange futures",
+        "No hedge",
+        "A forward contract"
+      ],
+      "answer": 3,
+      "explanation": "Tailored.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Index futures mainly hedge:",
+      "options": [
+        "Systematic market risk",
+        "Company-specific risk",
+        "Credit risk",
+        "Liquidity risk"
+      ],
+      "answer": 0,
+      "explanation": "Market.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Over-hedging in futures commonly results from:",
+      "options": [
+        "Counterparty default",
+        "Rounding up contract numbers",
+        "Using forwards",
+        "Price certainty"
+      ],
+      "answer": 1,
+      "explanation": "Rounding.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "The difference between spot and futures prices is the:",
+      "options": [
+        "Premium",
+        "Margin",
+        "Basis",
+        "Tick"
+      ],
+      "answer": 2,
+      "explanation": "Definition.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which factor most favours futures over forwards?",
+      "options": [
+        "Need for tailored terms",
+        "No cash for margins",
+        "Very long contract periods",
+        "Concern about counterparty risk"
+      ],
+      "answer": 3,
+      "explanation": "Clearing house.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Distinguish between forward and futures contracts for commodities.",
+      "model_answer": "1. Forwards are private and tailored; futures are standardised and exchange-traded.\n2. Forwards carry counterparty risk; futures are guaranteed by a clearing house.\n3. Futures require margins and daily settlement; forwards usually need no upfront cash.\n4. Futures are easily closed out; forwards are hard to cancel.",
+      "marking_points": [
+        {
+          "point": "Nature",
+          "marks": 1
+        },
+        {
+          "point": "Risk",
+          "marks": 1
+        },
+        {
+          "point": "Margins",
+          "marks": 1
+        },
+        {
+          "point": "Liquidity",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A trader will sell 20.5 MT of rice in 3 months. Futures (1 MT) at PKR 95,000. At sale, spot is PKR 89,000 and futures PKR 89,500. Compute the hedged proceeds.",
+      "model_answer": "1. 20.5 MT needs **21 contracts**, sold at PKR 95,000.\n2. Close out at PKR 89,500.\n3. Gain = (95,000 − 89,500) × 21 = **Rs. 115,500**.\n4. Spot sale = 20.5 × PKR 89,000 = **Rs. 1,824,500**.\n5. Net proceeds = **Rs. 1,940,000** (PKR 94,634 per MT).",
+      "marking_points": [
+        {
+          "point": "Contracts",
+          "marks": 1
+        },
+        {
+          "point": "Close out",
+          "marks": 1
+        },
+        {
+          "point": "Gain",
+          "marks": 1
+        },
+        {
+          "point": "Spot",
+          "marks": 1
+        },
+        {
+          "point": "Net",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "An investor holds 20,000 shares at PKR 250 and fears a fall. Stock futures (contract 1,000 shares) are at PKR 252. Next month the share is PKR 230 and futures PKR 231. Compute the effect of hedging and discuss two disadvantages.",
+      "model_answer": "1. Contracts = 20,000 ÷ 1,000 = **20**; sell at PKR 252.\n2. Loss on shares = (250 − 230) × 20,000 = **Rs. 400,000**.\n3. Gain on futures = (252 − 231) × 1,000 × 20 = **Rs. 420,000**.\n4. Net = **+Rs. 20,000**; the hedge offsets the loss.\n5. Disadvantage: upside is lost if prices rise.\n6. Disadvantage: margin calls require cash and basis risk remains.",
+      "marking_points": [
+        {
+          "point": "Contracts",
+          "marks": 1
+        },
+        {
+          "point": "Share loss",
+          "marks": 1
+        },
+        {
+          "point": "Futures gain",
+          "marks": 1
+        },
+        {
+          "point": "Net",
+          "marks": 1
+        },
+        {
+          "point": "Disadvantage 1",
+          "marks": 1
+        },
+        {
+          "point": "Disadvantage 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Are commodity futures traded in Pakistan?",
+    "What happens if I do not close out a futures position?",
+    "Why is the futures price different from spot?",
+    "How do margin calls affect cash flow?",
+    "Should I round contracts up or down?",
+    "Can forwards be cancelled?",
+    "Is hedging speculation?",
+    "Do index futures protect against company-specific losses?",
+    "What is the difference between deliverable and cash-settled futures?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q9(a)",
+      "marks": 5,
+      "what_was_tested": "Rice: outcomes using futures and forward hedging strategies (Q9 pass rate 36%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q9(b)",
+      "marks": 3,
+      "what_was_tested": "Optimal commodity hedging strategy with justification (Q9 pass rate 36%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "PMEX and PSX contract specifications were not checked; contract sizes in examples are illustrative.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

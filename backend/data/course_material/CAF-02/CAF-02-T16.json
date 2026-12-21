@@ -1,0 +1,683 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T16",
+  "order": 16,
+  "section": "C",
+  "title": "Returns of income, wealth statements and reconciliation",
+  "standards": [
+    "Syllabus C.a.1",
+    "Syllabus C.a.2",
+    "Syllabus C.a.3",
+    "Syllabus C.a.4"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "C.a.1 (P2/T2): Explain tax compliance requirements and related submissions",
+    "C.a.2 (P2/T2): Identify persons required to furnish a return of income and wealth statement",
+    "C.a.3 (P2/T2): Explain the provisions of law relating to the method of filing, revision, due dates for filing and extension in the date for filing of return / statement",
+    "C.a.4 (P2/T2): Prepare return of income and wealth statement along with its reconciliation"
+  ],
+  "summary": "This chapter covers income tax compliance submissions: persons required to file returns, wealth statements and foreign income and assets statements, wealth reconciliation, method of filing, due dates and extensions, discontinuance notices, revision of returns and wealth statements, and a practical return preparation walk-through.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Compliance requirements and related submissions",
+      "content": "Income tax compliance involves several submissions, usually made electronically through the FBR's IRIS portal:\n\n| Submission | Section | Who |\n|---|---|---|\n| Return of income | 114 | Persons listed in S2 |\n| Wealth statement | 116 | Individuals filing a return (and certain others) |\n| Foreign income and assets statement | 116A | Resident individuals with foreign income or assets above specified thresholds |\n| Notice of discontinuance of business | 117 | Persons discontinuing a business |\n| Withholding statements | 165 | Persons required to deduct or collect tax |\n| Advance tax payments | 147 | Persons with non-salary income above threshold |\n\n**Method (section 118(1)).** Returns and statements are furnished in the **prescribed manner**, which is electronic filing for most persons. Section 118(2A) requires an individual whose salary for the year is **Rs. 500,000 or more** to file electronically with proof of tax deducted and the wealth statement.\n\n**Supporting documents.** Returns must be accompanied by the documents prescribed, such as proof of deduction or payment of tax, and for persons with business income, accounts or statements as required by the Income Tax Rules.\n\n**Signature and verification.** A return must be signed (electronically) by the person or an authorised representative.\n\n**Consequences of compliance.** Filing a return places the person on the **Active Taxpayers' List** (if filed by the due date or with surcharge), which affects withholding rates and access to certain transactions.\n\n**Non-compliance** attracts penalties, default surcharge, best judgment assessments and enforcement measures against non-filers (old Autumn 2025 paper).",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Persons required to file a return",
+      "content": "**Section 114(1)** requires the following to file a return of income for a tax year:\n\n- every **company**;\n- every person (other than a company) whose **taxable income exceeds the maximum amount not chargeable to tax** (Rs. 600,000 for individuals in tax year 2027);\n- every **non-profit organisation** and welfare institution approved under the law;\n- persons who held an NTN in respect of business, or meet asset or expenditure tests, for example persons who:\n  - own **immovable property** with land area or covered area above specified limits in specified areas;\n  - own a **motor vehicle** above specified engine capacity;\n  - are registered for sales tax, or are members of a chamber of commerce or trade body;\n  - have a commercial or industrial electricity connection with bills above a threshold;\n  - have claimed a loss for the year or earlier years.\n\n**Notice by Commissioner (section 114(4)).** The Commissioner may require a person (or a legal representative of a deceased person) to file a return for any of the last five tax years by notice.\n\n**Non-residents.** A non-resident individual is required to file if he has Pakistan-source taxable income above the threshold. Spring 2026 MCQ: whether a non-resident must file a return, wealth statement and foreign assets statement.\n\n**Old Spring 2025 paper** asked for persons required to file a return based on asset ownership; examiners noted students gave incomplete lists.\n\n**Example.** Ayaz, salaried, earns Rs. 550,000 a year but owns a 1,300 cc car and a house. Even though his income is below Rs. 600,000, he may be required to file because of the asset tests; the exact thresholds in section 114 decide.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R10",
+        "R14"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Wealth statement and foreign income and assets statement",
+      "content": "**Wealth statement (section 116).** A resident individual who files a return must also furnish a **wealth statement** showing, as at the end of the tax year:\n\n- total **assets and liabilities** of the person, spouse, minor children and other dependants (with their own declarations where applicable);\n- **assets transferred** to other persons during the year and the consideration;\n- **personal expenses** of the year (in the reconciliation format);\n- other information as prescribed.\n\nAssets are shown at **cost**, not market value; for example listed shares at cost (old Autumn 2024 examiners).\n\n**Revision.** A person may revise a wealth statement to correct an omission or wrong statement, before a notice of amendment is issued for that year, with reasons.\n\n**Foreign income and assets statement (section 116A).** A **resident individual** whose foreign income or foreign assets exceed the thresholds in the law must file a statement of foreign income and assets with the return. The old Spring 2020 examiners noted this requirement applies to resident individuals.\n\n**Joint and minor assets.** Assets held in the names of minor children or dependent spouse are included unless they file their own statements.\n\n**Why the wealth statement matters.** The FBR compares wealth growth with declared income. Unexplained increases can be taxed as income (concealed income/assets), so the reconciliation must balance.\n\n**Common errors.** Old Autumn 2024 examiners noted confusion between the wealth statement (a position statement) and the wealth reconciliation (the movement statement), and wrong treatment of loan repayments.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R8",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Wealth reconciliation",
+      "content": "A **wealth reconciliation** explains the change in net assets during the year:\n\n> Net assets at end of year − net assets at beginning = income (all types) + other inflows − personal expenses − other outflows\n\n**Inflows**\n\n- income declared under all heads (taxable income);\n- **exempt income** (agricultural income, exempt gifts);\n- income subject to **final tax** (dividends, prizes), net of tax;\n- gifts and inheritances received;\n- loans received (which also appear as liabilities).\n\n**Outflows**\n\n- personal and household expenses;\n- taxes paid;\n- gifts made;\n- losses on disposal of assets (or the difference between cost and sale price).\n\n**Example.** Opening net assets Rs. 20,000,000. During the year: taxable income Rs. 5,000,000; tax paid Rs. 900,000; agricultural income Rs. 1,000,000; dividend net of tax Rs. 255,000; personal expenses Rs. 2,500,000; gift received from father Rs. 1,000,000.\n\n- Increase = Rs. 5,000,000 − Rs. 900,000 + Rs. 1,000,000 + Rs. 255,000 − Rs. 2,500,000 + Rs. 1,000,000 = **Rs. 3,855,000**.\n- Closing net assets should be Rs. 20,000,000 + Rs. 3,855,000 = **Rs. 23,855,000**.\n\nIf the wealth statement shows Rs. 25,000,000, the unexplained difference of Rs. 1,145,000 must be explained or it may be treated as income.\n\nOld Spring 2019 examiners asked students to reconcile wealth with the wealth statement; the old Autumn 2024 paper (Rustom Mirza case) did the same with a price differential and loan repayments.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R8",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Due dates and extension",
+      "content": "**Section 118 – due dates**\n\n| Person | Due date |\n|---|---|\n| Company with tax year ending 1 January – 30 June | **31 December** following the end of the tax year |\n| Company with tax year ending at any other time | **30 September** following the end of the tax year |\n| Individuals, AOPs and others (salaried or not) | **30 September** following the end of the tax year |\n| Wealth statement and foreign assets statement | With the return |\n| Return required by notice | Date specified in the notice (not less than 30 days, as prescribed) |\n\nSo for tax year 2027 (ending 30 June 2027), an individual's return is due by **30 September 2027**, and a company with a 30 June year end files by **31 December 2027**.\n\n**Extension (section 119).** A person may apply to the Commissioner **before the due date** for an extension. The Commissioner may grant an extension for a limited period where there are reasonable grounds, such as absence from Pakistan, sickness or other misadventure. The FBR may also extend dates generally by notification.\n\n**Discontinuance.** A person who discontinues a business must notify the Commissioner within **15 days** of discontinuance (section 117; old Spring 2019 examiners), and the Commissioner may require a return for the period up to discontinuance.\n\n**Spring 2026 Q3(a)** tested due dates for companies with different year ends, individuals and AOPs, discontinuance notices, returns on notice, revised returns and revised wealth statements; examiners reported the last five points were poorly answered.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R14"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Revision of returns",
+      "content": "**Section 114(6) – revised return.** A person who discovers an **omission or wrong statement** in a return may file a revised return, subject to conditions:\n\n- it is accompanied by the **revised accounts or statement** where applicable;\n- the **reasons** for revision are given;\n- the tax payable on the revised return is paid;\n- for a revision after the period specified in the law (for example after a short window from the original filing), the **approval of the Commissioner** in writing is required; the Commissioner's decision must be made within a set time, failing which approval is **deemed** granted (old Autumn 2021 examiners).\n\n**Effect.** A revised return replaces the original and is treated as an assessment order under section 120 (T17), restarting relevant limitation periods.\n\n**Revised wealth statement.** May be filed to correct an omission or wrong statement **before** receipt of a notice under section 122(9) for that tax year, with reasons.\n\n**Who should revise.** A taxpayer who omits income (for example an unreported rental receipt) should revise voluntarily to reduce exposure to penalties and default surcharge.\n\n**Example.** Sadia filed her tax year 2026 return on 25 September 2026 and later found she had missed bank profit of Rs. 300,000. She can file a revised return with reasons and pay the extra tax. If the revision falls outside the period allowed without approval, she must obtain the Commissioner's approval, which is deemed granted if the Commissioner does not respond within the specified time.\n\nOld Spring 2023 examiners asked for revised return provisions; students omitted the approval and deemed-approval rules.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R6",
+        "R5"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Preparing the return: a practical walk-through",
+      "content": "**Step 1 – Gather information.** Salary certificate, bank profit certificates, withholding certificates, rent agreements, business accounts, asset purchase and sale documents, foreign income details.\n\n**Step 2 – Classify income** under the five heads and separate final-tax and separate-block items.\n\n**Step 3 – Compute taxable income and tax** (T15), including credits and minimum tax.\n\n**Step 4 – Enter withholding taxes** from certificates and the FBR's annual statement; reconcile differences.\n\n**Step 5 – Prepare the wealth statement:** assets at cost (property, vehicles, bank balances, investments, cash, jewellery), liabilities (loans), and assets of dependants.\n\n**Step 6 – Prepare the reconciliation:** check that opening net assets plus inflows less outflows equals closing net assets.\n\n**Step 7 – File electronically** by 30 September (individuals), pay tax due, and keep evidence.\n\n**Illustration of wealth statement extract**\n\n| Asset/liability | Rs. |\n|---|---|\n| House (cost) | 18,000,000 |\n| Car (cost) | 4,500,000 |\n| Listed shares (cost) | 1,200,000 |\n| Bank balances | 2,300,000 |\n| Less: car loan | (1,500,000) |\n| **Net assets** | **24,500,000** |\n\nThe return and wealth statement must tell a **consistent story**: income declared should explain the acquisition of new assets.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Return of income",
+      "definition": "Statement of a person's income and tax for a tax year (s114)."
+    },
+    {
+      "term": "Wealth statement",
+      "definition": "Statement of assets and liabilities at year end (s116)."
+    },
+    {
+      "term": "Wealth reconciliation",
+      "definition": "Statement explaining the change in net assets during the year."
+    },
+    {
+      "term": "Foreign income and assets statement",
+      "definition": "Statement of foreign income and assets by resident individuals above thresholds (s116A)."
+    },
+    {
+      "term": "Revised return",
+      "definition": "Return filed to correct an omission or wrong statement (s114(6))."
+    },
+    {
+      "term": "Extension of time",
+      "definition": "Commissioner's permission to file after the due date (s119)."
+    },
+    {
+      "term": "Discontinuance notice",
+      "definition": "Notice of ceasing business, due within 15 days (s117)."
+    },
+    {
+      "term": "IRIS",
+      "definition": "FBR's online portal for filing returns and statements."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Wealth reconciliation",
+      "content": "Closing net assets = opening net assets + all income (taxable, exempt, final net) + gifts/loans received − tax − personal expenses − gifts made − losses",
+      "when_to_use": "Reconciliation questions."
+    },
+    {
+      "name": "Due dates",
+      "content": "Individuals/AOPs: 30 Sept; companies Jan-Jun year end: 31 Dec; others: 30 Sept",
+      "when_to_use": "Filing deadlines."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "State the due date of the return for tax year 2027 for: (a) a salaried individual; (b) a company with a 30 June year end; (c) a company with a special tax year ending 30 September 2026 (tax year 2027); (d) an AOP.",
+      "solution_steps": [
+        "(a) 30 September 2027.",
+        "(b) Year ends between 1 January and 30 June: 31 December 2027.",
+        "(c) Year ends outside January-June: 30 September following the end of that year, i.e. 30 September 2027.",
+        "(d) 30 September 2027."
+      ],
+      "final_answer": "(a) 30 Sept 2027; (b) 31 Dec 2027; (c) 30 Sept 2027; (d) 30 Sept 2027.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Opening net assets Rs. 12,000,000; closing net assets Rs. 15,500,000. Taxable income Rs. 4,000,000; tax paid Rs. 600,000; exempt agricultural income Rs. 800,000; household expenses Rs. 1,600,000; loss on sale of a car (cost Rs. 3,000,000, sold Rs. 2,400,000). Reconcile.",
+      "solution_steps": [
+        "Expected increase = Rs. 4,000,000 − Rs. 600,000 + Rs. 800,000 − Rs. 1,600,000 − Rs. 600,000 (car loss) = Rs. 2,000,000.",
+        "Expected closing = Rs. 12,000,000 + Rs. 2,000,000 = Rs. 14,000,000.",
+        "Actual closing Rs. 15,500,000 → unexplained Rs. 1,500,000."
+      ],
+      "final_answer": "Unexplained difference Rs. 1,500,000, which must be explained.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Imran filed his tax year 2026 return on time. In March 2027 he discovers he omitted rent of Rs. 1,200,000 and wrongly claimed a donation credit. Advise on his options and the procedure.",
+      "solution_steps": [
+        "He may file a revised return under s114(6) to correct the omission and wrong claim.",
+        "He must give reasons, attach revised statements where applicable and pay the additional tax with default surcharge.",
+        "Because the revision is well after the original filing, he needs the Commissioner's written approval; if the Commissioner does not decide within the specified time, approval is deemed granted.",
+        "The revised return replaces the original and is treated as the assessment order.",
+        "He should also revise his wealth statement before any notice under s122(9) is received."
+      ],
+      "final_answer": "File a revised return (with approval/deemed approval), pay tax, and revise the wealth statement.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Thinking only persons with taxable income above Rs. 600,000 must file.",
+      "correct_way": "Asset, registration and other tests in s114 also require filing."
+    },
+    {
+      "mistake": "Showing assets at market value in the wealth statement.",
+      "correct_way": "Show assets at cost."
+    },
+    {
+      "mistake": "Mixing up wealth statement and wealth reconciliation.",
+      "correct_way": "The statement shows the position; the reconciliation explains the change."
+    },
+    {
+      "mistake": "Leaving exempt and final-tax income out of the reconciliation.",
+      "correct_way": "All inflows, including exempt and final-tax income, explain wealth."
+    },
+    {
+      "mistake": "Applying the 31 December due date to all companies.",
+      "correct_way": "Only companies with tax years ending between 1 January and 30 June."
+    },
+    {
+      "mistake": "Forgetting deemed approval for revised returns.",
+      "correct_way": "State that approval is deemed if the Commissioner does not decide in time."
+    }
+  ],
+  "exam_tips": [
+    "List due dates in a table to answer quickly.",
+    "In reconciliations, start from opening net assets and show each inflow and outflow.",
+    "When asked who must file, give income-based and asset-based categories.",
+    "State the conditions for revision as bullet points."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "An individual's return for tax year 2027 is due by:",
+      "options": [
+        "30 September 2027",
+        "31 December 2027",
+        "30 June 2027",
+        "31 August 2027"
+      ],
+      "answer": 0,
+      "explanation": "s118(3).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Assets in a wealth statement are shown at:",
+      "options": [
+        "Market value",
+        "Cost",
+        "FBR valuation",
+        "Insured value"
+      ],
+      "answer": 1,
+      "explanation": "Cost.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which person must always file a return?",
+      "options": [
+        "Low-income salaried person",
+        "Minor with no income",
+        "Every company",
+        "Non-resident without income"
+      ],
+      "answer": 2,
+      "explanation": "s114.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Notice of discontinuance of business must be given within:",
+      "options": [
+        "30 days",
+        "60 days",
+        "7 days",
+        "15 days"
+      ],
+      "answer": 3,
+      "explanation": "s117.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A company with a 31 March year end must file by:",
+      "options": [
+        "31 December following",
+        "30 September following",
+        "31 March following",
+        "30 June following"
+      ],
+      "answer": 0,
+      "explanation": "Jan-June year ends.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Which is an inflow in a wealth reconciliation?",
+      "options": [
+        "Household expenses",
+        "Exempt agricultural income",
+        "Tax paid",
+        "Gifts made"
+      ],
+      "answer": 1,
+      "explanation": "Inflow.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A foreign income and assets statement is filed by:",
+      "options": [
+        "All listed companies",
+        "Non-resident individuals",
+        "Residents above thresholds",
+        "All registered AOPs"
+      ],
+      "answer": 2,
+      "explanation": "s116A.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A revised wealth statement can be filed before receipt of a notice under:",
+      "options": [
+        "Section 114(4)",
+        "Section 120",
+        "Section 127",
+        "Section 122(9)"
+      ],
+      "answer": 3,
+      "explanation": "Condition.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Salaried individuals with salary of at least what must e-file with wealth statement?",
+      "options": [
+        "Rs. 500,000",
+        "Rs. 600,000",
+        "Rs. 1,000,000",
+        "Rs. 1,200,000"
+      ],
+      "answer": 0,
+      "explanation": "s118(2A).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "If the Commissioner does not decide on approval of a revised return in time, approval is:",
+      "options": [
+        "Refused",
+        "Deemed granted",
+        "Referred to the FBR",
+        "Lapsed"
+      ],
+      "answer": 1,
+      "explanation": "Deemed approval.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Opening net assets Rs. 10m; income Rs. 3m; expenses Rs. 1m; tax Rs. 0.5m. Expected closing net assets:",
+      "options": [
+        "Rs. 13,000,000",
+        "Rs. 12,000,000",
+        "Rs. 11,500,000",
+        "Rs. 14,500,000"
+      ],
+      "answer": 2,
+      "explanation": "10 + 3 − 1 − 0.5.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "The Commissioner may require a return by notice for:",
+      "options": [
+        "Any past year",
+        "Only the current year",
+        "The next tax year",
+        "Any of the last five years"
+      ],
+      "answer": 3,
+      "explanation": "s114(4).",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "State the due dates for filing returns of income under section 118.",
+      "model_answer": "1. Company with tax year ending 1 January – 30 June: 31 December following the end of the tax year.\n2. Company with tax year ending at other times: 30 September following the end of the tax year.\n3. Individuals and AOPs: 30 September following the end of the tax year.\n4. Wealth statement and foreign assets statement: with the return.",
+      "marking_points": [
+        {
+          "point": "Jan-Jun companies",
+          "marks": 1
+        },
+        {
+          "point": "Other companies",
+          "marks": 1
+        },
+        {
+          "point": "Individuals/AOPs",
+          "marks": 1
+        },
+        {
+          "point": "Statements",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain the conditions for filing a revised return of income.",
+      "model_answer": "1. The person discovers an omission or wrong statement in the return.\n2. The revised return is accompanied by revised accounts or statements, where applicable.\n3. Reasons for revision are given.\n4. Tax payable on the revised return is paid.\n5. Commissioner's approval is needed where required by the law; if not decided within the specified time, approval is deemed granted.",
+      "marking_points": [
+        {
+          "point": "Omission",
+          "marks": 1
+        },
+        {
+          "point": "Revised accounts",
+          "marks": 1
+        },
+        {
+          "point": "Reasons",
+          "marks": 1
+        },
+        {
+          "point": "Tax paid",
+          "marks": 1
+        },
+        {
+          "point": "Approval/deemed",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Opening net assets Rs. 30,000,000; closing per wealth statement Rs. 34,000,000. Taxable income Rs. 6,000,000; tax paid Rs. 1,400,000; dividend net Rs. 340,000; gift from mother Rs. 500,000; personal expenses Rs. 2,000,000; gift made to sister Rs. 200,000. Prepare the reconciliation and comment.",
+      "model_answer": "1. Inflows: taxable income Rs. 6,000,000 + dividend Rs. 340,000 + gift received Rs. 500,000 = **Rs. 6,840,000**.\n2. Outflows: tax Rs. 1,400,000 + expenses Rs. 2,000,000 + gift made Rs. 200,000 = **Rs. 3,600,000**.\n3. Net increase = Rs. 6,840,000 − Rs. 3,600,000 = **Rs. 3,240,000**.\n4. Expected closing = Rs. 30,000,000 + Rs. 3,240,000 = **Rs. 33,240,000**.\n5. Unexplained = Rs. 34,000,000 − Rs. 33,240,000 = **Rs. 760,000**.\n6. The difference must be explained, or it may be treated as concealed income.",
+      "marking_points": [
+        {
+          "point": "Inflows",
+          "marks": 1
+        },
+        {
+          "point": "Outflows",
+          "marks": 1
+        },
+        {
+          "point": "Increase",
+          "marks": 1
+        },
+        {
+          "point": "Expected closing",
+          "marks": 1
+        },
+        {
+          "point": "Difference",
+          "marks": 1
+        },
+        {
+          "point": "Comment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "Must a non-resident file a wealth statement?",
+    "Can a spouse's assets be shown in my wealth statement?",
+    "What if I miss the extension application deadline?",
+    "Is a nil return required if I have no income but own a car?",
+    "How do I value inherited assets in the wealth statement?",
+    "Does filing a revised return stop penalties?",
+    "Can a return be filed on paper?",
+    "What happens if my reconciliation does not balance?",
+    "Do I report jewellery in the wealth statement?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: who must file a wealth statement (among weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(a)",
+      "marks": 6,
+      "what_was_tested": "Due dates: companies with different year ends, individuals/AOPs, discontinuance, returns on notice, revised return and wealth statement (Q3 pass rate 17%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: non-resident's obligation to file return, wealth statement and foreign assets statement (among weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q3(c)(i)",
+      "marks": 2,
+      "what_was_tested": "Return filing by retailer, exempt dealer, manufacturer, exporter and widow (Q3 pass rate 12%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4(b)",
+      "marks": 4,
+      "what_was_tested": "Persons required to file a return based on assets (Q4 pass rate 11%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q2(b)",
+      "marks": 7,
+      "what_was_tested": "Wealth statement and wealth reconciliation (Q2 pass rate 40%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q5(b)",
+      "marks": null,
+      "what_was_tested": "Revised return provisions (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q3(b)",
+      "marks": null,
+      "what_was_tested": "Deemed approval of revised return (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q3(b)",
+      "marks": null,
+      "what_was_tested": "Foreign income and assets statement for resident individuals (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf"
+    },
+    {
+      "session": "Spring 2019",
+      "question_no": "Q3(a)",
+      "marks": null,
+      "what_was_tested": "Wealth reconciliation with wealth statement (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Section 114(1) asset-based filing tests (property sizes, engine capacity, electricity bill thresholds) and s116A thresholds were not extracted from the 2026 text; they are described without figures.",
+    "The time window for filing a revised return without approval and the Commissioner's decision period for approval under s114(6) were not extracted; they are described generally.",
+    "Extension periods under s119 were not extracted.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

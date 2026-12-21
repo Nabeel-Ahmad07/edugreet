@@ -1,0 +1,550 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T10",
+  "order": 10,
+  "section": "B",
+  "title": "Systematic risk and the Capital Asset Pricing Model",
+  "standards": [
+    "Syllabus B.3"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B.3 (P2/T2): Analyze capital asset's sensitivity to systematic risk, expected return of market and risk-free assets"
+  ],
+  "summary": "This chapter covers risk and return, systematic and unsystematic risk and diversification, beta and its drivers, the Capital Asset Pricing Model, the security market line and mispricing, project-specific discount rates and a comparison of CAPM with the dividend growth model.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Risk and return",
+      "content": "Investors require a higher **expected return** to accept higher **risk**. In finance, risk means the **variability** of returns around their expected value, usually measured by the standard deviation.\n\n**Total risk** of a security has two components:\n\n| Component | Also called | Source | Can it be diversified away? |\n|---|---|---|---|\n| **Unsystematic risk** | Specific, unique, diversifiable risk | Company or industry events: strikes, management errors, product recalls, lawsuits | **Yes** – by holding many securities |\n| **Systematic risk** | Market, non-diversifiable risk | Economy-wide factors: interest rates, inflation, recession, political events, exchange rates | **No** |\n\n**Diversification.** Combining securities whose returns are not perfectly correlated reduces portfolio risk. As the number of securities increases, unsystematic risk falls towards zero, leaving only systematic risk. Most of the benefit is achieved with about 15 to 30 well-chosen shares.\n\n**Implication.** Because rational investors can diversify away unsystematic risk at little cost, the market rewards investors only for bearing **systematic risk**. This is the foundation of the **Capital Asset Pricing Model (CAPM)**.\n\n**Autumn 2026 MCQ.** An investor holding all 30 shares of the KSE-30 Index in index weights cannot substantially eliminate **systematic (market) risk**; unsystematic risk is largely diversified.\n\n**Example.** A portfolio of only two textile companies is exposed to industry-specific risks (cotton prices, export quotas). Adding banks, cement, energy and technology shares reduces those risks, but the portfolio still falls in a general market downturn.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Beta: measuring systematic risk",
+      "content": "**Beta (β)** measures a security's **sensitivity to market movements** – how much its return tends to change when the market return changes.\n\n| Beta | Interpretation |\n|---|---|\n| β = 1 | Moves in line with the market; same systematic risk as the market |\n| β > 1 | More volatile than the market (aggressive); amplifies market moves |\n| β < 1 | Less volatile (defensive) |\n| β = 0 | No systematic risk (e.g. the risk-free asset) |\n\n**Autumn 2026 MCQ.** An equity beta of **1.4** indicates that the share's return tends to move **40% more than the market** – for example a 10% market rise would be associated with about a 14% rise in the share, and a 10% fall with about a 14% fall. Its systematic risk is higher than the market's. This MCQ was among the weakest-answered.\n\n**What drives beta**\n\n- **Business risk** – cyclical industries (cement, autos, luxury goods) have higher betas than defensive ones (utilities, food, pharmaceuticals).\n- **Operating gearing** – high fixed costs amplify profit swings.\n- **Financial gearing** – more debt increases the volatility of returns to shareholders, so **equity betas** of geared companies are higher than **asset betas**.\n\n**Portfolio beta** is the weighted average of individual betas: a portfolio with 60% in a share of β 1.2 and 40% in a share of β 0.7 has β = 0.6 × 1.2 + 0.4 × 0.7 = 0.72 + 0.28 = **1.00**.\n\n**Estimating beta** – regression of the share's returns against market index returns over past periods; published betas are widely available.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "The Capital Asset Pricing Model",
+      "content": "**CAPM** gives the required return on a security (its cost of equity) based on systematic risk:\n\n> **E(Ri) = Rf + βi × (E(Rm) − Rf)**\n\n- **Rf** – risk-free rate (for example yield on short-term government securities such as treasury bills).\n- **E(Rm)** – expected return on the market portfolio.\n- **(E(Rm) − Rf)** – the **market risk premium**.\n- **βi** – the security's beta.\n\n**Worked example.** Rf 11%, expected market return 17%, β 1.4.\n\n- Market risk premium = 17% − 11% = 6%.\n- Required return = 11% + 1.4 × 6% = 11% + 8.4% = **19.4%**.\n\n**Careful reading.** If the question gives the **market risk premium** directly (say 6%), do **not** subtract Rf again. Old Spring 2023 examiners reported students recomputing a premium that was already given and obtaining a cost of equity **below the risk-free rate** – an obvious error. Old Spring 2022 examiners noted students failed to use CAPM when the question required it.\n\n**Using CAPM**\n\n- As **Ke** in WACC calculations (T09).\n- As a **project-specific discount rate** using a beta that reflects the project's risk.\n- To judge whether a share is fairly priced.\n\n**Assumptions:** investors are rational and diversified; a single period; borrowing and lending at the risk-free rate; no taxes or transaction costs; perfect information.",
+      "source_ids": [
+        "R1",
+        "R5",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "The security market line and mispricing",
+      "content": "The **security market line (SML)** plots required return against beta. It starts at Rf (β = 0) and passes through the market return (β = 1), with slope equal to the market risk premium.\n\n**Interpreting position relative to the SML**\n\n- A security whose **expected return** (from forecasts) is **above** its CAPM required return lies **above** the SML – it is **undervalued**; investors would buy, pushing the price up and expected return down.\n- A security with expected return **below** its required return lies **below** the SML – it is **overvalued**.\n- The difference is sometimes called **alpha**.\n\n**Worked example.** Rf 10%, market return 16% (premium 6%).\n\n| Share | Beta | Required return | Forecast return | Conclusion |\n|---|---|---|---|---|\n| A | 0.8 | 10% + 0.8 × 6% = 14.8% | 16% | Undervalued (alpha +1.2%) |\n| B | 1.5 | 10% + 1.5 × 6% = 19.0% | 17% | Overvalued (alpha −2.0%) |\n| C | 1.0 | 16.0% | 16% | Fairly priced |\n\n**Risk-free and market assets.** The risk-free asset has β = 0 and earns Rf; the market portfolio has β = 1 and earns Rm. Any combination of them lies on a straight line; CAPM extends this logic to individual securities using beta.\n\n**Exam use.** Questions may ask you to compute required returns for several investments, compare them with expected returns and recommend which to buy or reject.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Using CAPM for project appraisal",
+      "content": "WACC is appropriate only for projects with the **same risk** as the company. For projects with **different systematic risk**, CAPM can give a **risk-adjusted discount rate**.\n\n**Steps**\n\n1. Identify a **beta** representative of the project's business (for example, the beta of companies operating in the new industry).\n2. Compute the required return: Rf + β × market risk premium.\n3. Use this rate (or a WACC built from it) to discount project cash flows.\n\n**Worked example.** A food company (β 0.8) considers a new venture in cement, where comparable companies have β 1.3. Rf 11%, market risk premium 7%.\n\n- Company's own Ke = 11% + 0.8 × 7% = **16.6%**.\n- Project-specific Ke = 11% + 1.3 × 7% = **20.1%**.\n\nDiscounting the cement project at 16.6% would **understate its risk** and could lead to accepting a value-destroying project. If the project NPV at 20.1% is negative, it should be rejected even if positive at 16.6%.\n\n**Gearing note.** Equity betas of comparable firms reflect their financial gearing; advanced approaches adjust betas for differences in gearing (ungearing and regearing). In CAF 7 questions, use the beta given for the purpose stated.\n\n**Advantages of CAPM:** considers only systematic risk; widely used; provides project-specific rates. **Limitations:** unrealistic assumptions; beta estimates are historical and unstable; difficulty estimating Rm and Rf; single-factor model.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Comparing CAPM and the dividend growth model",
+      "content": "Both models estimate the **cost of equity**, but from different angles.\n\n| Aspect | Dividend growth model | CAPM |\n|---|---|---|\n| Basis | Present value of future dividends | Risk-return relationship |\n| Inputs | Current price, dividend, growth | Rf, beta, market return or premium |\n| Risk captured | Implicitly through price | Explicitly through beta (systematic only) |\n| Suits | Companies with stable dividend growth | Listed companies with reliable betas; project-specific rates |\n| Weaknesses | Sensitive to g; fails for non-dividend payers | Unrealistic assumptions; beta estimation errors |\n\n**Which to use in exams?** Use the model the question specifies or the data provided supports. Spring 2026 and Autumn 2026 WACC questions used the dividend growth model; old Spring 2022 required CAPM for one component.\n\n**Reconciling results.** If the two models give very different costs of equity, examine assumptions: an unrealistic growth rate, an outdated beta, or market mispricing.\n\n**Worked comparison.** Dividend just paid Rs. 9, growth 6%, ex-div price Rs. 95 → Ke = 9.54 ÷ 95 + 6% = 10.04% + 6% = **16.04%**. CAPM with Rf 11%, premium 6%, β 0.85 → Ke = 11% + 5.1% = **16.10%**. The close agreement increases confidence in a cost of equity of about 16%.\n\n**Interpreting a beta question in context.** Remember that beta reflects market sensitivity, not total risk; a share with high company-specific risk but low beta has a low CAPM required return.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Systematic risk",
+      "definition": "Market-wide risk that cannot be eliminated by diversification."
+    },
+    {
+      "term": "Unsystematic risk",
+      "definition": "Company-specific risk that can be diversified away."
+    },
+    {
+      "term": "Diversification",
+      "definition": "Holding many securities to reduce unsystematic risk."
+    },
+    {
+      "term": "Beta",
+      "definition": "Measure of a security's sensitivity to market returns."
+    },
+    {
+      "term": "Risk-free rate",
+      "definition": "Return on an investment with no default risk, e.g. treasury bills."
+    },
+    {
+      "term": "Market risk premium",
+      "definition": "Expected market return minus the risk-free rate."
+    },
+    {
+      "term": "CAPM",
+      "definition": "Model: required return = Rf + β × (Rm − Rf)."
+    },
+    {
+      "term": "Security market line",
+      "definition": "Graph of required return against beta."
+    },
+    {
+      "term": "Alpha",
+      "definition": "Difference between forecast return and CAPM required return."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "CAPM",
+      "content": "E(Ri) = Rf + βi × (E(Rm) − Rf)",
+      "when_to_use": "Cost of equity / required return."
+    },
+    {
+      "name": "Portfolio beta",
+      "content": "βp = Σ weight × β",
+      "when_to_use": "Portfolios."
+    },
+    {
+      "name": "Alpha",
+      "content": "Forecast return − CAPM required return",
+      "when_to_use": "Mispricing."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Rf 10%, market return 15%, beta 1.2. Compute the required return.",
+      "solution_steps": [
+        "Market risk premium = 15% − 10% = 5%.",
+        "Required return = 10% + 1.2 × 5% = 10% + 6% = 16%."
+      ],
+      "final_answer": "Required return 16%.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A portfolio holds Rs. 3 million in X (β 1.5), Rs. 5 million in Y (β 0.9) and Rs. 2 million in Z (β 0.6). Compute the portfolio beta and its required return if Rf is 11% and the market risk premium 6%.",
+      "solution_steps": [
+        "Total = Rs. 10 million; weights 30%, 50%, 20%.",
+        "βp = 0.3 × 1.5 + 0.5 × 0.9 + 0.2 × 0.6 = 0.45 + 0.45 + 0.12 = 1.02.",
+        "Required return = 11% + 1.02 × 6% = 11% + 6.12% = 17.12%."
+      ],
+      "final_answer": "Portfolio beta 1.02; required return 17.12%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Rf 9%, market return 15%. Share P (β 1.3) is forecast to return 18%; share Q (β 0.7) is forecast to return 12%. Advise.",
+      "solution_steps": [
+        "Premium = 15% − 9% = 6%.",
+        "P required = 9% + 1.3 × 6% = 16.8%; forecast 18% → alpha +1.2%, undervalued: buy.",
+        "Q required = 9% + 0.7 × 6% = 13.2%; forecast 12% → alpha −1.2%, overvalued: avoid or sell."
+      ],
+      "final_answer": "Buy P; avoid Q.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Subtracting Rf from a market risk premium that is already given.",
+      "correct_way": "Use the premium directly when provided."
+    },
+    {
+      "mistake": "Treating total risk as what CAPM rewards.",
+      "correct_way": "Only systematic risk (beta) is priced."
+    },
+    {
+      "mistake": "Interpreting beta 1.4 as 1.4% return.",
+      "correct_way": "It means the share moves about 1.4 times the market."
+    },
+    {
+      "mistake": "Using the company WACC for a project of different risk.",
+      "correct_way": "Use a project-specific beta in CAPM."
+    },
+    {
+      "mistake": "Believing diversification removes all risk.",
+      "correct_way": "Systematic risk remains."
+    }
+  ],
+  "exam_tips": [
+    "Write the CAPM formula, then substitute values.",
+    "Check whether market return or market premium is given.",
+    "Comment on whether a beta indicates aggressive or defensive shares.",
+    "Compare forecast and required returns to judge mispricing."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Risk that cannot be removed by diversification is:",
+      "options": [
+        "Systematic risk",
+        "Unsystematic risk",
+        "Specific risk",
+        "Unique risk"
+      ],
+      "answer": 0,
+      "explanation": "Definition.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A beta of 1.4 means the share is likely to:",
+      "options": [
+        "Move less than the market",
+        "Move about 1.4 times the market",
+        "Have no market risk",
+        "Earn 1.4% above Rf"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 MCQ theme.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Rf 10%, Rm 16%, β 1.0. Required return is:",
+      "options": [
+        "10%",
+        "6%",
+        "16%",
+        "26%"
+      ],
+      "answer": 2,
+      "explanation": "Market return.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The beta of the risk-free asset is:",
+      "options": [
+        "1.0",
+        "0.5",
+        "−1.0",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "No systematic risk.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An investor holding all KSE-30 shares in index weights still bears:",
+      "options": [
+        "Systematic risk",
+        "Only company-specific risk",
+        "No risk at all",
+        "Only liquidity risk"
+      ],
+      "answer": 0,
+      "explanation": "Autumn 2026 MCQ theme.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Rf 12%, market risk premium 5%, β 1.2. Required return is:",
+      "options": [
+        "14.4%",
+        "18.0%",
+        "17.0%",
+        "20.4%"
+      ],
+      "answer": 1,
+      "explanation": "12% + 6%.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A share with forecast return above its CAPM required return is:",
+      "options": [
+        "Overvalued",
+        "Fairly priced",
+        "Undervalued",
+        "Risk-free"
+      ],
+      "answer": 2,
+      "explanation": "Above SML.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which factor increases a company's equity beta?",
+      "options": [
+        "Lower operating gearing",
+        "Defensive products",
+        "Less debt",
+        "Higher financial gearing"
+      ],
+      "answer": 3,
+      "explanation": "Gearing.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "50% in β 1.6 and 50% in β 0.4 gives a portfolio beta of:",
+      "options": [
+        "1.0",
+        "2.0",
+        "0.8",
+        "1.2"
+      ],
+      "answer": 0,
+      "explanation": "Average.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Using a low company WACC to appraise a high-risk project may lead to:",
+      "options": [
+        "Rejecting good projects",
+        "Accepting value-losing projects",
+        "No effect on decisions",
+        "Lower project NPVs"
+      ],
+      "answer": 1,
+      "explanation": "Risk understated.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "If a calculated cost of equity is below the risk-free rate with a positive beta, the likely error is:",
+      "options": [
+        "Using a high beta",
+        "Ignoring tax",
+        "Subtracting Rf from a given premium",
+        "Using market values"
+      ],
+      "answer": 2,
+      "explanation": "Old Spring 2023 comment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Which is a limitation of CAPM?",
+      "options": [
+        "Considers systematic risk",
+        "Gives project rates",
+        "Widely used",
+        "Beta estimates may be unstable"
+      ],
+      "answer": 3,
+      "explanation": "Limitation.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Distinguish between systematic and unsystematic risk and explain the effect of diversification.",
+      "model_answer": "1. Systematic risk arises from market-wide factors such as interest rates and recessions.\n2. Unsystematic risk arises from company-specific events such as strikes or recalls.\n3. Diversification reduces unsystematic risk as more securities are held.\n4. Systematic risk remains, so investors are rewarded only for it.",
+      "marking_points": [
+        {
+          "point": "Systematic",
+          "marks": 1
+        },
+        {
+          "point": "Unsystematic",
+          "marks": 1
+        },
+        {
+          "point": "Diversification",
+          "marks": 1
+        },
+        {
+          "point": "Reward",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A company's beta is 1.25, Rf is 10.5% and the expected market return is 16.5%. Compute Ke and explain two assumptions of CAPM.",
+      "model_answer": "1. Market risk premium = 16.5% − 10.5% = **6%**.\n2. Ke = 10.5% + 1.25 × 6% = 10.5% + 7.5% = **18%**.\n3. Assumption: investors hold well-diversified portfolios.\n4. Assumption: investors can borrow and lend at the risk-free rate.\n5. Assumption: single-period horizon with no taxes or transaction costs.",
+      "marking_points": [
+        {
+          "point": "Premium",
+          "marks": 1
+        },
+        {
+          "point": "Ke",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 1",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 2",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 3",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A company with beta 0.9 plans a project in a riskier industry whose firms have beta 1.4. Rf is 11% and the market risk premium 6%. Compute both discount rates and explain which should be used.",
+      "model_answer": "1. Company Ke = 11% + 0.9 × 6% = **16.4%**.\n2. Project rate = 11% + 1.4 × 6% = **19.4%**.\n3. The project has higher systematic risk than the company.\n4. Using 16.4% would understate risk and overstate NPV.\n5. The project should be appraised at about 19.4% (adjusted for gearing if needed).\n6. Accept only if NPV at the risk-adjusted rate is positive.",
+      "marking_points": [
+        {
+          "point": "Company Ke",
+          "marks": 1
+        },
+        {
+          "point": "Project rate",
+          "marks": 1
+        },
+        {
+          "point": "Risk difference",
+          "marks": 1
+        },
+        {
+          "point": "Consequence",
+          "marks": 1
+        },
+        {
+          "point": "Choice",
+          "marks": 1
+        },
+        {
+          "point": "Decision rule",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Why are investors not rewarded for unsystematic risk?",
+    "How is beta estimated in practice?",
+    "Can beta be negative?",
+    "Which rate is the risk-free rate in Pakistan?",
+    "What is the difference between equity and asset beta?",
+    "How many shares are needed for good diversification?",
+    "What does alpha mean?",
+    "Is CAPM better than the dividend growth model?",
+    "Does high total risk mean high beta?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(v)",
+      "marks": null,
+      "what_was_tested": "MCQ: meaning of an equity beta of 1.4 (among weakest MCQs; individual MCQ marks not confirmed)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vi)",
+      "marks": null,
+      "what_was_tested": "MCQ: risk not eliminated by holding all KSE-30 shares (individual MCQ marks not confirmed)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q10(a)",
+      "marks": 7,
+      "what_was_tested": "WACC using CAPM where the market risk premium was given (Q10 pass rate 51%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6",
+      "marks": 10,
+      "what_was_tested": "Cost of equity using CAPM within a WACC comparison (Q6 pass rate 31%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Gearing adjustments to betas (ungearing and regearing) are mentioned but not developed, as the syllabus outcome does not explicitly require them.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

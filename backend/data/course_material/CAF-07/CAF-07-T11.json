@@ -1,0 +1,547 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T11",
+  "order": 11,
+  "section": "B",
+  "title": "Risk management framework and ISO 31000",
+  "standards": [
+    "Syllabus B.4"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "B.4 (P2/T2): Apply risk management techniques including financial risk management on business entities"
+  ],
+  "summary": "This chapter covers risk and risk management benefits, types of risk with emphasis on financial risks, ISO 31000's principles, framework and process, risk treatment options and internal and external financial risk management techniques, risk appetite and evaluating proposed measures in scenarios.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Risk and risk management",
+      "content": "**Risk** is the effect of uncertainty on objectives – it can be negative (threats) or positive (opportunities). **Risk management** is the coordinated set of activities an organisation uses to identify, assess, treat and monitor risks so that objectives are more likely to be achieved.\n\n**Benefits of effective risk management** (old Autumn 2024 examiners expected four **distinct** benefits, not repetition):\n\n- **Improved likelihood of achieving objectives.**\n- **Better governance** and accountability.\n- **Effective and efficient use of resources** – spending on controls where they matter most.\n- **Compliance** with legal and regulatory requirements.\n- Better decision-making based on understanding of risk.\n- Increased stakeholder confidence (lenders, investors, regulators).\n- Fewer surprises and losses; improved resilience.\n\n**Types of risk**\n\n| Category | Examples |\n|---|---|\n| **Strategic** | Wrong strategy, competitor moves, technological disruption |\n| **Operational** | Process failures, fraud, supply disruption, IT failure |\n| **Financial** | Market, credit and liquidity risk |\n| **Compliance / legal** | Breach of laws and regulations |\n| **Reputational** | Loss of trust from scandals or poor service |\n| **Environmental / ESG** | Climate events, pollution, social controversies |\n\n**Pure vs speculative risk.** Pure risk has only a downside (fire); speculative risk can produce gains or losses (currency movements). Old Spring 2023 examiners noted students gave these general categories when asked for categories of **financial risk**.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Financial risks",
+      "content": "**Financial risks** arise from financial markets and transactions:\n\n**Market risk**\n\n- **Foreign exchange (currency) risk** – changes in exchange rates affect the value of foreign receipts, payments, assets and liabilities.\n  - *Transaction risk*: actual cash flows in foreign currency (an exporter's receivable).\n  - *Translation risk*: restating foreign subsidiaries' accounts.\n  - *Economic risk*: long-term effect on competitiveness.\n- **Interest rate risk** – changes in rates affect borrowing costs, investment income and the value of fixed-rate instruments.\n- **Commodity price risk** – changes in prices of inputs or outputs (cotton, oil, wheat, metals).\n- **Equity price risk** – changes in share prices of investments held.\n\n**Credit (counterparty) risk** – customers or counterparties fail to pay.\n\n**Liquidity risk** – inability to meet obligations when due or to sell assets quickly without loss.\n\n**Autumn 2026 Q6(a)** gave ABC Textiles – an exporter to Europe that buys cotton and has variable-rate borrowing – and asked students to identify the **financial risk each measure targeted** and assess its suitability. Examiners found students could not identify the risks and failed to see that a **currency call option** and a **lender's option** were unsuitable; a **currency put option** (for euro receipts) and a **borrower's option (cap)** were needed.\n\n**Mapping exposure to risk**\n\n| Situation | Financial risk |\n|---|---|\n| EUR receivable in three months | Currency (transaction) risk |\n| KIBOR-linked loan | Interest rate risk |\n| Future purchase of cotton | Commodity price risk |\n| Large credit sales to one customer | Credit risk |",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "ISO 31000: principles and framework",
+      "content": "**ISO 31000 Risk management – Guidelines** (issued by the International Organization for Standardization) provides a generic approach applicable to any organisation. It has three parts: **principles**, **framework** and **process**.\n\n**Principles** – risk management should be:\n\n- **Integrated** into all organisational activities;\n- **Structured and comprehensive**;\n- **Customised** to the organisation's context;\n- **Inclusive** – appropriate involvement of stakeholders;\n- **Dynamic** – responding to change;\n- based on the **best available information**;\n- mindful of **human and cultural factors**;\n- **continually improved**.\n\nThe central purpose is the **creation and protection of value**.\n\n**Framework** – how the organisation embeds risk management:\n\n- **Leadership and commitment** from top management and the board (the core of the framework);\n- **Integration** into governance, strategy and operations;\n- **Design** – understanding context, roles, resources, communication;\n- **Implementation**;\n- **Evaluation** of effectiveness;\n- **Improvement** – adapting and continually improving.\n\n**Why it matters.** Using a recognised framework improves consistency, communication with stakeholders and governance quality. ISO 31000 is a guideline, not a certification standard.\n\n**Example.** A bank's board sets risk appetite, assigns a chief risk officer, integrates risk reviews into credit approval and budgeting, and evaluates the framework annually – applying ISO 31000's framework elements.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "The ISO 31000 risk management process",
+      "content": "The **process** in ISO 31000 consists of:\n\n1. **Communication and consultation** – with internal and external stakeholders throughout.\n2. **Scope, context and criteria** – define objectives, internal and external context, risk criteria (how much risk is acceptable).\n3. **Risk assessment**:\n   - **Risk identification** – find, recognise and describe risks (sources, events, causes, consequences).\n   - **Risk analysis** – understand likelihood and consequences, often scoring them.\n   - **Risk evaluation** – compare results with risk criteria to decide which risks need treatment and priority.\n4. **Risk treatment** – select and implement options.\n5. **Monitoring and review** – check that controls work and risks change as expected.\n6. **Recording and reporting** – document and report to management and the board.\n\n**Risk matrix (analysis)**\n\n| Likelihood \\ Impact | Low | Medium | High |\n|---|---|---|---|\n| High | Medium priority | High priority | Critical |\n| Medium | Low | Medium | High |\n| Low | Low | Low | Medium |\n\n**Analysing likelihood and impact.** Likelihood can be expressed as a probability or a descriptive scale (rare to almost certain); impact can be measured in money, time, reputation or safety terms. Combining them gives a risk rating that ranks risks for attention. Ratings are judgements, so they should be reviewed by experienced staff and updated as circumstances change.\n\n**Example.** A pharmaceutical distributor identifies cold-chain temperature failure as a risk: likelihood medium, impact high (spoiled vaccines, penalties) → high priority. Treatment: temperature sensors, backup generators and insurance. Monitoring: daily temperature reports reviewed by quality staff; incidents reported monthly to the board.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Risk treatment options",
+      "content": "Once risks are evaluated, organisations choose treatments. A common classification (often summarised as **TARA** or the 4Ts):\n\n| Option | Meaning | Example |\n|---|---|---|\n| **Avoid (terminate)** | Stop the activity giving rise to the risk | Exit a volatile export market |\n| **Reduce (treat)** | Controls to lower likelihood or impact | Training, maintenance, diversification, hedging |\n| **Transfer (share)** | Shift risk to another party | Insurance, outsourcing, hedging contracts with banks |\n| **Accept (tolerate/retain)** | Bear the risk, often with monitoring | Minor risks within appetite |\n\nISO 31000 also notes that a risk may be **taken or increased** to pursue an opportunity.\n\n**Financial risk management techniques**\n\n- **Internal techniques**: matching foreign currency receipts and payments, netting, leading and lagging payments, invoicing in home currency, mix of fixed and variable debt, smoothing.\n- **External (market) techniques**: forwards, futures, options, forward rate agreements, money market hedges, swaps (T12-T14).\n\n**Choosing an appropriate technique (Autumn 2026 Q6(a) lesson)**\n\n- An **exporter receiving foreign currency** needs protection against a **fall** in that currency → **put option** or forward sale, not a call option.\n- A **borrower** with variable-rate debt needs protection against **rising** rates → **borrower's option (cap)** or FRA, not a lender's option.\n- A **buyer of a commodity** needs protection against **price rises** → buy futures or forward contracts.\n\nTreatment cost must be weighed against the expected benefit and the organisation's risk appetite.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Risk appetite and applying risk management in scenarios",
+      "content": "**Risk appetite** is the amount and type of risk an organisation is willing to pursue or retain to achieve its objectives; **risk tolerance** sets acceptable variation around targets. These form the **risk criteria** in ISO 31000.\n\n**Applying risk management in an exam scenario**\n\n1. **Identify** each risk from the facts and classify it (strategic, operational, financial – and the specific financial risk).\n2. **Assess** likelihood and impact, if information allows.\n3. **Evaluate** the proposed measures: does the measure address the identified risk? Is it cost-effective?\n4. **Recommend** a more suitable technique where needed.\n\n**Worked evaluation (own scenario).** A rice exporter proposes:\n\n| Measure | Risk targeted | Suitable? | Recommendation |\n|---|---|---|---|\n| Buy USD call options for expected USD receipts | Currency risk | No – call gives right to buy USD | Buy USD **put** options or sell USD forward |\n| Credit insurance on foreign buyers | Credit risk | Yes – transfers default risk | Keep |\n| Enter rice sales futures to lock sale price | Commodity price risk | Yes – protects against price fall | Keep, matching quantity to contract size |\n| Buy lender's option on its KIBOR loan | Interest rate risk | No – protects lenders against falling rates | Buy **borrower's option** (cap) or FRA |\n\n**Risk reporting.** Boards receive a risk register showing key risks, owners, ratings, treatments and status, supporting governance and accountability.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Risk",
+      "definition": "Effect of uncertainty on objectives."
+    },
+    {
+      "term": "Risk management",
+      "definition": "Coordinated activities to direct and control an organisation with regard to risk."
+    },
+    {
+      "term": "ISO 31000",
+      "definition": "International guideline on risk management principles, framework and process."
+    },
+    {
+      "term": "Risk appetite",
+      "definition": "Amount and type of risk an organisation is willing to pursue or retain."
+    },
+    {
+      "term": "Transaction risk",
+      "definition": "Currency risk on actual foreign-currency cash flows."
+    },
+    {
+      "term": "Credit risk",
+      "definition": "Risk that a counterparty fails to pay."
+    },
+    {
+      "term": "Liquidity risk",
+      "definition": "Risk of being unable to meet obligations when due."
+    },
+    {
+      "term": "Risk treatment",
+      "definition": "Options to avoid, reduce, transfer or accept risk."
+    },
+    {
+      "term": "Risk register",
+      "definition": "Record of risks, ratings, owners and treatments."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "ISO 31000 process",
+      "content": "Communicate/consult → scope, context, criteria → identify → analyse → evaluate → treat → monitor/review → record/report",
+      "when_to_use": "Risk management process."
+    },
+    {
+      "name": "Treatment options",
+      "content": "Avoid, reduce, transfer, accept (or take risk to pursue opportunity)",
+      "when_to_use": "Risk responses."
+    },
+    {
+      "name": "Hedge direction",
+      "content": "Receiving FX → protect against fall (put/forward sale); paying FX → protect against rise (call/forward purchase)",
+      "when_to_use": "Choosing hedges."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the financial risk: (a) a company has a USD payable in 60 days; (b) a firm has a loan at KIBOR + 2%; (c) a flour mill will buy wheat next season; (d) a distributor sells on 90-day credit to one large retailer.",
+      "solution_steps": [
+        "(a) Currency (transaction) risk.",
+        "(b) Interest rate risk.",
+        "(c) Commodity price risk.",
+        "(d) Credit risk (concentration)."
+      ],
+      "final_answer": "Currency, interest rate, commodity and credit risk respectively.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Suggest a treatment option for each risk: (a) fire destroying a warehouse; (b) a minor risk of stationery theft; (c) a planned entry into a war-affected country; (d) frequent machine breakdowns.",
+      "solution_steps": [
+        "(a) Transfer – insurance, plus reduce through fire safety systems.",
+        "(b) Accept – low impact, cost of controls exceeds benefit.",
+        "(c) Avoid – postpone or cancel entry.",
+        "(d) Reduce – preventive maintenance, spare parts, training."
+      ],
+      "final_answer": "Transfer/reduce, accept, avoid and reduce.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "An importer paying EUR in three months, with a variable-rate loan, proposes: (i) buying EUR put options; (ii) buying a borrower's option (interest rate cap); (iii) accepting all credit risk on sales to new overseas customers. Assess each measure.",
+      "solution_steps": [
+        "(i) The importer pays EUR and is exposed to EUR rising; a put gives the right to sell EUR – unsuitable. Buy EUR call options or a forward purchase.",
+        "(ii) A borrower's option protects against rising interest rates – suitable for a variable-rate borrower.",
+        "(iii) Accepting credit risk on unknown overseas customers may exceed risk appetite – reduce through credit checks or transfer via letters of credit or credit insurance."
+      ],
+      "final_answer": "Replace (i) with calls/forwards; keep (ii); treat credit risk in (iii) rather than accept.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Repeating the same benefit of risk management in different words.",
+      "correct_way": "Give distinct benefits: objectives, governance, resources, compliance."
+    },
+    {
+      "mistake": "Listing pure and speculative risk when asked for financial risk categories.",
+      "correct_way": "Name market (currency, interest, commodity, equity), credit and liquidity risk."
+    },
+    {
+      "mistake": "Recommending a call option for an exporter's foreign receipts.",
+      "correct_way": "Exporters need puts or forward sales."
+    },
+    {
+      "mistake": "Recommending a lender's option to a borrower.",
+      "correct_way": "Borrowers need a borrower's option (cap)."
+    },
+    {
+      "mistake": "Describing ISO 31000 as a certification standard.",
+      "correct_way": "It is a guideline."
+    }
+  ],
+  "exam_tips": [
+    "Use a table: measure, risk targeted, suitability, recommendation.",
+    "State hedge direction based on whether the firm receives or pays.",
+    "Use ISO 31000 terms (identify, analyse, evaluate, treat) in process answers.",
+    "Link treatments to risk appetite and cost-benefit."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A company's KIBOR-linked loan exposes it mainly to:",
+      "options": [
+        "Interest rate risk",
+        "Credit risk",
+        "Commodity risk",
+        "Translation risk"
+      ],
+      "answer": 0,
+      "explanation": "Variable rate.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Buying insurance against fire is an example of risk:",
+      "options": [
+        "Avoidance",
+        "Transfer",
+        "Acceptance",
+        "Reduction only"
+      ],
+      "answer": 1,
+      "explanation": "Transfer.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "ISO 31000 is best described as:",
+      "options": [
+        "A tax regulation",
+        "An accounting standard",
+        "A risk management guideline",
+        "An audit standard"
+      ],
+      "answer": 2,
+      "explanation": "Guideline.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Comparing analysed risks with risk criteria is risk:",
+      "options": [
+        "Identification",
+        "Treatment",
+        "Monitoring",
+        "Evaluation"
+      ],
+      "answer": 3,
+      "explanation": "Process.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An exporter expecting foreign currency receipts should buy:",
+      "options": [
+        "Put options",
+        "Call options",
+        "Lender's options",
+        "Equity futures"
+      ],
+      "answer": 0,
+      "explanation": "Right to sell.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A borrower with variable-rate debt can cap costs using:",
+      "options": [
+        "A lender's option",
+        "A borrower's option",
+        "A put on shares",
+        "Commodity futures"
+      ],
+      "answer": 1,
+      "explanation": "Cap.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which is a distinct benefit of risk management?",
+      "options": [
+        "Guaranteed profits",
+        "No need for controls",
+        "Improved governance",
+        "Elimination of all risk"
+      ],
+      "answer": 2,
+      "explanation": "Benefit.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "In ISO 31000's framework, the core element is:",
+      "options": [
+        "External audit",
+        "Insurance",
+        "Hedging",
+        "Leadership and commitment"
+      ],
+      "answer": 3,
+      "explanation": "Framework.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Restating a foreign subsidiary's accounts creates:",
+      "options": [
+        "Translation risk",
+        "Transaction risk",
+        "Credit risk",
+        "Liquidity risk"
+      ],
+      "answer": 0,
+      "explanation": "Definition.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A firm planning future cotton purchases should hedge by:",
+      "options": [
+        "Selling cotton futures",
+        "Buying cotton futures",
+        "Buying a lender's option",
+        "Buying EUR puts"
+      ],
+      "answer": 1,
+      "explanation": "Protect against price rise.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Matching foreign currency receipts with payments in the same currency is:",
+      "options": [
+        "An external hedge",
+        "Risk avoidance",
+        "An internal hedging technique",
+        "Credit insurance"
+      ],
+      "answer": 2,
+      "explanation": "Internal.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Old CAF-6 examiners criticised answers giving 'pure and speculative risk' when asked for:",
+      "options": [
+        "Strategic risks",
+        "Benefits of hedging",
+        "Operational risks",
+        "Categories of financial risk"
+      ],
+      "answer": 3,
+      "explanation": "Old Spring 2023.",
+      "section_id": "S1"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "State four benefits of an effective risk management process.",
+      "model_answer": "1. Improved likelihood of achieving objectives.\n2. Better governance and accountability.\n3. Efficient use of resources on the most important risks.\n4. Compliance with laws and regulations.",
+      "marking_points": [
+        {
+          "point": "Objectives",
+          "marks": 1
+        },
+        {
+          "point": "Governance",
+          "marks": 1
+        },
+        {
+          "point": "Resources",
+          "marks": 1
+        },
+        {
+          "point": "Compliance",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain the risk management process under ISO 31000.",
+      "model_answer": "1. Communication and consultation with stakeholders throughout.\n2. Establish scope, context and risk criteria.\n3. Risk identification: find and describe risks.\n4. Risk analysis and evaluation: assess likelihood and impact and prioritise against criteria.\n5. Risk treatment: select options to modify risks.\n6. Monitoring, review, recording and reporting.",
+      "marking_points": [
+        {
+          "point": "Communication",
+          "marks": 1
+        },
+        {
+          "point": "Context",
+          "marks": 1
+        },
+        {
+          "point": "Identification",
+          "marks": 1
+        },
+        {
+          "point": "Analysis/evaluation",
+          "marks": 1
+        },
+        {
+          "point": "Treatment",
+          "marks": 1
+        },
+        {
+          "point": "Monitoring/reporting",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "A textile exporter receiving EUR, buying cotton and with KIBOR-linked debt proposes: EUR call options, cotton futures purchases and a lender's option. Identify the risk each targets and assess suitability.",
+      "model_answer": "1. EUR call options target currency risk but are unsuitable; the exporter needs EUR put options or forward sales.\n2. Buying cotton futures targets commodity price risk; suitable to protect against rising cotton prices.\n3. Lender's option targets interest rate risk but is unsuitable for a borrower.\n4. Recommend a borrower's option (cap) or FRA instead.\n5. Hedge amounts should match exposures and costs be compared with benefits.",
+      "marking_points": [
+        {
+          "point": "EUR",
+          "marks": 1
+        },
+        {
+          "point": "Cotton",
+          "marks": 1
+        },
+        {
+          "point": "Lender's option",
+          "marks": 1
+        },
+        {
+          "point": "Alternative",
+          "marks": 1
+        },
+        {
+          "point": "Matching/cost",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is the difference between risk appetite and tolerance?",
+    "Is hedging always a good idea?",
+    "What does the 4Ts model stand for?",
+    "How does ISO 31000 differ from COSO?",
+    "What is economic exposure?",
+    "Who owns risks in an organisation?",
+    "How often should a risk register be reviewed?",
+    "Can a risk be an opportunity?",
+    "What is netting?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(a)",
+      "marks": 5,
+      "what_was_tested": "Identify financial risks targeted by measures and assess suitability (Q6 pass rate 50%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7(a)",
+      "marks": null,
+      "what_was_tested": "Benefits of an effective risk management process (mark split within Q7 not confirmed; Q7 pass rate 78%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q9(a)",
+      "marks": null,
+      "what_was_tested": "Categories of financial risk (mark split within Q9 not confirmed; Q9 pass rate 68%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "ISO 31000:2018 itself was not opened; its principles, framework and process are summarised from general professional knowledge.",
+    "The mark allocation for Autumn 2024 Q7(a) and Spring 2023 Q9(a) could not be extracted from the papers; marks are recorded as null.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T02",
+  "order": 2,
+  "section": "A",
+  "title": "Data governance and data classification",
+  "standards": [
+    "Syllabus A.2"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "A.2 (P2/T2): Discuss data governance, classification, and management practices, including data storage, integrity, security, and ethical considerations"
+  ],
+  "summary": "This chapter covers the meaning and objectives of data governance, its strategic, tactical and operational levels, governance roles, data classification and its process, classification models, and data management practices such as data quality, master data, metadata and lifecycle management.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What data governance is and why it matters",
+      "content": "The syllabus asks students to **discuss data governance, classification, and management practices, including data storage, integrity, security, and ethical considerations** (A.2). This chapter covers governance and classification; chapter 3 covers storage, integrity, security and ethics.\n\n**Data governance** is the overall framework of **policies, roles, standards, processes and controls** that ensures an organisation's data are **accurate, consistent, secure, available and used responsibly**. It answers questions such as: who owns this data, who may use it, what quality is required, how long it is kept, and how it is protected.\n\n**Objectives of data governance**\n\n1. **Data quality:** reliable data for reporting and decisions.\n2. **Compliance:** meeting legal, regulatory and contractual obligations on data.\n3. **Security and privacy:** protecting sensitive and personal data.\n4. **Accountability:** clear ownership and responsibility for data.\n5. **Value:** treating data as an asset that supports strategy and analytics.\n6. **Consistency:** common definitions so that, for example, \"customer\" or \"revenue\" means the same across departments.\n\n**Consequences of weak governance**\n\n- conflicting reports from different departments;\n- duplicate and outdated records;\n- data breaches and regulatory penalties;\n- poor analytics and wrong decisions;\n- inability to trace where figures came from.\n\n**Example.** Two branches of a bank report different numbers of \"active customers\" because each defines \"active\" differently. A governance policy that defines the term, names an owner and sets quality rules removes the conflict.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Levels of data governance: strategic, tactical and operational",
+      "content": "Data governance is commonly organised in **three levels**.\n\n**Strategic level** (senior management and the board, often a data governance council)\n\n- defines the **vision, goals and scope** of data governance;\n- secures **executive sponsorship** and resources;\n- approves high-level **policies** and links data strategy to business strategy.\n\n**Tactical level** (data governance office, data owners and managers)\n\n- **implements data standards** across functions;\n- develops **implementation plans** and procedures to put policies into practice;\n- **monitors progress** and compliance with standards, and resolves cross-department issues.\n\n**Operational level** (data stewards, data custodians and users)\n\n- carries out **day-to-day data management**: data entry, quality checks, metadata maintenance, access administration;\n- corrects data errors and reports issues upward.\n\n**Summary table**\n\n| Level | Typical activities |\n|---|---|\n| Strategic | Vision and goals, executive sponsorship, policy approval |\n| Tactical | Standards implementation, implementation plans, monitoring progress |\n| Operational | Data quality management, metadata management, routine stewardship |\n\n**Spring 2026 Q1(ii)** (1 mark) asked which activities belong to the **tactical** level. The correct combination is implementing data standards, developing implementation plans and monitoring progress. Options mixing in vision-setting (strategic) or metadata management (operational) were distractors.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Roles and responsibilities in data governance",
+      "content": "Clear roles are central to governance.\n\n| Role | Main responsibility |\n|---|---|\n| **Data governance council / committee** | Sets strategy and policies, resolves disputes, sponsors the programme |\n| **Chief Data Officer (CDO)** | Leads data strategy and governance across the organisation |\n| **Data owner** | A senior business manager accountable for a data domain (e.g. the finance director for financial data); approves access and quality rules |\n| **Data steward** | Ensures data in a domain meet quality standards, definitions and metadata rules day to day |\n| **Data custodian** | Usually IT staff who store, back up and secure data and implement technical controls |\n| **Data users** | Use data in line with policies and report quality issues |\n\n**Separation of ownership and custody.** The **owner** decides who may access customer data and for what purpose; the **custodian** implements that decision in the system (for example, by configuring user roles). Mixing the two can lead to IT staff making business decisions about data access.\n\n**Example.** At a retail chain, the sales director is the owner of sales data, a sales analyst acts as data steward checking that product codes and regions are consistent, and the IT database administrator is the custodian who manages backups and access rights.\n\n**Governance artefacts** include a **data policy**, **data standards**, a **business glossary** (agreed definitions), a **data catalogue** and **metadata repository**, and **data quality metrics** reported to the council.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Data classification and its purpose",
+      "content": "**Data classification** is the process of **organising data into categories** based on criteria such as sensitivity, value, regulatory requirements or use, so that appropriate **controls, handling rules and retention periods** can be applied.\n\n**Purposes**\n\n1. Apply **proportionate security**: stronger controls for sensitive data, lighter controls for public data.\n2. Support **regulatory compliance** (personal, financial or health data).\n3. Guide **access control** decisions.\n4. Help decide **storage, backup and retention**.\n5. Raise **staff awareness** of how to handle each type of data.\n6. Reduce **cost** by not over-protecting low-value data.\n\n**Steps in a classification process**\n\n1. Identify and inventory data assets.\n2. Define classification levels and criteria.\n3. Assign each data asset a level (by owners, sometimes with automated tools).\n4. Label data (document headers, metadata tags).\n5. Apply handling controls for each level.\n6. Review classifications periodically, because sensitivity can change over time.\n\n**Example.** A company's unpublished quarterly results are **restricted** before release but become **public** once announced to the stock exchange; the classification must be updated.\n\n**Who classifies?** The **data owner** is normally responsible for assigning the classification, because the owner understands the business value and sensitivity. Automated discovery tools can scan file shares and databases for patterns such as national identity numbers or card numbers and suggest labels, but a human owner should confirm them.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Classification models",
+      "content": "Organisations use different **classification models**, sometimes in combination.\n\n**Sensitivity-based model** (the most common)\n\n| Level | Meaning | Example |\n|---|---|---|\n| **Public** | Freely shareable; no harm if disclosed | Published annual report, product brochure |\n| **Internal** | For employees; minor harm if disclosed | Staff directory, internal memos |\n| **Confidential** | Limited access; significant harm if disclosed | Customer data, contracts, pricing strategy |\n| **Restricted** | Highest sensitivity; severe harm if disclosed | Passwords, encryption keys, unreleased results, health records |\n\n**Other models**\n\n- **Role-based model:** data are classified by **who needs access** according to job roles (for example finance-only or HR-only data).\n- **Lifecycle-based model:** classification depends on the **stage of the data lifecycle** (creation, active use, archival, disposal), with handling rules changing at each stage.\n- **Compliance-based model:** data are grouped by the **laws or regulations** that apply (personal data, payment card data, banking records).\n- **Content, context and user-based approaches** describe *how* data are classified: by inspecting content, by the context of creation (department, application), or by user judgment.\n\n**Autumn 2026 Q1(ii)** (1 mark) asked which model classifies information into Public, Internal, Confidential and Restricted: the **sensitivity-based** model. Role-based, lifecycle-based and compliance-based models were the distractors, so students need to know the defining feature of each model rather than only its name.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Data management practices and policies",
+      "content": "**Data management** puts governance into practice. Key practices include:\n\n1. **Data quality management:** profiling, validation rules, cleansing and monitoring quality metrics (accuracy, completeness, consistency, timeliness, uniqueness, validity).\n2. **Master data management (MDM):** maintaining a single, authoritative version of key entities such as customers, suppliers and products.\n3. **Metadata management:** recording definitions, sources, owners and lineage so users understand and trust data.\n4. **Data lifecycle management:** controlling data from creation, through use and storage, to archiving and secure disposal under a **retention policy**.\n5. **Access management:** granting access on a need-to-know basis according to classification.\n6. **Data integration and interoperability:** consistent formats and standards across systems.\n7. **Monitoring and audit:** regular reviews of compliance with policies.\n\n**Linking practices to problems**\n\n| Problem | Practice |\n|---|---|\n| Same customer stored three times with different addresses | Master data management |\n| Analysts unsure what \"net sales\" includes | Metadata and business glossary |\n| Old customer files kept for 20 years without reason | Retention and disposal policy |\n| Junior staff viewing confidential pay data | Access management linked to classification |\n\n**Exam approach.** In scenario questions, link each weakness to a specific practice and explain the benefit. Examiners in Spring 2026 advised against repeating the same point and asked for **distinct** responses to each requirement.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Data governance",
+      "definition": "The framework of policies, roles, standards and controls ensuring data are accurate, secure and properly used."
+    },
+    {
+      "term": "Strategic level",
+      "definition": "Governance level setting vision, goals, sponsorship and policy."
+    },
+    {
+      "term": "Tactical level",
+      "definition": "Governance level implementing standards, planning implementation and monitoring progress."
+    },
+    {
+      "term": "Operational level",
+      "definition": "Governance level performing day-to-day data quality and metadata tasks."
+    },
+    {
+      "term": "Data owner",
+      "definition": "A senior business manager accountable for a data domain."
+    },
+    {
+      "term": "Data steward",
+      "definition": "A person ensuring data in a domain meet quality and definition standards."
+    },
+    {
+      "term": "Data custodian",
+      "definition": "IT staff who store, back up and secure data."
+    },
+    {
+      "term": "Data classification",
+      "definition": "Organising data into categories to apply appropriate controls."
+    },
+    {
+      "term": "Sensitivity-based model",
+      "definition": "Classification into levels such as Public, Internal, Confidential and Restricted."
+    },
+    {
+      "term": "Master data management",
+      "definition": "Maintaining one authoritative version of key business entities."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Governance levels",
+      "content": "Strategic (vision, sponsorship, policy) → Tactical (standards, plans, monitoring) → Operational (quality, metadata, stewardship)",
+      "when_to_use": "Identifying governance activities."
+    },
+    {
+      "name": "Sensitivity levels",
+      "content": "Public → Internal → Confidential → Restricted",
+      "when_to_use": "Classifying information."
+    },
+    {
+      "name": "Classification steps",
+      "content": "Inventory → define levels → assign → label → apply controls → review",
+      "when_to_use": "Designing classification."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify these items of a listed company using the sensitivity-based model: (a) the published annual report; (b) the internal telephone directory; (c) customer contracts; (d) the database administrator's password.",
+      "solution_steps": [
+        "(a) The annual report is published and can be shared freely: Public.",
+        "(b) The telephone directory is for staff use; disclosure would cause little harm: Internal.",
+        "(c) Customer contracts contain commercially sensitive information: Confidential.",
+        "(d) Administrator passwords could give full system access if disclosed: Restricted."
+      ],
+      "final_answer": "(a) Public; (b) Internal; (c) Confidential; (d) Restricted.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A bank's data governance programme involves these activities: (i) the board approves a data strategy linked to digital banking; (ii) the governance office rolls out a standard customer data format and tracks adoption across departments; (iii) branch staff correct customers' address errors and update metadata. Assign each to a governance level and explain.",
+      "solution_steps": [
+        "(i) Approving a data strategy and linking it to business goals is a strategic-level activity, usually with executive sponsorship.",
+        "(ii) Implementing a data standard and monitoring its adoption are tactical-level activities.",
+        "(iii) Correcting data errors and maintaining metadata are operational-level activities performed by data stewards and users.",
+        "All three levels are needed: strategy without tactical implementation stays on paper, and operational work without standards produces inconsistent data."
+      ],
+      "final_answer": "(i) strategic; (ii) tactical; (iii) operational.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A textile group has these issues: the same supplier appears four times with different bank details; finance and sales report different sales figures because 'sales' is defined differently; employee files of staff who left 15 years ago are still kept; and an intern could open the payroll folder. Recommend a governance or management practice for each and explain the benefit.",
+      "solution_steps": [
+        "Duplicate supplier records: introduce master data management with a single authoritative supplier record and controlled changes to bank details, reducing payment fraud and errors.",
+        "Conflicting sales figures: create a business glossary and metadata standards defining 'sales', owned by a named data owner, so reports are consistent.",
+        "Old employee files: adopt a data retention and disposal policy setting how long records are kept and how they are securely destroyed, reducing legal and storage risk.",
+        "Intern access to payroll: classify payroll data as confidential or restricted and apply role-based access approved by the data owner, so only authorised HR and finance staff can open it.",
+        "Assign data owners and stewards for each domain and report quality metrics to a governance committee to keep these controls working."
+      ],
+      "final_answer": "MDM, business glossary/metadata, retention policy and classification-based access, supported by clear ownership.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Placing vision-setting at the tactical level.",
+      "correct_way": "Vision and sponsorship are strategic; tactical implements standards and monitors."
+    },
+    {
+      "mistake": "Treating data owners and custodians as the same.",
+      "correct_way": "Owners are business managers; custodians are IT staff who implement controls."
+    },
+    {
+      "mistake": "Classifying all data at the highest level.",
+      "correct_way": "Over-classification wastes cost and slows work; use proportionate levels."
+    },
+    {
+      "mistake": "Never updating classifications.",
+      "correct_way": "Sensitivity changes over time and needs periodic review."
+    },
+    {
+      "mistake": "Giving generic governance lists in scenario questions.",
+      "correct_way": "Link each practice to a specific weakness."
+    },
+    {
+      "mistake": "Confusing sensitivity-based and role-based models.",
+      "correct_way": "Sensitivity uses Public to Restricted; role-based uses job roles."
+    }
+  ],
+  "exam_tips": [
+    "Use the three governance levels as headings when asked about governance activities.",
+    "Name the classification model and its levels precisely.",
+    "Link each recommendation to the scenario's weakness and the benefit.",
+    "Avoid repeating the same point in different words."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Classifying information as Public, Internal, Confidential and Restricted is a:",
+      "options": [
+        "Role-based model",
+        "Sensitivity-based model",
+        "Lifecycle-based model",
+        "Compliance-based model"
+      ],
+      "answer": 1,
+      "explanation": "Levels by sensitivity.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The senior manager accountable for a data domain is the:",
+      "options": [
+        "Data owner",
+        "Data custodian",
+        "Data user",
+        "Database engine"
+      ],
+      "answer": 0,
+      "explanation": "Owners are accountable business managers.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Defining the vision and goals of data governance happens at the:",
+      "options": [
+        "Operational level",
+        "Tactical level",
+        "Strategic level",
+        "Technical level"
+      ],
+      "answer": 2,
+      "explanation": "Strategic level.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Keeping one authoritative record of each customer is called:",
+      "options": [
+        "Data mining",
+        "Data warehousing",
+        "Data encryption",
+        "Master data management"
+      ],
+      "answer": 3,
+      "explanation": "MDM.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which set belongs to the tactical level?",
+      "options": [
+        "Vision, sponsorship, policy approval",
+        "Standards, implementation plans, monitoring",
+        "Data entry, corrections, metadata",
+        "Backups, patching, hardware"
+      ],
+      "answer": 1,
+      "explanation": "Tactical level activities.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "IT staff who back up and secure data are:",
+      "options": [
+        "Data custodians",
+        "Data owners",
+        "Data stewards",
+        "Governance councils"
+      ],
+      "answer": 0,
+      "explanation": "Custodians implement technical controls.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A main purpose of data classification is to:",
+      "options": [
+        "Increase storage size",
+        "Remove all access controls",
+        "Apply proportionate controls",
+        "Avoid data owners"
+      ],
+      "answer": 2,
+      "explanation": "Controls match sensitivity.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Classifying data by the laws that apply to them is a:",
+      "options": [
+        "Role-based model",
+        "Lifecycle-based model",
+        "Sensitivity-based model",
+        "Compliance-based model"
+      ],
+      "answer": 3,
+      "explanation": "Compliance-based.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Agreed definitions of business terms are kept in a:",
+      "options": [
+        "Backup log",
+        "Business glossary",
+        "Firewall rule set",
+        "Password vault"
+      ],
+      "answer": 1,
+      "explanation": "A glossary supports consistency.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Unreleased results become public after announcement. This shows that classification should:",
+      "options": [
+        "Be reviewed periodically",
+        "Never change once set",
+        "Be set by IT only",
+        "Ignore data value"
+      ],
+      "answer": 0,
+      "explanation": "Sensitivity changes over time.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Changing handling rules as data move from active use to archive reflects a:",
+      "options": [
+        "Role-based model",
+        "Sensitivity model only",
+        "Lifecycle-based model",
+        "Content-only model"
+      ],
+      "answer": 2,
+      "explanation": "Lifecycle-based classification.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Who should approve which users may access confidential customer data?",
+      "options": [
+        "The data custodian",
+        "Any data user",
+        "The network vendor",
+        "The data owner"
+      ],
+      "answer": 3,
+      "explanation": "Owners decide access; custodians implement it.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain the three levels of data governance and give one activity at each level.",
+      "model_answer": "1. **Strategic level:** senior management or a governance council defines the **vision and goals**, secures **executive sponsorship** and approves policies.\n2. **Tactical level:** a governance office and data owners **implement data standards**, prepare **implementation plans** and **monitor progress**.\n3. **Operational level:** data stewards and users carry out **day-to-day data quality** work, such as correcting errors and **maintaining metadata**.\n4. The levels work together: strategy sets direction, tactics translate it into standards, and operations apply them to data.",
+      "marking_points": [
+        {
+          "point": "Strategic",
+          "marks": 1
+        },
+        {
+          "point": "Tactical",
+          "marks": 1
+        },
+        {
+          "point": "Operational",
+          "marks": 1
+        },
+        {
+          "point": "Interaction",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Describe the sensitivity-based data classification model and two other classification models.",
+      "model_answer": "1. The **sensitivity-based model** groups data by the harm caused if disclosed.\n2. Levels: **Public** (free to share), **Internal** (staff use), **Confidential** (limited access, significant harm) and **Restricted** (highest sensitivity, severe harm).\n3. **Role-based model:** classifies data by the job roles that need access.\n4. **Lifecycle-based model:** handling rules change as data move from creation and use to archive and disposal.\n5. Classification allows **proportionate controls**, compliance and cost-effective protection.",
+      "marking_points": [
+        {
+          "point": "Sensitivity concept",
+          "marks": 1
+        },
+        {
+          "point": "Four levels",
+          "marks": 1
+        },
+        {
+          "point": "Role-based",
+          "marks": 1
+        },
+        {
+          "point": "Lifecycle-based",
+          "marks": 1
+        },
+        {
+          "point": "Purpose",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A hospital group finds: duplicate patient records; doctors and accounts using different meanings of 'admission'; patient files kept indefinitely; and nursing interns able to view all patients' test results. Recommend three data governance or management practices and explain how each addresses the issues.",
+      "model_answer": "1. **Master data management:** create one authoritative patient record with matching and merge rules.\n2. This removes duplicates and prevents treatment or billing errors.\n3. **Metadata and business glossary with data ownership:** define 'admission' once, owned by a named data owner.\n4. Consistent definitions make clinical and financial reports agree.\n5. **Classification, access control and retention policy:** classify test results as restricted, grant role-based access only to treating staff, and set retention and secure disposal periods.\n6. This protects privacy, limits interns' access, and reduces the legal risk of keeping files indefinitely.",
+      "marking_points": [
+        {
+          "point": "MDM",
+          "marks": 1
+        },
+        {
+          "point": "MDM benefit",
+          "marks": 1
+        },
+        {
+          "point": "Glossary/ownership",
+          "marks": 1
+        },
+        {
+          "point": "Glossary benefit",
+          "marks": 1
+        },
+        {
+          "point": "Classification/retention",
+          "marks": 1
+        },
+        {
+          "point": "Benefit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is data governance in simple terms?",
+    "What happens at the strategic, tactical and operational levels?",
+    "What's the difference between a data owner and a data custodian?",
+    "Why do organisations classify data?",
+    "What are the levels in sensitivity-based classification?",
+    "What other classification models exist?",
+    "What is master data management?",
+    "How should I answer governance scenario questions?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: model classifying information into Public, Internal, Confidential and Restricted",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: activities at the tactical level of data governance",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The three-level governance model and the classification models are described from general practice; ICAP's study text may use slightly different labels or lists.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

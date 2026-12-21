@@ -1,0 +1,503 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T17",
+  "order": 17,
+  "section": "C",
+  "title": "Receivables and payables management",
+  "standards": [
+    "Syllabus C.2"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "C.2 (P2/T2): Analyze an organization's cash flow and working capital requirements, including debtors and creditors management"
+  ],
+  "summary": "This chapter covers receivables and payables management: credit policy and monitoring, evaluating credit policy changes, early settlement discounts, factoring, invoice discounting and credit insurance, payables management and what belongs in trade payables, and integrated working capital analysis.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Credit policy and receivables management",
+      "content": "Offering credit increases sales but ties up funds and creates **bad debt risk**. **Receivables management** aims to maximise the benefit of credit sales while controlling cost and risk.\n\n**Elements of credit policy**\n\n- **Credit terms** – period allowed (for example 30 or 60 days), early settlement discounts.\n- **Credit standards** – which customers qualify and for what limits.\n- **Credit assessment** – references, bank reports, credit agency ratings, financial statements, payment history.\n- **Credit limits** and approval authority.\n- **Collection procedures** – invoicing promptly, statements, reminders, escalation, legal action.\n- **Monitoring** – aged receivables analysis, receivable days, bad debt ratios.\n\n**Costs of granting credit**\n\n| Cost | Explanation |\n|---|---|\n| Financing cost | Funds tied up × cost of finance |\n| Administration | Credit checks, collection staff, systems |\n| Bad debts | Customers who never pay |\n| Discounts | Cost of early payment incentives |\n\n**Benefits:** higher sales, competitive necessity, customer loyalty.\n\n**Aged receivables analysis** groups balances by age (0-30, 31-60, 61-90, over 90 days) to identify slow payers and focus collection effort.\n\n**Example.** A distributor's aged analysis shows 30% of receivables over 90 days, mostly from three customers. Actions: stop further supplies until payment, renegotiate payment plans, and review credit limits.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Evaluating a change in credit policy",
+      "content": "A change in credit terms should be evaluated by comparing **incremental benefits** and **costs**.\n\n**Steps**\n\n1. Compute **extra contribution** from additional sales.\n2. Compute the change in **receivables** = new receivables − old receivables, and its **financing cost** (change × cost of capital).\n3. Compute changes in **bad debts**, **discount costs** and **administration costs**.\n4. Net benefit = extra contribution − extra costs; accept if positive.\n\n**Worked example (own figures, 360-day year).** Current credit sales Rs. 360 million, 30 days' credit. Proposal: 60 days' credit, sales rise by 20%. Contribution margin 25%; bad debts rise from 1% to 2% of credit sales; cost of finance 15%.\n\n- New sales = Rs. 432 million; extra contribution = 25% × Rs. 72 million = **Rs. 18 million**.\n- Receivables: old = 360 × 30 ÷ 360 = Rs. 30 million; new = 432 × 60 ÷ 360 = Rs. 72 million; increase Rs. 42 million.\n- Financing cost = 15% × Rs. 42 million = **Rs. 6.3 million**.\n- Bad debts: old 1% × Rs. 360m = Rs. 3.6m; new 2% × Rs. 432m = Rs. 8.64m; increase **Rs. 5.04 million**.\n- Net benefit = Rs. 18 − Rs. 6.3 − Rs. 5.04 = **Rs. 6.66 million** → accept, subject to customer quality.\n\n**Credit sales only.** Receivables must be based on **credit sales** – Spring 2026 examiners noted students using total sales when only 25% of sales were on credit.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Early settlement discounts",
+      "content": "**Early settlement discounts** encourage customers to pay quickly, reducing receivables and bad debts but costing the discount.\n\n**Annual cost of offering a discount** (approximate, simple interest):\n\n> Cost = discount % ÷ (100% − discount %) × 365 ÷ (normal credit days − discount days)\n\n**Compound (effective) cost**:\n\n> Cost = (1 + d ÷ (1 − d))^(365 ÷ days saved) − 1\n\n**Worked example.** Terms: 2% discount if paid in 10 days, otherwise 40 days.\n\n- Simple cost = 2 ÷ 98 × 365 ÷ 30 = 0.02041 × 12.17 = **24.8%** per year.\n- Compound cost = (1 + 0.02041)^(12.17) − 1 = **27.9%** per year (approximately).\n\nIf the company's cost of finance is 15%, offering this discount is **expensive** for the seller; for a buyer, taking the discount is attractive as long as it can borrow below about 25%.\n\n**Evaluation of a discount scheme**\n\n- Benefit: lower receivables × cost of finance; lower bad debts and admin.\n- Cost: discount × sales taken up by customers.\n\n**Example (own figures).** Credit sales Rs. 120 million; 50% of customers would take a 1.5% discount and pay in 10 days instead of 45. Discount cost = 1.5% × Rs. 60 million = **Rs. 0.9 million**. Receivables fall by 60 × 35 ÷ 360 = **Rs. 5.83 million**; at 15% finance cost, saving = **Rs. 0.875 million**. Net cost Rs. 0.025 million before bad debt savings – roughly break-even; bad debt reduction may tip the decision.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Factoring, invoice discounting and credit insurance",
+      "content": "**Factoring** – a specialist (factor) manages and often finances receivables.\n\n- **Services**: sales ledger administration, collection, **finance advance** (typically up to 80% of invoice value), and **credit protection** (non-recourse factoring, where the factor bears bad debts).\n- **Costs**: service fee (percentage of turnover) and interest on advances.\n- **Benefits**: improved cash flow, reduced admin, expertise, bad debt protection (non-recourse).\n- **Drawbacks**: cost, loss of customer relationship control, perception of financial weakness.\n\n**Invoice discounting** – a lender advances cash against invoices but the company keeps control of collection; usually confidential.\n\n**Credit insurance** – insures against customer default, transferring credit risk (T11).\n\n**Worked factoring evaluation (own figures).** Credit sales Rs. 240 million, receivable days 60 (360-day year). Factor offers non-recourse factoring: fee 2% of sales; advance 80% at 14%; receivable days fall to 40; admin savings Rs. 2 million; bad debts (currently 1.5%) eliminated. Company's overdraft rate 15%.\n\n- Current receivables = 240 × 60 ÷ 360 = Rs. 40 million; new = 240 × 40 ÷ 360 = Rs. 26.67 million.\n- Savings: finance on reduction Rs. 13.33m × 15% = Rs. 2.0m; bad debts 1.5% × 240 = Rs. 3.6m; admin Rs. 2.0m → total **Rs. 7.6 million**.\n- Costs: fee 2% × Rs. 240m = Rs. 4.8m; extra interest differential on advance (80% × Rs. 26.67m = Rs. 21.33m at 14% instead of 15%) saves Rs. 0.21m.\n- Net benefit ≈ Rs. 7.6m − Rs. 4.8m + Rs. 0.21m = **Rs. 3.01 million** → factoring is worthwhile.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Payables management",
+      "content": "**Trade credit** from suppliers is a convenient, often interest-free, source of short-term finance. Payables management seeks to use it effectively without damaging supplier relations.\n\n**Considerations**\n\n- Pay **on the due date**, not earlier (unless discounts are worthwhile) and not later (avoid penalties and loss of goodwill).\n- **Evaluate early payment discounts** using the cost formula in S3: forgoing a 2/10 net 40 discount costs about **25% a year** – usually more than bank borrowing, so take the discount if finance is available.\n- **Stretching payables** improves the cash cycle but risks supplier refusal, higher prices, lost discounts and reputational damage.\n- **Supply chain finance** – suppliers paid early by a bank at the buyer's credit rating.\n- Maintain accurate **purchase ledger records** and payment schedules.\n\n**What to include in trade payables (Spring 2026 lesson)**\n\n- **Include** purchases and expenses bought on credit, such as raw materials (excluding duties paid immediately) and expenses with credit periods (for example sales promotion payable after 30 days).\n- **Exclude** items paid immediately (import duty on arrival, cash purchases).\n\n**Worked example (own figures, 360-day year).** Annual credit purchases Rs. 540 million; supplier credit 45 days; promotional expenses Rs. 36 million payable in 30 days.\n\n- Trade payables = 540 × 45 ÷ 360 + 36 × 30 ÷ 360 = Rs. 67.5 million + Rs. 3 million = **Rs. 70.5 million**.\n\n**Ethical aspect.** Large companies delaying payments to small suppliers can harm the supply chain and attract criticism; responsible payment practices support sustainability (T21).",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Receivables and payables in an integrated analysis",
+      "content": "Receivables and payables policies affect the **cash operating cycle**, profitability and relationships. An integrated analysis considers both sides together.\n\n**Worked case (own figures, 360-day year).** A company has sales Rs. 600 million (all credit, 75 days) and purchases Rs. 360 million (30 days). Industry averages: receivables 50 days, payables 45 days. Cost of finance 16%.\n\n- Current receivables = 600 × 75 ÷ 360 = Rs. 125 million; at 50 days = Rs. 83.33 million; reduction **Rs. 41.67 million**.\n- Current payables = 360 × 30 ÷ 360 = Rs. 30 million; at 45 days = Rs. 45 million; increase **Rs. 15 million**.\n- Total working capital released = Rs. 41.67m + Rs. 15m = **Rs. 56.67 million**.\n- Annual finance saving = 16% × Rs. 56.67m = **Rs. 9.07 million**.\n\n**Qualitative factors**\n\n- Can customers accept shorter credit without moving to competitors?\n- Will suppliers allow 45 days without raising prices or withdrawing discounts?\n- What systems (e-invoicing, automated reminders) are needed?\n- Effect on relationships and reputation.\n\n**Recommendation structure:** quantify the cash and finance cost effects, assess risks, and propose a phased implementation (for example tightening credit for new customers first, negotiating with major suppliers).\n\n**Performance measures:** receivable days, payable days, percentage of overdue balances, bad debt ratio, discount take-up rate.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Credit policy",
+      "definition": "Terms, standards and procedures for granting and collecting credit."
+    },
+    {
+      "term": "Aged receivables analysis",
+      "definition": "Classification of receivables by age to monitor collection."
+    },
+    {
+      "term": "Early settlement discount",
+      "definition": "Price reduction for paying before the normal credit period ends."
+    },
+    {
+      "term": "Factoring",
+      "definition": "Outsourcing receivables management and finance to a factor."
+    },
+    {
+      "term": "Non-recourse factoring",
+      "definition": "Factoring where the factor bears bad debt risk."
+    },
+    {
+      "term": "Invoice discounting",
+      "definition": "Borrowing against invoices while retaining collection control."
+    },
+    {
+      "term": "Credit insurance",
+      "definition": "Insurance against customer default."
+    },
+    {
+      "term": "Trade credit",
+      "definition": "Credit period granted by suppliers."
+    },
+    {
+      "term": "Supply chain finance",
+      "definition": "Bank-funded early payment to suppliers based on the buyer's credit."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Receivables",
+      "content": "Credit sales × credit days ÷ days in year",
+      "when_to_use": "Receivables levels."
+    },
+    {
+      "name": "Cost of discount (simple)",
+      "content": "d ÷ (1 − d) × 365 ÷ (credit days − discount days)",
+      "when_to_use": "Discount decisions."
+    },
+    {
+      "name": "Cost of discount (compound)",
+      "content": "(1 + d ÷ (1 − d))^(365 ÷ days saved) − 1",
+      "when_to_use": "Discount decisions."
+    },
+    {
+      "name": "Financing cost of receivables",
+      "content": "Change in receivables × cost of finance",
+      "when_to_use": "Credit policy changes."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Credit sales Rs. 480 million; receivables Rs. 80 million (360-day year). Compute receivable days.",
+      "solution_steps": [
+        "Receivable days = Rs. 80 million ÷ Rs. 480 million × 360 = 60 days."
+      ],
+      "final_answer": "60 days.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A supplier offers 1% discount for payment within 10 days, otherwise 30 days. The company borrows at 14%. Should it take the discount?",
+      "solution_steps": [
+        "Simple annual cost of not taking the discount = 1 ÷ 99 × 365 ÷ 20 = 0.0101 × 18.25 = 18.4%.",
+        "This exceeds the 14% borrowing cost.",
+        "Take the discount, borrowing if necessary."
+      ],
+      "final_answer": "Take the discount (cost of forgoing about 18.4% > 14%).",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Credit sales Rs. 300 million at 45 days (360-day year). Proposal: cut credit to 30 days, losing 5% of sales; contribution margin 30%; bad debts fall from 2% to 1% of sales; finance cost 16%. Evaluate.",
+      "solution_steps": [
+        "New sales = Rs. 285 million; lost contribution = 30% × Rs. 15 million = Rs. 4.5 million.",
+        "Receivables: old = 300 × 45 ÷ 360 = Rs. 37.5m; new = 285 × 30 ÷ 360 = Rs. 23.75m; reduction Rs. 13.75m; finance saving = 16% × Rs. 13.75m = Rs. 2.2m.",
+        "Bad debts: old 2% × Rs. 300m = Rs. 6m; new 1% × Rs. 285m = Rs. 2.85m; saving Rs. 3.15m.",
+        "Net = Rs. 2.2m + Rs. 3.15m − Rs. 4.5m = Rs. 0.85 million benefit → accept."
+      ],
+      "final_answer": "Net benefit Rs. 0.85 million; adopt the tighter policy.",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Computing receivables on total sales.",
+      "correct_way": "Use credit sales only."
+    },
+    {
+      "mistake": "Ignoring bad debt changes when evaluating credit policy.",
+      "correct_way": "Include changes in bad debts and admin costs."
+    },
+    {
+      "mistake": "Comparing discount cost with zero.",
+      "correct_way": "Compare the annual cost with the cost of finance."
+    },
+    {
+      "mistake": "Including import duty paid on arrival in payables.",
+      "correct_way": "Payables include only items bought on credit."
+    },
+    {
+      "mistake": "Treating factoring as free cash.",
+      "correct_way": "Include fees and interest and compare with savings."
+    }
+  ],
+  "exam_tips": [
+    "Lay out credit policy evaluations as benefits versus costs.",
+    "Annualise discount costs before comparing with finance costs.",
+    "Use the stated day-count convention.",
+    "Add qualitative factors to numerical conclusions."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "An aged receivables analysis helps management to:",
+      "options": [
+        "Identify slow-paying customers",
+        "Calculate EOQ",
+        "Set share prices",
+        "Value inventory"
+      ],
+      "answer": 0,
+      "explanation": "Purpose.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Under non-recourse factoring, bad debt risk is borne by:",
+      "options": [
+        "The company",
+        "The factor",
+        "The customer's bank",
+        "The auditor"
+      ],
+      "answer": 1,
+      "explanation": "Definition.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Trade credit is generally:",
+      "options": [
+        "Costly long-term finance",
+        "A form of equity finance",
+        "Free short-term finance if paid on time",
+        "A tax liability to settle"
+      ],
+      "answer": 2,
+      "explanation": "Nature.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Receivables should be computed on:",
+      "options": [
+        "Total sales",
+        "Cash sales",
+        "Cost of sales",
+        "Credit sales"
+      ],
+      "answer": 3,
+      "explanation": "Spring 2026 comment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Simple annual cost of 2/10 net 40 (365 days) is about:",
+      "options": [
+        "24.8%",
+        "2.0%",
+        "12.2%",
+        "36.5%"
+      ],
+      "answer": 0,
+      "explanation": "2/98 × 365/30.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Invoice discounting differs from factoring because the company:",
+      "options": [
+        "Pays no interest",
+        "Keeps control of collection",
+        "Transfers all risk",
+        "Sells its customers"
+      ],
+      "answer": 1,
+      "explanation": "Confidential.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Credit sales Rs. 720m; credit period extended from 30 to 45 days (360 days). Receivables rise by:",
+      "options": [
+        "Rs. 60m",
+        "Rs. 90m",
+        "Rs. 30m",
+        "Rs. 15m"
+      ],
+      "answer": 2,
+      "explanation": "720 × 15 ÷ 360.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Stretching payables beyond agreed terms risks:",
+      "options": [
+        "Higher sales",
+        "Lower inventory",
+        "More discounts",
+        "Loss of supplier goodwill"
+      ],
+      "answer": 3,
+      "explanation": "Risk.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Sales promotion expense payable after 30 days should be:",
+      "options": [
+        "Included in payables",
+        "Excluded from payables",
+        "Added to receivables",
+        "Treated as inventory"
+      ],
+      "answer": 0,
+      "explanation": "Spring 2026 comment.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "If the cost of offering a discount exceeds the cost of finance, the seller should generally:",
+      "options": [
+        "Increase the discount",
+        "Not offer the discount",
+        "Offer longer credit",
+        "Factor all debts"
+      ],
+      "answer": 1,
+      "explanation": "Decision.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Releasing Rs. 50m of working capital at 16% finance cost saves annually:",
+      "options": [
+        "Rs. 50m",
+        "Rs. 16m",
+        "Rs. 8m",
+        "Rs. 3.1m"
+      ],
+      "answer": 2,
+      "explanation": "16% × 50m.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A drawback of factoring is:",
+      "options": [
+        "Faster cash receipts",
+        "Lower admin work",
+        "Bad debt protection",
+        "Possible loss of customer goodwill"
+      ],
+      "answer": 3,
+      "explanation": "Drawback.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain four elements of a credit policy.",
+      "model_answer": "1. Credit terms: period allowed and discounts.\n2. Credit standards and assessment of customers.\n3. Credit limits and approvals.\n4. Collection procedures and monitoring.",
+      "marking_points": [
+        {
+          "point": "Terms",
+          "marks": 1
+        },
+        {
+          "point": "Standards",
+          "marks": 1
+        },
+        {
+          "point": "Limits",
+          "marks": 1
+        },
+        {
+          "point": "Collection",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain how to evaluate offering a 1.5% discount for payment within 10 days instead of 45 days, given credit sales Rs. 240m, 40% take-up and finance cost 15% (360 days).",
+      "model_answer": "1. Discount cost = 1.5% × 40% × Rs. 240m = **Rs. 1.44m**.\n2. Receivables reduction = Rs. 96m × 35 ÷ 360 = **Rs. 9.33m**.\n3. Finance saving = 15% × Rs. 9.33m = **Rs. 1.40m**.\n4. Net cost ≈ Rs. 0.04m before other savings.\n5. Decision depends on bad debt and admin savings; roughly break-even.",
+      "marking_points": [
+        {
+          "point": "Discount cost",
+          "marks": 1
+        },
+        {
+          "point": "Receivables reduction",
+          "marks": 1
+        },
+        {
+          "point": "Saving",
+          "marks": 1
+        },
+        {
+          "point": "Net",
+          "marks": 1
+        },
+        {
+          "point": "Decision",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Credit sales Rs. 360m, receivable days 75 (360 days), bad debts 2%, admin cost Rs. 3m, overdraft 16%. A non-recourse factor charges 2.5% of sales and reduces days to 45, eliminating bad debts and admin. Evaluate (ignore advances).",
+      "model_answer": "1. Current receivables = 360 × 75 ÷ 360 = **Rs. 75m**; new = 360 × 45 ÷ 360 = **Rs. 45m**.\n2. Finance saving = 16% × Rs. 30m = **Rs. 4.8m**.\n3. Bad debt saving = 2% × Rs. 360m = **Rs. 7.2m**; admin saving **Rs. 3m**.\n4. Total savings = **Rs. 15m**.\n5. Factor fee = 2.5% × Rs. 360m = **Rs. 9m**.\n6. Net benefit = **Rs. 6m** → factoring is worthwhile, subject to customer relations.",
+      "marking_points": [
+        {
+          "point": "Receivables",
+          "marks": 1
+        },
+        {
+          "point": "Finance",
+          "marks": 1
+        },
+        {
+          "point": "Bad debts/admin",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        },
+        {
+          "point": "Fee",
+          "marks": 1
+        },
+        {
+          "point": "Net",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "Why use compound rather than simple discount cost?",
+    "How do I treat VAT or sales tax in receivables?",
+    "What is recourse factoring?",
+    "When should credit insurance be used?",
+    "How do I choose a credit period?",
+    "Is stretching payables ethical?",
+    "How do early payment discounts affect bad debts?",
+    "What is supply chain finance?",
+    "How often should receivables be reviewed?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Working capital requirement: receivables on credit sales; payables excluding import duty and including promotion expense (Q9 pass rate 5%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "No standalone receivables or payables management question was found in the papers reviewed; examples use own figures.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only."
+  ]
+}

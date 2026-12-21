@@ -1,0 +1,670 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T10",
+  "order": 10,
+  "section": "B",
+  "title": "Income from business III: speculation business, AOPs and minimum tax",
+  "standards": [
+    "Syllabus B.b.1"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources"
+  ],
+  "summary": "This chapter covers speculation business and its separate loss rules, taxation of associations of persons and their members (including rate-purpose inclusion), the tax year 2027 non-salaried rate table, and minimum tax on turnover under section 113 with its carry-forward mechanism.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Speculation business: meaning",
+      "content": "**Section 19** treats a **speculation business** separately from other businesses. A speculation business is any business in which a **contract for the purchase and sale of a commodity** (including stocks and shares) is **periodically or ultimately settled otherwise than by actual delivery** or transfer of the commodity.\n\n**Excluded from speculation (not treated as speculative)**\n\n- a **hedging contract** by a manufacturer or merchant for raw materials or merchandise, to guard against losses through future price fluctuations in fulfilling contracts for actual delivery of goods manufactured or merchandise sold;\n- a contract by a **dealer or investor in stocks and shares** to guard against loss in holdings through price fluctuations;\n- a contract entered into by a member of a forward market or stock exchange in the course of jobbing or arbitrage to guard against loss in ordinary business;\n- other contracts specified (for example trading in derivatives on a registered exchange as specified in the law).\n\n**Why it matters.** Speculation income is computed separately, and a **speculation loss** can be set off only against **speculation income** (S2). The old Autumn 2025 paper asked students to distinguish speculation from non-speculation transactions; the old Spring 2023 examiners noted that students did not identify the contract excluded from speculation.\n\n**Example.** A trader buys 1,000 tonnes of sugar for June delivery and sells the contract before delivery, settling the price difference. No delivery takes place, so this is a **speculation business**. A sugar mill that buys sugar futures to fix the price of supplies it must deliver is **hedging** – not speculation.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R5"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Computing and relieving speculation results",
+      "content": "**Separate computation.** If a person carries on a speculation business, its income or loss is computed **separately** from other business income. Ordinary business deduction rules apply within the speculation business.\n\n**Speculation losses (section 58)**\n\n- A speculation loss for a year can be **set off only against speculation income** of that year.\n- Unadjusted speculation loss is **carried forward** and set off only against speculation business income of following years, for up to **six tax years**.\n- It cannot be set off against any other head or against non-speculation business income.\n\n**Non-speculation losses**, by contrast, can be set off against speculation income and other heads (except salary and property, see T14).\n\n**Examiners' points**\n\n- The old Spring 2024 paper treated a loss on energy derivatives as a speculation loss, which could not be set off against non-speculation business income.\n- The old Autumn 2024 paper allowed a speculation loss to be set off against **foreign** speculation income.\n\n**Example.** Tax year 2027: non-speculation business income Rs. 4,000,000; speculation loss Rs. 700,000; speculation loss b/f Rs. 200,000.\n\n- Speculation loss of Rs. 700,000 cannot reduce non-speculation income.\n- Total speculation loss carried forward = Rs. 700,000 + Rs. 200,000 = **Rs. 900,000** (each part within its own six-year limit).\n- Business income chargeable = **Rs. 4,000,000**.\n\nIf the person instead had speculation income of Rs. 1,000,000 and a non-speculation loss of Rs. 300,000, the non-speculation loss could be set off against speculation income.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7",
+        "R9"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Associations of persons: taxation of the AOP",
+      "content": "An **AOP** (firm, HUF and similar bodies) is a separate taxable person (section 80). **Section 92** deals with its taxation.\n\n**AOP computation**\n\n1. Compute the AOP's income under each head as for any person.\n2. **Add back payments to members** – salary, commission, profit on capital or loans paid to members are not deductible (section 21(j)).\n3. Deduct allowable expenses, depreciation and losses.\n4. Tax the AOP's taxable income at the **individual/AOP non-salaried rates** (Division I); for a professional firm prohibited from incorporating, the top rate is 40% rather than 45%.\n5. Check **minimum tax** on turnover where applicable (S5) – Spring 2026 examiners noted AOP minimum turnover tax was overlooked.\n\n**Non-salaried rates for tax year 2027**\n\n| Taxable income (Rs.) | Tax |\n|---|---|\n| Up to 600,000 | 0% |\n| 600,001 – 1,200,000 | 15% of excess over 600,000 |\n| 1,200,001 – 1,600,000 | 90,000 + 20% over 1,200,000 |\n| 1,600,001 – 3,200,000 | 170,000 + 30% over 1,600,000 |\n| 3,200,001 – 5,600,000 | 650,000 + 40% over 3,200,000 |\n| Above 5,600,000 | 1,610,000 + 45% over 5,600,000 |\n\n**Income of the AOP vs members.** Income such as rent from property owned **jointly by members** (not by the AOP) is taxed in members' hands. Examiners of the old Autumn 2025 paper noted that a technical advisory fee paid to a member was inadmissible in the AOP.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R15"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Members of an AOP",
+      "content": "**Member's share of AOP profit.** Under section 92, once the AOP has paid tax, a member's **share of profit** from the AOP is **exempt** in the member's hands. However, for an **individual** member who has other income, the share is **included for rate purposes**: it is added to the member's income to find the rate, and that rate is applied only to the member's taxable income excluding the share.\n\n**Steps for an individual member**\n\n1. Compute the member's own taxable income (salary, rent, separate business, etc.).\n2. Add the share of AOP profit (after AOP tax) to find total income for rate.\n3. Compute tax on the total.\n4. Average rate = tax ÷ total income.\n5. Tax payable = average rate × taxable income excluding the AOP share.\n\n**AOP losses.** A member **cannot** adjust his share of an AOP loss against his own income; the loss stays with the AOP (old Autumn 2025 examiners; Spring 2026 examiners noted the member's share of AOP loss should be ignored).\n\n**Example.** Ali's own taxable income is Rs. 2,000,000 (business). His share of AOP profit is Rs. 1,000,000.\n\n- Income for rate = Rs. 3,000,000.\n- Tax on Rs. 3,000,000 (non-salaried) = Rs. 170,000 + 30% × Rs. 1,400,000 = Rs. 590,000.\n- Average rate = Rs. 590,000 ÷ Rs. 3,000,000 = 19.67%.\n- Tax payable = 19.67% × Rs. 2,000,000 = **Rs. 393,400** (with rounded rate).\n\nThe old Spring 2024 examiners noted that students added the AOP share to taxable income instead of using it only for rate.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R15",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Minimum tax: section 113",
+      "content": "**Section 113** imposes a **minimum tax on turnover** where a person's normal tax liability is low because of losses, set-off of brought-forward losses, exemptions, credits or allowances (including depreciation).\n\n**Persons covered**\n\n- resident companies and permanent establishments of non-resident companies;\n- **individuals** and **AOPs** with **turnover of Rs. 100 million or more** in tax year 2017 or any later year.\n\n**Rate.** Division IX of Part I of the First Schedule: **1.25% of turnover** in \"all other cases\" in the tax year 2027 text, with lower rates (for example 0.25%, 0.3% and 0.75%) for specified sectors such as distributors, rice and flour mills, motorcycle dealers and gas companies.\n\n**Turnover** means, broadly, gross sales or receipts from the sale of goods, **excluding sales tax and federal excise duty** and trade discounts shown on invoices; gross fees for services; and gross receipts from contracts and other business activities.\n\n**How it works**\n\n1. Compute tax under normal rules.\n2. Compute minimum tax = rate × turnover.\n3. Pay the **higher** of the two.\n4. The excess of minimum tax over normal tax is **carried forward** and adjusted against normal tax liability of subsequent years (within the period the law allows), but adjustment cannot reduce later tax below that year's minimum tax.\n\n**Example.** An AOP with turnover Rs. 150,000,000 has a tax loss, so normal tax is nil. Minimum tax = 1.25% × Rs. 150,000,000 = **Rs. 1,875,000**, carried forward for adjustment.\n\nThe old Spring 2025 examiners expected the brought-forward minimum tax credit to be adjusted against current normal tax.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11",
+        "R4"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Interaction of minimum tax with other taxes",
+      "content": "**Minimum tax is a floor.** It applies only to income under the normal tax regime from business. Income taxed separately (dividends, capital gains on securities, final tax items) is not affected.\n\n**Withholding taxes adjustable.** Tax deducted at source that is adjustable (for example withholding on supplies, if adjustable for that person) counts towards payment of the liability, whether normal or minimum.\n\n**Carry forward of excess.** When a later year's normal tax exceeds its minimum tax, the brought-forward excess can be adjusted against that year's normal tax, but only down to that year's minimum tax.\n\n**Example.** Brought forward excess minimum tax Rs. 600,000. Tax year 2027: turnover Rs. 120,000,000 (minimum tax 1.25% = Rs. 1,500,000); normal tax Rs. 1,900,000.\n\n- Room for adjustment = Rs. 1,900,000 − Rs. 1,500,000 = Rs. 400,000.\n- Adjust Rs. 400,000; tax payable = **Rs. 1,500,000**; balance c/f = Rs. 600,000 − Rs. 400,000 = **Rs. 200,000**.\n\n**Turnover tests.** The old Spring 2021 examiners noted that students misdefined **turnover** (for example including sales tax, or excluding service fees). Always strip sales tax, federal excise and invoice discounts.\n\n**Individuals below the threshold.** A sole proprietor with turnover of Rs. 80 million is **not** subject to section 113 minimum tax; a loss simply results in nil tax.\n\n**Presentation.** Show normal tax, minimum tax, the higher amount, and the carry-forward working.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "AOP case study",
+      "content": "**Facts (tax year 2027).** Ahmed & Co, a firm with partners A and B sharing equally, reports accounting profit of Rs. 6,000,000 after charging: salary to A Rs. 1,200,000; interest on B's capital Rs. 400,000; accounting depreciation Rs. 500,000. Tax depreciation is Rs. 700,000. Turnover is Rs. 110,000,000.\n\n**AOP taxable income**\n\n| Item | Rs. |\n|---|---|\n| Accounting profit | 6,000,000 |\n| Add salary to partner (s21(j)) | 1,200,000 |\n| Add interest to partner (s21(j)) | 400,000 |\n| Add accounting depreciation | 500,000 |\n| Less tax depreciation | (700,000) |\n| **Taxable income** | **7,400,000** |\n\n**Normal tax** = Rs. 1,610,000 + 45% × (Rs. 7,400,000 − Rs. 5,600,000) = Rs. 1,610,000 + Rs. 810,000 = **Rs. 2,420,000**.\n\n**Minimum tax** = 1.25% × Rs. 110,000,000 = Rs. 1,375,000. Normal tax is higher, so AOP tax = **Rs. 2,420,000**.\n\n**Divisible profit** after tax = Rs. 7,400,000 − Rs. 2,420,000 = Rs. 4,980,000; each partner's share Rs. 2,490,000, exempt but included for rate purposes. Partner A's salary and B's interest are part of their share, not separate salary or other income. If either partner has other income, the share is added only to find the rate applicable to that other income.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Speculation business",
+      "definition": "Business in commodity contracts settled otherwise than by actual delivery (s19)."
+    },
+    {
+      "term": "Hedging contract",
+      "definition": "Contract by a manufacturer or merchant to guard against price movements; not speculation."
+    },
+    {
+      "term": "Speculation loss",
+      "definition": "Loss from speculation business; set off only against speculation income and carried forward 6 years."
+    },
+    {
+      "term": "Association of persons",
+      "definition": "Firm, HUF or similar body taxed separately from members (s92)."
+    },
+    {
+      "term": "Share of AOP profit",
+      "definition": "Member's after-tax share; exempt but included for rate purposes for individuals."
+    },
+    {
+      "term": "Minimum tax",
+      "definition": "Tax on turnover payable where normal tax is lower (s113)."
+    },
+    {
+      "term": "Turnover",
+      "definition": "Gross sales/receipts excluding sales tax, federal excise and invoice discounts."
+    },
+    {
+      "term": "Divisible profit",
+      "definition": "AOP profit after tax available for distribution to members."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Member's tax",
+      "content": "Tax on (own income + AOP share) ÷ (own income + AOP share) × own taxable income",
+      "when_to_use": "Individual members of AOPs."
+    },
+    {
+      "name": "Minimum tax",
+      "content": "Higher of normal tax and rate × turnover; excess carried forward",
+      "when_to_use": "s113."
+    },
+    {
+      "name": "Adjustment of b/f minimum tax",
+      "content": "Lower of b/f excess and (normal tax − current minimum tax)",
+      "when_to_use": "Later years."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify: (a) a ghee mill buys palm oil futures to protect the price of oil needed for its own production; (b) an individual buys cotton contracts and settles them by price difference without delivery; (c) a share dealer enters into a contract to protect the value of shares held.",
+      "solution_steps": [
+        "(a) Hedging by a manufacturer for raw materials – not speculation.",
+        "(b) Settled otherwise than by delivery, not a hedge – speculation business.",
+        "(c) Contract by a dealer to guard against loss in holdings – not speculation."
+      ],
+      "final_answer": "Only (b) is speculation.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Sole proprietor, turnover Rs. 140,000,000 including sales tax of Rs. 20,000,000 (no excise). Normal tax computed is Rs. 900,000. Compute tax payable for tax year 2027.",
+      "solution_steps": [
+        "Turnover excluding sales tax = Rs. 140,000,000 − Rs. 20,000,000 = Rs. 120,000,000.",
+        "Turnover is Rs. 100 million or more, so s113 applies.",
+        "Minimum tax = 1.25% × Rs. 120,000,000 = Rs. 1,500,000.",
+        "Tax payable = higher of Rs. 900,000 and Rs. 1,500,000 = Rs. 1,500,000.",
+        "Excess Rs. 1,500,000 − Rs. 900,000 = Rs. 600,000 carried forward."
+      ],
+      "final_answer": "Tax payable Rs. 1,500,000; Rs. 600,000 carried forward.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Sara's own taxable income for tax year 2027 is Rs. 4,000,000 (income from property and business, non-salaried). Her share of profit from a firm is Rs. 2,000,000. Compute her tax.",
+      "solution_steps": [
+        "Income for rate = Rs. 4,000,000 + Rs. 2,000,000 = Rs. 6,000,000.",
+        "Tax on Rs. 6,000,000 = Rs. 1,610,000 + 45% × Rs. 400,000 = Rs. 1,790,000.",
+        "Average rate = Rs. 1,790,000 ÷ Rs. 6,000,000 = 29.83%.",
+        "Tax payable = Rs. 1,790,000 × Rs. 4,000,000 ÷ Rs. 6,000,000 = Rs. 1,193,333."
+      ],
+      "final_answer": "Tax payable Rs. 1,193,333.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Setting a speculation loss against ordinary business income.",
+      "correct_way": "Speculation losses are set off only against speculation income."
+    },
+    {
+      "mistake": "Deducting partners' salaries and interest in the AOP.",
+      "correct_way": "Add them back under s21(j)."
+    },
+    {
+      "mistake": "Adding AOP share to the member's taxable income.",
+      "correct_way": "Include it only for rate purposes."
+    },
+    {
+      "mistake": "Allowing members to claim their share of an AOP loss.",
+      "correct_way": "The loss stays with the AOP."
+    },
+    {
+      "mistake": "Including sales tax in turnover for minimum tax.",
+      "correct_way": "Exclude sales tax, federal excise and invoice discounts."
+    },
+    {
+      "mistake": "Applying s113 to individuals with turnover below Rs. 100 million.",
+      "correct_way": "The threshold applies to individuals and AOPs."
+    }
+  ],
+  "exam_tips": [
+    "In AOP questions, compute the AOP first, then the members.",
+    "Show the average rate working for members clearly.",
+    "Always compare normal tax with minimum tax and show the carry-forward.",
+    "Give reasons when classifying contracts as speculation or not."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A commodity contract settled only by paying price differences is:",
+      "options": [
+        "Speculation business",
+        "Hedging",
+        "Capital gain",
+        "Salary"
+      ],
+      "answer": 0,
+      "explanation": "s19.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Interest paid by a firm on a partner's capital is:",
+      "options": [
+        "Deductible",
+        "Not deductible",
+        "Deductible at 50%",
+        "Taxed as salary"
+      ],
+      "answer": 1,
+      "explanation": "s21(j).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The general minimum tax rate under Division IX for tax year 2027 is:",
+      "options": [
+        "0.25% of turnover",
+        "1.5% of turnover",
+        "1.25% of turnover",
+        "2% of turnover"
+      ],
+      "answer": 2,
+      "explanation": "All other cases.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "An individual member's share of AOP profit is:",
+      "options": [
+        "Fully taxable",
+        "Taxed at 10%",
+        "Ignored completely",
+        "Exempt but used for rate"
+      ],
+      "answer": 3,
+      "explanation": "s92.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Speculation losses may be carried forward for up to:",
+      "options": [
+        "Six tax years",
+        "Three tax years",
+        "Ten tax years",
+        "Indefinitely"
+      ],
+      "answer": 0,
+      "explanation": "s58.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Minimum tax applies to individuals with turnover of at least:",
+      "options": [
+        "Rs. 50 million",
+        "Rs. 100 million",
+        "Rs. 250 million",
+        "Rs. 10 million"
+      ],
+      "answer": 1,
+      "explanation": "s113.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "For minimum tax, turnover excludes:",
+      "options": [
+        "Service fees",
+        "Contract receipts",
+        "Sales tax charged",
+        "Export sales"
+      ],
+      "answer": 2,
+      "explanation": "Exclusions.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A member's share of the AOP's loss is:",
+      "options": [
+        "Set off against salary",
+        "Carried forward by member",
+        "Set off against property",
+        "Not available to the member"
+      ],
+      "answer": 3,
+      "explanation": "Stays with AOP.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A non-speculation business loss can be set off against:",
+      "options": [
+        "Speculation income",
+        "Salary income",
+        "Property income",
+        "Nothing else"
+      ],
+      "answer": 0,
+      "explanation": "Allowed.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "B/f excess minimum tax Rs. 500,000; normal tax Rs. 2,000,000; minimum tax Rs. 1,800,000. Adjustment is:",
+      "options": [
+        "Rs. 500,000",
+        "Rs. 200,000",
+        "Nil",
+        "Rs. 300,000"
+      ],
+      "answer": 1,
+      "explanation": "Only down to current minimum.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Top rate for a professional firm prohibited from incorporating in tax year 2027 is:",
+      "options": [
+        "45%",
+        "35%",
+        "40%",
+        "29%"
+      ],
+      "answer": 2,
+      "explanation": "Proviso to Division I.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "AOP turnover Rs. 200m, normal tax nil due to losses. Minimum tax is:",
+      "options": [
+        "Nil",
+        "Rs. 500,000",
+        "Rs. 3,000,000",
+        "Rs. 2,500,000"
+      ],
+      "answer": 3,
+      "explanation": "1.25% × Rs. 200m.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Define speculation business and state three contracts excluded from it.",
+      "model_answer": "1. A speculation business deals in contracts for commodities (including shares) settled otherwise than by actual delivery.\n2. Excluded: hedging contracts by manufacturers or merchants for raw materials or merchandise.\n3. Excluded: contracts by dealers or investors in shares to guard against loss in holdings.\n4. Excluded: jobbing or arbitrage contracts by members of exchanges in ordinary business.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Hedging",
+          "marks": 1
+        },
+        {
+          "point": "Dealers",
+          "marks": 1
+        },
+        {
+          "point": "Jobbing/arbitrage",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain minimum tax under section 113 and compute it for an individual with turnover of Rs. 160,000,000 (excluding sales tax) and normal tax of Rs. 1,200,000.",
+      "model_answer": "1. Section 113 applies to resident companies and to individuals/AOPs with turnover of Rs. 100 million or more.\n2. It applies where normal tax is reduced by losses, exemptions, credits or allowances.\n3. Minimum tax = 1.25% × Rs. 160,000,000 = **Rs. 2,000,000**.\n4. Tax payable is the higher: **Rs. 2,000,000**.\n5. Excess Rs. 800,000 is carried forward for adjustment against later normal tax.",
+      "marking_points": [
+        {
+          "point": "Persons covered",
+          "marks": 1
+        },
+        {
+          "point": "Trigger",
+          "marks": 1
+        },
+        {
+          "point": "Minimum tax",
+          "marks": 1
+        },
+        {
+          "point": "Higher payable",
+          "marks": 1
+        },
+        {
+          "point": "Carry forward",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A firm's accounting profit is Rs. 4,000,000 after partner's salary Rs. 800,000 and commission to a partner Rs. 200,000; turnover Rs. 90,000,000. Compute the firm's tax for tax year 2027 and explain the partners' treatment.",
+      "model_answer": "1. Add salary Rs. 800,000 and commission Rs. 200,000 (s21(j)); taxable income = **Rs. 5,000,000**.\n2. Tax = Rs. 650,000 + 40% × Rs. 1,800,000 = Rs. 650,000 + Rs. 720,000 = **Rs. 1,370,000**.\n3. Turnover is below Rs. 100 million, so minimum tax does not apply.\n4. Divisible profit = Rs. 5,000,000 − Rs. 1,370,000 = Rs. 3,630,000.\n5. Partners' shares are exempt in their hands.\n6. For individual partners, shares are included for rate purposes on their other income.",
+      "marking_points": [
+        {
+          "point": "Add-backs",
+          "marks": 1
+        },
+        {
+          "point": "Tax",
+          "marks": 1
+        },
+        {
+          "point": "Minimum tax not applicable",
+          "marks": 1
+        },
+        {
+          "point": "Divisible profit",
+          "marks": 1
+        },
+        {
+          "point": "Exempt share",
+          "marks": 1
+        },
+        {
+          "point": "Rate purposes",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Is trading in shares on the stock exchange with delivery a speculation business?",
+    "Can a speculation loss be set off against capital gains?",
+    "Is a partnership firm's share of profit taxed if the partner is a company?",
+    "Does minimum tax apply in a year of business loss?",
+    "What counts as turnover for a professional firm?",
+    "Can the AOP carry forward its losses after a partner leaves?",
+    "Is salary to a partner taxable as salary in the partner's hands?",
+    "How long can excess minimum tax be carried forward?",
+    "Does minimum tax apply to rental income?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6",
+      "marks": 10,
+      "what_was_tested": "AOP taxable income and tax including minimum turnover tax; members' income (Q6 pass rate 37%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q2(b)",
+      "marks": 5,
+      "what_was_tested": "Speculation vs non-speculation business and set-off of losses (Q2 pass rate 39%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1",
+      "marks": 16,
+      "what_was_tested": "AOP revised taxable income and tax (Q1 pass rate 27%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1",
+      "marks": 18,
+      "what_was_tested": "Brought-forward minimum tax adjustment for a sole proprietor (Q1 pass rate 28%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q2(a)",
+      "marks": 11,
+      "what_was_tested": "AOP and partners: salary, rent and commission to partners, partner's share for rate (Q2 pass rate 51%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1",
+      "marks": 17,
+      "what_was_tested": "AOP and partners: energy derivative speculation loss, partner's share for rate (Q1 pass rate 33%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q4(a)",
+      "marks": null,
+      "what_was_tested": "Contract excluded from speculation business (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "Turnover definition and minimum tax (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q2",
+      "marks": null,
+      "what_was_tested": "AOP salaries and interest to partners inadmissible (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Section 19 exclusions and section 92 were not re-read in the 2026 text; they are summarised from general understanding and the examiners' comments.",
+    "The period for carrying forward excess minimum tax under s113 was not extracted from the 2026 text; the chapter states it generally.",
+    "The definition of turnover in s113 is summarised, not quoted.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

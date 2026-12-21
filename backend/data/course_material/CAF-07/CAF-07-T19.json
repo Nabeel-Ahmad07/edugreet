@@ -1,0 +1,489 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T19",
+  "order": 19,
+  "section": "C",
+  "title": "Capital rationing and asset replacement cycles",
+  "standards": [
+    "Syllabus C.3"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "C.3 (P2/T2): Compute NPV, IRR and Payback for a given project"
+  ],
+  "summary": "This chapter covers capital rationing (hard and soft, single and multi-period, divisible and indivisible projects, profitability index and combinations) and asset replacement cycles using the equivalent annual cost method, including whether to keep an existing asset another year.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Capital rationing: meaning and causes",
+      "content": "**Capital rationing** occurs when a company has more positive-NPV projects than it can finance. The objective is then to **maximise total NPV** from the limited funds.\n\n**Types**\n\n| Type | Cause |\n|---|---|\n| **Hard rationing** | External – lenders or investors unwilling to provide more funds (poor credit rating, market conditions, small company, restrictive covenants) |\n| **Soft rationing** | Internal – management limits capital spending (desire to avoid dilution or high gearing, limited management capacity, preference for internal funds, to encourage competition for funds) |\n\n**Single-period vs multi-period**\n\n- **Single-period rationing**: capital is limited only now (Year 0); solved by ranking.\n- **Multi-period rationing**: capital is limited in several years; requires linear programming (beyond the CAF 7 calculations, but should be recognised).\n\n**Divisible vs indivisible projects**\n\n- **Divisible**: any fraction of a project can be undertaken with proportional NPV.\n- **Indivisible**: a project must be accepted entirely or rejected; evaluate **combinations**.\n\n**Mutually exclusive projects** – only one of a group can be accepted, adding a constraint.\n\n**Why it matters.** Under rationing, simply choosing the highest-NPV projects may not maximise total NPV; what matters is **NPV per rupee of scarce capital**.\n\n**Ways to ease rationing:** joint ventures, leasing, sale-and-leaseback, government grants, delaying projects, outsourcing, or seeking new equity investors.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Single-period rationing with divisible projects",
+      "content": "For divisible projects, rank by the **profitability index (PI)**:\n\n> PI = NPV ÷ initial investment (or PV of inflows ÷ initial investment)\n\nBoth forms give the same ranking; be consistent.\n\n**Worked example (own figures).** Capital available now: Rs. 100 million.\n\n| Project | Investment (Rs. m) | NPV (Rs. m) | PI (NPV ÷ I) | Rank |\n|---|---|---|---|---|\n| A | 40 | 12 | 0.30 | 1= |\n| B | 50 | 10 | 0.20 | 4 |\n| C | 30 | 9 | 0.30 | 1= |\n| D | 20 | 5 | 0.25 | 3 |\n\n**Allocation**\n\n- A: Rs. 40m (NPV 12).\n- C: Rs. 30m (NPV 9) – total used Rs. 70m.\n- D: Rs. 20m (NPV 5) – total used Rs. 90m.\n- B: remaining Rs. 10m = 10 ÷ 50 = 20% of B → NPV 20% × 10 = Rs. 2m.\n\n**Total NPV = 12 + 9 + 5 + 2 = Rs. 28 million.**\n\nIf ranked by absolute NPV (A, B, C, D), A and B would use Rs. 90m and only one-third of C could be done: NPV = 12 + 10 + 3 = Rs. 25m – lower. The PI approach gives the better result.\n\n**Assumptions:** projects are independent and divisible, returns are proportional, rationing is single-period, and surplus funds earn the cost of capital (NPV of zero).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Indivisible projects and other constraints",
+      "content": "If projects cannot be split, test **feasible combinations** within the budget and choose the one with the **highest total NPV**.\n\n**Using the S2 data (Rs. 100 million budget, indivisible)**\n\n| Combination | Investment (Rs. m) | Total NPV (Rs. m) |\n|---|---|---|\n| A + C + D | 90 | 26 |\n| A + B | 90 | 22 |\n| B + C + D | 100 | 24 |\n| A + C | 70 | 21 |\n| B + C | 80 | 19 |\n| A + D | 60 | 17 |\n\n**Best: A + C + D, NPV Rs. 26 million**, with Rs. 10 million unused (invested at the cost of capital).\n\n**Mutually exclusive projects.** If A and C were mutually exclusive, the best feasible combinations would be A + B (Rs. 22m), B + C + D (Rs. 24m), or A + D (Rs. 17m) → choose **B + C + D**.\n\n**Other practical considerations**\n\n- **Strategic fit** – some lower-PI projects may be strategically essential.\n- **Risk** – projects with similar NPV but lower risk may be preferred.\n- **Timing** – deferring a project may reduce its NPV but free funds now.\n- **Non-financial factors** – regulatory requirements, safety, reputation.\n- **Liquidity and payback** – under hard rationing, early cash returns may allow more investment later.\n\n**Multi-period rationing.** If funds are limited in Year 0 and Year 1, the PI method cannot rank reliably; linear programming maximises NPV subject to multiple constraints.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Asset replacement decisions",
+      "content": "Assets wear out; their running costs rise and resale values fall. The **asset replacement cycle** decision determines **how often** to replace an asset (for example vehicles, machines, IT equipment) to minimise long-run cost.\n\n**Key features**\n\n- Costs of each cycle: purchase price, running/maintenance costs (rising with age), and resale value (falling with age).\n- Replacement cycles of different lengths cannot be compared directly by NPV because they cover different periods.\n- The **equivalent annual cost (EAC)** method converts each cycle's PV of costs into an equal annual amount.\n\n> EAC = PV of costs of one cycle ÷ annuity factor for the cycle length\n\n**Choose the cycle with the lowest EAC**, assuming the asset is replaced indefinitely with identical assets and costs.\n\n**Other approaches**\n\n- **Lowest common multiple (LCM)** method – compare over a common period (for example 6 years for 2 and 3-year cycles); cumbersome for many options.\n- **Equivalent annual benefit** – when revenues differ.\n\n**Factors beyond cost**\n\n- Technological change (newer models may be more efficient).\n- Inflation and changing prices.\n- Reliability, downtime and safety.\n- Tax effects (allowances) where specified.\n- Availability of finance (links with capital rationing).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Replacement cycle: worked example",
+      "content": "**Facts (own figures).** A delivery vehicle costs Rs. 10 million. Running costs: Year 1 Rs. 2 million, Year 2 Rs. 3 million, Year 3 Rs. 4.5 million. Resale values: end of Year 1 Rs. 7 million, Year 2 Rs. 5 million, Year 3 Rs. 3 million. Cost of capital 10% (DF 0.909, 0.826, 0.751; annuity factors 0.909, 1.736, 2.487).\n\n**One-year cycle**\n\n- PV = 10 + 2 × 0.909 − 7 × 0.909 = 10 + 1.818 − 6.363 = **Rs. 5.455 million**.\n- EAC = 5.455 ÷ 0.909 = **Rs. 6.001 million**.\n\n**Two-year cycle**\n\n- PV = 10 + 2 × 0.909 + 3 × 0.826 − 5 × 0.826 = 10 + 1.818 + 2.478 − 4.130 = **Rs. 10.166 million**.\n- EAC = 10.166 ÷ 1.736 = **Rs. 5.856 million**.\n\n**Three-year cycle**\n\n- PV = 10 + 1.818 + 2.478 + 4.5 × 0.751 − 3 × 0.751 = 14.296 + 3.380 − 2.253 = **Rs. 15.423 million**.\n- EAC = 15.423 ÷ 2.487 = **Rs. 6.201 million**.\n\n**Decision.** Replace every **two years** (lowest EAC Rs. 5.856 million).\n\n**Sensitivity.** If Year 2 resale value fell to Rs. 4 million, the two-year PV would rise by 0.826 to Rs. 10.992 million, EAC Rs. 6.332 million – the one-year cycle would then be cheaper. Results depend heavily on resale estimates.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Combining replacement and rationing with strategy",
+      "content": "Replacement and rationing decisions interact with strategy and financing.\n\n**Replacement under capital constraints**\n\n- If funds are rationed, management may **extend** the replacement cycle temporarily, accepting higher running costs, or **lease** assets to avoid large outlays.\n- The cost of delaying replacement = difference in EAC plus any risk of breakdown.\n\n**Should an existing asset be replaced now or in one year?** Compare:\n\n- Cost of keeping the old asset for one more year (running cost + loss of resale value, in PV terms), with\n- The EAC of the new asset's optimal cycle.\n\nIf the one-year cost of keeping the old asset is **lower** than the new asset's EAC, keep it another year.\n\n**Worked example (own figures).** An old machine would cost Rs. 4.2 million to run next year and its resale value would fall from Rs. 2 million now to Rs. 1 million. At 10%, cost of keeping one more year in Year-1 terms = 2 × 1.10 − 1 + 4.2 = 2.2 − 1 + 4.2 = **Rs. 5.4 million**. A new machine's EAC is Rs. 5.856 million. Since 5.4 < 5.856, **keep the old machine** for another year.\n\n**Strategic and qualitative factors**\n\n- New technology may give lower emissions and support sustainability targets (T22).\n- Customer service and reliability.\n- Safety and regulation.\n\n**Exam approach.** Show PVs and EACs clearly, state the decision rule, and comment on assumptions (identical replacement, constant prices, estimates of resale value).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Exam approach and links to other topics",
+      "content": "Capital rationing and replacement questions test whether students can adapt NPV thinking to constraints.\n\n**Approach to a capital rationing question**\n\n1. Confirm whether rationing is **single-period** and whether projects are **divisible**, **indivisible** or **mutually exclusive**.\n2. For divisible projects: compute PIs, rank, allocate funds in rank order, take a fraction of the marginal project, total the NPV.\n3. For indivisible projects: list feasible combinations within the budget, total their NPVs and select the highest.\n4. Comment on assumptions and on qualitative factors (strategic importance, risk, possibility of raising more finance or deferring projects).\n\n**Approach to a replacement question**\n\n1. Draw a timeline for each cycle length showing purchase, running costs and resale value.\n2. Discount to obtain the PV of costs per cycle.\n3. Divide by the annuity factor for the cycle length to get the EAC.\n4. Choose the lowest EAC and test sensitivity to resale estimates.\n\n**Links**\n\n- The discount rate comes from the cost of capital (T09) or CAPM (T10).\n- Hard rationing reflects the financing environment discussed with sources of finance (T08).\n- Replacement timing affects working capital, maintenance budgets (T15) and sustainability performance where newer assets are cleaner (T22).\n\n**Communication.** Present a short recommendation for management: the selected projects or cycle, the NPV or annual cost achieved, and the key assumption that could change the answer.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Capital rationing",
+      "definition": "Situation where funds are insufficient for all positive-NPV projects."
+    },
+    {
+      "term": "Hard rationing",
+      "definition": "Limits imposed by external capital providers."
+    },
+    {
+      "term": "Soft rationing",
+      "definition": "Limits imposed internally by management."
+    },
+    {
+      "term": "Profitability index",
+      "definition": "NPV (or PV of inflows) per rupee of initial investment."
+    },
+    {
+      "term": "Divisible project",
+      "definition": "Project that can be partly undertaken with proportional NPV."
+    },
+    {
+      "term": "Indivisible project",
+      "definition": "Project that must be accepted fully or rejected."
+    },
+    {
+      "term": "Replacement cycle",
+      "definition": "Interval at which an asset is replaced."
+    },
+    {
+      "term": "Equivalent annual cost",
+      "definition": "PV of a cycle's costs divided by the annuity factor."
+    },
+    {
+      "term": "Lowest common multiple method",
+      "definition": "Comparing cycles over a common time period."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Profitability index",
+      "content": "NPV ÷ initial investment",
+      "when_to_use": "Single-period rationing, divisible projects."
+    },
+    {
+      "name": "EAC",
+      "content": "PV of costs of one cycle ÷ annuity factor (cycle years, cost of capital)",
+      "when_to_use": "Replacement cycles."
+    },
+    {
+      "name": "Keep old asset one more year",
+      "content": "Compare one-year cost of keeping with new asset's EAC",
+      "when_to_use": "Replacement timing."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Projects (divisible): X investment Rs. 20m NPV Rs. 6m; Y investment Rs. 30m NPV Rs. 7.5m; Z investment Rs. 10m NPV Rs. 2m. Rank by PI.",
+      "solution_steps": [
+        "X: 6 ÷ 20 = 0.30.",
+        "Y: 7.5 ÷ 30 = 0.25.",
+        "Z: 2 ÷ 10 = 0.20.",
+        "Ranking: X, Y, Z."
+      ],
+      "final_answer": "Rank X, Y, Z.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Using E1 with capital of Rs. 40m, find the optimal plan and total NPV.",
+      "solution_steps": [
+        "Accept X fully: Rs. 20m, NPV Rs. 6m.",
+        "Remaining Rs. 20m to Y: 20 ÷ 30 of Y, NPV = 2/3 × Rs. 7.5m = Rs. 5m.",
+        "Total NPV = Rs. 11m."
+      ],
+      "final_answer": "X fully and two-thirds of Y; NPV Rs. 11 million.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A machine costs Rs. 6m. Running costs: Year 1 Rs. 1m, Year 2 Rs. 1.8m. Resale: end of Year 1 Rs. 4m, Year 2 Rs. 2.5m. Cost of capital 12% (DF 0.893, 0.797; AF 0.893, 1.690). Compare one-year and two-year cycles.",
+      "solution_steps": [
+        "One-year PV = 6 + 1 × 0.893 − 4 × 0.893 = 6 − 2.679 = Rs. 3.321m; EAC = 3.321 ÷ 0.893 = Rs. 3.719m.",
+        "Two-year PV = 6 + 0.893 + 1.8 × 0.797 − 2.5 × 0.797 = 6.893 + 1.435 − 1.993 = Rs. 6.335m.",
+        "Two-year EAC = 6.335 ÷ 1.690 = Rs. 3.749m.",
+        "One-year cycle has lower EAC → replace annually."
+      ],
+      "final_answer": "Replace every year (EAC Rs. 3.719m vs Rs. 3.749m).",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Ranking by absolute NPV under capital rationing.",
+      "correct_way": "Use the profitability index for divisible projects."
+    },
+    {
+      "mistake": "Using PI for indivisible projects.",
+      "correct_way": "Test combinations of whole projects."
+    },
+    {
+      "mistake": "Comparing replacement cycles by total PV.",
+      "correct_way": "Convert to equivalent annual cost."
+    },
+    {
+      "mistake": "Forgetting to deduct resale value in the final year of a cycle.",
+      "correct_way": "Include resale as an inflow."
+    },
+    {
+      "mistake": "Applying single-period methods to multi-period rationing.",
+      "correct_way": "Recognise that linear programming is needed."
+    }
+  ],
+  "exam_tips": [
+    "Tabulate PI and rank before allocating funds.",
+    "List feasible combinations for indivisible projects.",
+    "Show PV and EAC for each cycle side by side.",
+    "Comment on assumptions and qualitative factors."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Capital rationing imposed by a lender is:",
+      "options": [
+        "Hard rationing",
+        "Soft rationing",
+        "Multi-period rationing",
+        "Divisible rationing"
+      ],
+      "answer": 0,
+      "explanation": "External.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "For divisible projects under single-period rationing, rank by:",
+      "options": [
+        "Absolute NPV",
+        "Profitability index",
+        "Payback",
+        "IRR only"
+      ],
+      "answer": 1,
+      "explanation": "PI.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The cycle with the lowest equivalent annual cost should be:",
+      "options": [
+        "Rejected",
+        "Ignored",
+        "Chosen",
+        "Deferred"
+      ],
+      "answer": 2,
+      "explanation": "Rule.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "NPV Rs. 9m on investment Rs. 30m gives a PI (NPV ÷ I) of:",
+      "options": [
+        "3.33",
+        "0.25",
+        "0.90",
+        "0.30"
+      ],
+      "answer": 3,
+      "explanation": "9 ÷ 30.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Management limiting capital spending to avoid dilution is:",
+      "options": [
+        "Soft rationing",
+        "Hard rationing",
+        "A mutually exclusive choice",
+        "Asset replacement"
+      ],
+      "answer": 0,
+      "explanation": "Internal.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "EAC equals PV of cycle costs divided by:",
+      "options": [
+        "Cycle length in years",
+        "The annuity factor for the cycle",
+        "The final discount factor",
+        "The cost of capital"
+      ],
+      "answer": 1,
+      "explanation": "Formula.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "When projects are indivisible, the best approach is to:",
+      "options": [
+        "Rank by PI",
+        "Choose the largest project",
+        "Test feasible combinations",
+        "Use payback"
+      ],
+      "answer": 2,
+      "explanation": "Combinations.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "PV of a 2-year cycle Rs. 8.68m; AF 1.736. EAC is:",
+      "options": [
+        "Rs. 4.34m",
+        "Rs. 15.07m",
+        "Rs. 8.68m",
+        "Rs. 5.00m"
+      ],
+      "answer": 3,
+      "explanation": "8.68 ÷ 1.736.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Multi-period capital rationing is solved using:",
+      "options": [
+        "Linear programming",
+        "Payback",
+        "Profitability index",
+        "EOQ"
+      ],
+      "answer": 0,
+      "explanation": "Method.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Under rationing, ranking by absolute NPV instead of PI usually:",
+      "options": [
+        "Maximises total NPV",
+        "Produces lower total NPV",
+        "Has no effect",
+        "Reduces risk"
+      ],
+      "answer": 1,
+      "explanation": "S2 comparison.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Keep an old asset another year if its one-year cost is:",
+      "options": [
+        "Higher than the new EAC",
+        "Equal to its resale value",
+        "Lower than the new asset's EAC",
+        "Above the purchase price"
+      ],
+      "answer": 2,
+      "explanation": "Rule.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A key assumption of the EAC method is that:",
+      "options": [
+        "Assets are never replaced",
+        "Costs rise with inflation",
+        "Resale values are always zero",
+        "Identical assets replace forever"
+      ],
+      "answer": 3,
+      "explanation": "Assumption.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Distinguish hard and soft capital rationing, giving two causes of each.",
+      "model_answer": "1. Hard rationing is imposed externally by capital markets.\n2. Causes: poor credit rating; restrictive loan covenants.\n3. Soft rationing is imposed internally by management.\n4. Causes: desire to avoid dilution or gearing; limited management capacity.",
+      "marking_points": [
+        {
+          "point": "Hard definition",
+          "marks": 1
+        },
+        {
+          "point": "Hard causes",
+          "marks": 1
+        },
+        {
+          "point": "Soft definition",
+          "marks": 1
+        },
+        {
+          "point": "Soft causes",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Capital Rs. 60m. Divisible projects: P (I 25, NPV 7.5), Q (I 20, NPV 4), R (I 30, NPV 7.2), S (I 15, NPV 4.2), all Rs. million. Find the optimal plan.",
+      "model_answer": "1. PIs: P 0.30; Q 0.20; R 0.24; S 0.28.\n2. Ranking: P, S, R, Q.\n3. Accept P (Rs. 25m) and S (Rs. 15m): Rs. 40m used.\n4. Remaining Rs. 20m to R: 20 ÷ 30 of R, NPV = 2/3 × 7.2 = Rs. 4.8m.\n5. Total NPV = 7.5 + 4.2 + 4.8 = **Rs. 16.5m**.\n6. Q is rejected because of lower PI.",
+      "marking_points": [
+        {
+          "point": "PIs",
+          "marks": 1
+        },
+        {
+          "point": "Ranking",
+          "marks": 1
+        },
+        {
+          "point": "P and S",
+          "marks": 1
+        },
+        {
+          "point": "Part R",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        },
+        {
+          "point": "Q",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the equivalent annual cost method for replacement decisions and apply it: machine Rs. 8m; running costs Year 1 Rs. 1.5m, Year 2 Rs. 2.5m; resale Year 1 Rs. 5m, Year 2 Rs. 3m; cost of capital 10% (DF 0.909, 0.826; AF 0.909, 1.736).",
+      "model_answer": "1. EAC converts each cycle's PV of costs into an equal annual cost so cycles of different length can be compared.\n2. One-year PV = 8 + 1.5 × 0.909 − 5 × 0.909 = 8 − 3.182 = **Rs. 4.818m**; EAC = 4.818 ÷ 0.909 = **Rs. 5.300m**.\n3. Two-year PV = 8 + 1.364 + 2.5 × 0.826 − 3 × 0.826 = 9.364 − 0.413 = **Rs. 8.951m**.\n4. Two-year EAC = 8.951 ÷ 1.736 = **Rs. 5.156m**.\n5. Choose the two-year cycle (lower EAC).\n6. Assumes identical replacement indefinitely and constant prices.",
+      "marking_points": [
+        {
+          "point": "Method",
+          "marks": 1
+        },
+        {
+          "point": "One-year",
+          "marks": 1
+        },
+        {
+          "point": "Two-year PV",
+          "marks": 1
+        },
+        {
+          "point": "Two-year EAC",
+          "marks": 1
+        },
+        {
+          "point": "Decision",
+          "marks": 1
+        },
+        {
+          "point": "Assumptions",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Which PI formula should I use?",
+    "What happens to unused funds under rationing?",
+    "Can a project be partly accepted in reality?",
+    "How do mutually exclusive projects affect rationing?",
+    "Does tax affect replacement decisions?",
+    "What is the LCM method?",
+    "How does inflation affect EAC?",
+    "When should an old asset be kept longer?",
+    "Is linear programming examinable?"
+  ],
+  "past_paper_refs": [],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "No question on capital rationing or asset replacement cycles was found in the 2026 CAF 7 papers or in the old CAF-6 papers reviewed; the chapter follows the syllabus knowledge list.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only."
+  ]
+}

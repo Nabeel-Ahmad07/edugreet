@@ -1,0 +1,618 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T05",
+  "order": 5,
+  "section": "B",
+  "title": "Contingent contracts",
+  "standards": [
+    "Contract Act, 1872: sections 31 to 36"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.3 (P1/T1): Apply provisions governing contingent contracts"
+  ],
+  "summary": "This chapter covers contingent contracts under sections 31 to 36 of the Contract Act, 1872: meaning and features, enforcement where the event must happen or not happen, the future conduct of a living person, fixed-time contingencies, impossible events, the difference from wagering agreements, and a scenario method.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Meaning of a contingent contract (section 31)",
+      "content": "The syllabus asks students to **apply provisions governing contingent contracts** (B.3).\n\n**Section 31:** a **contingent contract** is a contract to do or not to do something **if some event, collateral to such contract, does or does not happen**.\n\n**Essential features**\n\n1. Performance depends on a **future uncertain event**.\n2. The event must be **collateral** (incidental) to the contract: it is not part of the promised performance itself.\n3. The event must **not be at the mere will** of the promisor (a promise to pay \"if I feel like it\" is no promise at all).\n4. The contract is valid when made; only its **performance** is suspended.\n\n**Examples**\n\n- An insurer promises to pay Rs. 5,000,000 if a factory is destroyed by fire: contingent on fire.\n- A buyer agrees to purchase a plot for Rs. 12,000,000 **if** the local authority approves a commercial building plan: contingent on approval.\n- A promise to pay a contractor \"on completion of the building\" is **not** contingent: completion is the contractor's own performance, not a collateral event.\n\n**Contracts of insurance, indemnity and guarantee** are common examples of contingent contracts.\n\n**Contingent contract versus conditional acceptance.** A conditional acceptance prevents a contract forming at all; a contingent contract is a concluded contract whose performance waits for the event.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Enforcement rules for events happening or not happening (sections 32 and 33)",
+      "content": "**Section 32 – contingent on an event happening.** Such a contract **cannot be enforced** by law **unless and until the event has happened**. If the event becomes **impossible**, the contract becomes **void**.\n\n*Example:* Kashif agrees to buy Zeeshan's car for Rs. 2,000,000 if Zeeshan's transfer to Islamabad is confirmed. Until the transfer is confirmed, Kashif cannot be compelled to buy; if Zeeshan resigns and the transfer becomes impossible, the contract is void.\n\n**Section 33 – contingent on an event not happening.** Such a contract can be enforced **when the happening of the event becomes impossible**, and not before.\n\n*Example:* A promises to pay B Rs. 300,000 if a certain ship does not return. The ship sinks. Its return is now impossible, so the contract can be enforced.\n\n**Summary**\n\n| Contingent on | Enforceable when | Void when |\n|---|---|---|\n| Event **happening** (s32) | Event happens | Event becomes impossible |\n| Event **not happening** (s33) | Happening becomes impossible | Event happens |\n\n**Examiners' comments**\n\n- **Autumn 2024 Q9(b)** (5 marks, 51% pass) asked for a description of contingent contracts and the circumstances in which they can be enforced.\n- **Spring 2022 Q6(a)** (5 marks, 36% pass) asked for the circumstances in which a contingent contract **cannot** be enforced.",
+      "source_ids": [
+        "R2",
+        "R8",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Future conduct of a living person (section 34)",
+      "content": "**Section 34:** if the future event on which a contract is contingent is the way in which a **person will act at an unspecified time**, the event is deemed to become **impossible** when that person does anything that renders it impossible that he should so act within any definite time, or otherwise than under further contingencies.\n\n**Classic illustration (paraphrased):** a promise to pay money if a person marries a particular individual. If that individual marries someone else, marriage to the first person becomes impossible (although later events such as death or divorce could change things, these are \"further contingencies\"), so the contract becomes void under section 32.\n\n**Business example:** Hassan agrees to buy Rs. 3,000,000 of machinery from Imran if Imran's partner, Javed, sells him his share of a related firm. If Javed sells his share to another buyer, Javed's selling to Hassan is deemed impossible, and the contract fails.\n\n**Why it matters.** Without section 34, parties would have to wait indefinitely to see whether a person might still act in the expected way. The section treats the event as impossible as soon as the person's own conduct makes it so, subject only to remote further contingencies.\n\n**Linking to section 32.** Once section 34 deems the event impossible, section 32 makes a contract contingent on its happening **void**.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Events within a fixed time and impossible events (sections 35 and 36)",
+      "content": "**Section 35 – fixed time**\n\n| Contingent on | Becomes void / enforceable |\n|---|---|\n| A specified event **happening within a fixed time** | **Void** if, at the expiry of that time, the event has not happened, or if before that time it becomes impossible |\n| A specified event **not happening within a fixed time** | **Enforceable** when the time has expired and the event has not happened, or when, before the time expires, it becomes certain that it will not happen |\n\n*Example:* An exporter promises a buyer a 5% rebate on an order of Rs. 8,000,000 if a trade agreement is signed within 6 months. If no agreement is signed within 6 months, the promise of the Rs. 400,000 rebate is void.\n\n**Section 36 – impossible events.** Contingent agreements to do or not to do anything **if an impossible event happens** are **void**, whether or not the impossibility is known to the parties when the agreement is made.\n\n*Example:* a promise to pay Rs. 1,000,000 \"if two parallel straight lines meet\" is void.\n\n**Autumn 2025 Q10(b)** (4 marks, 19% pass): examiners said students failed to see that an agreement to sell cartons at a set price, with a discount promised if a pavilion won an award, was a **valid contingent contract**; they wrongly concluded it became invalid when the discount was added.",
+      "source_ids": [
+        "R2",
+        "R10"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Contingent contracts and wagering agreements",
+      "content": "Both depend on an uncertain event, so they are often confused.\n\n| Point | Contingent contract | Wagering agreement |\n|---|---|---|\n| Validity | **Valid** (section 31) | **Void** (section 30) |\n| Interest | Parties have a real interest in the subject matter (goods, property, risk) | No interest other than winning or losing the stake |\n| Reciprocal promises | May contain promises on both sides of a genuine transaction | Consists of reciprocal promises to pay on opposite outcomes |\n| Nature of event | Event is **collateral** to a genuine contract | The uncertain event is the whole purpose |\n| Win and lose | Not necessarily | One party must win and the other lose |\n| Example | Insurance, indemnity, guarantee, sale subject to approval | Betting on a match result or the weather |\n\n**Note:** every wagering agreement is contingent in form, but not every contingent contract is a wager.\n\n**Examiners' comments**\n\n- **Spring 2026 Q3(b)** (4 marks, 63% pass): students did not identify all the differences; many points were repetitive rather than distinct.\n- **Autumn 2023 Q9(b)(i)** (4 marks) asked for four differences.\n- **Spring 2026 MCQ (v)** (1 mark) asked students to pick two correct statements about contingent contracts.\n\n**Presentation tip.** Give **distinct** differences in a table, each with a short explanation, rather than restating the same idea in different words.",
+      "source_ids": [
+        "R2",
+        "R12",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Applying the rules in scenarios",
+      "content": "**Method**\n\n1. **Is it contingent?** Identify the uncertain, collateral future event.\n2. **Which type?** Happening, not happening, within a fixed time, future conduct of a person, impossible event.\n3. **Apply the rule** (sections 32 to 36): can it be enforced yet, has it become void, or is it now enforceable?\n4. **Check for a wager:** do the parties have any interest beyond the stake?\n5. **Conclude** with the consequence, including recovery of advances under section 65 if the contract becomes void.\n\n**Example scenario (original):** Zara agrees to lease her shop to Waleed for Rs. 150,000 a month **if** the municipal committee approves a change of use **by 31 March**. Waleed pays an advance of Rs. 300,000.\n\n- If approval is granted by 31 March: the lease becomes enforceable.\n- If no approval by 31 March: the contract is **void** (section 35), and Zara must refund the Rs. 300,000 advance (section 65).\n- If the committee **refuses** on 1 February: the event becomes impossible before the deadline, so the contract is void at once.\n\n**Autumn 2024 Q9(b)** (5 marks) and **Autumn 2025 Q10(b)** (4 marks) both rewarded identifying the contingent nature first and then applying the enforcement rule.",
+      "source_ids": [
+        "R10",
+        "R8"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Contingent contract",
+      "definition": "A contract to do or not do something if a collateral future event does or does not happen."
+    },
+    {
+      "term": "Collateral event",
+      "definition": "An event incidental to the contract, not part of the promised performance itself."
+    },
+    {
+      "term": "Event happening (section 32)",
+      "definition": "Contract enforceable only after the event happens; void if it becomes impossible."
+    },
+    {
+      "term": "Event not happening (section 33)",
+      "definition": "Contract enforceable when the event's happening becomes impossible."
+    },
+    {
+      "term": "Fixed-time contingency (section 35)",
+      "definition": "Rules for events that must happen or not happen within a specified period."
+    },
+    {
+      "term": "Impossible event (section 36)",
+      "definition": "A contingent agreement on an impossible event is void."
+    },
+    {
+      "term": "Wagering agreement",
+      "definition": "An agreement to pay on an uncertain event in which parties have no other interest; void."
+    },
+    {
+      "term": "Future conduct of a living person",
+      "definition": "Event deemed impossible once the person acts so as to make it impossible within a definite time."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Section 32",
+      "content": "Contingent on event happening → enforceable only when it happens → void if it becomes impossible",
+      "when_to_use": "Event happening."
+    },
+    {
+      "name": "Section 33",
+      "content": "Contingent on event not happening → enforceable when its happening becomes impossible",
+      "when_to_use": "Event not happening."
+    },
+    {
+      "name": "Section 35",
+      "content": "Happening within fixed time → void if not happened at expiry or impossible earlier\nNot happening within fixed time → enforceable at expiry or when certain it won't happen",
+      "when_to_use": "Fixed time limits."
+    },
+    {
+      "name": "Section 36",
+      "content": "Contingent on impossible event → void (known or unknown impossibility)",
+      "when_to_use": "Impossible events."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Rafay agrees to buy Sameer's office furniture for Rs. 600,000 if Sameer's office relocation to Dubai is approved by his employer. The approval has not yet been given.\nCan Sameer require Rafay to pay now?",
+      "solution_steps": [
+        "The relocation approval is an uncertain future event collateral to the sale, so this is a contingent contract (section 31).",
+        "It is contingent on an event happening, so it cannot be enforced until the approval is given (section 32).",
+        "Sameer cannot require payment of Rs. 600,000 now; if the relocation becomes impossible (for example, the employer cancels it), the contract becomes void."
+      ],
+      "final_answer": "No; payment of Rs. 600,000 is due only if and when the approval is given.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Nimra agrees to supply 1,000 uniforms to a school at Rs. 2,500 each. She also promises a further 8% discount if the school's new campus is opened by 30 September. The campus opens on 15 October.\nIs the discount payable? Is the main contract affected?",
+      "solution_steps": [
+        "The supply of 1,000 uniforms × Rs. 2,500 = Rs. 2,500,000 is an ordinary contract, enforceable on its terms.",
+        "The discount promise is contingent on an event happening within a fixed time (section 35).",
+        "The campus did not open by 30 September, so at expiry of the time the event had not happened: the discount promise is void.",
+        "The 8% discount (8% × Rs. 2,500,000 = Rs. 200,000) is not payable; the main supply contract stands."
+      ],
+      "final_answer": "No discount is payable; the supply contract for Rs. 2,500,000 remains enforceable.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Consider separately:\n(a) Omer promises to pay his nephew Rs. 1,000,000 if the nephew marries Ayesha. Ayesha marries someone else.\n(b) Faiza promises Bushra Rs. 200,000 if a particular ship does not arrive in Karachi. The ship is lost at sea.\n(c) Two traders each bet Rs. 100,000 that the rupee will be above or below a certain rate on 1 June.",
+      "solution_steps": [
+        "(a) The event is the future conduct of a living person (the nephew's marriage to Ayesha). When Ayesha marries someone else, the event is deemed impossible (section 34), so the contract contingent on it happening becomes void (section 32).",
+        "(b) The contract is contingent on the ship not arriving. Its loss makes its arrival impossible, so the contract becomes enforceable (section 33): Faiza must pay Rs. 200,000.",
+        "(c) The traders have no interest beyond the stake, hold opposite views, and one must win and the other lose: this is a wagering agreement, void under section 30, even though it looks contingent.",
+        "No claim lies for the Rs. 100,000 in (c)."
+      ],
+      "final_answer": "(a) void; (b) enforceable, Rs. 200,000 payable; (c) wager, void.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating a promise to pay on completion of the promisee's own work as contingent.",
+      "correct_way": "The event must be collateral, not the promised performance."
+    },
+    {
+      "mistake": "Saying a contingent contract on an event happening is enforceable before the event.",
+      "correct_way": "Section 32: only when the event happens."
+    },
+    {
+      "mistake": "Calling every contingent contract a wager.",
+      "correct_way": "Wagers lack any interest other than the stake; contingent contracts may be genuine transactions."
+    },
+    {
+      "mistake": "Giving repetitive differences between contingent and wagering agreements.",
+      "correct_way": "Give distinct points: validity, interest, nature of event, win/lose, examples."
+    },
+    {
+      "mistake": "Ignoring a deadline in a fixed-time contingency.",
+      "correct_way": "Apply section 35: void at expiry if the event has not happened."
+    },
+    {
+      "mistake": "Forgetting refunds when a contingent contract becomes void.",
+      "correct_way": "Advances are recoverable under section 65."
+    }
+  ],
+  "exam_tips": [
+    "Identify the collateral event and whether it must happen or not happen.",
+    "Check whether a time limit applies (section 35).",
+    "Distinguish contingent contracts from wagers with distinct points.",
+    "State the consequence: enforceable now, not yet, or void."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A contingent contract depends on:",
+      "options": [
+        "The promisor's mere will",
+        "The promisee's own work",
+        "A collateral uncertain event",
+        "A past certain event"
+      ],
+      "answer": 2,
+      "explanation": "Section 31 requires an event collateral to the contract.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A contract contingent on an event happening can be enforced:",
+      "options": [
+        "Immediately on signing",
+        "Only after the event happens",
+        "Only if the event fails",
+        "At the promisor's option"
+      ],
+      "answer": 1,
+      "explanation": "Section 32: not until the event has happened.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A contract of fire insurance is an example of:",
+      "options": [
+        "A wagering agreement",
+        "A void agreement",
+        "A contingent contract",
+        "A quasi-contract"
+      ],
+      "answer": 2,
+      "explanation": "Insurance contracts are contingent on the insured event.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A contingent agreement on an impossible event is:",
+      "options": [
+        "Void",
+        "Voidable",
+        "Valid",
+        "Enforceable later"
+      ],
+      "answer": 0,
+      "explanation": "Section 36 makes it void, whether or not the impossibility is known.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A promise to pay if a ship does not return becomes enforceable when:",
+      "options": [
+        "The ship leaves port",
+        "Its return becomes impossible",
+        "The promisee demands it",
+        "The ship returns safely"
+      ],
+      "answer": 1,
+      "explanation": "Section 33: enforceable when the happening of the event becomes impossible.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A promise contingent on an event happening within 3 months, where the event has not happened by then, becomes:",
+      "options": [
+        "Enforceable",
+        "Voidable",
+        "Suspended",
+        "Void"
+      ],
+      "answer": 3,
+      "explanation": "Section 35: void if the event has not happened at the expiry of the fixed time.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which feature distinguishes a wager from a contingent contract?",
+      "options": [
+        "No interest beyond the stake",
+        "An uncertain future event",
+        "Reciprocal promises exist",
+        "A written agreement"
+      ],
+      "answer": 0,
+      "explanation": "In a wager the parties have no interest other than winning or losing.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A contract is contingent on Ali selling his car to Bilal. Ali sells the car to Danish. The event is:",
+      "options": [
+        "Still possible later",
+        "Treated as happened",
+        "Converted to a wager",
+        "Deemed impossible"
+      ],
+      "answer": 3,
+      "explanation": "Section 34: deemed impossible once the person's conduct makes it impossible.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A promise contingent on an event NOT happening within a fixed time becomes enforceable when:",
+      "options": [
+        "The event happens early",
+        "The parties sign again",
+        "The time expires without it",
+        "Half the time has passed"
+      ],
+      "answer": 2,
+      "explanation": "Section 35: when the time expires without the event, or it becomes certain it will not happen.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A builder is promised payment \"when the building is completed\". This promise is:",
+      "options": [
+        "Contingent on completion",
+        "A wagering agreement",
+        "Void for uncertainty",
+        "Not a contingent contract"
+      ],
+      "answer": 3,
+      "explanation": "Completion is the builder's own performance, not a collateral event.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A contingent lease becomes void because approval was refused. An advance paid is:",
+      "options": [
+        "Forfeited to the lessor",
+        "Recoverable under section 65",
+        "Recoverable only with interest",
+        "Not recoverable at all"
+      ],
+      "answer": 1,
+      "explanation": "Section 65 requires restoration of advantages received under a contract that becomes void.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A contract contingent on an event happening becomes void when:",
+      "options": [
+        "The event becomes impossible",
+        "The event is delayed",
+        "One party changes mind",
+        "The price changes"
+      ],
+      "answer": 0,
+      "explanation": "Section 32: if the event becomes impossible, the contract becomes void.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Describe a contingent contract and explain the rules for enforcing contracts contingent on an event happening and on an event not happening.",
+      "model_answer": "1. A contingent contract is a contract to do or not do something **if a collateral future event does or does not happen** (section 31).\n2. The event must be **uncertain**, **collateral** and not at the mere will of the promisor.\n3. **Event happening (section 32):** cannot be enforced **until the event happens**.\n4. If that event becomes **impossible**, the contract becomes **void**.\n5. **Event not happening (section 33):** enforceable only when the **happening of the event becomes impossible**.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Features",
+          "marks": 1
+        },
+        {
+          "point": "Section 32 enforcement",
+          "marks": 1
+        },
+        {
+          "point": "Section 32 void",
+          "marks": 1
+        },
+        {
+          "point": "Section 33",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Distinguish between a contingent contract and a wagering agreement (six points).",
+      "model_answer": "1. **Validity:** a contingent contract is valid (section 31); a wagering agreement is void (section 30).\n2. **Interest:** parties to a contingent contract have a real interest in the subject matter; in a wager they have no interest other than the stake.\n3. **Purpose of the event:** in a contingent contract the event is **collateral** to a genuine transaction; in a wager the uncertain event is the whole purpose.\n4. **Win and lose:** in a wager one party must win and the other lose; this is not necessary in a contingent contract.\n5. **Nature of promises:** a wager consists of reciprocal promises to pay on opposite outcomes; a contingent contract may have a promise by one party only.\n6. **Relationship:** every wager is contingent in form, but not every contingent contract is a wager (for example, insurance, indemnity and guarantee).",
+      "marking_points": [
+        {
+          "point": "Validity",
+          "marks": 1
+        },
+        {
+          "point": "Interest",
+          "marks": 1
+        },
+        {
+          "point": "Collateral event",
+          "marks": 1
+        },
+        {
+          "point": "Win/lose",
+          "marks": 1
+        },
+        {
+          "point": "Reciprocal promises",
+          "marks": 1
+        },
+        {
+          "point": "Relationship",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Shakeel agrees to buy a warehouse from Laraib for Rs. 45,000,000 if the bank approves his loan by 31 August, paying a deposit of Rs. 2,000,000. Laraib also promises to pay Shakeel Rs. 500,000 if the warehouse's roof leaks before 31 December.\n(a) The bank rejects the loan on 10 August. (b) The roof leaks on 20 November.\nAdvise both parties.",
+      "model_answer": "1. The sale is contingent on the **loan approval happening within a fixed time** (sections 31 and 35).\n2. (a) The rejection on 10 August makes the event **impossible before** 31 August, so the sale contract becomes **void** (section 35).\n3. Laraib must **refund the deposit of Rs. 2,000,000** under section 65.\n4. Laraib's promise about the roof is contingent on a leak **happening within a fixed time**; because the sale is void, this collateral promise falls with it, as it was part of the sale.\n5. (b) If the sale had proceeded, a leak on 20 November (before 31 December) would make the Rs. 500,000 promise **enforceable** (section 32).\n6. Conclusion: no sale; deposit refundable; the leak promise has no separate effect because it depended on the void sale.",
+      "marking_points": [
+        {
+          "point": "Contingent sale",
+          "marks": 1
+        },
+        {
+          "point": "Void on rejection",
+          "marks": 1
+        },
+        {
+          "point": "Refund",
+          "marks": 1
+        },
+        {
+          "point": "Collateral promise falls",
+          "marks": 1
+        },
+        {
+          "point": "If sale proceeded",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What is a contingent contract?",
+    "When can a contract contingent on an event happening be enforced?",
+    "What happens if the event becomes impossible?",
+    "How does section 35 deal with time limits?",
+    "How does section 34 treat a person's future conduct?",
+    "Is a contingent agreement on an impossible event valid?",
+    "How is a contingent contract different from a wager?",
+    "Are insurance contracts contingent contracts?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(b)",
+      "marks": 4,
+      "what_was_tested": "Difference between a contingent contract and a wagering agreement; 63% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: two correct statements about contingent contracts",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q10(b)",
+      "marks": 4,
+      "what_was_tested": "Agreement to sell cartons with a discount promised if a pavilion wins an award (valid contingent contract); 19% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q9(b)",
+      "marks": 5,
+      "what_was_tested": "Describe contingent contracts and when they can be enforced; 51% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q9(b)(i)",
+      "marks": 4,
+      "what_was_tested": "Four differences between a contingent contract and a wagering agreement",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(a)",
+      "marks": 5,
+      "what_was_tested": "Contingent contracts and when they cannot be enforced; 36% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Contract Act, 1872 (Act IX of 1872), text on Pakistan Code (latest amendment cited in the text: 1981)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a50%3D-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The section 34 illustration is paraphrased from the general principle; the Act's own illustrations were not reproduced or checked word by word.",
+    "In W3, treating the roof-leak promise as falling with the void sale is my interpretation of the facts given; another view is that it is a separate contingent promise.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content."
+  ]
+}

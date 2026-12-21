@@ -1,0 +1,695 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T04",
+  "order": 4,
+  "section": "A",
+  "title": "Consolidated statement of profit or loss and other comprehensive income",
+  "standards": [
+    "IFRS 10",
+    "IFRS 3",
+    "IAS 1"
+  ],
+  "est_hours": 12,
+  "learning_outcomes": [
+    "A.1 (P2/T2): Prepare general purpose financial reports including consolidated statements of financial position and consolidated statement of profit or loss and other comprehensive income involving a single subsidiary and associate"
+  ],
+  "summary": "This chapter covers the consolidated statement of profit or loss and OCI: line-by-line aggregation, mid-year acquisitions, intra-group trading and URP, fair value depreciation and inventory release, disposals of revalued assets, goodwill impairment, unwinding of deferred consideration, share of an associate, and the split of profit and total comprehensive income between owners of the parent and NCI. Consolidated SOPL questions were worth 17-18 marks in Spring 2026, Spring 2025, Autumn 2023 and Spring 2022.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Structure of the consolidated statement of profit or loss and OCI",
+      "content": "The **consolidated statement of profit or loss and other comprehensive income** shows the income and expenses of the parent and its subsidiary as if they were one entity (A.1).\n\n**Basic approach**\n\n1. Add the parent's and the subsidiary's income and expenses **line by line, in full** (100%), from revenue down to tax.\n2. Include the subsidiary only from the **acquisition date**. Profits accrue evenly unless told otherwise, so time-apportion.\n3. **Eliminate** intra-group income and expenses (sales, interest, management fees, dividends).\n4. Make **consolidation adjustments**: unrealised profit, fair value depreciation, inventory uplifts released, goodwill impairment, unwinding of deferred consideration.\n5. Add the **share of profit of the associate** (equity method, T05) as a single line above profit before tax.\n6. Split **profit for the year** and **total comprehensive income** between **owners of the parent** and **non-controlling interest**.\n\n**Typical layout**\n\n| Line | Contents |\n|---|---|\n| Revenue | P + S (post-acquisition) − intra-group sales |\n| Cost of sales | P + S − intra-group purchases + URP + fair value depreciation or inventory release |\n| Operating expenses | P + S + goodwill impairment + acquisition costs ± other adjustments |\n| Finance cost | P + S − intra-group interest + unwinding of deferred consideration |\n| Investment income | P + S − intra-group interest and dividends |\n| Share of profit of associate | Parent % × associate's post-acquisition profit after tax − URP share |\n| Income tax | P + S (post-acquisition) |\n| Profit attributable to: owners of the parent / NCI | Split as in S6 |\n| OCI and total comprehensive income attributable to: owners / NCI | Split as in S7 |",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Mid-year acquisitions and time-apportionment",
+      "content": "A subsidiary's income and expenses are consolidated **only from the date control is obtained**.\n\n**Steps**\n\n- Work out the months after acquisition (for example, acquired 1 April → 9 months in a December year end).\n- Multiply each of the subsidiary's income and expense lines by that fraction, unless the question gives post-acquisition figures or says the profits did not accrue evenly.\n- Intra-group sales to eliminate are only those made **after** the acquisition date. Sales before then were with an outside party.\n- Post-acquisition **tax** is apportioned in the same way.\n\n**Associates acquired in the year:** the share of profit is also time-apportioned from the date significant influence is obtained.\n\n**Examiners' comments**\n\n- **Spring 2026 Q8:** students took the associate's **full-year** profit instead of apportioning it from the acquisition date.\n- **Autumn 2025 Q3:** in an associate question, students did not apportion the associate's profit for the **10-month** holding period.\n- **Autumn 2025 Q9:** interest on deferred consideration was unwound for 12 months instead of **8 months**.\n\n**Example:** a subsidiary acquired on 1 October has revenue of Rs. 1,200 million for the year to 31 December, accruing evenly. Consolidated revenue includes 1,200 × 3/12 = **Rs. 300 million**, less any intra-group sales made after 1 October.\n\n**Dividends from the subsidiary.** The parent's dividend income from the subsidiary is **removed** on consolidation, because the subsidiary's profit is already included line by line. A dividend paid out of **pre-acquisition** profits is not income of the group either.",
+      "source_ids": [
+        "R2",
+        "R14",
+        "R12"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Intra-group trading and unrealised profit",
+      "content": "**Eliminating intra-group sales.** Deduct the full value of intra-group sales from **both** revenue and cost of sales. This does not change gross profit; it removes double counting.\n\n**Unrealised profit (URP)** on goods still held at the year end:\n\n- Calculate URP on goods still held at the **intra-group** mark-up or margin.\n- **Add** the URP to **cost of sales** (closing inventory is reduced, so cost of sales increases).\n- **Spring 2026 Q8:** URP was often **deducted from** cost of sales instead of added.\n- **Spring 2025 Q9:** URP was calculated using the seller's **external** gross margin instead of the margin on intra-group sales.\n\n**Who bears the URP?**\n\n| Seller | Effect on NCI |\n|---|---|\n| Parent sells to subsidiary | Whole URP reduces the parent's share; NCI not affected |\n| Subsidiary sells to parent | URP reduces the subsidiary's adjusted profit, so NCI bears its share |\n\n**Opening URP.** If goods held at the **start** of the year carried URP from last year and have now been sold, that profit is realised this year. Reduce cost of sales by the opening URP.\n\n**Other intra-group items**\n\n- **Interest** on intra-group loans: remove from finance cost and investment income.\n- **Management fees and rent**: remove from income and expenses.\n- **Transfers of PPE** at a profit: remove the profit on transfer and the **extra depreciation** the buyer charges.\n\n**Associates.** Sales to or from an associate are **not** eliminated from revenue and cost of sales, because the associate is not part of the group. Only the investor's **share of URP** is removed (T05).",
+      "source_ids": [
+        "R2",
+        "R14",
+        "R10"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Fair value adjustments, impairment and disposals",
+      "content": "Fair value adjustments made at acquisition affect later profit.\n\n**Depreciation on fair value uplifts.** Charge extra depreciation on the PPE uplift over its remaining life, from the acquisition date (usually in cost of sales or operating expenses). NCI shares this charge.\n\n**Inventory uplift.** When goods that were revalued at acquisition are sold, add the uplift to **cost of sales**. Spring 2025 Q9: students included the fair value adjustment on inventory at acquisition but forgot the matching cost of sales adjustment. Spring 2022 Q8 used a 40% portion of the inventory uplift (only the part sold).\n\n**Intangibles recognised at acquisition** (for example software or brands): charge amortisation from the acquisition date. Spring 2022 Q8: amortisation was based on the wrong amount.\n\n**Goodwill impairment for the year** is an expense, usually in operating expenses.\n\n- Proportionate NCI method: all of it reduces the parent's share of profit.\n- Fair value NCI method: NCI bears its percentage.\n\n**Disposal of an asset that had a fair value adjustment.** The subsidiary's own gain uses its book value. The group's carrying amount includes the unamortised fair value uplift, so the group gain is smaller, or may be a loss.\n\n**Spring 2026 Q8:** the subsidiary sold vehicles to a third party and recorded a gain. Students kept that gain, but after the fair value adjustment the group made a **loss**.\n\n**Acquisition costs** for a subsidiary or associate acquired in the year are expensed. Spring 2026 Q8: students removed professional fees from the cost of investment but did not include them as an expense in profit or loss.",
+      "source_ids": [
+        "R2",
+        "R14",
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Finance costs, contingent consideration and other parent adjustments",
+      "content": "Some adjustments relate to the **parent**. They do not affect NCI.\n\n**Deferred consideration.** Unwind the discount from the acquisition date to the year end: Dr Finance cost; Cr Deferred consideration liability. **Spring 2026 Q8:** students did not accrue this finance cost.\n\n**Contingent consideration** classified as a liability: changes in its fair value after acquisition go to **profit or loss** (usually other expenses or income). **Autumn 2026 Q8:** an increase from Rs. 470 million to Rs. 545 million meant a Rs. 75 million charge.\n\n**Other parent items**\n\n- Fair value gains or losses on the parent's other investments at **FVTPL** go to profit or loss. Gains on FVOCI equity investments go to **OCI**.\n- Interest on intra-group loans is removed.\n- Dividend income from the subsidiary is removed. Dividend income from an associate is also removed, because the associate is included through the equity method; the dividend reduces the carrying amount of the investment instead.\n\n**Tax.** Add the parent's tax and the subsidiary's post-acquisition tax. CAF 6 excludes deferred tax on business combinations from the IAS 12 outcome, so consolidation questions normally ignore the tax effects of consolidation adjustments unless told otherwise.\n\n**A useful check.** Consolidated profit for the year should equal: parent's profit + subsidiary's post-acquisition profit ± all adjustments + share of associate. Reconciling the two shows quickly whether an adjustment has been missed or counted twice.",
+      "source_ids": [
+        "R2",
+        "R14",
+        "R16"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Profit attributable to owners of the parent and to NCI",
+      "content": "**NCI share of profit** is based on the subsidiary's profit **after consolidation adjustments that relate to the subsidiary**.\n\n**Working: subsidiary's adjusted profit**\n\n| | Rs. |\n|---|---|\n| Subsidiary's profit after tax (post-acquisition) | X |\n| Less: URP where the **subsidiary** is the seller | (X) |\n| Less: extra depreciation or inventory release on fair value adjustments | (X) |\n| Less/add: adjustment to the subsidiary's disposal gain | (X) |\n| **Adjusted profit** | **X** |\n| NCI share = NCI % × adjusted profit | X |\n| Less: NCI share of goodwill impairment (fair value method only) | (X) |\n| **Profit attributable to NCI** | **X** |\n\n**Profit attributable to owners of the parent** = consolidated profit for the year − profit attributable to NCI.\n\n**Items that do NOT affect NCI:** URP where the parent sells; unwinding of deferred consideration; changes in contingent consideration; acquisition costs; goodwill impairment under the proportionate method; the share of the associate's profit.\n\n**Examiners' comments**\n\n- **Spring 2026 Q8:** profit attributable to NCI was often missing, or was based on the subsidiary's **unadjusted** profit.\n- **Spring 2025 Q9:** NCI profit was calculated at **40%** instead of the correct **55%**, a misreading of the group structure.\n- **Spring 2022, Autumn 2023, Autumn 2020 and Autumn 2019:** total comprehensive income attributable to the parent and NCI was missing or wrong.\n\nAlways present both lines at the foot of the statement. They are easy marks.",
+      "source_ids": [
+        "R2",
+        "R14",
+        "R10"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Other comprehensive income in group accounts",
+      "content": "**Other comprehensive income (OCI)** includes items such as revaluation surpluses on PPE and fair value changes on FVOCI equity investments.\n\n**Consolidated OCI**\n\n- Include the parent's OCI for the year.\n- Include the subsidiary's OCI **after acquisition only**. A revaluation surplus that existed at acquisition is part of net assets at acquisition. Autumn 2023 Q8: a Rs. 450 million revaluation surplus belonged in net assets at acquisition, not in consolidated OCI.\n- Include the investor's share of the **associate's OCI** after acquisition as a separate line. Spring 2024 Q8 noted that only the share of profit, not total comprehensive income, was included for the associate.\n\n**Total comprehensive income (TCI) attributable to NCI** = NCI share of profit + NCI share of the subsidiary's post-acquisition OCI.\n\n**TCI attributable to owners** = consolidated TCI − TCI attributable to NCI.\n\n**Presentation:** OCI is split between items that **will not** be reclassified to profit or loss (revaluation surplus, FVOCI equity gains) and items that **may** be reclassified (FVOCI debt instruments). Each is shown with the share of associates' OCI.\n\n**Example:** the subsidiary (75% owned) revalues land upwards by Rs. 40 million after acquisition. Consolidated OCI includes Rs. 40 million. TCI attributable to NCI includes 25% × 40 = Rs. 10 million in addition to its share of profit.\n\n**Link with the SOFP:** the post-acquisition part of the subsidiary's revaluation surplus is added to group reserves in the parent's share. The NCI share is added to NCI in the statement of financial position.",
+      "source_ids": [
+        "R2",
+        "R8"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Consolidated profit or loss",
+      "definition": "Profit or loss of the parent and its subsidiaries presented as a single entity."
+    },
+    {
+      "term": "Post-acquisition profit",
+      "definition": "Profit earned by a subsidiary or associate after the date control or significant influence was obtained."
+    },
+    {
+      "term": "Time-apportionment",
+      "definition": "Including a subsidiary's or associate's results only for the months after acquisition."
+    },
+    {
+      "term": "Intra-group sales",
+      "definition": "Sales between group companies; removed from consolidated revenue and cost of sales."
+    },
+    {
+      "term": "Opening URP",
+      "definition": "Unrealised profit in last year's closing inventory that is realised in the current year."
+    },
+    {
+      "term": "Profit attributable to NCI",
+      "definition": "NCI share of the subsidiary's adjusted profit, less NCI share of impairment under the fair value method."
+    },
+    {
+      "term": "Total comprehensive income",
+      "definition": "Profit for the year plus other comprehensive income."
+    },
+    {
+      "term": "Share of profit of associate",
+      "definition": "Investor's percentage of the associate's post-acquisition profit after tax, less its share of URP and impairment."
+    },
+    {
+      "term": "Unwinding of discount",
+      "definition": "The finance cost that increases a discounted liability (such as deferred consideration) over time."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Consolidated revenue and cost of sales",
+      "content": "Revenue = P + S × months/12 − intra-group sales (post-acquisition)\nCost of sales = P + S × months/12 − intra-group purchases + closing URP − opening URP + FV depreciation / inventory release",
+      "when_to_use": "Every consolidated SOPL."
+    },
+    {
+      "name": "NCI share of profit",
+      "content": "NCI % × (S's post-acquisition PAT − URP if S sells − FV depreciation/release ± disposal adjustment) − NCI % × impairment (FV method)",
+      "when_to_use": "Bottom of the SOPL."
+    },
+    {
+      "name": "Reconciliation check",
+      "content": "Consolidated PAT = P's PAT − dividend income from S and associate + S's post-acq PAT ± consolidation adjustments + share of associate",
+      "when_to_use": "Checking your answer."
+    },
+    {
+      "name": "Share of associate",
+      "content": "Investor % × associate's PAT × months/12 − investor % × URP − impairment",
+      "when_to_use": "Single line above profit before tax."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "During 2026 the parent sold goods to its 80% subsidiary for Rs. 90 million, at a mark-up of 20% on cost. At year end the subsidiary still holds goods costing it Rs. 30 million. Combined revenue (before adjustment) is Rs. 2,400 million and combined cost of sales Rs. 1,500 million.\nCalculate consolidated revenue, cost of sales and gross profit, and state the effect on NCI.",
+      "solution_steps": [
+        "Eliminate intra-group sales: revenue 2,400 − 90 = 2,310; cost of sales 1,500 − 90 = 1,410.",
+        "URP = 30 × 20/120 = 5. Add to cost of sales: 1,410 + 5 = 1,415.",
+        "Gross profit = 2,310 − 1,415 = 895 (combined gross profit 900 less URP 5).",
+        "Consolidation entry: Dr Cost of sales 5; Cr Inventory 5.",
+        "The parent was the seller, so the URP reduces the parent's share only; NCI is not affected.",
+        "Second check: 900 − 5 = 895 ✓."
+      ],
+      "final_answer": "Revenue Rs. 2,310 million; cost of sales Rs. 1,415 million; gross profit Rs. 895 million. NCI not affected because the parent sold the goods.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Pak Limited acquired 70% of Sind Limited on 1 April 2026; NCI at proportionate share. Figures for the year to 31 December 2026 (Rs. million), Sind's accruing evenly:\nPak: revenue 2,000; cost of sales 1,300; operating expenses 300; finance cost 40; tax 110.\nSind: revenue 1,200; cost of sales 720; operating expenses 180; finance cost 20; tax 84.\nAfter acquisition Sind sold goods to Pak for Rs. 100 million at a gross margin of 25%; Pak still holds Rs. 40 million of them. At acquisition, Sind's plant was worth Rs. 40 million more than book value (remaining life 4 years; depreciation in cost of sales). Goodwill impairment for the year: Rs. 15 million (operating expenses).\nPrepare the consolidated statement of profit or loss.",
+      "solution_steps": [
+        "Fraction for Sind = 9/12.",
+        "Revenue = 2,000 + 1,200 × 9/12 − 100 = 2,800.",
+        "URP = 40 × 25% = 10. FV depreciation = 40 ÷ 4 × 9/12 = 7.5.",
+        "Cost of sales = 1,300 + 720 × 9/12 − 100 + 10 + 7.5 = 1,757.5. Gross profit = 1,042.5.",
+        "Operating expenses = 300 + 180 × 9/12 + 15 = 450. Finance cost = 40 + 20 × 9/12 = 55. Profit before tax = 1,042.5 − 450 − 55 = 537.5.",
+        "Tax = 110 + 84 × 9/12 = 173. Profit for the year = 364.5.",
+        "Sind's post-acquisition PAT = (1,200 − 720 − 180 − 20 − 84) × 9/12 = 147; adjusted for URP (Sind sold) and FV depreciation: 147 − 10 − 7.5 = 129.5. NCI = 30% × 129.5 = 38.85 (impairment all to parent under proportionate method).",
+        "Owners of the parent = 364.5 − 38.85 = 325.65.",
+        "Second check (Pak's PAT 250, Sind's post-acquisition PAT 147): 250 + 147 − 10 − 7.5 − 15 = 364.5 ✓."
+      ],
+      "final_answer": "Profit for the year Rs. 364.5 million: owners of the parent Rs. 325.65 million, NCI Rs. 38.85 million.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Figures for 2026 (Rs. million):\nParent (P): revenue 3,000; cost of sales 1,900; operating expenses 400; finance cost 60; dividend income 40 (all from S); tax 180.\nS (80% owned for several years; NCI at fair value): revenue 1,500; cost of sales 900; operating expenses 250 (net of a Rs. 6 million gain on selling a vehicle); finance cost 30; tax 90.\nAdditional information:\n(i) The vehicle sold by S had a fair value uplift at acquisition of Rs. 12 million, of which Rs. 4 million had been depreciated by the disposal date.\n(ii) Goodwill impairment for 2026 is Rs. 25 million.\n(iii) On 1 July 2026, P acquired 30% of associate A for Rs. 60 million now plus Rs. 66 million payable on 1 July 2027 (discount rate 10%). A's profit for 2026 was Rs. 120 million, accruing evenly. P sold goods to A for Rs. 40 million at a 25% margin; A holds half.\nPrepare the consolidated statement of profit or loss, including the profit attributable to owners and NCI.",
+      "solution_steps": [
+        "Revenue = 3,000 + 1,500 = 4,500; cost of sales = 1,900 + 900 = 2,800; gross profit = 1,700. Sales to the associate are not eliminated.",
+        "Disposal: group carrying amount was higher by 12 − 4 = 8, so the group result is 6 − 8 = a loss of 2. Increase S's expenses by 8.",
+        "Operating expenses = 400 + 250 + 8 + 25 (impairment) = 683.",
+        "Dividend income from S (40) is removed.",
+        "Deferred consideration PV = 66 ÷ 1.10 = 60; unwinding 60 × 10% × 6/12 = 3. Finance cost = 60 + 30 + 3 = 93.",
+        "Share of associate = 30% × 120 × 6/12 = 18, less URP share 30% × (20 × 25%) = 1.5 → 16.5.",
+        "Profit before tax = 1,700 − 683 − 93 + 16.5 = 940.5; tax = 180 + 90 = 270; profit for the year = 670.5.",
+        "NCI = 20% × (S's PAT 230 − 8) − 20% × 25 = 44.4 − 5 = 39.4. Owners of the parent = 670.5 − 39.4 = 631.1.",
+        "Second check (P's PAT 500, S's PAT 230): 500 + 230 − 40 − 25 − 8 − 3 + 16.5 = 670.5 ✓."
+      ],
+      "final_answer": "Profit for the year Rs. 670.5 million: owners of the parent Rs. 631.1 million, NCI Rs. 39.4 million.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Deducting URP from cost of sales.",
+      "correct_way": "Add closing URP to cost of sales; deduct opening URP that has now been realised."
+    },
+    {
+      "mistake": "Taking the subsidiary's or associate's full-year profit after a mid-year acquisition.",
+      "correct_way": "Time-apportion from the acquisition date."
+    },
+    {
+      "mistake": "Keeping the subsidiary's own gain on disposal of an asset with a fair value uplift.",
+      "correct_way": "Recalculate the gain using the group carrying amount."
+    },
+    {
+      "mistake": "Not charging the unwinding of deferred consideration.",
+      "correct_way": "Add the finance cost from the acquisition date to the year end."
+    },
+    {
+      "mistake": "Basing NCI on the subsidiary's unadjusted profit.",
+      "correct_way": "Adjust for URP (if the subsidiary sold), fair value depreciation and disposal adjustments, and the NCI share of impairment under the fair value method."
+    },
+    {
+      "mistake": "Leaving the parent's dividend income from the subsidiary in profit.",
+      "correct_way": "Remove intra-group dividends."
+    },
+    {
+      "mistake": "Leaving out the profit and TCI attributable lines.",
+      "correct_way": "Always present profit and TCI attributable to owners of the parent and to NCI."
+    }
+  ],
+  "exam_tips": [
+    "Write the subsidiary's figures as post-acquisition figures in a column before adding them.",
+    "Keep a separate 'subsidiary adjusted profit' working for NCI.",
+    "Reconcile consolidated profit to the individual profits plus adjustments as a final check.",
+    "Sales to an associate are not eliminated; only the investor's share of URP is."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Intra-group sales of Rs. 50 million are eliminated by:",
+      "options": [
+        "Reducing total group revenue by Rs. 50 million to avoid overstatement",
+        "Reducing both group revenue and cost of sales by Rs. 50 million to reflect true external trade",
+        "Reducing total group cost of sales by Rs. 50 million to reverse internal transactions",
+        "Reducing consolidated gross profit by Rs. 50 million to account for unrealised profits"
+      ],
+      "answer": 1,
+      "explanation": "The sale is removed from revenue and the purchase from cost of sales; gross profit is unchanged.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A subsidiary acquired on 1 September has annual revenue of Rs. 600 million accruing evenly. For a 31 December year end, consolidated revenue includes:",
+      "options": [
+        "Rs. 600 million",
+        "Rs. 400 million",
+        "Rs. 150 million",
+        "Rs. 200 million"
+      ],
+      "answer": 3,
+      "explanation": "Four months after acquisition: 600 × 4/12 = 200.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Closing URP on intra-group inventory is:",
+      "options": [
+        "Added to cost of sales",
+        "Deducted from cost of sales",
+        "Deducted from revenue",
+        "Added to other income"
+      ],
+      "answer": 0,
+      "explanation": "Reducing closing inventory increases cost of sales.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Dividend income received by the parent from its subsidiary is, in the consolidated statement of profit or loss:",
+      "options": [
+        "Included in investment income",
+        "Shown as other comprehensive income",
+        "Eliminated",
+        "Added to revenue"
+      ],
+      "answer": 2,
+      "explanation": "The subsidiary's profits are consolidated line by line, so intra-group dividends are removed.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A 60% subsidiary sold goods to the parent, giving URP of Rs. 10 million. The subsidiary's post-acquisition profit is Rs. 110 million. NCI share of profit (no other adjustments) is:",
+      "options": [
+        "Rs. 44 million",
+        "Rs. 40 million",
+        "Rs. 66 million",
+        "Rs. 60 million"
+      ],
+      "answer": 1,
+      "explanation": "Adjusted profit = 110 − 10 = 100; NCI = 40% × 100 = 40. Rs. 44 million ignores the URP.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "At acquisition, plant of a subsidiary was revalued up by Rs. 30 million (remaining life 5 years). The subsidiary was acquired on 1 July. The extra depreciation in the first year ended 31 December is:",
+      "options": [
+        "Rs. 6 million",
+        "Rs. 30 million",
+        "Rs. 2.5 million",
+        "Rs. 3 million"
+      ],
+      "answer": 3,
+      "explanation": "30 ÷ 5 × 6/12 = 3.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A subsidiary sold a machine for Rs. 50 million, recording a gain of Rs. 5 million. The machine had an unamortised fair value uplift of Rs. 9 million at the date of sale. The group result on disposal is:",
+      "options": [
+        "A loss of Rs. 4 million",
+        "A gain of Rs. 5 million",
+        "A gain of Rs. 14 million",
+        "A loss of Rs. 9 million"
+      ],
+      "answer": 0,
+      "explanation": "Group carrying amount = 45 + 9 = 54; group result = 50 − 54 = −4, a loss of 4.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which adjustment reduces profit attributable to the parent but NOT profit attributable to NCI?",
+      "options": [
+        "URP where the subsidiary sold to the parent",
+        "Unwinding of deferred consideration payable by the parent",
+        "Extra depreciation on the subsidiary's fair value uplift",
+        "Goodwill impairment under the fair value method"
+      ],
+      "answer": 1,
+      "explanation": "Deferred consideration is the parent's liability. The other items reduce the subsidiary's profit or are shared with NCI.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A 75% subsidiary revalues its land by Rs. 80 million after acquisition. TCI attributable to NCI increases by:",
+      "options": [
+        "Rs. 20 million",
+        "Rs. 80 million",
+        "Rs. 60 million",
+        "Nil"
+      ],
+      "answer": 0,
+      "explanation": "NCI's 25% share of the post-acquisition OCI: 25% × 80 = 20.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Opening inventory included goods from the subsidiary with URP of Rs. 6 million; closing inventory includes URP of Rs. 9 million on goods from the subsidiary. The net adjustment to consolidated cost of sales is:",
+      "options": [
+        "Increase of Rs. 15 million",
+        "Decrease of Rs. 3 million",
+        "Increase of Rs. 9 million",
+        "Increase of Rs. 3 million"
+      ],
+      "answer": 3,
+      "explanation": "Add closing URP 9 and deduct opening URP 6, which is now realised: net increase 3.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "S (NCI 20% at fair value) has adjusted post-acquisition profit of Rs. 200 million. Goodwill impairment for the year is Rs. 30 million. Profit attributable to NCI is:",
+      "options": [
+        "Rs. 40 million",
+        "Rs. 46 million",
+        "Rs. 34 million",
+        "Rs. 10 million"
+      ],
+      "answer": 2,
+      "explanation": "20% × 200 − 20% × 30 = 40 − 6 = 34. Under the fair value method NCI bears its share of impairment.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Deferred consideration with a present value of Rs. 200 million was recognised on 1 March. Discount rate 12%. Year end 31 December. The finance cost to recognise is:",
+      "options": [
+        "Rs. 24 million",
+        "Rs. 22 million",
+        "Rs. 20 million",
+        "Rs. 18 million"
+      ],
+      "answer": 2,
+      "explanation": "200 × 12% × 10/12 = 20.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "List five adjustments made when preparing a consolidated statement of profit or loss, and explain why each is needed.",
+      "model_answer": "1. **Eliminate intra-group sales and purchases:** the group cannot trade with itself; this avoids overstating revenue and cost of sales.\n2. **Add unrealised profit to cost of sales:** profit on goods still held in the group has not been earned from outsiders.\n3. **Remove intra-group dividends, interest and fees:** these are transfers within the group.\n4. **Charge depreciation on fair value uplifts and goodwill impairment:** the group's cost of the subsidiary's assets is their fair value at acquisition.\n5. **Time-apportion a subsidiary acquired in the year:** only post-acquisition results belong to the group.\n(Other valid answers: unwinding of deferred consideration; changes in contingent consideration; acquisition costs; share of associate's profit.)",
+      "marking_points": [
+        {
+          "point": "Intra-group sales",
+          "marks": 1
+        },
+        {
+          "point": "URP",
+          "marks": 1
+        },
+        {
+          "point": "Dividends, interest, fees",
+          "marks": 1
+        },
+        {
+          "point": "FV depreciation / impairment",
+          "marks": 1
+        },
+        {
+          "point": "Time-apportionment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Gul Limited owns 75% of Lala Limited (NCI at fair value). Lala's profit after tax for 2026 is Rs. 160 million. Adjustments: Lala sold goods to Gul with closing URP of Rs. 8 million; extra depreciation on Lala's fair value uplift Rs. 12 million; goodwill impairment Rs. 20 million; unwinding of Gul's deferred consideration Rs. 6 million; URP on goods Gul sold to Lala Rs. 4 million.\nCalculate profit attributable to NCI and explain which adjustments you have excluded and why.",
+      "model_answer": "1. Lala's adjusted profit = 160 − 8 (URP, Lala sold) − 12 (FV depreciation) = **140**.\n2. NCI share = 25% × 140 = **35**.\n3. NCI share of impairment (fair value method) = 25% × 20 = **5**.\n4. Profit attributable to NCI = 35 − 5 = **Rs. 30 million**.\n5. **Excluded:** unwinding of deferred consideration (Rs. 6m) is Gul's liability, so it affects only the parent's share.\n6. **Excluded:** URP of Rs. 4m on goods Gul sold is the parent's profit, so the whole amount reduces the parent's share.",
+      "marking_points": [
+        {
+          "point": "Adjusted profit 140",
+          "marks": 1
+        },
+        {
+          "point": "NCI share 35",
+          "marks": 1
+        },
+        {
+          "point": "Impairment share 5",
+          "marks": 1
+        },
+        {
+          "point": "NCI Rs. 30m",
+          "marks": 1
+        },
+        {
+          "point": "Unwinding excluded with reason",
+          "marks": 1
+        },
+        {
+          "point": "Parent URP excluded with reason",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 9,
+      "difficulty": "hard",
+      "question": "Extracts for 2026 (Rs. million). Parent: revenue 5,000; cost of sales 3,200; expenses 900; tax 250. Sub (90%, acquired 1 October 2026; NCI proportionate): revenue 2,400; cost of sales 1,440; expenses 480; tax 120 (accruing evenly). Since acquisition, Sub sold goods to Parent for Rs. 120 million (mark-up 25% on cost); Parent holds a quarter. Sub's inventory had a fair value uplift of Rs. 16 million at acquisition, all sold by year end. Professional fees of Rs. 10 million for the acquisition were debited to the investment.\nPrepare the consolidated statement of profit or loss to profit for the year, and split it between owners and NCI.",
+      "model_answer": "1. Fraction = 3/12. Revenue = 5,000 + 2,400 × 3/12 − 120 = **5,480**.\n2. URP = 120 × 1/4 × 25/125 = **6**.\n3. Cost of sales = 3,200 + 1,440 × 3/12 − 120 + 6 + 16 = **3,462**. Gross profit = **2,018**.\n4. Expenses = 900 + 480 × 3/12 + 10 (fees expensed) = **1,030**.\n5. Profit before tax = 2,018 − 1,030 = **988**.\n6. Tax = 250 + 120 × 3/12 = **280**; profit for the year = **708**.\n7. Sub's post-acquisition PAT = (2,400 − 1,440 − 480 − 120) × 3/12 = **90**; adjusted 90 − 6 − 16 = **68**.\n8. NCI = 10% × 68 = **6.8**; owners of the parent = 708 − 6.8 = **701.2**.\n9. Check (Parent's PAT 650, Sub's 90): 650 + 90 − 6 − 16 − 10 = 708 ✓.",
+      "marking_points": [
+        {
+          "point": "Revenue",
+          "marks": 1
+        },
+        {
+          "point": "URP",
+          "marks": 1
+        },
+        {
+          "point": "Cost of sales with inventory uplift",
+          "marks": 1
+        },
+        {
+          "point": "Expenses with fees",
+          "marks": 1
+        },
+        {
+          "point": "PBT",
+          "marks": 1
+        },
+        {
+          "point": "Tax and PAT",
+          "marks": 1
+        },
+        {
+          "point": "Sub adjusted profit",
+          "marks": 1
+        },
+        {
+          "point": "NCI and parent split",
+          "marks": 1
+        },
+        {
+          "point": "Reconciliation check",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "How do I treat a subsidiary acquired part-way through the year?",
+    "Why is URP added to cost of sales and not deducted?",
+    "When does NCI share the URP?",
+    "What happens to the parent's dividend income from the subsidiary?",
+    "How do I deal with a disposal gain when there was a fair value adjustment?",
+    "Where does the unwinding of deferred consideration go?",
+    "Are sales to an associate eliminated?",
+    "How do I calculate profit attributable to NCI?",
+    "What goes into consolidated OCI?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 17,
+      "what_was_tested": "Consolidated SOPL with a subsidiary and an associate: professional fees expensed, vehicle disposal after fair value adjustment (group loss), URP added to cost of sales, finance cost on deferred consideration, associate's profit time-apportioned, NCI on adjusted profit; 42% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q9",
+      "marks": 17,
+      "what_was_tested": "Consolidated SOPL: fair value adjustment on inventory released to cost of sales, URP at intra-group margin, profit attributable to parent and NCI (NCI 55%); 47% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Consolidated SOPL and OCI: URP, deferred consideration finance cost for 9 months, revaluation surplus at acquisition, brand impairment, TCI attributable to parent and NCI; 57% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Consolidated SOPL and OCI: inventory uplift (40% sold), software amortisation, unwinding of deferred consideration, TCI attributable to parent and NCI; 38% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q7",
+      "marks": null,
+      "what_was_tested": "Consolidation with an associate: URP with the associate, dividend received from associate, restructuring cost with no effect",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q5",
+      "marks": null,
+      "what_was_tested": "Consolidation: building transfer at fair value, pre-acquisition dividend, 8 months post-acquisition, contingent asset not recognised, TCI attributable to parent and NCI",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only sessions (Autumn 2020, Spring 2021): marks are null because the papers were not on ICAP's past-paper page.",
+    "The treatment of tax on consolidation adjustments (ignored unless stated) reflects the syllabus exclusion of business combinations from IAS 12; ICAP's own convention was not checked.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

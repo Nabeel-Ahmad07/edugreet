@@ -1,0 +1,719 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T04",
+  "order": 4,
+  "section": "B",
+  "title": "Consideration, lawful object and void agreements",
+  "standards": [
+    "Contract Act, 1872: sections 2(d), 23 to 30C"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "B.2 (P1/T1): Analyze a relationship to identify valid, voidable or void agreements (consideration, lawful object, void agreements)"
+  ],
+  "summary": "This chapter covers consideration under section 2(d), agreements without consideration and the section 25 exceptions, lawful and unlawful consideration and objects (sections 23 and 24), agreements expressly declared void (restraint of marriage, trade and legal proceedings, uncertainty) and wagering agreements including the Pakistan additions in sections 30A to 30C.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Consideration (section 2(d))",
+      "content": "Under **section 2(d)**, when, **at the desire of the promisor**, the promisee **or any other person** has done or abstained from doing, or does or abstains from doing, or promises to do or abstain from doing, something, that act, abstinence or promise is called **consideration** for the promise.\n\n**Features drawn from the definition**\n\n1. It must be given **at the desire of the promisor**: something done voluntarily, or at a third party's request, is not consideration (though section 25(2) may help).\n2. It may move from the **promisee or any other person**: in Pakistan, consideration need not come from the promisee himself.\n3. It may be **past, present or future** (\"has done\", \"does\", \"promises to do\").\n4. It may be an **act or an abstinence** (for example, giving up a legal right to sue).\n5. It must be **real** and something of value in the eyes of the law, but it need **not be adequate** (section 25, Explanation 2). Inadequacy may, however, be evidence that consent was not free.\n\n**Privity of contract.** Generally only a **party to the contract** can sue on it, even though consideration may move from a third person. A stranger to the contract cannot enforce it, except in recognised situations (for example, trusts or family settlements, from general legal knowledge).\n\n**Forbearance to sue.** A promise to withdraw a lawful legal claim can be good consideration for a promise to pay; this was tested in **Spring 2024 Q6(c)** (3 marks) and **Spring 2023 Q5(b)** (3 marks).\n\n**Autumn 2025 MCQ (iii)** (1 mark) tested statements about consideration.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R16"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Agreements without consideration (section 25)",
+      "content": "**Section 25:** an agreement made **without consideration is void**, unless it falls within one of three exceptions:\n\n| Exception | Conditions |\n|---|---|\n| **(1) Natural love and affection** | Expressed in **writing**, **registered** under the law for registration of documents, and made on account of natural love and affection between parties standing in a **near relation** to each other |\n| **(2) Compensation for past voluntary services** | A promise to compensate, wholly or in part, a person who has already **voluntarily done something for the promisor**, or **done something the promisor was legally compellable to do** |\n| **(3) Time-barred debt** | A promise, **in writing and signed** by the person to be charged (or his authorised agent), to pay wholly or in part a debt that the creditor could have enforced but for the **law of limitation** |\n\n**Explanations**\n\n- **Gifts actually made** are not affected by section 25: a completed gift cannot be reclaimed for lack of consideration.\n- An agreement to which consent is freely given is not void merely because the consideration is **inadequate**, but inadequacy may be taken into account in deciding whether consent was free.\n\n**Examples**\n\n- A father, by a registered deed, promises his son Rs. 1,000,000 out of love: valid under exception (1).\n- A neighbour voluntarily repairs your roof while you are away; you later promise to pay Rs. 20,000: valid under exception (2).\n- A debtor writes and signs a promise to pay Rs. 300,000 of a time-barred loan: valid under exception (3).\n\n**Examiners' comments**\n\n- **Autumn 2025 Q6(a)** (5 marks, 69% pass): students missed the exception for a promise to compensate a person who voluntarily did something for the promisor or did what the promisor was legally compellable to do.\n- **Autumn 2023 Q9(b)(ii)** (5 marks) asked for the same exceptions.",
+      "source_ids": [
+        "R2",
+        "R16",
+        "R10"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Lawful consideration and object (sections 23 and 24)",
+      "content": "**Section 23:** the consideration or object of an agreement is **lawful**, unless it is:\n\n1. **forbidden by law**;\n2. of such a nature that, if permitted, it would **defeat the provisions of any law**;\n3. **fraudulent**;\n4. involves or implies **injury to the person or property** of another; or\n5. the court regards it as **immoral or opposed to public policy**.\n\nEvery agreement whose object or consideration is unlawful is **void**.\n\n**Examples**\n\n| Facts | Why unlawful |\n|---|---|\n| Paying a public official to award a tender | Opposed to public policy / forbidden by law |\n| Agreeing to sell goods smuggled past customs | Defeats the provisions of customs law |\n| Hiring a person to damage a competitor's shop | Injury to property |\n| Agreement to share profits of a fraudulent scheme | Fraudulent |\n\n**Section 24 (unlawful in part):** if any part of a **single consideration** for one or more objects, or any one of several considerations for a single object, is unlawful, the **whole agreement is void**.\n\n**Separable promises.** Where legal and illegal promises can be separated (reciprocal promises, section 57; alternative promises, section 58), the legal part may be enforced (T07).\n\n**Spring 2025 Q4(a)** (4 marks, 37% pass): students did not mention that consideration or an object is unlawful if the court regards it as **immoral or opposed to public policy**.",
+      "source_ids": [
+        "R2",
+        "R14"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Agreements expressly declared void (sections 26 to 29)",
+      "content": "**Section 26 – restraint of marriage.** Every agreement in restraint of the marriage of any person, other than a minor, is void.\n\n**Section 27 – restraint of trade.** Every agreement by which anyone is restrained from exercising a lawful profession, trade or business of any kind is **void to that extent**.\n\n- **Exception:** a person who **sells the goodwill** of a business may agree with the buyer not to carry on a similar business within **specified local limits**, so long as the buyer (or anyone deriving title to the goodwill) carries on a like business there, provided the limits are **reasonable** having regard to the nature of the business.\n- Restraints on employees after they leave employment are generally void under this section.\n\n**Section 28 – restraint of legal proceedings.** An agreement that absolutely restricts a party from enforcing his rights through the ordinary courts, or limits the time within which he may do so, is void.\n\n- **Exceptions:** a contract to refer to **arbitration** any dispute that may arise in future; and a written contract to refer to arbitration a question **that has already arisen**.\n\n**Section 29 – uncertainty.** Agreements whose meaning is not certain, or capable of being made certain, are void (for example, \"a quantity of oil\" with no means of fixing the quantity or type).\n\n**Examiners' comments**\n\n- **Spring 2024 Q10(a)** (6 marks; Q10 had a 44% pass rate) asked students to identify the agreements expressly declared void.\n- **Autumn 2026 MCQ (i)** (1 mark) asked which agreement is void, including an arbitration clause scenario.\n- **Spring 2022 Q6(b)** (2 marks) asked when a person may be restricted from carrying on a business.",
+      "source_ids": [
+        "R2",
+        "R12",
+        "R18",
+        "R4"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Wagering and related void agreements (sections 30 to 30C)",
+      "content": "**Section 30:** agreements **by way of wager** are void, and no suit can be brought to recover anything alleged to be won on a wager or entrusted to anyone to abide the result of a game or other uncertain event on which a wager is made.\n\n**Features of a wager**\n\n1. Two parties with **opposite views** about an uncertain event.\n2. One will **win and the other lose** depending on the outcome.\n3. Neither party has any **interest in the event** other than the sum at stake.\n4. Neither party **controls** the event.\n\n**Exception:** section 30 does not render unlawful certain subscriptions or contributions for prizes for **horse-racing**, and it does not affect **section 294A of the Pakistan Penal Code** (lotteries), as stated in the section's heading.\n\n**Sections 30A to 30C (Pakistan additions)**, as their headings show:\n\n- **30A:** agreements **collateral** to wagering agreements are also void.\n- **30B:** no suit lies for recovery of money, commission and similar amounts in respect of void agreements.\n- **30C:** payments by a guardian, executor and similar persons in respect of void agreements are not allowed as credit.\n\n**Wager versus insurance or contingent contract.** An insurance contract is not a wager because the insured has an **insurable interest**; a contingent contract (T05) may include a wager, but not every contingent contract is a wager.\n\n**Autumn 2022 Q5(b)** (3 marks): whether one party could sue the other for a sum promised if a team won a tournament (a wagering agreement).",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Answering validity questions on consideration and object",
+      "content": "**Checklist**\n\n1. **Is there consideration?** Did the promisee (or another person) do, abstain or promise something at the promisor's desire?\n2. If not, does an **exception in section 25** apply (registered deed of love and affection; compensation for past voluntary act; written promise to pay time-barred debt; completed gift)?\n3. **Is the object or consideration lawful** (section 23)? Check each of the five grounds.\n4. **Is the agreement expressly void** (restraint of marriage, trade or legal proceedings, uncertainty, wager)?\n5. If part is unlawful, can it be **separated** (sections 57 and 58) or is it a single unlawful consideration (section 24)?\n6. **Conclude**: valid, void, or enforceable in part, and state the consequence (for example, money paid under an agreement later discovered void may be recoverable under section 65).\n\n**Spring 2023 Q5** (6 marks, 26% pass) asked whether a party could sue on a promise and the validity of promises involving the withdrawal of a suit and payment of expenses. **Spring 2024 Q6(c)** (3 marks) asked whether a promise made in return for withdrawing a suit could be enforced.\n\n**Tips**\n\n- Quote the **exception** precisely: \"in writing and registered\", \"signed by the person to be charged\".\n- Distinguish **inadequate** consideration (valid) from **no** consideration (void unless an exception applies).\n- For restraint-of-trade problems, check whether the restraint is linked to the **sale of goodwill** and whether its local limits are **reasonable**.",
+      "source_ids": [
+        "R8",
+        "R12"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Consideration",
+      "definition": "An act, abstinence or promise by the promisee or another person, given at the promisor's desire."
+    },
+    {
+      "term": "Privity of contract",
+      "definition": "The rule that only parties to a contract can sue on it."
+    },
+    {
+      "term": "Past consideration",
+      "definition": "Something already done at the promisor's desire before the promise; valid under section 2(d)."
+    },
+    {
+      "term": "Unlawful object",
+      "definition": "An object forbidden by law, defeating a law, fraudulent, injurious, immoral or opposed to public policy."
+    },
+    {
+      "term": "Restraint of trade",
+      "definition": "An agreement restricting a lawful profession, trade or business; void except on sale of goodwill within reasonable limits."
+    },
+    {
+      "term": "Wagering agreement",
+      "definition": "An agreement to pay money on an uncertain event in which the parties have no other interest; void."
+    },
+    {
+      "term": "Time-barred debt",
+      "definition": "A debt no longer recoverable through the courts because the limitation period has expired."
+    },
+    {
+      "term": "Agreement void for uncertainty",
+      "definition": "An agreement whose meaning is not certain or capable of being made certain."
+    },
+    {
+      "term": "Natural love and affection",
+      "definition": "Exception allowing a registered written promise between near relatives without consideration."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Section 25 exceptions",
+      "content": "1) Writing + registration + natural love and affection + near relatives\n2) Compensation for past voluntary act / act promisor was compellable to do\n3) Written, signed promise to pay time-barred debt\n+ completed gifts unaffected",
+      "when_to_use": "No-consideration questions."
+    },
+    {
+      "name": "Section 23 grounds of unlawfulness",
+      "content": "Forbidden by law; defeats a law; fraudulent; injury to person/property; immoral or opposed to public policy",
+      "when_to_use": "Lawful object questions."
+    },
+    {
+      "name": "Expressly void agreements",
+      "content": "Restraint of marriage (s26); trade (s27, goodwill exception); legal proceedings (s28, arbitration exceptions); uncertainty (s29); wagers (s30-30C)",
+      "when_to_use": "Listing questions."
+    },
+    {
+      "name": "Validity checklist",
+      "content": "Consideration? → exception? → lawful? → expressly void? → severable? → conclusion",
+      "when_to_use": "Scenario answers."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Consider separately:\n(a) Saleem promises in an unregistered letter to give his nephew Rs. 500,000 out of affection.\n(b) Mona finds her neighbour's injured goat and pays a vet Rs. 8,000 to treat it while the neighbour is away; the neighbour later promises to repay her.\n(c) Junaid signs a written promise to repay Rs. 250,000 of a loan that became time-barred last year.",
+      "solution_steps": [
+        "(a) There is no consideration, and although the promise is in writing and between near relatives, it is not registered, so exception (1) fails: the promise is void (section 25).",
+        "(b) Mona voluntarily did something for the neighbour; a later promise to compensate her is valid under section 25(2), so the neighbour must pay Rs. 8,000.",
+        "(c) A written, signed promise to pay a time-barred debt is valid under section 25(3): Junaid is bound to pay Rs. 250,000."
+      ],
+      "final_answer": "(a) void; (b) valid, Rs. 8,000 recoverable; (c) valid, Rs. 250,000 recoverable.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Arshad sells his bakery in Multan, including goodwill, to Beenish for Rs. 6,000,000 and agrees not to open a bakery anywhere in Punjab for 20 years. He also agrees never to sue Beenish over any dispute about the sale. Two years later Arshad opens a bakery in Multan.\nCan Beenish enforce the restraint? Is the no-suit clause valid?",
+      "solution_steps": [
+        "The restraint is linked to the sale of goodwill, so the section 27 exception may apply.",
+        "The exception requires the local limits to be reasonable having regard to the business; a bakery's goodwill is local, so all of Punjab for 20 years is likely unreasonable.",
+        "A court may hold the restraint void as drafted; Beenish would argue that at least the Multan area is reasonable, but the Act saves only restraints with reasonable limits as agreed.",
+        "The clause preventing Arshad from ever suing is an absolute restraint of legal proceedings and is void under section 28 (it is not an arbitration clause).",
+        "The sale itself (Rs. 6,000,000) remains valid; only the void clauses fail."
+      ],
+      "final_answer": "The restraint is probably void as unreasonable; the no-suit clause is void under section 28.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Consider separately:\n(a) Faheem agrees to pay a customs officer Rs. 400,000 to release goods without duty, and also to pay the officer's brother Rs. 100,000 for \"consultancy\".\n(b) Two friends agree that whoever loses a cricket match bet pays Rs. 50,000, and a third friend lends the loser Rs. 50,000 knowing it is to pay the bet.\n(c) A company agrees to supply \"good quality rice at a fair price\" with no other terms.",
+      "solution_steps": [
+        "(a) The object defeats the customs law and is opposed to public policy (section 23), so the agreement is void; the Rs. 100,000 consultancy is part of a single unlawful consideration, so the whole is void (section 24).",
+        "(b) The bet is a wagering agreement and void (section 30): the winner cannot sue for Rs. 50,000.",
+        "Under the Pakistan addition in section 30A, an agreement collateral to a wager is also void, so the lender's claim for Rs. 50,000 is at risk; section 30B bars suits for recovery of money in respect of void agreements.",
+        "(c) The quantity, quality and price cannot be made certain from the terms, so the agreement is void for uncertainty (section 29).",
+        "Any money already paid under (a) is not recoverable by Faheem as a party to an unlawful agreement (general principle), while in (c) any advance paid would be returned under section 65."
+      ],
+      "final_answer": "(a) void as a whole; (b) wager and collateral loan void; (c) void for uncertainty.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying consideration must move from the promisee.",
+      "correct_way": "Section 2(d): it may move from the promisee or any other person."
+    },
+    {
+      "mistake": "Treating inadequate consideration as no consideration.",
+      "correct_way": "Inadequacy does not make an agreement void (Explanation 2 to section 25)."
+    },
+    {
+      "mistake": "Forgetting registration for the love and affection exception.",
+      "correct_way": "It must be in writing and registered, between near relatives."
+    },
+    {
+      "mistake": "Stating that restraints of trade are always void.",
+      "correct_way": "Sale of goodwill within reasonable local limits is saved (section 27)."
+    },
+    {
+      "mistake": "Treating an arbitration clause as void under section 28.",
+      "correct_way": "Arbitration of future or existing disputes is an exception."
+    },
+    {
+      "mistake": "Calling every contingent contract a wager.",
+      "correct_way": "A wager needs opposite views, no other interest and win/lose outcome."
+    }
+  ],
+  "exam_tips": [
+    "Start with the definition in section 2(d) when consideration is in issue.",
+    "List all three section 25 exceptions when asked, with their conditions.",
+    "For unlawful objects, name the specific ground in section 23.",
+    "End with the effect: valid, void, or void in part."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under section 2(d), consideration may move from:",
+      "options": [
+        "The promisor only",
+        "The promisee or any other person",
+        "The promisee only",
+        "A court-appointed trustee"
+      ],
+      "answer": 1,
+      "explanation": "Section 2(d) allows consideration from the promisee or any other person.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "An agreement without consideration is generally:",
+      "options": [
+        "Void",
+        "Voidable",
+        "Valid",
+        "Illegal and punishable"
+      ],
+      "answer": 0,
+      "explanation": "Section 25: void unless an exception applies.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "An agreement in restraint of the marriage of an adult is:",
+      "options": [
+        "Valid if reasonable",
+        "Voidable by either party",
+        "Void",
+        "Valid if in writing"
+      ],
+      "answer": 2,
+      "explanation": "Section 26 makes such agreements void.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "An agreement to pay money if a horse wins a race, with no other interest, is:",
+      "options": [
+        "A contingent contract enforceable",
+        "A contract of insurance",
+        "A valid sale agreement",
+        "A wagering agreement, void"
+      ],
+      "answer": 3,
+      "explanation": "Section 30 makes agreements by way of wager void.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A written, signed promise to pay a time-barred debt of Rs. 400,000 is:",
+      "options": [
+        "Void for lack of consideration",
+        "Valid under section 25(3)",
+        "Voidable by the debtor",
+        "Valid only if registered"
+      ],
+      "answer": 1,
+      "explanation": "Section 25(3) validates such written and signed promises.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A seller of a business's goodwill agrees not to compete within reasonable local limits. The restraint is:",
+      "options": [
+        "Void under section 27",
+        "Void for uncertainty",
+        "Valid under the exception",
+        "Valid only for one year"
+      ],
+      "answer": 2,
+      "explanation": "Section 27 saves such restraints on the sale of goodwill.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A clause referring future disputes to arbitration is:",
+      "options": [
+        "Valid under section 28",
+        "Void as restraining courts",
+        "Void for uncertainty",
+        "Valid only after a dispute"
+      ],
+      "answer": 0,
+      "explanation": "Section 28 exempts contracts to refer future disputes to arbitration.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An agreement whose object the court regards as opposed to public policy is:",
+      "options": [
+        "Voidable",
+        "Valid but unenforceable",
+        "Valid with penalty",
+        "Void"
+      ],
+      "answer": 3,
+      "explanation": "Section 23: such an object is unlawful and the agreement is void.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A seller agrees to sell a car worth Rs. 3,000,000 for Rs. 300,000 with free consent. The contract is:",
+      "options": [
+        "Void for inadequacy",
+        "Voidable by the seller",
+        "Void as a gift",
+        "Valid despite inadequacy"
+      ],
+      "answer": 3,
+      "explanation": "Inadequate consideration does not make an agreement void if consent is free.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A single consideration covers one lawful object and one unlawful object. The agreement is:",
+      "options": [
+        "Wholly void",
+        "Valid for the lawful part",
+        "Voidable at either option",
+        "Valid if severed by court"
+      ],
+      "answer": 0,
+      "explanation": "Section 24: unlawful in part of a single consideration makes the whole void.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A loan given to enable a person to pay a wagering debt is, under the Pakistan text:",
+      "options": [
+        "Fully enforceable",
+        "Void as a collateral agreement",
+        "Voidable by the lender",
+        "Valid if in writing"
+      ],
+      "answer": 1,
+      "explanation": "Section 30A makes agreements collateral to wagering agreements void.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A completed gift of jewellery made without consideration:",
+      "options": [
+        "Can be reclaimed as void",
+        "Is voidable for six months",
+        "Is unaffected by section 25",
+        "Must be registered to stand"
+      ],
+      "answer": 2,
+      "explanation": "Section 25 does not affect gifts actually made.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Identify the circumstances in which an agreement without consideration is a valid contract under the Contract Act, 1872.",
+      "model_answer": "1. **Natural love and affection:** the agreement is in **writing**, **registered**, and made out of natural love and affection between parties in a **near relation** (section 25(1)).\n2. **Past voluntary act:** a promise to compensate a person who has already **voluntarily done something** for the promisor (section 25(2)).\n3. Or who has done something the promisor was **legally compellable** to do (section 25(2)).\n4. **Time-barred debt:** a promise **in writing and signed** by the person to be charged (or his agent) to pay a debt barred by limitation (section 25(3)).\n5. **Completed gifts** are not affected, and **inadequate** consideration does not make an agreement void if consent was free.",
+      "marking_points": [
+        {
+          "point": "Love and affection",
+          "marks": 1
+        },
+        {
+          "point": "Voluntary act",
+          "marks": 1
+        },
+        {
+          "point": "Legally compellable",
+          "marks": 1
+        },
+        {
+          "point": "Time-barred debt",
+          "marks": 1
+        },
+        {
+          "point": "Gifts / inadequacy",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain when the consideration or object of an agreement is unlawful, giving an example of each ground, and state the effect of partial unlawfulness.",
+      "model_answer": "1. **Forbidden by law** – for example, an agreement to sell goods whose sale is banned (section 23).\n2. **Defeats the provisions of any law** – for example, an arrangement to avoid customs duty.\n3. **Fraudulent** – for example, an agreement to share proceeds of deceiving investors.\n4. **Injury to the person or property** of another – for example, paying someone to damage a rival's goods.\n5. **Immoral or opposed to public policy** – for example, paying an official to award a tender.\n6. **Partial unlawfulness:** if any part of a single consideration (or one of several considerations for a single object) is unlawful, the **whole agreement is void** (section 24); separable promises may be enforced in part (sections 57 and 58).",
+      "marking_points": [
+        {
+          "point": "Forbidden",
+          "marks": 1
+        },
+        {
+          "point": "Defeats law",
+          "marks": 1
+        },
+        {
+          "point": "Fraudulent",
+          "marks": 1
+        },
+        {
+          "point": "Injury",
+          "marks": 1
+        },
+        {
+          "point": "Immoral / public policy",
+          "marks": 1
+        },
+        {
+          "point": "Section 24",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Advise on the validity of each clause in an employment and sale package:\n(a) Hira, a sales manager, agrees that after leaving TechWorld she will not work for any competitor anywhere in Pakistan for 3 years.\n(b) TechWorld agrees to buy Hira's small software firm, with goodwill, for Rs. 9,000,000; Hira agrees not to run a similar firm in Karachi for 2 years.\n(c) Both agree that any dispute must be filed in court within 30 days of arising, or the right to sue is lost.",
+      "model_answer": "1. (a) A post-employment restraint restrains Hira from exercising a lawful profession; it is **void** under section 27.\n2. It is not connected with a sale of goodwill, so the exception does not apply.\n3. (b) This restraint accompanies the **sale of goodwill** for Rs. 9,000,000.\n4. Karachi for 2 years is likely to be **reasonable** for a local software firm, so it is **valid** under the section 27 exception while TechWorld carries on a similar business there.\n5. (c) A clause that **limits the time** within which a party may enforce rights through the courts is void under **section 28**.\n6. The rest of the agreement remains enforceable because the void clauses are separate promises.",
+      "marking_points": [
+        {
+          "point": "(a) void",
+          "marks": 1
+        },
+        {
+          "point": "(a) no goodwill",
+          "marks": 1
+        },
+        {
+          "point": "(b) goodwill sale",
+          "marks": 1
+        },
+        {
+          "point": "(b) reasonable/valid",
+          "marks": 1
+        },
+        {
+          "point": "(c) section 28",
+          "marks": 1
+        },
+        {
+          "point": "Severance",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What is consideration under section 2(d)?",
+    "Can consideration come from someone other than the promisee?",
+    "When is an agreement without consideration valid?",
+    "What makes an object unlawful?",
+    "Is a non-compete clause in an employment contract valid?",
+    "Are arbitration clauses void under section 28?",
+    "What is a wagering agreement?",
+    "What happens if part of an agreement is unlawful?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: identifying a void agreement among several (including reimbursement, arbitration and conditional sale)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(a)",
+      "marks": 5,
+      "what_was_tested": "Circumstances in which an agreement without consideration is a valid contract; 69% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements about consideration",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4(a)",
+      "marks": 4,
+      "what_was_tested": "When consideration or object of an agreement is not lawful; 37% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1(vii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: restraint on a former employee after resignation",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1(ix)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: restraint on the seller of a cold storage business (goodwill)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q10(a)",
+      "marks": 6,
+      "what_was_tested": "Agreements expressly declared void (Q10 pass rate 44%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(c)",
+      "marks": 3,
+      "what_was_tested": "Promise in return for withdrawing a suit (consideration)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q9(b)(ii)",
+      "marks": 5,
+      "what_was_tested": "Circumstances in which an agreement without consideration is valid",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q5",
+      "marks": 6,
+      "what_was_tested": "Whether a party can sue on a promise, and validity of promises involving withdrawal of a suit; 26% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q5(b)",
+      "marks": 3,
+      "what_was_tested": "Whether a promise to pay if a team wins a tournament can be enforced (wager)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q10(b)",
+      "marks": 5,
+      "what_was_tested": "Circumstances in which an agreement without consideration is valid; 56% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(b)",
+      "marks": 2,
+      "what_was_tested": "Circumstances in which a person may be restricted from carrying on a business",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Contract Act, 1872 (Act IX of 1872), text on Pakistan Code (latest amendment cited in the text: 1981)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-a50%3D-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2022/CAF-4-BLW-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Sections 30A to 30C are described from their headings in the Pakistan Code text; their full wording was not reviewed.",
+    "Privity of contract, the treatment of post-employment restraints, and the rule that a party to an unlawful agreement cannot recover money paid come from general legal principles and case law that were not opened.",
+    "The horse-racing exception in section 30 is described without its monetary condition, which was not checked.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content."
+  ]
+}

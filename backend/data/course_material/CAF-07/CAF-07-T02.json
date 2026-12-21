@@ -1,0 +1,643 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T02",
+  "order": 2,
+  "section": "A",
+  "title": "External analysis II: technological disruption and opportunities",
+  "standards": [
+    "Syllabus A.a.2"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "A.a.2 (P2/T2): Analyze technological disruption and opportunities for a business organization"
+  ],
+  "summary": "This chapter analyses technology as an external force: key technologies, disruptive versus incremental change, opportunities and threats, organisational responses such as outsourcing, restructuring, downsizing and de-layering, and how to answer technology scenario questions.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Technology as an external force",
+      "content": "The **technological** factor in PESTEL covers new inventions, processes and digital tools that change how products are made, sold and used. For many industries it is now the fastest-changing part of the environment.\n\n**Ways technology affects organisations**\n\n- **Products** – new features, new product categories, shorter product life cycles.\n- **Processes** – automation, robotics, data analytics, lower unit costs.\n- **Distribution and marketing** – e-commerce, social media, digital payments.\n- **Business models** – platforms, subscriptions, sharing economy.\n- **Organisation and decision-making** – real-time information, remote work, flatter structures.\n- **Competition** – lower entry barriers for digital start-ups, or higher barriers where heavy R&D is needed.\n\n**Key technologies examined in CAF 7**\n\n| Technology | Typical business effect |\n|---|---|\n| Internet and mobile apps | Direct sales, customer data, cashless payments |\n| Cloud computing | Scalable IT without large capital spending |\n| Big data and analytics | Better forecasting and targeted marketing |\n| Artificial intelligence | Automated decisions, chatbots, diagnostics |\n| Internet of Things (IoT) | Real-time tracking of assets (e.g. GPS, temperature sensors) |\n| Blockchain | Decentralised, tamper-proof records without a central authority |\n| Automation and robotics | Lower labour cost, consistent quality |\n\nThe Spring 2026 MCQ on blockchain identified its key features as **decentralisation combined with immutability** of records.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Disruptive versus sustaining (incremental) technology",
+      "content": "**Disruptive technology** is an innovation that significantly **changes the habits and practices of consumers and businesses**, often creating new markets and displacing established products, firms or business models. It frequently starts as simpler or cheaper, serving overlooked customers, and then improves until it overtakes incumbents.\n\n**Sustaining (incremental) technology** improves existing products along dimensions customers already value – faster, better, more features – without changing the basic way the market works.\n\n| Disruptive | Sustaining / incremental |\n|---|---|\n| Changes customer behaviour and business models | Improves existing offering |\n| May create new markets | Serves existing customers better |\n| Often threatens incumbents | Usually led by incumbents |\n| Examples: digital cameras vs film, ride-hailing apps vs taxis, mobile wallets vs cash, streaming vs DVD rental | Examples: faster processor, improved app interface, biometric login, better battery |\n\nThe Autumn 2026 MCQ on a bank adding biometric login and a better interface to its existing app illustrated **incremental** (sustaining) change. The old Spring 2025 MCQ identified peer-to-peer blockchain transactions eliminating intermediaries as **disruptive**.\n\n**Examiners' points.** Old Autumn 2024 examiners said definitions were too vague ('a major change in technology'); the key characteristic is the **significant change in consumer and business habits**. Each classification must be supported by a **reason**. Old Spring 2023 examiners noted some students wrongly called computer viruses disruptive technology.",
+      "source_ids": [
+        "R1",
+        "R7",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Opportunities created by technology",
+      "content": "Technology creates opportunities across the organisation:\n\n- **New products and services** – digital versions, smart products, data-based services.\n- **New markets** – online channels reach customers beyond physical stores; exports through e-commerce platforms.\n- **Cost reduction** – automation, cloud computing, paperless processes.\n- **Customer experience** – apps, real-time tracking, personalised offers.\n- **Better decisions** – centralised databases, analytics, dashboards.\n- **Collaboration** – intranets and communication tools linking teams and sites.\n\n**Old Autumn 2024 paper.** Students had to explain how centralised databases, intranet systems and advanced communication tools would improve decision-making. Examiners expected benefits **for each technology separately**, such as data consistency (central database), streamlined workflows and information sharing (intranet), and faster crisis management (communication tools).\n\n**Old Spring 2025 paper.** A built-in app in electric cars showing real-time charging-station information was expected to give **specific** benefits: easing range anxiety, increasing customer confidence and providing data on charging patterns – not generic 'higher profit'.\n\n**Example.** A cold-chain logistics firm uses IoT temperature sensors and GPS. Benefits: proof of compliance for pharmaceutical clients, early alerts preventing spoilage, efficient routing reducing fuel costs, and a competitive edge in tenders.",
+      "source_ids": [
+        "R1",
+        "R9",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Threats and risks from technological change",
+      "content": "Technology can also threaten organisations:\n\n- **Obsolescence** – products, skills or assets become outdated (film cameras, landline services).\n- **New entrants** – digital start-ups enter with lower costs and no legacy systems.\n- **Substitutes** – streaming replaces cable TV; video calls replace business travel.\n- **High investment** – keeping up requires capital and skills; failed projects waste resources.\n- **Cyber risk** – data breaches, ransomware, fraud.\n- **Dependence on suppliers** of platforms and software.\n- **Workforce impact** – job losses, resistance to change, skill gaps.\n- **Regulatory risk** – new rules on data privacy and AI.\n\n**Responses**\n\n| Threat | Response |\n|---|---|\n| Disruption of core product | Invest in the new technology, acquire start-ups, create separate units |\n| Cyber risk | Controls, backups, insurance, staff training |\n| Skill gaps | Training, recruitment, partnerships |\n| Obsolete assets | Shorter replacement cycles, leasing |\n\n**Example.** A traditional travel agency faces online booking platforms. Threats include loss of customers and margin; responses include developing its own app, focusing on complex group tours where personal service matters, and partnering with platforms.\n\nThe key analytical skill is to **link the technology to its effect on the specific organisation**, then to a practical response.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Organisational responses: outsourcing, restructuring, downsizing and de-layering",
+      "content": "Technological change often forces **organisational adjustments**. The old Spring 2024 and Spring 2023 papers tested these strategies.\n\n**Outsourcing** – contracting out activities (often **administrative or support** tasks such as payroll, IT support, logistics or customer service) to external specialists. Reasons: lower cost, access to expertise and technology, flexibility, focus on core competences. Risks: loss of control, quality issues, dependence, confidentiality.\n\n**Restructuring** – changing the organisation's structure (for example from functional to divisional, merging departments, creating new digital units) to fit new technology and strategy.\n\n**Downsizing** – reducing the number of employees, often because technology automates tasks.\n\n**De-layering** – removing **layers of middle management**, making the hierarchy flatter. Technology enables this because information systems give senior managers direct access to data and allow wider spans of control.\n\n**Restructuring vs de-layering.** Examiners noted students confused these. Restructuring changes the **shape and grouping** of the organisation; de-layering specifically **removes hierarchical levels**.\n\n**Example.** A bank introduces a mobile app and automated loan approvals:\n\n- **Downsizing**: fewer tellers needed.\n- **De-layering**: branch supervisors' reporting layer removed as data flows directly to regional heads.\n- **Outsourcing**: app maintenance given to a specialist software firm.\n- **Restructuring**: a new digital banking division created.\n\nEach strategy should be justified by the scenario facts.",
+      "source_ids": [
+        "R1",
+        "R5",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Analysing technology in exam scenarios",
+      "content": "Technology questions in CAF 7 may ask you to classify technologies, assess impact, or recommend responses.\n\n**Approach**\n\n1. **Identify** each technology or change in the scenario.\n2. **Classify** it (disruptive or incremental; opportunity or threat) **with a reason** based on its effect on customer and business behaviour.\n3. **Analyse impact** on costs, revenue, customers, competitors, staff and processes.\n4. **Recommend** actions – adopt, partner, outsource, train, restructure.\n\n**Worked classification**\n\n| Development | Classification | Reason |\n|---|---|---|\n| Mobile wallets replacing cash in small shops | Disruptive | Changes how customers pay and how banks reach them |\n| Larger screen on an existing phone model | Incremental | Improves existing product |\n| Online marketplace connecting farmers directly to buyers | Disruptive | Removes intermediaries; new business model |\n| Upgrading accounting software to a newer version | Incremental | Same function, better performance |\n\n**Old Autumn 2024 lesson.** Students lost marks by classifying without discussion. A two-line reason per item is enough to earn the mark.\n\n**Linking to other models.** Technology affects Porter's forces (new entrants, substitutes), the value chain (operations, logistics, marketing) and the product life cycle (shorter cycles). Mentioning these links shows integrated thinking.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Deciding whether to adopt a new technology",
+      "content": "Recognising a technology is not enough; management must decide whether and how to adopt it. A structured evaluation avoids both over-investment and falling behind.\n\n**Evaluation checklist**\n\n1. **Strategic fit** – does it support the organisation's competitive strategy (cost leadership, differentiation, focus)?\n2. **Customer value** – will customers notice and pay for the improvement, or does it mainly cut costs?\n3. **Financial case** – initial investment, running costs, savings and extra revenue, evaluated with NPV and payback (T18).\n4. **Capabilities** – are the skills, data and infrastructure available, or must they be bought or outsourced?\n5. **Risk** – technical failure, cyber security, supplier dependence, regulatory approval.\n6. **Timing** – early adoption may give first-mover advantage but higher risk; late adoption is cheaper but may lose customers.\n7. **People and change** – training, communication and handling resistance.\n\n**Adoption options**\n\n| Option | When suitable |\n|---|---|\n| Build in-house | Core capability, needs control and confidentiality |\n| Buy or license | Proven solutions exist, speed matters |\n| Partner or joint venture | Shared risk, access to complementary skills |\n| Outsource | Non-core activity, specialists more efficient |\n| Pilot first | High uncertainty, test before full roll-out |\n\n**Example.** A mid-sized retailer considering self-checkout kiosks should test them in two stores, measure customer acceptance and labour savings, and roll out only if the NPV is positive and customers accept the change.\n\nThis structured reasoning is what CAF 7 examiners mean by evaluating technology rather than simply describing it.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Disruptive technology",
+      "definition": "Innovation that significantly changes consumer and business habits, often displacing incumbents."
+    },
+    {
+      "term": "Sustaining (incremental) technology",
+      "definition": "Innovation that improves existing products without changing market behaviour."
+    },
+    {
+      "term": "Blockchain",
+      "definition": "Decentralised ledger where validated records cannot be altered."
+    },
+    {
+      "term": "Internet of Things",
+      "definition": "Network of physical devices with sensors sending data over the internet."
+    },
+    {
+      "term": "Cloud computing",
+      "definition": "Using remotely hosted IT resources on demand."
+    },
+    {
+      "term": "Outsourcing",
+      "definition": "Contracting out activities, often support tasks, to external providers."
+    },
+    {
+      "term": "De-layering",
+      "definition": "Removing levels of management to flatten the hierarchy."
+    },
+    {
+      "term": "Downsizing",
+      "definition": "Reducing the number of employees."
+    },
+    {
+      "term": "Restructuring",
+      "definition": "Changing the organisation's structure and grouping of activities."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Disruptive test",
+      "content": "Does it significantly change how customers and businesses behave or create a new market/business model? Yes → disruptive; improves existing offering → incremental",
+      "when_to_use": "Classification questions."
+    },
+    {
+      "name": "Technology answer structure",
+      "content": "Technology → classification with reason → impact → response",
+      "when_to_use": "Scenario questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify as disruptive or incremental: (a) a food app that lets customers order from any restaurant with home delivery; (b) a TV maker adding a sharper display; (c) online learning platforms replacing evening tuition centres.",
+      "solution_steps": [
+        "(a) Changes how customers buy food and creates a new platform model – disruptive.",
+        "(b) Improves an existing product – incremental.",
+        "(c) Changes how students learn and threatens existing centres – disruptive."
+      ],
+      "final_answer": "(a) and (c) disruptive; (b) incremental.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A pharmaceutical distributor is considering IoT sensors in its delivery vans and a central database of orders. Explain the opportunities.",
+      "solution_steps": [
+        "IoT sensors: real-time temperature data proves compliance and prevents spoiled stock.",
+        "IoT/GPS: route optimisation reduces fuel and delivery time.",
+        "Central database: one version of order and stock data, fewer errors and faster decisions.",
+        "Combined: better service levels can win larger hospital contracts."
+      ],
+      "final_answer": "Compliance, cost, data consistency and competitive advantage.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A newspaper publisher's print sales are falling as readers switch to free online news. Management proposes outsourcing printing, removing two management layers and creating a digital division. Evaluate the proposals.",
+      "solution_steps": [
+        "The shift to online news is a disruptive change in reader habits; the publisher must adapt.",
+        "Outsourcing printing: lowers fixed costs as volumes fall; risk of dependence and less control over timing.",
+        "De-layering: faster decisions and lower cost; risk of overload on remaining managers.",
+        "Digital division (restructuring): focuses resources on growth channel; needs new skills and a revenue model (subscriptions, advertising).",
+        "Overall: proposals fit the disruption, provided the digital revenue model is credible."
+      ],
+      "final_answer": "Proposals are suitable responses to disruption, subject to managing dependence, workload and digital revenue risks.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Defining disruptive technology as any major technical change.",
+      "correct_way": "Stress the change in consumer and business habits and displacement of incumbents."
+    },
+    {
+      "mistake": "Classifying technologies without reasons.",
+      "correct_way": "Give a short reason for every classification."
+    },
+    {
+      "mistake": "Giving generic benefits such as 'higher profit'.",
+      "correct_way": "State specific benefits linked to the technology and scenario."
+    },
+    {
+      "mistake": "Confusing restructuring with de-layering.",
+      "correct_way": "De-layering removes management levels; restructuring changes structure more broadly."
+    },
+    {
+      "mistake": "Describing outsourcing as moving any task outside.",
+      "correct_way": "Explain that typically support or administrative tasks go to specialists and give reasons and risks."
+    }
+  ],
+  "exam_tips": [
+    "Use a table: technology, classification, reason, impact.",
+    "Link technology to other models (Porter, value chain, PLC).",
+    "Recommend practical responses tied to the scenario.",
+    "Separate benefits for each technology when several are given."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Blockchain's main features are best described as:",
+      "options": [
+        "Decentralisation and immutability",
+        "Central storage and control",
+        "High-speed manual processing",
+        "Encryption of email only"
+      ],
+      "answer": 0,
+      "explanation": "Spring 2026 MCQ theme.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Adding biometric login to an existing banking app is:",
+      "options": [
+        "Disruptive technology",
+        "Incremental technology",
+        "Outsourcing",
+        "De-layering"
+      ],
+      "answer": 1,
+      "explanation": "Improves existing product.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Removing levels of middle management is called:",
+      "options": [
+        "Outsourcing",
+        "Downsizing",
+        "De-layering",
+        "Restructuring"
+      ],
+      "answer": 2,
+      "explanation": "Definition.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Sensors on vehicles sending location and temperature data are an example of:",
+      "options": [
+        "Blockchain",
+        "Cloud accounting",
+        "Expert systems",
+        "Internet of Things"
+      ],
+      "answer": 3,
+      "explanation": "IoT.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "The key characteristic of disruptive technology is that it:",
+      "options": [
+        "Changes customer and business habits",
+        "Is always very expensive",
+        "Is introduced by market leaders",
+        "Improves existing features"
+      ],
+      "answer": 0,
+      "explanation": "Old Autumn 2024 comment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Outsourcing is most commonly applied to:",
+      "options": [
+        "Core strategic decisions",
+        "Support and administrative tasks",
+        "Board responsibilities",
+        "Shareholder relations"
+      ],
+      "answer": 1,
+      "explanation": "Typical scope.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which is a threat from technological change?",
+      "options": [
+        "Lower production costs",
+        "New sales channels",
+        "Obsolescence of existing assets",
+        "Better customer data"
+      ],
+      "answer": 2,
+      "explanation": "Threat.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A central database mainly improves decision-making by:",
+      "options": [
+        "Increasing paperwork",
+        "Adding management layers",
+        "Removing internet access",
+        "Providing consistent data"
+      ],
+      "answer": 3,
+      "explanation": "Data consistency.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Technology enables de-layering mainly because:",
+      "options": [
+        "Information flows directly to senior managers",
+        "Staff numbers must rise",
+        "Spans of control narrow",
+        "Decisions become slower"
+      ],
+      "answer": 0,
+      "explanation": "Wider spans.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Peer-to-peer transactions that eliminate intermediaries are best classified as:",
+      "options": [
+        "Incremental improvement",
+        "Disruptive technology",
+        "Downsizing",
+        "A legal factor"
+      ],
+      "answer": 1,
+      "explanation": "Old Spring 2025 MCQ theme.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A retailer's best response to a disruptive online competitor is usually to:",
+      "options": [
+        "Ignore it until profits fall",
+        "Raise prices",
+        "Develop or partner in the new channel",
+        "Reduce marketing"
+      ],
+      "answer": 2,
+      "explanation": "Adapt.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Technological change most directly affects which Porter forces?",
+      "options": [
+        "Supplier power only",
+        "Buyer power only",
+        "None of the forces",
+        "New entrants and substitutes"
+      ],
+      "answer": 3,
+      "explanation": "Links.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Define disruptive technology and distinguish it from incremental technology with examples.",
+      "model_answer": "1. Disruptive technology significantly changes the habits of consumers and businesses, often creating new markets and displacing incumbents.\n2. Example: ride-hailing apps replacing traditional taxi booking.\n3. Incremental technology improves existing products without changing behaviour.\n4. Example: a faster processor in a laptop.",
+      "marking_points": [
+        {
+          "point": "Disruptive definition",
+          "marks": 1
+        },
+        {
+          "point": "Example",
+          "marks": 1
+        },
+        {
+          "point": "Incremental definition",
+          "marks": 1
+        },
+        {
+          "point": "Example",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain how centralised databases, intranet systems and advanced communication tools can improve decision-making in a multi-branch company.",
+      "model_answer": "1. Centralised database: a single source of data, ensuring consistency across branches.\n2. Centralised database: faster access to complete information for analysis.\n3. Intranet: shares policies and reports, streamlining workflows.\n4. Intranet: supports collaboration between departments.\n5. Communication tools: quick coordination and video meetings across sites.\n6. Communication tools: faster response in crises.",
+      "marking_points": [
+        {
+          "point": "DB consistency",
+          "marks": 1
+        },
+        {
+          "point": "DB access",
+          "marks": 1
+        },
+        {
+          "point": "Intranet workflow",
+          "marks": 1
+        },
+        {
+          "point": "Intranet collaboration",
+          "marks": 1
+        },
+        {
+          "point": "Comms coordination",
+          "marks": 1
+        },
+        {
+          "point": "Comms crisis",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Explain outsourcing, restructuring, downsizing and de-layering, and suggest which is most suitable for a firm whose new ERP system gives senior managers direct access to branch data.",
+      "model_answer": "1. Outsourcing: contracting support activities to specialists.\n2. Restructuring: changing structure and grouping of activities.\n3. Downsizing: reducing headcount.\n4. De-layering: removing management levels.\n5. With direct access to data, middle reporting layers add little value, so de-layering is most suitable.",
+      "marking_points": [
+        {
+          "point": "Outsourcing",
+          "marks": 1
+        },
+        {
+          "point": "Restructuring",
+          "marks": 1
+        },
+        {
+          "point": "Downsizing",
+          "marks": 1
+        },
+        {
+          "point": "De-layering",
+          "marks": 1
+        },
+        {
+          "point": "Recommendation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Is artificial intelligence always disruptive?",
+    "Can an incremental technology become disruptive later?",
+    "Is e-commerce a technological or social factor?",
+    "What are the risks of outsourcing IT?",
+    "Does downsizing always follow automation?",
+    "How is blockchain used in supply chains?",
+    "What is the difference between digitisation and digital transformation?",
+    "Should a small firm adopt every new technology?",
+    "How does technology shorten product life cycles?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iii)",
+      "marks": null,
+      "what_was_tested": "MCQ: bank app upgrade with biometric login – type of technological change (individual MCQ marks not confirmed)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: primary feature of blockchain (decentralisation and immutability)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: example of disruptive technology",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4(c)",
+      "marks": 2,
+      "what_was_tested": "Benefits of a built-in real-time app in electric cars (Q4 pass rate 36%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q2",
+      "marks": 6,
+      "what_was_tested": "Technology (central database, intranet, communication tools) and decision-making (Q2 pass rate 28%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q5",
+      "marks": 6,
+      "what_was_tested": "Define disruptive technology and classify examples (Q5 pass rate 28%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q2(a)",
+      "marks": 4,
+      "what_was_tested": "Outsourcing, restructuring, downsizing and de-layering (Q2 pass rate 57%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q2(b)",
+      "marks": 4,
+      "what_was_tested": "Suggest the right strategy for each case (Q2 pass rate 57%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q3(a)",
+      "marks": 5,
+      "what_was_tested": "Outsourcing and activities to outsource (Q3 pass rate 53%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q3(b)",
+      "marks": 3,
+      "what_was_tested": "Meaning and examples of disruptive technology (Q3 pass rate 53%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

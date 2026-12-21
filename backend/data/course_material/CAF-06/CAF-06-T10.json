@@ -1,0 +1,806 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T10",
+  "order": 10,
+  "section": "B",
+  "title": "Professional ethics in preparing and reporting financial information",
+  "standards": [
+    "ICAP Code of Ethics for Chartered Accountants (Revised 2024)"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "B.4 (P2/T1): Understand and apply the fundamental principles of professional ethics to identify, evaluate and address the threats to compliance with fundamental principles and comprehending the ethical responsibilities of a Chartered Accountant in the preparation and reporting of financial information"
+  ],
+  "summary": "This chapter covers the ICAP Code of Ethics (Revised 2024, effective 1 January 2026) for accountants preparing financial information: the five fundamental principles, the conceptual framework and five threats, preparing and presenting information, pressure and inducements, ethical conflicts, confidentiality and NOCLAR, and how to answer ethics questions. It appears in almost every paper as 1-3 MCQs and sometimes as a short written part.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The Code and the five fundamental principles",
+      "content": "Chartered accountants in Pakistan follow the **ICAP Code of Ethics for Chartered Accountants (Revised 2024)**. ICAP's Council adopted it in July 2024, effective from **1 January 2026**. It is based on the IESBA International Code. The syllabus asks students to apply the fundamental principles to identify, evaluate and address threats, and to understand a chartered accountant's ethical responsibilities when **preparing and reporting financial information** (B.4).\n\n**The five fundamental principles**\n\n| Principle | Meaning |\n|---|---|\n| **Integrity** | Be straightforward and honest in all professional and business relationships; do not knowingly be associated with information that is materially false or misleading, recklessly prepared, or that omits or obscures information so as to mislead |\n| **Objectivity** | Do not compromise professional judgement because of bias, conflict of interest or undue influence of others |\n| **Professional competence and due care** | Maintain knowledge and skill at the required level, and act diligently in line with applicable standards |\n| **Confidentiality** | Respect the confidentiality of information acquired through professional and business relationships |\n| **Professional behaviour** | Comply with laws and regulations, and avoid conduct that discredits the profession |\n\n**Examples (themes tested in Spring 2026 Q1(vi) and Spring 2025 Q6(vii))**\n\n- Letting hospitality or gifts sway a decision threatens **objectivity**.\n- Knowingly recording transactions in a misleading way, for example to cut a tax bill, breaches **integrity**.\n- Working on a tax computation without knowing this year's law changes breaches **professional competence and due care**.\n- Passing an employer's data to an outsider without authority breaches **confidentiality**.\n\n**Inquiring mind.** The revised Code emphasises having an **inquiring mind** when applying the conceptual framework (ICAP's FAQs on the 2024 Code discuss this under Section 120). This means considering the source, relevance and sufficiency of information and staying open to the need for further investigation.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The conceptual framework: identify, evaluate, address",
+      "content": "The Code does not list every situation. It requires a **conceptual framework** approach:\n\n1. **Identify** threats to compliance with the fundamental principles.\n2. **Evaluate** whether the threats are at an **acceptable level**, using the **reasonable and informed third party** test (would such a person conclude that the principles are complied with?).\n3. **Address** threats that are not at an acceptable level, by:\n   - **eliminating** the circumstances that create them;\n   - applying **safeguards** to reduce them to an acceptable level; or\n   - **declining or ending** the activity.\n\n**The five categories of threat**\n\n| Threat | Arises when… | Example for an accountant in business |\n|---|---|---|\n| **Self-interest** | A financial or other interest could influence judgement | A bonus linked to reported profit; holding shares in the employer |\n| **Self-review** | The accountant evaluates their own earlier judgement or work | Reviewing a valuation they prepared |\n| **Advocacy** | The accountant promotes a position so far that objectivity suffers | Promoting the employer's shares to investors with misleading information |\n| **Familiarity** | A long or close relationship makes the accountant too sympathetic | Close friendship with a supplier whose invoices they approve |\n| **Intimidation** | Actual or perceived pressure deters objective action | A CFO threatening dismissal unless figures are changed |\n\nA single situation can create several threats.\n\n**Spring 2023 Q2 (8 marks):** examinees could name the threats and safeguards, but many did not explain **how the CFO's actions breached the fundamental principles**. The examiners asked for analysis beyond identification. **Spring 2020 Q3(b)** made the same point: only students who explained the breach earned full marks.",
+      "source_ids": [
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Preparing and presenting information: the accountant in business",
+      "content": "Accountants in business prepare information that employers, lenders, investors and regulators rely on. The Code expects them to:\n\n- prepare or present information **in accordance with the relevant reporting framework** (IFRS and the Companies Act);\n- present it in a way that is **not intended to mislead** or to influence contractual or regulatory outcomes inappropriately;\n- use professional judgement to show the facts **accurately and completely**, in all material respects;\n- describe clearly the true nature of business transactions;\n- classify and record information on a **timely** and proper basis;\n- not **omit** anything with the intention of making the information misleading.\n\n**Discretion in accounting choices** (estimates, policy choices, timing of transactions) must not be used to mislead. Examples of misuse:\n\n- Choosing an estimate at the edge of a reasonable range to meet a target.\n- Classifying an owner-occupied building as investment property to meet a covenant (Spring 2023 Q2).\n- Delaying recognition of a liability until after the year end.\n- Structuring a transaction only to produce a misleading result.\n\n**Acting with sufficient expertise.** An accountant must not mislead an employer about their expertise and should undertake only tasks for which they have, or can obtain, enough training. Time pressure, inadequate resources or insufficient information can threaten **professional competence and due care**.\n\n**Spring 2022 Q2(b) (2 marks):** a CFO proposed incorrect revenue treatment. Most students wrote about integrity and professional behaviour, but the examiners wanted **professional competence and due care**, because the CFO lacked knowledge of IFRS 15.\n\n**Relying on others.** An accountant who relies on the work of others must be satisfied that the reliance is reasonable.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Pressure to breach the principles and inducements",
+      "content": "**Pressure** to breach the principles can come from superiors, colleagues, clients or the possibility of losing a job or bonus. Examples:\n\n- Pressure to manipulate figures to meet targets, covenants or analysts' expectations.\n- Pressure to report misleading results to a bank (Spring 2024 Q6(iii): a CFO asking for a quarterly compliance report to the bank).\n- Pressure to approve an unsuitable supplier who is a relative of a director.\n\n**Responding to pressure**\n\n1. Discuss the matter with the person applying the pressure, explaining the requirements of the standards and the Code.\n2. **Escalate** within the organisation: to a superior, the audit committee or **those charged with governance**.\n3. Follow the organisation's **internal procedures** (such as whistle-blowing or ethics policies).\n4. **Consult** colleagues, a professional body (ICAP) or a legal adviser, while respecting confidentiality.\n5. **Document** the matter and the steps taken.\n6. If the pressure cannot be resolved, consider whether to **resign**.\n\n**Autumn 2026 Q1(vii):** where management refuses to correct materially misleading statements, the next appropriate step is to discuss the matter with **higher levels of management or those charged with governance**. Resigning, reporting straight to a regulator or going to the press are not the first steps.\n\n**Inducements (gifts and hospitality)**\n\n- An inducement offered with the **intent** to improperly influence behaviour must not be accepted or offered.\n- Even without such intent, a gift creates **self-interest, familiarity or intimidation** threats. Evaluate the nature, value, timing and transparency.\n- Trivial and inconsequential items may be acceptable. A **significant** gift is likely to create an unacceptable threat (Autumn 2023 Q6(v)).\n- Offers to **close family members** are considered too.",
+      "source_ids": [
+        "R2",
+        "R23"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Conflicts between principles, confidentiality and NOCLAR",
+      "content": "**Ethical conflict resolution.** When principles appear to conflict (Autumn 2026 Q1(vi)), the accountant should consider the relevant facts, the ethical issues, the principles involved, internal procedures and alternative courses of action. **Consulting** others within the organisation, ICAP or legal advisers can help. Document the substance of the issue and the decision.\n\n**Confidentiality**\n\n- Do not disclose confidential information outside the organisation without proper authority, and do not use it for personal advantage (for example trading shares on inside knowledge; Autumn 2022 Q6(iv) involved a director who knew the draft profit figure).\n- Stay alert to inadvertent disclosure, including to close family.\n- The duty continues after the relationship ends.\n\n**When disclosure is allowed or required**\n\n1. **Required by law** (for example legal proceedings, or reporting breaches of law to authorities).\n2. **Permitted by law and authorised** by the employer or client.\n3. A **professional duty or right** to disclose (quality reviews, responding to ICAP enquiries, protecting the accountant's interests in legal proceedings, complying with technical and ethical standards).\n\nSpring 2026 Q1(ix) asked when an accountant should **refrain** from disclosing.\n\n**Non-compliance with laws and regulations (NOCLAR)**\n\nIf a senior accountant in business becomes aware of actual or suspected non-compliance (for example **tax evasion**, fraud, bribery or environmental breaches), they should:\n\n1. Obtain an **understanding** of the matter.\n2. **Discuss** it with their immediate superior, or a higher level if the superior is involved, and with **those charged with governance**.\n3. Consider whether management has acted appropriately to rectify, remedy or disclose it.\n4. Consider **disclosure to an appropriate authority** where that is in the public interest and allowed.\n5. Consider **resigning**, if the issue is not resolved.\n\nSpring 2025 Q6(i) asked for the **first** course of action when an employer engages in tax evasion.",
+      "source_ids": [
+        "R2",
+        "R17",
+        "R20"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Answering ethics questions in CAF 6",
+      "content": "Ethics in CAF 6 is tested mainly in **MCQs** (usually 2–3 per paper) and occasionally in short written parts linked to accounting scenarios. The syllabus testing level is **T1**, so a single ethics topic is limited to **8 marks** in an attempt.\n\n**A structure for written ethics answers**\n\n1. **Identify the issue** in the facts (for example \"the CFO wants the building classified as investment property\").\n2. **Name the threat** (intimidation, self-interest and so on).\n3. **Name the principle** at risk and **explain how** the facts breach or threaten it.\n4. **State the correct accounting** (link to IFRS) where relevant.\n5. **Recommend actions**: discuss, escalate, consult, document, resign as a last resort.\n\n**Worked link with accounting:** a bonus based on profit (self-interest) and a CEO's pressure (intimidation) to delay recognising a provision threaten **integrity** and **objectivity**. The accountant should explain that IAS 37 requires the provision, refuse to omit it, escalate to the audit committee and document the matter.\n\n**Recurring MCQ themes**\n\n| Theme | Sessions |\n|---|---|\n| Identifying which principle is breached | Spring 2026, Spring 2025 |\n| First action when facing misconduct | Spring 2025, Autumn 2026 |\n| Conflict between principles | Autumn 2026 |\n| Gifts and self-interest threats | Autumn 2023, Autumn 2022 |\n| Confidentiality and disclosure | Spring 2026, Autumn 2022 |\n| First safeguard / Code definitions | Autumn 2025 |\n\n**Common weaknesses:** naming a threat without linking it to the facts; reusing the same explanation for different threats; recommending resignation first; and ignoring the accounting answer. Answers should use the facts given and stay focused on the accountant's own responsibilities.",
+      "source_ids": [
+        "R2",
+        "R9",
+        "R18"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Integrity",
+      "definition": "Being straightforward and honest; not being associated with misleading information."
+    },
+    {
+      "term": "Objectivity",
+      "definition": "Not allowing bias, conflict of interest or undue influence to override professional judgement."
+    },
+    {
+      "term": "Professional competence and due care",
+      "definition": "Maintaining the required knowledge and skill and acting diligently in line with standards."
+    },
+    {
+      "term": "Confidentiality",
+      "definition": "Respecting the confidentiality of information obtained through professional and business relationships."
+    },
+    {
+      "term": "Professional behaviour",
+      "definition": "Complying with laws and regulations and avoiding conduct that discredits the profession."
+    },
+    {
+      "term": "Conceptual framework",
+      "definition": "Identify threats, evaluate them, and address those not at an acceptable level."
+    },
+    {
+      "term": "Safeguard",
+      "definition": "An action that effectively reduces a threat to an acceptable level."
+    },
+    {
+      "term": "Intimidation threat",
+      "definition": "The threat that an accountant is deterred from acting objectively by actual or perceived pressure."
+    },
+    {
+      "term": "Reasonable and informed third party",
+      "definition": "A test of whether a knowledgeable, objective person would conclude the principles are complied with."
+    },
+    {
+      "term": "NOCLAR",
+      "definition": "Non-compliance with laws and regulations, actual or suspected, which the Code requires accountants to respond to."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Five principles",
+      "content": "Integrity • Objectivity • Professional competence and due care • Confidentiality • Professional behaviour",
+      "when_to_use": "Every ethics question."
+    },
+    {
+      "name": "Five threats",
+      "content": "Self-interest • Self-review • Advocacy • Familiarity • Intimidation",
+      "when_to_use": "Identifying threats."
+    },
+    {
+      "name": "Conceptual framework",
+      "content": "Identify → Evaluate (acceptable level? third-party test) → Address (eliminate / safeguard / decline or end)",
+      "when_to_use": "Structuring answers."
+    },
+    {
+      "name": "Response to pressure or misconduct",
+      "content": "Discuss → escalate (superior, audit committee, TCWG) → internal procedures → consult (ICAP, legal) → document → consider disclosure to authority (NOCLAR) → resign as last resort",
+      "when_to_use": "Action questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Sara, a chartered accountant and finance manager, receives an expensive watch from a supplier just before she reviews the supplier's disputed invoices. Spot the issue, explain why it matters, and state what Sara should do.",
+      "solution_steps": [
+        "Issue: a valuable gift (inducement) from a supplier whose invoices Sara is about to review.",
+        "Why: it creates a self-interest threat (and possibly familiarity) to objectivity; a reasonable and informed third party would think her review could be influenced. The value and timing make the threat significant.",
+        "Action: decline the gift (or return it), inform her superior under company policy, and document the matter. If the supplier repeats such offers, consider whether the supplier is trying to improperly influence her and report it internally."
+      ],
+      "final_answer": "Self-interest threat to objectivity: Sara should refuse the gift, report it to her superior and record the matter.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Bilal, CFO of a listed company, tells the financial controller, Hina (a chartered accountant), to delay recording a Rs. 80 million legal provision until after the bank's covenant test at the year end. He says her bonus depends on the company meeting its targets. Spot the issues, explain them with reference to the Code and IFRS, and recommend actions.",
+      "solution_steps": [
+        "Issues: (i) pressure from a superior to omit a liability; (ii) a bonus tied to results.",
+        "Threats: intimidation (pressure from the CFO) and self-interest (her bonus). Both threaten objectivity and integrity.",
+        "Accounting: if the IAS 37 criteria are met at the reporting date (present obligation, probable outflow, reliable estimate), the provision must be recognised in the current year. Omitting it would make the statements materially misleading and could mislead the bank about covenant compliance.",
+        "Principles: integrity (association with misleading information); professional behaviour (breaching the Companies Act requirement for a true and fair view).",
+        "Actions: explain to Bilal what IAS 37 requires; refuse to omit the provision; escalate to the audit committee or board if he insists; follow internal whistle-blowing procedures; consult ICAP or a legal adviser; document all discussions; consider resigning if the matter is not resolved."
+      ],
+      "final_answer": "Intimidation and self-interest threats to integrity and objectivity. Hina must record the provision, escalate to those charged with governance if pressed, document the matter and resign only as a last resort.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Umair, chief accountant of a textile exporter, discovers that the company has under-declared sales to the tax authorities for two years using a second set of records. The managing director asks Umair to keep quiet, saying the company will 'regularise things next year', and reminds him that he signed a confidentiality agreement. Spot the issues, explain how the Code applies, and state Umair's course of action.",
+      "solution_steps": [
+        "Issue: suspected tax evasion, which is non-compliance with laws and regulations (NOCLAR) by the employer.",
+        "Threats: intimidation (MD's pressure) and self-interest (job security). Principles at risk: integrity, professional behaviour and, if he does nothing, objectivity.",
+        "Confidentiality does not justify concealing illegal acts: disclosure can be required by law or justified by professional duty, and confidentiality agreements cannot require an accountant to be associated with misleading or illegal information.",
+        "First step: obtain an understanding of the matter and gather facts. Then discuss it with the MD and, because the MD is involved, escalate to those charged with governance (the board or audit committee).",
+        "Consider whether management has taken appropriate action to correct the records, pay the tax due and disclose to the authorities.",
+        "If not, consider disclosure to the appropriate authority (taking legal advice about the law and protections), and whether to resign. Document each step.",
+        "Accounting link: any tax liability, penalties and interest must be assessed under IAS 12 and IAS 37 and reflected in the financial statements."
+      ],
+      "final_answer": "NOCLAR (tax evasion) creating intimidation and self-interest threats. Umair should understand the facts, escalate to those charged with governance, press for correction, consider reporting to the authorities with legal advice, document everything and resign if it is not resolved.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Naming a threat without explaining how the facts create it.",
+      "correct_way": "Link each threat and principle to the specific facts."
+    },
+    {
+      "mistake": "Recommending resignation as the first step.",
+      "correct_way": "Discuss, escalate and consult first; resignation is a last resort."
+    },
+    {
+      "mistake": "Treating confidentiality as absolute.",
+      "correct_way": "Disclosure may be required by law, permitted with authority, or justified by professional duty."
+    },
+    {
+      "mistake": "Confusing threats with principles.",
+      "correct_way": "Threats (self-interest, intimidation…) put principles (integrity, objectivity…) at risk."
+    },
+    {
+      "mistake": "Ignoring the accounting answer in an ethics scenario.",
+      "correct_way": "State the correct IFRS treatment as part of the response."
+    },
+    {
+      "mistake": "Choosing the wrong principle for lack of knowledge.",
+      "correct_way": "Lack of technical knowledge is a professional competence and due care issue."
+    }
+  ],
+  "exam_tips": [
+    "Use the structure: issue → threat → principle → how breached → correct accounting → actions.",
+    "For 'first action' MCQs, choose the option that addresses the issue internally first (discuss or escalate).",
+    "Learn the three grounds for disclosing confidential information.",
+    "Keep ethics answers short and factual; the topic is limited to 8 marks per attempt (T1)."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A purchase manager who is a chartered accountant lets a supplier pay for his family holiday and then renews the supplier's contract without obtaining other quotes. Which principle is mainly breached?",
+      "options": [
+        "Confidentiality",
+        "Objectivity",
+        "Professional competence and due care",
+        "Professional behaviour only"
+      ],
+      "answer": 1,
+      "explanation": "Letting a supplier's hospitality influence a business decision compromises objectivity.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A CFO threatens to dismiss an accountant unless profit is overstated. This is:",
+      "options": [
+        "A self-review threat",
+        "An advocacy threat",
+        "A familiarity threat",
+        "An intimidation threat"
+      ],
+      "answer": 3,
+      "explanation": "Actual or perceived pressure that deters objective action is an intimidation threat.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "An accountant backdates sales invoices so that revenue falls into the current year and a target is met. This mainly breaches:",
+      "options": [
+        "Integrity",
+        "Confidentiality",
+        "Professional competence only",
+        "No principle if the auditors do not notice"
+      ],
+      "answer": 0,
+      "explanation": "Knowingly producing misleading records breaches integrity.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The three steps of the conceptual framework are:",
+      "options": [
+        "Report, resign and review threats",
+        "Plan, perform and conclude the work",
+        "Identify, evaluate and address threats",
+        "Disclose, document and decline the work"
+      ],
+      "answer": 2,
+      "explanation": "The Code requires threats to be identified, evaluated and addressed.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An accountant discovers that her employer is evading tax. Her first course of action should be to:",
+      "options": [
+        "Report immediately to the tax authority without internal consultation",
+        "Resign at once from the company to avoid legal liability",
+        "Inform the local press regarding the corporate tax evasion",
+        "Obtain an understanding of the matter and raise it with appropriate management"
+      ],
+      "answer": 3,
+      "explanation": "The NOCLAR approach starts with understanding the matter and discussing it internally; external disclosure and resignation come later where necessary.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A financial controller finds that the CEO has inflated receivables in the draft accounts, and the CEO refuses to correct them. What should she do first?",
+      "options": [
+        "Raise the matter with the audit committee or the board",
+        "Resign without saying anything to the senior management team",
+        "Report the matter to the SECP straight away without internal discussion",
+        "Give the details to a newspaper regarding the financial inflation"
+      ],
+      "answer": 0,
+      "explanation": "Escalating within the organisation to those charged with governance comes before external action or resignation.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A CFO without knowledge of IFRS 15 insists on an incorrect revenue treatment. The principle most directly at risk is:",
+      "options": [
+        "Confidentiality concerning the revenue figures and customer transactions",
+        "Professional competence and due care regarding proper accounting standards",
+        "Professional behaviour regarding lawful conduct and business reputation",
+        "Objectivity regarding the personal independence of the executive team"
+      ],
+      "answer": 1,
+      "explanation": "Lack of the required knowledge threatens professional competence and due care (Spring 2022 examiners).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Disclosure of confidential information is appropriate when:",
+      "options": [
+        "A friend asks for it",
+        "It would help the accountant's next employer",
+        "It is required by law",
+        "The accountant has left the company"
+      ],
+      "answer": 2,
+      "explanation": "Disclosure required by law is one of the permitted grounds; the duty continues after leaving employment.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "An accountant faces a dilemma in which keeping information confidential seems to conflict with acting with integrity. Which approach is consistent with the Code?",
+      "options": [
+        "Follow whatever the most senior manager instructs regardless of accounting rules",
+        "Choose whichever action protects her bonus and career progression within the firm",
+        "Ignore the issue unless the Code names the exact situation word for word",
+        "Consider the facts, principles and alternatives, and consult appropriately"
+      ],
+      "answer": 3,
+      "explanation": "The Code's conflict resolution process weighs the facts, principles and options and allows consultation within the organisation, with ICAP or with legal advisers.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A financial controller reviews the impairment model she built last year, and also holds share options in the company. The threats are:",
+      "options": [
+        "Advocacy and familiarity",
+        "Self-review and self-interest",
+        "Intimidation only",
+        "No threats if she is careful"
+      ],
+      "answer": 1,
+      "explanation": "Reviewing her own work is a self-review threat; share options give a self-interest threat.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Which action is most likely to breach the Code's requirements on presenting information?",
+      "options": [
+        "Disclosing a contingent liability clearly within the annual report notes",
+        "Using the mid-point of a reasonable range for a subjective estimate",
+        "Classifying an owner-occupied building as investment property to meet a covenant",
+        "Correcting a prior-period error in accordance with standard requirements"
+      ],
+      "answer": 2,
+      "explanation": "Misusing a classification to influence a contractual outcome makes information misleading, breaching integrity.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A gift of trivial value is offered by a long-standing customer at a festival, with no decision pending. The best evaluation is:",
+      "options": [
+        "The threat is likely at an acceptable level, so the gift may be accepted in line with company policy",
+        "The threat is always severe and absolute, so it must be refused in all cases without exception",
+        "The threat represents an unacceptable intimidation risk, so it must be reported to the legal team",
+        "The threat mandates immediate disclosure, so it must be reported directly to the external regulator"
+      ],
+      "answer": 0,
+      "explanation": "Trivial and inconsequential inducements with no intent to influence usually create threats at an acceptable level.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "List and briefly explain the five fundamental principles of the ICAP Code of Ethics.",
+      "model_answer": "1. **Integrity:** be straightforward and honest; do not knowingly be associated with false or misleading information.\n2. **Objectivity:** do not let bias, conflicts of interest or undue influence override judgement.\n3. **Professional competence and due care:** maintain knowledge and skill and act diligently under applicable standards.\n4. **Confidentiality:** do not disclose or use information obtained at work without proper authority, unless there is a legal or professional right or duty.\n5. **Professional behaviour:** comply with laws and regulations and avoid actions that discredit the profession.",
+      "marking_points": [
+        {
+          "point": "Integrity",
+          "marks": 1
+        },
+        {
+          "point": "Objectivity",
+          "marks": 1
+        },
+        {
+          "point": "Competence and due care",
+          "marks": 1
+        },
+        {
+          "point": "Confidentiality",
+          "marks": 1
+        },
+        {
+          "point": "Professional behaviour",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Zara, a chartered accountant, is the accounts manager of a listed company. The CEO has asked her to classify a factory building used by the company as investment property measured at fair value, so that the bank's interest-cover covenant is met. The CEO hinted that her promotion depends on 'team players'.\nIdentify the threats, explain how the CEO's request affects the fundamental principles, and state what Zara should do.",
+      "model_answer": "1. **Intimidation threat:** the hint about promotion is pressure on Zara to comply.\n2. **Self-interest threat:** her own promotion depends on going along with the request.\n3. **Accounting:** a building used by the company is owner-occupied PPE (IAS 16), not investment property; reclassifying it removes depreciation and may add fair value gains, overstating profit and interest cover.\n4. **Integrity and professional behaviour:** complying would associate her with misleading statements and breach the true and fair view requirement.\n5. **Objectivity:** her judgement would be overridden by the CEO's influence.\n6. **Actions:** explain the IFRS requirement to the CEO and refuse; escalate to the audit committee or board; consult ICAP if needed; document the discussion; resign only as a last resort.",
+      "marking_points": [
+        {
+          "point": "Intimidation",
+          "marks": 1
+        },
+        {
+          "point": "Self-interest",
+          "marks": 1
+        },
+        {
+          "point": "Correct accounting",
+          "marks": 1
+        },
+        {
+          "point": "Integrity / behaviour",
+          "marks": 1
+        },
+        {
+          "point": "Objectivity",
+          "marks": 1
+        },
+        {
+          "point": "Actions",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Faisal, financial controller of a food company, finds evidence that the company has been releasing untreated waste into a river, in breach of environmental law. The managing director asks Faisal not to tell anyone, as fines could be large, and to omit any mention of the matter from the financial statements.\nExplain Faisal's responsibilities under the Code, including the accounting consequences.",
+      "model_answer": "1. The matter is **NOCLAR**; Faisal must respond and cannot ignore it.\n2. He should first obtain an **understanding** of the facts, the laws involved and the possible consequences.\n3. As the MD is involved, he should raise it with **those charged with governance** (board or audit committee), not only with the MD.\n4. He should consider whether management takes appropriate action to stop the breach, remedy it and disclose it to authorities.\n5. **Confidentiality** does not prevent disclosure where required by law or justified in the public interest; he should consider reporting to the appropriate authority, with legal advice, and consider resigning if it is not resolved.\n6. **Accounting:** fines and clean-up costs must be assessed under **IAS 37**: a provision if there is a present obligation, a probable outflow and a reliable estimate; otherwise disclosure of a contingent liability, unless remote.\n7. Omitting the matter would breach **integrity** (misleading statements); he must document every step.",
+      "marking_points": [
+        {
+          "point": "NOCLAR identified",
+          "marks": 1
+        },
+        {
+          "point": "Understand facts",
+          "marks": 1
+        },
+        {
+          "point": "Escalate to TCWG",
+          "marks": 1
+        },
+        {
+          "point": "Management action considered",
+          "marks": 1
+        },
+        {
+          "point": "Disclosure/resignation",
+          "marks": 1
+        },
+        {
+          "point": "IAS 37 consequences",
+          "marks": 1
+        },
+        {
+          "point": "Integrity and documentation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What are the five fundamental principles?",
+    "What's the difference between a threat and a principle?",
+    "What should I do if my boss pressures me to change figures?",
+    "When can I disclose confidential information?",
+    "What is NOCLAR?",
+    "Can I accept gifts from suppliers?",
+    "Which principle is breached if I don't know the accounting standard?",
+    "Is resignation the first thing I should do?",
+    "How should I structure a written ethics answer?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: what to do when compliance with one fundamental principle conflicts with another (consult others)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: next step when management refuses to correct materially misleading financial statements (escalate to higher management or TCWG)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: situation that breaches objectivity",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: situations in which a chartered accountant should refrain from disclosing information",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: the first safeguard to address a threat for an accountant",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: a term defined in ICAP's Code of Ethics",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: first course of action when an employer engages in tax evasion",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: example of a violation of integrity",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: finance manager preparing employee payroll information (ethics)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: situations creating threats to compliance with the Code",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: CFO's request for a quarterly covenant compliance report to the bank (ethics)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements on acceptance of a significant gift and threats",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: ethical issue arising while negotiating an acquisition",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Threats, safeguards and breaches of principles when a CFO wants a building classified as investment property to meet a bank covenant; 46% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: situations that might create a self-interest threat",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements on threats",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: director aware of profit in draft financial statements (confidentiality and use of information)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q2",
+      "marks": 9,
+      "what_was_tested": "Part (b) (2 marks): how a CFO breached the fundamental principles (professional competence and due care) and should respond, after part (a) on IFRS 15; 10% pass for the whole question",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Part (b): threats, safeguards and how a CFO breached the fundamental principles",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Code of Ethics for Chartered Accountants (Revised 2024), adopted by ICAP Council in July 2024, effective 1 January 2026",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/aseb/ethics/code-of-ethics-for-chartered-accountants-revised-2024",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The full text of the ICAP Code of Ethics (Revised 2024) was not opened; content follows the structure of the IESBA International Code on which ICAP states the Code is based. Section numbers are not given, except the reference to Section 120 ('inquiring mind') taken from ICAP's FAQ document title seen in search results.",
+    "ICAP's Council approved new clauses in Section 370 of the Code effective 1 July 2026 (reported on ICAP's ethics page); their content was not checked and they relate to practising members.",
+    "Spring 2022 Q2 marks: 9 in total (7 for IFRS 15, 2 for ethics); the 10% pass rate is for the whole question.",
+    "Spring 2020 Q3(b): marks are null because the paper was not on ICAP's past-paper page.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

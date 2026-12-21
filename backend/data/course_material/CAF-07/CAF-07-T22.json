@@ -1,0 +1,571 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T22",
+  "order": 22,
+  "section": "D",
+  "title": "Measuring sustainability: ESG factors, indicators and reporting",
+  "standards": [
+    "Syllabus D.3"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "D.3 (P1/T1): Understand measures of sustainability and examine the role of environmental, social and governance (ESG) factors in measuring corporate sustainability"
+  ],
+  "summary": "This chapter covers measuring corporate sustainability: ESG factors and classification, environmental, social and governance KPIs including intensity metrics, sustainability reporting and its internal and external benefits, greenwashing and its warning signs, reporting frameworks and governance, and exam technique.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "ESG factors in measuring corporate sustainability",
+      "content": "**ESG** – **Environmental, Social and Governance** – is the framework investors, lenders and other stakeholders use to assess how sustainably a company operates and how well it manages related risks and opportunities.\n\n| Pillar | Typical factors |\n|---|---|\n| **Environmental (E)** | Greenhouse gas emissions, energy use, water use and effluent, waste and recycling, pollution, biodiversity, climate risk exposure, environmental compliance |\n| **Social (S)** | Labour standards and wages, health and safety, human rights in the supply chain, diversity and inclusion, training, customer welfare and product safety, community relations |\n| **Governance (G)** | Board composition and independence, executive pay structure, ethics and anti-corruption, shareholder rights, internal control and audit, transparency of reporting, oversight of sustainability |\n\n**Role of ESG in measuring sustainability**\n\n- Provides **structured categories** for identifying material issues.\n- Enables **comparison** between companies and over time using metrics.\n- Supports **investment decisions** (ESG ratings, screening, green bonds).\n- Highlights **risks** not visible in financial statements.\n\n**Classifying scenario matters (Spring 2026 lesson).** Students listed sustainability matters without attributing each to E, S or G, and earned no marks for that part. For example:\n\n- Biodegradable packaging; reduced head-office electricity; tree-planting sponsorship → **E (positive)**.\n- Suppliers discharging untreated dye → **E (negative)**.\n- Suppliers paying below minimum wage → **S (negative)**.\n- No independent supplier audits; bonuses linked only to revenue and profit; reporting not under any recognised framework → **G (negative)**.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Measures and indicators of sustainability",
+      "content": "Sustainability is measured through **key performance indicators (KPIs)**, which may be absolute or intensity-based (per unit of output or revenue).\n\n**Environmental KPIs**\n\n- Scope 1 and 2 greenhouse gas emissions (tonnes CO2e); emissions per tonne of product.\n- Energy consumption and share of renewable energy.\n- Water withdrawn, recycled and treated.\n- Waste generated and percentage recycled.\n- Number of environmental incidents or fines.\n\n**Social KPIs**\n\n- Lost-time injury frequency rate.\n- Percentage of workers paid at least the legal minimum wage.\n- Training hours per employee; staff turnover.\n- Female representation in workforce and management.\n- Percentage of suppliers audited for labour standards.\n- Customer complaints and product recalls.\n\n**Governance KPIs**\n\n- Percentage of independent directors; existence of a sustainability committee.\n- Ratio of executive pay linked to ESG targets.\n- Number of ethics or corruption incidents; whistleblowing cases resolved.\n- External assurance obtained on sustainability information.\n\n**Positive and negative indicators** (Autumn 2026 Q4(b)) – each pillar needs **two distinct** positive and two distinct negative examples; examiners noted students repeating the same idea (for example solar and wind energy as separate indicators of renewable energy use).\n\n**Example (own figures).** A mill's emissions fall from 50,000 to 45,000 tonnes CO2e while output rises from 100,000 to 110,000 tonnes. Intensity falls from 0.50 to 0.41 tonnes CO2e per tonne – an 18% improvement – even though absolute emissions fell only 10%.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Sustainability reporting: meaning and benefits",
+      "content": "**Sustainability reporting** is the **disclosure** by an organisation of information about its environmental, social and governance performance, impacts, risks and opportunities, usually under a recognised framework (for example GRI, IFRS S1 and S2).\n\nAutumn 2026 examiners noted that students **defined sustainability instead of sustainability reporting** and therefore gave benefits of sustainability rather than of reporting.\n\n**Internal benefits** (to the organisation itself)\n\n- **Better management information** – collecting data highlights inefficiencies and risks (energy waste, safety hazards).\n- **Improved decision-making and target setting** – measurable KPIs support strategy.\n- **Stronger governance and accountability** – clear responsibilities for sustainability performance.\n- **Employee engagement** – staff motivated by transparent commitments.\n- **Risk identification** – early recognition of ESG risks.\n\n**External benefits** (relating to stakeholders)\n\n- **Investor confidence and access to capital** – ESG investors require disclosures.\n- **Customer and buyer trust** – evidence for export buyers' supplier requirements.\n- **Reputation and brand value** – credibility with the public and media.\n- **Regulatory compliance** with disclosure requirements.\n- **Stakeholder engagement and licence to operate** with communities.\n\nAutumn 2026 examiners noted students mixing internal and external benefits – for example, shareholders and customers valuing the company is an **external** benefit.\n\n**Characteristics of good sustainability reports:** balanced (positive and negative), comparable, accurate, timely, clear, reliable (ideally externally assured), and focused on material issues.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Greenwashing",
+      "content": "**Greenwashing** is presenting a **misleading impression** of an organisation's environmental or sustainability performance – overstating positives, hiding negatives or making unverifiable claims.\n\n**Warning signs**\n\n- **Vague or absolute claims** ('100% sustainable', 'eco-friendly') without evidence.\n- **Selective disclosure** – highlighting minor initiatives while ignoring major impacts (for example head-office energy savings while most production is outsourced to polluting suppliers).\n- **Irrelevant claims** – sponsoring campaigns unrelated to the company's main impacts.\n- **No recognised framework or external assurance** for reporting.\n- **Supply chain blind spots** – relying on self-declarations rather than audits.\n- **Incentives contradict claims** – executive pay linked only to revenue and profit.\n\n**Spring 2026 Q2(b).** A textile brand claimed to be '100% Sustainable' based on its own facilities' compliance and environmental sponsorships, while 70% of garments came from suppliers polluting rivers and underpaying workers. Students correctly concluded greenwashing but justified it **only on environmental grounds**; examiners expected **social** (wages) and **governance** (no audits, bonus structure, no framework) failures as well.\n\n**Old Spring 2025 Q3** applied the AAA ethical model to a palm oil producer's sustainability claims, linking greenwashing with ethics (T07).\n\n**Consequences:** reputational damage, loss of customers and investors, regulatory action for misleading claims, loss of export contracts.\n\n**Avoiding greenwashing:** base claims on evidence, cover the full value chain, use recognised frameworks, obtain assurance, report negatives as well as positives, and set measurable targets.",
+      "source_ids": [
+        "R1",
+        "R5",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Reporting frameworks and the role of governance",
+      "content": "**Frameworks** improve the credibility and comparability of sustainability information:\n\n- **GRI Standards** – impact-focused reporting for all stakeholders; topic standards (emissions, water, labour practices).\n- **IFRS S1 and IFRS S2** (ISSB) – disclosures of sustainability- and climate-related risks and opportunities that affect enterprise value, organised around **governance, strategy, risk management, and metrics and targets**.\n- **TCFD** – climate-related disclosure recommendations with the same four pillars.\n- **Integrated Reporting** – how the organisation creates value using financial, manufactured, intellectual, human, social and natural capitals.\n- **UN SDGs** – mapping contributions to global goals.\n\n**Governance as the foundation**\n\nGood ESG performance depends on governance:\n\n- **Board oversight** of sustainability (committee, regular reporting).\n- **Clear accountability** – senior executives responsible for targets.\n- **Incentives** – part of executive pay linked to ESG KPIs.\n- **Internal controls** over sustainability data.\n- **External assurance** of reports.\n- **Ethics and whistleblowing** mechanisms.\n\n**Recommended actions to align with a recognised framework (Spring 2026 Q2(c))**\n\n1. Conduct a materiality assessment covering the supply chain.\n2. Replace supplier self-declarations with independent audits and corrective plans.\n3. Link executive bonuses to environmental and social targets.\n4. Prepare reports under GRI or IFRS S1/S2, disclosing both achievements and problems.\n5. Obtain independent assurance.\n6. Drop unsupported '100%' claims until evidence exists.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Answering ESG and reporting questions",
+      "content": "**Typical CAF 7 requirements (2026)**\n\n- Classify sustainability matters under the ESG framework (4 marks).\n- Discuss whether a claim is justified or greenwashing (4 marks).\n- Explain importance and recommend actions to align with a framework (3 marks).\n- Define sustainability reporting with internal and external benefits (4 marks).\n- Discuss the three ESG pillars with positive and negative indicators (6 marks).\n\n**Technique**\n\n1. **Read the exact term** asked (sustainability vs sustainability reporting; ESG vs three pillars).\n2. **Use a table** for classification: matter → pillar → positive/negative → brief reason.\n3. **Evaluate claims across E, S and G**, not just E.\n4. **Separate internal and external** benefits clearly.\n5. **Give distinct indicators** – different aspects, not variants.\n6. **Recommend actions** that are specific and framework-linked.\n\n**Worked classification table (own scenario: a beverage company)**\n\n| Matter | Pillar | +/− | Reason |\n|---|---|---|---|\n| Recycled-plastic bottles introduced | E | + | Reduces virgin plastic and waste |\n| Groundwater extraction rising in a water-stressed area | E | − | Depletes local resources |\n| Free health clinics for workers' families | S | + | Community and employee wellbeing |\n| Contract workers without social security | S | − | Weak labour practices |\n| Independent sustainability committee of the board | G | + | Oversight and accountability |\n| Sustainability report without assurance or framework | G | − | Low credibility |\n\nThis structure earns marks quickly and avoids the classification errors examiners reported.",
+      "source_ids": [
+        "R1",
+        "R5",
+        "R7"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ESG",
+      "definition": "Environmental, Social and Governance factors used to assess sustainability."
+    },
+    {
+      "term": "Sustainability reporting",
+      "definition": "Disclosure of ESG performance, impacts, risks and opportunities."
+    },
+    {
+      "term": "Greenwashing",
+      "definition": "Misleading presentation of sustainability performance."
+    },
+    {
+      "term": "Intensity metric",
+      "definition": "Sustainability measure per unit of output or revenue."
+    },
+    {
+      "term": "Scope 1 and 2 emissions",
+      "definition": "Direct emissions and emissions from purchased energy."
+    },
+    {
+      "term": "External assurance",
+      "definition": "Independent verification of sustainability information."
+    },
+    {
+      "term": "Materiality assessment",
+      "definition": "Identifying the most significant ESG issues."
+    },
+    {
+      "term": "IFRS S1 and S2",
+      "definition": "ISSB standards on general sustainability and climate-related disclosures."
+    },
+    {
+      "term": "Governance",
+      "definition": "How an organisation is directed, controlled and held accountable."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Emission intensity",
+      "content": "Total emissions ÷ output (or revenue)",
+      "when_to_use": "Comparing performance."
+    },
+    {
+      "name": "Percentage change",
+      "content": "(New − old) ÷ old × 100",
+      "when_to_use": "KPI trends."
+    },
+    {
+      "name": "ESG classification table",
+      "content": "Matter → pillar → positive/negative → reason",
+      "when_to_use": "Classification questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify under ESG: (a) installing solar panels; (b) child labour found at a supplier; (c) board with no independent directors; (d) employee scholarship programme.",
+      "solution_steps": [
+        "(a) Environmental – positive.",
+        "(b) Social – negative.",
+        "(c) Governance – negative.",
+        "(d) Social – positive."
+      ],
+      "final_answer": "(a) E+; (b) S−; (c) G−; (d) S+.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Water use fell from 2.5 million m³ to 2.2 million m³ while production rose from 50,000 to 55,000 tonnes. Compute water intensity for each year and the improvement.",
+      "solution_steps": [
+        "Year 1 intensity = 2,500,000 ÷ 50,000 = 50 m³ per tonne.",
+        "Year 2 intensity = 2,200,000 ÷ 55,000 = 40 m³ per tonne.",
+        "Improvement = (50 − 40) ÷ 50 × 100 = 20%."
+      ],
+      "final_answer": "Intensity improved from 50 to 40 m³ per tonne (20%).",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A food company advertises itself as 'carbon neutral'. It buys low-cost offsets of uncertain quality, has not measured supply chain emissions, and its CEO's bonus depends only on sales growth. Assess the claim.",
+      "solution_steps": [
+        "Environmental: offsets of uncertain quality and unmeasured supply chain emissions mean the claim is unsupported.",
+        "Governance: no external assurance or recognised framework; incentives focused only on sales contradict sustainability goals.",
+        "Social/stakeholder: consumers may be misled, creating reputational and regulatory risk.",
+        "Conclusion: likely greenwashing; the company should measure full emissions, use verified offsets only after reductions, report under a recognised framework with assurance and link pay to emission targets."
+      ],
+      "final_answer": "The claim is likely greenwashing; corrective actions recommended.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Listing matters without assigning E, S or G.",
+      "correct_way": "Classify each matter under a pillar."
+    },
+    {
+      "mistake": "Justifying greenwashing only with environmental points.",
+      "correct_way": "Include social and governance failures."
+    },
+    {
+      "mistake": "Defining sustainability instead of sustainability reporting.",
+      "correct_way": "Define reporting as disclosure under a framework."
+    },
+    {
+      "mistake": "Mixing internal and external benefits.",
+      "correct_way": "Internal benefits accrue inside the organisation; external benefits relate to stakeholders."
+    },
+    {
+      "mistake": "Repeating similar indicators.",
+      "correct_way": "Use distinct aspects within each pillar."
+    },
+    {
+      "mistake": "Giving vague recommendations.",
+      "correct_way": "Recommend audits, framework reporting, assurance, incentives and targets."
+    }
+  ],
+  "exam_tips": [
+    "Use classification tables for ESG questions.",
+    "Check every claim against evidence across the value chain.",
+    "Use intensity metrics when output changes.",
+    "Link governance to credibility of reporting."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Board independence is classified under:",
+      "options": [
+        "Governance",
+        "Environmental",
+        "Social",
+        "Economic only"
+      ],
+      "answer": 0,
+      "explanation": "G.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Misleading claims of being '100% sustainable' without evidence are:",
+      "options": [
+        "Integrated reporting",
+        "Greenwashing",
+        "Materiality assessment",
+        "External assurance"
+      ],
+      "answer": 1,
+      "explanation": "Definition.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Suppliers paying below minimum wage is an ESG issue under:",
+      "options": [
+        "Environmental",
+        "Governance",
+        "Social",
+        "Economic"
+      ],
+      "answer": 2,
+      "explanation": "S.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Sustainability reporting is best defined as:",
+      "options": [
+        "Meeting future needs",
+        "Recycling waste",
+        "Planting trees",
+        "Disclosing ESG performance and impacts"
+      ],
+      "answer": 3,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which is an internal benefit of sustainability reporting?",
+      "options": [
+        "Better management information",
+        "Investor confidence",
+        "Customer trust",
+        "Regulatory approval"
+      ],
+      "answer": 0,
+      "explanation": "Internal.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Shareholders valuing the company more highly is a benefit that is:",
+      "options": [
+        "Internal",
+        "External",
+        "Environmental",
+        "Irrelevant"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Highlighting head-office energy savings while ignoring polluting suppliers is:",
+      "options": [
+        "Integrated thinking",
+        "Assurance",
+        "Selective disclosure",
+        "Materiality"
+      ],
+      "answer": 2,
+      "explanation": "Greenwashing sign.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Emissions 60,000 t on output 120,000 t give an intensity of:",
+      "options": [
+        "2.0 t per t",
+        "0.2 t per t",
+        "5.0 t per t",
+        "0.5 t per t"
+      ],
+      "answer": 3,
+      "explanation": "60/120.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "IFRS S2 focuses on:",
+      "options": [
+        "Climate-related disclosures",
+        "Tax reporting",
+        "Revenue recognition",
+        "Lease accounting"
+      ],
+      "answer": 0,
+      "explanation": "ISSB.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Which pair gives two distinct social indicators?",
+      "options": [
+        "Safety training and safety posters",
+        "Injury rate and training hours",
+        "Two safety drills per year",
+        "Helmets and safety shoes"
+      ],
+      "answer": 1,
+      "explanation": "Distinct.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A strong governance measure to improve report credibility is:",
+      "options": [
+        "Removing negative data",
+        "Using vague claims",
+        "Obtaining external assurance",
+        "Linking pay only to sales"
+      ],
+      "answer": 2,
+      "explanation": "Assurance.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "No independent supplier audits and profit-only bonuses indicate weaknesses under:",
+      "options": [
+        "Environmental only",
+        "Social only",
+        "Economic only",
+        "Governance"
+      ],
+      "answer": 3,
+      "explanation": "Spring 2026 theme.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Define sustainability reporting and explain two internal and two external benefits.",
+      "model_answer": "1. Definition: disclosure of ESG performance, impacts, risks and opportunities, usually under a recognised framework.\n2. Internal benefits: better management information; improved target setting and accountability.\n3. External benefits: investor confidence and access to capital; customer and buyer trust.\n4. Benefits must be clearly separated into internal and external.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Internal",
+          "marks": 1
+        },
+        {
+          "point": "External",
+          "marks": 1
+        },
+        {
+          "point": "Separation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Discuss the three ESG pillars and give one positive and one negative indicator for each.",
+      "model_answer": "1. Environmental: impact on nature; positive – share of renewable energy.\n2. Environmental negative – untreated effluent discharges.\n3. Social: impact on people; positive – training hours; negative – injury rate rising.\n4. Social indicators must be distinct aspects.\n5. Governance: direction and control; positive – independent sustainability committee.\n6. Governance negative – no external assurance of reports.",
+      "marking_points": [
+        {
+          "point": "E +",
+          "marks": 1
+        },
+        {
+          "point": "E −",
+          "marks": 1
+        },
+        {
+          "point": "S",
+          "marks": 1
+        },
+        {
+          "point": "Distinct",
+          "marks": 1
+        },
+        {
+          "point": "G +",
+          "marks": 1
+        },
+        {
+          "point": "G −",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 4,
+      "difficulty": "hard",
+      "question": "A garment brand calls itself '100% sustainable' while most production is outsourced to unaudited suppliers polluting rivers and underpaying workers. Discuss whether this is greenwashing.",
+      "model_answer": "1. Environmental: supplier pollution contradicts the claim.\n2. Social: underpayment of workers breaches labour standards.\n3. Governance: reliance on self-declarations and lack of framework reporting show weak oversight.\n4. Conclusion: the claim is unjustified and amounts to greenwashing.",
+      "marking_points": [
+        {
+          "point": "Environmental",
+          "marks": 1
+        },
+        {
+          "point": "Social",
+          "marks": 1
+        },
+        {
+          "point": "Governance",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What are Scope 1, 2 and 3 emissions?",
+    "Is ESG the same as sustainability?",
+    "Which framework should a Pakistani company use?",
+    "How is greenwashing different from honest optimism?",
+    "Do sustainability reports need audit?",
+    "What is an intensity metric?",
+    "Can governance indicators be positive and negative?",
+    "How do investors use ESG ratings?",
+    "What should a company do after being accused of greenwashing?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(a)",
+      "marks": 4,
+      "what_was_tested": "Define sustainability reporting; two internal and two external benefits (Q4 pass rate 81%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(b)",
+      "marks": 6,
+      "what_was_tested": "ESG pillars with two positive and two negative indicators each (Q4 pass rate 81%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2(a)",
+      "marks": 4,
+      "what_was_tested": "Classify sustainability matters under the ESG framework (Q2 pass rate 31%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2(b)",
+      "marks": 4,
+      "what_was_tested": "Whether a '100% sustainable' claim is justified or greenwashing (Q2 pass rate 31%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2(c)",
+      "marks": 3,
+      "what_was_tested": "Importance of sustainability and actions to align with a recognised framework (Q2 pass rate 31%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q3",
+      "marks": 10,
+      "what_was_tested": "AAA model applied to a palm oil producer's sustainability claims (Q3 pass rate 39%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Framework descriptions are general summaries; GRI, ISSB and TCFD documents were not opened.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

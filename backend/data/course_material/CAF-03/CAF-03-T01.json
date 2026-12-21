@@ -1,0 +1,544 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T01",
+  "order": 1,
+  "section": "A",
+  "title": "Types, sources and collection of data",
+  "standards": [
+    "Syllabus A.1"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "A.1 (P1/T1): Identify different types of data, their sources, and collection of data"
+  ],
+  "summary": "This chapter covers data and information, qualitative (nominal, ordinal) and quantitative (discrete, continuous) data, structured, semi-structured and unstructured data, internal and external and primary and secondary sources, collection methods, key considerations and ethical principles in data collection.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Data, information and why classification matters",
+      "content": "The syllabus asks students to **identify different types of data, their sources, and collection of data** (A.1). This is the starting point for the whole of section A: governance, analytics, Big Data and databases all depend on knowing what kind of data an organisation holds.\n\n**Data and information**\n\n- **Data** are raw facts: numbers, text, images, readings or clicks recorded without context.\n- **Information** is data that has been processed, organised and given meaning so that it is useful for a decision.\n- **Knowledge** is information combined with experience and judgment.\n\n**Example.** A sensor records \"38.4\" every minute: that is data. A report showing that a machine's average temperature rose 12% this week and is above the safe limit is information. The engineer's decision to schedule maintenance uses knowledge.\n\n**Why the type of data matters**\n\n1. It decides which **statistical methods** are valid (for example, an average makes sense for weights but not for colour codes).\n2. It decides which **storage and database** design is suitable (tables for structured data, document or object stores for others).\n3. It affects **security and privacy** treatment (personal or sensitive data needs stronger controls).\n4. It affects **data quality checks** (range checks for numbers, list checks for categories).\n\nData are usually classified in two ways: by **measurement** (qualitative or quantitative) and by **structure** (structured, semi-structured or unstructured).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Qualitative data: nominal and ordinal",
+      "content": "**Qualitative (categorical) data** describe qualities or categories rather than amounts.\n\n**Nominal data**\n\n- Categories with **no natural order**.\n- Examples: gender, city, product colour, payment method, blood group.\n- Valid analysis: counts, percentages, mode. Arithmetic such as averages is meaningless.\n\n**Ordinal data**\n\n- Categories with a **meaningful order**, but the **gaps between them are not equal or measurable**.\n- Examples: customer satisfaction ratings (Excellent, Good, Average, Poor), credit ratings (AAA, AA, A), education levels, survey scales of 1 to 5.\n- Valid analysis: counts, percentages, mode, median and ranking. Averages are sometimes calculated in practice, but strictly the intervals are not equal.\n\n**Applying the distinction**\n\n| Item | Type | Reason |\n|---|---|---|\n| Branch where a sale was made | Nominal | Branch names have no order |\n| Employee performance grade A to E | Ordinal | Grades are ranked |\n| Shirt size S, M, L, XL | Ordinal | Sizes are ranked |\n| Supplier's country | Nominal | No ranking |\n\n**A common trap.** If a manager later converts survey answers into **percentages per category**, the percentages are quantitative summaries, but the **original responses** remain ordinal. Classify the data in the form in which they were collected.\n\n**Spring 2026 Q1(i)** (1 mark) asked how customer ratings of Excellent, Good, Average or Poor should be classified.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Quantitative data: discrete and continuous",
+      "content": "**Quantitative (numerical) data** are measured or counted amounts.\n\n**Discrete data**\n\n- Take **separate, countable values**, usually whole numbers.\n- Examples: number of employees, units sold, transactions per day, customer complaints, defects per batch.\n- Values between the counts are impossible (a branch cannot have 12.5 customers in a queue).\n\n**Continuous data**\n\n- Can take **any value within a range**, limited only by the precision of measurement.\n- Examples: weight, length, temperature, time taken, fuel consumption.\n- Recording \"to the nearest 0.01 gram\" does not make weight discrete; rounding is a limit of the instrument, not of the quantity.\n\n**Interval and ratio scales** (useful extension)\n\n- **Interval** data have equal intervals but no true zero (temperature in Celsius).\n- **Ratio** data have equal intervals and a true zero (sales revenue, weight), so ratios such as \"twice as heavy\" make sense.\n\n**Applying the distinction**\n\n| Item | Type |\n|---|---|\n| Number of invoices issued in a month | Discrete |\n| Delivery time in hours and minutes | Continuous |\n| Monthly sales in rupees | Usually treated as continuous (ratio) |\n| Number of cars in a car park | Discrete |\n\n**Autumn 2026 Q1(i)** (1 mark) asked how the weight of each ring, recorded to the nearest 0.01 gram, should be classified.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Structured, semi-structured and unstructured data",
+      "content": "Data are also classified by **structure**, which matters for storage and analysis.\n\n**Structured data**\n\n- Follow a **fixed format** of rows and columns with defined data types.\n- Stored in relational databases and spreadsheets; easy to query with SQL.\n- Examples: sales invoices, payroll records, production records from an ERP system.\n\n**Semi-structured data**\n\n- Do **not follow a rigid table format**, but contain **tags, markers or keys** that give some organisation.\n- Easier to process than unstructured data; often exchanged between systems.\n- Examples: **JSON** and **XML** files, emails' header fields, web server logs, electronic purchase orders sent in JSON.\n\n**Unstructured data**\n\n- Have **no predefined model or organisation**.\n- Need techniques such as text mining, natural language processing or image recognition to analyse.\n- Examples: free-text emails and complaints, social media posts, images, audio and video recordings, scanned documents.\n\n**Estimates often quoted** suggest most new data in organisations is unstructured, which is why Big Data tools have grown (chapter 5).\n\n**Autumn 2026 Q2(b)** (4 marks, 44% pass for Q2): students had to classify production records and invoices (structured), purchase orders in JSON (semi-structured) and complaint emails describing adverse drug reactions (unstructured). The examiners noted that many did not classify the JSON orders as **semi-structured**, or explain that such data contain **tags or markers** that give partial organisation.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Sources of data",
+      "content": "**Internal sources** are generated within the organisation:\n\n- transaction systems (sales, purchases, payroll, inventory);\n- ERP and accounting records;\n- production and machine logs, sensors on equipment;\n- HR records, emails and internal reports;\n- website and app usage logs.\n\n**External sources** come from outside:\n\n- customers (surveys, reviews, social media);\n- suppliers and distributors (electronic orders, catalogues);\n- government and regulators (statistics, tax data);\n- market research agencies and data brokers;\n- open data portals, news, weather and financial market feeds.\n\n**Primary and secondary data**\n\n| Primary data | Secondary data |\n|---|---|\n| Collected first-hand for a specific purpose | Collected by someone else for another purpose |\n| Surveys, interviews, observation, experiments, sensors | Published reports, government statistics, purchased datasets |\n| More relevant and controlled but costly and slow | Cheaper and quicker but may be outdated, biased or not fit for purpose |\n\n**Example.** A supermarket chain uses its point-of-sale data (internal, primary), loyalty card surveys (primary), and national inflation statistics (external, secondary) to plan pricing.\n\n**Evaluating a source.** Consider **accuracy, completeness, timeliness, relevance, reliability of the provider, cost and legal right to use** the data.\n\n**Metadata.** Whatever the source, organisations should record metadata (data about data) such as the origin, date collected, owner, format and permitted uses. Metadata makes it possible to trace a figure in a report back to its source and to judge whether it can be trusted.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Methods of data collection",
+      "content": "**Common collection methods**\n\n1. **Surveys and questionnaires** (online forms, after-purchase surveys).\n2. **Interviews and focus groups** for detailed qualitative insight.\n3. **Observation** of behaviour or processes.\n4. **Transaction recording** by business systems.\n5. **Sensors and IoT devices** recording readings automatically.\n6. **Web scraping and APIs** to obtain data from websites and other systems.\n7. **Log files** from servers, applications and networks.\n8. **Social media monitoring** and customer feedback platforms.\n\n**Key considerations when collecting data**\n\n- **Purpose and relevance:** collect only data needed for a defined purpose.\n- **Data quality:** accuracy, completeness, consistency and timeliness at the point of capture (validation checks, mandatory fields).\n- **Sampling and representativeness:** avoid bias in who or what is measured.\n- **Cost and feasibility.**\n- **Security** during collection and transfer.\n- **Legal and regulatory compliance**, including consent.\n\n**Ethical principles**\n\n- **Privacy:** respect individuals' personal information.\n- **Transparency:** tell people what is collected and why.\n- **Informed consent:** obtain agreement freely.\n- **Purpose limitation and data minimisation.**\n- **Fairness and accountability.**\n\n**Spring 2026 Q3(c)** (4 marks, 64% pass for Q3): two key considerations in data collection and two ethical principles. Examiners noted vague and repetitive answers, and that **privacy** and **transparency** were ignored.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Data",
+      "definition": "Raw facts recorded without context."
+    },
+    {
+      "term": "Information",
+      "definition": "Data processed and organised to be useful for decisions."
+    },
+    {
+      "term": "Nominal data",
+      "definition": "Categories with no natural order."
+    },
+    {
+      "term": "Ordinal data",
+      "definition": "Categories with a meaningful order but unequal intervals."
+    },
+    {
+      "term": "Discrete data",
+      "definition": "Countable values, usually whole numbers."
+    },
+    {
+      "term": "Continuous data",
+      "definition": "Values that can fall anywhere within a range."
+    },
+    {
+      "term": "Structured data",
+      "definition": "Data in a fixed row-and-column format."
+    },
+    {
+      "term": "Semi-structured data",
+      "definition": "Data without a rigid table format but with tags or markers, such as JSON."
+    },
+    {
+      "term": "Unstructured data",
+      "definition": "Data with no predefined model, such as emails, images and video."
+    },
+    {
+      "term": "Primary data",
+      "definition": "Data collected first-hand for a specific purpose."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Measurement classification",
+      "content": "Qualitative: nominal (no order), ordinal (order). Quantitative: discrete (counted), continuous (measured)",
+      "when_to_use": "Classifying a data item."
+    },
+    {
+      "name": "Structure classification",
+      "content": "Structured (tables) → semi-structured (tags/keys, JSON/XML) → unstructured (text, images, audio)",
+      "when_to_use": "Choosing storage and analysis."
+    },
+    {
+      "name": "Source evaluation",
+      "content": "Accuracy, completeness, timeliness, relevance, reliability, cost, legal right",
+      "when_to_use": "Assessing a data source."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each data item collected by a hotel: (a) guest's nationality; (b) number of nights stayed; (c) room cleanliness rating from 1 (poor) to 5 (excellent); (d) time taken to check in, in minutes and seconds.",
+      "solution_steps": [
+        "(a) Nationality is a category with no order: nominal data.",
+        "(b) Nights are counted in whole numbers: discrete data.",
+        "(c) Ratings are ranked categories whose gaps are not necessarily equal: ordinal data.",
+        "(d) Time can take any value within a range: continuous data."
+      ],
+      "final_answer": "(a) nominal; (b) discrete; (c) ordinal; (d) continuous.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A pharmaceutical distributor receives: (i) stock movement records from its ERP; (ii) supplier price lists in XML; (iii) recorded phone calls from customers; (iv) web server log files with time stamps and IP addresses. Classify each by structure and suggest how each could be analysed.",
+      "solution_steps": [
+        "(i) ERP stock records follow fixed fields: structured; analyse with SQL queries and reports.",
+        "(ii) XML price lists use tags to label elements but no fixed table: semi-structured; parse the tags and load into tables.",
+        "(iii) Call recordings have no predefined model: unstructured; use speech-to-text and text analytics.",
+        "(iv) Log files have consistent markers (time stamps, IP addresses) without a rigid schema: semi-structured; parse into fields for analysis."
+      ],
+      "final_answer": "Structured (i); semi-structured (ii) and (iv); unstructured (iii).",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A microfinance company plans to collect borrowers' mobile phone usage data and social media activity through an app to predict creditworthiness. Identify four key considerations and three ethical principles it should address before collecting the data.",
+      "solution_steps": [
+        "Purpose and relevance: confirm that each data item actually helps predict credit risk; avoid collecting unrelated data.",
+        "Data quality and representativeness: social media activity may be incomplete or biased against borrowers who are less active online, distorting predictions.",
+        "Security: phone and social data are sensitive and must be encrypted in transfer and storage, with restricted access.",
+        "Legal compliance: ensure collection complies with applicable data protection and electronic crime laws and the regulator's requirements.",
+        "Ethics: privacy (collect the minimum personal data), transparency (explain clearly what is collected and why), and informed consent (borrowers must agree freely, with the option to refuse without unfair penalty)."
+      ],
+      "final_answer": "Address purpose, quality/representativeness, security and legal compliance, and apply privacy, transparency and informed consent.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Classifying ranked ratings as nominal.",
+      "correct_way": "Ranked categories are ordinal."
+    },
+    {
+      "mistake": "Calling measured weights discrete because they are rounded.",
+      "correct_way": "Measurement precision does not change continuous data into discrete data."
+    },
+    {
+      "mistake": "Treating JSON or XML as unstructured.",
+      "correct_way": "They are semi-structured because tags give partial organisation."
+    },
+    {
+      "mistake": "Classifying data by how they were later summarised.",
+      "correct_way": "Classify in the form originally collected."
+    },
+    {
+      "mistake": "Listing the same consideration twice in different words.",
+      "correct_way": "Give distinct points, as examiners require."
+    },
+    {
+      "mistake": "Ignoring ethics in data collection answers.",
+      "correct_way": "Mention privacy, transparency and consent."
+    }
+  ],
+  "exam_tips": [
+    "State the type and the reason in one line for each item.",
+    "For structure questions, name an example format (table, JSON, email) to support your answer.",
+    "Separate 'considerations' (practical) from 'ethical principles' (values) when both are asked.",
+    "Use the scenario's facts rather than general lists."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Customer ratings of Excellent, Good, Average and Poor are:",
+      "options": [
+        "Nominal data",
+        "Ordinal data",
+        "Discrete data",
+        "Continuous data"
+      ],
+      "answer": 1,
+      "explanation": "The categories are ranked, so ordinal.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The number of invoices issued in a day is:",
+      "options": [
+        "Discrete data",
+        "Continuous data",
+        "Ordinal data",
+        "Nominal data"
+      ],
+      "answer": 0,
+      "explanation": "It is counted in whole numbers.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Free-text customer complaint emails are best classified as:",
+      "options": [
+        "Structured data",
+        "Semi-structured data",
+        "Unstructured data",
+        "Ordinal data"
+      ],
+      "answer": 2,
+      "explanation": "They have no predefined model.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Government inflation statistics used by a retailer are:",
+      "options": [
+        "Internal primary data",
+        "Internal secondary data",
+        "External primary data",
+        "External secondary data"
+      ],
+      "answer": 3,
+      "explanation": "Collected by others for another purpose.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "The weight of each product recorded to 0.01 gram is:",
+      "options": [
+        "Discrete, as it is rounded",
+        "Continuous data",
+        "Ordinal data",
+        "Nominal data"
+      ],
+      "answer": 1,
+      "explanation": "Weight can take any value in a range.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Purchase orders received in JSON format are:",
+      "options": [
+        "Semi-structured data",
+        "Structured data",
+        "Unstructured data",
+        "Ordinal data"
+      ],
+      "answer": 0,
+      "explanation": "JSON uses keys and tags without a rigid table.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which analysis is valid for nominal data?",
+      "options": [
+        "Mean",
+        "Standard deviation",
+        "Mode",
+        "Ratio comparison"
+      ],
+      "answer": 2,
+      "explanation": "Only counts, percentages and the mode are meaningful.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Telling customers what data are collected and why reflects the principle of:",
+      "options": [
+        "Data minimisation",
+        "Accuracy",
+        "Accountability",
+        "Transparency"
+      ],
+      "answer": 3,
+      "explanation": "Transparency means openness about collection.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A key disadvantage of secondary data is that it:",
+      "options": [
+        "Is always expensive",
+        "May not fit the current purpose",
+        "Cannot be published",
+        "Is always primary"
+      ],
+      "answer": 1,
+      "explanation": "It was collected for another purpose and may be outdated or biased.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Which item is ratio data?",
+      "options": [
+        "Monthly sales revenue",
+        "Temperature in Celsius",
+        "Credit rating AAA",
+        "Customer's city"
+      ],
+      "answer": 0,
+      "explanation": "Revenue has a true zero, so ratios are meaningful.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Collecting only the data needed for a defined purpose is:",
+      "options": [
+        "Transparency",
+        "Data enrichment",
+        "Data minimisation",
+        "Data replication"
+      ],
+      "answer": 2,
+      "explanation": "Data minimisation limits collection to what is needed.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Web server log files with time stamps and IP addresses are usually:",
+      "options": [
+        "Unstructured",
+        "Ordinal",
+        "Nominal",
+        "Semi-structured"
+      ],
+      "answer": 3,
+      "explanation": "They have consistent markers but no rigid table schema.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain structured, semi-structured and unstructured data, giving one example of each.",
+      "model_answer": "1. **Structured data** follow a fixed row-and-column format with defined types, e.g. payroll records in a database.\n2. **Semi-structured data** have no rigid table but contain **tags or markers** giving some organisation, e.g. JSON purchase orders or XML files.\n3. **Unstructured data** have no predefined model and need specialised analysis, e.g. emails, images or video.\n4. The structure decides how data are **stored and analysed**: SQL for structured data, parsing for semi-structured, text or image analytics for unstructured.",
+      "marking_points": [
+        {
+          "point": "Structured",
+          "marks": 1
+        },
+        {
+          "point": "Semi-structured",
+          "marks": 1
+        },
+        {
+          "point": "Unstructured",
+          "marks": 1
+        },
+        {
+          "point": "Implication",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Briefly explain two key considerations in data collection and two ethical principles that govern data collection.",
+      "model_answer": "1. **Purpose and relevance:** collect only data that serve a defined business purpose, which controls cost and risk.\n2. **Data quality at capture:** use validation and mandatory fields so data are accurate, complete and timely.\n3. **Privacy:** protect individuals' personal information and limit its use to what they would reasonably expect.\n4. **Transparency:** inform people what data are collected, why and how they will be used, supporting informed consent.",
+      "marking_points": [
+        {
+          "point": "Purpose",
+          "marks": 1
+        },
+        {
+          "point": "Quality",
+          "marks": 1
+        },
+        {
+          "point": "Privacy",
+          "marks": 1
+        },
+        {
+          "point": "Transparency",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A logistics company records: delivery driver ID; customer's city; number of parcels per delivery; delivery delay in minutes; customer feedback category (Very satisfied to Very dissatisfied); and photos of delivered parcels. Classify each item by measurement type (where applicable) and by structure.",
+      "model_answer": "1. **Driver ID:** a label with no order, so **nominal**; stored as **structured** data.\n2. **Customer's city:** **nominal**; **structured**.\n3. **Parcels per delivery:** counted, so **discrete**; **structured**.\n4. **Delay in minutes:** measured time, so **continuous**; **structured**.\n5. **Feedback category:** ranked categories, so **ordinal**; **structured** if chosen from a list.\n6. **Photos:** no measurement scale; **unstructured** data needing image analysis.",
+      "marking_points": [
+        {
+          "point": "Driver ID",
+          "marks": 1
+        },
+        {
+          "point": "City",
+          "marks": 1
+        },
+        {
+          "point": "Parcels",
+          "marks": 1
+        },
+        {
+          "point": "Delay",
+          "marks": 1
+        },
+        {
+          "point": "Feedback",
+          "marks": 1
+        },
+        {
+          "point": "Photos",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between data and information?",
+    "How do I tell nominal and ordinal data apart?",
+    "Is money discrete or continuous data?",
+    "Why is JSON called semi-structured?",
+    "What are examples of unstructured data?",
+    "What's the difference between primary and secondary data?",
+    "What should a company consider before collecting data?",
+    "Which ethical principles apply to data collection?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: classifying weights recorded to 0.01 gram (continuous data)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2(b)",
+      "marks": 4,
+      "what_was_tested": "Classifying data as structured, semi-structured (JSON) and unstructured (Q2 pass rate 44%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: classifying customer service ratings (ordinal data)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(c)",
+      "marks": 4,
+      "what_was_tested": "Two key considerations in data collection and two ethical principles (Q3 pass rate 64%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The interval/ratio extension and the claim that most organisational data is unstructured are general knowledge, not taken from ICAP material.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

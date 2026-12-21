@@ -1,0 +1,583 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T01",
+  "order": 1,
+  "section": "A",
+  "title": "External analysis I: PESTEL - political, legal and social environment",
+  "standards": [
+    "Syllabus A.a.1"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "A.a.1 (P2/T2): Analyze impacts of political, legal and social environment on a business organization"
+  ],
+  "summary": "This chapter covers the PESTEL framework with a focus on political, legal and social factors: what each covers, how to distinguish policy from law, how businesses influence government, and how to apply PESTEL to scenarios and turn findings into opportunities, threats and responses.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why external analysis matters and the PESTEL framework",
+      "content": "Every organisation operates inside a **macro-environment** it cannot control but must respond to. External analysis identifies the forces that create **opportunities** and **threats**, which later feed into SWOT (T05) and strategy choice.\n\n**PESTEL** groups macro-environmental factors into six headings:\n\n| Factor | Examples of what to look for |\n|---|---|\n| **Political** | Government stability, policy stance, tax policy direction, trade policy, subsidies, government as customer |\n| **Economic** | Growth, inflation, interest rates, exchange rates, unemployment (T03) |\n| **Social** | Demographics, culture, lifestyle, education, attitudes, health awareness |\n| **Technological** | New technologies, automation, digitalisation, disruption (T02) |\n| **Environmental** | Climate, pollution rules, resource scarcity, waste, sustainability pressure |\n| **Legal** | Laws and regulations in force: company, employment, consumer, competition, health and safety, data protection |\n\nThis chapter focuses on the **political, legal and social** factors required by outcome A.a.1; economic and technological factors have their own chapters.\n\n**How examiners mark PESTEL.** In the old Spring 2025 paper students lost marks by not covering **all six factors**, by writing **company-specific** points (product features, competitive advantages) instead of **industry-wide** external factors, and by placing legal points under political. Each point should state the factor, the fact from the scenario and its **impact on the organisation or industry**.",
+      "source_ids": [
+        "R1",
+        "R9"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Political factors",
+      "content": "**Political factors** arise from the actions and attitudes of governments and public authorities, before or apart from formal law.\n\n**Common political factors**\n\n- **Stability** of government and continuity of policy – frequent changes raise uncertainty and discourage long-term investment.\n- **Policy announcements** and stance of authorities (for example a central bank signalling future requirements, or a government announcing priority sectors).\n- **Trade policy** – import bans, tariffs, quotas, export incentives.\n- **Taxation policy direction** and subsidies.\n- **Government spending** priorities (health programmes, infrastructure, defence).\n- **Government as a customer** – public procurement contracts.\n- International relations, sanctions and regional security.\n\n**Political vs legal.** A factor is usually **political** while it is a policy intention, statement or stance, and **legal** once it is enacted in law or regulation that firms must comply with. The Spring 2026 MCQ about a central bank hinting at a future liquidity requirement tested this boundary and was among the weakest-answered MCQs.\n\n**Influencing government.** Businesses may try to influence political decisions through **lobbying**, **industry associations**, consultation responses, building **coalitions**, media and public relations, and engaging with regulators. The old Autumn 2022 paper asked for approaches a business could use to persuade government to rethink an import ban; examiners noted students gave generic examples without naming the approach.\n\n**Example.** A government announces that it will give tax holidays to electric vehicle assemblers next year. For a local petrol-car assembler this is a **political threat** (policy favouring rivals) and possibly an **opportunity** if it can switch to EV assembly.",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R11"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Legal factors",
+      "content": "**Legal factors** are laws and regulations currently in force (or enacted and awaiting commencement) that shape how a business operates.\n\n**Main areas**\n\n- **Company and securities law** – governance, disclosure, listing rules.\n- **Employment law** – minimum wages, working hours, health and safety, social security contributions.\n- **Consumer protection** – product safety, labelling, advertising standards, warranties.\n- **Competition law** – restrictions on cartels, abuse of dominance, merger control.\n- **Sector regulation** – licensing (for example pharmaceuticals, banking, telecom), quality standards, storage requirements.\n- **Environmental law** – emission limits, waste disposal, effluent treatment (overlaps with the environmental factor).\n- **Data protection and cyber laws** – handling of customer data.\n- **Tax law** – actual tax rates and compliance obligations.\n\n**Impact on organisations**\n\n- Compliance **costs** (systems, staff, audits, certifications).\n- **Penalties**, licence suspension and reputational damage for breaches.\n- **Barriers to entry** – licensing requirements can protect existing firms.\n- **Opportunities** – new rules create demand (for example compliance software, testing laboratories, cold-chain logistics under stricter drug storage rules).\n\n**Exam technique.** Old Spring 2023 examiners noted students grouping legal items under political. State the specific law or regulation in the scenario, label it legal, and explain whether it **raises costs, restricts activity or creates demand**.\n\n**Example.** New regulations require pharmaceutical products to be transported at controlled temperatures. This is a **legal** factor; for a cold-chain logistics company it is an **opportunity** (higher demand) and also a **threat** if penalties for compliance failures increase.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Social factors",
+      "content": "**Social (socio-cultural) factors** relate to the characteristics, values and behaviour of people in the markets where an organisation operates and recruits.\n\n**Key social factors**\n\n- **Demographics** – population growth, age structure, urbanisation, household size, migration.\n- **Income distribution** and social class.\n- **Culture, religion and values** – for example demand for Shariah-compliant products, attitudes to debt or alcohol.\n- **Lifestyle and fashion** – convenience foods, online shopping, fitness trends.\n- **Education and skills** – availability of trained staff (for example shortage of technicians).\n- **Health awareness** – demand for healthier products.\n- **Attitudes to work** and gender roles in the labour force.\n- **Attitudes to the environment and ethics** – consumers preferring responsible brands.\n\n**Impact on organisations**\n\n- Changes in **demand** – size and type of products wanted.\n- **Marketing** – messages and channels must fit the culture.\n- **Workforce** – skill gaps, wage expectations, diversity.\n- **Location decisions** – urban growth shifts where demand is.\n\n**Example.** A young and rapidly urbanising population increases demand for ride-hailing, food delivery and mobile banking. For a traditional retailer this may be a **threat** (customers moving online) and an **opportunity** to add a delivery channel.\n\n**Examiners' points.** Old Spring 2024 examiners said students gave general statements (for example 'electric cars are good for the environment') without stating the **impact on the industry**. Every social point needs a 'so what' for the business.",
+      "source_ids": [
+        "R1",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Applying PESTEL to a scenario",
+      "content": "PESTEL questions in CAF 7 usually give a scenario about an industry or country and ask for an analysis worth 7 to 10 marks.\n\n**Step-by-step approach**\n\n1. **Read the scenario for external facts only** – policies, laws, demographics, economy, technology, environment. Ignore internal strengths and weaknesses (they belong to SWOT).\n2. **Classify each fact** under the correct factor; where a fact could fit two headings, choose the dominant one and avoid repeating it.\n3. **Explain the impact** – does it raise or lower demand, costs, risks or barriers?\n4. **Conclude** with the most significant factors or their overall effect.\n\n**Answer layout**\n\n| Factor | Scenario fact | Impact on the industry/company |\n|---|---|---|\n| Political | Government plans tax holidays for EV assemblers | Encourages entry; threat to petrol-car makers |\n| Legal | New emission limits for vehicles from 2028 | Compliance cost; pushes shift to cleaner models |\n| Social | Rising middle class in cities | Higher demand for affordable cars |\n\n**Common errors (old CAF-6 papers)**\n\n- Spring 2024 and Spring 2023: general points not linked to the scenario; legal mixed with political.\n- Spring 2025: covering fewer than six factors and writing about the company's products instead of the external environment.\n\n**Time management.** For a 7-mark question, aim for about seven well-explained points, at least one under each factor, rather than long lists of unexplained items.",
+      "source_ids": [
+        "R1",
+        "R7",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "From PESTEL to opportunities, threats and strategy",
+      "content": "PESTEL is a means, not an end. Its findings should lead to decisions.\n\n**Linking to opportunities and threats**\n\n- A factor that increases demand or reduces costs is an **opportunity** (for example government vaccination programmes raising demand for cold-chain logistics).\n- A factor that reduces demand, raises costs or increases risk is a **threat** (for example stricter penalties for compliance failures).\n- The same factor can be both, depending on the organisation's position.\n\n**Scenario planning.** Where factors are uncertain (for example whether a proposed law will be passed), managers can prepare **scenarios** – best case, worst case and most likely – and plan responses for each.\n\n**Responding to political, legal and social change**\n\n| Change | Possible response |\n|---|---|\n| Stricter labelling law | Update packaging, train staff, add compliance checks |\n| Import ban lifted | Improve quality and cost, seek protection through standards, lobby for phase-in |\n| Ageing population | Develop products for older customers, adapt marketing |\n| Shortage of skilled staff | Training academies, partnerships with institutes, automation |\n\n**Monitoring.** External analysis must be repeated regularly; environmental scanning systems, industry associations and regulatory updates help.\n\n**Limitations of PESTEL**\n\n- It can become a long list without priorities.\n- Factors interact (for example a political decision quickly becomes legal and economic).\n- It describes the present; the future is uncertain.\n\nGood answers prioritise the **key factors** and show how they affect the organisation's strategy.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Macro-environment",
+      "definition": "The broad external forces that affect all organisations in an industry or country."
+    },
+    {
+      "term": "PESTEL",
+      "definition": "Framework analysing Political, Economic, Social, Technological, Environmental and Legal factors."
+    },
+    {
+      "term": "Political factor",
+      "definition": "Government policy, stance, stability or intentions that affect business."
+    },
+    {
+      "term": "Legal factor",
+      "definition": "Laws and regulations in force that organisations must comply with."
+    },
+    {
+      "term": "Social factor",
+      "definition": "Demographic, cultural and lifestyle characteristics of people in a market."
+    },
+    {
+      "term": "Lobbying",
+      "definition": "Attempting to influence government decisions, directly or through associations."
+    },
+    {
+      "term": "Environmental scanning",
+      "definition": "Continuous monitoring of the external environment for changes."
+    },
+    {
+      "term": "Scenario planning",
+      "definition": "Preparing alternative views of the future and planned responses to each."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "PESTEL answer structure",
+      "content": "Factor → scenario fact → impact on industry/company → opportunity or threat",
+      "when_to_use": "Every PESTEL question."
+    },
+    {
+      "name": "Political vs legal test",
+      "content": "Policy intention or stance → political; enacted law/regulation → legal",
+      "when_to_use": "Classification questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each factor for a mobile phone assembler: (a) the government announces that it intends to encourage local assembly; (b) a new law requires all phones to be registered with the telecom regulator; (c) a growing population of young, urban consumers.",
+      "solution_steps": [
+        "(a) A stated policy intention that has not become law – political.",
+        "(b) An enacted requirement firms must comply with – legal.",
+        "(c) Demographic characteristic of the market – social."
+      ],
+      "final_answer": "(a) political; (b) legal; (c) social.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A packaged-milk producer operates in a country where: the government plans to remove sales tax exemptions on dairy; a food authority now requires nutritional labelling; consumers are increasingly health-conscious; many young people are moving to cities. Prepare a short political, legal and social analysis with impacts.",
+      "solution_steps": [
+        "Political: planned removal of the tax exemption – may raise prices and reduce demand; a threat.",
+        "Legal: compulsory nutritional labelling – packaging and testing costs; also builds consumer trust; mainly a cost threat.",
+        "Social: health consciousness – opportunity for low-fat and fortified products.",
+        "Social: urbanisation – larger market for packaged milk replacing loose milk; opportunity."
+      ],
+      "final_answer": "Two threats (tax policy, labelling cost) and two opportunities (health trend, urbanisation).",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A local automobile industry is protected by an import ban. The government is considering lifting the ban within two years. As adviser to an industry association, recommend approaches to influence the decision and explain how members should prepare if the ban is lifted.",
+      "solution_steps": [
+        "Influence: lobby ministries through the association with evidence of jobs and investment at stake.",
+        "Influence: respond to public consultations and propose a phased opening with tariffs.",
+        "Influence: build coalitions with parts suppliers and workers' groups; use media to inform the public.",
+        "Prepare: improve quality and cost to compete with imports; invest in technology and localisation.",
+        "Prepare: scenario planning for full, phased and no liberalisation, with response plans for each."
+      ],
+      "final_answer": "Lobbying, consultation, coalitions and media to influence; competitiveness improvement and scenario planning to prepare.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Writing company strengths and weaknesses in a PESTEL answer.",
+      "correct_way": "PESTEL covers only external factors; internal points belong in SWOT."
+    },
+    {
+      "mistake": "Placing enacted laws under political.",
+      "correct_way": "Use political for policy and stance, legal for laws in force."
+    },
+    {
+      "mistake": "Listing factors without impacts.",
+      "correct_way": "Explain the effect on demand, costs, risks or barriers for the business."
+    },
+    {
+      "mistake": "Covering only some of the six factors when all are required.",
+      "correct_way": "Address each PESTEL heading if the question asks for a full analysis."
+    },
+    {
+      "mistake": "Giving generic points not drawn from the scenario.",
+      "correct_way": "Use facts from the case and link them to the industry."
+    }
+  ],
+  "exam_tips": [
+    "Use a three-column table: factor, scenario fact, impact.",
+    "Label each point clearly with its PESTEL heading.",
+    "Finish with the two or three most significant factors.",
+    "Where a fact could fit two headings, pick one and do not repeat it."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A new law requiring warning labels on cigarette packs is best classified as:",
+      "options": [
+        "A legal factor",
+        "A social factor",
+        "A political factor",
+        "An economic factor"
+      ],
+      "answer": 0,
+      "explanation": "Enacted law.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "An ageing population is an example of:",
+      "options": [
+        "A political factor",
+        "A social factor",
+        "A legal factor",
+        "A technological factor"
+      ],
+      "answer": 1,
+      "explanation": "Demographics.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A government's stated intention to privatise state banks is:",
+      "options": [
+        "A legal factor",
+        "A social factor",
+        "A political factor",
+        "An environmental factor"
+      ],
+      "answer": 2,
+      "explanation": "Policy stance.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "PESTEL is used to analyse:",
+      "options": [
+        "Internal resources",
+        "Value chain activities",
+        "Competitive rivalry",
+        "The macro-environment"
+      ],
+      "answer": 3,
+      "explanation": "External analysis.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Licensing requirements in pharmaceuticals mainly affect firms by:",
+      "options": [
+        "Creating barriers to entry",
+        "Lowering compliance costs",
+        "Reducing product safety",
+        "Removing regulation"
+      ],
+      "answer": 0,
+      "explanation": "Legal barriers.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Growing demand for Shariah-compliant savings products reflects:",
+      "options": [
+        "A legal change",
+        "Cultural and religious values",
+        "Technological disruption",
+        "Political instability"
+      ],
+      "answer": 1,
+      "explanation": "Social factor.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A business association presenting evidence to ministries to change a policy is:",
+      "options": [
+        "Scenario planning",
+        "Benchmarking",
+        "Lobbying",
+        "Diversification"
+      ],
+      "answer": 2,
+      "explanation": "Influencing government.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which point belongs in a PESTEL analysis rather than SWOT strengths?",
+      "options": [
+        "Strong brand name",
+        "Skilled sales team",
+        "Modern factory",
+        "Rising urban population"
+      ],
+      "answer": 3,
+      "explanation": "External factor.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A factor that raises demand for the company's products is classified in SWOT as:",
+      "options": [
+        "An opportunity",
+        "A strength",
+        "A weakness",
+        "A threat"
+      ],
+      "answer": 0,
+      "explanation": "External positive.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A regulator announces that rules on data storage will be drafted next year. At present this is best seen as:",
+      "options": [
+        "A legal factor in force",
+        "A political/policy signal",
+        "An internal weakness",
+        "An economic factor only"
+      ],
+      "answer": 1,
+      "explanation": "Not yet enacted.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Preparing best-case, worst-case and most likely views of a proposed law is called:",
+      "options": [
+        "Benchmarking",
+        "Lobbying",
+        "Scenario planning",
+        "Value chain analysis"
+      ],
+      "answer": 2,
+      "explanation": "Scenario planning.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Stricter penalties for cold-chain failures are, for an efficient cold-chain operator, likely:",
+      "options": [
+        "Only a threat",
+        "Irrelevant",
+        "A social factor",
+        "Both a threat and an opportunity"
+      ],
+      "answer": 3,
+      "explanation": "Penalties risk; weaker rivals exit.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain the political, legal and social factors in a PESTEL analysis, giving one example of each.",
+      "model_answer": "1. Political: government policy, stability and stance – e.g. a policy to promote local assembly.\n2. Legal: laws in force – e.g. compulsory product labelling regulations.\n3. Social: demographics, culture and lifestyle – e.g. rising health consciousness.\n4. Each factor should be linked to its impact on the organisation (opportunity or threat).",
+      "marking_points": [
+        {
+          "point": "Political",
+          "marks": 1
+        },
+        {
+          "point": "Legal",
+          "marks": 1
+        },
+        {
+          "point": "Social",
+          "marks": 1
+        },
+        {
+          "point": "Impact link",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A tile manufacturer depends on imported raw material. The government plans to impose import duties next year, new building codes require certified tiles, and the young population is driving housing demand. Analyse these factors.",
+      "model_answer": "1. Political: planned import duty – raises raw material cost; a threat.\n2. Response: seek local suppliers or hedge prices.\n3. Legal: building codes requiring certified tiles – compliance and testing costs; a barrier that may favour certified producers.\n4. Social: young population and housing demand – market growth; an opportunity.\n5. Overall: growth opportunity, but cost pressures need managing.",
+      "marking_points": [
+        {
+          "point": "Political",
+          "marks": 1
+        },
+        {
+          "point": "Response",
+          "marks": 1
+        },
+        {
+          "point": "Legal",
+          "marks": 1
+        },
+        {
+          "point": "Social",
+          "marks": 1
+        },
+        {
+          "point": "Conclusion",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Distinguish between political and legal factors and explain why the distinction matters when advising management. Use examples.",
+      "model_answer": "1. Political factors are policies, intentions and stances of authorities; legal factors are laws already enacted.\n2. Example: a central bank hinting at future reserve rules (political) vs a regulation in force (legal).\n3. Political factors create uncertainty; managers prepare scenarios and may lobby.\n4. Legal factors require compliance now; managers budget for compliance costs.\n5. Correct classification helps timing of responses.\n6. Misclassification can lead to premature or late action.",
+      "marking_points": [
+        {
+          "point": "Definitions",
+          "marks": 1
+        },
+        {
+          "point": "Examples",
+          "marks": 1
+        },
+        {
+          "point": "Political response",
+          "marks": 1
+        },
+        {
+          "point": "Legal response",
+          "marks": 1
+        },
+        {
+          "point": "Timing",
+          "marks": 1
+        },
+        {
+          "point": "Risk of misclassification",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "Is a change in tax rates political or legal?",
+    "Where do environmental laws go – environmental or legal?",
+    "Can one fact appear under two PESTEL headings?",
+    "How many points are needed for a 7-mark PESTEL question?",
+    "Is a strike by workers a social factor?",
+    "How does PESTEL link to SWOT?",
+    "Should I write PESTEL for the company or the industry?",
+    "What are examples of social factors in Pakistan's market?",
+    "Is corruption a political or legal factor?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: classifying a central bank's hint of future liquidity rules under PESTEL (among weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4(a)",
+      "marks": 7,
+      "what_was_tested": "PESTEL analysis of an automobile manufacturer's operations (Q4 pass rate 36%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q3(a)",
+      "marks": 8,
+      "what_was_tested": "PESTEL analysis of the electric automobile industry (Q3 pass rate 16%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6",
+      "marks": 10,
+      "what_was_tested": "PESTEL analysis of a business from scenario information (Q6 pass rate 32%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Approaches to influence government to rethink an import ban",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "The Autumn 2022 pass rates are not quoted because the column order in that examiners' report was ambiguous.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

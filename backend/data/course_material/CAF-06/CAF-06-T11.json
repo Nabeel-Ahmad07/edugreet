@@ -1,0 +1,580 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T11",
+  "order": 11,
+  "section": "B",
+  "title": "ESG and sustainability reporting fundamentals",
+  "standards": [
+    "IFRS S1"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "B.5 (P1/T1): Understand the fundamentals of ESG and sustainability"
+  ],
+  "summary": "This chapter covers the fundamentals of ESG and sustainability for CAF 6: the meaning of ESG, the objective and scope of IFRS S1, its four pillars of core content, materiality and connected information, IFRS S2 climate basics (physical and transition risks, emission scopes), links to IFRS Accounting Standards, and the SECP's phased adoption of IFRS S1 and S2 from 31 December 2024. Each 2026 paper had two IFRS S1 MCQs.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What ESG and sustainability mean",
+      "content": "**ESG** stands for **Environmental, Social and Governance** matters. **Sustainability** refers to an entity's ability to create value over the short, medium and long term while managing its effects on, and dependence on, the environment, society and the economy. The syllabus requires students to **understand the fundamentals of ESG and sustainability** (B.5); the knowledge reference is **IFRS S1**.\n\n| Pillar | Examples of matters |\n|---|---|\n| **Environmental** | Greenhouse gas emissions, energy and water use, waste and pollution, biodiversity, climate-related physical risks (floods, heat) and transition risks (carbon pricing, new technology) |\n| **Social** | Health and safety, labour practices and wages, diversity and inclusion, human rights in the supply chain, product safety, community relations |\n| **Governance** | Board composition and independence, executive pay, ethics and anti-corruption, risk management and internal control, shareholder rights, transparency |\n\n**Why ESG matters to entities and users**\n\n- **Investors and lenders** use ESG information to assess risks and opportunities that may affect future cash flows, access to finance and the cost of capital.\n- **Regulators** increasingly require sustainability disclosures (in Pakistan, the SECP has made IFRS S1 and IFRS S2 mandatory in phases; see S6).\n- **Customers and employees** prefer responsible businesses, which affects reputation and demand.\n- Poor ESG management can lead to fines, stranded assets, supply interruptions and higher borrowing costs.\n\n**Greenwashing** means presenting an entity, its products or its activities as more environmentally or socially responsible than they are. It misleads users, and links to the ethical principle of **integrity** (T10).\n\n**Sustainability and the financial statements.** ESG matters often affect the financial statements too: climate risk can shorten **useful lives**, trigger **impairment**, create **provisions** (for example environmental clean-up under IAS 37) or affect **fair values**.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "IFRS S1: objective, users and scope",
+      "content": "**IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information** was issued by the **International Sustainability Standards Board (ISSB)** in **June 2023**, effective for annual reporting periods beginning on or after **1 January 2024** (earlier application allowed only together with IFRS S2). Its companion standard, **IFRS S2 Climate-related Disclosures**, deals with climate.\n\n**Objective.** IFRS S1 requires an entity to disclose information about its **sustainability-related risks and opportunities** that is **useful to primary users of general purpose financial reports** in making decisions about **providing resources** to the entity.\n\n**Which risks and opportunities?** Those that **could reasonably be expected to affect the entity's prospects**, that is its **cash flows, access to finance or cost of capital** over the **short, medium or long term**.\n\n**What IFRS S1 is not**\n\n- It does **not** require disclosure of **all** sustainability initiatives or of every environmental or social impact, regardless of their effect on the entity's prospects.\n- It is **not** limited to climate matters (that is IFRS S2).\n- It does **not** replace IFRS Accounting Standards; sustainability disclosures **complement** the financial statements.\n\n**Spring 2026 Q1(iv)** asked for the objective of IFRS S1, and was one of the two weakest MCQs in the question. **Autumn 2026 Q1(viii)** asked which risks and opportunities must be disclosed: those that could reasonably be expected to affect the entity's prospects over the short, medium or long term, not those required only by local environmental law or those that merely affect reputation. That MCQ was also among the weakest.\n\n**Primary users** are existing and potential **investors, lenders and other creditors**, the same users as for general purpose financial statements.",
+      "source_ids": [
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Core content: the four pillars",
+      "content": "IFRS S1 requires disclosures about four areas of **core content**, built on the earlier TCFD structure. **Autumn 2026 Q1(v)** asked for these four elements.\n\n| Pillar | What the entity discloses | Examples |\n|---|---|---|\n| **Governance** | The governance processes, controls and procedures used to monitor, manage and oversee sustainability-related risks and opportunities | Which board committee oversees ESG; how often it is informed; management's role; whether ESG targets affect pay |\n| **Strategy** | The approach used to manage sustainability-related risks and opportunities | The risks and opportunities identified and their time horizons; effects on the business model and value chain; current and expected financial effects; resilience of the strategy |\n| **Risk management** | The processes used to identify, assess, prioritise and monitor sustainability-related risks and opportunities | How risks are identified and assessed; how they are integrated into overall risk management |\n| **Metrics and targets** | Performance in relation to sustainability-related risks and opportunities, including progress towards any targets set or required by law or regulation | Emission figures; water use; safety incident rates; progress against a reduction target |\n\n**Common MCQ traps**\n\n- \"Scope 1, Scope 2, Scope 3, carbon emissions\" are climate **metrics** (IFRS S2), not the four pillars.\n- \"Environmental, Social, Financial, Governance\" is not the IFRS S1 structure.\n- \"Materiality, comparability, verifiability, timeliness\" are qualitative characteristics, not core content.\n\n**Current and anticipated financial effects** link sustainability matters to the financial statements, for example the expected effect of a carbon tax on future costs, or of flood risk on asset values.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Materiality, connected information and other general requirements",
+      "content": "**Materiality.** Sustainability-related financial information is **material** if omitting, misstating or obscuring it could reasonably be expected to influence the decisions that primary users make on the basis of general purpose financial reports. Materiality is judged in the context of the entity, considering both **size** and **nature**, and is reassessed at each reporting date.\n\n**Identifying risks and opportunities.** The entity uses reasonable and supportable information available without undue cost or effort. IFRS S1 directs entities to consider the **SASB Standards** (industry-based guidance), and may consider other sources such as other frameworks, to identify relevant topics and metrics.\n\n**Connected information.** Disclosures must allow users to understand the **connections**:\n\n- between different sustainability-related risks and opportunities; and\n- between the sustainability disclosures and the **financial statements** (for example, a climate-related plan to close a plant should be consistent with impairment and useful-life assumptions in the financial statements).\n\n**Reporting entity and timing**\n\n- Sustainability disclosures are for the **same reporting entity** as the related financial statements (for a group, the parent and its subsidiaries).\n- They cover the **same reporting period** and are published **at the same time** as the financial statements, normally as part of the general purpose financial reports.\n\n**Other requirements**\n\n- **Comparative information** for the previous period.\n- A **statement of compliance** with IFRS Sustainability Disclosure Standards, made only if all requirements are met.\n- Disclosure of significant **judgements**, measurement **uncertainties** and **errors**.\n- Information can be included by **cross-reference** to other reports published at the same time.\n\n**Fair presentation:** a complete, neutral and accurate depiction of sustainability-related risks and opportunities. This is directly opposed to **greenwashing**.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "IFRS S2 and climate basics",
+      "content": "**IFRS S2 Climate-related Disclosures** applies the IFRS S1 approach to **climate-related risks and opportunities**. CAF 6 lists IFRS S1, but S2 is part of the SECP's adoption and is useful background.\n\n**Climate-related risks**\n\n| Type | Meaning | Example for a Pakistani manufacturer |\n|---|---|---|\n| **Physical – acute** | Event-driven | Floods damaging a factory; heatwaves stopping production |\n| **Physical – chronic** | Longer-term shifts | Rising temperatures and water shortages affecting cotton supply |\n| **Transition** | Moving to a lower-carbon economy | Carbon taxes; export customers requiring low-carbon products; changes in technology |\n\n**Climate-related opportunities:** energy efficiency savings, new low-carbon products, access to green finance.\n\n**Greenhouse gas (GHG) emissions** are reported in three **scopes**:\n\n- **Scope 1:** direct emissions from sources the entity owns or controls (for example its own boilers and vehicles).\n- **Scope 2:** indirect emissions from purchased electricity, steam, heating or cooling.\n- **Scope 3:** all other indirect emissions in the **value chain** (for example from suppliers, transport and use of the entity's products).\n\n**Climate in the financial statements (IFRS Accounting Standards)**\n\n- **IAS 36:** climate risk may indicate impairment.\n- **IAS 16 / IAS 38:** useful lives and residual values may need revising.\n- **IAS 37:** obligations to restore sites or to comply with environmental policies may create provisions (Autumn 2026 Q6 tested a constructive obligation from a published environmental policy; see T15).\n- **IFRS 9:** climate risk may affect expected credit losses on loans to exposed customers.\n\nThe sustainability report and the financial statements should tell a **consistent** story.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Sustainability reporting in Pakistan",
+      "content": "**SECP adoption of IFRS S1 and IFRS S2.** On **31 December 2024**, the **Securities and Exchange Commission of Pakistan** issued an order making **IFRS S1 and IFRS S2** applicable to **listed companies** and to SECP-licensed **non-listed public interest companies**, in **phases**, under the Companies Act, 2017.\n\n**Phasing (from the IFRS Foundation's jurisdictional profile of Pakistan)**\n\n- The first phase applies from annual periods beginning on or after **1 July 2025**.\n- The last phase (**Phase III**) applies from annual periods beginning on or after **1 July 2027**, covering all remaining listed companies and non-listed public interest companies licensed or registered with the SECP.\n- Companies are placed in phases based on criteria such as **total assets, turnover and number of employees**.\n\n**Before IFRS S1/S2.** Pakistani companies reported social initiatives under earlier corporate social responsibility requirements and voluntary ESG guidelines. The new standards move reporting towards investor-focused, comparable and auditable disclosures.\n\n**Role of the chartered accountant**\n\n- Help identify sustainability-related risks and opportunities and the data needed (metrics, targets, emissions).\n- Ensure **consistency** between sustainability disclosures and the financial statements (impairment, provisions, useful lives).\n- Apply professional ethics: **integrity** (no greenwashing), **professional competence** (new skills such as emissions measurement), and **objectivity**.\n- Sustainability information may be subject to **assurance**, covered in CAF 8 under ISSA 5000.\n\n**Exam expectations.** B.5 is a **P1/T1** outcome, so expect MCQs and short explanations, not calculations. Both 2026 papers included **two** IFRS S1 MCQs, and in both sessions one of them was among the weakest answered.",
+      "source_ids": [
+        "R3",
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ESG",
+      "definition": "Environmental, social and governance matters that affect, or are affected by, an entity."
+    },
+    {
+      "term": "Sustainability-related risks and opportunities",
+      "definition": "Risks and opportunities that could reasonably be expected to affect an entity's cash flows, access to finance or cost of capital over the short, medium or long term."
+    },
+    {
+      "term": "Primary users",
+      "definition": "Existing and potential investors, lenders and other creditors who rely on general purpose financial reports."
+    },
+    {
+      "term": "Core content",
+      "definition": "The four disclosure areas of IFRS S1: governance, strategy, risk management, and metrics and targets."
+    },
+    {
+      "term": "Material information (IFRS S1)",
+      "definition": "Information whose omission, misstatement or obscuring could reasonably be expected to influence primary users' decisions."
+    },
+    {
+      "term": "Connected information",
+      "definition": "Disclosures that show links between sustainability matters and between those matters and the financial statements."
+    },
+    {
+      "term": "Greenwashing",
+      "definition": "Presenting an entity as more sustainable or responsible than it really is."
+    },
+    {
+      "term": "Scope 1, 2 and 3 emissions",
+      "definition": "Direct emissions; indirect emissions from purchased energy; and other value-chain emissions."
+    },
+    {
+      "term": "Transition risk",
+      "definition": "Risk arising from the move to a lower-carbon economy, such as carbon pricing or changing technology."
+    },
+    {
+      "term": "Physical risk",
+      "definition": "Risk from climate events (acute) or long-term climate shifts (chronic)."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "IFRS S1 objective",
+      "content": "Disclose sustainability-related risks and opportunities → useful to primary users → decisions about providing resources → those that could reasonably be expected to affect cash flows, access to finance or cost of capital (short, medium, long term)",
+      "when_to_use": "Objective MCQs."
+    },
+    {
+      "name": "Four pillars",
+      "content": "Governance • Strategy • Risk management • Metrics and targets",
+      "when_to_use": "Core content MCQs."
+    },
+    {
+      "name": "ESG categories",
+      "content": "E: emissions, energy, water, waste, climate risk\nS: people, safety, community, human rights\nG: board, pay, ethics, controls",
+      "when_to_use": "Classifying ESG matters."
+    },
+    {
+      "name": "Emission scopes",
+      "content": "Scope 1 = own direct\nScope 2 = purchased energy\nScope 3 = rest of value chain",
+      "when_to_use": "Climate questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each matter of Ravi Textiles Limited as Environmental, Social or Governance: (a) wastewater from dyeing units; (b) a child-labour allegation at a cotton supplier; (c) the CEO also chairing the board; (d) electricity use per tonne of fabric; (e) a factory fire safety record.",
+      "solution_steps": [
+        "(a) Environmental: pollution and water management.",
+        "(b) Social: human rights in the supply chain.",
+        "(c) Governance: board leadership and independence.",
+        "(d) Environmental: energy use (and the related Scope 2 emissions).",
+        "(e) Social: health and safety of workers."
+      ],
+      "final_answer": "(a) E; (b) S; (c) G; (d) E; (e) S.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Saleem Cement Limited is preparing its first IFRS S1 report. Place each disclosure under the correct pillar of core content: (i) the audit committee reviews climate risks quarterly; (ii) a plan to switch 30% of kiln fuel to waste-derived fuel by 2030 and its expected effect on costs; (iii) how the risk team scores sustainability risks alongside other business risks; (iv) CO₂ emitted per tonne of cement and progress against the 2030 reduction target; (v) the expected effect of a carbon tax on future cash flows.",
+      "solution_steps": [
+        "(i) Governance: oversight by a board committee and how often it is informed.",
+        "(ii) Strategy: how the entity plans to respond to a transition risk, with anticipated financial effects.",
+        "(iii) Risk management: the process for identifying, assessing and prioritising risks and integrating them with overall risk management.",
+        "(iv) Metrics and targets: performance and progress towards a target.",
+        "(v) Strategy: anticipated financial effects of a risk on cash flows (and connected to the financial statements)."
+      ],
+      "final_answer": "(i) Governance; (ii) Strategy; (iii) Risk management; (iv) Metrics and targets; (v) Strategy.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Indus Foods Limited's draft sustainability report says it is 'fully carbon-neutral' and 'unaffected by climate change'. The finance team knows that (i) one of its three factories lies in an area flooded twice in five years; (ii) carbon neutrality relies on offsets that have not been verified; (iii) the financial statements assume a 25-year useful life for that factory, with no impairment testing. Spot the issues, explain why they matter under IFRS S1 and the Code of Ethics, and state the actions.",
+      "solution_steps": [
+        "Issue 1: an unsupported claim of being unaffected by climate change, despite a clear physical risk (repeated flooding). Under IFRS S1 the flood risk could reasonably be expected to affect cash flows and asset values, so it is likely material and must be disclosed under strategy and risk management.",
+        "Issue 2: 'carbon-neutral' relies on unverified offsets. This risks greenwashing; disclosures must be faithful and not misleading, and metrics and targets should explain how offsets are used.",
+        "Issue 3: connectivity. The financial statements' 25-year life and the absence of impairment testing are inconsistent with the flood risk. Under IAS 36 and IAS 16, the flood history may indicate impairment and a shorter life.",
+        "Ethics: the accountant must not be associated with misleading information (integrity) and must apply suitable expertise (professional competence and due care).",
+        "Actions: remove or correct the claims; disclose the physical risk, its expected financial effects and mitigation; review the factory for impairment and useful life; make the two reports consistent; escalate to the board if management resists."
+      ],
+      "final_answer": "The claims are likely greenwashing; the flood risk is material and must be disclosed; the factory's useful life and impairment must be reviewed so that the sustainability report and the financial statements are consistent.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying IFRS S1 requires disclosure of all sustainability initiatives or impacts.",
+      "correct_way": "It requires risks and opportunities that could reasonably be expected to affect the entity's prospects."
+    },
+    {
+      "mistake": "Confusing the four pillars with emission scopes or ESG letters.",
+      "correct_way": "The core content is governance, strategy, risk management, and metrics and targets."
+    },
+    {
+      "mistake": "Treating IFRS S1 as only about climate.",
+      "correct_way": "IFRS S1 covers all sustainability-related matters; IFRS S2 is the climate standard."
+    },
+    {
+      "mistake": "Thinking sustainability disclosures replace financial statements.",
+      "correct_way": "They complement them and must be connected and consistent."
+    },
+    {
+      "mistake": "Ignoring the link to IFRS Accounting Standards.",
+      "correct_way": "Climate risks can affect impairment, useful lives, provisions and ECL."
+    },
+    {
+      "mistake": "Forgetting the users.",
+      "correct_way": "Primary users are investors, lenders and other creditors."
+    }
+  ],
+  "exam_tips": [
+    "Learn the objective of IFRS S1 word for word in your own phrasing: risks and opportunities, primary users, cash flows, access to finance, cost of capital, short/medium/long term.",
+    "Memorise the four pillars; they are a favourite MCQ.",
+    "Use connectivity to link ESG to IAS 36, IAS 16, IAS 37 and IFRS 9 in written answers.",
+    "Know the SECP order date (31 December 2024) and the phase dates from 1 July 2025 to 1 July 2027."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which statement best describes what IFRS S1 asks entities to disclose?",
+      "options": [
+        "Every social and environmental activity of the entity",
+        "Information about sustainability-related risks and opportunities that is useful to investors, lenders and other creditors in deciding whether to provide resources",
+        "Only greenhouse gas emissions",
+        "A sustainability report that replaces the annual financial statements"
+      ],
+      "answer": 1,
+      "explanation": "IFRS S1 targets risks and opportunities useful to primary users; it is not limited to emissions and does not replace financial statements.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A description of how the board's audit committee oversees sustainability-related risks belongs to which area of IFRS S1 core content?",
+      "options": [
+        "Strategy",
+        "Metrics and targets",
+        "Risk management",
+        "Governance"
+      ],
+      "answer": 3,
+      "explanation": "Oversight processes, controls and responsibilities are governance disclosures.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Board independence and executive pay are examples of which ESG pillar?",
+      "options": [
+        "Governance",
+        "Environmental",
+        "Social",
+        "Financial"
+      ],
+      "answer": 0,
+      "explanation": "Board structure and remuneration are governance matters.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Emissions from electricity purchased from the national grid are:",
+      "options": [
+        "Scope 1",
+        "Scope 3",
+        "Scope 2",
+        "Not reported"
+      ],
+      "answer": 2,
+      "explanation": "Indirect emissions from purchased energy are Scope 2.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A textile company identifies water scarcity that could raise its costs over the next ten years. Under IFRS S1 it discloses this risk if:",
+      "options": [
+        "Local law specifically requires it",
+        "It could reasonably be expected to affect the entity's cash flows, access to finance or cost of capital over the short, medium or long term",
+        "It will reduce the current year's profit",
+        "Customers have complained about it"
+      ],
+      "answer": 1,
+      "explanation": "The IFRS S1 test is whether the risk could reasonably be expected to affect the entity's prospects over any time horizon.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Under IFRS S1, sustainability-related financial disclosures should normally be:",
+      "options": [
+        "For the exact same reporting entity and identical financial period as the corresponding financial statements",
+        "For a completely different annual period chosen independently by executive management to suit operations",
+        "Published strictly once every three consecutive years to reduce administrative reporting burdens",
+        "For the ultimate parent company only, excluding all subsidiaries even within a consolidated group"
+      ],
+      "answer": 0,
+      "explanation": "IFRS S1 requires the same reporting entity and period as the related financial statements.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Floods that repeatedly damage an entity's factory are an example of:",
+      "options": [
+        "Transition risk",
+        "Governance risk",
+        "A climate-related opportunity",
+        "Acute physical risk"
+      ],
+      "answer": 3,
+      "explanation": "Event-driven climate hazards are acute physical risks.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Presenting a product as environmentally friendly without evidence is known as:",
+      "options": [
+        "Window dressing",
+        "Greenwashing",
+        "Creative accounting",
+        "Teeming and lading"
+      ],
+      "answer": 1,
+      "explanation": "Greenwashing is misleading sustainability claims.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which statement about connected information is correct?",
+      "options": [
+        "Sustainability disclosures should be consistent with assumptions applied within the financial statements",
+        "Sustainability disclosures should completely ignore financial statement numbers to avoid confusion",
+        "Connections are needed exclusively for climate matters rather than broader ESG topics",
+        "Connected information simply means cross-referencing external data sources to a corporate website"
+      ],
+      "answer": 0,
+      "explanation": "IFRS S1 requires users to understand links with the financial statements.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "On which date did the SECP issue its order making IFRS S1 and IFRS S2 applicable in Pakistan?",
+      "options": [
+        "1 July 2025",
+        "1 January 2024",
+        "31 December 2024",
+        "30 June 2026"
+      ],
+      "answer": 2,
+      "explanation": "The order was issued on 31 December 2024, with phased application from periods beginning 1 July 2025.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A cement company expects a carbon tax to raise future costs. In its financial statements this may affect:",
+      "options": [
+        "Nothing, because it is a sustainability matter only",
+        "Revenue recognition only",
+        "Share capital",
+        "Impairment testing and useful lives of kilns"
+      ],
+      "answer": 3,
+      "explanation": "Transition risks can reduce cash flows, triggering impairment reviews and changes in useful lives.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Under IFRS S1, sustainability-related information is material if:",
+      "options": [
+        "It strictly exceeds five percent of the entity's reported annual net profit before taxation",
+        "It is explicitly required by any stakeholder group regardless of primary user relevance",
+        "Its omission, misstatement or obscuring could reasonably be expected to influence primary users' decisions",
+        "It directly relates to environmental protection initiatives undertaken by operational divisions"
+      ],
+      "answer": 2,
+      "explanation": "Materiality is judged by its effect on primary users' decisions, considering size and nature; there is no fixed percentage.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain what is meant by ESG, giving two examples for each pillar.",
+      "model_answer": "1. **ESG** refers to environmental, social and governance matters that affect, or are affected by, an entity and that users consider when assessing it.\n2. **Environmental:** greenhouse gas emissions; water use or pollution (others: waste, energy, climate risks).\n3. **Social:** worker health and safety; labour practices in the supply chain (others: diversity, community relations, product safety).\n4. **Governance:** board independence and composition; executive pay and anti-corruption controls.\n5. ESG matters can affect **cash flows, access to finance and cost of capital**, and can affect financial statements (impairment, provisions).",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Environmental examples",
+          "marks": 1
+        },
+        {
+          "point": "Social examples",
+          "marks": 1
+        },
+        {
+          "point": "Governance examples",
+          "marks": 1
+        },
+        {
+          "point": "Link to prospects / FS",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain the four areas of core content required by IFRS S1, giving one example disclosure for each.",
+      "model_answer": "1. **Governance:** the processes, controls and procedures used to oversee sustainability-related risks and opportunities.\n2. Example: the board's risk committee reviews sustainability risks twice a year and ESG targets are linked to directors' bonuses.\n3. **Strategy:** how the entity manages the risks and opportunities, including effects on its business model and current and anticipated financial effects.\n4. Example: a plan to move to solar power, with expected cost savings and capital expenditure.\n5. **Risk management** (processes to identify, assess, prioritise and monitor) — example: sustainability risks scored in the enterprise risk register. **Metrics and targets** (performance and progress) — example: water used per unit and progress against a 2030 target.\n6. Together they give primary users a complete picture of the risks and how they are handled, connected to the financial statements.",
+      "marking_points": [
+        {
+          "point": "Governance",
+          "marks": 1
+        },
+        {
+          "point": "Governance example",
+          "marks": 1
+        },
+        {
+          "point": "Strategy",
+          "marks": 1
+        },
+        {
+          "point": "Strategy example",
+          "marks": 1
+        },
+        {
+          "point": "Risk management and metrics with examples",
+          "marks": 1
+        },
+        {
+          "point": "Overall purpose / connectivity",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Describe the adoption of IFRS sustainability standards in Pakistan and explain the role of a chartered accountant in preparing these disclosures.",
+      "model_answer": "1. On **31 December 2024** the **SECP** issued an order making **IFRS S1 and IFRS S2** applicable in **phases** to listed companies and SECP-licensed non-listed public interest companies.\n2. The first phase applies from periods beginning on or after **1 July 2025**; Phase III applies from **1 July 2027** to all remaining listed companies and non-listed PICs; companies are phased using criteria such as total assets, turnover and employees.\n3. The chartered accountant helps **identify** sustainability-related risks and opportunities and gather reliable data (metrics, emissions, targets).\n4. They ensure **connectivity and consistency** with the financial statements (impairment, useful lives, provisions, ECL).\n5. They must act with **integrity** and avoid greenwashing, and with **professional competence**, obtaining new skills or expert help where needed.\n6. They should support **governance** processes and prepare information that may later be subject to **assurance**.",
+      "marking_points": [
+        {
+          "point": "SECP order and scope",
+          "marks": 1
+        },
+        {
+          "point": "Phasing",
+          "marks": 1
+        },
+        {
+          "point": "Identification and data",
+          "marks": 1
+        },
+        {
+          "point": "Connectivity",
+          "marks": 1
+        },
+        {
+          "point": "Ethics",
+          "marks": 1
+        },
+        {
+          "point": "Governance and assurance",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What does ESG stand for?",
+    "What is the objective of IFRS S1?",
+    "What are the four pillars of IFRS S1?",
+    "Who are the primary users of sustainability disclosures?",
+    "What's the difference between IFRS S1 and IFRS S2?",
+    "What are Scope 1, 2 and 3 emissions?",
+    "When did Pakistan adopt IFRS S1 and S2?",
+    "How does climate risk affect the financial statements?",
+    "What is greenwashing?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: the core content of sustainability-related financial disclosures (governance, strategy, risk management, metrics and targets)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: which sustainability-related risks and opportunities must be disclosed (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: the objective of IFRS S1 (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: a requirement of IFRS S1",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS S1 General Requirements for Disclosure of Sustainability-related Financial Information (navigator page)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s1-general-requirements/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "Jurisdictional profile: Pakistan (use of IFRS Sustainability Disclosure Standards)",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/pakistan-ifrs-profile.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The IFRS S1 text itself was not opened; the objective, core content, issue date and effective date come from the IFRS Foundation's navigator page. Points on materiality, SASB Standards, comparatives, cross-referencing and reporting timing are from general knowledge of IFRS S1 and were not checked against the standard.",
+    "The SECP phasing details (thresholds and which companies fall into Phase I and Phase II) were not checked; only the first-phase start date (1 July 2025) and Phase III (1 July 2027) were confirmed from the IFRS Foundation's jurisdictional profile.",
+    "IFRS S1 transition reliefs (for example climate-only reporting in the first year) were not checked and are not included.",
+    "Spring 2026 Q1(vii): the exact requirement tested was not extracted beyond its subject (IFRS S1).",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared."
+  ]
+}

@@ -1,0 +1,571 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T19",
+  "order": 19,
+  "section": "E",
+  "title": "Mortgages and charges",
+  "standards": [
+    "Companies Act, 2017: sections 100, 105 to 110 and 112"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "E.1 (P1/T2): Apply provisions related to registration of mortgages and charges"
+  ],
+  "summary": "This chapter covers sections 100, 105 to 110 and 112 of the Companies Act, 2017: charges requiring registration, time limits, the duty to register and rights of interested parties, modifications, copies at the registered office, rectification by the Commission, satisfaction and release, and the company's register of charges.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why charges are registered",
+      "content": "The syllabus asks students to **apply provisions related to registration of mortgages and charges** (E.1), covering sections 100, 105 to 110 and 112 of the Companies Act, 2017.\n\n**Meaning.** A **mortgage or charge** is an **interest or lien created on the property or assets** of a company, or any of its undertakings, **as security** (section 2(42)).\n\n**Purpose of registration**\n\n- **Public notice:** lenders, suppliers and investors can search the registrar's register to see which assets are already used as security.\n- **Priority and protection:** a registered charge gives the lender a public record of its security. The Act also says that **later registration does not prejudice rights acquired** in the property before the charge is actually registered.\n- **Company records:** the company itself must keep copies of charge instruments and its own register, open to members and creditors.\n\n**Typical situation.** A bank lends Rs. 150,000,000 to a manufacturing company, secured by a mortgage over its factory and a hypothecation of its stock. The company must register both with the registrar within the time allowed, keep copies of the instruments, and enter them in its own register. When the loan is repaid, it reports satisfaction so the register is cleared.\n\n**Who acts?** The duty rests on the **company**, but an **interested person** (usually the lender) may register and recover the fees from the company.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Charges requiring registration (section 100(2))",
+      "content": "**Section 100(2)** lists the charges to be registered:\n\n1. a mortgage or charge on **immovable property** wherever situated, or any interest in it;\n2. a charge securing an **issue of debentures**;\n3. a charge on **book debts**;\n4. a **floating charge** on the undertaking or property, including **stock-in-trade**;\n5. a charge on a **ship or aircraft** or a share in one;\n6. a charge on **goodwill or intellectual property**;\n7. a mortgage, charge or **pledge on movable property**;\n8. a charge or interest based on an agreement to issue an instrument in the nature of **redeemable capital**; and\n9. a charge or interest based on a **conditional sale agreement** (lease financing, hire purchase, sale and lease-back, retention of title) for acquiring machinery, equipment or other goods.\n\n**Examples**\n\n- Mortgage of a warehouse in Faisalabad: (1).\n- Hypothecation of raw cotton stock to a bank: floating charge (4) or movable property (7).\n- A leasing company's interest in a generator under a lease financing agreement: (9).\n- Pledge of a patent: (6).\n\n**Spring 2026 Q1(xi)** (1 mark) tested registration and modification of a charge on factory buildings.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Time limits for registration (section 100(1))",
+      "content": "**Section 100(1).** The company must file the **specified particulars**, with a **verified copy of the instrument** (if any) creating or evidencing the charge, with the registrar **within 30 days beginning with the day after** its creation.\n\n**Provisos**\n\n- **(a) Created outside Pakistan over property solely outside Pakistan:** 30 days run from the date on which the instrument or copy could, **in due course of post** and if dispatched with due diligence, have been **received in Pakistan**.\n- **(b) Created in Pakistan over property outside Pakistan:** a verified copy may be filed even though further proceedings may be needed abroad to make the charge valid under local law.\n- **Later registration** does not prejudice rights acquired in the property **before** the charge is actually registered.\n\n**Counting example.** A charge is created on 10 March 2027. The 30 days begin on 11 March 2027, so the last day for filing is 9 April 2027.\n\n**Foreign example.** A charge over a London property is signed in London on 1 May 2027, and the instrument would normally reach Pakistan by courier on 8 May 2027. The 30 days run from 8 May 2027, ending on 7 June 2027.\n\n**Autumn 2026 Q9(b)** (4 marks, 8% pass for Q9) asked about registering a charge created outside Pakistan. Examiners also expected the copy of the instrument at the **registered office** and entry in the **register of mortgages and charges**.",
+      "source_ids": [
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Duty to register and modifications (sections 105 and 106)",
+      "content": "**Section 105 – duty and right of interested party**\n\n- The **company** must file the particulars of every registrable charge, and of any **series of debentures**.\n- Registration may also be made on the application of **any person interested** (for example, the bank).\n- If someone other than the company registers it, he may **recover the registration fees** from the company.\n\n**Section 106 – modification.** Whenever the **terms, conditions, extent or operation** of a registered charge are **modified**, the company must send the registrar the **particulars of the modification** with a **verified copy of the modifying instrument**. The registration rules (including the 30-day period) apply to the modification as they do to a new charge.\n\n**Examples of modification**\n\n- The bank increases a running finance limit from Rs. 50,000,000 to Rs. 80,000,000 secured on the same assets.\n- Additional machinery is brought under the existing charge.\n- The repayment period or rate is changed by a supplemental agreement.\n\n**Spring 2026 Q10(a)** (3 marks, 19% pass for Q10): examiners expected the modifying **instrument to be verified** and a **copy kept at the registered office**, in addition to filing particulars with the registrar.",
+      "source_ids": [
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Copies, rectification and satisfaction (sections 107 to 110)",
+      "content": "**Section 107.** Every company must keep at its **registered office** a copy of every instrument **creating** a registrable charge and every instrument **modifying** one.\n\n**Section 108 – rectification.** The **Commission** may, on application by the company or an interested person, extend the time for filing or allow correction of an omission or mis-statement, if satisfied that the failure was **accidental, inadvertent** or due to other **sufficient cause**, or **does not prejudice** creditors or shareholders, or that relief is **just and equitable**. It may impose terms.\n\n**Section 109 – satisfaction reported by company**\n\n1. The company informs the registrar of **payment or satisfaction in full** within **30 days**.\n2. The registrar sends the **charge-holder a show-cause notice** (period not exceeding **14 days**) asking why satisfaction should not be recorded.\n3. If no cause is shown, the registrar accepts the **memorandum of satisfaction** and records it.\n4. No notice is needed if a **no-objection certificate** from the charge-holder accompanies the intimation.\n5. If cause is shown, the registrar notes it and informs the company.\n\n**Section 110.** Even without intimation, the registrar may enter a memorandum of satisfaction (in whole or part), or of **release** of property from the charge, on satisfactory evidence.\n\n**Autumn 2019 Q7(a)** (old course, comments only) tested the registrar's power to record satisfaction or release.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Company's register of charges (section 112) and answer approach",
+      "content": "**Section 112.** Every company must maintain a **register of mortgages and charges** in the specified form; failure is an offence.\n\n**Inspection**\n\n- The register and copies of charge instruments are open to inspection by **members and creditors free of charge**.\n- **Any other person** may inspect on payment of the fee fixed by the company.\n- Refusal of inspection is an offence.\n\n**Answering a charge question**\n\n1. Is the security a **registrable charge** under section 100(2)?\n2. Was it registered **within 30 days** from the day after creation, or the post-adjusted period for foreign charges?\n3. Has it been **modified**? If so, file particulars and a verified copy (section 106).\n4. Is a **copy kept at the registered office** (section 107) and is the charge entered in the **company's register** (section 112)?\n5. If filing was late or wrong, can the company seek **rectification** from the Commission (section 108)?\n6. On repayment, report **satisfaction within 30 days** (section 109).\n\n**Example.** A company repays a Rs. 40,000,000 loan on 15 August 2027. It reports satisfaction by 14 September 2027, attaching the bank's no-objection certificate so the registrar can record it without a show-cause notice.\n\n**Autumn 2026 Q9(b):** the examiners noted that students missed the duty to keep a copy of the instrument at the registered office and to maintain the register.",
+      "source_ids": [
+        "R2",
+        "R7"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Mortgage or charge",
+      "definition": "An interest or lien on company property or assets created as security."
+    },
+    {
+      "term": "Floating charge",
+      "definition": "A charge over a changing class of assets such as stock-in-trade."
+    },
+    {
+      "term": "Book debts",
+      "definition": "Amounts owed to the company by its customers."
+    },
+    {
+      "term": "Verified copy",
+      "definition": "A copy of the charge instrument certified in the specified manner."
+    },
+    {
+      "term": "Modification",
+      "definition": "A change in the terms, conditions, extent or operation of a registered charge."
+    },
+    {
+      "term": "Memorandum of satisfaction",
+      "definition": "An entry recording that a charge has been paid or satisfied."
+    },
+    {
+      "term": "No-objection certificate",
+      "definition": "The charge-holder's confirmation that it does not object to satisfaction being recorded."
+    },
+    {
+      "term": "Rectification",
+      "definition": "Commission relief for late filing or errors in charge particulars."
+    },
+    {
+      "term": "Register of mortgages and charges",
+      "definition": "The company's own register of registrable charges, open to inspection."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Registration deadline",
+      "content": "Day after creation + 30 days (foreign: from date instrument would reach Pakistan by post)",
+      "when_to_use": "Section 100."
+    },
+    {
+      "name": "Satisfaction",
+      "content": "Company intimates within 30 days → registrar notice ≤14 days (unless NOC) → memorandum of satisfaction",
+      "when_to_use": "Section 109."
+    },
+    {
+      "name": "Inspection",
+      "content": "Members/creditors free; others pay fee",
+      "when_to_use": "Section 112."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Which of the following securities given by Kohat Ceramics Limited must be registered under section 100? (a) Mortgage of its factory land. (b) Hypothecation of finished goods to a bank. (c) A pledge of its trademark. (d) A personal guarantee by its CEO for the company's loan.",
+      "solution_steps": [
+        "(a) A mortgage on immovable property is registrable (section 100(2)(a)).",
+        "(b) Hypothecation of stock is a floating charge or charge on movable property: registrable (section 100(2)(d), (g)).",
+        "(c) A charge on intellectual property such as a trademark is registrable (section 100(2)(f)).",
+        "(d) A personal guarantee by the CEO is not a charge on the company's property, so it is not registered under section 100."
+      ],
+      "final_answer": "(a), (b) and (c) are registrable; (d) is not.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Lucky Motors Limited creates a mortgage over its Karachi showroom on 20 January 2027 and over a warehouse in Dubai, signed in Dubai on 5 February 2027; the Dubai instrument, sent by courier with due diligence, would reach Pakistan on 9 February 2027. The company files both on 25 February 2027.\nWere the filings on time?",
+      "solution_steps": [
+        "For the Karachi mortgage, 30 days begin on 21 January 2027, so the last day is 19 February 2027.",
+        "Filing on 25 February 2027 is 6 days late.",
+        "For the Dubai warehouse (created abroad over property solely abroad), 30 days run from 9 February 2027, giving a last day of 11 March 2027; the filing on 25 February 2027 is in time (section 100(1)(a)).",
+        "For the late Karachi filing, the company or the bank may apply to the Commission for an extension under section 108, showing the delay was inadvertent or did not prejudice creditors.",
+        "Until registered, rights acquired by others in the showroom before registration are not prejudiced."
+      ],
+      "final_answer": "Karachi filing late (seek section 108 relief); Dubai filing on time.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Noor Textiles Limited's bank loan of Rs. 90,000,000, secured by a registered charge, was (a) increased to Rs. 120,000,000 on 1 April 2027 under a supplemental deed and (b) fully repaid on 30 September 2027. The bank refuses to give a no-objection certificate because of a dispute over Rs. 500,000 of fees.\nAdvise the company.",
+      "solution_steps": [
+        "(a) The increase from Rs. 90,000,000 to Rs. 120,000,000 modifies the extent of the charge, so the company must file particulars and a verified copy of the supplemental deed with the registrar within 30 days (section 106 with section 100), i.e. by 1 May 2027.",
+        "It must keep a copy of the supplemental deed at its registered office (section 107) and update its own register (section 112).",
+        "(b) On full repayment it must inform the registrar within 30 days, i.e. by 30 October 2027 (section 109(1)).",
+        "Without a no-objection certificate, the registrar sends the bank a show-cause notice of up to 14 days (section 109(2)).",
+        "If the bank shows cause (the fee dispute), the registrar records a note and informs the company (section 109(3)); the company may also give evidence to the registrar under section 110 to record satisfaction."
+      ],
+      "final_answer": "File the modification by 1 May 2027; report satisfaction by 30 October 2027; the registrar will follow the show-cause process.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Counting 30 days from the date of creation itself.",
+      "correct_way": "The period begins with the day after creation."
+    },
+    {
+      "mistake": "Forgetting to register modifications.",
+      "correct_way": "Modifications must be registered like new charges (section 106)."
+    },
+    {
+      "mistake": "Assuming only the company can register a charge.",
+      "correct_way": "Any interested person may register and recover fees."
+    },
+    {
+      "mistake": "Ignoring the copy at the registered office.",
+      "correct_way": "Keep copies of creating and modifying instruments (section 107)."
+    },
+    {
+      "mistake": "Thinking late filing cannot be cured.",
+      "correct_way": "The Commission may grant rectification (section 108)."
+    },
+    {
+      "mistake": "Missing the 30-day satisfaction report.",
+      "correct_way": "Report full satisfaction within 30 days (section 109)."
+    }
+  ],
+  "exam_tips": [
+    "Name the specific clause of section 100(2) that makes a charge registrable.",
+    "Show date calculations explicitly.",
+    "Cover registrar filing, copy at registered office and company register together.",
+    "For satisfaction questions, explain the show-cause notice and no-objection certificate."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Particulars of a charge must be filed within:",
+      "options": [
+        "15 days of creation",
+        "30 days beginning the day after creation",
+        "60 days of creation",
+        "90 days of creation"
+      ],
+      "answer": 1,
+      "explanation": "Section 100(1).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which charge is registrable under section 100?",
+      "options": [
+        "Charge on book debts",
+        "Personal guarantee of a director",
+        "Lien held by an employee",
+        "A member's pledge of his shares"
+      ],
+      "answer": 0,
+      "explanation": "Section 100(2)(c).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A company must report full satisfaction of a charge within:",
+      "options": [
+        "7 days",
+        "14 days",
+        "30 days",
+        "90 days"
+      ],
+      "answer": 2,
+      "explanation": "Section 109(1).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Members may inspect the company's register of charges:",
+      "options": [
+        "Only with Court approval",
+        "On payment of a fee",
+        "Never",
+        "Free of charge"
+      ],
+      "answer": 3,
+      "explanation": "Section 112(2).",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "When a registered charge is modified, the company must send the registrar:",
+      "options": [
+        "A covering letter only",
+        "Particulars and verified copy",
+        "A board resolution only",
+        "No documents at all"
+      ],
+      "answer": 1,
+      "explanation": "Section 106.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "If a bank registers the company's charge itself, it may:",
+      "options": [
+        "Recover the fees from the company",
+        "Charge double interest",
+        "Cancel the loan",
+        "Become a member"
+      ],
+      "answer": 0,
+      "explanation": "Section 105(2).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A charge created on 5 June must be filed by:",
+      "options": [
+        "4 July",
+        "6 July",
+        "5 July",
+        "3 July"
+      ],
+      "answer": 2,
+      "explanation": "Thirty days beginning 6 June end on 5 July.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Relief for late filing of a charge is granted by:",
+      "options": [
+        "The registrar alone",
+        "The board",
+        "The auditors",
+        "The Commission"
+      ],
+      "answer": 3,
+      "explanation": "Section 108.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The registrar's show-cause notice to a charge-holder gives a period not exceeding:",
+      "options": [
+        "7 days",
+        "14 days",
+        "21 days",
+        "30 days"
+      ],
+      "answer": 1,
+      "explanation": "Section 109(2).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "For a charge created abroad over foreign property, the 30 days run from when:",
+      "options": [
+        "Instrument could reach Pakistan",
+        "The charge is created",
+        "The board approves it",
+        "The loan is first drawn"
+      ],
+      "answer": 0,
+      "explanation": "Section 100(1)(a).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "The registrar may record satisfaction without the company's intimation if:",
+      "options": [
+        "The bank is foreign",
+        "The loan is below Rs. 1 million",
+        "Satisfactory evidence is given",
+        "The company is private"
+      ],
+      "answer": 2,
+      "explanation": "Section 110.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Retention-of-title arrangements for acquiring machinery are:",
+      "options": [
+        "Never registrable",
+        "Registrable only if listed",
+        "Registrable only abroad",
+        "Registrable under section 100"
+      ],
+      "answer": 3,
+      "explanation": "Section 100(2)(i).",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "List five kinds of mortgage or charge that require registration under section 100.",
+      "model_answer": "1. A mortgage or charge on **immovable property** or any interest in it.\n2. A charge securing an **issue of debentures**.\n3. A charge on **book debts**.\n4. A **floating charge** on the undertaking or property, including stock-in-trade.\n5. A charge on **goodwill or intellectual property** (also: ships and aircraft, movable property, redeemable capital, conditional sale agreements).",
+      "marking_points": [
+        {
+          "point": "Immovable",
+          "marks": 1
+        },
+        {
+          "point": "Debentures",
+          "marks": 1
+        },
+        {
+          "point": "Book debts",
+          "marks": 1
+        },
+        {
+          "point": "Floating",
+          "marks": 1
+        },
+        {
+          "point": "Goodwill/IP or other",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Rana Foods Limited's bank agrees to increase its finance limit, secured on the existing charge over the company's plant, from Rs. 60 million to Rs. 100 million under a supplemental agreement signed on 12 March 2027. State the company's obligations.",
+      "model_answer": "1. The increase **modifies the extent** of a registered charge (section 106).\n2. The company must send the registrar **particulars of the modification**.\n3. It must attach a copy of the supplemental agreement **verified** in the specified manner.\n4. The registration rules apply, so filing is due **within 30 days** beginning the day after modification: by **11 April 2027**.\n5. A copy of the modifying instrument must be kept at the **registered office** (section 107).\n6. The modification must be entered in the company's **register of mortgages and charges** (section 112).",
+      "marking_points": [
+        {
+          "point": "Modification",
+          "marks": 1
+        },
+        {
+          "point": "Particulars",
+          "marks": 1
+        },
+        {
+          "point": "Verified copy",
+          "marks": 1
+        },
+        {
+          "point": "Deadline",
+          "marks": 1
+        },
+        {
+          "point": "Copy at office",
+          "marks": 1
+        },
+        {
+          "point": "Register",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the procedure for recording satisfaction of a registered charge under sections 109 and 110.",
+      "model_answer": "1. The company informs the registrar of **payment or satisfaction in full** within **30 days**.\n2. The registrar sends the charge-holder a notice to **show cause** within a period **not exceeding 14 days**.\n3. If no cause is shown, the registrar accepts the **memorandum of satisfaction** and records it in the register of charges.\n4. No notice is needed if a **no-objection certificate** from the charge-holder accompanies the intimation.\n5. If cause is shown, the registrar records a note and **informs the company**.\n6. Without intimation, the registrar may record satisfaction or **release** of property on satisfactory evidence (section 110).",
+      "marking_points": [
+        {
+          "point": "30 days",
+          "marks": 1
+        },
+        {
+          "point": "Show cause 14 days",
+          "marks": 1
+        },
+        {
+          "point": "Memorandum",
+          "marks": 1
+        },
+        {
+          "point": "NOC",
+          "marks": 1
+        },
+        {
+          "point": "Cause shown",
+          "marks": 1
+        },
+        {
+          "point": "Section 110",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Why must a company register its charges?",
+    "Which securities need to be registered?",
+    "How long does a company have to register a charge?",
+    "What if the charge is created abroad?",
+    "What happens if we miss the deadline?",
+    "Do we need to register changes to a loan agreement?",
+    "How do we remove a charge after repaying a loan?",
+    "Who can inspect the company's register of charges?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q9(b)",
+      "marks": 4,
+      "what_was_tested": "Registration of a charge created outside Pakistan; copy at registered office; register (Q9 pass rate 8%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q10(a)",
+      "marks": 3,
+      "what_was_tested": "Modification of a charge registered in favour of a bank (Q10 pass rate 19%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(xi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: charge on factory buildings, registration and modification",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q7(a)",
+      "marks": null,
+      "what_was_tested": "Registrar's release of mortgage and memorandum of satisfaction",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2019/CAF-4-BLW-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Companies Act, 2017 (XIX of 2017), consolidated version updated 18 August 2022",
+      "publisher": "SECP",
+      "url": "https://www.secp.gov.pk/document/the-companies-act-2017-updated-18-aug-2022/?wpdmdl=45422",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2019/CAF-4-BLW-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Sections 101 to 104 (including the registrar's register and certificate) are outside the syllabus list and are not covered.",
+    "The priority effect of registration is stated only as far as section 100's proviso; wider priority rules were not checked.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

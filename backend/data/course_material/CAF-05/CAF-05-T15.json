@@ -1,0 +1,710 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T15",
+  "order": 15,
+  "section": "C",
+  "title": "Cost-volume-profit analysis",
+  "standards": [
+    "Cost-volume-profit analysis"
+  ],
+  "est_hours": 10,
+  "learning_outcomes": [
+    "C.a.1 (P2/T2): Analyze cost-volume-profit to support decision making"
+  ],
+  "summary": "This chapter covers CVP analysis: contribution, C/S ratio, break-even, target profit and margin of safety; assumptions and limitations; multi-product break-even (batch and weighted C/S methods); evaluating changes in price, cost and volume; break-even and P/V charts, sensitivity and operating gearing; and exam technique.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "CVP basics: contribution and break-even",
+      "content": "**Cost-volume-profit (CVP) analysis** studies how profit changes with volume, price, variable cost and fixed cost. The syllabus requires students to **analyse cost-volume-profit to support decision making** (C.a.1).\n\n**Key measures**\n\n| Measure | Formula |\n|---|---|\n| Contribution per unit | Selling price − Variable cost per unit |\n| Contribution to sales (C/S) ratio | Contribution ÷ Sales (per unit or in total) |\n| Break-even point (units) | Fixed costs ÷ Contribution per unit |\n| Break-even sales (Rs.) | Fixed costs ÷ C/S ratio |\n| Units for target profit | (Fixed costs + Target profit) ÷ Contribution per unit |\n| Margin of safety (units) | Budgeted (or actual) units − Break-even units |\n| Margin of safety % | Margin of safety ÷ Budgeted sales × 100 |\n\n**Example:** price Rs. 1,200; variable cost Rs. 720; fixed costs Rs. 9,600,000; budget 25,000 units.\n\n- Contribution Rs. 480 per unit; C/S ratio 40%.\n- Break-even = Rs. 9,600,000 ÷ Rs. 480 = **20,000 units** (Rs. 24,000,000).\n- Margin of safety = 25,000 − 20,000 = 5,000 units = **20%** of budget.\n- Profit at budget = 5,000 units × Rs. 480 = **Rs. 2,400,000** (margin of safety × contribution per unit).\n\n**Spring 2026 Q4 (10 marks, 74% pass):** examiners noted margin of safety % was computed wrongly by dividing **break-even sales by projected sales** (that gives the break-even proportion, not the margin of safety).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Assumptions and limitations",
+      "content": "**Assumptions of CVP analysis**\n\n1. Costs can be split into **fixed** and **variable** elements.\n2. **Selling price** per unit is constant at all volumes.\n3. **Variable cost** per unit is constant (no bulk discounts or learning).\n4. **Fixed costs** are constant within the **relevant range**.\n5. Production equals sales (no change in inventory), or inventory is valued at marginal cost.\n6. In multi-product analysis, the **sales mix** is constant.\n7. Volume is the only factor affecting costs and revenue.\n\n**Spring 2026 Q1(iv)** (1 mark) tested CVP assumptions.\n\n**Limitations**\n\n- Real cost and revenue lines are often **curved** (discounts, overtime, price cuts to sell more).\n- Fixed costs may be **stepped** (a second supervisor beyond a certain output).\n- Sales mix changes in practice.\n- Ignores uncertainty unless sensitivity analysis is used.\n- Assumes a single limiting factor (sales volume).\n\n**Using CVP despite its limits.** Managers often run CVP for several scenarios (best, expected, worst) to see how robust a plan is.\n\n**Relevant range:** the range of activity within which the assumptions hold. Outside it, fixed costs may jump and variable costs per unit may change.\n\n**Despite limitations**, CVP is a quick, useful tool for planning, pricing and evaluating \"what-if\" changes.",
+      "source_ids": [
+        "R1",
+        "R16"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Multi-product break-even",
+      "content": "With several products, break-even depends on the **sales mix**.\n\n**Method 1: weighted average C/S ratio (sales value mix)**\n\n- Weighted C/S ratio = Total contribution ÷ Total sales.\n- Break-even sales = Fixed costs ÷ Weighted C/S ratio.\n- Split into products using the **sales value** mix.\n\n**Method 2: batch (unit mix) method**\n\n- Define a \"batch\" in the standard **unit** mix (for example 3 P and 2 Q).\n- Contribution per batch = Σ units × contribution per unit.\n- Break-even batches = Fixed costs ÷ Contribution per batch; multiply by units of each product.\n\n**Example:** P: price Rs. 1,000, variable cost Rs. 600; Q: price Rs. 2,000, variable cost Rs. 1,500; mix 3:2 in units; fixed costs Rs. 13,200,000.\n\n- Batch contribution = 3 × Rs. 400 + 2 × Rs. 500 = Rs. 2,200; batch sales Rs. 7,000.\n- Break-even = Rs. 13,200,000 ÷ Rs. 2,200 = **6,000 batches** → P 18,000 units, Q 12,000 units, sales **Rs. 42,000,000**.\n\n**Examiners' comments**\n\n- **Spring 2025 Q1 (9 marks, 63% pass):** fixed labour was not treated as fixed; variable factory overheads taken at 40% instead of 60%; delivery and commission treated as fixed; monthly rent and administration not annualised; break-even sales value not computed (only units); product quantities converted wrongly.\n- **Autumn 2025 Q7 (16 marks, 52% pass):** the loss percentage was applied to cost excluding the loss instead of to total input; weighted C/S ratios were built through complicated per-unit averages instead of the simpler **total contribution ÷ total sales**; in part (b), the higher quantity of one product was not offset by proportionate reductions in the others when revising the mix.",
+      "source_ids": [
+        "R12",
+        "R14"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Changes in price, cost and volume",
+      "content": "CVP is often used to evaluate proposals: price cuts, advertising, cost increases, automation.\n\n**Approach:** calculate the new contribution per unit, new volume and new fixed costs; compare profit, break-even and margin of safety with the existing position.\n\n**Effects**\n\n| Change | Break-even | Margin of safety |\n|---|---|---|\n| Price ↑ (volume unchanged) | ↓ | ↑ |\n| Variable cost ↑ | ↑ | ↓ |\n| Fixed costs ↑ | ↑ | ↓ |\n| Replacing labour with machines (VC ↓, FC ↑) | Often ↑; profit more sensitive to volume (higher **operating gearing**) | Depends |\n\n**Examiners' comments**\n\n- **Autumn 2026 Q8 (18 marks, 49% pass):** units of each product sold were misread (a quantity given **per product** was treated as combined and halved); revenue was increased only for price, ignoring quantity growth, or growth rates were applied to total revenue instead of each product; material cost was multiplied by two growth factors without separating common and special materials; quantity increases were ignored for labour and variable overheads; variable operating expenses were not increased with revenue; the current year's sales were used for next year's margin of safety.\n- **Autumn 2024 Q2 (8 marks, 38% pass):** fixed and variable costs were taken as percentages of **sales** instead of **total costs**; fixed cost savings were reduced in proportion to the required margin of safety increase; sales were increased though the question said they could not be.",
+      "source_ids": [
+        "R18",
+        "R10"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Graphs and sensitivity",
+      "content": "**Break-even chart:** horizontal axis = units; lines for **fixed cost** (horizontal), **total cost** (starting at fixed cost), and **sales revenue** (from origin). Break-even is where revenue meets total cost; the area between them beyond break-even is profit.\n\n**Contribution chart:** draws the variable cost line from the origin, then total cost above it, so **contribution** is visible at every volume.\n\n**Profit-volume (P/V) chart:** horizontal axis = volume or sales; vertical axis = profit/loss. Line starts at −fixed costs (zero sales) and rises with slope equal to contribution per unit (or C/S ratio); it crosses zero at break-even. Multi-product P/V charts can show each product's contribution in turn.\n\n**Sensitivity analysis** asks how much a variable can change before profit falls to zero (or to a target):\n\n| Variable | Sensitivity |\n|---|---|\n| Sales volume | Margin of safety ÷ budgeted volume |\n| Selling price | Profit ÷ sales revenue |\n| Variable cost | Profit ÷ total variable cost |\n| Fixed cost | Profit ÷ fixed costs |\n\n**Example:** budgeted profit Rs. 2,400,000, sales Rs. 30,000,000 → price can fall by **8%** before break-even.\n\n**Operating gearing (leverage)** = Contribution ÷ Profit. High gearing means profit is very sensitive to volume changes: a 10% fall in volume reduces profit by 10% × gearing.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique for CVP questions",
+      "content": "**Steps**\n\n1. **Classify costs** carefully: watch for fixed labour, commissions (variable on sales), delivery per unit, semi-variable costs (split with high-low), monthly versus annual amounts.\n2. **Contribution per unit** (and per batch for multi-products).\n3. **Fixed costs** for the period.\n4. Break-even, target profit, margin of safety as required, in **units and rupees**.\n5. Evaluate proposals by comparing **profit** (and risk measures).\n6. State assumptions or limitations if asked.\n\n**Examiners' comments**\n\n- **Autumn 2023 Q5 (8 marks, 64% pass):** the variable portion of indirect labour and power was not separated and deducted; the fixed portion of selling and distribution was left out of fixed costs.\n- **Spring 2022 Q4 (10 marks, 23% pass):** sales commission was treated as fixed; annual rent was deducted from **monthly** contribution; the existing contribution margin was used without recalculation; margin of safety was wrongly computed as profit ÷ sales.\n- **Autumn 2022 Q6 (7 marks, 30% pass):** break-even units used one product's contribution only; margin of safety units were not computed separately for each product; advertising cost was ignored in evaluating a suggestion.\n\n**Checks**\n\n- Profit at budget = margin of safety (units) × contribution per unit (single product).\n- Break-even sales × C/S ratio = fixed costs.\n- Make sure time periods match (monthly vs annual).",
+      "source_ids": [
+        "R8",
+        "R4",
+        "R6"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Contribution",
+      "definition": "Selling price less variable cost; the amount available to cover fixed costs and profit."
+    },
+    {
+      "term": "C/S ratio",
+      "definition": "Contribution as a percentage of sales revenue."
+    },
+    {
+      "term": "Break-even point",
+      "definition": "The level of activity at which total revenue equals total cost."
+    },
+    {
+      "term": "Margin of safety",
+      "definition": "The amount by which budgeted or actual sales exceed break-even sales."
+    },
+    {
+      "term": "Relevant range",
+      "definition": "The range of activity within which cost behaviour assumptions hold."
+    },
+    {
+      "term": "Sales mix",
+      "definition": "The relative proportions in which products are sold."
+    },
+    {
+      "term": "Profit-volume chart",
+      "definition": "A graph of profit against sales volume or revenue."
+    },
+    {
+      "term": "Operating gearing",
+      "definition": "Contribution divided by profit; a measure of profit sensitivity to volume."
+    },
+    {
+      "term": "Sensitivity analysis",
+      "definition": "Finding how far a variable can change before profit reaches zero or a target."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Break-even",
+      "content": "BE units = Fixed costs ÷ Contribution per unit\nBE sales = Fixed costs ÷ C/S ratio",
+      "when_to_use": "Single product."
+    },
+    {
+      "name": "Target profit",
+      "content": "Units = (Fixed costs + Target profit) ÷ Contribution per unit\nSales = (Fixed costs + Target profit) ÷ C/S ratio",
+      "when_to_use": "Target profit."
+    },
+    {
+      "name": "Margin of safety",
+      "content": "MOS = Budgeted sales − BE sales\nMOS % = MOS ÷ Budgeted sales × 100",
+      "when_to_use": "Risk."
+    },
+    {
+      "name": "Multi-product",
+      "content": "Weighted C/S = Total contribution ÷ Total sales\nBE batches = Fixed costs ÷ Contribution per batch",
+      "when_to_use": "Several products."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Ali Cycles Limited sells a children's bicycle at Rs. 1,200 per unit; variable cost Rs. 720 per unit; fixed costs Rs. 9,600,000 a year. Budgeted sales are 25,000 units.\nCalculate contribution, C/S ratio, break-even, margin of safety and budgeted profit; also the units needed for a profit of Rs. 3,600,000.",
+      "solution_steps": [
+        "Contribution = Rs. 1,200 − Rs. 720 = Rs. 480 per unit; C/S ratio = Rs. 480 ÷ Rs. 1,200 = 40%.",
+        "Break-even = Rs. 9,600,000 ÷ Rs. 480 = 20,000 units; in sales Rs. 9,600,000 ÷ 40% = Rs. 24,000,000.",
+        "Margin of safety = 25,000 units − 20,000 units = 5,000 units; 5,000 units ÷ 25,000 units = 20%.",
+        "Budgeted profit = 5,000 units × Rs. 480 = Rs. 2,400,000 (check: 25,000 units × Rs. 480 − Rs. 9,600,000 = Rs. 2,400,000 ✓).",
+        "Units for Rs. 3,600,000 profit = (Rs. 9,600,000 + Rs. 3,600,000) ÷ Rs. 480 = 27,500 units."
+      ],
+      "final_answer": "Break-even 20,000 units (Rs. 24 million); MOS 20%; profit Rs. 2.4 million; 27,500 units for Rs. 3.6 million.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Saba Kitchenware Limited sells P (price Rs. 1,000, variable cost Rs. 600) and Q (price Rs. 2,000, variable cost Rs. 1,500) in the unit ratio 3:2. Fixed costs are Rs. 13,200,000. Budgeted sales: P 24,000 units, Q 16,000 units.\nCalculate break-even units and sales, the weighted C/S ratio and the margin of safety.",
+      "solution_steps": [
+        "Batch (3 P + 2 Q): contribution = 3 units × Rs. 400 + 2 units × Rs. 500 = Rs. 2,200; sales = 3 units × Rs. 1,000 + 2 units × Rs. 2,000 = Rs. 7,000.",
+        "Break-even batches = Rs. 13,200,000 ÷ Rs. 2,200 = 6,000 batches → P 18,000 units; Q 12,000 units.",
+        "Break-even sales = 6,000 batches × Rs. 7,000 = Rs. 42,000,000.",
+        "Weighted C/S ratio = Rs. 2,200 ÷ Rs. 7,000 = 31.43% (check: Rs. 13,200,000 ÷ 31.43% ≈ Rs. 42,000,000 ✓).",
+        "Budgeted sales = 24,000 units × Rs. 1,000 + 16,000 units × Rs. 2,000 = Rs. 56,000,000 (8,000 batches).",
+        "Margin of safety = Rs. 56,000,000 − Rs. 42,000,000 = Rs. 14,000,000, i.e. 25% of budgeted sales.",
+        "Budgeted profit = 2,000 batches × Rs. 2,200 = Rs. 4,400,000."
+      ],
+      "final_answer": "Break-even P 18,000 units, Q 12,000 units (Rs. 42 million); MOS 25%; profit Rs. 4.4 million.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Continuing E2, marketing proposes cutting P's price by 5% (to Rs. 950), which is expected to raise P's volume by 20%. Extra advertising will cost Rs. 1,000,000. Q is unaffected.\nEvaluate the proposal using profit, break-even sales and margin of safety.",
+      "solution_steps": [
+        "New P volume = 24,000 units × 1.2 = 28,800 units; contribution = Rs. 950 − Rs. 600 = Rs. 350 per unit.",
+        "New contribution = 28,800 units × Rs. 350 + 16,000 units × Rs. 500 = Rs. 10,080,000 + Rs. 8,000,000 = Rs. 18,080,000.",
+        "New fixed costs = Rs. 13,200,000 + Rs. 1,000,000 = Rs. 14,200,000; new profit = Rs. 3,880,000 (existing Rs. 4,400,000): Rs. 520,000 lower.",
+        "New sales = 28,800 units × Rs. 950 + 16,000 units × Rs. 2,000 = Rs. 27,360,000 + Rs. 32,000,000 = Rs. 59,360,000.",
+        "Weighted C/S = Rs. 18,080,000 ÷ Rs. 59,360,000 = 30.46%; break-even sales = Rs. 14,200,000 ÷ 30.46% = Rs. 46,621,239.",
+        "Margin of safety = Rs. 59,360,000 − Rs. 46,621,239 = Rs. 12,738,761, i.e. 21.46% (down from 25%).",
+        "Conclusion: reject the proposal; profit falls and risk rises. To match the current profit, P would need contribution of Rs. 4,400,000 + Rs. 14,200,000 − Rs. 8,000,000 = Rs. 10,600,000, i.e. Rs. 10,600,000 ÷ Rs. 350 = 30,286 units (a 26.2% volume increase, not 20%)."
+      ],
+      "final_answer": "Profit falls by Rs. 520,000 and MOS falls to 21.46%: reject.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Computing margin of safety % as break-even ÷ budgeted sales.",
+      "correct_way": "MOS % = (Budgeted − Break-even) ÷ Budgeted."
+    },
+    {
+      "mistake": "Treating sales commission or delivery as fixed.",
+      "correct_way": "They vary with sales and are variable costs."
+    },
+    {
+      "mistake": "Mixing monthly and annual figures.",
+      "correct_way": "Convert everything to the same period."
+    },
+    {
+      "mistake": "Using one product's contribution for multi-product break-even.",
+      "correct_way": "Use the batch contribution or weighted C/S ratio."
+    },
+    {
+      "mistake": "Applying growth to total revenue instead of each product.",
+      "correct_way": "Recompute each product's price and quantity separately."
+    },
+    {
+      "mistake": "Taking fixed/variable split as a % of sales when it is a % of costs.",
+      "correct_way": "Read the basis given in the question."
+    }
+  ],
+  "exam_tips": [
+    "Write contribution per unit before anything else.",
+    "Give break-even in both units and rupees.",
+    "For multi-products, state the mix assumption.",
+    "Check profit = MOS × contribution per unit (single product)."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Price Rs. 500; variable cost Rs. 300; fixed costs Rs. 4,000,000. Break-even is:",
+      "options": [
+        "8,000 units",
+        "13,333 units",
+        "20,000 units",
+        "10,000 units"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 4,000,000 ÷ Rs. 200 = 20,000 units.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which is an assumption of CVP analysis?",
+      "options": [
+        "Selling price is constant",
+        "Fixed costs rise with output",
+        "Sales mix keeps changing",
+        "Variable cost falls per unit"
+      ],
+      "answer": 0,
+      "explanation": "CVP assumes a constant selling price per unit.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Budgeted sales Rs. 50 million; break-even sales Rs. 40 million. The margin of safety is:",
+      "options": [
+        "80% of budgeted sales",
+        "25% of budgeted sales",
+        "Rs. 90 million in total",
+        "20% of budgeted sales"
+      ],
+      "answer": 3,
+      "explanation": "(Rs. 50 million − Rs. 40 million) ÷ Rs. 50 million = 20%.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "C/S ratio 35%; fixed costs Rs. 7,000,000. Break-even sales are:",
+      "options": [
+        "Rs. 20,000,000",
+        "Rs. 2,450,000",
+        "Rs. 10,769,231",
+        "Rs. 24,500,000"
+      ],
+      "answer": 0,
+      "explanation": "Rs. 7,000,000 ÷ 0.35 = Rs. 20,000,000.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Contribution Rs. 250 per unit; fixed costs Rs. 5,000,000; target profit Rs. 1,500,000. Required sales are:",
+      "options": [
+        "20,000 units",
+        "26,000 units",
+        "14,000 units",
+        "6,000 units"
+      ],
+      "answer": 1,
+      "explanation": "(Rs. 5,000,000 + Rs. 1,500,000) ÷ Rs. 250 = 26,000 units.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Products X and Y sold 2:1. Contribution X Rs. 300, Y Rs. 600; fixed costs Rs. 6,000,000. Break-even units of X are:",
+      "options": [
+        "5,000 units",
+        "10,000 units",
+        "7,500 units",
+        "6,667 units"
+      ],
+      "answer": 1,
+      "explanation": "Batch contribution Rs. 1,200; 5,000 batches; X = 10,000 units.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "If fixed costs rise and everything else is unchanged, the margin of safety will:",
+      "options": [
+        "Rise",
+        "Stay the same",
+        "Fall",
+        "Double"
+      ],
+      "answer": 2,
+      "explanation": "Higher fixed costs raise break-even, reducing the margin of safety.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Total sales Rs. 80 million and total contribution Rs. 28 million. The weighted C/S ratio is:",
+      "options": [
+        "28%",
+        "40%",
+        "65%",
+        "35%"
+      ],
+      "answer": 3,
+      "explanation": "Rs. 28 million ÷ Rs. 80 million = 35%.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "On a P/V chart, the line crosses the horizontal axis at:",
+      "options": [
+        "The break-even point",
+        "Fixed costs level",
+        "Maximum capacity",
+        "Zero sales volume"
+      ],
+      "answer": 0,
+      "explanation": "Profit is zero at break-even.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Budgeted profit Rs. 3,000,000 on sales of Rs. 40,000,000. The price can fall before break-even by:",
+      "options": [
+        "5.0% of the price",
+        "7.5% of the price",
+        "10.0% of the price",
+        "12.5% of the price"
+      ],
+      "answer": 1,
+      "explanation": "Rs. 3,000,000 ÷ Rs. 40,000,000 = 7.5%.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Contribution Rs. 12 million; profit Rs. 3 million. A 10% fall in volume reduces profit by:",
+      "options": [
+        "10% of profit",
+        "25% of profit",
+        "30% of profit",
+        "40% of profit"
+      ],
+      "answer": 3,
+      "explanation": "Operating gearing = 4; profit falls 10% × 4 = 40% (Rs. 1.2 million ÷ Rs. 3 million).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Monthly contribution is Rs. 900,000 and annual fixed costs are Rs. 8,400,000. Annual profit is:",
+      "options": [
+        "Rs. 500,000",
+        "Rs. 7,500,000",
+        "Rs. 2,400,000",
+        "Rs. 10,800,000"
+      ],
+      "answer": 2,
+      "explanation": "Annual contribution Rs. 10,800,000 − Rs. 8,400,000 = Rs. 2,400,000.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State five assumptions of cost-volume-profit analysis.",
+      "model_answer": "1. Costs can be divided into **fixed** and **variable** elements.\n2. **Selling price** per unit is constant at all volumes.\n3. **Variable cost** per unit is constant.\n4. **Fixed costs** remain constant within the relevant range.\n5. For several products, the **sales mix** is constant (and production equals sales).",
+      "marking_points": [
+        {
+          "point": "Assumption 1",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 2",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 3",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 4",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 5",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Kiran Cosmetics Limited's monthly data: sales 20,000 jars at Rs. 800; direct material Rs. 250 per jar; direct labour Rs. 1,000,000 a month (permanent staff, paid regardless of output); variable overheads 40% of direct material; sales commission 5% of sales; delivery Rs. 30 per jar; factory rent Rs. 600,000 a month; administration Rs. 1,800,000 a year.\nCalculate the annual break-even sales (jars and rupees) and the margin of safety %.",
+      "model_answer": "1. Variable cost per jar = Rs. 250 + 40% × Rs. 250 + 5% × Rs. 800 + Rs. 30 = Rs. 250 + Rs. 100 + Rs. 40 + Rs. 30 = **Rs. 420**.\n2. Contribution per jar = Rs. 800 − Rs. 420 = **Rs. 380**; C/S ratio = **47.5%**.\n3. Annual fixed costs: labour Rs. 1,000,000 × 12 = Rs. 12,000,000; rent Rs. 600,000 × 12 = Rs. 7,200,000; administration Rs. 1,800,000.\n4. Total fixed = **Rs. 21,000,000** a year.\n5. Break-even = Rs. 21,000,000 ÷ Rs. 380 = **55,263 jars** a year.\n6. Break-even sales = Rs. 21,000,000 ÷ 47.5% = **Rs. 44,210,526**.\n7. Annual sales: 20,000 jars × 12 months = 240,000 jars (Rs. 192,000,000).\n8. Margin of safety = (240,000 − 55,263) jars ÷ 240,000 jars = **76.97%**.",
+      "marking_points": [
+        {
+          "point": "Variable cost",
+          "marks": 1
+        },
+        {
+          "point": "Contribution and C/S",
+          "marks": 1
+        },
+        {
+          "point": "Fixed annualised",
+          "marks": 1
+        },
+        {
+          "point": "Total fixed",
+          "marks": 1
+        },
+        {
+          "point": "BE jars",
+          "marks": 1
+        },
+        {
+          "point": "BE rupees",
+          "marks": 1
+        },
+        {
+          "point": "Annual sales",
+          "marks": 1
+        },
+        {
+          "point": "MOS %",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Zafar Electricals Limited sells one product at Rs. 4,000; variable cost Rs. 2,600; fixed costs Rs. 28,000,000; current sales 25,000 units. Option A: automate, cutting variable cost to Rs. 2,200 but raising fixed costs to Rs. 38,000,000. Option B: keep current methods.\n(a) Calculate profit, break-even and margin of safety for each option at 25,000 units.\n(b) Calculate the volume at which both options give the same profit and comment.",
+      "model_answer": "1. Current: contribution Rs. 1,400; profit = 25,000 × Rs. 1,400 − Rs. 28,000,000 = **Rs. 7,000,000**.\n2. Current break-even = Rs. 28,000,000 ÷ Rs. 1,400 = **20,000 units**; MOS = **20%**.\n3. Option A: contribution Rs. 1,800; profit = 25,000 × Rs. 1,800 − Rs. 38,000,000 = **Rs. 7,000,000**.\n4. Option A break-even = Rs. 38,000,000 ÷ Rs. 1,800 = **21,111 units**; MOS = **15.56%**.\n5. Indifference: Rs. 1,400Q − Rs. 28,000,000 equals Rs. 1,800Q − Rs. 38,000,000, so Q = Rs. 10,000,000 ÷ Rs. 400 = **25,000 units**.\n6. Above 25,000 units, automation gives higher profit; below it, current methods are better.\n7. Comment: automation raises operating gearing and risk (higher break-even, lower MOS); choose it only if sales are expected to grow above 25,000 units.",
+      "marking_points": [
+        {
+          "point": "Current profit",
+          "marks": 1
+        },
+        {
+          "point": "Current BE and MOS",
+          "marks": 1
+        },
+        {
+          "point": "A profit",
+          "marks": 1
+        },
+        {
+          "point": "A BE and MOS",
+          "marks": 1
+        },
+        {
+          "point": "Indifference point",
+          "marks": 1
+        },
+        {
+          "point": "Interpretation",
+          "marks": 1
+        },
+        {
+          "point": "Risk comment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "How do I calculate the break-even point?",
+    "What's the margin of safety and how is it expressed?",
+    "How do I find the sales needed for a target profit?",
+    "How do I handle break-even with several products?",
+    "What are the assumptions of CVP analysis?",
+    "How do I evaluate a price cut using CVP?",
+    "What does a P/V chart show?",
+    "What is operating gearing?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Multi-product break-even sales value and margin of safety for next year with growth and cost changes; 49% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4",
+      "marks": 10,
+      "what_was_tested": "Break-even sales and margin of safety % for two products with projections; 74% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: CVP assumptions",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q7",
+      "marks": 16,
+      "what_was_tested": "Multi-product break-even with wastage (10) and revised sales mix for a target profit (6); 52% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1",
+      "marks": 9,
+      "what_was_tested": "Multi-product break-even sales and product-wise quantities (fixed labour, 60% VOH, variable commission, monthly to annual); 63% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Margin of safety and fixed cost savings needed for a 20% margin of safety; 38% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Multi-product break-even sales and product-wise break-even; 64% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6",
+      "marks": 7,
+      "what_was_tested": "Break-even revenue and margin of safety units for two products (5) and advice on suggestions (2); 30% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q4",
+      "marks": 10,
+      "what_was_tested": "Net profit and margin of safety % under two options with financing at 14%; 23% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Multi-product break-even using a weighted average ratio and target profit",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2019/CAF-3-CMA-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2019/CAF-3-CMA-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2025/&file=CAF-3-CMA-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2025/CAF-3-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Comment-only session (Autumn 2019): marks are null.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

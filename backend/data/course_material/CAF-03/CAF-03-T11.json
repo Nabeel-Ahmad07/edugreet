@@ -1,0 +1,552 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T11",
+  "order": 11,
+  "section": "B",
+  "title": "Applying ICT: automation, intelligent agents, extended reality and edge computing",
+  "standards": [
+    "Syllabus B.3"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.3 (P2/T2): Apply Information and Communication Technologies (ICT) to enhance the efficiency and effectiveness of an organization's systems"
+  ],
+  "summary": "This chapter covers how ICT improves efficiency and effectiveness, robotic process automation, intelligent agents, virtual and augmented reality, edge computing, and other ICT tools and how to evaluate them.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Using ICT to improve efficiency and effectiveness",
+      "content": "The syllabus asks students to **apply Information and Communication Technologies (ICT) to enhance the efficiency and effectiveness of an organization's systems** (B.3).\n\n**Information and communication technologies (ICT)** include hardware, software, networks, the internet, mobile technology, collaboration tools and newer technologies such as automation, extended reality and edge computing.\n\n**Ways ICT improves organisations**\n\n| Aim | ICT examples |\n|---|---|\n| Automating routine work | Robotic process automation, workflow systems |\n| Faster communication | Email, messaging, video conferencing, collaboration platforms |\n| Better decisions | Dashboards, analytics, intelligent agents |\n| Customer service | Self-service portals, mobile apps, chatbots |\n| Remote working | Cloud applications, VPNs |\n| Training and design | Virtual and augmented reality |\n| Real-time operations | IoT sensors and edge computing |\n| Paperless processes | Document management, e-signatures, e-invoicing |\n\n**Applying ICT in a scenario**\n\n1. Identify the **problem** (delays, errors, duplicated work, poor visibility).\n2. Choose a **suitable technology**.\n3. Explain **how it works** in that context.\n4. State the **benefit** (time saved, errors reduced, better service) and any **risks or costs**.\n\n**Example.** A logistics company's staff re-enter shipment details into several screens and customers phone to ask about deliveries. Integration and RPA can remove re-entry, while a self-service tracking portal updated automatically from the system reduces calls.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Robotic process automation (RPA)",
+      "content": "**Robotic process automation (RPA)** uses **software robots (\"bots\")** to perform **repetitive, rule-based tasks** by mimicking how humans interact with applications: logging in, copying data, filling forms, clicking buttons and sending emails.\n\n**Features of RPA and their benefits**\n\n1. **Rule-based automation:** follows defined rules exactly, so processing is **consistent and accurate**, with fewer errors.\n2. **Non-invasive technology:** works through existing user interfaces **without changing underlying systems**, so it can be deployed quickly and cheaply around legacy systems.\n3. **Scalability and flexibility:** more bots can be deployed for peak volumes and redeployed to other processes.\n4. **24/7 operation:** bots work continuously, increasing throughput and speed.\n5. **Audit trail:** every action is logged, supporting **compliance and audit**.\n6. **Integration across applications:** moves data between systems that lack direct interfaces.\n\n**Suitable processes:** invoice processing, bank reconciliations, payroll data entry, customer onboarding checks, report generation, data migration.\n\n**Limitations:** unsuitable for tasks needing judgment; bots break when screens change; poor processes automated stay poor; bots need governance and access controls.\n\n**Autumn 2026 Q3(b)(i)** (5 marks, 20% pass for Q3): explain three RPA features and their benefits to a large organisation. The examiners noted that students repeated \"automates repetitive tasks\" instead of giving **distinct** features. Examples they wanted included **non-invasive technology, rule-based automation and scalability/flexibility**.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Intelligent agents",
+      "content": "An **intelligent agent** is software that **perceives its environment** (through data or sensors), **makes decisions** and **acts** to achieve goals, sometimes learning from experience.\n\n**Types of intelligent agents and how they operate**\n\n1. **Simple reflex agents:** act only on the **current situation** using **condition-action rules** (\"if temperature above 30°C, switch on cooling\"). No memory of the past.\n2. **Model-based reflex agents:** keep an **internal model** of the world, tracking how it changes, so they can act sensibly when not everything is visible (a robot vacuum remembering cleaned areas).\n3. **Goal-based agents:** choose actions that move towards a **defined goal**, considering future consequences (a route planner finding the path to a destination).\n4. **Utility-based agents:** choose the action giving the **highest expected utility** when there are trade-offs (balancing delivery speed against cost and fuel).\n5. **Learning agents:** **improve performance over time** by learning from feedback (a recommendation engine refining suggestions from clicks).\n\n**Business uses**\n\n- chatbots and virtual assistants answering customer queries;\n- automated trading and pricing agents;\n- fraud monitoring agents;\n- smart building management;\n- personal assistants scheduling meetings.\n\n**Autumn 2026 Q3(b)(ii)** (5 marks): identify three types of intelligent agents and explain how each operates. The examiners noted that many answers only **named** the types without explaining **how each operates**.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Virtual reality and augmented reality",
+      "content": "**Virtual reality (VR)** creates a **fully immersive, computer-generated environment**, experienced through a headset, which replaces the user's view of the real world.\n\n**Augmented reality (AR)** **overlays digital information** (text, images, instructions) on the **real-world view**, through smart glasses, tablets or phones. **Mixed reality** blends both, letting digital objects interact with the real world.\n\n**Benefits of VR**\n\n- **realistic, safe training** for dangerous or costly tasks (pilots, surgeons, machine operators);\n- **better customer experience** (virtual tours of property, showrooms, hotels);\n- **design and prototyping** without physical models;\n- **remote collaboration** in shared virtual spaces.\n\n**Challenges of VR**\n\n- **expensive specialised hardware** must be bought or arranged;\n- creating **high-quality content** needs advanced technology and expertise;\n- **user discomfort** (motion sickness, eye strain) from extended use;\n- integration with existing systems and limited user adoption.\n\n**AR uses:** field technicians seeing repair instructions and specifications in smart glasses; warehouse \"pick-by-vision\"; retail apps showing furniture in a room.\n\n**Past questions**\n\n- **Spring 2026 Q5(b)** (4 marks, 32% pass for Q5): two benefits and two challenges of VR. The examiners noted that students missed challenges such as **expensive hardware, content expertise and user discomfort**.\n- **Autumn 2026 Q1(viii)** (1 mark): smart glasses overlaying repair instructions on technicians' view demonstrated **augmented reality**.",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Edge computing",
+      "content": "**Edge computing** processes data **close to where it is generated** (on devices or local \"edge\" servers) rather than sending everything to a central data centre or cloud.\n\n**Key features and benefits**\n\n1. **Reduced latency:** decisions are made in milliseconds because data need not travel to a distant server; essential for autonomous vehicles, industrial safety and medical devices.\n2. **Bandwidth efficiency:** only summarised or important data are sent to the cloud, reducing network traffic and cost.\n3. **Reliability:** devices keep working if the connection to the cloud is lost.\n4. **Enhanced privacy and security:** sensitive data can be processed locally rather than transmitted.\n5. **Scalability and flexibility:** processing is distributed across many devices.\n\n**Edge versus cloud**\n\n| Edge computing | Cloud computing |\n|---|---|\n| Processing near the data source | Processing in central data centres |\n| Very low latency | Higher latency |\n| Limited local capacity | Massive scalable capacity |\n| Suits real-time control | Suits large-scale storage and analytics |\n\nThey are **complementary**: edge handles immediate decisions; the cloud stores data and runs heavy analytics.\n\n**Autumn 2026 Q1(ix)** (1 mark): an autonomous vehicle processing sensor data locally and braking within milliseconds demonstrated **reduced latency**.\n\n**Risks:** many distributed devices to secure and update, physical tampering, and management complexity.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Other ICT applications and evaluating them",
+      "content": "**Other ICT tools that improve efficiency**\n\n- **Workflow and business process management systems:** route approvals automatically, track status and enforce rules.\n- **Document management and e-signatures:** paperless storage, search and secure approval.\n- **Collaboration platforms and video conferencing:** shared documents and meetings across locations.\n- **Customer self-service portals and chatbots:** answer common queries 24/7.\n- **Mobile applications:** field staff capture data at source (photos, signatures, GPS).\n- **E-commerce and e-invoicing:** electronic ordering and billing with suppliers and customers.\n- **3D printing:** rapid prototyping and on-demand spare parts.\n\n**Evaluating an ICT proposal**\n\n| Question | Consideration |\n|---|---|\n| Does it solve a real problem? | Link to business objectives |\n| What are the costs? | Purchase, implementation, training, maintenance |\n| What are the benefits? | Time, errors, revenue, customer satisfaction |\n| Is it compatible? | Integration with existing systems |\n| What are the risks? | Security, privacy, dependency on vendors |\n| Will people use it? | Training, change management |\n\n**Example (own).** An insurer's claims staff manually copy data from emailed claim forms into the claims system and chase approvals by phone. A combination of **intelligent document capture**, **RPA** to enter data, and a **workflow system** for approvals cuts processing time from five days to one. Staff then focus on complex claims requiring judgment.\n\n**Answer tip.** In scenario questions, propose distinct technologies or improvements for distinct problems, and state the benefit of each.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "ICT",
+      "definition": "Information and communication technologies used to capture, process and communicate information."
+    },
+    {
+      "term": "Robotic process automation",
+      "definition": "Software bots performing repetitive, rule-based tasks through existing interfaces."
+    },
+    {
+      "term": "Non-invasive automation",
+      "definition": "Automation that works without changing underlying systems."
+    },
+    {
+      "term": "Intelligent agent",
+      "definition": "Software that perceives its environment, decides and acts to achieve goals."
+    },
+    {
+      "term": "Utility-based agent",
+      "definition": "An agent choosing actions with the highest expected utility."
+    },
+    {
+      "term": "Learning agent",
+      "definition": "An agent improving performance through feedback."
+    },
+    {
+      "term": "Virtual reality",
+      "definition": "A fully immersive computer-generated environment."
+    },
+    {
+      "term": "Augmented reality",
+      "definition": "Digital information overlaid on the real-world view."
+    },
+    {
+      "term": "Edge computing",
+      "definition": "Processing data close to where it is generated."
+    },
+    {
+      "term": "Latency",
+      "definition": "Delay between an event and the system's response."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "RPA features",
+      "content": "Rule-based, non-invasive, scalable/flexible, 24/7, audit trail, cross-application",
+      "when_to_use": "RPA questions."
+    },
+    {
+      "name": "Agent types",
+      "content": "Simple reflex → model-based → goal-based → utility-based → learning",
+      "when_to_use": "Intelligent agent questions."
+    },
+    {
+      "name": "Edge benefits",
+      "content": "Reduced latency, bandwidth efficiency, reliability, privacy, scalability",
+      "when_to_use": "Edge computing questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify the technology: (a) trainee pilots practise emergency landings in a fully simulated cockpit seen through a headset; (b) warehouse staff see picking locations highlighted through smart glasses; (c) a bot copies invoice data from emails into the accounting system; (d) a factory robot stops within milliseconds using local sensor processing.",
+      "solution_steps": [
+        "(a) A fully immersive simulated environment: virtual reality.",
+        "(b) Digital information overlaid on the real view: augmented reality.",
+        "(c) Software automating rule-based data entry: robotic process automation.",
+        "(d) Local processing for immediate response: edge computing (reduced latency)."
+      ],
+      "final_answer": "(a) VR; (b) AR; (c) RPA; (d) edge computing.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A car-hire company wants to use intelligent agents. Suggest how three types of agent could operate in its business.",
+      "solution_steps": [
+        "Simple reflex agent: a rule in the booking system automatically blocks a booking if the driver's licence has expired (condition-action rule).",
+        "Goal-based agent: a fleet assistant plans which cars to move between branches to meet tomorrow's bookings, choosing actions that achieve that goal.",
+        "Utility-based agent: a pricing agent sets daily rates balancing occupancy, revenue and competitor prices to maximise expected profit.",
+        "A learning agent could also refine demand forecasts and pricing as it observes actual bookings."
+      ],
+      "final_answer": "Reflex for rule checks, goal-based for fleet positioning, utility-based for pricing.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A bank's operations team spends 2,000 hours a month copying data between its legacy loan system and a newer CRM, with an error rate of 3%. Explain three RPA features that would benefit the bank, and two risks.",
+      "solution_steps": [
+        "Non-invasive technology: bots use the existing screens of both systems, so the bank need not modify the legacy loan system or build costly interfaces.",
+        "Rule-based automation: bots follow the same rules every time, cutting the 3% error rate and improving data consistency.",
+        "Scalability and 24/7 operation: more bots can be added at month-end peaks and work overnight, freeing much of the 2,000 hours for higher-value work.",
+        "Risk 1: bots break if screens or fields change, so change management must include bot updates.",
+        "Risk 2: bots need system credentials; weak control over bot accounts could allow misuse, so access must be restricted and monitored."
+      ],
+      "final_answer": "Non-invasive, rule-based and scalable bots save time and errors; manage screen-change and access risks.",
+      "section_id": "S2"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Repeating 'automates repetitive tasks' as several RPA features.",
+      "correct_way": "Give distinct features: non-invasive, rule-based, scalable."
+    },
+    {
+      "mistake": "Naming agent types without explaining how they operate.",
+      "correct_way": "Explain the decision mechanism of each type."
+    },
+    {
+      "mistake": "Confusing VR with AR.",
+      "correct_way": "VR replaces reality; AR overlays information on it."
+    },
+    {
+      "mistake": "Listing only benefits of VR when challenges are asked.",
+      "correct_way": "Mention hardware cost, content expertise and user discomfort."
+    },
+    {
+      "mistake": "Treating edge computing as a replacement for the cloud.",
+      "correct_way": "They are complementary."
+    },
+    {
+      "mistake": "Proposing technology without linking to a problem.",
+      "correct_way": "State the problem, the technology and the benefit."
+    }
+  ],
+  "exam_tips": [
+    "Use 'feature → benefit' pairs for RPA questions.",
+    "Describe each agent type's decision rule in one sentence.",
+    "Learn one clear example each for VR, AR and edge computing.",
+    "Keep improvements distinct and linked to scenario issues."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Smart glasses overlaying repair instructions on a technician's view are:",
+      "options": [
+        "Virtual reality",
+        "Augmented reality",
+        "Quantum computing",
+        "Robotic process automation"
+      ],
+      "answer": 1,
+      "explanation": "AR overlays reality.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Software bots performing rule-based data entry are:",
+      "options": [
+        "Robotic process automation",
+        "Virtual reality",
+        "Edge computing",
+        "Blockchain"
+      ],
+      "answer": 0,
+      "explanation": "RPA.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Processing data near its source to cut response time is:",
+      "options": [
+        "Cloud archiving",
+        "Data warehousing",
+        "Edge computing",
+        "Mainframe batch"
+      ],
+      "answer": 2,
+      "explanation": "Edge.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A fully immersive simulated environment is:",
+      "options": [
+        "Augmented reality",
+        "Edge computing",
+        "RPA",
+        "Virtual reality"
+      ],
+      "answer": 3,
+      "explanation": "VR.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A car braking within milliseconds using local processing shows:",
+      "options": [
+        "Bandwidth efficiency",
+        "Reduced latency",
+        "Measured service",
+        "Data minimisation"
+      ],
+      "answer": 1,
+      "explanation": "Latency.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "RPA working without changing underlying systems is described as:",
+      "options": [
+        "Non-invasive",
+        "Invasive",
+        "Prescriptive",
+        "Normalized"
+      ],
+      "answer": 0,
+      "explanation": "Non-invasive.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "An agent acting only on current input using condition-action rules is a:",
+      "options": [
+        "Learning agent",
+        "Utility-based agent",
+        "Simple reflex agent",
+        "Goal-based agent"
+      ],
+      "answer": 2,
+      "explanation": "Simple reflex.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A key challenge of VR is:",
+      "options": [
+        "Unlimited content",
+        "Lower training costs",
+        "No hardware needed",
+        "User discomfort in long use"
+      ],
+      "answer": 3,
+      "explanation": "Discomfort.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "An agent choosing actions with the highest expected benefit is:",
+      "options": [
+        "Simple reflex",
+        "Utility-based",
+        "Model-based",
+        "Rule-free"
+      ],
+      "answer": 1,
+      "explanation": "Utility.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A recommendation engine improving from user clicks is a:",
+      "options": [
+        "Learning agent",
+        "Simple reflex agent",
+        "Hardware driver",
+        "Static rule set"
+      ],
+      "answer": 0,
+      "explanation": "Learns from feedback.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "RPA is least suitable for tasks that:",
+      "options": [
+        "Are repetitive",
+        "Follow clear rules",
+        "Require complex judgment",
+        "Use structured data"
+      ],
+      "answer": 2,
+      "explanation": "Judgment-heavy tasks.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Sending only summarised data from devices to the cloud shows:",
+      "options": [
+        "Reduced latency",
+        "Measured service",
+        "Data replication",
+        "Bandwidth efficiency"
+      ],
+      "answer": 3,
+      "explanation": "Less network traffic.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain two benefits and two challenges of virtual reality for an organisation.",
+      "model_answer": "1. Benefit: **realistic, safe training** for specialised or dangerous tasks.\n2. Benefit: **enhanced customer experience**, such as virtual tours and showrooms.\n3. Challenge: **expensive specialised hardware** must be purchased or arranged.\n4. Challenge: **content creation needs advanced technology and expertise**, and extended use can cause **user discomfort**.",
+      "marking_points": [
+        {
+          "point": "Benefit 1",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 2",
+          "marks": 1
+        },
+        {
+          "point": "Challenge 1",
+          "marks": 1
+        },
+        {
+          "point": "Challenge 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Explain three features of robotic process automation and the benefit each provides to a large organisation.",
+      "model_answer": "1. **Rule-based automation:** bots follow defined rules consistently.\n2. Benefit: **fewer errors** and consistent processing.\n3. **Non-invasive technology:** bots work through existing interfaces without changing systems.\n4. Benefit: **quick, low-cost deployment** around legacy systems.\n5. **Scalability and flexibility:** bots can be added or redeployed for peaks, working 24/7, increasing **throughput and speed**.",
+      "marking_points": [
+        {
+          "point": "Feature 1",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 1",
+          "marks": 1
+        },
+        {
+          "point": "Feature 2",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 2",
+          "marks": 1
+        },
+        {
+          "point": "Feature 3 and benefit",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Identify three types of intelligent agents and explain how each operates, giving a business example.",
+      "model_answer": "1. **Simple reflex agent:** acts on the current input using condition-action rules, e.g. blocking a card when a rule detects an unusual location.\n2. **Goal-based agent:** selects actions that achieve a defined goal, considering future outcomes, e.g. route planning to reach destinations.\n3. **Utility-based agent:** chooses actions maximising expected utility where goals conflict, e.g. pricing to balance occupancy and revenue.\n4. **Learning agents** improve from feedback, e.g. recommendation engines.\n5. Explaining the **decision mechanism** of each type, not just naming it, is required.",
+      "marking_points": [
+        {
+          "point": "Simple reflex",
+          "marks": 1
+        },
+        {
+          "point": "Goal-based",
+          "marks": 1
+        },
+        {
+          "point": "Utility-based",
+          "marks": 1
+        },
+        {
+          "point": "Learning/example",
+          "marks": 1
+        },
+        {
+          "point": "Explanation quality",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "What counts as ICT in the syllabus?",
+    "What does robotic process automation do?",
+    "What are the main features of RPA?",
+    "What are the different types of intelligent agents?",
+    "What's the difference between VR and AR?",
+    "What are the challenges of virtual reality?",
+    "What is edge computing and why is it fast?",
+    "How should I apply ICT in scenario questions?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: smart glasses overlaying instructions (augmented reality)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: feature of edge computing in autonomous vehicles (reduced latency)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(b)(i)",
+      "marks": 5,
+      "what_was_tested": "Three features of robotic process automation and their benefits (Q3 pass rate 20%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3(b)(ii)",
+      "marks": 5,
+      "what_was_tested": "Three types of intelligent agents and how each operates",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(b)",
+      "marks": 4,
+      "what_was_tested": "Two benefits and two challenges of virtual reality (Q5 pass rate 32%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Placing RPA, intelligent agents, VR/AR and edge computing under outcome B.3 is my own mapping; ICAP's study text may cover some of them under B.8 (emerging technologies).",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

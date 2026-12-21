@@ -1,0 +1,545 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T07",
+  "order": 7,
+  "section": "A",
+  "title": "Normalization, data warehousing and ETL",
+  "standards": [
+    "Syllabus A.5"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "A.5 (P2/T2): Discuss database management, including database normalization, data warehousing, and the concepts of ETL (Extract, Transform, Load)"
+  ],
+  "summary": "This chapter covers relational keys and dependencies, the purpose of normalization and anomalies, the first three normal forms with a worked example, data warehouses and data marts, star schemas and OLAP, and the ETL and ELT processes.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Relational concepts needed for normalization",
+      "content": "This chapter continues outcome **A.5**: **database normalization, data warehousing and ETL**.\n\n**Relational terms**\n\n- **Table (relation):** rows and columns holding data about one entity, such as customers.\n- **Record (row / tuple):** one occurrence of the entity.\n- **Field (column / attribute):** one item of data about the entity.\n- **Primary key:** a field (or combination) that **uniquely identifies** each row, such as Customer ID.\n- **Composite key:** a primary key made of **two or more fields**, such as Sale ID plus Product ID.\n- **Foreign key:** a field in one table that refers to the primary key of another, linking tables.\n- **Candidate key:** any field or combination that could serve as the primary key.\n\n**Functional dependency.** Field B is functionally dependent on field A if each value of A determines exactly one value of B. For example, Product ID determines Product Name and Unit Price.\n\n**Types of dependency used in normalization**\n\n| Dependency | Meaning | Example |\n|---|---|---|\n| **Full** | A non-key field depends on the **whole** composite key | Quantity depends on Sale ID and Product ID together |\n| **Partial** | A non-key field depends on **only part** of a composite key | Product Name depends only on Product ID |\n| **Transitive** | A non-key field depends on **another non-key field** | Supplier City depends on Supplier Address, which depends on Supplier ID |\n\nUnderstanding these dependencies is essential because each normal form removes a particular kind of problem dependency.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "What normalization is and why it matters",
+      "content": "**Normalization** is the process of **organising data into related tables** so as to **reduce redundancy and avoid anomalies**, by applying a series of rules called **normal forms**.\n\n**Problems in unnormalized data (anomalies)**\n\n- **Insertion anomaly:** cannot record a new product until it is sold, because product details live only in the sales table.\n- **Update anomaly:** a customer's address appears in many rows; changing it in some rows but not others creates inconsistency.\n- **Deletion anomaly:** deleting the last sale of a product also deletes the only record of that product.\n\n**Importance of normalization**\n\n1. **Reduces data redundancy** by eliminating duplicate data.\n2. **Improves data integrity** by keeping accurate, reliable records in one place.\n3. **Improves consistency** across reports, because each fact is stored once.\n4. **Prevents anomalies** in inserting, updating and deleting.\n5. **Saves storage** and simplifies maintenance.\n6. Makes the database **easier to extend** and query logically.\n\n**Trade-off.** Highly normalized databases need **joins** across many tables, which can slow complex queries. Data warehouses therefore often use **denormalized** structures for reporting speed.\n\n**Spring 2026 Q3(a)** (6 marks, 64% pass for Q3): a trading company kept all its inventory, sales and customer data in one large table across spreadsheets, causing duplication, update anomalies and inconsistent reporting. Students had to explain normalization, its importance for the company, and the rules of the three common normal forms. The examiners noted omission of **reduced redundancy, enhanced integrity and improved consistency** as points of importance.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "First, second and third normal forms",
+      "content": "**First Normal Form (1NF)**\n\n- **Rule:** each field holds **atomic (single) values**; no **repeating groups** or multi-valued fields; each row is unique with a primary key.\n- **Fix:** split multi-valued fields into separate rows or a separate table.\n\n**Second Normal Form (2NF)**\n\n- **Prerequisite:** the table is in 1NF.\n- **Rule:** **no partial dependencies** – every non-key field depends on the **whole** primary key.\n- Only relevant where the primary key is **composite**; a 1NF table with a single-field key is automatically in 2NF.\n- **Fix:** move fields that depend on part of the key into a separate table keyed by that part.\n\n**Third Normal Form (3NF)**\n\n- **Prerequisite:** the table is in 2NF.\n- **Rule:** **no transitive dependencies** – non-key fields depend **only on the primary key**, not on other non-key fields.\n- **Fix:** move the dependent fields into a separate table keyed by the field they depend on.\n\n**Memory aid:** every non-key field depends on \"the key (1NF), the whole key (2NF) and nothing but the key (3NF)\".\n\n**Autumn 2026 Q5(a)(i)** (6 marks, 64% pass for Q5): evaluate three tables and modify each to reach the next normal form. The examiners noted that students did not state that **partial dependencies** must be removed to reach 2NF and **transitive dependencies** removed to reach 3NF.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Normalization worked through",
+      "content": "**Unnormalized table (own example): Orders**\n\n| Order ID | Order Date | Customer ID | Customer Name | Customer City | Items |\n|---|---|---|---|---|---|\n| O1 | 2-Mar | C10 | Bilal | Lahore | Pen x 3, Book x 1 |\n| O2 | 3-Mar | C11 | Hira | Karachi | Book x 2 |\n\n**Step 1 – 1NF.** \"Items\" holds several values. Create one row per order line, with Product and Quantity as separate fields. Primary key becomes **Order ID + Product** (composite).\n\n**Step 2 – 2NF.** In the order-line table, Order Date, Customer ID, Customer Name and Customer City depend **only on Order ID** (part of the key): a partial dependency. Split into:\n\n- **Orders** (Order ID, Order Date, Customer ID, Customer Name, Customer City);\n- **Order Lines** (Order ID, Product, Quantity), where Quantity depends on the whole key.\n\n**Step 3 – 3NF.** In Orders, Customer Name and Customer City depend on **Customer ID**, a non-key field: a transitive dependency. Split into:\n\n- **Orders** (Order ID, Order Date, Customer ID as foreign key);\n- **Customers** (Customer ID, Customer Name, Customer City).\n\n**Result.** Three tables (Customers, Orders, Order Lines) linked by keys. A customer's city is stored once, so changing it updates every order's view consistently; a customer can exist without an order; deleting an order does not delete the customer.\n\n**Exam presentation.** For each table: state the **current form**, the **problem dependency** or repeating group, and the **new table structure with keys**.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Data warehousing",
+      "content": "A **data warehouse** is a **central repository of integrated, historical data** from many sources, organised for **reporting, analysis and decision support** rather than day-to-day transactions.\n\n**Characteristics** (classic definition)\n\n1. **Subject-oriented:** organised around subjects such as sales, customers or products.\n2. **Integrated:** data from different systems are made consistent (common codes, formats, units).\n3. **Time-variant:** holds historical data over many periods for trend analysis.\n4. **Non-volatile:** data are loaded and read, not routinely changed or deleted.\n\n**Operational database (OLTP) versus data warehouse (OLAP)**\n\n| Operational database | Data warehouse |\n|---|---|\n| Supports daily transactions | Supports analysis and reporting |\n| Current data | Historical data |\n| Highly normalized | Often denormalized (star or snowflake schema) |\n| Many small updates | Mainly large read queries |\n\n**Related concepts**\n\n- **Data mart:** a smaller warehouse for one department (for example a finance data mart).\n- **Star schema:** a central **fact table** (sales amounts) linked to **dimension tables** (date, product, customer, region).\n- **OLAP cubes:** allow slicing, dicing, drill-down and roll-up of data.\n\n**Benefits:** a single version of the truth, faster reporting, historical trend analysis, and reduced load on operational systems. **Costs:** design effort, ETL development and ongoing maintenance.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "ETL: extract, transform and load",
+      "content": "**ETL** is the process that moves data from source systems into a data warehouse.\n\n**1. Extract**\n\n- Copy data from **source systems**: ERP, CRM, spreadsheets, web logs, external feeds.\n- Can be **full** extraction or **incremental** (only changes since the last run).\n\n**2. Transform**\n\n- **Cleanse** data: correct errors, remove duplicates, handle missing values.\n- **Standardise** formats, codes and units (dates, currencies, product codes).\n- **Integrate** data from different sources, apply business rules, derive new fields and aggregate.\n\n**3. Load**\n\n- Write the transformed data into the **warehouse** or data mart, either in **full** loads or **incremental** loads, often scheduled overnight or in near real time.\n- Validate that loaded totals reconcile to sources.\n\n**Importance of ETL in data integration**\n\n- **Consistency:** integrates **heterogeneous data** into a unified structure.\n- **Accuracy:** cleansing produces **reliable insights**.\n- **Efficiency:** data are prepared for **faster querying and reporting**.\n- **Historical tracking** and auditability of data movements.\n\n**ELT** (extract, load, transform) loads raw data first, often into a cloud data lake or warehouse, and transforms it there using the platform's processing power.\n\n**Autumn 2026 Q5(a)(ii)** (4 marks): explain each ETL stage and its importance. The examiners noted that students did not highlight **consistency, accuracy and efficiency** as the importance of ETL.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Primary key",
+      "definition": "A field or combination that uniquely identifies each row."
+    },
+    {
+      "term": "Composite key",
+      "definition": "A primary key made of two or more fields."
+    },
+    {
+      "term": "Foreign key",
+      "definition": "A field referring to the primary key of another table."
+    },
+    {
+      "term": "Partial dependency",
+      "definition": "A non-key field depending on only part of a composite key."
+    },
+    {
+      "term": "Transitive dependency",
+      "definition": "A non-key field depending on another non-key field."
+    },
+    {
+      "term": "Normalization",
+      "definition": "Organising data into related tables to reduce redundancy and anomalies."
+    },
+    {
+      "term": "Update anomaly",
+      "definition": "Inconsistency caused by changing data stored in several places."
+    },
+    {
+      "term": "Data warehouse",
+      "definition": "A central, integrated, historical repository for analysis."
+    },
+    {
+      "term": "Data mart",
+      "definition": "A smaller warehouse for one department or subject."
+    },
+    {
+      "term": "ETL",
+      "definition": "Extract, transform and load process moving data into a warehouse."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Normal forms",
+      "content": "1NF: atomic values, no repeating groups | 2NF: 1NF + no partial dependencies | 3NF: 2NF + no transitive dependencies",
+      "when_to_use": "Normalizing tables."
+    },
+    {
+      "name": "Warehouse characteristics",
+      "content": "Subject-oriented, integrated, time-variant, non-volatile",
+      "when_to_use": "Describing data warehouses."
+    },
+    {
+      "name": "ETL",
+      "content": "Extract (from sources) → Transform (cleanse, standardise, integrate) → Load (into warehouse)",
+      "when_to_use": "Data integration."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A table Customer(Customer ID, Name, Phone numbers) stores several phone numbers in one field, e.g. '0300-1112223, 042-5556667'. Which normal form is breached and how should it be fixed?",
+      "solution_steps": [
+        "The Phone numbers field holds multiple values, so the table is not in 1NF.",
+        "Create a separate table Customer Phones (Customer ID, Phone number) with one row per number.",
+        "The composite key of the new table is Customer ID plus Phone number; Customer ID is also a foreign key to Customer.",
+        "Each field now holds a single value, so both tables are in 1NF."
+      ],
+      "final_answer": "Breaches 1NF; move phone numbers to a separate table with one number per row.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Enrolment(Student ID, Course ID, Student Name, Course Title, Grade) has the composite key Student ID + Course ID. Normalize it to 3NF.",
+      "solution_steps": [
+        "The table is in 1NF (atomic values, composite key).",
+        "Student Name depends only on Student ID, and Course Title only on Course ID: partial dependencies, so not in 2NF.",
+        "Split into Students (Student ID, Student Name), Courses (Course ID, Course Title) and Enrolments (Student ID, Course ID, Grade).",
+        "Grade depends on the whole key, so Enrolments is in 2NF.",
+        "No non-key field depends on another non-key field in any table, so all three are in 3NF."
+      ],
+      "final_answer": "Students, Courses and Enrolments tables, all in 3NF.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A cement group has sales data in three regional ERPs using different product codes, date formats and currency (some in USD). It wants a group data warehouse for monthly management reports. Describe the ETL process it should apply and explain its importance.",
+      "solution_steps": [
+        "Extract: pull sales transactions nightly from each regional ERP, using incremental extraction of new and changed records.",
+        "Transform: map regional product codes to a single group code list; convert dates to one format; translate USD sales into rupees at agreed rates; remove duplicates and correct invalid customer codes.",
+        "Transform (continued): apply business rules such as excluding inter-company sales and summarising to the required level.",
+        "Load: insert the cleaned data into the warehouse fact and dimension tables and reconcile loaded totals with each ERP.",
+        "Importance: consistent integrated data from different systems, accurate figures through cleansing, and efficient reporting from a structure designed for queries."
+      ],
+      "final_answer": "Extract incrementally, transform (codes, dates, currency, cleansing, rules), load and reconcile; gains consistency, accuracy and efficiency.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Stating normal form rules without prerequisites.",
+      "correct_way": "2NF requires 1NF; 3NF requires 2NF."
+    },
+    {
+      "mistake": "Applying 2NF to tables with single-field keys.",
+      "correct_way": "Partial dependencies only arise with composite keys."
+    },
+    {
+      "mistake": "Not naming the dependency removed.",
+      "correct_way": "State 'remove partial dependency' (2NF) or 'transitive dependency' (3NF)."
+    },
+    {
+      "mistake": "Listing only the stages of ETL.",
+      "correct_way": "Also explain the importance: consistency, accuracy, efficiency."
+    },
+    {
+      "mistake": "Assuming warehouses must be fully normalized.",
+      "correct_way": "Warehouses often use denormalized star schemas."
+    },
+    {
+      "mistake": "Omitting redundancy, integrity and consistency when asked why normalization matters.",
+      "correct_way": "These were the points examiners expected."
+    }
+  ],
+  "exam_tips": [
+    "For each table show current form, problem, new tables and keys.",
+    "Use the phrase 'the key, the whole key and nothing but the key'.",
+    "Relate ETL transform steps to the scenario's specific inconsistencies.",
+    "Contrast OLTP and OLAP when explaining warehouses."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A field containing several values in one cell breaches:",
+      "options": [
+        "2NF",
+        "1NF",
+        "3NF",
+        "Referential integrity"
+      ],
+      "answer": 1,
+      "explanation": "Atomic values are required in 1NF.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Removing partial dependencies achieves:",
+      "options": [
+        "2NF",
+        "1NF",
+        "3NF",
+        "Denormalization"
+      ],
+      "answer": 0,
+      "explanation": "2NF.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "In ETL, cleansing and standardising data happen in the:",
+      "options": [
+        "Extract stage",
+        "Load stage",
+        "Transform stage",
+        "Archive stage"
+      ],
+      "answer": 2,
+      "explanation": "Transform.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A smaller warehouse for one department is a:",
+      "options": [
+        "Data lake",
+        "Data cube",
+        "Fact table",
+        "Data mart"
+      ],
+      "answer": 3,
+      "explanation": "Data mart.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "City depending on Address, which depends on Supplier ID, is a:",
+      "options": [
+        "Partial dependency",
+        "Transitive dependency",
+        "Full dependency",
+        "Multi-valued key"
+      ],
+      "answer": 1,
+      "explanation": "Non-key depends on non-key.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Losing product details when the last sale is deleted is a:",
+      "options": [
+        "Deletion anomaly",
+        "Insertion anomaly",
+        "Update anomaly",
+        "Referential cascade"
+      ],
+      "answer": 0,
+      "explanation": "Deletion anomaly.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A data warehouse is described as non-volatile because data are:",
+      "options": [
+        "Constantly overwritten",
+        "Deleted daily",
+        "Loaded and read, not routinely changed",
+        "Stored only in memory"
+      ],
+      "answer": 2,
+      "explanation": "Non-volatile.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A 1NF table with a single-field primary key is automatically in:",
+      "options": [
+        "3NF",
+        "BCNF",
+        "Unnormalized form",
+        "2NF"
+      ],
+      "answer": 3,
+      "explanation": "No partial dependency possible.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A central fact table linked to dimension tables is a:",
+      "options": [
+        "Hierarchical model",
+        "Star schema",
+        "Data lake",
+        "Linked list"
+      ],
+      "answer": 1,
+      "explanation": "Star schema.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "With key Sale ID + Product ID, Unit Price depending only on Product ID is:",
+      "options": [
+        "A partial dependency",
+        "A transitive dependency",
+        "A full dependency",
+        "Atomic"
+      ],
+      "answer": 0,
+      "explanation": "Depends on part of the key.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Loading raw data first and transforming inside the target platform is:",
+      "options": [
+        "OLTP",
+        "Normalization",
+        "ELT",
+        "Data masking"
+      ],
+      "answer": 2,
+      "explanation": "ELT.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A drawback of highly normalized databases for reporting is:",
+      "options": [
+        "More redundancy",
+        "More update anomalies",
+        "Less integrity",
+        "More joins slowing queries"
+      ],
+      "answer": 3,
+      "explanation": "Joins across many tables.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain database normalization and describe the rules and prerequisites of the first three normal forms.",
+      "model_answer": "1. **Normalization** organises data into related tables to reduce redundancy and avoid insertion, update and deletion anomalies.\n2. It improves **integrity and consistency** because each fact is stored once.\n3. **1NF:** fields hold atomic values, no repeating groups, each row has a primary key.\n4. **2NF:** prerequisite 1NF; **no partial dependencies** on part of a composite key.\n5. **3NF:** prerequisite 2NF; **no transitive dependencies** between non-key fields.\n6. Each step removes a type of dependency by moving fields to new tables linked by keys.",
+      "marking_points": [
+        {
+          "point": "Concept",
+          "marks": 1
+        },
+        {
+          "point": "Importance",
+          "marks": 1
+        },
+        {
+          "point": "1NF",
+          "marks": 1
+        },
+        {
+          "point": "2NF",
+          "marks": 1
+        },
+        {
+          "point": "3NF",
+          "marks": 1
+        },
+        {
+          "point": "Method",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Explain each stage of the ETL process and its importance in data integration.",
+      "model_answer": "1. **Extract:** copy data from source systems (ERP, CRM, files), fully or incrementally.\n2. **Transform:** cleanse, standardise and integrate data and apply business rules.\n3. **Load:** write the transformed data into the warehouse and reconcile totals.\n4. **Importance:** ensures **consistency** of heterogeneous data, **accuracy** through cleansing and **efficiency** for querying and reporting.",
+      "marking_points": [
+        {
+          "point": "Extract",
+          "marks": 1
+        },
+        {
+          "point": "Transform",
+          "marks": 1
+        },
+        {
+          "point": "Load",
+          "marks": 1
+        },
+        {
+          "point": "Importance",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Normalize these tables to the next applicable normal form, explaining each change:\nTable A: Employee(Employee ID, Name, Skills) where Skills holds a list such as 'Excel, SQL'.\nTable B: Assignment(Project ID, Employee ID, Project Name, Hours) with composite key Project ID + Employee ID.\nTable C: Branch(Branch ID, Branch Manager ID, Manager Name).",
+      "model_answer": "1. **Table A** is not in **1NF** because Skills is multi-valued.\n2. Create Employee(Employee ID, Name) and Employee Skills(Employee ID, Skill) with one skill per row.\n3. **Table B** is in 1NF but not **2NF**: Project Name depends only on Project ID (partial dependency).\n4. Create Projects(Project ID, Project Name) and Assignment(Project ID, Employee ID, Hours).\n5. **Table C** is in 2NF but not **3NF**: Manager Name depends on Branch Manager ID (transitive dependency).\n6. Create Managers(Manager ID, Manager Name) and Branch(Branch ID, Branch Manager ID as foreign key).",
+      "marking_points": [
+        {
+          "point": "A problem",
+          "marks": 1
+        },
+        {
+          "point": "A fix",
+          "marks": 1
+        },
+        {
+          "point": "B problem",
+          "marks": 1
+        },
+        {
+          "point": "B fix",
+          "marks": 1
+        },
+        {
+          "point": "C problem",
+          "marks": 1
+        },
+        {
+          "point": "C fix",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "What is a functional dependency?",
+    "What's the difference between partial and transitive dependency?",
+    "Why do we normalize databases?",
+    "What are the rules for 1NF, 2NF and 3NF?",
+    "Can a table with a single-field key fail 2NF?",
+    "What is a data warehouse?",
+    "How is a data warehouse different from an operational database?",
+    "What happens in each stage of ETL?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5(a)(i)",
+      "marks": 6,
+      "what_was_tested": "Normalizing three tables to the next normal form (Q5 pass rate 64%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5(a)(ii)",
+      "marks": 4,
+      "what_was_tested": "Stages of ETL and its importance in data integration",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q3(a)",
+      "marks": 6,
+      "what_was_tested": "Database normalization: concept, importance for a trading company, rules of 1NF, 2NF and 3NF (Q3 pass rate 64%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The four classic data warehouse characteristics are general database theory; ICAP's study text may describe warehouses differently.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

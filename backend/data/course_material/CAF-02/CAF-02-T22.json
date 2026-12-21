@@ -1,0 +1,651 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T22",
+  "order": 22,
+  "section": "D",
+  "title": "Sales tax: registration, de-registration and returns",
+  "standards": [
+    "Syllabus D.b.1"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "D.b.1 (P2/T2): Describe the types, requirements and procedures involved for registration, de-registration and returns"
+  ],
+  "summary": "This chapter covers sales tax registration (who must register, e-commerce sellers, procedure, temporary and voluntary registration), change of particulars, de-registration, suspension and blacklisting, monthly and nil returns, revised and final returns, consequences of non-filing and assessment under section 11, and a registration-to-return case.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Who must register: section 14",
+      "content": "**Section 14(1)** requires every person engaged in making taxable supplies in Pakistan, **including zero-rated supplies**, in the course or furtherance of a taxable activity, who falls in any of these categories, to register (if not already registered):\n\n- **(a)** a **manufacturer** who is not running a **cottage industry**;\n- **(b)** a **retailer** liable to pay sales tax under the Act or Rules, excluding retailers who pay sales tax through their **electricity bills** under section 3(9);\n- **(c)** an **importer**;\n- **(d)** an **exporter** who intends to obtain sales tax **refunds** against zero-rated supplies;\n- **(e)** a **wholesaler** (including dealer) or **distributor**;\n- **(f)** a person required to be registered under any other federal or provincial law for a duty or tax collected as if it were sales tax.\n\n**E-commerce (sections 14(1A) and (1B)).** Persons (including non-residents) selling **digitally ordered goods** from within Pakistan through online marketplaces, websites or apps, and every **online marketplace or courier** involved in such e-commerce, must apply for registration, except cottage industries and electricity-bill retailers.\n\n**Not required to register**\n\n- cottage industries;\n- persons making only **exempt** supplies;\n- small retailers paying through electricity bills.\n\n**Liability without registration.** A person liable to register who fails to do so is still liable to pay tax and faces penalties; the Commissioner may register him compulsorily.\n\n**Example.** A trader who imports mobile accessories and sells to retailers must register both as an **importer** and as a **wholesaler** – a single registration covers all activities.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Registration procedure",
+      "content": "The registration procedure is prescribed in **Chapter I of the Sales Tax Rules, 2006**. In outline:\n\n1. **Application** through the FBR's online portal (IRIS) in the prescribed form, with details of the person, business premises, bank accounts and, for manufacturers, machinery and utility connections.\n2. **Biometric verification** of the applicant (or directors/partners) at designated centres.\n3. **Verification of premises** and documents by the department where required (for example manufacturers).\n4. **Registration** is granted and a registration number (usually the NTN) issued; the person appears on the **Active Taxpayers' List** once returns are filed.\n\n**Temporary registration.** A person setting up a business or industrial unit who needs to import machinery or start operations may obtain **temporary registration** for a limited period, subject to conditions (for example no refund until regular registration, and conversion to normal registration after verification). The old Autumn 2025 Q7 asked about temporary registration under the Rules; Autumn 2026 MCQ (iv) asked about its validity.\n\n**Voluntary registration.** A person not required to register may register voluntarily (for example to supply to registered buyers who need tax invoices), subject to the Rules.\n\n**Change of particulars (section 19).** Any change in name, address, business or bank details must be notified to the department within the prescribed time.\n\n**Example.** A company building a factory obtains temporary registration to import plant. Once production starts and verification is complete, it converts to normal registration.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R12"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "De-registration, suspension and blacklisting: section 21",
+      "content": "**De-registration.** A registered person who **ceases** to make taxable supplies, or whose supplies become wholly **exempt**, may apply for de-registration; the Commissioner may also de-register a person who is no longer required to be registered. Before de-registration, the person files a **final return** and pays tax on **stock and assets held** on which input tax was claimed (possession of taxable goods immediately before de-registration is a supply).\n\n**Suspension (section 21(2)).** Where the Commissioner is satisfied that a registered person has issued **fake invoices**, evaded tax or committed **tax fraud**, the registration may be **suspended** without notice, pending further inquiry. During suspension, the person's invoices are not accepted for input tax by buyers, and refunds are withheld.\n\n**Blacklisting.** After inquiry, if the allegations are established, the Commissioner may **blacklist** the person. Blacklisting may be with retrospective effect for input tax claimed by buyers on that person's invoices, subject to procedures in the Rules (show-cause, hearing, order).\n\n**Bases for the Commissioner's satisfaction (old Spring 2024 Q6(c))** include: non-existence at the declared address, fake or flying invoices, non-filing of returns for consecutive periods, purchases from blacklisted persons, and mismatch of input and output data.\n\n**Suspension vs blacklisting (old Autumn 2020 examiners)**\n\n| | Suspension | Blacklisting |\n|---|---|---|\n| Stage | Interim, pending inquiry | After inquiry, final |\n| Notice | May be without notice | After show-cause and hearing |\n| Effect | Temporary | Can be retrospective |",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R6",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Sales tax returns: section 26",
+      "content": "**Section 26** requires every registered person to file a **true and correct return** in the prescribed form for each **tax period**, showing purchases, supplies, output tax, input tax and tax payable, by the due date.\n\n**Key features**\n\n- Monthly returns, filed electronically, with payment of tax due.\n- Returns must be filed **even if no supplies** were made in the period – a **nil return**. The old Autumn 2024 Q7(a) asked about a registered person without activity: a nil return is still required, and the Commissioner may act if returns are not filed.\n- Annexures list sale and purchase invoices (Annex-A/C), enabling **CREST** matching.\n- **Revised return** (section 26(3)): a registered person may file a revised return to correct an omission or wrong declaration within the time allowed by the law (with approval in some cases), paying any additional tax with default surcharge.\n- The Board may require **special returns** (section 27) and a **final return** on de-registration (section 28).\n\n**Section 26(5)** lets the Board require additional information through a notified format; failure leads to input tax disallowance under section 8(1)(e).\n\n**Tier-1 retailers** must integrate their point-of-sale systems with the FBR and file returns reflecting real-time data; non-integration has income tax and sales tax consequences (Autumn 2026 Q5(a): 60% of input tax disallowed for non-integrated Tier-1 retailers, as the examiners stated).\n\n**Example.** A registered trader with no sales in July 2026 must still file a nil return for July by the due date in August 2026.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Consequences of not filing and assessment of tax",
+      "content": "**Failure to file returns** leads to:\n\n- **penalties** for each late or missing return;\n- **default surcharge** on unpaid tax;\n- removal from the **Active Taxpayers' List**, so buyers may face higher tax and further tax on supplies to the person;\n- possible **suspension** or blacklisting where linked to fraud;\n- **assessment** of tax by the officer.\n\n**Section 11 – assessment of tax.** Where a person fails to file a return, or pays less tax than due, or claims inadmissible input or refunds, the officer may, after a show-cause notice and hearing, determine the tax payable and recover it with default surcharge and penalty. Time limits apply (generally five years from the relevant date). The old Spring 2025 Q7(b) asked about the Commissioner's actions for non-filing and the remedies available; examiners expected **best judgment assessment** and appeal rights.\n\n**Remedies for the registered person**\n\n- file the overdue returns and pay tax with default surcharge;\n- appeal against assessment orders to the Commissioner (Appeals) and then the Appellate Tribunal (STA appeal provisions mirror income tax);\n- apply for ADR where available.\n\n**Old Autumn 2025 Q3(c)(ii)** asked about sales tax return filing for a retailer, exempt dealer, manufacturer, exporter and widow: only **registered persons** file sales tax returns; exempt-only dealers and non-business individuals do not.\n\n**Example.** A manufacturer fails to file returns for three months. The officer issues a show-cause notice, assesses tax based on electricity consumption and purchase data, and imposes default surcharge and penalties.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R10",
+        "R12"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Registration and returns in practice: Sales Tax Rules Chapter IV and XVII",
+      "content": "The syllabus includes **Chapters I to IV and XVII of the Sales Tax Rules, 2006**, which cover registration (I), filing of returns (II), credit and debit notes and destruction of goods (III), apportionment and other procedural matters (IV), and the e-intermediary/electronic filing provisions (XVII as prescribed).\n\n**Practical return workflow**\n\n1. Record sales invoices and purchase invoices in the FBR system (Annex-C and Annex-A).\n2. The system cross-matches with suppliers' declarations; unmatched invoices may be blocked.\n3. Compute output tax, admissible input (after apportionment and s8B), further tax and withholding adjustments.\n4. Pay tax through a computerised payment receipt (CPR).\n5. Submit the return electronically.\n\n**Registered person checklist each month**\n\n- Are all supplies, including zero-rated and exempt, declared?\n- Are invoices from suppliers on the ATL and declared by them?\n- Have payments above Rs. 50,000 per supplier been made through the business bank account?\n- Have invoices unpaid for more than 180 days had input reversed?\n- Have debit and credit notes been issued and recorded (T23)?\n\n**Electronic intermediaries.** The Rules allow e-intermediaries (authorised persons) to file returns on behalf of registered persons.\n\n**Example.** A distributor's July Annex-A shows an invoice of Rs. 500,000 (tax Rs. 90,000) from a supplier who did not declare it. Input of Rs. 90,000 cannot be claimed until the supplier declares the supply.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Integrated case: registration to first return",
+      "content": "**Facts.** Hassan starts a business on 1 August 2026, importing kitchen appliances and selling them to retailers. In August:\n\n- imports: customs value Rs. 4,000,000; customs duty Rs. 800,000; sales tax at import 18% × Rs. 4,800,000 = Rs. 864,000;\n- sales to registered retailers Rs. 3,000,000 and to unregistered retailers Rs. 1,000,000 (excluding tax);\n- office furniture bought with input tax Rs. 45,000.\n\n**Step 1 – Registration.** As an **importer** and **wholesaler**, Hassan must register under section 14(1)(c) and (e) before importing; the goods declaration requires his registration number for input tax.\n\n**Step 2 – Output tax**\n\n| Item | Rs. |\n|---|---|\n| Registered retailers 18% × Rs. 3,000,000 | 540,000 |\n| Unregistered retailers 18% × Rs. 1,000,000 | 180,000 |\n| Further tax 4% × Rs. 1,000,000 | 40,000 |\n| **Total output tax** | **760,000** |\n\n**Step 3 – Input tax.** Import tax Rs. 864,000 admissible (goods declaration in his name); furniture input Rs. 45,000 inadmissible. Section 8B: 90% × Rs. 760,000 = Rs. 684,000; input Rs. 864,000 restricted to **Rs. 684,000**.\n\n**Step 4 – Return.** Tax payable = Rs. 760,000 − Rs. 684,000 = **Rs. 76,000**; restricted input Rs. 180,000 carried forward. File the August return by the due date in September 2026.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Registration",
+      "definition": "Enrolment of a person under s14, allowing tax invoices and input claims."
+    },
+    {
+      "term": "Cottage industry",
+      "definition": "Small manufacturing unit not required to register."
+    },
+    {
+      "term": "Temporary registration",
+      "definition": "Short-term registration for setting up a business, under the Rules."
+    },
+    {
+      "term": "De-registration",
+      "definition": "Cancellation of registration when taxable activity ceases or becomes exempt."
+    },
+    {
+      "term": "Suspension",
+      "definition": "Interim stopping of registration pending inquiry into fraud (s21(2))."
+    },
+    {
+      "term": "Blacklisting",
+      "definition": "Final action after inquiry, possibly retrospective, against a fraudulent registered person."
+    },
+    {
+      "term": "Nil return",
+      "definition": "Return filed for a period with no supplies."
+    },
+    {
+      "term": "Active Taxpayers' List",
+      "definition": "List of persons filing returns; affects further tax and withholding."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Registration test",
+      "content": "Taxable supplies + one of: manufacturer (non-cottage), liable retailer, importer, exporter seeking refund, wholesaler/distributor, other-law person, e-commerce seller",
+      "when_to_use": "Who must register."
+    },
+    {
+      "name": "Monthly liability",
+      "content": "Output tax + further tax − admissible input (after apportionment and 90% cap)",
+      "when_to_use": "Returns."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Must each register? (a) a cottage industry making furniture; (b) an importer of cosmetics; (c) a retailer paying sales tax through electricity bills; (d) an exporter of rice wanting refunds; (e) a distributor of beverages.",
+      "solution_steps": [
+        "(a) Cottage industry – not required.",
+        "(b) Importer – must register.",
+        "(c) Electricity-bill retailer – excluded.",
+        "(d) Exporter seeking refunds – must register.",
+        "(e) Distributor – must register."
+      ],
+      "final_answer": "Register: (b), (d), (e).",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A registered supplier is found issuing invoices from a non-existent address. Explain the actions available and the effect on its buyers.",
+      "solution_steps": [
+        "The Commissioner may suspend the registration without notice pending inquiry (s21(2)).",
+        "During suspension, buyers' input claims on its invoices are not accepted and refunds are withheld.",
+        "After a show-cause notice and hearing, if fraud is established, the person may be blacklisted, possibly with retrospective effect.",
+        "Buyers who claimed input on its invoices may face disallowance and recovery; a buyer who knew or suspected non-payment may be jointly and severally liable (s8A)."
+      ],
+      "final_answer": "Suspension, then blacklisting; buyers' input at risk.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "For September 2026: output tax Rs. 1,200,000 (including further tax Rs. 50,000); admissible input on raw materials Rs. 1,150,000; input on new machinery Rs. 300,000; restricted input b/f from August Rs. 100,000. Compute tax payable and carry forward.",
+      "solution_steps": [
+        "Non-capital input available = Rs. 1,150,000 + Rs. 100,000 = Rs. 1,250,000.",
+        "90% × Rs. 1,200,000 = Rs. 1,080,000; non-capital input restricted to Rs. 1,080,000; Rs. 170,000 carried forward.",
+        "Add capital goods input Rs. 300,000 (no restriction) → total input Rs. 1,380,000.",
+        "Net = Rs. 1,200,000 − Rs. 1,380,000 = (Rs. 180,000) excess carried forward.",
+        "Total carried forward = Rs. 170,000 restricted + Rs. 180,000 excess = Rs. 350,000; tax payable nil."
+      ],
+      "final_answer": "Tax payable nil; Rs. 350,000 carried forward.",
+      "section_id": "S7"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying all retailers must register.",
+      "correct_way": "Retailers paying through electricity bills are excluded."
+    },
+    {
+      "mistake": "Thinking no return is needed in a month without sales.",
+      "correct_way": "A nil return must be filed."
+    },
+    {
+      "mistake": "Treating suspension and blacklisting as the same.",
+      "correct_way": "Suspension is interim; blacklisting follows inquiry."
+    },
+    {
+      "mistake": "Requiring an exporter to register even if not seeking refunds.",
+      "correct_way": "Category (d) covers exporters intending to claim refunds."
+    },
+    {
+      "mistake": "Forgetting tax on stock at de-registration.",
+      "correct_way": "Goods held before de-registration are treated as supplied."
+    }
+  ],
+  "exam_tips": [
+    "List the s14 categories by letter in registration answers.",
+    "Contrast suspension and blacklisting in a table.",
+    "Mention nil returns and penalties in compliance questions.",
+    "Link non-filing to ATL status and further tax."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which person must register under section 14?",
+      "options": [
+        "An importer",
+        "A cottage industry",
+        "An exempt-only dealer",
+        "An electricity-bill retailer"
+      ],
+      "answer": 0,
+      "explanation": "s14(1)(c).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A registered person with no supplies in a month must:",
+      "options": [
+        "Do nothing",
+        "File a nil return",
+        "De-register",
+        "Pay minimum tax"
+      ],
+      "answer": 1,
+      "explanation": "s26.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Suspension of registration is:",
+      "options": [
+        "Final and retrospective",
+        "Granted on application",
+        "Interim pending inquiry",
+        "A refund procedure"
+      ],
+      "answer": 2,
+      "explanation": "s21(2).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "An exporter must register if it:",
+      "options": [
+        "Exports any goods",
+        "Exports to UAE",
+        "Exports by air",
+        "Wants sales tax refunds"
+      ],
+      "answer": 3,
+      "explanation": "s14(1)(d).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Online marketplaces supplying digitally ordered goods must:",
+      "options": [
+        "Register",
+        "Not register",
+        "Register only if foreign",
+        "Register only above Rs. 1bn"
+      ],
+      "answer": 0,
+      "explanation": "s14(1B).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Blacklisting is imposed:",
+      "options": [
+        "Without any notice",
+        "After show-cause and inquiry",
+        "By the buyer",
+        "By the High Court"
+      ],
+      "answer": 1,
+      "explanation": "Procedure.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Assessment of sales tax for non-filing is made under section:",
+      "options": [
+        "26",
+        "21",
+        "11",
+        "73"
+      ],
+      "answer": 2,
+      "explanation": "s11.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "On de-registration, stock held on which input was claimed is:",
+      "options": [
+        "Ignored",
+        "Exempt",
+        "Zero-rated",
+        "Treated as supplied"
+      ],
+      "answer": 3,
+      "explanation": "Supply definition.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Change in a registered person's business address must be:",
+      "options": [
+        "Notified to the department",
+        "Ignored if same city",
+        "Filed with SECP only",
+        "Reported in the annual return"
+      ],
+      "answer": 0,
+      "explanation": "s19.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Failure to provide information required under s26(5) leads to:",
+      "options": [
+        "Higher rate",
+        "Input tax disallowance",
+        "Automatic blacklisting",
+        "Refund"
+      ],
+      "answer": 1,
+      "explanation": "s8(1)(e).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Only which of these files sales tax returns?",
+      "options": [
+        "A widow with rent",
+        "An exempt-only dealer",
+        "A registered manufacturer",
+        "A salaried employee"
+      ],
+      "answer": 2,
+      "explanation": "Registered persons.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Per Autumn 2026 examiners, non-integrated Tier-1 retailers lose what share of input tax?",
+      "options": [
+        "10%",
+        "25%",
+        "90%",
+        "60%"
+      ],
+      "answer": 3,
+      "explanation": "Examiners' comments.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "List the persons required to be registered under section 14(1) of the Sales Tax Act.",
+      "model_answer": "1. Manufacturers not running a cottage industry.\n2. Retailers liable to pay sales tax, except those paying through electricity bills.\n3. Importers.\n4. Exporters intending to obtain sales tax refunds.\n5. Wholesalers, dealers and distributors (and persons required under other laws).",
+      "marking_points": [
+        {
+          "point": "Manufacturers",
+          "marks": 1
+        },
+        {
+          "point": "Retailers",
+          "marks": 1
+        },
+        {
+          "point": "Importers",
+          "marks": 1
+        },
+        {
+          "point": "Exporters",
+          "marks": 1
+        },
+        {
+          "point": "Wholesalers/other",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Distinguish between suspension and blacklisting of a registered person.",
+      "model_answer": "1. Suspension is an interim measure pending inquiry; blacklisting follows inquiry.\n2. Suspension may be without notice; blacklisting requires a show-cause notice and hearing.\n3. Suspension is temporary; blacklisting may have retrospective effect on buyers' input claims.\n4. Both are used where fake invoices, evasion or fraud are suspected or established.",
+      "marking_points": [
+        {
+          "point": "Stage",
+          "marks": 1
+        },
+        {
+          "point": "Notice",
+          "marks": 1
+        },
+        {
+          "point": "Effect",
+          "marks": 1
+        },
+        {
+          "point": "Grounds",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the consequences of failing to file sales tax returns and the remedies available to the registered person.",
+      "model_answer": "1. Penalties for each missing or late return.\n2. Default surcharge on unpaid tax.\n3. Removal from the ATL, causing further tax on supplies to the person and higher withholding.\n4. Assessment of tax under s11 after show-cause notice and hearing.\n5. Remedy: file overdue returns and pay tax with surcharge.\n6. Remedy: appeal against assessment to Commissioner (Appeals) and Appellate Tribunal.",
+      "marking_points": [
+        {
+          "point": "Penalties",
+          "marks": 1
+        },
+        {
+          "point": "Default surcharge",
+          "marks": 1
+        },
+        {
+          "point": "ATL",
+          "marks": 1
+        },
+        {
+          "point": "Assessment",
+          "marks": 1
+        },
+        {
+          "point": "File and pay",
+          "marks": 1
+        },
+        {
+          "point": "Appeal",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Do I need separate registrations for each branch?",
+    "Can a cottage industry register voluntarily?",
+    "How long is temporary registration valid?",
+    "What happens to my buyers if I am blacklisted?",
+    "Can I revise a sales tax return?",
+    "Do exempt suppliers ever need to register?",
+    "How is a retailer classified as Tier-1?",
+    "Is biometric verification compulsory?",
+    "Can I de-register if my turnover falls?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: validity of temporary sales tax registration",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q5(a)",
+      "marks": 5,
+      "what_was_tested": "POS machines not integrated: consequences under ITO and STA (Q5 pass rate 13%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q7",
+      "marks": 5,
+      "what_was_tested": "Temporary registration under the Sales Tax Rules (Q7 pass rate 25%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q3(c)(ii)",
+      "marks": 4,
+      "what_was_tested": "Sales tax return filing for retailer, exempt dealer, manufacturer, exporter and widow (Q3 pass rate 12%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7(b)",
+      "marks": 3,
+      "what_was_tested": "Non-filing of sales tax return: Commissioner's actions and remedies (Q7 pass rate 5%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7(a)",
+      "marks": 4,
+      "what_was_tested": "Nil returns for registered person without activity; Commissioner's power (Q7 pass rate 12%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(c)",
+      "marks": 4,
+      "what_was_tested": "Bases for Commissioner's satisfaction for suspension/blacklisting (Q6 pass rate 27%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Suspension vs blacklisting (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Autumn-2020.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q7(a)(i)",
+      "marks": null,
+      "what_was_tested": "Retailer paying through electricity bill (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Sales Tax Act, 1990 - amended up to 30 June 2026 (includes Finance Act 2026)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Sales Tax Rules 2006 (registration procedure, temporary registration validity, suspension and blacklisting procedure, return due dates) were not opened; procedures are described generally.",
+    "Sections 11, 19, 21, 26, 27 and 28 were not re-read in the 2026 text; only s14 was extracted.",
+    "The 60% input disallowance for non-integrated Tier-1 retailers is quoted from the Autumn 2026 examiners' comments.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "course_code": "CAF-05",
+  "topic_id": "CAF-05-T11",
+  "order": 11,
+  "section": "B",
+  "title": "Joint products and by-products",
+  "standards": [
+    "Joint and by-products"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "B.a.4 (P2/T2): Analyze and account for the cost of joint and by-product"
+  ],
+  "summary": "This chapter covers joint products and by-products: split-off point, methods of apportioning joint costs (physical units, sales value, NRV), further processing with losses, by-product treatment, joint processes with normal and abnormal losses, transfers to other departments, and why joint costs are irrelevant for decisions.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Joint products and by-products",
+      "content": "A **joint process** produces two or more products from the same input at the same time: crude oil gives petrol, diesel and kerosene; milk gives cream and skimmed milk; sugar cane gives sugar and molasses.\n\nThe syllabus requires students to **analyse and account for the cost of joint and by-products** (B.a.4).\n\n| | Joint products | By-product |\n|---|---|---|\n| Sales value | Each is **significant** | **Relatively small** |\n| Purpose | Main reason for the process | Incidental |\n| Joint cost | **Apportioned** between them | Not apportioned; its value reduces joint cost (usual method) |\n\n**Split-off point:** the point in the process where the products become separately identifiable. Costs before it are **joint costs**; costs after it (further processing) belong to each product separately.\n\n**Why apportion joint costs?**\n\n- To value **inventories** and calculate profit for financial reporting.\n- **Not** for decisions: apportioned joint costs are the same whatever is done after split-off, so they are **irrelevant** to further-processing or product-mix decisions (T18).\n\n**Process structure**\n\nRaw material → Joint process (materials + conversion, normal loss) → split-off → Product A (sold) / Product B (further processed, then sold) / By-product C (sold as is).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Methods of apportioning joint costs",
+      "content": "**1. Physical units method:** share joint costs by quantity (kg, litres) at split-off.\n\n- Simple, but ignores value: a low-value product may be shown as loss-making.\n\n**2. Sales value at split-off:** share by (units × selling price at split-off).\n\n- Reflects each product's ability to bear cost; needs a market price at split-off.\n\n**3. Net realisable value (NRV) at split-off:** where products are processed further before sale, use **final sales value − further processing costs − selling costs**.\n\n- Used when there is no market at split-off.\n\n**4. Constant gross margin method:** each product earns the same overall gross margin %. (Less common at this level.)\n\n**Example (physical vs sales value):** joint cost Rs. 6,000,000; A 30,000 kg sold at Rs. 200 per kg; B 20,000 kg sold at Rs. 450 per kg.\n\n| | A | B |\n|---|---|---|\n| Physical units (3:2) | Rs. 3,600,000 | Rs. 2,400,000 |\n| Sales value (Rs. 6 million : Rs. 9 million) | Rs. 2,400,000 | Rs. 3,600,000 |\n\nUnder physical units, A (sales Rs. 6,000,000) appears to earn Rs. 2,400,000 and B (sales Rs. 9,000,000) Rs. 6,600,000; under sales value, both earn 60% margin.\n\n**Autumn 2026 Q7 (15 marks, 26% pass):** examiners said joint costs were allocated on **production quantities** instead of **NRV at split-off**, Department II's costs were not calculated, and the joint cost of the product transferred to Department II was not deducted when costing the other product.",
+      "source_ids": [
+        "R1",
+        "R11"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "NRV method with further processing",
+      "content": "**Steps**\n\n1. For each product, NRV at split-off = units × final price − further processing costs − selling costs after split-off.\n2. Share joint costs in proportion to NRV.\n3. Total cost of a further-processed product = its share of joint cost + further processing costs.\n\n**Example:** joint cost Rs. 9,590,000. X: 10,000 kg, further processing Rs. 150 per kg, final price Rs. 800 per kg. Y: 15,000 kg sold at split-off for Rs. 500 per kg less selling cost Rs. 20 per kg.\n\n- NRV X = 10,000 kg × (Rs. 800 − Rs. 150) = Rs. 6,500,000.\n- NRV Y = 15,000 kg × (Rs. 500 − Rs. 20) = Rs. 7,200,000.\n- Total NRV Rs. 13,700,000; joint cost is Rs. 700,000 per Rs. 1 million of NRV.\n- X share Rs. 4,550,000; Y share Rs. 5,040,000.\n- X total cost = Rs. 4,550,000 + Rs. 1,500,000 = Rs. 6,050,000 (Rs. 605 per kg).\n\n**Normal loss in further processing.** If further processing loses part of the volume, final output (and its sales value) is based on **output after the loss**, while the further processing cost is on **input**.\n\n**Examiners' comments**\n\n- **Spring 2026 Q1(vii)** (2.5 marks, one of the two weakest MCQs) combined the NRV method with further processing and normal loss.\n- **Autumn 2022 Q7 (16 marks, 52% pass):** conversion cost in process B was not deducted when finding the NRV at split-off, and not added to the cost per unit of that product; joint costs were shared on **per-unit NRV** or number of units instead of total NRV.",
+      "source_ids": [
+        "R9",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "By-products",
+      "content": "**Treatment methods**\n\n1. **Deduct NRV from joint costs (most common):** by-product sales value less its own further costs is credited to the joint process before joint costs are shared between main products.\n2. **Treat by-product income as other income** (or deduct it from cost of sales) when sold.\n\n**Example:** joint costs Rs. 20,600,000; by-product Z 4,000 kg sold at Rs. 50 per kg after packing of Rs. 10 per kg → NRV Rs. 160,000. Joint costs to share between main products = Rs. 20,600,000 − Rs. 160,000 = Rs. 20,440,000.\n\n**In the process account**, the by-product is credited at its NRV (like scrap), and **no** joint cost is apportioned to it.\n\n**Examiners' comments**\n\n- **Autumn 2024 Q9 (15 marks, 45% pass):** production quantities were computed without allowing for **wastage**; costs were allocated to the by-product despite clear instructions; sales prices or quantities were used instead of NRV; the NRV of the processed product was used instead of the product at split-off; in part (b), the 5% wastage in department B was applied to raw material N only.\n- **Autumn 2023 Q9 (16 marks, 34% pass):** the cost of abnormal loss and the NRV of by-product N were not deducted from total cost before sharing joint costs between chemicals L and M; further costs of chemical M were ignored in its NRV.\n- **Autumn 2022 Q7:** proceeds from the by-product were not deducted from joint cost; by-product units were wrongly put into the equivalent production schedule.",
+      "source_ids": [
+        "R7",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Joint process with losses: full approach",
+      "content": "**Order of work**\n\n1. **Quantity schedule** of the joint process: input = normal loss + abnormal loss (or − gain) + joint products + by-product (+ closing WIP).\n2. **Total joint cost:** materials + conversion (+ disposal costs) − scrap of normal loss.\n3. Value **abnormal loss/gain** at cost per unit of expected output and remove it.\n4. Deduct **by-product NRV**.\n5. Share the remaining joint cost between main products on the specified basis (usually NRV at split-off).\n6. Add **further processing** costs to each product.\n7. Value **closing inventory** of each product at its cost per unit.\n\n**Autumn 2023 Q9** examiners noted normal loss being given a cost and the cost of abnormal loss not being deducted from joint cost.\n\n**Product transferred to another department.** If one joint product is used as input in another department (Autumn 2026 Q7), its share of joint cost moves with it; the remaining product's cost per unit uses the joint cost **less** that transferred share. Only the quantity **available for sale** is valued as finished goods inventory.\n\n**Journal entries**\n\n| Event | Debit | Credit |\n|---|---|---|\n| Joint costs | Joint process | Materials / wages / overheads |\n| By-product at NRV | By-product inventory | Joint process |\n| Main products at apportioned cost | Product A / Product B (or Department II) | Joint process |",
+      "source_ids": [
+        "R5",
+        "R11"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Interpretation and decisions",
+      "content": "**Apportioned joint cost is not a decision tool**\n\n- Changing the basis changes reported product profits, but not total profit.\n- A product that seems unprofitable after apportionment should **not** be dropped if it earns more than its separable costs; dropping it does not save the joint cost.\n\n**Further processing decision (T18):** compare **incremental revenue** from further processing with **incremental (further) costs**. Joint costs are ignored.\n\n**Choosing a basis for reporting**\n\n| Basis | Suitable when |\n|---|---|\n| Physical units | Products have similar value per unit |\n| Sales value at split-off | Market prices exist at split-off |\n| NRV | Products need further processing before sale |\n\n**Inventory valuation consistency.** The same basis should be used each period so that inventory values and profits are comparable.\n\n**Practical examples in Pakistan:** sugar mills (sugar, molasses as by-product, bagasse used as fuel); oil refineries (petrol, diesel, furnace oil); dairies (milk, cream, butter).\n\n**Common MCQ angles:** identify a by-product; share joint cost on sales value or NRV; NRV with further processing and a further-processing loss; effect of by-product on joint cost; relevance of joint costs to decisions.",
+      "source_ids": [
+        "R1"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Joint products",
+      "definition": "Two or more products of significant value produced together from a common process."
+    },
+    {
+      "term": "By-product",
+      "definition": "A product of relatively small value produced incidentally with joint products."
+    },
+    {
+      "term": "Split-off point",
+      "definition": "The point at which joint products become separately identifiable."
+    },
+    {
+      "term": "Joint costs",
+      "definition": "Costs incurred before the split-off point."
+    },
+    {
+      "term": "Further processing costs",
+      "definition": "Separable costs incurred on a product after split-off."
+    },
+    {
+      "term": "Net realisable value at split-off",
+      "definition": "Final sales value less further processing and selling costs."
+    },
+    {
+      "term": "Sales value method",
+      "definition": "Apportioning joint costs in proportion to sales value at split-off."
+    },
+    {
+      "term": "Physical units method",
+      "definition": "Apportioning joint costs in proportion to quantities produced."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Apportionment",
+      "content": "Product share = Joint cost × Product basis ÷ Total basis",
+      "when_to_use": "All methods."
+    },
+    {
+      "name": "NRV at split-off",
+      "content": "NRV = Final output × Final price − Further processing costs − Selling costs",
+      "when_to_use": "NRV method."
+    },
+    {
+      "name": "Net joint cost",
+      "content": "Joint cost to share = Joint costs − Scrap of normal loss − Abnormal loss cost − By-product NRV",
+      "when_to_use": "Joint process with losses."
+    },
+    {
+      "name": "Product cost",
+      "content": "Total cost = Apportioned joint cost + Further processing cost",
+      "when_to_use": "Inventory valuation."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A joint process at Qaiser Agro Limited costs Rs. 6,000,000 and yields Product A 30,000 kg (sold at split-off for Rs. 200 per kg) and Product B 20,000 kg (Rs. 450 per kg).\nApportion the joint cost using (a) physical units and (b) sales value at split-off, and show each product's gross profit.",
+      "solution_steps": [
+        "(a) Physical: A = Rs. 6,000,000 × 30,000 kg ÷ 50,000 kg = Rs. 3,600,000; B = Rs. 2,400,000.",
+        "Sales: A 30,000 kg × Rs. 200 = Rs. 6,000,000; B 20,000 kg × Rs. 450 = Rs. 9,000,000.",
+        "Gross profit (physical): A Rs. 2,400,000; B Rs. 6,600,000.",
+        "(b) Sales value: A = Rs. 6,000,000 × Rs. 6 million ÷ Rs. 15 million = Rs. 2,400,000; B = Rs. 3,600,000.",
+        "Gross profit (sales value): A Rs. 3,600,000 (60%); B Rs. 5,400,000 (60%).",
+        "Total profit is Rs. 9,000,000 under both methods."
+      ],
+      "final_answer": "Physical: A Rs. 3,600,000, B Rs. 2,400,000; sales value: A Rs. 2,400,000, B Rs. 3,600,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Rauf Chemicals Limited's joint cost is Rs. 9,590,000 for 10,000 kg of X and 15,000 kg of Y. X is processed further at Rs. 150 per kg and sold for Rs. 800 per kg. Y is sold at split-off for Rs. 500 per kg, with selling costs of Rs. 20 per kg.\nApportion joint costs by NRV and calculate the cost per kg of each product.",
+      "solution_steps": [
+        "NRV X = 10,000 kg × (Rs. 800 − Rs. 150) = Rs. 6,500,000.",
+        "NRV Y = 15,000 kg × (Rs. 500 − Rs. 20) = Rs. 7,200,000; total NRV Rs. 13,700,000.",
+        "X share = Rs. 9,590,000 × Rs. 6,500,000 ÷ Rs. 13,700,000 = Rs. 4,550,000.",
+        "Y share = Rs. 9,590,000 × Rs. 7,200,000 ÷ Rs. 13,700,000 = Rs. 5,040,000.",
+        "X total = Rs. 4,550,000 + further processing 10,000 kg × Rs. 150 (Rs. 1,500,000) = Rs. 6,050,000; per kg Rs. 605.",
+        "Y per kg = Rs. 5,040,000 ÷ 15,000 kg = Rs. 336.",
+        "Check: Rs. 4,550,000 + Rs. 5,040,000 = Rs. 9,590,000 ✓."
+      ],
+      "final_answer": "X costs Rs. 605 per kg; Y Rs. 336 per kg.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Hafeez Refinery Limited puts 50,000 kg of material costing Rs. 15,000,000 through a joint process with conversion costs of Rs. 5,600,000. Normal loss is 4% of input (no value). Output: P 28,000 kg; Q 16,000 kg; by-product Z 4,000 kg. P is sold at split-off for Rs. 900 per kg. Q is processed further at Rs. 120 per kg and sold at Rs. 1,100 per kg. Z sells for Rs. 50 per kg after packing of Rs. 10 per kg. Joint costs are shared by NRV.\nCalculate the cost of P and Q, and closing inventory if 2,000 kg of Q remain unsold.",
+      "solution_steps": [
+        "Normal loss = 4% × 50,000 kg = 2,000 kg; expected output 48,000 kg = actual (28,000 kg + 16,000 kg + 4,000 kg), so no abnormal loss or gain.",
+        "Total joint cost = Rs. 15,000,000 + Rs. 5,600,000 = Rs. 20,600,000.",
+        "By-product NRV = 4,000 kg × (Rs. 50 − Rs. 10) = Rs. 160,000; net joint cost = Rs. 20,440,000.",
+        "NRV P = 28,000 kg × Rs. 900 = Rs. 25,200,000; NRV Q = 16,000 kg × (Rs. 1,100 − Rs. 120) = Rs. 15,680,000; total Rs. 40,880,000.",
+        "P share = Rs. 20,440,000 × Rs. 25,200,000 ÷ Rs. 40,880,000 = Rs. 12,600,000 (Rs. 450 per kg).",
+        "Q share = Rs. 7,840,000; plus further processing 16,000 kg × Rs. 120 = Rs. 1,920,000; total Rs. 9,760,000 (Rs. 610 per kg).",
+        "Closing inventory of Q = 2,000 kg × Rs. 610 = Rs. 1,220,000.",
+        "Check: Rs. 12,600,000 + Rs. 7,840,000 + Rs. 160,000 = Rs. 20,600,000 ✓."
+      ],
+      "final_answer": "P Rs. 450 per kg; Q Rs. 610 per kg; closing Q Rs. 1,220,000.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Sharing joint costs by quantity when NRV is required.",
+      "correct_way": "Use the method the question specifies."
+    },
+    {
+      "mistake": "Forgetting to deduct further processing costs when calculating NRV.",
+      "correct_way": "NRV = final sales value − further costs − selling costs."
+    },
+    {
+      "mistake": "Apportioning joint costs to a by-product.",
+      "correct_way": "Deduct by-product NRV from joint costs instead."
+    },
+    {
+      "mistake": "Using per-unit NRV as the basis.",
+      "correct_way": "Use total NRV (units × NRV per unit)."
+    },
+    {
+      "mistake": "Ignoring wastage when calculating quantities.",
+      "correct_way": "Adjust output quantities for normal losses first."
+    },
+    {
+      "mistake": "Using apportioned joint costs in a further processing decision.",
+      "correct_way": "Joint costs are irrelevant; compare incremental revenue and cost."
+    }
+  ],
+  "exam_tips": [
+    "Start with a quantity schedule of the joint process.",
+    "Compute NRV in a small table for each product.",
+    "Deduct by-product NRV before sharing joint costs.",
+    "Check that apportioned amounts add back to the joint cost."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A by-product is best described as:",
+      "options": [
+        "A product of small relative value",
+        "The main product of a process",
+        "A product with no sales value",
+        "A product made in a separate plant"
+      ],
+      "answer": 0,
+      "explanation": "By-products arise incidentally and have low value relative to joint products.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Joint costs are those incurred:",
+      "options": [
+        "After the split-off point",
+        "Before the split-off point",
+        "Only on by-products",
+        "On selling the products"
+      ],
+      "answer": 1,
+      "explanation": "Costs before split-off are common to all products.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Joint cost Rs. 4,000,000; A 6,000 kg; B 4,000 kg. On physical units, A's share is:",
+      "options": [
+        "Rs. 1,600,000",
+        "Rs. 2,000,000",
+        "Rs. 2,400,000",
+        "Rs. 2,600,000"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 4,000,000 × 6,000 ÷ 10,000 kg = Rs. 2,400,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "For a decision on further processing, apportioned joint costs are:",
+      "options": [
+        "Fully relevant to the choice",
+        "Relevant only if fixed",
+        "Relevant only for by-products",
+        "Irrelevant to the choice"
+      ],
+      "answer": 3,
+      "explanation": "Joint costs are incurred anyway; only incremental revenue and costs matter.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Joint cost Rs. 5,000,000; sales values at split-off: M Rs. 3 million, N Rs. 9 million. N's share is:",
+      "options": [
+        "Rs. 3,750,000",
+        "Rs. 1,250,000",
+        "Rs. 2,500,000",
+        "Rs. 4,500,000"
+      ],
+      "answer": 0,
+      "explanation": "Rs. 5,000,000 × 9 ÷ 12 = Rs. 3,750,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A product of 8,000 kg is processed further at Rs. 60 per kg and sold for Rs. 400 per kg. Its NRV at split-off is:",
+      "options": [
+        "Rs. 3,200,000",
+        "Rs. 3,680,000",
+        "Rs. 480,000",
+        "Rs. 2,720,000"
+      ],
+      "answer": 3,
+      "explanation": "8,000 kg × (Rs. 400 − Rs. 60) = Rs. 2,720,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Joint costs Rs. 9,000,000; by-product NRV Rs. 300,000. Joint costs to apportion to main products are:",
+      "options": [
+        "Rs. 9,300,000",
+        "Rs. 8,700,000",
+        "Rs. 9,000,000",
+        "Rs. 8,400,000"
+      ],
+      "answer": 1,
+      "explanation": "Rs. 9,000,000 − Rs. 300,000 = Rs. 8,700,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Further processing of 10,000 litres costs Rs. 50 per litre input and loses 10% of volume. Final price Rs. 500 per litre. NRV at split-off is:",
+      "options": [
+        "Rs. 4,500,000",
+        "Rs. 4,000,000",
+        "Rs. 4,050,000",
+        "Rs. 5,000,000"
+      ],
+      "answer": 1,
+      "explanation": "Output 9,000 litres × Rs. 500 = Rs. 4,500,000 − Rs. 500,000 cost = Rs. 4,000,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which method can show a low-value joint product as loss-making?",
+      "options": [
+        "Sales value at split-off",
+        "Net realisable value",
+        "Constant gross margin",
+        "Physical units method"
+      ],
+      "answer": 3,
+      "explanation": "Physical units ignore value, so low-value products may bear too much cost.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A joint product transferred to another department carries:",
+      "options": [
+        "No joint cost at all",
+        "All the joint cost",
+        "Its share of joint cost",
+        "Only conversion costs"
+      ],
+      "answer": 2,
+      "explanation": "Its apportioned joint cost moves with it to the receiving department.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Joint cost Rs. 6,000,000. NRV: R Rs. 4.8 million; S Rs. 3.2 million. S has further costs of Rs. 800,000. S's total cost is:",
+      "options": [
+        "Rs. 3,200,000",
+        "Rs. 2,400,000",
+        "Rs. 3,400,000",
+        "Rs. 4,000,000"
+      ],
+      "answer": 0,
+      "explanation": "S share = Rs. 6,000,000 × 3.2 ÷ 8 = Rs. 2,400,000; total cost = Rs. 2,400,000 + Rs. 800,000 = Rs. 3,200,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Sales of a by-product are recorded as other income. Joint costs shared to main products will be:",
+      "options": [
+        "Reduced by by-product NRV",
+        "Increased by by-product cost",
+        "Unchanged by the by-product",
+        "Shared with the by-product"
+      ],
+      "answer": 2,
+      "explanation": "Under the other-income method, joint costs are not reduced.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Distinguish between joint products and by-products, and explain why apportioned joint costs should not be used for decisions.",
+      "model_answer": "1. **Joint products** are produced together from a common process and each has **significant** sales value.\n2. A **by-product** is produced incidentally and has **small** sales value relative to joint products.\n3. Joint costs are shared between joint products for **inventory valuation and profit reporting**.\n4. Apportioned joint costs are **unavoidable**: they are incurred whatever happens after split-off.\n5. Decisions (further processing, dropping a product) should use **incremental** revenues and costs only.",
+      "marking_points": [
+        {
+          "point": "Joint products",
+          "marks": 1
+        },
+        {
+          "point": "By-product",
+          "marks": 1
+        },
+        {
+          "point": "Purpose of apportionment",
+          "marks": 1
+        },
+        {
+          "point": "Unavoidable",
+          "marks": 1
+        },
+        {
+          "point": "Incremental approach",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "Sadia Oils Limited's joint process costs Rs. 12,000,000 and produces 20,000 litres of Alpha and 30,000 litres of Beta. Alpha is sold at split-off for Rs. 450 per litre. Beta is processed further at Rs. 80 per litre of input; 5% of the volume is lost in further processing; the final product sells at Rs. 500 per litre, with selling costs of Rs. 15 per litre sold.\n(a) Apportion the joint cost on NRV.\n(b) Calculate the cost per litre of final Beta.",
+      "model_answer": "1. NRV Alpha = 20,000 litres × Rs. 450 = **Rs. 9,000,000**.\n2. Beta final output = 30,000 litres × 95% = **28,500 litres**.\n3. Beta sales = 28,500 litres × Rs. 500 = Rs. 14,250,000; less selling 28,500 litres × Rs. 15 = Rs. 427,500.\n4. Further processing = 30,000 litres × Rs. 80 = Rs. 2,400,000; NRV Beta = Rs. 14,250,000 − Rs. 427,500 − Rs. 2,400,000 = **Rs. 11,422,500**.\n5. Total NRV = **Rs. 20,422,500**.\n6. Alpha share = Rs. 12,000,000 × Rs. 9,000,000 ÷ Rs. 20,422,500 = **Rs. 5,288,285**; Beta share = **Rs. 6,711,715**.\n7. Beta total production cost = Rs. 6,711,715 + Rs. 2,400,000 = **Rs. 9,111,715**.\n8. Cost per litre of final Beta = Rs. 9,111,715 ÷ 28,500 litres = **Rs. 319.71**.",
+      "marking_points": [
+        {
+          "point": "Alpha NRV",
+          "marks": 1
+        },
+        {
+          "point": "Beta output",
+          "marks": 1
+        },
+        {
+          "point": "Beta sales and selling",
+          "marks": 1
+        },
+        {
+          "point": "Beta NRV",
+          "marks": 1
+        },
+        {
+          "point": "Total NRV",
+          "marks": 1
+        },
+        {
+          "point": "Shares",
+          "marks": 1
+        },
+        {
+          "point": "Beta total cost",
+          "marks": 1
+        },
+        {
+          "point": "Cost per litre",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Junaid Foods Limited inputs 40,000 kg at Rs. 9,000,000; conversion Rs. 3,000,000. Normal loss is 5% of input, sold as scrap at Rs. 20 per kg. Actual output: K 22,000 kg; L 14,000 kg; by-product M 1,500 kg (NRV Rs. 60 per kg). Joint costs are shared on physical units.\nCalculate abnormal loss or gain, joint cost per kg, and the costs of K and L.",
+      "model_answer": "1. Normal loss = 5% × 40,000 kg = **2,000 kg**; expected output = 38,000 kg.\n2. Actual output = 22,000 kg + 14,000 kg + 1,500 kg = 37,500 kg; **abnormal loss 500 kg**.\n3. Net cost = Rs. 12,000,000 − scrap 2,000 kg × Rs. 20 (Rs. 40,000) − by-product 1,500 kg × Rs. 60 (Rs. 90,000) = **Rs. 11,870,000**.\n4. Units bearing cost = 38,000 kg − 1,500 kg by-product = **36,500 kg** (main products plus abnormal loss).\n5. Cost per kg = Rs. 11,870,000 ÷ 36,500 kg = **Rs. 325.21**.\n6. Abnormal loss = 500 kg × Rs. 325.21 = **Rs. 162,603**; net of scrap 500 kg × Rs. 20 = Rs. 152,603 to profit or loss.\n7. K = 22,000 kg × Rs. 325.21 = **Rs. 7,154,521**; L = 14,000 kg × Rs. 325.21 = **Rs. 4,552,877** (check: Rs. 7,154,521 + Rs. 4,552,877 + Rs. 162,603 ≈ Rs. 11,870,000 ✓).",
+      "marking_points": [
+        {
+          "point": "Normal loss",
+          "marks": 1
+        },
+        {
+          "point": "Abnormal loss",
+          "marks": 1
+        },
+        {
+          "point": "Net cost",
+          "marks": 1
+        },
+        {
+          "point": "Units",
+          "marks": 1
+        },
+        {
+          "point": "Cost per kg",
+          "marks": 1
+        },
+        {
+          "point": "Abnormal loss value",
+          "marks": 1
+        },
+        {
+          "point": "K and L",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between a joint product and a by-product?",
+    "How do I apportion joint costs using NRV?",
+    "How do I treat a by-product in the process account?",
+    "What happens when further processing has a loss?",
+    "Why are joint costs irrelevant to decisions?",
+    "Which apportionment method should I use?",
+    "How do I value closing inventory of joint products?",
+    "How do I handle a joint product transferred to another department?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "Process costing in two departments with joint products apportioned by NRV at split-off and closing inventory; 26% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vii)",
+      "marks": 2.5,
+      "what_was_tested": "MCQ: joint products by NRV method with further processing and normal loss (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Joint cost apportionment with by-product and wastage (10) and further processing of X (5); 45% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q9",
+      "marks": 16,
+      "what_was_tested": "Process accounts with joint products L and M, by-product N and waste disposal; 34% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q7",
+      "marks": 16,
+      "what_was_tested": "Joint products in process A: quantity and equivalent production schedules (5), cost per litre (8) and journal entries for gain/loss (3); 52% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 5 Management Accounting, pages 19-22",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2022/CAF-3-CMA-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2023/CAF-3-CMA-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-3/2024/&file=CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-3 Cost and Management Accounting (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2024/CAF-3-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF 5 Management Accounting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 5 Management Accounting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 5 Management Accounting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-5/2026/&file=CAF-5-MA-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 5 Management Accounting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2026/&file=CAF-5-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "W2 and W3 round apportioned figures to the nearest rupee.",
+    "Content is written from standard cost and management accounting methods and checked against the CAF 5 syllabus, the past papers and the examiners' comments listed in sources. No textbook or ICAP study text was opened, so ICAP's own terminology and preferred formulas were not compared.",
+    "ICAP's CAF 5 study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "No law, tax statute or accounting standard governs this subject's calculations; figures in examples are illustrative.",
+    "Papers before 2026 are from the previous scheme's CAF-3 Cost and Management Accounting. ICAP's Spring 2026 examiners' comments say the paper was relocated from CAF-3 to CAF-5 under Education Scheme 2025. Only questions on topics in the CAF 5 syllabus are listed."
+  ]
+}

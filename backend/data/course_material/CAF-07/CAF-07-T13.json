@@ -1,0 +1,692 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T13",
+  "order": 13,
+  "section": "B",
+  "title": "Foreign exchange risk: forwards, money market hedge, futures and options",
+  "standards": [
+    "Syllabus B.4"
+  ],
+  "est_hours": 9,
+  "learning_outcomes": [
+    "B.4 (P2/T2): Apply risk management techniques including financial risk management on business entities"
+  ],
+  "summary": "This chapter covers foreign exchange transaction risk and quotations, forward contracts, money market hedges for receipts and payments, currency futures, currency options (puts and calls, exercise decisions, premiums), comparison with a no-hedge strategy and recommendations based on effective rates.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Foreign exchange exposure and quotations",
+      "content": "**Transaction exposure** arises when a business has a future receipt or payment in foreign currency. An **exporter** receiving USD loses if the rupee **strengthens** (fewer rupees per dollar); an **importer** paying USD loses if the rupee **weakens**.\n\n**Reading quotations.** Rates are usually quoted as **PKR per unit of foreign currency** with a **bid** and **ask (offer)** price, for example USD 1 = PKR 280.00 – 281.00.\n\n- The **bank buys** foreign currency at the **lower** rate (bid) – so an **exporter selling USD** receives PKR 280.00.\n- The **bank sells** foreign currency at the **higher** rate (ask) – so an **importer buying USD** pays PKR 281.00.\n\nOld Autumn 2025 examiners noted students confusing bid and ask rates when computing effective exchange rates.\n\n**Hedging methods in the syllabus**\n\n| Method | Type | Feature |\n|---|---|---|\n| **Forward contract** | OTC with bank | Fixes rate; obligation |\n| **Money market hedge (MMH)** | Borrowing/depositing | Creates an equivalent forward using interest rates |\n| **Currency futures** | Exchange-traded | Standard contracts; margins; ticks |\n| **Currency options** | OTC or exchange | Right not obligation; premium; keeps upside |\n\n**Internal techniques** – invoicing in rupees, matching receipts and payments in the same currency, leading and lagging, netting within a group.\n\n**No-hedge alternative.** Questions often ask you to compare hedging methods with **not hedging** (using an expected future spot rate). Spring 2026 Q7 required this explicitly.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Forward contracts",
+      "content": "A **forward contract** is a binding agreement with a bank to buy or sell a fixed amount of foreign currency at a fixed rate on a future date.\n\n**Using forward quotes.** Forward rates are quoted like spot rates (bid–ask). An exporter **sells** foreign currency forward at the **bid**; an importer **buys** forward at the **ask**.\n\n**Worked example (exporter).** Receipt of USD 1,000,000 in 3 months. 3-month forward rate: PKR 283.00 – 284.50.\n\n- Exporter sells USD at 283.00.\n- Rupee receipt = USD 1,000,000 × 283.00 = **Rs. 283,000,000**, fixed regardless of future spot.\n\n**Worked example (importer).** Payment of EUR 500,000 in 6 months; 6-month forward EUR 1 = PKR 318.00 – 320.00.\n\n- Importer buys EUR at 320.00.\n- Rupee cost = EUR 500,000 × 320.00 = **Rs. 160,000,000**.\n\n**Advantages:** simple, tailored amount and date, no upfront cost, certainty.\n**Disadvantages:** binding – no benefit if the spot rate moves favourably; must be settled even if the underlying transaction fails (an **option forward** gives flexibility on date); counterparty risk.\n\n**Forward premium and discount.** If the foreign currency is more expensive forward than spot, it is at a **premium** (often because foreign interest rates are lower than PKR rates). Interest rate parity links the forward rate to the two interest rates, which is why forwards and money market hedges usually give similar results.\n\nOld Spring 2022 Q7 compared a forward, a money market hedge and no hedging for an exporter; examiners noted errors in choosing rates.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Money market hedge",
+      "content": "A **money market hedge** fixes the rupee value of a future foreign currency flow by **borrowing or depositing** in the money markets today.\n\n**For a foreign currency receipt (exporter)**\n\n1. **Borrow** foreign currency now such that principal plus interest equals the future receipt: borrow = receipt ÷ (1 + foreign borrowing rate × t).\n2. **Convert** the borrowed amount to PKR now at the **spot bid** rate.\n3. **Deposit** PKR at the PKR deposit rate until the receipt date.\n4. Use the foreign receipt to repay the foreign loan.\n\n**For a foreign currency payment (importer)**\n\n1. **Deposit** foreign currency now: deposit = payment ÷ (1 + foreign deposit rate × t).\n2. Buy that foreign currency now at the **spot ask**, using PKR **borrowed** (or own funds) at the PKR borrowing rate.\n3. Repay the PKR loan with interest at the payment date.\n\n**Worked example (receipt, own figures).** USD 1,000,000 in 3 months; spot PKR 280.00 – 281.00; USD borrowing 6% p.a.; PKR deposit 16% p.a.\n\n- USD to borrow = USD 1,000,000 ÷ (1 + 6% × 3/12) = USD 1,000,000 ÷ 1.015 = **USD 985,222**.\n- Convert at 280.00 = **Rs. 275,862,160**.\n- Deposit for 3 months: × (1 + 16% × 3/12) = × 1.04 = **Rs. 286,896,646**.\n- Effective rate = Rs. 286,896,646 ÷ USD 1,000,000 = **PKR 286.90 per USD**, better than the forward rate of 283.00 in S2.\n\n**Examiners' points.** Prorate annual rates to the hedge period (old Autumn 2024); choose correct borrowing/deposit and bid/ask rates (old Spring 2023, Spring 2022, Autumn 2025); give a recommendation (old Autumn 2025).",
+      "source_ids": [
+        "R1",
+        "R15",
+        "R11",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Currency futures",
+      "content": "**Currency futures** are exchange-traded contracts to buy or sell a standard amount of currency at a fixed price on a standard future date.\n\n**Key steps**\n\n1. Decide whether to **buy or sell** futures. The contract is typically denominated in the foreign currency (for example USD futures priced in PKR). An exporter receiving USD **sells USD futures** now and buys them back later; an importer paying USD **buys** USD futures now and sells later.\n2. **Number of contracts** = exposure ÷ contract size, rounded (old Autumn 2022 examiners noted students not rounding to 17 contracts).\n3. On closing, compute the **gain or loss** on futures in **ticks** and rupees.\n4. Convert the actual currency flow at the **spot rate** on that date.\n5. **Effective rate** = (spot proceeds ± futures gain/loss) ÷ foreign amount.\n\n**Worked example (own figures).** Exporter receiving USD 1,000,000 in 3 months; USD futures contract size USD 50,000; current futures price PKR 282.00. At the receipt date, spot bid is PKR 276.00 and futures are PKR 276.50.\n\n- Contracts = USD 1,000,000 ÷ USD 50,000 = 20 contracts; **sell** 20 now at 282.00.\n- Close by buying at 276.50: gain per USD = 282.00 − 276.50 = PKR 5.50; total gain = 5.50 × USD 1,000,000 = **Rs. 5,500,000**.\n- Spot conversion: USD 1,000,000 × 276.00 = **Rs. 276,000,000**.\n- Net = **Rs. 281,500,000**; effective rate **PKR 281.50**.\n\nIf the tick size is PKR 0.01, the gain equals 550 ticks per USD (old Autumn 2022 required gains in ticks).\n\n**Features:** standardised, margin requirements, low counterparty risk, but amounts and dates may not match exactly (**basis risk**; hedge efficiency is excluded from the syllabus).",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Currency options",
+      "content": "A **currency option** gives the right but not the obligation to buy (**call**) or sell (**put**) foreign currency at a fixed **exercise (strike) price**, for a **premium**.\n\n**Choosing the type**\n\n- **Exporter receiving foreign currency** needs the right to **sell** it → **put option**.\n- **Importer paying foreign currency** needs the right to **buy** it → **call option**.\n\nSpring 2026 and Autumn 2026 examiners both reported students choosing a call instead of a put for an exporter; old Spring 2025 examiners reported the reverse error for a payer.\n\n**Steps**\n\n1. Choose put or call and strike price.\n2. Number of contracts = exposure ÷ contract size (Autumn 2026: EUR 2,000,000 ÷ EUR 250,000 = **8 contracts**; premium and any exercise fee apply per contract).\n3. Premium cost = contracts × premium per contract (paid upfront).\n4. At expiry, **exercise** if the strike is better than spot; otherwise **do not exercise** and use spot – Spring 2026 examiners noted students omitted the do-not-exercise scenario.\n5. Net receipt (or cost) = outcome **less** premium (old Spring 2025 examiners noted premium wrongly added; old Spring 2024 noted premium deducted from the wrong rate).\n\n**Worked example (own figures).** Exporter receives USD 1,000,000; buys USD put options, strike PKR 282.00, premium PKR 2.00 per USD.\n\n- Premium = USD 1,000,000 × 2.00 = **Rs. 2,000,000**.\n- If spot is 278.00: exercise; receive 1,000,000 × 282.00 = Rs. 282,000,000; net = **Rs. 280,000,000** (PKR 280.00).\n- If spot is 290.00: let lapse; receive Rs. 290,000,000; net = **Rs. 288,000,000** (PKR 288.00).\n\nOptions set a **floor** while keeping upside.",
+      "source_ids": [
+        "R1",
+        "R17",
+        "R19",
+        "R13",
+        "R9"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Comparing methods and recommending",
+      "content": "**Comparison for the exporter in S2 to S5 (USD 1,000,000)**\n\n| Method | Rupee receipt | Effective rate | Comment |\n|---|---|---|---|\n| Forward | Rs. 283,000,000 | 283.00 | Certain; no upside |\n| Money market hedge | Rs. 286,896,646 | 286.90 | Certain; best fixed result here |\n| Futures (spot 276.00) | Rs. 281,500,000 | 281.50 | Approximate lock; basis risk |\n| Option (spot 278.00) | Rs. 280,000,000 | 280.00 | Floor; upside if PKR weakens |\n| No hedge (expected spot 279.00) | Rs. 279,000,000 | 279.00 | Exposed to risk |\n\n**Recommendation logic**\n\n- Compare **effective rates** on a consistent basis – Spring 2026 Q7 required justification based on effective exchange rates.\n- Choose the **highest certain receipt** for a risk-averse exporter (here the MMH), unless options are justified by an expected favourable movement.\n- Consider **cost**, **flexibility**, **counterparty risk** and **administrative ease**.\n- Even if a favourable movement seems likely, the **risk of adverse movement** may justify hedging – old Spring 2025 examiners criticised conclusions that ignored this.\n\n**Practical points**\n\n- Forwards and MMHs give similar results when interest rate parity holds; differences arise from bid–ask spreads and rate quotes.\n- Options suit uncertain transactions (tenders) or when the company wants upside.\n- Futures suit standard amounts and dates.\n\n**Structure of a full answer:** set-up of each hedge, workings, effective rate table, recommendation with reasons.",
+      "source_ids": [
+        "R1",
+        "R17",
+        "R13"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Transaction exposure",
+      "definition": "Risk from future foreign currency receipts or payments."
+    },
+    {
+      "term": "Bid rate",
+      "definition": "Rate at which the bank buys foreign currency (lower PKR rate)."
+    },
+    {
+      "term": "Ask (offer) rate",
+      "definition": "Rate at which the bank sells foreign currency (higher PKR rate)."
+    },
+    {
+      "term": "Forward contract",
+      "definition": "Binding agreement to exchange currency at a fixed future rate."
+    },
+    {
+      "term": "Money market hedge",
+      "definition": "Hedge created by borrowing and depositing to fix a future exchange rate."
+    },
+    {
+      "term": "Currency futures",
+      "definition": "Exchange-traded standardised contracts for future currency exchange."
+    },
+    {
+      "term": "Put option",
+      "definition": "Right to sell currency at the strike price."
+    },
+    {
+      "term": "Call option",
+      "definition": "Right to buy currency at the strike price."
+    },
+    {
+      "term": "Effective exchange rate",
+      "definition": "Net rupee amount divided by the foreign currency amount."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "MMH receipt – amount to borrow",
+      "content": "Foreign receipt ÷ (1 + foreign borrowing rate × t)",
+      "when_to_use": "Exporter MMH."
+    },
+    {
+      "name": "MMH payment – amount to deposit",
+      "content": "Foreign payment ÷ (1 + foreign deposit rate × t)",
+      "when_to_use": "Importer MMH."
+    },
+    {
+      "name": "Futures contracts",
+      "content": "Exposure ÷ contract size (rounded)",
+      "when_to_use": "Currency futures."
+    },
+    {
+      "name": "Option net outcome",
+      "content": "Exercise or spot outcome − premium (receipt); + premium (payment cost)",
+      "when_to_use": "Currency options."
+    },
+    {
+      "name": "Effective rate",
+      "content": "Net PKR amount ÷ foreign amount",
+      "when_to_use": "Comparing hedges."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Spot USD 1 = PKR 279.50 – 280.30. What rate applies for (a) an exporter converting USD 200,000 and (b) an importer buying USD 200,000? Compute the rupee amounts.",
+      "solution_steps": [
+        "(a) Exporter sells USD at the bid 279.50: USD 200,000 × 279.50 = Rs. 55,900,000.",
+        "(b) Importer buys USD at the ask 280.30: USD 200,000 × 280.30 = Rs. 56,060,000."
+      ],
+      "final_answer": "(a) Rs. 55,900,000; (b) Rs. 56,060,000.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "An importer must pay EUR 400,000 in 6 months. Spot EUR 1 = PKR 315.00 – 317.00. EUR deposit rate 3% p.a.; PKR borrowing rate 18% p.a. Construct a money market hedge and compute the effective rate.",
+      "solution_steps": [
+        "EUR to deposit = EUR 400,000 ÷ (1 + 3% × 6/12) = EUR 400,000 ÷ 1.015 = EUR 394,089.",
+        "Buy EUR at ask 317.00: PKR needed = 394,089 × 317.00 = Rs. 124,926,213.",
+        "Borrow PKR for 6 months: repay Rs. 124,926,213 × (1 + 18% × 6/12) = × 1.09 = Rs. 136,169,572.",
+        "Effective rate = Rs. 136,169,572 ÷ EUR 400,000 = PKR 340.42 per EUR."
+      ],
+      "final_answer": "Effective cost Rs. 136,169,572 (PKR 340.42 per EUR).",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "An exporter will receive EUR 2,000,000 in 3 months. EUR put options: strike PKR 320, contract size EUR 250,000, premium PKR 500,000 per contract, payable now. Compute the net receipt if spot at expiry is (a) PKR 312 and (b) PKR 328.",
+      "solution_steps": [
+        "Contracts = EUR 2,000,000 ÷ EUR 250,000 = 8 contracts; premium = 8 × Rs. 500,000 = Rs. 4,000,000.",
+        "(a) Spot 312 < 320: exercise; receipt = EUR 2,000,000 × 320 = Rs. 640,000,000; net = Rs. 636,000,000 (PKR 318 per EUR).",
+        "(b) Spot 328 > 320: do not exercise; receipt = EUR 2,000,000 × 328 = Rs. 656,000,000; net = Rs. 652,000,000 (PKR 326 per EUR)."
+      ],
+      "final_answer": "(a) Rs. 636,000,000; (b) Rs. 652,000,000.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Choosing call options for an exporter.",
+      "correct_way": "Exporters need puts; importers need calls."
+    },
+    {
+      "mistake": "Using the ask rate for an exporter's conversion.",
+      "correct_way": "Exporters sell at the bid; importers buy at the ask."
+    },
+    {
+      "mistake": "Using annual interest rates without prorating.",
+      "correct_way": "Multiply by months/12."
+    },
+    {
+      "mistake": "Ignoring the do-not-exercise case.",
+      "correct_way": "Evaluate both exercise and lapse outcomes."
+    },
+    {
+      "mistake": "Adding the premium to an exporter's receipt.",
+      "correct_way": "Deduct the premium."
+    },
+    {
+      "mistake": "Not rounding futures contracts.",
+      "correct_way": "Use whole contracts."
+    }
+  ],
+  "exam_tips": [
+    "Start by stating: receipt or payment, currency, amount, date.",
+    "Write the bank's perspective: bank buys at bid, sells at ask.",
+    "Present effective rates in a comparison table.",
+    "Recommend with reasons: certainty, cost, upside, risk appetite."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "An exporter expecting USD receipts should buy:",
+      "options": [
+        "USD put options",
+        "USD call options",
+        "PKR call options",
+        "No options"
+      ],
+      "answer": 0,
+      "explanation": "Right to sell.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "An importer buying USD from a bank pays the:",
+      "options": [
+        "Bid rate",
+        "Ask rate",
+        "Mid rate",
+        "Forward bid"
+      ],
+      "answer": 1,
+      "explanation": "Bank sells at ask.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A forward contract:",
+      "options": [
+        "Gives upside potential",
+        "Requires a premium",
+        "Fixes the exchange rate",
+        "Is exchange-traded"
+      ],
+      "answer": 2,
+      "explanation": "Binding.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "In an MMH for a receipt, the company first:",
+      "options": [
+        "Deposits foreign currency",
+        "Buys a call option",
+        "Sells futures",
+        "Borrows foreign currency"
+      ],
+      "answer": 3,
+      "explanation": "Steps.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "EUR 1,500,000 with contracts of EUR 250,000 requires:",
+      "options": [
+        "6 contracts",
+        "5 contracts",
+        "7 contracts",
+        "8 contracts"
+      ],
+      "answer": 0,
+      "explanation": "1.5m ÷ 250k.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "USD 500,000 receivable in 6 months, USD borrowing 8% p.a. Amount to borrow now:",
+      "options": [
+        "USD 462,963",
+        "USD 480,769",
+        "USD 500,000",
+        "USD 490,196"
+      ],
+      "answer": 1,
+      "explanation": "500,000 ÷ 1.04.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "If spot at expiry is better than the strike for an option holder, the holder should:",
+      "options": [
+        "Exercise",
+        "Buy more options",
+        "Let the option lapse",
+        "Sell forward"
+      ],
+      "answer": 2,
+      "explanation": "Use spot.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An exporter hedging USD receipts with USD futures should initially:",
+      "options": [
+        "Buy USD futures",
+        "Buy PKR futures",
+        "Buy call options",
+        "Sell USD futures"
+      ],
+      "answer": 3,
+      "explanation": "Rule.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "The hedge giving certainty but no upside is a:",
+      "options": [
+        "Forward contract",
+        "Currency option",
+        "No hedge",
+        "Call option"
+      ],
+      "answer": 0,
+      "explanation": "Fixed.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Put strike 300, premium PKR 3 per unit, spot 296. Net effective rate for an exporter:",
+      "options": [
+        "PKR 293",
+        "PKR 297",
+        "PKR 299",
+        "PKR 303"
+      ],
+      "answer": 1,
+      "explanation": "300 − 3.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "MMH effective rates differ from forwards mainly because of:",
+      "options": [
+        "Tax rules",
+        "Option premiums",
+        "Bid–ask spreads and quoted rates",
+        "Futures margins"
+      ],
+      "answer": 2,
+      "explanation": "Parity deviations.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A risk-averse exporter choosing between certain methods should pick the one with the:",
+      "options": [
+        "Lowest premium",
+        "Most contracts",
+        "Lowest effective rate",
+        "Highest certain effective rate"
+      ],
+      "answer": 3,
+      "explanation": "Maximise receipt.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain four methods of hedging foreign exchange transaction risk.",
+      "model_answer": "1. Forward contract: fixes a rate with a bank for a future date.\n2. Money market hedge: borrow or deposit now to lock in the rate.\n3. Currency futures: standardised exchange-traded contracts.\n4. Currency options: right but not obligation to exchange at a strike, for a premium.",
+      "marking_points": [
+        {
+          "point": "Forward",
+          "marks": 1
+        },
+        {
+          "point": "MMH",
+          "marks": 1
+        },
+        {
+          "point": "Futures",
+          "marks": 1
+        },
+        {
+          "point": "Options",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "An exporter will receive USD 600,000 in 3 months. Spot USD 1 = PKR 278.00 – 279.00; 3-month forward PKR 280.50 – 281.50; USD borrowing 5% p.a.; PKR deposit 15% p.a. Compare forward and money market hedge.",
+      "model_answer": "1. Forward: USD 600,000 × 280.50 = **Rs. 168,300,000**.\n2. MMH borrow = USD 600,000 ÷ (1 + 5% × 3/12) = USD 600,000 ÷ 1.0125 = **USD 592,593**.\n3. Convert at 278.00 = **Rs. 164,740,854**.\n4. Deposit: × (1 + 15% × 3/12) = × 1.0375 = **Rs. 170,918,636**.\n5. Effective MMH rate = PKR 284.86 vs forward 280.50.\n6. Recommend the MMH, which gives the higher certain receipt.",
+      "marking_points": [
+        {
+          "point": "Forward",
+          "marks": 1
+        },
+        {
+          "point": "Borrow",
+          "marks": 1
+        },
+        {
+          "point": "Convert",
+          "marks": 1
+        },
+        {
+          "point": "Deposit",
+          "marks": 1
+        },
+        {
+          "point": "Effective rate",
+          "marks": 1
+        },
+        {
+          "point": "Recommendation",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "An importer must pay USD 1,000,000 in 3 months. USD call options: strike PKR 285, premium PKR 2.50 per USD. Compute the net cost if spot at expiry is PKR 290 or PKR 280, and explain why a call is appropriate.",
+      "model_answer": "1. A call gives the right to buy USD, protecting the importer against a rise.\n2. Premium = USD 1,000,000 × 2.50 = **Rs. 2,500,000**.\n3. Spot 290: exercise at 285: Rs. 285,000,000 + Rs. 2,500,000 = **Rs. 287,500,000**.\n4. Spot 280: lapse; buy at spot: Rs. 280,000,000 + Rs. 2,500,000 = **Rs. 282,500,000**.\n5. The option caps cost at PKR 287.50 per USD while allowing benefit if PKR strengthens.",
+      "marking_points": [
+        {
+          "point": "Call reason",
+          "marks": 1
+        },
+        {
+          "point": "Premium",
+          "marks": 1
+        },
+        {
+          "point": "Exercise",
+          "marks": 1
+        },
+        {
+          "point": "Lapse",
+          "marks": 1
+        },
+        {
+          "point": "Cap",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "Why do exporters receive the lower rate?",
+    "What if the receipt date is uncertain?",
+    "Why do forwards and money market hedges give similar results?",
+    "How are option premiums usually quoted?",
+    "When should a company not hedge?",
+    "What is an option forward contract?",
+    "How do I treat premium paid now versus later?",
+    "Can futures be closed before maturity?",
+    "What is netting in a group?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(b)",
+      "marks": 5,
+      "what_was_tested": "Currency options for EUR receipts: put option, 8 contracts, premium and exercise fee (Q6 pass rate 50%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 9,
+      "what_was_tested": "Exporter's hedging strategy including no hedge, based on effective exchange rates; put option and do-not-exercise case (Q7 pass rate 50%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6",
+      "marks": 12,
+      "what_was_tested": "Money market hedges for two exposures and effective rates (Q6 pass rate 81%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q5(b)",
+      "marks": 5,
+      "what_was_tested": "Whether to buy a currency option: call for a payer, premium treatment (Q5 pass rate 5%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7(b)",
+      "marks": 6,
+      "what_was_tested": "Money market hedge benefit; prorating annual rates (Q7 pass rate 78%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q8(b)",
+      "marks": 4,
+      "what_was_tested": "Currency option purchase decision; premium vs exercise price (Q8 pass rate 47%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q9(b)",
+      "marks": 6,
+      "what_was_tested": "Money market hedge and effective rate (Q9 pass rate 68%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q8",
+      "marks": 6,
+      "what_was_tested": "Currency futures set-up, gain/loss in ticks and effective rate",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q7",
+      "marks": 9,
+      "what_was_tested": "Forward vs money market vs no hedge for an exporter (Q7 pass rate 73%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Contract sizes, premiums and rates in examples are illustrative; exchange specifications were not checked.",
+    "Hedge efficiency calculations are excluded by the syllabus.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

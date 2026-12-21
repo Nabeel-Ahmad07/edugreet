@@ -1,0 +1,779 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T17",
+  "order": 17,
+  "section": "C",
+  "title": "Foreign currency transactions",
+  "standards": [
+    "IAS 21"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "C.6 (P2/T1): Apply principles and concepts in respect of effect of changes in foreign exchange rates on foreign currency transactions"
+  ],
+  "summary": "This chapter covers IAS 21 for foreign currency transactions: functional and presentation currency, initial recognition at the spot rate, monetary and non-monetary items (including advances), retranslation at the closing rate, exchange differences, items at fair value, imports with advances, and journal entries. Translation of foreign operations is outside the outcome. It is tested mainly through MCQs (two in each 2026 paper) and parts of longer questions.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Functional and presentation currency",
+      "content": "IAS 21 *The Effects of Changes in Foreign Exchange Rates* covers foreign currency transactions and foreign operations. CAF 6 covers the effects of exchange rate changes on **foreign currency transactions** (C.6); translation of foreign operations is not in the outcome.\n\n**Functional currency:** the currency of the **primary economic environment** in which the entity operates, normally the one in which it mainly generates and spends cash.\n\n**Primary indicators**\n\n1. The currency that mainly influences **sales prices** (often the currency in which prices are denominated and settled).\n2. The currency of the country whose **competitive forces and regulations** mainly determine sales prices.\n3. The currency that mainly influences **labour, material and other costs**.\n\n**Secondary indicators** (used when the primary ones are mixed): the currency in which **financing** is raised, and the currency in which receipts from operations are **retained**.\n\n**Past MCQs on functional currency**\n\n- **Spring 2026 Q1(i):** costs were paid in local currency, but sales prices and financing were in a foreign currency (FC) and surplus cash was remitted in FC. The answer turned on the **primary** indicators.\n- **Autumn 2026 Q1(x):** a Pakistani-listed company whose only asset was a copper mine in Zambia, selling to a Chinese customer in US dollars at prices set by reference to world markets.\n- **Spring 2024 Q6(ix)** asked for the **two primary** indicators; **Autumn 2023 Q6(vii)** tested statements under IAS 21.\n\n**Presentation currency** is the currency in which the financial statements are **presented**. An entity may choose any presentation currency, but its functional currency is a **matter of fact**, not choice. **Spring 2025 Q6(v)** (a weak MCQ) asked for the difference between the two.\n\n**Foreign currency** means any currency other than the functional currency.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R20",
+        "R22"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Initial recognition and monetary versus non-monetary items",
+      "content": "**Initial recognition.** A foreign currency transaction is recorded in the functional currency at the **spot exchange rate on the date of the transaction** (the date it first qualifies for recognition). An **average rate** for a period may be used if rates do not change significantly.\n\n**Monetary and non-monetary items**\n\n| Monetary (right to receive or obligation to pay a fixed or determinable number of currency units) | Non-monetary |\n|---|---|\n| Cash and bank balances | Property, plant and equipment; intangible assets |\n| Trade receivables and payables | Inventories |\n| Loans given and taken; bonds held or issued | **Advances paid** for goods or services (prepayments) |\n| Provisions settled in cash | **Advances received** (contract liabilities settled by delivering goods) |\n| Lease liabilities | Investments in equity instruments; goodwill |\n\n**Advances are non-monetary.** An advance paid to a supplier, or received from a customer, will be settled by delivering goods or services, not cash, so it is **not retranslated** at the closing rate.\n\n- **Autumn 2026 Q1(iv)** (one of the weakest MCQs) asked which of an advance received from a customer and an advance paid to a supplier should be retranslated at the closing rate: **neither**.\n- **Autumn 2022 Q4(i):** students treated an advance as a monetary item.\n- **Autumn 2019 Q1:** an advance paid for a machine on 1 July 2018 was wrongly retranslated on 1 October 2018 when the machine arrived.\n\n**When goods are received after an advance**, the cost of the asset uses the rate on the date of the **advance** for the part paid in advance, and the rate on the **recognition date** for the remainder. **Autumn 2024 Q8:** the whole cost of imported machinery was translated at Rs. 68, instead of part at **Rs. 60** (advance) and the rest at **Rs. 68**.",
+      "source_ids": [
+        "R2",
+        "R23",
+        "R7"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Subsequent measurement and exchange differences",
+      "content": "**At each reporting date**\n\n| Item | Rate used |\n|---|---|\n| **Monetary items** | **Closing rate** |\n| Non-monetary items at **historical cost** | Rate at the **transaction date** (not retranslated) |\n| Non-monetary items at **fair value** | Rate at the date **fair value was measured** |\n\n**Exchange differences**\n\n- On **settlement** of monetary items, or on **retranslating** them at rates different from those used initially or at the last reporting date: recognised in **profit or loss** in the period they arise.\n- On non-monetary items at **fair value**: the exchange component follows the gain or loss. If the fair value gain goes to **profit or loss** (for example investment property under the fair value model, FVTPL investments), the exchange component goes to profit or loss. If it goes to **OCI** (for example a PPE revaluation, FVOCI equity), the exchange component goes to OCI.\n\n**Inventory.** Inventory bought in a foreign currency is recorded at the transaction-date rate and is **not** retranslated. **Spring 2026 Q1(iii)** tested inventory bought in a foreign currency on two dates and still unpaid and unsold at year end: the inventory stays at the transaction-date rates, and only the **payable** (monetary) is retranslated at the closing rate.\n\n**Net realisable value in foreign currency.** If inventory's NRV is in a foreign currency, compare the cost (at historical rate) with NRV translated at the rate on the date NRV is determined (the closing rate), and write down if lower.\n\n**Spring 2022 Q6(iv) and Q6(vii)** (both weak MCQs) tested non-monetary items carried at fair value and the treatment of exchange differences.",
+      "source_ids": [
+        "R2",
+        "R20"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Journal entries for common transactions",
+      "content": "**Credit purchase of goods (importer)**\n\n1. Transaction date: Dr Inventory; Cr Payable (at spot rate).\n2. Year end, if unpaid: retranslate the payable at the closing rate; Dr/Cr Exchange loss or gain; Cr/Dr Payable.\n3. Settlement: Dr Payable (carrying amount); Cr Cash (amount paid at settlement rate); difference to exchange gain or loss.\n\n**Credit sale (exporter)**\n\n1. Transaction date: Dr Receivable; Cr Revenue (at spot rate).\n2. Year end: retranslate the receivable at the closing rate; difference to P/L.\n3. Receipt: Dr Cash; Cr Receivable; difference to P/L.\n\n**Foreign currency loan**\n\n- On receipt: Dr Cash; Cr Loan (at spot rate).\n- Interest: at the average or actual rate when accrued.\n- At year end: retranslate the loan at the closing rate; exchange difference to P/L.\n\n**Import of PPE with an advance**\n\n- Advance: Dr Advance to supplier (non-monetary); Cr Cash, at the advance-date rate.\n- On receipt of the asset: Dr PPE (advance at its historical rate + balance at the receipt-date rate); Cr Advance; Cr Payable.\n- Depreciate the rupee cost; retranslate only the **payable**.\n\n**Autumn 2025 Q6(i)** (a weak MCQ): an inventory item ordered on 1 February 2025 from a US supplier. The order date is not the transaction date: the purchase is recognised when the goods are received (control passes), at that date's rate.\n\n**Autumn 2024 Q8** (14% pass) combined IAS 21 with Companies Act presentation. Students translated the whole machine cost at one rate and did not reflect the effects in unappropriated profit.",
+      "source_ids": [
+        "R2",
+        "R19",
+        "R15"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Answering IAS 21 questions",
+      "content": "IAS 21 transactions are a **T1** topic (up to 8 marks per topic in an attempt). They appear mainly in **MCQs** and as parts of longer questions (statement of financial position preparation, deferred tax, IAS 10 discussions).\n\n**Step-by-step**\n\n1. **Determine the functional currency** if asked (primary indicators first).\n2. **Date** each transaction and pick the correct **spot rate**.\n3. **Classify** each balance at year end as **monetary** or **non-monetary**.\n4. Retranslate **monetary** items at the **closing rate**; leave non-monetary items at historical rates (or the fair value date rate).\n5. Put exchange differences on monetary items in **profit or loss**; for non-monetary items at fair value, follow the gain (P/L or OCI).\n6. On settlement, compare the carrying amount with the cash paid or received.\n\n**Recurring MCQ themes**\n\n| Theme | Sessions |\n|---|---|\n| Functional currency indicators | Spring 2026, Autumn 2026, Spring 2024 |\n| Functional vs presentation currency | Spring 2025 |\n| Advances as non-monetary items | Autumn 2026, Autumn 2022, Autumn 2019 |\n| Inventory purchased in foreign currency | Spring 2026, Autumn 2025 |\n| Non-monetary items at fair value | Spring 2022, Autumn 2023 |\n| Land bought abroad (non-monetary, cost) | Autumn 2023 Q6(vi) |\n\n**Link to deferred tax.** **Autumn 2022 Q9:** an exchange gain was **added** instead of deducted in computing taxable income; if exchange gains are taxed only on realisation, an unrealised gain creates a temporary difference.\n\n**Exam tip:** write the rate used next to each figure, for example \"US$140,000 × Rs. 285 (closing)\". It makes the method clear and earns method marks even if a rate is misread.",
+      "source_ids": [
+        "R2",
+        "R5",
+        "R11"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Worked rules for tricky items",
+      "content": "**Items that often cause errors**\n\n| Item | Treatment |\n|---|---|\n| **Advance paid** for inventory or PPE | Non-monetary: keep at the advance-date rate; on delivery, the cost combines the advance rate and the delivery-date rate for the balance |\n| **Advance received** from a customer | Non-monetary (contract liability): not retranslated; revenue on delivery uses the advance rate for the part received in advance |\n| **Security deposits** refundable in cash | Monetary: retranslate |\n| **Foreign bank account** | Monetary: retranslate at closing rate |\n| **Investment property abroad** (fair value model) | Fair value in foreign currency × closing rate; whole change to P/L |\n| **Land abroad at cost** | Not retranslated; translate at purchase date rate |\n| **Equity shares abroad at FVOCI** | FV × closing rate; whole change (including FX) to OCI |\n| **Provision payable in foreign currency** | Monetary: retranslate |\n| **Deferred revenue on a foreign-currency contract** | Non-monetary: not retranslated |\n\n**Multiple payments or receipts.** If several advances are paid at different dates, each part keeps its own rate.\n\n**Example:** an exporter receives US$10,000 in advance on 1 November (Rs. 280) and delivers the goods on 15 December (Rs. 284), invoicing a further US$30,000 payable in January. Revenue = 10,000 × 280 + 30,000 × 284 = Rs. 11,320,000. At the 31 December closing rate of Rs. 286, only the US$30,000 receivable is retranslated: gain 30,000 × 2 = Rs. 60,000.\n\n**Spring 2022 Q6(iv)** asked at which rate non-monetary items carried at fair value are retranslated: the rate at the date fair value was measured.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Functional currency",
+      "definition": "The currency of the primary economic environment in which the entity operates."
+    },
+    {
+      "term": "Presentation currency",
+      "definition": "The currency in which the financial statements are presented."
+    },
+    {
+      "term": "Foreign currency",
+      "definition": "A currency other than the entity's functional currency."
+    },
+    {
+      "term": "Spot exchange rate",
+      "definition": "The exchange rate for immediate delivery."
+    },
+    {
+      "term": "Closing rate",
+      "definition": "The spot exchange rate at the end of the reporting period."
+    },
+    {
+      "term": "Monetary items",
+      "definition": "Units of currency held and assets and liabilities to be received or paid in a fixed or determinable number of currency units."
+    },
+    {
+      "term": "Non-monetary items",
+      "definition": "Items without a right to receive or obligation to deliver a fixed or determinable number of currency units, such as PPE, inventory and advances."
+    },
+    {
+      "term": "Exchange difference",
+      "definition": "The difference from translating the same number of foreign currency units at different rates."
+    },
+    {
+      "term": "Transaction date",
+      "definition": "The date on which a transaction first qualifies for recognition."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Rates to use",
+      "content": "Initial: spot rate at transaction date (or average if stable)\nYear end: monetary → closing rate; non-monetary at cost → historical rate; non-monetary at FV → rate at FV date",
+      "when_to_use": "Every IAS 21 question."
+    },
+    {
+      "name": "Exchange differences",
+      "content": "Monetary items: settlement and retranslation differences → P/L\nNon-monetary at FV: FX part follows the gain (P/L or OCI)",
+      "when_to_use": "Recording gains and losses."
+    },
+    {
+      "name": "PPE bought with an advance",
+      "content": "Cost = advance (FC) × advance-date rate + balance (FC) × receipt-date rate\nPayable retranslated at closing rate; asset not retranslated",
+      "when_to_use": "Imports with advances."
+    },
+    {
+      "name": "Functional currency indicators",
+      "content": "Primary: currency of sales prices; competitive forces and regulations; costs\nSecondary: financing; retention of receipts",
+      "when_to_use": "Functional currency MCQs."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "On 1 November 2026 Iftikhar Traders Limited (functional currency Pakistani rupee) bought goods for US$100,000 on credit when the rate was Rs. 280 per US$. The goods were unsold at the year end of 31 December 2026, when the rate was Rs. 285. The supplier was paid on 31 January 2027 at Rs. 283.\nGive the journal entries and the amounts in the 2026 and 2027 financial statements.",
+      "solution_steps": [
+        "1 November 2026: Dr Inventory 28.0m; Cr Payable 28.0m (100,000 × 280).",
+        "31 December 2026: inventory is non-monetary → stays at 28.0m. Payable is monetary → 100,000 × 285 = 28.5m; exchange loss 0.5m: Dr Exchange loss 0.5; Cr Payable 0.5.",
+        "31 January 2027: pay 100,000 × 283 = 28.3m. Dr Payable 28.5; Cr Cash 28.3; Cr Exchange gain 0.2.",
+        "Net exchange loss over the two years = 0.5 − 0.2 = 0.3 = 100,000 × (283 − 280) ✓."
+      ],
+      "final_answer": "2026: inventory Rs. 28.0m, payable Rs. 28.5m, exchange loss Rs. 0.5m. 2027: exchange gain Rs. 0.2m on payment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Javeria Industries Limited imported a machine priced at US$200,000. It paid a 30% advance (US$60,000) on 1 August 2026 when the rate was Rs. 278. The machine was received and became available for use on 1 October 2026 (rate Rs. 282); the balance of US$140,000 is payable on 31 January 2027. The rate at 31 December 2026 was Rs. 285. Useful life 10 years, straight-line, nil residual.\nCalculate the cost of the machine, the 2026 depreciation, the payable and the exchange difference at 31 December 2026, with journals.",
+      "solution_steps": [
+        "1 August: advance is non-monetary. Dr Advance to supplier 16.68m (60,000 × 278); Cr Cash 16.68m.",
+        "1 October: cost = 16.68 + 140,000 × 282 (39.48) = Rs. 56.16m. Dr Machine 56.16; Cr Advance 16.68; Cr Payable 39.48.",
+        "Depreciation 2026 = 56.16 ÷ 10 × 3/12 = Rs. 1.404m: Dr Depreciation 1.404; Cr Accumulated depreciation 1.404.",
+        "31 December: payable retranslated: 140,000 × 285 = 39.90m; exchange loss 0.42m: Dr Exchange loss 0.42; Cr Payable 0.42.",
+        "The machine is not retranslated; the advance is not retranslated at any stage.",
+        "Second check: if the whole cost were at Rs. 282, cost would be 56.40m; the difference 0.24m = 60,000 × (282 − 278) shows why the advance keeps its own rate ✓."
+      ],
+      "final_answer": "Machine cost Rs. 56.16m; 2026 depreciation Rs. 1.404m; payable Rs. 39.90m with an exchange loss of Rs. 0.42m.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Khalid Holdings Limited (functional currency Pakistani rupee; year end 31 December 2026) has:\n(a) A US$500,000 loan received on 1 July 2026 (Rs. 270); closing rate Rs. 290.\n(b) An investment property in Dubai (fair value model) bought on 1 January 2026 for AED 1,900,000 (Rs. 75); fair value at 31 December 2026 AED 2,000,000; closing rate Rs. 77.\n(c) An advance of US$40,000 received on 15 December 2026 (Rs. 286) for goods to be delivered in January 2027.\n(d) Land in Saudi Arabia (cost model) bought on 1 August 2026 for SAR 1,000,000 (Rs. 74); closing rate Rs. 77.\n(e) A receivable of US$30,000 from a sale on 1 December 2026 (Rs. 284).\nCalculate the carrying amount of each item at 31 December 2026 and the amounts in profit or loss.",
+      "solution_steps": [
+        "(a) Loan: monetary. 500,000 × 290 = Rs. 145.0m; initially 135.0m → exchange loss Rs. 10.0m in P/L.",
+        "(b) Investment property at fair value: non-monetary at FV → FV × rate at the FV date: 2,000,000 × 77 = Rs. 154.0m. Cost 1,900,000 × 75 = 142.5m. Gain Rs. 11.5m (fair value and exchange together) in P/L.",
+        "(c) Advance received: non-monetary contract liability → stays at 40,000 × 286 = Rs. 11.44m; no exchange difference.",
+        "(d) Land at cost: non-monetary → stays at 1,000,000 × 74 = Rs. 74.0m; no retranslation.",
+        "(e) Receivable: monetary. 30,000 × closing rate 290 = Rs. 8.70m; initially 8.52m → exchange gain Rs. 0.18m in P/L.",
+        "Total in profit or loss: −10.0 + 11.5 + 0.18 = Rs. 1.68m net gain (before tax).",
+        "Second check: (a) 500,000 × (290 − 270) = 10.0 ✓; (e) 30,000 × (290 − 284) = 0.18 ✓."
+      ],
+      "final_answer": "Loan Rs. 145.0m (loss Rs. 10.0m); investment property Rs. 154.0m (gain Rs. 11.5m); advance received Rs. 11.44m; land Rs. 74.0m; receivable Rs. 8.70m (gain Rs. 0.18m). Net P/L effect Rs. 1.68m gain.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Retranslating inventory or PPE at the closing rate.",
+      "correct_way": "Non-monetary items at cost stay at the transaction-date rate."
+    },
+    {
+      "mistake": "Treating advances paid or received as monetary.",
+      "correct_way": "Advances settled by goods or services are non-monetary and are not retranslated."
+    },
+    {
+      "mistake": "Translating the whole cost of an asset at the delivery-date rate when an advance was paid.",
+      "correct_way": "Use the advance-date rate for the advance and the delivery-date rate for the balance."
+    },
+    {
+      "mistake": "Taking exchange differences on monetary items to OCI.",
+      "correct_way": "They go to profit or loss."
+    },
+    {
+      "mistake": "Recognising a purchase on the order date.",
+      "correct_way": "Recognise it when it qualifies for recognition (usually when control of the goods passes)."
+    },
+    {
+      "mistake": "Confusing functional and presentation currency.",
+      "correct_way": "Functional currency is determined by the economic environment; presentation currency is a choice."
+    }
+  ],
+  "exam_tips": [
+    "Write the rate next to every figure (spot, closing, advance date).",
+    "Classify each year-end balance as monetary or non-monetary before calculating.",
+    "For functional currency questions, start with the primary indicators.",
+    "For imports with advances, split the cost by payment dates."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "An entity's functional currency is:",
+      "options": [
+        "Any currency that management chooses freely for reporting purposes",
+        "The currency of the primary economic environment in which the entity operates",
+        "Always the currency of the country where the entity is officially listed",
+        "The currency used by the entity exclusively in its presentation statements"
+      ],
+      "answer": 1,
+      "explanation": "Functional currency is a matter of fact based on the primary economic environment.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Which of the following is a monetary item?",
+      "options": [
+        "Inventory",
+        "An advance paid to a supplier",
+        "A trade receivable in US dollars",
+        "Property, plant and equipment"
+      ],
+      "answer": 2,
+      "explanation": "A receivable is a right to a fixed number of currency units.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "At the year end, foreign currency monetary items are translated at:",
+      "options": [
+        "The closing rate",
+        "The historical rate",
+        "The average rate for the year",
+        "The rate when the item will be settled"
+      ],
+      "answer": 0,
+      "explanation": "Monetary items are retranslated at the closing rate.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Exchange differences on retranslating a foreign currency payable are recognised in:",
+      "options": [
+        "Other comprehensive income",
+        "Equity directly",
+        "The cost of inventory",
+        "Profit or loss"
+      ],
+      "answer": 3,
+      "explanation": "Exchange differences on monetary items go to profit or loss.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Goods were bought on credit for €20,000 when the rate was Rs. 300 and for €15,000 when it was Rs. 305. At year end they are unsold and unpaid; the closing rate is Rs. 310. Inventory is reported at:",
+      "options": [
+        "Rs. 10,850,000",
+        "Rs. 10,500,000",
+        "Rs. 10,675,000",
+        "Rs. 10,575,000"
+      ],
+      "answer": 3,
+      "explanation": "Inventory is non-monetary, so historical rates apply: 20,000 × 300 + 15,000 × 305 = 10,575,000. Only the payable is retranslated (35,000 × 310 = 10,850,000).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "At year end a company holds (I) a refundable security deposit paid to a landlord in US dollars and (II) a US-dollar advance paid to a supplier for raw materials. Which must be retranslated at the closing rate?",
+      "options": [
+        "Both",
+        "Only (I)",
+        "Only (II)",
+        "Neither"
+      ],
+      "answer": 1,
+      "explanation": "The refundable deposit will be repaid in cash, so it is monetary; the advance will be settled by receiving goods, so it is non-monetary.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which is a PRIMARY indicator of functional currency?",
+      "options": [
+        "The currency that mainly influences sales prices",
+        "The currency in which financing is raised",
+        "The currency in which receipts are retained",
+        "The currency of the parent's listing"
+      ],
+      "answer": 0,
+      "explanation": "Sales price currency is a primary indicator; financing and retention are secondary.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A machine costing US$100,000 was paid 40% in advance at Rs. 270 and 60% on delivery at Rs. 280. Its cost is:",
+      "options": [
+        "Rs. 28.0 million",
+        "Rs. 27.0 million",
+        "Rs. 27.6 million",
+        "Rs. 27.5 million"
+      ],
+      "answer": 2,
+      "explanation": "40,000 × 270 + 60,000 × 280 = 10,800,000 + 16,800,000 = Rs. 27.6 million.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Land bought abroad for SAR 10 million and held under the cost model is reported at year end using:",
+      "options": [
+        "The closing rate",
+        "The rate on the date of purchase",
+        "The average rate for the year",
+        "The rate when the land is sold"
+      ],
+      "answer": 1,
+      "explanation": "Non-monetary items at historical cost are not retranslated (Autumn 2023 Q6(vi) tested land in Saudi Arabia).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "An investment property abroad is measured under the fair value model. The exchange component of its change in carrying amount is recognised in:",
+      "options": [
+        "Other comprehensive income along with translation reserves",
+        "Equity directly through retained earnings adjustments",
+        "Profit or loss, combined with the fair value change",
+        "Not recognised anywhere in the financial statements"
+      ],
+      "answer": 2,
+      "explanation": "The exchange element follows the fair value gain, which goes to P/L under the fair value model.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A loan of US$200,000 was received when the rate was Rs. 275. At year end the rate is Rs. 290. The exchange difference is:",
+      "options": [
+        "A gain of Rs. 3.0 million in profit or loss",
+        "A loss of Rs. 3.0 million in OCI",
+        "Nil, because loans are not retranslated",
+        "A loss of Rs. 3.0 million in profit or loss"
+      ],
+      "answer": 3,
+      "explanation": "200,000 × (290 − 275) = 3.0 million more owed: a loss in P/L.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Equity shares held abroad are designated at FVOCI. The exchange component of their fair value change is recognised in:",
+      "options": [
+        "Other comprehensive income",
+        "Profit or loss",
+        "Retained earnings directly",
+        "Not recognised"
+      ],
+      "answer": 0,
+      "explanation": "For non-monetary items whose gains go to OCI, the exchange component also goes to OCI.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Explain the factors an entity considers in determining its functional currency under IAS 21, and how functional currency differs from presentation currency.",
+      "model_answer": "1. Functional currency is the currency of the **primary economic environment** in which the entity operates.\n2. **Primary indicators:** the currency that mainly influences **sales prices**; the currency of the country whose **competitive forces and regulations** determine prices.\n3. ...and the currency that mainly influences **labour, material and other costs**.\n4. **Secondary indicators:** the currency in which **financing** is raised and in which operating receipts are **retained**.\n5. **Presentation currency** is the currency in which the statements are presented and can be chosen; functional currency is determined by the facts and is not a choice.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Sales price indicators",
+          "marks": 1
+        },
+        {
+          "point": "Cost indicator",
+          "marks": 1
+        },
+        {
+          "point": "Secondary indicators",
+          "marks": 1
+        },
+        {
+          "point": "Presentation vs functional",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Lahore Exports Limited (functional currency Pakistani rupee):\n- 1 November 2026: sold goods for US$50,000 on credit (rate Rs. 281).\n- 1 December 2026: received a US$20,000 advance from another customer for goods to be shipped in February 2027 (rate Rs. 283).\n- 31 December 2026: closing rate Rs. 286.\n- 15 January 2027: received the US$50,000 (rate Rs. 284).\nPrepare the journal entries for 2026 and 2027.",
+      "model_answer": "1. **1 November 2026:** Dr Receivable 14.05m; Cr Revenue 14.05m (50,000 × 281).\n2. **1 December 2026:** Dr Cash 5.66m; Cr Contract liability 5.66m (20,000 × 283).\n3. **31 December 2026 receivable:** 50,000 × 286 = 14.30m; Dr Receivable 0.25; Cr Exchange gain 0.25.\n4. **31 December 2026 advance:** non-monetary; **no retranslation** (stays at 5.66m).\n5. **15 January 2027:** Dr Cash 14.20m (50,000 × 284); Dr Exchange loss 0.10; Cr Receivable 14.30.\n6. When goods are shipped in February 2027, revenue for the advance portion is recognised at **Rs. 5.66m** (the advance rate): Dr Contract liability 5.66; Cr Revenue 5.66.",
+      "marking_points": [
+        {
+          "point": "Sale entry",
+          "marks": 1
+        },
+        {
+          "point": "Advance entry",
+          "marks": 1
+        },
+        {
+          "point": "Year-end retranslation of receivable",
+          "marks": 1
+        },
+        {
+          "point": "Advance not retranslated",
+          "marks": 1
+        },
+        {
+          "point": "Settlement entry",
+          "marks": 1
+        },
+        {
+          "point": "Revenue on delivery at advance rate",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 7,
+      "difficulty": "hard",
+      "question": "Multan Engineering Limited (year end 30 June 2026) imported production machinery priced at €500,000. It paid an advance of €150,000 on 1 March 2026 (rate Rs. 300). The machine was delivered and ready for use on 1 May 2026 (rate Rs. 305). The balance is payable on 31 August 2026. Closing rate on 30 June 2026: Rs. 310. Useful life 8 years; straight-line; nil residual.\nCalculate the amounts for the statement of financial position and profit or loss at 30 June 2026, explaining your treatment.",
+      "model_answer": "1. The **advance** is non-monetary: recorded at 150,000 × 300 = **Rs. 45.0m** and not retranslated.\n2. On delivery, the **balance** of €350,000 is recognised at 305 = **Rs. 106.75m** as a payable (monetary).\n3. **Cost of machine** = 45.0 + 106.75 = **Rs. 151.75m**; the asset is not retranslated afterwards.\n4. **Depreciation** (1 May – 30 June) = 151.75 ÷ 8 × 2/12 = **Rs. 3.161m**; carrying amount **Rs. 148.589m**.\n5. **Payable at year end** = 350,000 × 310 = **Rs. 108.50m** (monetary, closing rate).\n6. **Exchange loss** = 108.50 − 106.75 = **Rs. 1.75m** in profit or loss.\n7. Total charge to profit or loss = 3.161 + 1.75 = **Rs. 4.911m**.",
+      "marking_points": [
+        {
+          "point": "Advance non-monetary",
+          "marks": 1
+        },
+        {
+          "point": "Balance at delivery rate",
+          "marks": 1
+        },
+        {
+          "point": "Cost of machine",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation and carrying amount",
+          "marks": 1
+        },
+        {
+          "point": "Payable at closing rate",
+          "marks": 1
+        },
+        {
+          "point": "Exchange loss",
+          "marks": 1
+        },
+        {
+          "point": "Total P/L",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    }
+  ],
+  "student_questions": [
+    "How do I work out an entity's functional currency?",
+    "What's the difference between functional and presentation currency?",
+    "Which items are monetary?",
+    "Why aren't advances retranslated?",
+    "Which rate do I use for inventory bought in foreign currency?",
+    "Where do exchange differences go?",
+    "How do I treat a machine bought partly with an advance?",
+    "What rate is used for items carried at fair value?",
+    "When do I record an import ordered before the year end?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: whether an advance received from a customer and an advance paid to a supplier are retranslated at the closing rate (neither); one of the two weakest MCQs",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(x)",
+      "marks": 1,
+      "what_was_tested": "MCQ: functional currency of a Pakistani-listed company with a copper mine in Zambia selling in US dollars",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: functional currency where costs are local but sales prices, financing and remittances are in foreign currency",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: inventory bought in A$ at two dates, unpaid and unsold at year end (historical rates)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6(i)",
+      "marks": 2,
+      "what_was_tested": "MCQ: inventory ordered from a US supplier on 1 February 2025 (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: difference between functional and presentation currency (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Statement of financial position with notes: imported machinery cost translated partly at Rs. 60 (advance) and partly at Rs. 68 (also Companies Act and deferred tax); 14% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: the two primary indicators of functional currency",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: land bought in Saudi Arabia for SAR 10 million (non-monetary at cost)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: which statement is correct in the light of IAS 21 (options included the classification of an investment in debt securities)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements under IAS 21, including whether an entity can have only one functional currency",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q4",
+      "marks": 8,
+      "what_was_tested": "Comment on management's views: advance treated as non-monetary (and an onerous contract); 37% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: rate for non-monetary items carried at fair value",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(vii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements on exchange differences under IAS 21 (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Advance paid for a machine wrongly retranslated when the machine was received",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Autumn 2025 Q6(i) carried 2 marks according to the paper's mark tokens.",
+    "Exchange rates in examples are illustrative and are not actual market rates.",
+    "The example of inventory ordered before the year end assumes control passes on delivery; the actual terms in Autumn 2025 Q6(i) were not extracted.",
+    "Comment-only session (Autumn 2019): marks are null.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

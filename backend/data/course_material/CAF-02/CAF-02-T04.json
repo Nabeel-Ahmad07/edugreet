@@ -1,0 +1,608 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T04",
+  "order": 4,
+  "section": "B",
+  "title": "Central concepts: persons, tax year, residence, heads of income and scope of income",
+  "standards": [
+    "Syllabus B.a.1"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "B.a.1 (P2/T2): Describe the central concepts and scope of income"
+  ],
+  "summary": "This chapter sets out the central concepts of the Income Tax Ordinance: the charge to tax, total and taxable income, the five heads of income, classification of persons, the normal and special tax year, residence of individuals, companies and AOPs, and the link between residence and Pakistan-source or foreign-source income.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "The charging structure of the Income Tax Ordinance",
+      "content": "The Income Tax Ordinance, 2001 (ITO) builds the tax charge in steps. This chapter uses the FBR text amended up to 30 June 2026, which applies to **tax year 2027** (1 July 2026 to 30 June 2027).\n\n**Section 4 – the charge.** Income tax is imposed for each tax year on every person who has **taxable income** for that year, at the rates in the First Schedule. The tax so computed is reduced by any **tax credits** allowed for the year.\n\n**Section 10 – total income.** Total income is the sum of income under each **head of income**. Exempt income is part of the picture but is not charged to tax.\n\n**Section 9 – taxable income.** Taxable income is total income **less deductible allowances** (Part IX of Chapter III, for example Zakat and the education expense allowance).\n\n**Section 11 – heads of income.** Income is classified under five heads:\n\n1. Salary;\n2. Income from Property;\n3. Income from Business;\n4. Capital Gains;\n5. Income from Other Sources.\n\n**The computation in outline**\n\n| Step | Item |\n|---|---|\n| 1 | Income under each head (after deductions allowed for that head) |\n| 2 | Total income (s10) |\n| 3 | Less deductible allowances → taxable income (s9) |\n| 4 | Tax at First Schedule rates (s4) |\n| 5 | Less tax credits; less tax already deducted or paid → tax payable or refundable |\n\nSome income, such as capital gains on immovable property and many withholding-tax items, is taxed **separately** at special rates; this is covered in T15.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Persons and their classification",
+      "content": "**Section 80** defines a **person** to include:\n\n- an **individual**;\n- a **company** or an **association of persons (AOP)** incorporated, formed, organised or established in Pakistan or elsewhere;\n- the Federal Government, a foreign government, a political subdivision of a foreign government, or a public international organisation.\n\n**Association of persons.** An AOP includes a firm, a Hindu undivided family, any artificial juridical person and any body of persons formed under a foreign law, but **does not include a company**. A partnership firm is therefore taxed as an AOP.\n\n**Company.** The ITO definition (section 2) includes companies formed under the Companies Act, 2017, bodies corporate formed under other laws, modarabas, certain trusts, co-operative societies and foreign associations declared to be companies.\n\n**Public and private companies for tax.** A **public company** for tax purposes includes a company listed on a registered stock exchange in Pakistan at any time in the tax year (and remaining listed till the end of the year), and a company in which not less than **50%** of the shares are held by the Federal or a Provincial Government or a foreign government. Others are private companies.\n\nThe old CAF-2 paper of Spring 2025 asked students to determine whether companies were public or private for tax. Examiners said many students missed the listing condition at the last day of the tax year and the 50% government shareholding test.\n\n**Why classification matters.** Rates, tax credits and filing dates depend on whether the person is an individual, AOP or company.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Tax year and special tax year",
+      "content": "**Section 74 – normal tax year.** A tax year is a period of **twelve months ending on 30 June** and is named by the calendar year in which it ends. The year 1 July 2026 to 30 June 2027 is **tax year 2027**.\n\n**Special tax year.** A person may apply to the Commissioner to use a twelve-month period other than the normal year, for example a company with a 31 December accounting year. The Commissioner may allow it, by order and subject to conditions, if the person shows a **compelling need**. A special tax year is named by the calendar year in which the normal tax year ends that overlaps it. For example, a special year from 1 January 2026 to 31 December 2026 is denoted tax year 2027 if it falls within the normal year ending 30 June 2027; the FBR may also prescribe special years for classes of persons.\n\n**Transitional tax year.** When a person changes from the normal to a special year (or back), the period between the two is a **transitional tax year**, which may be shorter or longer than twelve months.\n\n**Changing back.** The Commissioner can revoke permission, and a person may apply to revert.\n\n**Why it matters for residence.** Residence of an individual is tested **per tax year**, so a special tax year can change the result. The old CAF-2 paper of Spring 2024 tested residence where an individual had a special tax year; examiners found students applied the normal year by mistake.\n\n**Exam tip.** Always state the tax year in which an amount is chargeable before computing tax on it.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Residence of individuals",
+      "content": "**Section 82** treats an individual as **resident** for a tax year if any of the following applies:\n\n1. the individual is **present in Pakistan for 183 days or more** in the tax year;\n2. the individual is an employee or official of the **Federal or a Provincial Government posted abroad** in the tax year; or\n3. the individual is a **citizen of Pakistan** who, in the tax year, is **not present in any other country for more than 182 days**, or is **not a resident taxpayer of any other country**.\n\nAn individual meeting none of these tests is **non-resident**.\n\n**Counting days.** Days of arrival and departure are generally counted as days in Pakistan, and short visits add up across the year; presence need not be continuous.\n\n**Common pitfall.** In the Spring 2026 CAF 2 paper (returning student) and in the old Autumn 2024 paper (bank employee travelling abroad), examiners noted that many students applied **only the 183-day test** and ignored the citizenship tests. A Pakistani citizen who spent, say, 122 days in Pakistan and the rest of the year moving between several countries – never more than 182 days in any one of them and not a tax resident elsewhere – is still **resident**.\n\n**Example.** Sana, a Pakistani citizen, is in Pakistan for 150 days and in Dubai for 215 days in tax year 2027, where she is not a resident taxpayer. She is in another country for more than 182 days, but she is not a resident taxpayer of that country, so she is **resident** under the third test.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Residence of companies and AOPs",
+      "content": "**Company – section 83.** A company is **resident** for a tax year if:\n\n- it is **incorporated or formed** by or under any law in force in Pakistan;\n- the **control and management** of its affairs is situated **wholly in Pakistan** at any time in the year; or\n- it is a **Provincial Government or Local Government** in Pakistan.\n\nSo a company incorporated abroad becomes resident only if its control and management is wholly in Pakistan at some time in the year; partial control in Pakistan is not enough.\n\n**AOP – section 84.** An association of persons is resident for a tax year if the control and management of its affairs is situated **wholly or partly** in Pakistan at any time in the year.\n\n**Comparison**\n\n| Person | Test |\n|---|---|\n| Individual | Days of presence; government posting; citizenship tests |\n| Company | Pakistani incorporation; or control and management wholly in Pakistan |\n| AOP | Control and management wholly or partly in Pakistan |\n\n**Example.** A firm of three partners has two partners managing it from Lahore and one from London. Control and management is partly in Pakistan, so the AOP is **resident**. If the firm were a company incorporated in the UK with board meetings split between London and Lahore, it would be non-resident because control is not wholly in Pakistan.\n\n**Why residence matters.** It decides whether foreign-source income is taxable (S6) and affects tax credits, exemptions and filing obligations.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Scope of income: Pakistan-source and foreign-source",
+      "content": "**Section 11(5) and (6)** link residence to scope:\n\n- A **resident** person is taxed on **Pakistan-source and foreign-source** income (worldwide income).\n- A **non-resident** person is taxed only on **Pakistan-source** income.\n\n**Pakistan-source income (section 101)** includes, for example:\n\n- salary for employment exercised in Pakistan, wherever paid, and salary paid by the Federal or a Provincial Government to a person outside Pakistan;\n- business income attributable to a business carried on in Pakistan, or to a **permanent establishment** in Pakistan;\n- rent from immovable property in Pakistan;\n- gains on disposal of assets situated in Pakistan and of shares in a resident company;\n- dividends paid by a resident company and profit on debt paid by a resident person.\n\n**Foreign-source income** is any income that is not Pakistan-source.\n\n**Relief for residents.** A resident individual's foreign-source **salary** is exempt if the individual paid foreign tax on it, and foreign tax paid on other foreign income gives a **foreign tax credit** limited to Pakistan tax on that income (T15). Special exemptions apply to **short-term residents** and **returning expatriates** (sections 50 and 51, T13).\n\n**Example.** Kamran, a non-resident, earns rent from a flat in Karachi and interest from a bank in Canada. Only the Karachi rent is taxable in Pakistan. If Kamran were resident, the Canadian interest would also be taxable, with credit for Canadian tax.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Income, heads and classification rules",
+      "content": "**Meaning of income.** Section 2 defines **income** widely: it includes any amount chargeable to tax under the ITO, any amount subject to collection or deduction of tax under the final tax provisions, and any amount treated as income under the ITO, as well as a loss of income.\n\n**Classification is compulsory.** An amount is taxed under the **specific head** that covers it. Income from Other Sources (section 39) is a **residual head**: it catches income not covered by any other head (for example profit on debt of a non-business person, rent from plant and machinery, and certain gifts).\n\n**Classification examples**\n\n| Receipt | Head |\n|---|---|\n| Rent of a house | Income from Property |\n| Rent of a generator | Income from Other Sources |\n| Profit of a shop | Income from Business |\n| Gain on sale of listed shares by an individual investor | Capital Gains |\n| Bonus from employer | Salary |\n| Profit on a bank deposit (non-business) | Income from Other Sources |\n\n**Loss under a head.** Where deductions exceed income under a head, the result is a **loss** for that head; set-off and carry forward follow Part VIII (T14).\n\n**Tax regimes.** Income may fall under the **normal tax regime** (added to taxable income and taxed at slab rates) or be taxed **separately** at fixed rates (final or separate-block taxation), such as dividends and capital gains on securities. Examiners of the old Autumn 2024 paper noted confusion between heads of income and between wealth items and income; classify each item before computing.\n\n**Answer format.** Put each item under its head with a short reason and the amount, then total.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Person",
+      "definition": "Individual, company, AOP, Federal Government, foreign government, political subdivision or public international organisation (s80)."
+    },
+    {
+      "term": "Association of persons",
+      "definition": "Firm, HUF, artificial juridical person or foreign-law body, other than a company."
+    },
+    {
+      "term": "Tax year",
+      "definition": "Twelve months ending 30 June, named by the calendar year in which it ends (s74)."
+    },
+    {
+      "term": "Special tax year",
+      "definition": "A Commissioner-approved twelve-month period other than the normal tax year."
+    },
+    {
+      "term": "Resident individual",
+      "definition": "Individual present 183 days or more, a government employee posted abroad, or a citizen meeting the other-country tests (s82)."
+    },
+    {
+      "term": "Resident company",
+      "definition": "Company incorporated in Pakistan or controlled and managed wholly in Pakistan (s83)."
+    },
+    {
+      "term": "Total income",
+      "definition": "Sum of income under all heads (s10)."
+    },
+    {
+      "term": "Taxable income",
+      "definition": "Total income less deductible allowances (s9)."
+    },
+    {
+      "term": "Pakistan-source income",
+      "definition": "Income defined in s101 as arising in Pakistan."
+    },
+    {
+      "term": "Head of income",
+      "definition": "One of five categories under s11: salary, property, business, capital gains, other sources."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Tax computation outline",
+      "content": "Income under each head → total income → less deductible allowances = taxable income → tax at rates → less tax credits → less tax deducted/paid = payable/(refundable)",
+      "when_to_use": "Every computation question."
+    },
+    {
+      "name": "Individual residence tests",
+      "content": "≥183 days in Pakistan; OR government employee posted abroad; OR citizen not in another country >182 days / not tax resident elsewhere",
+      "when_to_use": "Residential status questions."
+    },
+    {
+      "name": "Scope",
+      "content": "Resident → Pakistan-source + foreign-source; non-resident → Pakistan-source only",
+      "when_to_use": "Deciding what to tax."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Determine residential status for tax year 2027: (a) Ali, a foreign national, stays in Pakistan for 190 days; (b) Zara, a Pakistani citizen, stays in Pakistan 100 days and in the UK 265 days, where she is a resident taxpayer; (c) Hamid, a Federal Government diplomat posted in Rome for the whole year.",
+      "solution_steps": [
+        "(a) Present 190 days, which is 183 days or more – resident.",
+        "(b) Only 100 days in Pakistan; she is in the UK for more than 182 days and is a UK resident taxpayer, so the citizenship test fails – non-resident.",
+        "(c) A Federal Government employee posted abroad – resident."
+      ],
+      "final_answer": "(a) resident; (b) non-resident; (c) resident.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Imran is resident for tax year 2027. He receives: salary from a Lahore employer Rs. 3,600,000; rent from a Dubai flat Rs. 1,200,000 (no foreign tax); profit on a Pakistani bank deposit Rs. 200,000 (non-business). Classify the income and state the total income if he were (a) resident; (b) non-resident.",
+      "solution_steps": [
+        "Salary from employment in Pakistan: Salary head, Pakistan-source – Rs. 3,600,000.",
+        "Dubai rent: Income from Property, foreign-source – Rs. 1,200,000.",
+        "Bank profit: Income from Other Sources, Pakistan-source – Rs. 200,000 (separately taxed regime aside).",
+        "(a) Resident: total = Rs. 3,600,000 + Rs. 1,200,000 + Rs. 200,000 = Rs. 5,000,000.",
+        "(b) Non-resident: foreign rent excluded; total = Rs. 3,600,000 + Rs. 200,000 = Rs. 3,800,000."
+      ],
+      "final_answer": "(a) Rs. 5,000,000; (b) Rs. 3,800,000.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Determine residence for tax year 2027: (a) Orion Ltd, incorporated in Singapore; its board met twice in Karachi and four times in Singapore; (b) Nova Ltd, incorporated in Pakistan, managed entirely from Dubai; (c) a partnership with partners in Lahore and Toronto jointly managing it; (d) Usman, a Pakistani citizen, who spent 120 days in Pakistan, 150 days in Qatar and 95 days in Oman, and is not a tax resident of any country.",
+      "solution_steps": [
+        "(a) Not incorporated in Pakistan and control is not wholly in Pakistan at any time – non-resident.",
+        "(b) Incorporated in Pakistan – resident, regardless of where it is managed.",
+        "(c) An AOP with control and management partly in Pakistan – resident.",
+        "(d) Fewer than 183 days in Pakistan, but as a citizen he was not in any other country for more than 182 days (150 days and 95 days) – resident."
+      ],
+      "final_answer": "(a) non-resident; (b) resident; (c) resident; (d) resident.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using only the 183-day test for individuals.",
+      "correct_way": "Also apply the government-posting and Pakistani-citizen tests in s82."
+    },
+    {
+      "mistake": "Treating a partnership firm as a company.",
+      "correct_way": "A firm is an AOP under s80."
+    },
+    {
+      "mistake": "Applying the AOP 'partly in Pakistan' test to a foreign company.",
+      "correct_way": "A foreign-incorporated company is resident only if control and management is wholly in Pakistan at any time."
+    },
+    {
+      "mistake": "Taxing a non-resident's foreign income.",
+      "correct_way": "Non-residents are taxed only on Pakistan-source income."
+    },
+    {
+      "mistake": "Classifying rent of machinery as income from property.",
+      "correct_way": "Rent of plant and machinery is income from other sources."
+    }
+  ],
+  "exam_tips": [
+    "Start residence answers by naming the person type, then apply each test in order and conclude.",
+    "Write the tax year explicitly (e.g. 'tax year 2027: 1 July 2026 to 30 June 2027').",
+    "In computations, label each line with its head of income.",
+    "For companies, check the 'listed on the last day of the tax year' and 50% government holding tests for public company status."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The period 1 July 2026 to 30 June 2027 is tax year:",
+      "options": [
+        "2026",
+        "2027",
+        "2026-27 normal",
+        "2028"
+      ],
+      "answer": 1,
+      "explanation": "Named by the calendar year in which it ends.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A partnership firm is taxed as:",
+      "options": [
+        "An association of persons",
+        "An individual",
+        "A private company",
+        "A public company"
+      ],
+      "answer": 0,
+      "explanation": "s80.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A non-resident person is taxed on:",
+      "options": [
+        "Worldwide income",
+        "Foreign-source income only",
+        "Pakistan-source income only",
+        "Remitted income only"
+      ],
+      "answer": 2,
+      "explanation": "s11(6).",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Taxable income equals total income less:",
+      "options": [
+        "Tax credits",
+        "Withholding taxes",
+        "Exempt income",
+        "Deductible allowances"
+      ],
+      "answer": 3,
+      "explanation": "s9.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A company incorporated in Pakistan but managed from Dubai is:",
+      "options": [
+        "Resident",
+        "Non-resident",
+        "Resident only if listed",
+        "Resident only for some days"
+      ],
+      "answer": 0,
+      "explanation": "Incorporation in Pakistan is sufficient.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A Pakistani citizen in Pakistan for 120 days, not in any other country over 182 days, is:",
+      "options": [
+        "Non-resident",
+        "Resident",
+        "Short-term resident",
+        "Resident only if salaried"
+      ],
+      "answer": 1,
+      "explanation": "Citizenship test.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Rent from letting a generator is chargeable under:",
+      "options": [
+        "Income from property",
+        "Income from business",
+        "Income from other sources",
+        "Capital gains"
+      ],
+      "answer": 2,
+      "explanation": "Plant and machinery rent is other sources.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An AOP is resident if its control and management is in Pakistan:",
+      "options": [
+        "Wholly for the full year",
+        "For at least 183 days",
+        "Only at year end",
+        "Wholly or partly at any time"
+      ],
+      "answer": 3,
+      "explanation": "s84.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "For tax purposes, a company in which the Federal Government holds 50% of shares is:",
+      "options": [
+        "A public company",
+        "A private company",
+        "An AOP",
+        "Not a person"
+      ],
+      "answer": 0,
+      "explanation": "Government holding of not less than 50%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A foreign national present in Pakistan for 182 days in the tax year is:",
+      "options": [
+        "Resident under the 183-day test",
+        "Non-resident",
+        "Resident if employed",
+        "Resident under the citizen test"
+      ],
+      "answer": 1,
+      "explanation": "Citizen tests do not apply; 182 days is short of 183.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A UK-incorporated company holds some board meetings in Lahore and some in London. It is:",
+      "options": [
+        "Resident as it met in Lahore",
+        "Resident under the AOP test",
+        "Non-resident",
+        "Resident for half the year"
+      ],
+      "answer": 2,
+      "explanation": "Control must be wholly in Pakistan.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Residence of an individual with an approved special tax year is tested over:",
+      "options": [
+        "The normal year ending 30 June",
+        "The calendar year",
+        "Any 365 days chosen",
+        "The special tax year"
+      ],
+      "answer": 3,
+      "explanation": "Residence is per tax year.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "State the conditions under which an individual is resident in Pakistan for a tax year.",
+      "model_answer": "1. Present in Pakistan for 183 days or more in the tax year.\n2. An employee or official of the Federal or a Provincial Government posted abroad in the tax year.\n3. A citizen of Pakistan not present in any other country for more than 182 days in the tax year.\n4. A citizen of Pakistan who is not a resident taxpayer of any other country.",
+      "marking_points": [
+        {
+          "point": "183-day test",
+          "marks": 1
+        },
+        {
+          "point": "Government posting",
+          "marks": 1
+        },
+        {
+          "point": "Citizen – other country days",
+          "marks": 1
+        },
+        {
+          "point": "Citizen – not resident elsewhere",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Determine with reasons the residential status for tax year 2027 of: (a) Alpha Ltd, incorporated in Malaysia with all board meetings held in Islamabad from March 2027; (b) a firm managed by partners in Peshawar and Kabul; (c) Bilal, a Pakistani citizen who stayed 140 days in Pakistan and 225 days in Saudi Arabia, where he is not a resident taxpayer.",
+      "model_answer": "(a) Alpha Ltd is foreign-incorporated, but its control and management was wholly in Pakistan at a time in the year (from March 2027) – **resident** (2 marks).\n(b) A firm is an AOP; control and management partly in Pakistan – **resident** (1 mark).\n(c) Bilal was under 183 days in Pakistan and over 182 days in Saudi Arabia, but he is not a resident taxpayer of any other country – **resident** (2 marks).",
+      "marking_points": [
+        {
+          "point": "Alpha – test identified",
+          "marks": 1
+        },
+        {
+          "point": "Alpha – conclusion",
+          "marks": 1
+        },
+        {
+          "point": "Firm as AOP resident",
+          "marks": 1
+        },
+        {
+          "point": "Bilal – days test fails",
+          "marks": 1
+        },
+        {
+          "point": "Bilal – not resident elsewhere, resident",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 5,
+      "difficulty": "hard",
+      "question": "Explain how residential status affects the scope of income chargeable to tax, with examples of Pakistan-source income.",
+      "model_answer": "1. A resident is taxed on Pakistan-source and foreign-source income (s11(5)).\n2. A non-resident is taxed only on Pakistan-source income (s11(6)).\n3. Examples of Pakistan-source income: salary for employment exercised in Pakistan; rent from property in Pakistan.\n4. Further examples: dividends from a resident company; business income of a permanent establishment in Pakistan.\n5. Residents get relief on foreign income through exemption of foreign salary taxed abroad and foreign tax credit on other foreign income.",
+      "marking_points": [
+        {
+          "point": "Resident scope",
+          "marks": 1
+        },
+        {
+          "point": "Non-resident scope",
+          "marks": 1
+        },
+        {
+          "point": "Two examples",
+          "marks": 1
+        },
+        {
+          "point": "Two further examples",
+          "marks": 1
+        },
+        {
+          "point": "Relief for residents",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Are the arrival and departure days counted as days in Pakistan?",
+    "Can a foreign national be resident under the citizenship test?",
+    "Does a company become resident just because one director lives in Pakistan?",
+    "How is a special tax year named?",
+    "Is a sole proprietorship a separate person?",
+    "Why is rent of a building with machinery not income from property?",
+    "What happens to residence when a person leaves Pakistan permanently mid-year?",
+    "Does a resident pay tax on foreign income that is never brought into Pakistan?",
+    "Is exempt income part of total income?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(a)",
+      "marks": 4,
+      "what_was_tested": "Residential status of a returning student and taxability of foreign interest remitted (Q5 pass rate 60%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q3(b)",
+      "marks": 4,
+      "what_was_tested": "Whether companies are public or private companies for tax purposes",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q2(a)",
+      "marks": 4,
+      "what_was_tested": "Residential status of a bank employee who travelled abroad (Q2 pass rate 40%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q3(a)",
+      "marks": 4,
+      "what_was_tested": "Residential status of foreign visitors and an individual with a special tax year (Q3 pass rate 19%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q3(a)",
+      "marks": null,
+      "what_was_tested": "Residence where a special tax year applies (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The naming rule for a special tax year (which tax year a 1 January - 31 December period is denoted) is described from general understanding of s74 and was not re-read in the 2026 text.",
+    "The public company definition is summarised; the full list of conditions in s2(47) (e.g. trusts, specified entities) was not re-read in the 2026 text.",
+    "The exact list of items in s101 (Pakistan-source income) was not re-read in the 2026 text; examples given are core items.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T02",
+  "order": 2,
+  "section": "A",
+  "title": "Analysis of financial statements: ratios and interpretation",
+  "standards": [
+    "IAS 1"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "Section A title 'Financial Statements and their Analysis' (no separately numbered learning outcome on ratio analysis; supports A.1 'Prepare general purpose financial reports')"
+  ],
+  "summary": "This chapter covers ratio analysis for CAF 6: profitability (margins, ROCE), liquidity and working capital, efficiency, gearing and interest cover, investor ratios, how accounting choices and transactions change ratios, and how to write a 'discuss' answer. Spring 2026 Q5 tested the effect of board decisions on six ratios and only 24% passed.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Why analyse financial statements",
+      "content": "Section A of the CAF 6 syllabus is titled **\"Financial Statements and their Analysis\"**. Ratio analysis turns the figures in the statements into measures that users can compare **over time**, **against budgets** and **against other entities**.\n\n**Main users and what they look for**\n\n| User | Main interest | Typical ratios |\n|---|---|---|\n| Shareholders and investors | Return and growth | ROCE, net margin, EPS, P/E |\n| Lenders and banks | Ability to pay interest and repay | Gearing, interest cover, current ratio |\n| Suppliers | Short-term ability to pay | Current and quick ratios, payable days |\n| Management | Performance and efficiency | Margins, asset turnover, working capital days |\n\n**Steps in an analysis question**\n\n1. **Calculate** the ratio correctly, using the same definition in both years.\n2. **Compare**: up or down, better or worse.\n3. **Explain why**, using the facts in the scenario (price changes, new assets, financing, accounting choices).\n4. **Conclude** on what it means for the user.\n\n**Limitations of ratio analysis**\n\n- Ratios use **historical** figures and a single year-end date, which may not be typical (seasonal businesses, **window dressing**).\n- **Accounting policies** differ (cost or revaluation model, capitalising or expensing development costs), so comparisons between entities can mislead.\n- **Different definitions** of the same ratio (for example gearing) give different answers.\n- Inflation affects comparisons over time.\n- Ratios show **symptoms**, not causes; non-financial information is needed too.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Profitability ratios",
+      "content": "**Profitability ratios** measure how well the entity turns revenue and capital into profit.\n\n| Ratio | Formula |\n|---|---|\n| Gross profit margin | Gross profit ÷ Revenue × 100 |\n| Operating (PBIT) margin | Profit before interest and tax ÷ Revenue × 100 |\n| Net profit margin | Profit for the year (after tax) ÷ Revenue × 100 |\n| Return on capital employed (ROCE) | PBIT ÷ Capital employed × 100 |\n| Return on equity | Profit after tax ÷ Equity × 100 |\n\n**Capital employed** = equity + non-current liabilities (interest-bearing debt). An equivalent view is total assets less current liabilities.\n\n**ROCE links margin and turnover:** ROCE = PBIT margin × asset turnover. A fall in ROCE can come from **lower margins**, from **more capital tied up**, or both.\n\n**What moves profitability**\n\n- **Gross margin:** selling prices, purchase costs, product mix, inventory write-downs, the classification of costs between cost of sales and expenses.\n- **Operating margin:** overheads, depreciation (including the **extra depreciation after an upward revaluation**), impairment.\n- **Net margin:** finance costs and tax as well.\n\n**Spring 2026 Q5** asked students to discuss the effect of board decisions on six ratios. The examiners said the profit-or-loss effects were usually spotted, but few students noticed that a **revaluation increases depreciation** and so reduces net profit margin, interest cover and ROCE (which also has a larger capital employed figure).",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Liquidity and working capital ratios",
+      "content": "**Liquidity ratios** test whether the entity can meet its short-term obligations.\n\n| Ratio | Formula | Comment |\n|---|---|---|\n| Current ratio | Current assets ÷ Current liabilities | Shown as \"X : 1\" |\n| Quick (acid test) ratio | (Current assets − Inventories) ÷ Current liabilities | Excludes inventory, the least liquid current asset |\n\n**Working capital (efficiency) ratios**\n\n| Ratio | Formula |\n|---|---|\n| Inventory holding period | Inventory ÷ Cost of sales × 365 days |\n| Receivables collection period | Trade receivables ÷ Credit sales × 365 days |\n| Payables payment period | Trade payables ÷ Credit purchases (or cost of sales) × 365 days |\n| Cash operating cycle | Inventory days + Receivable days − Payable days |\n\n**Interpreting liquidity**\n\n- A **high** current ratio is not always good: it may mean idle cash, slow-moving inventory or poor credit control.\n- A **low** ratio may be normal for businesses with fast-moving inventory and cash sales (for example supermarkets).\n- A **rising collection period** suggests weaker credit control or customers in difficulty, which also raises questions about expected credit losses (T14).\n- **Longer payable days** improve cash in the short term but may damage supplier relations.\n\n**Effect of transactions:** paying a current liability with cash **lowers both** current assets and current liabilities. If the current ratio was **above 1**, the ratio **rises**; if below 1, it falls. Using **short-term deposits to repay long-term debt** reduces current assets but not current liabilities, so the current ratio **falls**.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Efficiency and gearing ratios",
+      "content": "**Asset turnover** = Revenue ÷ Capital employed (or ÷ total assets). It shows how much revenue each rupee of capital generates. Large new investments or **upward revaluations** lower it until the assets produce extra revenue.\n\n**Gearing (financial risk)**\n\n| Ratio | Formula |\n|---|---|\n| Gearing (debt / capital employed) | Interest-bearing debt ÷ (Debt + Equity) × 100 |\n| Debt-to-equity | Interest-bearing debt ÷ Equity × 100 |\n| Interest cover | PBIT ÷ Finance costs (times) |\n\nState which gearing definition you use and apply it consistently in both years.\n\n**Points to watch**\n\n- **Lease liabilities** under IFRS 16 are interest-bearing debt. Recognising them increases gearing and capital employed (see T13).\n- An **upward revaluation** increases equity and so **reduces** gearing, without any change in actual borrowing.\n- **Issuing shares** to repay debt reduces gearing and finance costs, and increases interest cover.\n- **Retained losses** reduce equity and so increase gearing.\n\n**High gearing** means more fixed finance costs. Profit for shareholders is more volatile, and there is a higher risk of breaching **loan covenants**. Lenders often set covenants based on gearing, interest cover or current ratio, which is why management may be tempted to manipulate these figures. Examples include classifying an owner-occupied building as investment property, or delaying recognition of liabilities. The ethics chapter (T10) deals with such pressure.\n\n**Spring 2026 examiners' comments:** the effects on **current ratio, gearing and asset turnover**, which depend on the statement of financial position, were the weakest part of Q5.",
+      "source_ids": [
+        "R2",
+        "R6"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Investor ratios",
+      "content": "**Investor ratios** relate profits and dividends to shares and market prices.\n\n| Ratio | Formula |\n|---|---|\n| Earnings per share (EPS) | Profit attributable to ordinary shareholders ÷ Weighted average number of ordinary shares (IAS 33; see T06) |\n| Price/earnings (P/E) ratio | Market price per share ÷ EPS |\n| Dividend per share | Ordinary dividends ÷ Number of shares in issue |\n| Dividend cover | EPS ÷ Dividend per share (or profit ÷ dividends) |\n| Dividend yield | Dividend per share ÷ Market price per share × 100 |\n\n**Interpreting investor ratios**\n\n- A **high P/E** suggests the market expects strong future growth, or sees the shares as low risk.\n- **Dividend cover** shows how safe the dividend is. Low cover means most profit is paid out, leaving little for reinvestment.\n- **EPS growth** can come from higher profits or from **fewer shares** (for example a share buy-back). Always check the denominator.\n- A **bonus issue** changes EPS and dividend per share for all periods presented (retrospective adjustment), but it does not change the entity's resources.\n\n**Link to consolidated statements:** in group accounts, investor ratios use the profit **attributable to owners of the parent**, after deducting the non-controlling interest (T04). Students often use total group profit by mistake.\n\n**Diluted EPS** warns investors that convertible instruments and options could reduce future EPS. Comparing basic and diluted EPS shows the size of possible dilution.",
+      "source_ids": [
+        "R2",
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "How accounting choices and transactions affect ratios",
+      "content": "Ratios depend on accounting choices. A good answer explains **which line items** a transaction changes, and then each ratio.\n\n| Event | Main effects |\n|---|---|\n| **Upward revaluation of PPE** | Equity and capital employed up; extra depreciation lowers profit. ROCE, asset turnover, gearing, net margin and interest cover all fall |\n| **Capitalising development costs** (instead of expensing) | Profit and assets higher now, amortisation later; ROCE may rise in early years |\n| **New lease (IFRS 16)** | Right-of-use asset and lease liability up; gearing up; depreciation and interest instead of a rent expense, so PBIT usually rises |\n| **Using cash deposits to repay long-term loans** | Current assets down, so the current ratio falls; debt down, so gearing falls; finance cost down, so interest cover rises; lost interest income |\n| **Share issue for cash** | Cash and equity up; gearing down; EPS may fall at first |\n| **Inventory write-down** | Gross margin and current ratio fall |\n| **Expected credit loss increase** | Receivables down; profit down; collection period apparently shorter |\n\n**Creative accounting and covenants.** Spring 2023 Q2 described a CFO who wanted an owner-occupied building treated as investment property so that a loan's interest-cover covenant would be met. Treating it that way removes depreciation, and fair value gains would increase profit. The examiners wanted students to explain how the CFO's actions breached the fundamental principles, not just to name threats.\n\n**Remember:** a ratio that improves because of a **policy change** or **one-off item** does not show better underlying performance. Say so in the interpretation.",
+      "source_ids": [
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Writing a good interpretation answer",
+      "content": "The Spring 2026 Q5 pass rate was **24%**, and **22%** of examinees scored nothing. The requirement was to **\"discuss\"**, so saying only that a ratio \"increases\" or \"decreases\" did not earn full marks.\n\n**A structure that earns marks**\n\n1. **State the effect** on the numerator and the denominator.\n2. **Give the direction** of the ratio, quantified where data is given.\n3. **Explain why**, using the facts.\n4. **Comment on the significance** for the user (lender, investor, management).\n\n**Example sentence:** \"Revaluing the factory increases equity and capital employed by Rs. 200 million and adds Rs. 10 million of depreciation each year. PBIT therefore falls while capital employed rises, so ROCE falls from 17.8% to 13.0%. The fall reflects the accounting policy, not weaker operations.\"\n\n**Checklist of common links**\n\n- Profit or loss effect → margins, ROCE, interest cover, EPS.\n- Statement of financial position effect → current ratio, gearing, asset turnover, ROCE denominator.\n- Classification (current or non-current) → current ratio.\n- Tax effects: unless told otherwise, say whether you have ignored tax.\n\n**Presentation tips**\n\n- Show **workings**. The examiners repeatedly note that final figures without workings lose method marks.\n- Use a **table** with columns for the ratio, the effect and the reason when several ratios are asked.\n- Use the **same definition** for both years and state it.\n- Finish with a short **overall conclusion**, for example \"liquidity weakens, but long-term solvency improves\".",
+      "source_ids": [
+        "R6",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Capital employed",
+      "definition": "Equity plus interest-bearing non-current liabilities (equivalently total assets less current liabilities)."
+    },
+    {
+      "term": "ROCE",
+      "definition": "Return on capital employed: PBIT as a percentage of capital employed."
+    },
+    {
+      "term": "Asset turnover",
+      "definition": "Revenue divided by capital employed; revenue generated per rupee of capital."
+    },
+    {
+      "term": "Gearing",
+      "definition": "The proportion of interest-bearing debt in the entity's long-term finance."
+    },
+    {
+      "term": "Interest cover",
+      "definition": "PBIT divided by finance costs; how many times interest is covered by profit."
+    },
+    {
+      "term": "Current ratio",
+      "definition": "Current assets divided by current liabilities."
+    },
+    {
+      "term": "Quick ratio",
+      "definition": "Current assets excluding inventories, divided by current liabilities."
+    },
+    {
+      "term": "Cash operating cycle",
+      "definition": "Inventory days plus receivable days minus payable days."
+    },
+    {
+      "term": "Window dressing",
+      "definition": "Arranging transactions around the year end to make ratios look better than they are."
+    },
+    {
+      "term": "Dividend cover",
+      "definition": "EPS divided by dividend per share; how many times the dividend is covered by earnings."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Profitability",
+      "content": "Gross margin = GP ÷ Revenue\nPBIT margin = PBIT ÷ Revenue\nNet margin = Profit after tax ÷ Revenue\nROCE = PBIT ÷ (Equity + Non-current debt)\nROCE = PBIT margin × Asset turnover",
+      "when_to_use": "Performance questions."
+    },
+    {
+      "name": "Liquidity and working capital",
+      "content": "Current ratio = CA ÷ CL\nQuick ratio = (CA − Inventory) ÷ CL\nInventory days = Inventory ÷ COS × 365\nReceivable days = Receivables ÷ Credit sales × 365\nPayable days = Payables ÷ Purchases (or COS) × 365",
+      "when_to_use": "Short-term position."
+    },
+    {
+      "name": "Gearing and cover",
+      "content": "Gearing = Debt ÷ (Debt + Equity)\nDebt/Equity = Debt ÷ Equity\nInterest cover = PBIT ÷ Finance costs",
+      "when_to_use": "Long-term solvency and covenants."
+    },
+    {
+      "name": "Investor ratios",
+      "content": "EPS = Profit attributable to ordinary shareholders ÷ Weighted average shares\nP/E = Market price ÷ EPS\nDividend cover = EPS ÷ DPS\nDividend yield = DPS ÷ Market price",
+      "when_to_use": "Investor questions."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Extracts for Saba Foods Limited for 2026 (Rs. million): revenue 900; cost of sales 630; operating expenses 135; finance cost 27; tax 30. Equity 520; long-term loan 240; inventories 90; trade receivables 150; cash and short-term deposits 60; current liabilities 200 (trade payables 95). All sales are on credit, and operating expenses are net of Rs. 4.8 million interest earned on the deposits.\nCalculate gross margin, net margin, ROCE, asset turnover, gearing (debt ÷ debt + equity), interest cover, current ratio, quick ratio, receivable days and inventory days.",
+      "solution_steps": [
+        "Gross profit = 900 − 630 = 270 → gross margin 270 ÷ 900 = 30.0%.",
+        "PBIT = 270 − 135 = 135; PBT = 135 − 27 = 108; profit after tax = 108 − 30 = 78 → net margin 78 ÷ 900 = 8.7%.",
+        "Capital employed = 520 + 240 = 760 → ROCE = 135 ÷ 760 = 17.8%; asset turnover = 900 ÷ 760 = 1.18 times.",
+        "Gearing = 240 ÷ 760 = 31.6%; interest cover = 135 ÷ 27 = 5.0 times.",
+        "Current assets = 90 + 150 + 60 = 300 → current ratio 300 ÷ 200 = 1.5 : 1; quick ratio (300 − 90) ÷ 200 = 1.05 : 1.",
+        "Receivable days = 150 ÷ 900 × 365 = 60.8 days; inventory days = 90 ÷ 630 × 365 = 52.1 days.",
+        "Second check: ROCE = PBIT margin 15.0% × asset turnover 1.184 = 17.8% ✓."
+      ],
+      "final_answer": "GP 30.0%; NP 8.7%; ROCE 17.8%; asset turnover 1.18; gearing 31.6%; interest cover 5.0; current 1.5 : 1; quick 1.05 : 1; receivable days 60.8; inventory days 52.1.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Using the E1 figures, Saba Foods revalues its factory at the start of 2026, increasing PPE and the revaluation surplus by Rs. 200 million. Extra depreciation is Rs. 10 million a year. Ignore tax and assume revenue is unchanged.\nRecalculate ROCE, gearing, asset turnover, interest cover and net margin, and explain each effect, with the journal entry for the revaluation.",
+      "solution_steps": [
+        "Journal: Dr Property, plant and equipment 200; Cr Revaluation surplus (OCI) 200. Then extra depreciation: Dr Depreciation expense 10; Cr Accumulated depreciation 10.",
+        "PBIT = 135 − 10 = 125; capital employed = 760 + 200 = 960 (ignoring the small fall in retained profit from the extra depreciation, as the question uses opening capital employed).",
+        "ROCE = 125 ÷ 960 = 13.0% (was 17.8%): lower PBIT and higher capital employed.",
+        "Gearing = 240 ÷ 960 = 25.0% (was 31.6%): equity is higher but debt is unchanged.",
+        "Asset turnover = 900 ÷ 960 = 0.94 times (was 1.18): same revenue on a larger asset base.",
+        "Interest cover = 125 ÷ 27 = 4.63 times (was 5.0): extra depreciation reduces PBIT.",
+        "Net margin = (78 − 10) ÷ 900 = 7.6% (was 8.7%), ignoring tax.",
+        "Comment: performance looks weaker and gearing looks lower, but nothing has changed in operations or borrowing; the change comes from the accounting policy.",
+        "Second check: 125 ÷ 960 = 0.1302 ✓; 240 ÷ 960 = 0.25 ✓."
+      ],
+      "final_answer": "ROCE 13.0%, gearing 25.0%, asset turnover 0.94, interest cover 4.6, net margin 7.6%. The revaluation weakens return and turnover ratios and lowers gearing without any real change in the business.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Using the E1 figures again, Saba Foods had instead used its Rs. 60 million of short-term deposits (earning 8%, the Rs. 4.8 million included in PBIT) on 1 January 2026 to repay Rs. 60 million of the 11.25% long-term loan. Ignore tax.\nCalculate the revised current ratio, gearing, interest cover and ROCE, and discuss whether the decision is good for shareholders and for lenders.",
+      "solution_steps": [
+        "Current assets fall by 60: 300 − 60 = 240; current liabilities unchanged at 200 → current ratio 1.2 : 1 (was 1.5 : 1).",
+        "Loan = 240 − 60 = 180; capital employed = 520 + 180 = 700 → gearing = 180 ÷ 700 = 25.7% (was 31.6%).",
+        "Interest income lost = 60 × 8% = 4.8, so PBIT = 135 − 4.8 = 130.2. Finance cost saved = 60 × 11.25% = 6.75, so finance cost = 27 − 6.75 = 20.25.",
+        "Interest cover = 130.2 ÷ 20.25 = 6.4 times (was 5.0). ROCE = 130.2 ÷ 700 = 18.6% (was 17.8%).",
+        "Profit before tax = 130.2 − 20.25 = 109.95, an increase of 1.95, because the loan costs more (11.25%) than the deposits earned (8%).",
+        "Journal: Dr Long-term loan 60; Cr Cash (deposits) 60.",
+        "Discussion: shareholders benefit from higher profit and lower financial risk; lenders see better gearing and interest cover. However, liquidity weakens (current ratio 1.2, quick ratio (240 − 90) ÷ 200 = 0.75, and almost no cash left), which could be a problem if the business needs cash for working capital or if a covenant uses the current ratio.",
+        "Second check: 20.25 ÷ 180 = 11.25% ✓; 130.2 ÷ 20.25 = 6.43 ✓."
+      ],
+      "final_answer": "Current ratio 1.2 : 1; gearing 25.7%; interest cover 6.4 times; ROCE 18.6%; PBT up by Rs. 1.95 million. Solvency and returns improve, but liquidity weakens.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Only stating that a ratio increases or decreases in a 'discuss' question.",
+      "correct_way": "Explain the effect on the numerator and denominator, the reason, and what it means for the user."
+    },
+    {
+      "mistake": "Ignoring the extra depreciation after an upward revaluation.",
+      "correct_way": "Revaluation increases capital employed and depreciation, so ROCE, margins and interest cover all fall."
+    },
+    {
+      "mistake": "Mixing gearing definitions between years.",
+      "correct_way": "State one definition and use it consistently."
+    },
+    {
+      "mistake": "Assuming a higher current ratio is always better.",
+      "correct_way": "Explain whether it reflects idle cash, slow inventory or poor credit control."
+    },
+    {
+      "mistake": "Using total group profit for EPS and investor ratios.",
+      "correct_way": "Use profit attributable to owners of the parent."
+    },
+    {
+      "mistake": "Giving final ratios without workings.",
+      "correct_way": "Show the calculation so method marks can be awarded."
+    }
+  ],
+  "exam_tips": [
+    "Draw up a small table: ratio, effect on numerator, effect on denominator, overall effect, reason.",
+    "Separate profit-or-loss effects from statement of financial position effects; the SOFP side is where most students lose marks.",
+    "Quantify where figures are given, and state any simplifying assumption (for example ignoring tax).",
+    "End with an overall conclusion for the user named in the question."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "ROCE is calculated as:",
+      "options": [
+        "Profit after tax ÷ Equity",
+        "PBIT ÷ Capital employed",
+        "Revenue ÷ Capital employed",
+        "PBIT ÷ Finance costs"
+      ],
+      "answer": 1,
+      "explanation": "ROCE uses PBIT over capital employed. Profit after tax ÷ equity is return on equity; revenue ÷ capital employed is asset turnover; PBIT ÷ finance costs is interest cover.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The quick ratio differs from the current ratio because it excludes:",
+      "options": [
+        "Trade receivables",
+        "Cash",
+        "Current liabilities",
+        "Inventories"
+      ],
+      "answer": 3,
+      "explanation": "The quick (acid test) ratio removes inventories, the least liquid current asset.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Interest cover is:",
+      "options": [
+        "PBIT ÷ Finance costs",
+        "Finance costs ÷ PBIT",
+        "Debt ÷ Equity",
+        "Profit after tax ÷ Finance costs"
+      ],
+      "answer": 0,
+      "explanation": "Interest cover shows how many times PBIT covers finance costs.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The P/E ratio is calculated as:",
+      "options": [
+        "EPS ÷ Market price per share",
+        "Dividend per share ÷ EPS",
+        "Market price per share ÷ EPS",
+        "Profit ÷ Number of shares"
+      ],
+      "answer": 2,
+      "explanation": "P/E is market price divided by EPS.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An entity revalues its property upwards. Ignoring tax, what is the effect on gearing (debt ÷ debt + equity) and ROCE?",
+      "options": [
+        "Gearing increases; ROCE increases",
+        "Gearing decreases; ROCE decreases",
+        "Gearing unchanged; ROCE unchanged",
+        "Gearing decreases; ROCE increases"
+      ],
+      "answer": 1,
+      "explanation": "Equity rises, so gearing falls. Capital employed rises and extra depreciation lowers PBIT, so ROCE falls.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Current assets are Rs. 300 million and current liabilities Rs. 200 million. The entity pays Rs. 50 million of trade payables in cash. The current ratio becomes:",
+      "options": [
+        "1.67 : 1",
+        "1.50 : 1",
+        "1.25 : 1",
+        "2.00 : 1"
+      ],
+      "answer": 0,
+      "explanation": "(300 − 50) ÷ (200 − 50) = 250 ÷ 150 = 1.67. A ratio above 1 rises when both sides fall by the same amount.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "An entity uses short-term deposits to repay part of a long-term loan. What happens to the current ratio and gearing?",
+      "options": [
+        "Current ratio increases; gearing increases",
+        "Current ratio increases; gearing decreases",
+        "Current ratio decreases; gearing increases",
+        "Current ratio decreases; gearing decreases"
+      ],
+      "answer": 3,
+      "explanation": "Current assets fall with no change in current liabilities, so the current ratio falls; debt falls, so gearing falls.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "PBIT margin is 15% and asset turnover is 1.2 times. ROCE is:",
+      "options": [
+        "12.5%",
+        "18.0%",
+        "16.2%",
+        "13.8%"
+      ],
+      "answer": 1,
+      "explanation": "ROCE = PBIT margin × asset turnover = 15% × 1.2 = 18%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Trade receivables are Rs. 90 million and credit sales Rs. 657 million. The collection period is closest to:",
+      "options": [
+        "45 days",
+        "55 days",
+        "60 days",
+        "50 days"
+      ],
+      "answer": 3,
+      "explanation": "90 ÷ 657 × 365 = 50.0 days.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A lessee recognises a new lease under IFRS 16 at the start of the year. Compared with expensing the rent, the most likely effect in that year is:",
+      "options": [
+        "Lower gearing and higher interest cover",
+        "No effect on any ratio",
+        "Higher gearing and higher PBIT",
+        "Lower PBIT and lower gearing"
+      ],
+      "answer": 2,
+      "explanation": "The lease liability raises debt and gearing. Rent is replaced by depreciation (in PBIT) and interest (below PBIT); depreciation is usually less than rent, so PBIT rises.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Equity is Rs. 400 million, long-term debt Rs. 100 million and lease liabilities Rs. 100 million. Gearing as debt ÷ (debt + equity), treating lease liabilities as debt, is:",
+      "options": [
+        "20.0%",
+        "25.0%",
+        "33.3%",
+        "50.0%"
+      ],
+      "answer": 2,
+      "explanation": "Debt = 100 + 100 = 200; 200 ÷ (200 + 400) = 33.3%. Ignoring the leases gives 20%; 25% and 50% use the wrong denominators.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A company makes a 1-for-4 bonus issue. Which statement is correct?",
+      "options": [
+        "EPS of the current and comparative years is reduced, and the company's resources are unchanged",
+        "Only the current year's EPS is reduced because bonus shares apply from the issue date only",
+        "EPS is unchanged because no cash is received and total equity value remains constant",
+        "Comparative EPS is not restated because prior earnings per share belong to past periods"
+      ],
+      "answer": 0,
+      "explanation": "A bonus issue increases shares without resources, so IAS 33 adjusts all periods presented; EPS falls in both years while resources are unchanged.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain six limitations of ratio analysis when comparing two companies.",
+      "model_answer": "1. **Different accounting policies:** for example one company uses the revaluation model and another the cost model, so capital employed, depreciation and ROCE are not comparable.\n2. **Different ratio definitions:** gearing or capital employed may be defined differently, giving different answers for the same figures.\n3. **Year-end figures may not be typical:** seasonal trade or **window dressing** can distort liquidity ratios at a single date.\n4. **Historical information:** ratios are based on past results and ignore inflation and future plans.\n5. **Different business models or sizes:** for example a retailer with cash sales normally has a lower current ratio than a manufacturer.\n6. **Ratios show symptoms, not causes:** further information (non-financial and management explanations) is needed.",
+      "marking_points": [
+        {
+          "point": "Accounting policies",
+          "marks": 1
+        },
+        {
+          "point": "Definitions",
+          "marks": 1
+        },
+        {
+          "point": "Year-end / window dressing",
+          "marks": 1
+        },
+        {
+          "point": "Historical information",
+          "marks": 1
+        },
+        {
+          "point": "Different business models",
+          "marks": 1
+        },
+        {
+          "point": "Symptoms not causes",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Hira Limited's board approved two decisions for next year: (i) to change from the cost model to the revaluation model for its buildings (expected surplus Rs. 300 million; extra annual depreciation Rs. 15 million); (ii) to issue new shares for Rs. 200 million and use the cash to repay a 12% long-term loan.\nDiscuss the expected effect of each decision on ROCE, gearing and interest cover. Ignore tax.",
+      "model_answer": "**(i) Revaluation**\n1. **ROCE falls:** capital employed rises by Rs. 300 million (equity) and PBIT falls by Rs. 15 million of extra depreciation.\n2. **Gearing falls:** equity rises while debt is unchanged; this is a policy effect, not a change in risk.\n3. **Interest cover falls:** PBIT is lower by Rs. 15 million while finance costs are unchanged.\n\n**(ii) Share issue used to repay debt**\n4. **Gearing falls:** debt falls by Rs. 200 million and equity rises by Rs. 200 million.\n5. **Interest cover rises:** finance cost falls by 12% × 200 = Rs. 24 million, with PBIT unchanged.\n6. **ROCE unchanged:** capital employed is the same in total (equity up, debt down) and PBIT is unchanged; however, return on equity and EPS fall because profit is shared over more shares, partly offset by lower interest.",
+      "marking_points": [
+        {
+          "point": "Revaluation ROCE",
+          "marks": 1
+        },
+        {
+          "point": "Revaluation gearing",
+          "marks": 1
+        },
+        {
+          "point": "Revaluation interest cover",
+          "marks": 1
+        },
+        {
+          "point": "Share issue gearing",
+          "marks": 1
+        },
+        {
+          "point": "Share issue interest cover with Rs. 24m",
+          "marks": 1
+        },
+        {
+          "point": "Share issue ROCE / EPS comment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "Extracts for Qamar Pharma Limited (Rs. million): 2026 / 2025 – revenue 1,200 / 1,000; gross profit 300 / 300; PBIT 150 / 170; finance cost 50 / 20; equity 800 / 780; long-term loans 500 / 200; current assets 360 / 330; current liabilities 300 / 220.\nCalculate gross margin, ROCE, gearing (debt ÷ debt + equity), interest cover and current ratio for both years, and comment on the company's performance and position for a bank considering a new loan.",
+      "model_answer": "**Calculations (2026 / 2025)**\n1. Gross margin: 300 ÷ 1,200 = **25.0%** / 300 ÷ 1,000 = **30.0%**.\n2. ROCE: 150 ÷ (800 + 500) = **11.5%** / 170 ÷ (780 + 200) = **17.3%**.\n3. Gearing: 500 ÷ 1,300 = **38.5%** / 200 ÷ 980 = **20.4%**.\n4. Interest cover: 150 ÷ 50 = **3.0** / 170 ÷ 20 = **8.5** times.\n5. Current ratio: 360 ÷ 300 = **1.2 : 1** / 330 ÷ 220 = **1.5 : 1**.\n\n**Comments**\n6. **Profitability:** revenue grew by 20%, but gross margin fell by 5 points, suggesting price cuts or higher costs; ROCE fell sharply because new borrowing has not yet produced matching profit.\n7. **Solvency:** gearing almost doubled and interest cover fell from 8.5 to 3.0 times, so the business is much more exposed to finance costs.\n8. **Liquidity and conclusion:** the current ratio weakened to 1.2. A bank would be cautious: further lending increases risk unless the new investment is expected to restore margins; it may require covenants or security.",
+      "marking_points": [
+        {
+          "point": "Gross margin both years",
+          "marks": 1
+        },
+        {
+          "point": "ROCE both years",
+          "marks": 1
+        },
+        {
+          "point": "Gearing both years",
+          "marks": 1
+        },
+        {
+          "point": "Interest cover both years",
+          "marks": 1
+        },
+        {
+          "point": "Current ratio both years",
+          "marks": 1
+        },
+        {
+          "point": "Profitability comment",
+          "marks": 1
+        },
+        {
+          "point": "Solvency comment",
+          "marks": 1
+        },
+        {
+          "point": "Liquidity and conclusion for bank",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between ROCE and return on equity?",
+    "How does a revaluation affect ratios?",
+    "Why does paying creditors change the current ratio?",
+    "Which gearing formula should I use?",
+    "Do lease liabilities count as debt for gearing?",
+    "How do I write a good 'discuss the impact on ratios' answer?",
+    "Is a high current ratio always good?",
+    "What are the limitations of ratio analysis?",
+    "How does a bonus issue affect EPS?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5",
+      "marks": 6,
+      "what_was_tested": "Discuss the effect of board decisions (using short-term deposits, revaluation, others) on current ratio, net profit margin, ROCE, gearing, asset turnover and interest cover; 24% pass, 22% scored nil",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q2",
+      "marks": 8,
+      "what_was_tested": "Ethics scenario in which the CFO wanted a building classified as investment property so that the bank's interest-cover covenant would be met (links ratios, covenants and ethics); 46% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The CAF 6 syllabus has no numbered learning outcome for ratio analysis; this chapter is included because Section A is titled 'Financial Statements and their Analysis' and Spring 2026 Q5 tested ratios. Outcome A.3 is missing from the syllabus numbering, and it was not checked whether it once covered analysis.",
+    "Ratio definitions (especially gearing and capital employed) follow common textbook practice; ICAP's own preferred definitions in its study text were not checked.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own."
+  ]
+}

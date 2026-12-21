@@ -1,0 +1,633 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T01",
+  "order": 1,
+  "section": "A",
+  "title": "Taxation basics: direct and indirect taxes, objectives of taxation, evasion and avoidance",
+  "standards": [
+    "Syllabus A.a.1",
+    "Syllabus A.c.1",
+    "Syllabus A.c.5"
+  ],
+  "est_hours": 4,
+  "learning_outcomes": [
+    "A.a.1 (P1/T1): Discuss the implication of direct and indirect taxation",
+    "A.c.1 (P1/T1): Discuss the objectives and rights of the state to tax its citizens excluding canons of taxation",
+    "A.c.5 (P1/T1): Explain the basic difference between evasion and avoidance of tax"
+  ],
+  "summary": "This chapter explains what a tax is, the state's right to tax and the main objectives of taxation (excluding canons), compares direct and indirect taxes and their implications, and distinguishes tax evasion from tax avoidance.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What a tax is and why the state taxes",
+      "content": "A **tax** is a compulsory payment imposed by the state under the authority of law, for which the payer receives no direct, matching benefit in return. A fee or a price is paid for a specific service; a tax is paid because the law says so, whether or not the payer uses public services.\n\nIn Pakistan no tax may be levied except by or under the authority of an Act of the relevant legislature (Article 77 of the Constitution for federal taxes; the same principle applies to provincial taxes). This is the legal basis of the **right of the state to tax**: citizens, through their elected representatives, consent to taxation, and in return the state must use the money for public purposes.\n\n**Main objectives of taxation**\n\n1. **Revenue** – financing defence, law and order, courts, administration, debt servicing and development.\n2. **Redistribution** – progressive income tax rates and exemptions for low incomes reduce inequality.\n3. **Economic stabilisation** – raising or cutting taxes to control inflation or stimulate demand.\n4. **Regulation and social goals** – higher taxes on tobacco or luxury goods discourage consumption; concessions encourage exports, housing or investment in backward areas.\n5. **Development** – funding infrastructure, health and education (dams, motorways, hospitals, schools).\n6. **Protection of local industry** – customs duties make competing imports more expensive.\n\nThe syllabus excludes the classical **canons of taxation**, so answers should focus on objectives and the right to tax rather than on Adam Smith's canons.",
+      "source_ids": [
+        "R1",
+        "R4"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The state's right to tax and the citizen's side of the bargain",
+      "content": "The state's right to tax rests on three ideas that examiners expect students to explain in their own words.\n\n**Sovereignty and law.** A sovereign state can raise money from persons and activities within its jurisdiction, but only through laws passed by the legislature. This protects citizens from arbitrary demands by officials.\n\n**Social contract.** Citizens accept that public goods – security, justice, roads, public health – cannot be provided by individuals alone. Paying tax is the price of living in an organised society, so every person with taxable capacity is expected to contribute.\n\n**Ability to pay.** The burden should broadly match the capacity of each person. This is why income tax uses slabs and why basic food items are usually exempt from sales tax.\n\nThe right to tax comes with **obligations of the state**:\n\n- tax only through lawful, clear and published provisions;\n- treat similarly placed taxpayers alike;\n- use revenue for public purposes and account for it to Parliament or the Provincial Assembly;\n- provide fair procedures, including the right of appeal.\n\nA citizen's duties include registering where required, keeping records, filing correct returns and paying tax on time. Where the state fails to provide services, citizens may lose trust, and voluntary compliance usually falls. This link between **trust and compliance** is developed in the ethics chapter (T03).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Direct taxes",
+      "content": "A **direct tax** is one whose burden is intended to fall on the person who pays it to the government; it cannot normally be passed on to someone else.\n\n**Examples in Pakistan**\n\n- **Income tax** on individuals, associations of persons (AOPs) and companies under the Income Tax Ordinance, 2001.\n- Taxes on the **capital value of assets** and on immovable property (property taxes are mainly provincial).\n- Capital value tax and similar levies imposed from time to time.\n\n**Features**\n\n- Based on the payer's **income or wealth**, so they can be **progressive** – the rate rises with income. The individual rate slabs for tax year 2027 run from 0% up to 45% for non-salaried individuals.\n- The taxpayer knows exactly how much is paid, so direct taxes are **visible** and create civic awareness.\n- They support **equity** because people with higher incomes contribute more.\n\n**Implications and drawbacks**\n\n- **Compliance costs** are high: records, returns and wealth statements must be prepared.\n- They encourage **evasion** where documentation is weak and the informal economy is large.\n- High marginal rates may **discourage work, saving and investment**.\n- Collection depends heavily on **withholding at source**, which in practice turns many income taxes into quasi-indirect collections, a feature of Pakistan's system.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Indirect taxes",
+      "content": "An **indirect tax** is collected by one person (usually a supplier or importer) from another and deposited with the government. The legal payer passes the burden on through higher prices, so the **final consumer** bears it.\n\n**Examples in Pakistan**\n\n- **Sales tax on goods** under the Sales Tax Act, 1990 (standard rate 18% of the value of supply).\n- **Sales tax on services**, levied by the provinces and Islamabad Capital Territory through their own laws.\n- **Federal excise duty** on specified goods and services.\n- **Customs duties** on imports and exports.\n- Petroleum levy and similar levies.\n\n**Features**\n\n- Charged on **consumption**, not income.\n- Usually **regressive**: a poor household spends a larger share of income on taxed goods, so it bears a larger share relative to income.\n- Less visible – included in the price, so taxpayers may not notice it.\n- Broad-based and easier to collect from a limited number of registered businesses.\n\n**Implications**\n\n- A reliable, quick revenue source for a developing economy with a small income tax base.\n- Can be used to discourage harmful goods.\n- Raise prices and contribute to inflation.\n- Exemptions for essential items and zero rating of exports are used to reduce the burden on the poor and keep exports competitive.\n\nIn the old CAF-2 paper of Autumn 2024 students were asked to describe indirect taxes levied in Pakistan.",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R8"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Comparing direct and indirect taxation",
+      "content": "Exam questions under outcome A.a.1 ask students to **discuss the implications** of the two types. A comparison table is an efficient way to answer.\n\n| Point | Direct tax | Indirect tax |\n|---|---|---|\n| Who bears it | The payer | Shifted to consumer |\n| Basis | Income, profits, wealth | Consumption, imports, production |\n| Equity | Can be progressive | Mostly regressive |\n| Visibility | Visible | Hidden in prices |\n| Collection cost | Higher for taxpayer and state | Lower; fewer collection points |\n| Evasion risk | Concealing income | Undeclared sales, fake invoices |\n| Effect on prices | Little direct effect | Increases prices |\n| Economic effect | May reduce incentive to work and save | May reduce consumption |\n\n**Balanced system.** Most countries rely on both. Direct taxes provide fairness; indirect taxes provide a wide base. Pakistan's revenue relies heavily on indirect taxes and withholding taxes, which critics say makes the system less fair and burdens documented businesses. Policy goals usually stated are widening the direct tax base, documenting the economy and reducing reliance on regressive levies.\n\n**Answering technique.** State the definition, give two Pakistani examples of each, and then discuss at least two implications each for equity, the economy and administration. Avoid listing canons of taxation, which the syllabus specifically excludes.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Tax evasion",
+      "content": "**Tax evasion** is the **illegal** reduction or non-payment of tax by deliberately hiding, misreporting or falsifying facts. It breaks the law and attracts penalties, default surcharge and, in serious cases, prosecution.\n\n**Common forms**\n\n- Not declaring income, such as cash sales, rent or foreign income.\n- Claiming **fake or inflated expenses**, including purchases supported by fake invoices.\n- **Under-invoicing** sales or not issuing sales tax invoices.\n- Concealing assets in the names of others (benami holdings).\n- Collecting sales tax or withholding tax and **not depositing** it.\n- Not registering when registration is compulsory.\n\n**Consequences**\n\n- Loss of revenue, so honest taxpayers face higher rates.\n- Unfair competition: evaders undercut compliant businesses.\n- Penalties, recovery proceedings and criminal liability under the tax laws.\n\n**Example.** A trader records only card sales and omits cash sales of Rs. 12 million in a year. The omission is deliberate concealment of income: evasion.\n\nIn the Spring 2026 CAF 2 paper students were asked to define evasion and avoidance and then classify situations. Examiners noted that many students identified the answer but did not give **reasons**; a classification without a reason earns little credit.",
+      "source_ids": [
+        "R1",
+        "R14"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Tax avoidance and the grey area",
+      "content": "**Tax avoidance** is arranging one's affairs **within the law** to reduce tax, for example by using exemptions, allowances and choices that the law offers.\n\n**Legitimate planning examples**\n\n- Contributing to an **approved pension fund** to obtain a tax credit.\n- Making donations to approved institutions for the **charitable donation** credit.\n- Choosing the timing of the disposal of a capital asset to benefit from a lower rate for a longer holding period.\n- Opting for a lawful business structure.\n\n**Aggressive avoidance** uses artificial arrangements that comply with the letter but not the spirit of the law. The Income Tax Ordinance contains **anti-avoidance** provisions that let the Commissioner disregard or re-characterise transactions entered into mainly to avoid tax (for example, transactions between associates at non-arm's-length prices and arrangements without substance). So a scheme that is legal in form can still be taxed according to its substance.\n\n**Evasion versus avoidance**\n\n| Evasion | Avoidance |\n|---|---|\n| Illegal | Legal |\n| Concealment or false statements | Full disclosure of facts |\n| Penalties and prosecution | No penalty, though benefit may be denied under anti-avoidance rules |\n| Morally wrong | Acceptable when it follows the law's intent |\n\n**Practical test.** Ask: are all facts disclosed truthfully, and does the law intend to give this benefit? If facts are hidden, it is evasion; if facts are disclosed and the law gives the benefit, it is avoidance.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R14"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Tax",
+      "definition": "A compulsory payment to the state imposed by law, without a direct matching benefit to the payer."
+    },
+    {
+      "term": "Direct tax",
+      "definition": "A tax whose burden falls on the person who pays it, such as income tax."
+    },
+    {
+      "term": "Indirect tax",
+      "definition": "A tax collected by a supplier or importer and passed on to the consumer through price, such as sales tax."
+    },
+    {
+      "term": "Progressive tax",
+      "definition": "A tax whose rate rises as income rises."
+    },
+    {
+      "term": "Regressive tax",
+      "definition": "A tax that takes a larger share of income from lower-income persons."
+    },
+    {
+      "term": "Tax evasion",
+      "definition": "Illegal reduction of tax by concealment, false statements or non-payment."
+    },
+    {
+      "term": "Tax avoidance",
+      "definition": "Legal arrangement of affairs to reduce tax using provisions the law provides."
+    },
+    {
+      "term": "Anti-avoidance rules",
+      "definition": "Provisions allowing the tax authority to tax the substance of artificial arrangements."
+    },
+    {
+      "term": "Withholding tax",
+      "definition": "Tax deducted at source by the payer and deposited on behalf of the recipient."
+    },
+    {
+      "term": "Tax base",
+      "definition": "The total income, consumption or assets on which tax is charged."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Evasion or avoidance test",
+      "content": "Facts concealed or misstated → evasion; facts disclosed and benefit intended by law → avoidance; artificial scheme with no substance → aggressive avoidance (may be disregarded)",
+      "when_to_use": "Classification questions."
+    },
+    {
+      "name": "Direct vs indirect answer plan",
+      "content": "Definition → two Pakistani examples each → implications for equity, economy and administration",
+      "when_to_use": "Discussion questions under A.a.1."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each tax as direct or indirect: (a) income tax deducted from salary; (b) sales tax of 18% charged on a refrigerator; (c) customs duty on imported cars; (d) tax on gain on sale of an open plot.",
+      "solution_steps": [
+        "(a) Salary income tax: burden falls on the employee whose income is taxed – direct.",
+        "(b) Sales tax: collected by the seller, borne by the consumer – indirect.",
+        "(c) Customs duty: paid by the importer and passed on in the price – indirect.",
+        "(d) Tax on capital gain: charged on the seller's gain – direct."
+      ],
+      "final_answer": "(a) direct; (b) indirect; (c) indirect; (d) direct.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Classify with reasons: (a) a doctor deposits Rs. 300,000 in an approved pension fund to reduce tax; (b) a shopkeeper keeps two sets of books and shows sales of Rs. 8 million instead of Rs. 20 million; (c) a person transfers shares to a newly formed company owned by him just before sale, solely to use a lower rate, with no business reason.",
+      "solution_steps": [
+        "(a) The pension contribution is expressly encouraged by the law through a tax credit, and all facts are disclosed – avoidance (legitimate planning).",
+        "(b) Rs. 12.0 million of sales (Rs. 20.0 million − Rs. 8.0 million) is deliberately hidden – evasion.",
+        "(c) The arrangement is legal in form but artificial, with tax as its only purpose – aggressive avoidance; the Commissioner may disregard it under anti-avoidance provisions."
+      ],
+      "final_answer": "(a) avoidance; (b) evasion of tax on Rs. 12.0 million of sales; (c) aggressive avoidance that may be disregarded.",
+      "section_id": "S7"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A government plans to raise extra revenue of Rs. 500 billion. Option 1: increase the sales tax rate from 18% to 20% on all goods. Option 2: widen the income tax net by registering 2 million non-filers. Discuss the implications of each option.",
+      "solution_steps": [
+        "Option 1 (indirect): quick and certain revenue, collected from existing registered persons with low administrative cost.",
+        "But it is regressive: poorer households spend more of their income on consumption, so they bear a larger relative burden; prices and inflation rise; it may push more trade into the informal sector.",
+        "Option 2 (direct): improves equity because tax is linked to income; increases documentation and the base, allowing lower rates in future.",
+        "But it is slower, needs data, enforcement and taxpayer facilitation, and initial yield per new filer may be small; it may face resistance.",
+        "Conclusion: Option 1 gives speed, Option 2 gives fairness and sustainability; a mix (widening the base while protecting essential goods) is usually recommended."
+      ],
+      "final_answer": "Indirect rise: quick but regressive and inflationary. Direct widening: fairer and sustainable but slower and costlier to administer.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating every withholding tax as an indirect tax.",
+      "correct_way": "Withholding is a collection method; income tax deducted at source is still a direct tax on the recipient's income."
+    },
+    {
+      "mistake": "Writing canons of taxation in answers on the objectives of taxation.",
+      "correct_way": "The syllabus excludes canons; discuss objectives such as revenue, redistribution, regulation, stabilisation and development."
+    },
+    {
+      "mistake": "Classifying evasion and avoidance without reasons.",
+      "correct_way": "Give the reason in each case: concealment or false statement for evasion, lawful disclosed use of a provision for avoidance."
+    },
+    {
+      "mistake": "Saying avoidance is always acceptable.",
+      "correct_way": "Artificial schemes can be disregarded under anti-avoidance rules; avoidance should follow the intent of the law."
+    },
+    {
+      "mistake": "Calling sales tax progressive because luxury items cost more.",
+      "correct_way": "Sales tax is generally regressive because it takes a larger share of a poor person's income."
+    }
+  ],
+  "exam_tips": [
+    "For 'discuss' questions, use a short table comparing direct and indirect taxes and then add two implications in sentences.",
+    "Always give Pakistani examples: income tax, sales tax on goods, provincial sales tax on services, federal excise, customs.",
+    "In classification questions, start each answer with the conclusion and follow with a one-line reason.",
+    "Link objectives of taxation to real uses: development projects, defence, subsidies and social protection."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which of the following is a direct tax?",
+      "options": [
+        "Income tax on salary",
+        "Sales tax on goods",
+        "Customs duty on imports",
+        "Federal excise duty"
+      ],
+      "answer": 0,
+      "explanation": "Income tax is borne by the person whose income is taxed.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "The burden of an indirect tax is usually borne by:",
+      "options": [
+        "The registered supplier",
+        "The final consumer",
+        "The tax authority",
+        "The importer's bank"
+      ],
+      "answer": 1,
+      "explanation": "Indirect taxes are passed on through prices to the consumer.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Deliberately omitting cash sales from a tax return is:",
+      "options": [
+        "Tax planning",
+        "Tax avoidance",
+        "Tax evasion",
+        "Tax mitigation"
+      ],
+      "answer": 2,
+      "explanation": "Concealment of income is illegal evasion.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A key feature that distinguishes a tax from a fee is that a tax:",
+      "options": [
+        "Is optional for the payer",
+        "Is paid only by companies",
+        "Is charged only on imports",
+        "Has no direct matching benefit"
+      ],
+      "answer": 3,
+      "explanation": "A tax is compulsory and not linked to a specific service received.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Why is sales tax generally described as regressive?",
+      "options": [
+        "Poorer people pay a larger share of income",
+        "Its rate rises with the buyer's income",
+        "It is charged only on luxury goods",
+        "It is collected by the provinces only"
+      ],
+      "answer": 0,
+      "explanation": "Consumption is a larger share of low incomes.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A taxpayer contributes to an approved pension fund to claim a tax credit. This is:",
+      "options": [
+        "Tax evasion by concealment",
+        "Legitimate tax avoidance",
+        "Aggressive tax evasion",
+        "A fraudulent arrangement"
+      ],
+      "answer": 1,
+      "explanation": "The law itself offers the credit and the facts are disclosed.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which objective is served by heavy taxes on cigarettes?",
+      "options": [
+        "Protecting local exporters",
+        "Stabilising exchange rates",
+        "Discouraging harmful consumption",
+        "Reducing compliance costs"
+      ],
+      "answer": 2,
+      "explanation": "Regulatory or social objective.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Under the Constitution, a federal tax can be levied only:",
+      "options": [
+        "By order of the FBR Chairman",
+        "By a cabinet decision alone",
+        "By a provincial notification",
+        "By or under an Act of Parliament"
+      ],
+      "answer": 3,
+      "explanation": "Article 77 requires authority of an Act of Parliament.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which is a drawback commonly linked with direct taxes?",
+      "options": [
+        "Higher compliance costs",
+        "They raise retail prices",
+        "They are always regressive",
+        "They are hidden in prices"
+      ],
+      "answer": 0,
+      "explanation": "Records, returns and statements create compliance costs.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A transaction legal in form but having no purpose other than reducing tax is best described as:",
+      "options": [
+        "Tax evasion in every case",
+        "Aggressive tax avoidance",
+        "Ordinary tax compliance",
+        "A zero-rated supply"
+      ],
+      "answer": 1,
+      "explanation": "It complies with the letter but not the spirit; anti-avoidance rules may apply.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Which statement about Pakistan's tax mix is most accurate?",
+      "options": [
+        "It relies only on direct taxes",
+        "Indirect taxes are not used at all",
+        "It relies heavily on indirect and withheld taxes",
+        "Income tax is collected only from companies"
+      ],
+      "answer": 2,
+      "explanation": "The system leans on indirect taxes and withholding collections.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A supplier charges sales tax to customers but does not deposit it. This is:",
+      "options": [
+        "Avoidance, as the tax was charged",
+        "Planning within the law",
+        "A permitted deferral of tax",
+        "Evasion of tax collected"
+      ],
+      "answer": 3,
+      "explanation": "Failing to deposit tax collected is illegal.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "Discuss the implications of direct and indirect taxation for a developing economy.",
+      "model_answer": "**Direct taxes** (income tax): (1) promote equity because rates rise with income; (2) are visible and build civic responsibility; (3) involve high compliance costs and are prone to concealment of income where the economy is undocumented.\n\n**Indirect taxes** (sales tax, excise, customs): (4) provide a broad, quick and cheap-to-collect base, useful where few people file income tax returns; (5) are regressive and raise prices, adding to inflation, so essentials are usually exempted.",
+      "marking_points": [
+        {
+          "point": "Equity of direct taxes",
+          "marks": 1
+        },
+        {
+          "point": "Visibility / civic awareness",
+          "marks": 1
+        },
+        {
+          "point": "Compliance cost and evasion risk",
+          "marks": 1
+        },
+        {
+          "point": "Broad, quick base of indirect taxes",
+          "marks": 1
+        },
+        {
+          "point": "Regressive and inflationary effect",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 4,
+      "difficulty": "medium",
+      "question": "Distinguish between tax evasion and tax avoidance, giving one example of each.",
+      "model_answer": "1. **Evasion** is illegal: tax is reduced by concealing income or making false claims. Example: not declaring rental income of Rs. 1.2 million.\n2. **Avoidance** is legal: tax is reduced using provisions of the law with full disclosure. Example: claiming the charitable donation tax credit on a donation to an approved institution.\n3. Evasion attracts penalties and prosecution; avoidance does not, although artificial schemes can be disregarded under anti-avoidance rules.\n4. Evasion involves concealment; avoidance involves transparency.",
+      "marking_points": [
+        {
+          "point": "Definition and example of evasion",
+          "marks": 1
+        },
+        {
+          "point": "Definition and example of avoidance",
+          "marks": 1
+        },
+        {
+          "point": "Consequences compared",
+          "marks": 1
+        },
+        {
+          "point": "Concealment versus disclosure",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the right of the state to tax its citizens and discuss four objectives of taxation.",
+      "model_answer": "**Right to tax:** (1) a sovereign state may raise revenue within its jurisdiction, but only by laws passed by the legislature (Article 77); (2) citizens consent through elected representatives in exchange for public goods – the social contract, which also obliges the state to use revenue for public purposes and be accountable.\n\n**Objectives:** (3) revenue for defence, administration and debt; (4) redistribution through progressive rates; (5) regulation of harmful consumption and encouragement of desirable activities; (6) development and economic stability.",
+      "marking_points": [
+        {
+          "point": "Sovereignty and legal authority",
+          "marks": 1
+        },
+        {
+          "point": "Social contract and state obligations",
+          "marks": 1
+        },
+        {
+          "point": "Revenue objective",
+          "marks": 1
+        },
+        {
+          "point": "Redistribution objective",
+          "marks": 1
+        },
+        {
+          "point": "Regulatory objective",
+          "marks": 1
+        },
+        {
+          "point": "Development / stabilisation objective",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    }
+  ],
+  "student_questions": [
+    "Is income tax deducted at source by a bank a direct or an indirect tax?",
+    "Why does the syllabus exclude canons of taxation?",
+    "Can a legal arrangement still be challenged by the tax authority?",
+    "Why are basic food items usually exempt from sales tax?",
+    "Is customs duty always passed on to consumers?",
+    "What is the difference between a fee and a tax?",
+    "Does every progressive tax have to be a direct tax?",
+    "What happens to tax collected by a supplier but not deposited?",
+    "How do indirect taxes affect inflation?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(b)(i)",
+      "marks": 2,
+      "what_was_tested": "Define tax evasion and tax avoidance",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q5(b)(ii)",
+      "marks": 4,
+      "what_was_tested": "Classify four situations as evasion or avoidance with reasons (Q5 pass rate 60%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q8(a)",
+      "marks": 5,
+      "what_was_tested": "Identify and correct incorrect statements on characteristics of a taxation system",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q8(a)",
+      "marks": 3,
+      "what_was_tested": "Broad principles governing the levy of taxes",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q8(b)",
+      "marks": 4,
+      "what_was_tested": "Indirect taxes levied in Pakistan",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q8(b)",
+      "marks": 4,
+      "what_was_tested": "Ways in which tax revenue is used for development",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "Sales Tax Act, 1990 - amended up to 30 June 2026 (includes Finance Act 2026)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "Constitution of the Islamic Republic of Pakistan, 1973, text on Pakistan Code (includes the Twenty-seventh Amendment Act, 2025)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Fvbpw%3D-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Article 77 is cited as the constitutional basis for federal taxes; this article sits outside the syllabus list (Arts 78-88) and was cited from general knowledge of the Constitution text, not re-checked line by line.",
+    "Specific anti-avoidance sections of the Income Tax Ordinance are described in general terms only; section numbers were not re-checked.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping."
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T18",
+  "order": 18,
+  "section": "D",
+  "title": "Share capital: classes, variation of rights and alteration",
+  "standards": [
+    "Companies Act, 2017: sections 58 to 62 and 85"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "D.2 (P2/T1): Discuss the provisions of law relating to the issuance of shares"
+  ],
+  "summary": "This chapter covers sections 58 to 62 and 85 of the Companies Act, 2017: kinds and classes of shares, variation of class rights and the minority's remedy, numbering and nature of shares, the ban on bearer shares, share certificates as evidence and alteration of share capital.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Share capital terms",
+      "content": "The syllabus asks students to **discuss the provisions of law relating to the issuance of shares** (D.2), covering sections 58 to 62 and 85 of the Companies Act, 2017.\n\n**Key terms**\n\n- **Share** (section 2(63)): a share in the share capital of a company.\n- **Authorised (nominal) capital** (section 2(5)): the **maximum** share capital authorised by the memorandum.\n- **Issued capital**: the part of authorised capital actually issued to members.\n- **Paid-up capital**: the amount paid on issued shares. Under section 58 only **fully paid** shares may be issued, so issued and paid-up capital are normally equal.\n\n**Illustration.** Zara Foods (Private) Limited has authorised capital of Rs. 50,000,000 divided into 5,000,000 ordinary shares of Rs. 10 each. It has issued 3,000,000 shares fully paid, so issued and paid-up capital are Rs. 30,000,000. It can issue up to Rs. 20,000,000 more without increasing its authorised capital.\n\n**Why it matters.** Capital determines members' liability (in a company limited by shares, liability is limited to any amount unpaid), voting power and dividend rights. The rules in this chapter protect members when the company issues shares of different classes, changes class rights or alters its capital structure.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Classes and kinds of shares (section 58)",
+      "content": "**Section 58.** A company having share capital may issue **only fully paid shares**, which may be of **different kinds and classes** as provided by its **memorandum and articles**. Different **rights and privileges** for different classes may be conferred **only in the manner specified** by the Commission.\n\n**Common kinds**\n\n| Class | Typical rights |\n|---|---|\n| **Ordinary shares** | Voting rights; dividends after preference holders; residual capital |\n| **Preference shares** | Fixed dividend priority; priority in return of capital; often limited voting |\n| **Shares with different voting rights** | More or fewer votes per share, where permitted |\n\n**Points to apply**\n\n- Partly paid shares cannot be issued.\n- A new class must be authorised by the **memorandum and articles**; if not, they must first be altered.\n- Issuing a new class may **dilute** existing members' voting power. Dilution alone is not unlawful if the issue follows the memorandum, articles and specified rules.\n\n**Autumn 2026 Q8(a)** (6 marks with Q8(b), 13% pass for Q8): a company proposed shares carrying **three votes per share**. The examiners noted that a new class with different voting rights is permitted subject to the **memorandum and articles**, and that dilution is not unlawful in itself.",
+      "source_ids": [
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Variation of class rights (section 59)",
+      "content": "**Section 59(1).** Class rights may be varied **only in the manner laid down in section 38**: a **special resolution**, and where substantive rights are affected, at least **three-fourths of the members of the class affected** must vote for it.\n\n**Section 59(2)–(4) – protection of the minority**\n\n- At least **10%** of the class who are **aggrieved** may apply to the **Court within 30 days** of the resolution to **cancel** it. One or more of them may apply on behalf of the others if authorised **in writing**.\n- The Court cancels only if satisfied that facts relevant to the decision were **withheld** by the company, or that the variation would **unfairly prejudice** the class.\n- The company must forward a copy of the Court's order to the registrar **within 15 days** of service.\n\n**Section 59(5).** \"Variation\" includes **abrogation, revocation or enhancement**.\n\n**Example.** A company has 1,000,000 preference shares. A resolution removes their right to cumulative dividends. Holders of 800,000 shares (80%) vote in favour, so the three-fourths class approval is met. Holders of 120,000 shares (12%) are aggrieved; as they hold at least 10%, they may apply to the Court within 30 days.\n\n**Examiners**\n\n- **Spring 2026 Q9(a)** (3 marks, 14% pass for Q9): variation needs at least **three-fourths** of the members or class voting in favour.\n- **Autumn 2021 Q8(b)** (old course, comments only) asked who was eligible to vary class A voting rights.",
+      "source_ids": [
+        "R2",
+        "R6",
+        "R4"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Numbering, nature and evidence of shares (sections 60 to 62)",
+      "content": "**Section 60 – numbering.** Every share must have a **distinctive number**, except shares held in a **central depository system**, where the beneficial owner is recorded electronically.\n\n**Section 60A** (inserted in 2020) **prohibits bearer shares**, bearer share warrants and other bearer securities. This supports anti-money laundering aims by ensuring that owners of shares can be identified.\n\n**Section 61 – nature of shares.** Shares and other securities of a member are **movable property**, transferable **in the manner provided by the articles**. A private company's articles must restrict transfer (section 2(49)); a listed company's shares are usually transferred through the central depository.\n\n**Section 62 – share certificate**\n\n- A certificate in physical form signed by an authorised officer, or in **book-entry form**, is **prima facie evidence of title** to the shares.\n- The manner and form of certificates are as specified by the Commission, regardless of the articles.\n\n**Example.** Asim holds a physical certificate for 5,000 shares numbered 10,001 to 15,000. In a dispute, the certificate is prima facie evidence that he owns those shares, although it can be rebutted (for example, if the register of members shows a registered transfer to someone else).\n\n**Exam angle.** \"Prima facie\" means the certificate is evidence until disproved; it is not conclusive.",
+      "source_ids": [
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Alteration of share capital (section 85)",
+      "content": "**Section 85(1).** If **authorised by its articles**, a company may by **special resolution** alter its memorandum to:\n\n- **(a) increase** its authorised capital;\n- **(b) consolidate** and divide its capital into shares of **larger** amount;\n- **(c) sub-divide** shares into shares of **smaller** amount; or\n- **(d) cancel** shares not taken or agreed to be taken at the date of the resolution, and reduce its authorised capital accordingly.\n\n**Provisos**\n\n- On consolidation or sub-division, the rights of the new shares must be **strictly proportional** to those of the old shares.\n- New shares of an existing class carry the **same rights** as the existing shares of that class.\n\n**Section 85(2)–(5)**\n\n- New shares rank **pari passu** with existing shares of the class, including for later bonus, rights issues and dividends.\n- **Cancellation** of unissued shares is **not a reduction of share capital**.\n- Notice is filed with the registrar **within 15 days**; breach is an offence (penalty level 1).\n\n**Autumn 2026 Q7(b)** (5 marks, 26% pass for Q7): examiners emphasised that on consolidation or sub-division the rights must remain **strictly proportional**.",
+      "source_ids": [
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Worked calculations on capital changes",
+      "content": "**Sub-division**\n\nA member holds 20,000 shares of Rs. 10 each (Rs. 200,000 nominal). The company sub-divides each share into two shares of Rs. 5.\n\n- New holding: 20,000 × 2 = 40,000 shares of Rs. 5, nominal value 40,000 × Rs. 5 = Rs. 200,000.\n- If each old share carried 1 vote, each new share carries 0.5 votes to keep rights **strictly proportional**: 40,000 × 0.5 = 20,000 votes, unchanged.\n\n**Consolidation**\n\nA company consolidates every 10 shares of Rs. 10 into 1 share of Rs. 100. A member with 7,500 shares (Rs. 75,000) receives 750 shares of Rs. 100 = Rs. 75,000. His percentage holding is unchanged.\n\n**Increase and cancellation**\n\nAuthorised capital is Rs. 100,000,000; issued Rs. 60,000,000.\n\n- To issue Rs. 70,000,000 more, the company must first increase authorised capital to at least Rs. 60,000,000 + Rs. 70,000,000 = Rs. 130,000,000 by special resolution (section 85(1)(a)).\n- If instead it cancels Rs. 25,000,000 of unissued shares, authorised capital falls to Rs. 75,000,000; this is **not** a reduction of share capital (section 85(3)).\n\n**Filing.** In each case the company files notice with the registrar within 15 days.\n\n**Class variation arithmetic**\n\nUnder section 59, the three-fourths test is applied to the votes of the class, and the 10% test to the class as a whole. Suppose a class has 500,000 shares; 360,000 vote for a variation and 90,000 against.\n\n- Approval: 360,000 ÷ (360,000 + 90,000) = 80% of the votes cast, which exceeds three-fourths.\n- Dissenters: 90,000 ÷ 500,000 = 18% of the class, which exceeds 10%, so they may apply to the Court within 30 days.\n\nIf only 40,000 shares (8% of the class) had voted against and no others joined them, those dissenters alone could not apply.",
+      "source_ids": [
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Authorised capital",
+      "definition": "The maximum share capital authorised by the memorandum."
+    },
+    {
+      "term": "Issued capital",
+      "definition": "The part of authorised capital issued to members."
+    },
+    {
+      "term": "Paid-up capital",
+      "definition": "The amount paid on issued shares; shares must be fully paid."
+    },
+    {
+      "term": "Class rights",
+      "definition": "Rights attached to a particular class of shares, such as dividend or voting rights."
+    },
+    {
+      "term": "Variation",
+      "definition": "Includes abrogation, revocation or enhancement of class rights."
+    },
+    {
+      "term": "Consolidation",
+      "definition": "Combining shares into shares of a larger amount."
+    },
+    {
+      "term": "Sub-division",
+      "definition": "Splitting shares into shares of a smaller amount."
+    },
+    {
+      "term": "Pari passu",
+      "definition": "Ranking equally with existing shares in all matters."
+    },
+    {
+      "term": "Prima facie evidence",
+      "definition": "Evidence accepted unless disproved."
+    },
+    {
+      "term": "Bearer share",
+      "definition": "A share owned by whoever holds the certificate; prohibited by section 60A."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Variation of class rights",
+      "content": "Special resolution + ≥3/4 of class affected; ≥10% aggrieved may apply to Court within 30 days",
+      "when_to_use": "Section 59."
+    },
+    {
+      "name": "Sub-division",
+      "content": "New shares = Old shares × split ratio; rights strictly proportional",
+      "when_to_use": "Section 85."
+    },
+    {
+      "name": "Consolidation",
+      "content": "New shares = Old shares ÷ consolidation ratio; nominal value unchanged",
+      "when_to_use": "Section 85."
+    },
+    {
+      "name": "Required authorised capital",
+      "content": "Required = Issued capital + New issue",
+      "when_to_use": "Increasing capital."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Mehran Limited's articles allow alteration of capital. Its authorised capital is Rs. 80,000,000 in shares of Rs. 10; issued capital is Rs. 80,000,000. It wants to issue 2,000,000 new ordinary shares of Rs. 10.\nWhat must it do?",
+      "solution_steps": [
+        "Authorised capital is fully issued, so it must increase it before the issue.",
+        "New issue: 2,000,000 × Rs. 10 = Rs. 20,000,000; required authorised capital: Rs. 80,000,000 + Rs. 20,000,000 = Rs. 100,000,000.",
+        "It passes a special resolution to increase authorised capital (section 85(1)(a)).",
+        "It files notice with the registrar within 15 days (section 85(4)).",
+        "The new shares rank pari passu with existing ordinary shares (section 85(2))."
+      ],
+      "final_answer": "Increase authorised capital to at least Rs. 100,000,000 by special resolution and file notice within 15 days.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Rafiq holds 12,000 shares of Rs. 10 each in Tariq Textiles Limited, each carrying one vote; total issued shares are 1,200,000. The company sub-divides each share into shares of Rs. 2, and the directors propose that each new share carry one vote.\nCalculate Rafiq's position and comment on the proposal.",
+      "solution_steps": [
+        "Split ratio: Rs. 10 ÷ Rs. 2 = 5 new shares per old share; Rafiq's new holding: 12,000 shares × 5 = 60,000 shares of Rs. 2 (nominal Rs. 120,000, unchanged).",
+        "Total shares become 1,200,000 shares × 5 = 6,000,000 shares; Rafiq's percentage stays 60,000 ÷ 6,000,000 = 1%.",
+        "If every new share carries one vote, every member's votes rise fivefold equally, so relative voting power is unchanged.",
+        "Section 85 requires rights to be strictly proportional; one vote per Rs. 2 share keeps each member's proportion the same, so the proposal complies, provided it applies to all shares of the class.",
+        "The alteration needs a special resolution, authority in the articles, and notice to the registrar within 15 days."
+      ],
+      "final_answer": "Rafiq holds 60,000 shares (1%); the proposal keeps rights proportional and is valid if properly approved.",
+      "section_id": "S6"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Shaheen Limited has 2,000,000 cumulative preference shares. At a class meeting, holders of 1,560,000 shares vote to convert them into non-cumulative shares; holders of 300,000 vote against and 140,000 do not vote. The dissenters say the company did not disclose that it planned to skip dividends for three years.\nAdvise the dissenters.",
+      "solution_steps": [
+        "Variation of class rights must follow section 38: at least three-fourths of the class voting (section 59(1)).",
+        "Votes in favour: 1,560,000 ÷ (1,560,000 + 300,000) = 1,560,000 ÷ 1,860,000 = 83.9%, which exceeds three-fourths of those voting; the resolution is passed.",
+        "Dissenters hold 300,000 ÷ 2,000,000 = 15% of the class, above the 10% minimum, so they may apply to the Court within 30 days to cancel it (section 59(2)).",
+        "The Court may cancel if facts bearing on the decision were withheld, such as the plan to skip dividends, or if the variation unfairly prejudices the class.",
+        "If an order is made, the company must forward it to the registrar within 15 days (section 59(4))."
+      ],
+      "final_answer": "The resolution passed, but the 15% dissenters can apply to the Court within 30 days on grounds of non-disclosure.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Saying companies may issue partly paid shares.",
+      "correct_way": "Only fully paid shares may be issued (section 58)."
+    },
+    {
+      "mistake": "Treating cancellation of unissued shares as a reduction of capital.",
+      "correct_way": "It is not a reduction (section 85(3))."
+    },
+    {
+      "mistake": "Allowing any shareholder to challenge a variation.",
+      "correct_way": "At least 10% of the aggrieved class must apply."
+    },
+    {
+      "mistake": "Missing the 30-day limit for Court application.",
+      "correct_way": "Apply within 30 days of the resolution."
+    },
+    {
+      "mistake": "Forgetting authority in the articles for section 85 changes.",
+      "correct_way": "The articles must authorise the alteration."
+    },
+    {
+      "mistake": "Calling a share certificate conclusive proof.",
+      "correct_way": "It is prima facie evidence only."
+    }
+  ],
+  "exam_tips": [
+    "Show share calculations step by step with units (shares, Rs.).",
+    "For class rights, check both the special resolution and the class approval.",
+    "State 15 days for filing section 85 notices and 15 days for forwarding Court orders.",
+    "Link new classes of shares to authority in the memorandum and articles."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under section 58, a company may issue:",
+      "options": [
+        "Partly paid shares",
+        "Only fully paid shares",
+        "Bearer shares",
+        "Shares at a discount freely"
+      ],
+      "answer": 1,
+      "explanation": "Section 58.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Shares of a member are:",
+      "options": [
+        "Movable property",
+        "Immovable property",
+        "Not property",
+        "Government property"
+      ],
+      "answer": 0,
+      "explanation": "Section 61.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Notice of increase in authorised capital is filed with the registrar within:",
+      "options": [
+        "30 days",
+        "21 days",
+        "15 days",
+        "7 days"
+      ],
+      "answer": 2,
+      "explanation": "Section 85(4).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A share certificate is:",
+      "options": [
+        "Conclusive proof",
+        "Of no legal effect",
+        "Evidence only if stamped",
+        "Prima facie evidence of title"
+      ],
+      "answer": 3,
+      "explanation": "Section 62.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An application to cancel a variation of class rights may be made by aggrieved holders of at least:",
+      "options": [
+        "5% of the class",
+        "10% of the class",
+        "25% of the class",
+        "51% of the class"
+      ],
+      "answer": 1,
+      "explanation": "Section 59(2).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Cancelling unissued shares under section 85 is:",
+      "options": [
+        "Not a reduction of capital",
+        "A reduction needing Court approval",
+        "Prohibited",
+        "A variation of rights"
+      ],
+      "answer": 0,
+      "explanation": "Section 85(3).",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A member with 9,000 shares of Rs. 10 gets how many after sub-division into Rs. 5 shares?",
+      "options": [
+        "4,500",
+        "9,000",
+        "18,000",
+        "90,000"
+      ],
+      "answer": 2,
+      "explanation": "9,000 × 2 = 18,000.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Under section 59, variation of class rights includes:",
+      "options": [
+        "Only reduction",
+        "Only abrogation",
+        "Only enhancement",
+        "Abrogation, revocation or enhancement"
+      ],
+      "answer": 3,
+      "explanation": "Section 59(5).",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "On consolidation, the rights of new shares must be:",
+      "options": [
+        "Fixed by the board",
+        "Strictly proportional",
+        "Doubled",
+        "Set by the registrar"
+      ],
+      "answer": 1,
+      "explanation": "Section 85(1) proviso.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Issued capital is Rs. 45 million. To issue Rs. 30 million more, authorised capital must be at least:",
+      "options": [
+        "Rs. 75 million",
+        "Rs. 30 million",
+        "Rs. 45 million",
+        "Rs. 60 million"
+      ],
+      "answer": 0,
+      "explanation": "Rs. 45 million + Rs. 30 million.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A Court will cancel a class variation if it finds:",
+      "options": [
+        "Fewer than 90% approved",
+        "The board disagreed",
+        "Relevant facts were withheld",
+        "The variation was enhancing"
+      ],
+      "answer": 2,
+      "explanation": "Section 59(2) proviso.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Issuing a new class with three votes per share is:",
+      "options": [
+        "Void in every case",
+        "Valid only if listed",
+        "Valid only with Court order",
+        "Allowed if the MOA and AOA permit"
+      ],
+      "answer": 3,
+      "explanation": "Section 58, as noted by the Autumn 2026 examiners.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State the ways in which a company may alter its share capital under section 85.",
+      "model_answer": "1. The articles must authorise it and a **special resolution** is needed.\n2. **Increase** authorised capital.\n3. **Consolidate** shares into larger amounts, or **sub-divide** into smaller amounts, keeping rights **strictly proportional**.\n4. **Cancel** shares not taken or agreed to be taken; this is **not a reduction** of capital.\n5. File notice with the registrar **within 15 days**; new shares rank **pari passu**.",
+      "marking_points": [
+        {
+          "point": "Authority and resolution",
+          "marks": 1
+        },
+        {
+          "point": "Increase",
+          "marks": 1
+        },
+        {
+          "point": "Consolidate/sub-divide",
+          "marks": 1
+        },
+        {
+          "point": "Cancel",
+          "marks": 1
+        },
+        {
+          "point": "Filing",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain the procedure for varying the rights of a class of shareholders and the remedy of an aggrieved minority.",
+      "model_answer": "1. Variation follows **section 38**: a **special resolution**.\n2. Where substantive rights are affected, at least **three-fourths of the class** affected must vote in favour.\n3. Holders of at least **10%** of the class who are aggrieved may apply to the **Court within 30 days**.\n4. One or more may apply on behalf of others if authorised **in writing**.\n5. The Court cancels only if relevant facts were **withheld** or the variation **unfairly prejudices** the class.\n6. The company forwards the order to the registrar **within 15 days**; variation includes abrogation, revocation or enhancement.",
+      "marking_points": [
+        {
+          "point": "Special resolution",
+          "marks": 1
+        },
+        {
+          "point": "Class approval",
+          "marks": 1
+        },
+        {
+          "point": "10% within 30 days",
+          "marks": 1
+        },
+        {
+          "point": "Written authority",
+          "marks": 1
+        },
+        {
+          "point": "Court grounds",
+          "marks": 1
+        },
+        {
+          "point": "Filing and meaning",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Ufone Agro Limited (articles permit alteration) has authorised capital of Rs. 200 million (20 million shares of Rs. 10), of which 12 million shares are issued. It plans to (a) consolidate every 5 shares into one Rs. 50 share, (b) cancel all unissued shares, and (c) then increase authorised capital to Rs. 150 million. Calculate the position after each step and state the legal requirements.",
+      "model_answer": "1. (a) Issued shares after consolidation: 12,000,000 ÷ 5 = **2,400,000 shares of Rs. 50** = Rs. 120 million; authorised becomes 4,000,000 shares of Rs. 50 = Rs. 200 million. Rights must be **strictly proportional**.\n2. (b) Unissued: Rs. 200 million − Rs. 120 million = **Rs. 80 million** cancelled; authorised capital becomes **Rs. 120 million**.\n3. Cancellation is **not a reduction** of share capital (section 85(3)).\n4. (c) Increase from Rs. 120 million to **Rs. 150 million** (an increase of Rs. 30 million).\n5. Each step needs a **special resolution** under authority of the articles.\n6. Notice of each alteration is filed with the registrar **within 15 days**; any new shares rank **pari passu**.",
+      "marking_points": [
+        {
+          "point": "Consolidation",
+          "marks": 1
+        },
+        {
+          "point": "Cancellation",
+          "marks": 1
+        },
+        {
+          "point": "Not reduction",
+          "marks": 1
+        },
+        {
+          "point": "Increase",
+          "marks": 1
+        },
+        {
+          "point": "Resolution",
+          "marks": 1
+        },
+        {
+          "point": "Filing",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between authorised and paid-up capital?",
+    "Can a company issue preference shares?",
+    "How can class rights be changed?",
+    "What can minority shareholders do if their class rights are changed?",
+    "Are bearer shares allowed?",
+    "Is a share certificate proof of ownership?",
+    "How does a company increase its authorised capital?",
+    "What does strictly proportional mean on a share split?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7(b)",
+      "marks": 5,
+      "what_was_tested": "Alteration of share capital; proportional rights on consolidation and sub-division (Q7 pass rate 26%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 8,
+      "what_was_tested": "New class of shares with three votes per share (6) and demand for a poll (2) (Q8 pass rate 13%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9(a)",
+      "marks": 3,
+      "what_was_tested": "Variation of shareholders' rights (Q9 pass rate 14%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(x)",
+      "marks": 1,
+      "what_was_tested": "MCQ: subscriber's undertaking and statements on shares",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q8(b)",
+      "marks": null,
+      "what_was_tested": "Eligibility to vary class A voting rights",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q7(b)",
+      "marks": null,
+      "what_was_tested": "Securities compared with shares",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Companies Act, 2017 (XIX of 2017), consolidated version updated 18 August 2022",
+      "publisher": "SECP",
+      "url": "https://www.secp.gov.pk/document/the-companies-act-2017-updated-18-aug-2022/?wpdmdl=45422",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The typical rights of ordinary and preference shares are general knowledge; the specified rules under the section 58 proviso were not opened.",
+    "Section 2(63) and the meaning of issued capital are described from the opened definitions list and general usage.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

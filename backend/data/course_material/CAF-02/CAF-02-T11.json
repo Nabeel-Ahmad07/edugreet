@@ -1,0 +1,668 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T11",
+  "order": 11,
+  "section": "B",
+  "title": "Capital gains",
+  "standards": [
+    "Syllabus B.b.1"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources"
+  ],
+  "summary": "This chapter covers capital gains: the meaning of capital asset and the section 38(5) personal assets, computing gains (cost and consideration, gifts, insurance), loss rules, holding periods, and the separate regimes for listed securities (section 37A) and immovable property (section 37(1A)).",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Capital assets",
+      "content": "**Section 37** charges gains arising on the **disposal of a capital asset** under the head **Capital Gains**.\n\n**Capital asset** means property of any kind held by a person, whether or not connected with a business, **but excludes**:\n\n- **stock-in-trade**, consumable stores and raw materials held for business;\n- **depreciable assets** and **amortisable intangibles** (their disposal is dealt with under business income, T09);\n- **movable property held for personal use** by the person or a dependent family member, **except** the assets in section 38(5).\n\n**Section 38(5) assets** remain capital assets even if held for personal use:\n\n- paintings, sculptures, drawings and other works of art;\n- **jewellery**;\n- rare manuscripts, folios or books;\n- postage stamps, first-day covers, **coins** and medallions;\n- **antiques**.\n\n**Consequences**\n\n| Asset | Capital asset? |\n|---|---|\n| Personal car | No – personal movable property |\n| Household furniture | No |\n| Gold jewellery | Yes (s38(5)) |\n| Antique vase | Yes (s38(5)) |\n| Listed shares | Yes (but separate regime, S5) |\n| Open plot / house | Yes (immovable property, S6) |\n\nThe old Spring 2024 examiners noted that a personal table was not a capital asset, while a coin collection given away was a disposal. The Autumn 2026 MCQ on a personal vehicle gain and a jewellery loss tested exactly these exclusions.\n\nImmovable property is no longer excluded (the clause excluding it was omitted in 2012), so gains on land and buildings are taxable under section 37(1A).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R5",
+        "R15"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Computing the gain",
+      "content": "**Basic formula (section 37(2))**\n\n> Gain = consideration received on disposal − cost of the asset\n\n**Cost (section 76)** includes:\n\n- purchase price and incidental costs of acquisition (brokerage, stamp duty, registration);\n- expenditure on improving or altering the asset;\n- costs of disposal (brokerage on sale).\n\nCost **excludes** amounts deductible elsewhere (for example under business) and amounts disallowed under section 21.\n\n**Consideration (section 77)** is the amount received, or the **fair market value** where:\n\n- the asset is **gifted** or disposed of for no consideration;\n- it is sold to an associate below market value; or\n- the consideration is in kind.\n\nThe old Spring 2024 examiners confirmed that a **gift to a friend is a disposal**, and that FMV is the consideration where it exceeds sale proceeds of an antique. The bungalow gain had to use **actual** price, not FBR valuation tables, where the actual price was higher.\n\n**Insurance compensation.** Where an asset is lost or destroyed, insurance received is the consideration (Spring 2026 MCQ on theft of antiques).\n\n**Example.** A painting bought for Rs. 800,000 plus brokerage Rs. 20,000 is sold eight months later for Rs. 1,500,000 with brokerage of Rs. 30,000.\n\n- Cost = Rs. 800,000 + Rs. 20,000 + Rs. 30,000 = Rs. 850,000.\n- Gain = Rs. 1,500,000 − Rs. 850,000 = **Rs. 650,000**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Losses on capital assets: section 38",
+      "content": "**Section 38** governs capital losses.\n\n**Losses not recognised**\n\n- A loss on disposal of a **section 38(5) asset** (painting, jewellery, antique, coin, etc.) is **not** recognised. So a person who sells jewellery at a loss gets no relief, while a gain on jewellery is taxable.\n- A loss on an asset whose gain would be exempt is not recognised.\n\n**Relief for recognised capital losses (section 59)**\n\n- A capital loss cannot be set off against income under any **other head**.\n- It is **carried forward** to following tax years and set off only against **capital gains**, within the limit allowed by section 59.\n\n**Example.** In tax year 2027 Raza:\n\n- sells an antique clock (held 10 months) for Rs. 600,000, cost Rs. 400,000 → gain Rs. 200,000;\n- sells gold jewellery for Rs. 900,000, cost Rs. 1,000,000 → loss Rs. 100,000, **not recognised** (s38(5) asset);\n- sells his personal car at a gain of Rs. 300,000 → **not taxable** (not a capital asset).\n\nCapital gain chargeable = **Rs. 200,000**.\n\nThe Autumn 2026 examiners included a jewellery loss and a personal vehicle gain in an MCQ; both were to be ignored.\n\n**Listed securities.** Losses on securities taxed under section 37A follow their own set-off rules (S5).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R15"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Holding period and timing",
+      "content": "**Disposal date.** A gain is chargeable in the tax year the asset is **disposed of**: sold, exchanged, transferred, gifted, lost or destroyed. For immovable property, the date of disposal is normally the date of transfer or sale agreement as evidenced.\n\n**Holding period** is the time from acquisition to disposal. It matters because:\n\n- rates for **securities** (section 37A, Division VII) and **immovable property** (section 37(1A), Division VIII) depend on when the asset was acquired and, for older acquisitions, how long it was held;\n- the Finance Act 2024 set different treatment for assets **acquired on or after 1 July 2024** compared with those acquired earlier.\n\n**Rates used in the 2026 papers (tax year 2026)**, as printed on the Spring 2026 rate page for securities:\n\n- acquired on or after 1 July 2024: **15%** (for persons on the Active Taxpayers' List);\n- acquired between 1 July 2022 and 30 June 2024: reducing by holding period from 15% down to 0%;\n- acquired between 1 July 2013 and 30 June 2022: 12.5%.\n\nStudents must use the rates **printed in the paper**, which state the tax year.\n\n**Inherited and gifted assets.** The rule that took FMV at inheritance or gift as cost (former section 37(4A)) was omitted by the Finance Act 2022; the recipient's cost is determined under the general cost rules in section 76 and related provisions.\n\n**Exam tip.** Write the acquisition date, disposal date and holding period for every asset before choosing a rate.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Securities: section 37A",
+      "content": "**Section 37A** taxes gains on disposal of **securities** – shares of public companies, units of mutual funds, REITs, modaraba certificates, debt instruments and similar – **separately** from other income, at the rates in **Division VII** of Part I of the First Schedule.\n\n**Key features**\n\n- The gain is a **separate block**: it is not added to taxable income for slab rates (Spring 2026 examiners: excluded from the salary tax credit computation as a separate block).\n- Tax is usually **collected by the NCCPL or the fund** at source, and the person declares the gain in the return.\n- **Cost** generally follows the record kept by NCCPL; brokerage is deducted.\n- **Losses** on securities can be set off against gains on securities in the same year; unadjusted losses carry forward against such gains for a limited number of years (old Autumn 2025 examiners: public securities losses three years, other capital losses six years under the then law).\n\n**Unlisted shares.** Shares of **private** companies are not 'securities' under section 37A; their gains are taxed under section 37 in the **normal regime**. Autumn 2026 examiners: gain on unlisted ESS shares under the normal tax regime, using the higher of consideration and FMV.\n\n**Example.** Listed shares bought on 1 September 2024 for Rs. 2,000,000 (with brokerage) are sold on 1 March 2027 for Rs. 2,800,000 (net of brokerage). Gain = **Rs. 800,000**, taxed separately at the Division VII rate for assets acquired after 1 July 2024 as printed in the paper. If that rate were 15%, tax = 15% × Rs. 800,000 = **Rs. 120,000**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R15"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Immovable property: section 37(1A)",
+      "content": "**Section 37(1A)** taxes gains on disposal of **immovable property** in Pakistan (land, plots, houses, flats, shops) **separately** at the rates in **Division VIII** of Part I of the First Schedule.\n\n**Features**\n\n- Separate block – not added to slab income.\n- Rates depend on **date of acquisition** (before or after 1 July 2024) and, for older property, the **holding period** and type (open plot, constructed property, flat).\n- Advance tax is collected at registration from seller and buyer under the withholding provisions; adjustable or final depending on the provision.\n- Cost includes purchase price, registration, stamp duty and improvements.\n\n**Business property.** A building used in business is a **depreciable asset**; its disposal is under section 22 (business), with the gain limited to cost, while land under it is a capital asset.\n\n**Actual vs official values.** The old Spring 2024 examiners required the gain on a bungalow to be computed using actual prices rather than FBR valuation tables where the actual prices were stated.\n\n**Example.** A plot bought on 1 August 2024 for Rs. 10,000,000 (including registration) is sold on 1 May 2027 for Rs. 13,000,000. Gain = **Rs. 3,000,000**, taxed at the Division VIII rate for property acquired after 1 July 2024 as printed in the paper.\n\nThe old Autumn 2025 paper tested a house sold after its non-adjustable deposit was refunded and asked for the correct rate on the house gain.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11",
+        "R5"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Capital gains computation and presentation",
+      "content": "**Facts (tax year 2027).** Hira, a resident individual, disposes of:\n\n1. An antique vase bought 9 months earlier for Rs. 500,000; destroyed by fire; insurance received Rs. 750,000.\n2. A diamond ring (cost Rs. 1,200,000) gifted to a friend; FMV at gift Rs. 1,400,000.\n3. Her personal car sold at a gain of Rs. 250,000.\n4. Gold bangles sold for Rs. 600,000; cost Rs. 700,000.\n5. Shares of a private company bought for Rs. 3,000,000 and sold for Rs. 3,900,000 (brokerage Rs. 50,000).\n\n**Computation (normal regime capital gains)**\n\n| Asset | Working | Rs. |\n|---|---|---|\n| Antique vase | Insurance Rs. 750,000 − cost Rs. 500,000 | 250,000 |\n| Diamond ring | FMV Rs. 1,400,000 − cost Rs. 1,200,000 (gift is a disposal) | 200,000 |\n| Personal car | Not a capital asset | – |\n| Gold bangles | Loss Rs. 100,000 on s38(5) asset – not recognised | – |\n| Private shares | Rs. 3,900,000 − Rs. 3,000,000 − Rs. 50,000 | 850,000 |\n| **Capital gains** | | **1,300,000** |\n\nThese gains are added to Hira's other income under the normal regime (subject to any holding-period relief stated in the paper).\n\n**Presentation tips**\n\n- One line per asset with the reason for inclusion or exclusion.\n- Keep separate blocks (listed securities, immovable property) apart from normal-regime gains.\n- State acquisition and disposal dates where rates depend on them.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Capital asset",
+      "definition": "Property of any kind, excluding stock-in-trade, depreciable/amortisable assets and personal movable property (except s38(5) assets)."
+    },
+    {
+      "term": "Section 38(5) assets",
+      "definition": "Works of art, jewellery, rare books, stamps, coins, medallions and antiques – capital assets even if personal."
+    },
+    {
+      "term": "Disposal",
+      "definition": "Sale, exchange, transfer, gift, loss or destruction of an asset."
+    },
+    {
+      "term": "Consideration",
+      "definition": "Amount received on disposal, or FMV for gifts, non-arm's-length or in-kind disposals."
+    },
+    {
+      "term": "Cost",
+      "definition": "Acquisition price plus incidental and improvement costs and disposal costs (s76)."
+    },
+    {
+      "term": "Security",
+      "definition": "Listed shares, fund units, modaraba certificates and similar; gains taxed under s37A."
+    },
+    {
+      "term": "Separate block",
+      "definition": "Income taxed at its own rates and not added to slab income."
+    },
+    {
+      "term": "Capital loss",
+      "definition": "Loss on disposal of a capital asset; set off only against capital gains."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Capital gain",
+      "content": "Consideration (or FMV) − cost (purchase + incidental + improvement + disposal costs)",
+      "when_to_use": "Normal-regime capital assets."
+    },
+    {
+      "name": "Loss rules",
+      "content": "s38(5) asset loss → ignored; other capital loss → only against capital gains, carried forward",
+      "when_to_use": "Capital losses."
+    },
+    {
+      "name": "Regimes",
+      "content": "Listed securities → s37A Division VII; immovable property → s37(1A) Division VIII; others → normal regime",
+      "when_to_use": "Choosing the rate."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "State whether each is a capital asset: (a) personal laptop; (b) gold necklace; (c) stock of a cloth shop; (d) rare postage stamps; (e) a factory machine.",
+      "solution_steps": [
+        "(a) Personal movable property, not in s38(5) – not a capital asset.",
+        "(b) Jewellery – capital asset under s38(5).",
+        "(c) Stock-in-trade – excluded.",
+        "(d) Postage stamps – capital asset under s38(5).",
+        "(e) Depreciable asset – excluded (business disposal rules)."
+      ],
+      "final_answer": "Capital assets: (b) and (d).",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Nabeel buys a painting for Rs. 2,000,000 and spends Rs. 150,000 restoring it. Eleven months later he sells it to his brother for Rs. 2,100,000 when its market value is Rs. 3,000,000. Brokerage is nil. Compute the gain.",
+      "solution_steps": [
+        "Cost = Rs. 2,000,000 + Rs. 150,000 = Rs. 2,150,000.",
+        "Sale to an associate below market value: consideration = FMV Rs. 3,000,000.",
+        "Gain = Rs. 3,000,000 − Rs. 2,150,000 = Rs. 850,000."
+      ],
+      "final_answer": "Capital gain Rs. 850,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "In tax year 2027 Umar has: gain on sale of an antique Rs. 400,000; loss on sale of a sculpture Rs. 250,000; loss on sale of unlisted shares Rs. 300,000; gain on sale of his personal motorcycle Rs. 50,000; brought-forward capital loss (unlisted shares) Rs. 80,000. Compute capital gains chargeable and any loss carried forward.",
+      "solution_steps": [
+        "Antique gain Rs. 400,000 is taxable.",
+        "Sculpture loss Rs. 250,000 is on a s38(5) asset – ignored.",
+        "Motorcycle is personal movable property – ignored.",
+        "Unlisted share loss Rs. 300,000 is a recognised capital loss: set off against the antique gain → Rs. 400,000 − Rs. 300,000 = Rs. 100,000.",
+        "Brought-forward loss Rs. 80,000 set off → Rs. 100,000 − Rs. 80,000 = Rs. 20,000 chargeable; nothing carried forward."
+      ],
+      "final_answer": "Capital gains chargeable Rs. 20,000; no loss carried forward.",
+      "section_id": "S3"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Taxing gains on personal cars or furniture.",
+      "correct_way": "They are personal movable property, not capital assets."
+    },
+    {
+      "mistake": "Allowing losses on jewellery or antiques.",
+      "correct_way": "Losses on s38(5) assets are not recognised."
+    },
+    {
+      "mistake": "Ignoring gifts as disposals.",
+      "correct_way": "A gift is a disposal; FMV is the consideration."
+    },
+    {
+      "mistake": "Adding listed share or property gains to slab income.",
+      "correct_way": "Tax them as separate blocks at Division VII/VIII rates."
+    },
+    {
+      "mistake": "Setting capital losses against business income.",
+      "correct_way": "Capital losses are set off only against capital gains."
+    },
+    {
+      "mistake": "Using FBR valuation tables when actual prices are given.",
+      "correct_way": "Use actual consideration unless the law requires otherwise."
+    }
+  ],
+  "exam_tips": [
+    "Start by deciding whether each item is a capital asset; give the reason.",
+    "List acquisition date, disposal date and holding period.",
+    "Keep three columns: normal regime, securities, immovable property.",
+    "Use the rate table printed in the paper for the stated tax year."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which is a capital asset even if held for personal use?",
+      "options": [
+        "Jewellery",
+        "Personal car",
+        "Household furniture",
+        "Mobile phone"
+      ],
+      "answer": 0,
+      "explanation": "s38(5).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A loss on sale of an antique is:",
+      "options": [
+        "Set off against business income",
+        "Not recognised",
+        "Carried forward six years",
+        "Set off against salary"
+      ],
+      "answer": 1,
+      "explanation": "s38(5) losses ignored.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A gift of shares of a private company to a friend is:",
+      "options": [
+        "Not a disposal",
+        "Exempt from tax",
+        "A disposal at market value",
+        "Taxed on the friend"
+      ],
+      "answer": 2,
+      "explanation": "s77.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Stock-in-trade of a business is:",
+      "options": [
+        "A capital asset",
+        "A s38(5) asset",
+        "An intangible",
+        "Excluded from capital assets"
+      ],
+      "answer": 3,
+      "explanation": "s37.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Antiques costing Rs. 600,000 are stolen; insurance pays Rs. 900,000. The gain is:",
+      "options": [
+        "Rs. 300,000",
+        "Rs. 900,000",
+        "Nil",
+        "Rs. 600,000"
+      ],
+      "answer": 0,
+      "explanation": "Insurance is consideration.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Gain on sale of shares of a private limited company is taxed:",
+      "options": [
+        "Under section 37A",
+        "Under the normal regime",
+        "As business income",
+        "As exempt income"
+      ],
+      "answer": 1,
+      "explanation": "Not securities.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A recognised capital loss may be set off against:",
+      "options": [
+        "Salary income",
+        "Business income",
+        "Capital gains only",
+        "Property income"
+      ],
+      "answer": 2,
+      "explanation": "s59.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Gain on sale of a plot in Lahore is taxed:",
+      "options": [
+        "At slab rates",
+        "As business income",
+        "As other sources",
+        "Separately under s37(1A)"
+      ],
+      "answer": 3,
+      "explanation": "Division VIII.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Which is included in the cost of a capital asset?",
+      "options": [
+        "Brokerage paid on purchase",
+        "Interest on personal loan",
+        "Income tax paid on gain",
+        "Depreciation claimed"
+      ],
+      "answer": 0,
+      "explanation": "s76.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Gain on a personal car Rs. 200,000 and loss on gold Rs. 150,000. Net capital gain is:",
+      "options": [
+        "Rs. 50,000",
+        "Nil",
+        "Rs. 200,000",
+        "Loss Rs. 150,000"
+      ],
+      "answer": 1,
+      "explanation": "Both ignored.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "The former rule treating FMV at gift as the recipient's cost (s37(4A)) is now:",
+      "options": [
+        "Still applicable",
+        "Applicable to inheritances",
+        "Omitted by Finance Act 2022",
+        "Applicable to companies"
+      ],
+      "answer": 2,
+      "explanation": "Omitted.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Capital gains on listed securities are:",
+      "options": [
+        "Added to taxable income",
+        "Exempt from tax",
+        "Business income always",
+        "Taxed as a separate block"
+      ],
+      "answer": 3,
+      "explanation": "s37A.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain what is meant by a capital asset and list the exclusions.",
+      "model_answer": "1. A capital asset is property of any kind held by a person, whether or not connected with a business.\n2. Exclusion: stock-in-trade, consumable stores and raw materials.\n3. Exclusion: depreciable assets and amortisable intangibles.\n4. Exclusion: movable property held for personal use, except jewellery, works of art, antiques, coins, stamps and rare books (s38(5)).",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Stock",
+          "marks": 1
+        },
+        {
+          "point": "Depreciable/intangibles",
+          "marks": 1
+        },
+        {
+          "point": "Personal property and exception",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Rehan disposes of: (a) a sculpture (cost Rs. 700,000) gifted to his nephew when FMV was Rs. 1,000,000; (b) a coin collection (cost Rs. 400,000) sold for Rs. 350,000; (c) unlisted shares (cost Rs. 1,500,000) sold for Rs. 2,000,000 with brokerage Rs. 20,000. Compute capital gains.",
+      "model_answer": "(a) Gift is a disposal; consideration = FMV: Rs. 1,000,000 − Rs. 700,000 = **Rs. 300,000** (2 marks).\n(b) Coins are a s38(5) asset; loss of Rs. 50,000 is **not recognised** (1 mark).\n(c) Rs. 2,000,000 − Rs. 1,500,000 − Rs. 20,000 = **Rs. 480,000** (1 mark).\nTotal capital gains = **Rs. 780,000** (1 mark).",
+      "marking_points": [
+        {
+          "point": "Gift is disposal",
+          "marks": 1
+        },
+        {
+          "point": "FMV gain",
+          "marks": 1
+        },
+        {
+          "point": "Coin loss ignored",
+          "marks": 1
+        },
+        {
+          "point": "Share gain",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the different regimes for taxing capital gains on immovable property, listed securities and other capital assets, and state how losses are treated.",
+      "model_answer": "1. Immovable property gains are taxed separately under s37(1A) at Division VIII rates.\n2. Listed securities gains are taxed separately under s37A at Division VII rates, usually collected at source.\n3. Other capital assets (e.g. unlisted shares, s38(5) assets) are taxed under s37 in the normal regime at slab rates.\n4. Rates for separate blocks depend on acquisition date and holding period.\n5. Losses on s38(5) assets are not recognised.\n6. Other capital losses are set off only against capital gains and carried forward within statutory limits.",
+      "marking_points": [
+        {
+          "point": "Immovable property",
+          "marks": 1
+        },
+        {
+          "point": "Securities",
+          "marks": 1
+        },
+        {
+          "point": "Other assets",
+          "marks": 1
+        },
+        {
+          "point": "Rate factors",
+          "marks": 1
+        },
+        {
+          "point": "s38(5) losses",
+          "marks": 1
+        },
+        {
+          "point": "Other losses",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Is gold bought as investment a capital asset?",
+    "How is cost determined for inherited property?",
+    "Is exchange of one plot for another a disposal?",
+    "What if the buyer pays in instalments?",
+    "Are shares of a private company securities under s37A?",
+    "Can I deduct brokerage on sale of shares?",
+    "Is gain on a business vehicle a capital gain?",
+    "What happens if I gift jewellery to my daughter?",
+    "Are FBR valuation tables used for capital gains?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: gain on personal vehicle and loss on jewellery (capital asset exclusions)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ii)",
+      "marks": 2,
+      "what_was_tested": "MCQ: insurance claim on theft of antiques as capital gain (among weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 17,
+      "what_was_tested": "Gain on listed shares as a separate block in a restaurant owner's computation (Q7 pass rate 33%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q2(a)",
+      "marks": 11,
+      "what_was_tested": "Partner's listed share gain and gain on a painting (Q2 pass rate 51%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4(a)(i)",
+      "marks": 3,
+      "what_was_tested": "Total and taxable income with jewellery gain and gifts",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q3",
+      "marks": 11,
+      "what_was_tested": "Disposals including vases with insurance claim and a personal parrot (Q3 pass rate 22%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q4(a)",
+      "marks": 8,
+      "what_was_tested": "Capital gains on disposals: bungalow (actual vs FBR values), gift to friend, antique at FMV, personal table (Q4 pass rate 36%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q4(b)",
+      "marks": 3,
+      "what_was_tested": "Documents required to support capital gains",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q4(b)",
+      "marks": null,
+      "what_was_tested": "Insurance claim apportioned between two sculptures by FMV (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Tax year 2027 Division VII and VIII rates were not extracted reliably from the FBR text; the chapter quotes only tax year 2026 securities rates printed in the Spring 2026 paper and tells students to use the paper's rates.",
+    "Any holding-period relief for normal-regime capital assets under s37(3) (e.g. 75% of gain for assets held over one year) was not checked in the 2026 text; examples use holding periods under one year to avoid it.",
+    "Section 59 carry-forward periods for capital and securities losses were not extracted; the three/six-year figures are quoted as stated in the old Autumn 2025 examiners' comments.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

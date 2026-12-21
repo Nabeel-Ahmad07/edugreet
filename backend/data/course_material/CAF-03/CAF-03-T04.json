@@ -1,0 +1,541 @@
+{
+  "course_code": "CAF-03",
+  "topic_id": "CAF-03-T04",
+  "order": 4,
+  "section": "A",
+  "title": "Data analytics: stages, cycle and implications",
+  "standards": [
+    "Syllabus A.3"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "A.3 (P2/T1): Understand the stages of data analytics (descriptive, diagnostic, predictive, and prescriptive) and their applications and implications"
+  ],
+  "summary": "This chapter covers the meaning of data analytics, the descriptive, diagnostic, predictive and prescriptive stages, the data analytics cycle, applications in finance, operations, marketing and audit, and the implications and limitations of analytics.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "What data analytics is",
+      "content": "The syllabus asks students to **understand the stages of data analytics (descriptive, diagnostic, predictive, and prescriptive) and their applications and implications** (A.3).\n\n**Data analytics** is the process of **examining data to find patterns, draw conclusions and support decisions**. It turns data into information and insight.\n\n**Why organisations use analytics**\n\n- to understand performance (what is happening);\n- to find causes of problems (why it is happening);\n- to anticipate the future (what will happen);\n- to choose the best action (what should be done).\n\n**Analytics maturity.** The four types are often shown as a ladder of increasing **value and complexity**:\n\n1. **Descriptive** – hindsight;\n2. **Diagnostic** – insight into causes;\n3. **Predictive** – foresight;\n4. **Prescriptive** – optimal action.\n\nMoving up the ladder needs better data, more advanced tools (statistics, machine learning, optimisation) and more skilled people, but offers more value. Most organisations use all four types for different decisions.\n\n**Business intelligence (BI)** tools such as dashboards and reports mainly support descriptive and diagnostic analytics, while **advanced analytics** (data mining, machine learning, simulation) supports predictive and prescriptive analytics.\n\n**Example.** A retailer's dashboard shows that sales fell 8% last month (descriptive). Drill-down shows the fall was concentrated in stores where a competitor opened (diagnostic). A model forecasts a further 5% fall next quarter (predictive). An optimisation tool recommends a targeted discount and loyalty offer in those stores (prescriptive).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Descriptive and diagnostic analytics",
+      "content": "**Descriptive analytics – \"What happened?\"**\n\n- Summarises historical data using totals, averages, percentages, trends and charts.\n- Tools: reports, dashboards, KPIs, data visualisation, spreadsheets.\n- Examples: monthly sales reports, budget versus actual statements, website visitor counts, percentage of customers in each satisfaction category.\n\n**Strengths and limits.** Descriptive analytics is cheap and widely understood, but it does not explain causes or look ahead.\n\n**Diagnostic analytics – \"Why did it happen?\"**\n\n- Investigates the **causes** of outcomes and variances.\n- Techniques: **drill-down**, data discovery, **correlation analysis**, root-cause analysis, comparison of segments.\n- Examples: identifying factors behind increased **employee turnover**, analysing production logs to explain **increased machine downtime**, investigating why **delivery times changed** during a season.\n\n**Distinguishing them**\n\n| Question | Type |\n|---|---|\n| How many units were sold in each region last quarter? | Descriptive |\n| Why did sales in the north region fall? | Diagnostic |\n| Which month had the highest returns? | Descriptive |\n| Which factors explain the rise in returns? | Diagnostic |\n\n**A common trap.** **Forecasting** next year's revenue from historical sales is **not** diagnostic; it is **predictive**, because it looks forward rather than explaining the past.\n\n**Autumn 2026 Q1(iii)** (1 mark) asked which task is NOT typical of diagnostic analytics; the answer was forecasting revenue for the next year.",
+      "source_ids": [
+        "R1",
+        "R5"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Predictive and prescriptive analytics",
+      "content": "**Predictive analytics – \"What is likely to happen?\"**\n\n- Uses historical data with **statistical models and machine learning** to forecast outcomes or probabilities.\n- Techniques: regression, time-series forecasting, classification models, decision trees, neural networks.\n- Examples: sales forecasting, predicting customer churn, credit scoring, predicting machine failure, fraud detection scores.\n\n**Prescriptive analytics – \"What should we do?\"**\n\n- Recommends **actions** to achieve the best outcome, often evaluating many options.\n- Techniques: **optimisation**, simulation, decision analysis, rules engines, reinforcement learning.\n- Examples: recommending discount levels, optimal inventory reorder quantities, best delivery routes, staff scheduling, dynamic pricing.\n\n**Distinguishing them**\n\n| Output | Type |\n|---|---|\n| \"Demand next month is expected to be 12,000 units\" | Predictive |\n| \"Order 4,500 units from supplier B next week\" | Prescriptive |\n| \"This customer has a 70% probability of leaving\" | Predictive |\n| \"Offer this customer a 10% loyalty discount\" | Prescriptive |\n\n**Spring 2026 Q1(iii)** (1 mark): a dashboard that reported monthly sales (descriptive) and analysed the decline compared with the prior year (diagnostic) also **recommended increasing discounts to 20%**. The question asked what the **recommendation** reflected: **prescriptive** analytics. Read each MCQ carefully to see which part of a scenario is being asked about.\n\n**Link between the two.** Prescriptive analytics usually builds on a prediction: once demand is forecast, an optimisation model chooses the order quantity that minimises cost. Without reliable predictions, prescriptive recommendations are weak.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "The data analytics cycle",
+      "content": "Analytics projects usually follow a **cycle** (sometimes called the data analytics lifecycle):\n\n1. **Define the problem / business understanding** – agree the question and objectives.\n2. **Data collection** – obtain data from internal and external sources.\n3. **Data cleaning (preparation)** – resolve **inconsistencies**, handle **missing values**, remove **duplicates**, correct **data entry errors**, standardise formats.\n4. **Data exploration** – examine distributions, relationships and outliers using summary statistics and visualisation.\n5. **Data modelling / analysis** – apply statistical, machine learning or optimisation models.\n6. **Interpretation and communication** – explain results through reports, dashboards and data storytelling.\n7. **Implementation and monitoring** – act on insights and monitor whether models stay accurate, feeding back into the cycle.\n\n**Why cleaning matters.** Analysts often spend a large share of project time preparing data. Poor-quality inputs produce misleading outputs (\"garbage in, garbage out\").\n\n**Spring 2026 Q1(vi)** (1 mark): a manager resolving inconsistencies, handling missing values and correcting entry errors before detailed analysis was performing **data cleaning**.\n\n**Example (own).** A bank wants to predict loan defaults. It defines \"default\" as 90 days overdue, collects five years of loan data, cleans duplicate customer records and missing incomes, explores which variables relate to default, builds a classification model, presents results to the credit committee and monitors the model's accuracy each quarter.",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Applications of analytics in business and accounting",
+      "content": "**Finance and accounting**\n\n- variance analysis and drill-down into cost overruns (descriptive, diagnostic);\n- cash flow and revenue forecasting (predictive);\n- working capital optimisation (prescriptive);\n- **audit analytics**: testing whole populations of transactions, identifying unusual journal entries, duplicate payments;\n- fraud detection scoring.\n\n**Marketing and sales**\n\n- customer segmentation and lifetime value;\n- churn prediction and targeted offers;\n- price optimisation and promotion effectiveness.\n\n**Operations and supply chain**\n\n- demand forecasting, inventory optimisation and reorder levels;\n- predictive maintenance of machines from sensor data;\n- route optimisation for deliveries.\n\n**Human resources**\n\n- analysing reasons for staff turnover;\n- forecasting staffing needs.\n\n**Risk management**\n\n- credit scoring, market risk models, monitoring key risk indicators.\n\n**Example.** An audit team analyses all 250,000 journal entries of a client instead of a sample, flagging entries posted on weekends, just below approval limits, or by unusual users. Investigating only flagged entries improves audit quality and efficiency.\n\n**Choosing the type.** The business question determines the type: explaining a past variance needs diagnostic analytics; planning next year's purchases needs predictive and then prescriptive analytics.\n\n**Skills and tools.** Descriptive work can be done in spreadsheets and BI tools such as dashboards. Predictive and prescriptive work usually needs statistical software, programming languages such as Python or R, machine learning platforms and people with data science skills, which affects cost and the time needed to deliver results.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Implications and limitations of data analytics",
+      "content": "**Positive implications**\n\n- **Better, faster decisions** based on evidence rather than intuition.\n- **Efficiency:** identifying waste, bottlenecks and inefficiencies.\n- **Competitive advantage:** responding quickly to market changes and customer needs.\n- **Risk reduction:** earlier detection of fraud, defaults and failures.\n- **Personalisation** of products and services.\n\n**Limitations and risks**\n\n- **Data quality dependence:** analytics does **not guarantee** reliable insights; poor or biased data give misleading results.\n- **Correlation is not causation:** patterns may be coincidental.\n- **Model risk:** models can be wrong, outdated or misapplied.\n- **Bias and fairness:** models trained on biased data can discriminate.\n- **Privacy and ethical concerns** when personal data are analysed.\n- **Cost and skills:** tools, infrastructure and skilled analysts are expensive.\n- **Over-reliance:** managers may stop applying judgment.\n- **Security risks** from concentrating data in analytics platforms.\n\n**Spring 2026 Q1(iv)** (1 mark): the statement that is NOT correct about analytics was that it **guarantees reliable insights regardless of data quality**.\n\n**Managing the limitations**\n\n- strong data governance and cleaning;\n- validation and periodic review of models;\n- human review of significant decisions;\n- privacy-by-design and ethical review;\n- training users to interpret results critically.\n\nThese safeguards connect analytics to data governance (chapter 2) and to IT controls (section C of the syllabus).",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Data analytics",
+      "definition": "Examining data to find patterns, draw conclusions and support decisions."
+    },
+    {
+      "term": "Descriptive analytics",
+      "definition": "Summarises what happened using historical data."
+    },
+    {
+      "term": "Diagnostic analytics",
+      "definition": "Investigates why something happened."
+    },
+    {
+      "term": "Predictive analytics",
+      "definition": "Forecasts what is likely to happen."
+    },
+    {
+      "term": "Prescriptive analytics",
+      "definition": "Recommends what action should be taken."
+    },
+    {
+      "term": "Data cleaning",
+      "definition": "Correcting errors, inconsistencies and missing values before analysis."
+    },
+    {
+      "term": "Drill-down",
+      "definition": "Moving from summary to more detailed data to find causes."
+    },
+    {
+      "term": "Optimisation",
+      "definition": "Technique finding the best decision subject to constraints."
+    },
+    {
+      "term": "Business intelligence",
+      "definition": "Tools such as dashboards and reports for descriptive and diagnostic analysis."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Four types",
+      "content": "Descriptive: what happened? Diagnostic: why? Predictive: what will happen? Prescriptive: what should we do?",
+      "when_to_use": "Classifying analytics."
+    },
+    {
+      "name": "Analytics cycle",
+      "content": "Define → collect → clean → explore → model → communicate → implement/monitor",
+      "when_to_use": "Stages of an analytics project."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify each output: (a) a chart of last year's monthly sales; (b) analysis showing that late deliveries caused most complaints; (c) a forecast that 15% of subscribers will cancel next quarter; (d) a recommendation to offer free delivery to high-risk subscribers.",
+      "solution_steps": [
+        "(a) Summarises what happened: descriptive.",
+        "(b) Explains why complaints increased: diagnostic.",
+        "(c) Estimates a future outcome: predictive.",
+        "(d) Recommends an action: prescriptive."
+      ],
+      "final_answer": "(a) descriptive; (b) diagnostic; (c) predictive; (d) prescriptive.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A cement company wants to reduce kiln breakdowns using sensor data. Describe how it would move through the analytics cycle.",
+      "solution_steps": [
+        "Define the problem: reduce unplanned kiln breakdowns and decide what counts as a breakdown.",
+        "Collect data: sensor readings (temperature, vibration), maintenance logs and production records.",
+        "Clean data: remove faulty sensor readings, fill or flag missing values, align time stamps across systems.",
+        "Explore: chart readings before past breakdowns to spot warning patterns.",
+        "Model: build a predictive model estimating breakdown probability, then a prescriptive rule recommending when to schedule maintenance.",
+        "Communicate and implement: present results to engineers, integrate alerts into the maintenance system, and monitor model accuracy over time."
+      ],
+      "final_answer": "Follow define, collect, clean, explore, model and communicate/monitor stages.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A lender's new credit model, trained on ten years of approvals, rejects more applicants from rural areas. Management wants to approve all decisions automatically. Discuss the implications and recommend safeguards.",
+      "solution_steps": [
+        "The model may have learned historical bias: past decisions may have under-served rural applicants, so the training data are not neutral.",
+        "Correlation may not mean causation: location may be standing in for factors such as income documentation rather than true risk.",
+        "Automating all decisions creates over-reliance and removes human judgment for borderline cases.",
+        "There are ethical and reputational implications of unfair treatment, and possible regulatory concerns.",
+        "Safeguards: test the model for bias across groups, review the features used, keep human review for rejections or borderline scores, monitor outcomes regularly, and explain decisions to applicants where possible."
+      ],
+      "final_answer": "Risk of biased, over-relied-on decisions; use bias testing, human review, monitoring and transparency.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Calling forecasting 'diagnostic'.",
+      "correct_way": "Forecasting is predictive."
+    },
+    {
+      "mistake": "Classifying a recommendation as predictive.",
+      "correct_way": "Recommendations are prescriptive."
+    },
+    {
+      "mistake": "Answering about the whole scenario instead of the part asked.",
+      "correct_way": "Identify which element the question refers to."
+    },
+    {
+      "mistake": "Saying analytics guarantees reliable results.",
+      "correct_way": "Results depend on data quality and models."
+    },
+    {
+      "mistake": "Skipping data cleaning when describing the cycle.",
+      "correct_way": "Cleaning is a distinct, essential stage."
+    },
+    {
+      "mistake": "Listing only benefits when asked for implications.",
+      "correct_way": "Include limitations such as bias, privacy and cost."
+    }
+  ],
+  "exam_tips": [
+    "Match each type to its question: what, why, what will, what should.",
+    "Underline the specific output the MCQ asks about.",
+    "Give practical business examples for each type.",
+    "Balance benefits and limitations when discussing implications."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Analysing why machine downtime increased is:",
+      "options": [
+        "Descriptive analytics",
+        "Diagnostic analytics",
+        "Predictive analytics",
+        "Prescriptive analytics"
+      ],
+      "answer": 1,
+      "explanation": "Explaining causes.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Recommending the best reorder quantity is:",
+      "options": [
+        "Prescriptive analytics",
+        "Descriptive analytics",
+        "Diagnostic analytics",
+        "Exploratory analysis"
+      ],
+      "answer": 0,
+      "explanation": "Recommends action.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A report of last month's sales by region is:",
+      "options": [
+        "Predictive",
+        "Prescriptive",
+        "Descriptive",
+        "Diagnostic"
+      ],
+      "answer": 2,
+      "explanation": "What happened.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Handling missing values and correcting entry errors is:",
+      "options": [
+        "Data collection",
+        "Data modelling",
+        "Data exploration",
+        "Data cleaning"
+      ],
+      "answer": 3,
+      "explanation": "Cleaning stage.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Estimating each customer's probability of leaving is:",
+      "options": [
+        "Diagnostic",
+        "Predictive",
+        "Descriptive",
+        "Prescriptive"
+      ],
+      "answer": 1,
+      "explanation": "Forecasts an outcome.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Which is NOT a diagnostic analytics task?",
+      "options": [
+        "Forecasting next year's revenue",
+        "Finding causes of staff turnover",
+        "Explaining a cost variance",
+        "Root-cause analysis of returns"
+      ],
+      "answer": 0,
+      "explanation": "Forecasting is predictive.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Which statement about data analytics is NOT correct?",
+      "options": [
+        "It supports informed decisions",
+        "It identifies inefficiencies",
+        "It guarantees reliable insights",
+        "It aids quick responses"
+      ],
+      "answer": 2,
+      "explanation": "Quality of data limits reliability.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Examining distributions and outliers before modelling is:",
+      "options": [
+        "Data collection",
+        "Implementation",
+        "Data cleaning",
+        "Data exploration"
+      ],
+      "answer": 3,
+      "explanation": "Exploration.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Dashboards and KPI reports mainly support:",
+      "options": [
+        "Prescriptive analytics only",
+        "Descriptive and diagnostic analytics",
+        "Predictive analytics only",
+        "Optimisation only"
+      ],
+      "answer": 1,
+      "explanation": "BI tools.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A dashboard reports sales, explains a fall and recommends a 20% discount. The recommendation is:",
+      "options": [
+        "Prescriptive",
+        "Descriptive",
+        "Diagnostic",
+        "Predictive"
+      ],
+      "answer": 0,
+      "explanation": "Recommendation = prescriptive.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A pattern between ice cream sales and sunburn cases illustrates the risk that:",
+      "options": [
+        "Data are unstructured",
+        "Models are prescriptive",
+        "Correlation is not causation",
+        "Data are encrypted"
+      ],
+      "answer": 2,
+      "explanation": "A third factor (hot weather) drives both.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Testing all journal entries for unusual posting times is an example of:",
+      "options": [
+        "Prescriptive pricing",
+        "Predictive maintenance",
+        "Route optimisation",
+        "Audit analytics"
+      ],
+      "answer": 3,
+      "explanation": "Audit analytics.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain the four stages of data analytics, giving one business example of each.",
+      "model_answer": "1. **Descriptive:** summarises what happened, e.g. a monthly sales report.\n2. **Diagnostic:** explains why it happened, e.g. drill-down showing a regional sales fall was due to stock-outs.\n3. **Predictive:** forecasts what is likely to happen, e.g. predicting customer churn.\n4. **Prescriptive:** recommends what to do, e.g. optimal discount or reorder quantity.",
+      "marking_points": [
+        {
+          "point": "Descriptive",
+          "marks": 1
+        },
+        {
+          "point": "Diagnostic",
+          "marks": 1
+        },
+        {
+          "point": "Predictive",
+          "marks": 1
+        },
+        {
+          "point": "Prescriptive",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Describe the stages of the data analytics cycle.",
+      "model_answer": "1. **Define the problem** and objectives with business users.\n2. **Collect data** from relevant internal and external sources.\n3. **Clean data**: resolve inconsistencies, missing values, duplicates and entry errors.\n4. **Explore and model**: examine patterns, then apply statistical, machine learning or optimisation models.\n5. **Communicate, implement and monitor**: present insights, act on them and monitor results, feeding back into the cycle.",
+      "marking_points": [
+        {
+          "point": "Define",
+          "marks": 1
+        },
+        {
+          "point": "Collect",
+          "marks": 1
+        },
+        {
+          "point": "Clean",
+          "marks": 1
+        },
+        {
+          "point": "Explore/model",
+          "marks": 1
+        },
+        {
+          "point": "Communicate/monitor",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Discuss three benefits and three limitations of using data analytics for decision-making.",
+      "model_answer": "1. **Better decisions:** evidence-based insight rather than intuition.\n2. **Efficiency:** identifying waste, bottlenecks and inefficiencies.\n3. **Competitive advantage:** responding quickly to market and customer changes.\n4. **Data quality dependence:** poor or biased data produce misleading insights.\n5. **Bias and ethics:** models may discriminate or intrude on privacy.\n6. **Cost and over-reliance:** tools and skills are expensive, and managers may stop applying judgment.",
+      "marking_points": [
+        {
+          "point": "Benefit 1",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 2",
+          "marks": 1
+        },
+        {
+          "point": "Benefit 3",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 1",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 2",
+          "marks": 1
+        },
+        {
+          "point": "Limitation 3",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What are the four types of data analytics?",
+    "How do I tell diagnostic from predictive analytics?",
+    "Is a forecast predictive or prescriptive?",
+    "What happens in the data cleaning stage?",
+    "What tools are used for each type of analytics?",
+    "How do accountants use data analytics?",
+    "Does analytics always give reliable answers?",
+    "What are the main risks of relying on analytics?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: task that is NOT typical of diagnostic analytics (forecasting)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: recommendation in a dashboard reflects prescriptive analytics",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iv)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statement about implications of data analytics that is NOT correct",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: stage of the data analytics cycle (data cleaning)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 3 Data, Systems and Risks, pages 12-14",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF 3 Data, Systems and Risks – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-3/2026/CAF-3-DSR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF 3 Data, Systems and Risks – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-3/2026/CAF-3-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "The seven-stage analytics cycle is a common generalisation; ICAP's study text may use a different number or naming of stages.",
+    "Explanations are written in my own words from general knowledge of the subject. ICAP's CAF 3 study text, model paper, suggested answers and marking plans are behind the student login and were not opened. The syllabus says that the frameworks and regulations listed (COBIT, ISO 27005, ISO 27001/27002, the SBP Enterprise Technology Governance and Risk Management Framework, SECP cyber security guidelines, PECA 2016, the national cyber security policy and the Electronic Transactions Ordinance 2002) are examined only to the extent of the study text, so ICAP's coverage and wording of them could not be compared.",
+    "CAF 3 Data, Systems and Risks is a new subject under Education Scheme 2025; the Spring 2026 examiners' comments call it the inaugural session. There is no previous-scheme CAF paper for this subject, so past-paper references are limited to Spring and Autumn 2026.",
+    "Answers given for 2026 MCQs are my own judgment: ICAP publishes examiners' comments but its MCQ answer keys and suggested answers were not available, and the comments rarely state MCQ answers.",
+    "The 2026 papers and examiners' comments were opened by direct file URL on 20 December 2026. No Act, tax year or accounting standard is applied in this chapter."
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T21",
+  "order": 21,
+  "section": "D",
+  "title": "Sales tax: time of supply, payment, input tax, apportionment and refunds",
+  "standards": [
+    "Syllabus D.a.2",
+    "Syllabus D.a.3"
+  ],
+  "est_hours": 8,
+  "learning_outcomes": [
+    "D.a.2 (P2/T2): Discuss the time and manner of sales tax liability and its payment",
+    "D.a.3 (P2/T2): Calculate apportionment of input tax and carry forward / refund thereof"
+  ],
+  "summary": "This chapter covers the time of supply, tax periods and payment, the determination of liability, conditions for input tax, inadmissible input under section 8 and section 73, the 90% restriction under section 8B, apportionment of residual input tax, and refunds and carry forward under section 10.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Time of supply: section 2(44)",
+      "content": "The **time of supply** decides the **tax period** in which output tax is accounted for and which **rate** applies (section 5).\n\n**Section 2(44)** defines it as:\n\n- **(a) goods (other than hire purchase):** the time the goods are **delivered or made available** to the recipient, **or** the time **any payment is received** by the supplier, **whichever is earlier** (the payment limb was added by the Finance Act 2024);\n- **(b) hire purchase:** the time the **agreement is entered into**;\n- **(c) services:** the time services are rendered or provided.\n\n**Part payments.** Where part payment is received for a supply in a tax period, it is accounted for in the return of that period; part payments for exempt supplies are also recorded in that period.\n\n**Consequences**\n\n- **Advances** received before delivery are taxable when received.\n- Goods made available (for example placed at the buyer's disposal) are supplied even if not collected.\n\n**Examiners' points**\n\n- Autumn 2026: time of supply for a wholesaler – June advance taxed in June, July receipts and outstanding amounts on delivery.\n- Spring 2026: an **advance** was taxable when received.\n- Old Spring 2025: goods made available to the buyer gave the time of supply.\n- Old Spring 2023 Q6(a) asked for reasons for the time of supply in given cases.\n\n**Example.** On 25 June 2026 a buyer pays an advance of Rs. 1,180,000 (including tax); goods are delivered on 10 July 2026. Time of supply is **25 June 2026**; output tax of Rs. 1,180,000 × 18/118 = **Rs. 180,000** is declared in the June 2026 return.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R17",
+        "R5"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Payment of tax and tax periods",
+      "content": "**Tax period.** Normally a **calendar month**, unless the Board specifies another period for particular persons.\n\n**Section 6 – time and manner of payment**\n\n- Tax on **imports** is charged and paid as if it were a duty of customs, at the time of import (with the goods declaration).\n- Tax on **domestic supplies** is paid by the registered person at the time of filing the **return** for the tax period, through the prescribed banks or electronic means.\n- The Board may require payment by different dates or methods for particular classes of persons (for example through electricity bills for small retailers, or withholding by specified buyers).\n\n**Return and payment dates.** Under the Sales Tax Rules, payment and filing generally follow the month end by specified days (payment by the 15th and the return by the 18th of the following month, as generally prescribed). Use the dates given in the question.\n\n**Late payment.** Tax not paid on time attracts **default surcharge** and penalty. Old Spring 2021 examiners noted short-paid tax must be paid with default surcharge.\n\n**Section 7 – determination of liability**\n\n> Tax payable = output tax for the period − admissible input tax (paid or payable) for the period ± other adjustments (debit and credit notes, s9)\n\n**Example.** July 2026: output tax Rs. 2,400,000; admissible input tax Rs. 1,600,000. Tax payable = **Rs. 800,000**, to be paid with the July return in August 2026.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R4"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Input tax: conditions under section 7",
+      "content": "**Section 7(1)** lets a registered person deduct **input tax** paid or payable on taxable purchases and imports used for taxable supplies, subject to sections 8, 8B and 73.\n\n**Documentary conditions (section 7(2))**\n\n- for domestic purchases: a **tax invoice** in the buyer's name bearing the buyer's **registration number** (for electricity or gas, a bill bearing the registration number and the address of the connection);\n- for imports: a **bill of entry or goods declaration** in the buyer's name showing the registration number, with tax paid;\n- from a notified date, the supplier must have **declared** the supply and **paid** the tax in its return.\n\n**Timing.** Input tax is normally claimed in the period of the invoice; if not claimed, it may be claimed in the return for **any of the six succeeding tax periods** (proviso to section 7(1)).\n\n**Examiners' points**\n\n- Spring 2026: input under-claimed in **October 2025** could be claimed later within the six-period limit.\n- Autumn 2026: input on the **July electricity bill** was claimable because the bill was received in July.\n- Old Autumn 2025: unclaimed March invoices claimable within six periods.\n\n**Example.** An invoice dated 10 January 2026 for input tax Rs. 90,000 was missed. It can be claimed in any return from February 2026 to July 2026 (six succeeding periods). In August 2026 it would be too late.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R17",
+        "R15"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Inadmissible input tax: section 8 and section 73",
+      "content": "**Section 8(1)** disallows input tax on:\n\n- goods or services used for **non-taxable purposes** or not related to taxable supplies;\n- goods or services notified by the Federal Government;\n- goods on which the **supplier has not deposited** the tax;\n- purchases flagged by **CREST** discrepancies or not verifiable in the supply chain;\n- **fake invoices**;\n- purchases where the person fails to provide information required under section 26(5);\n- goods and services for **personal or non-business** consumption;\n- **building materials** attached to immovable property (paint, fittings, pipes, cables), except for resale or direct use in production;\n- **vehicles** (Chapter 87), their parts, **electrical and gas appliances, furniture, furnishings, office equipment** (except electronic cash registers), unless acquired for resale;\n- services barred under provincial law;\n- **agricultural machinery** taxed at 7% under the Eighth Schedule;\n- supplies not declared by the supplier;\n- inputs attributable to supplies to **unregistered distributors** whose invoices lack NIC/NTN, pro rata.\n\n**Section 73.** Payments for transactions exceeding **Rs. 50,000 in aggregate to a single supplier in a tax period** (excluding utility bills) must be made through the **banking channel from the buyer's business account**. Otherwise, input tax is not allowed. Online transfers and credit cards are accepted if verifiable.\n\n**Examiners' points**\n\n- Autumn 2026: no input on payments made from an **accountant's personal account** or by **cash deposit**, and none on purchases from a **cottage industry** (no tax invoice).\n- Old Spring 2025: CREST discrepancy, suspended supplier and building materials – inadmissible.\n- Spring 2026: office equipment input inadmissible.\n\n**Reversal after 180 days.** Where the buyer does not pay the supplier within **180 days** of the invoice, the input tax claimed must be reversed (Spring 2026 and old Autumn 2024 examiners).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R17",
+        "R11"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Restriction of input tax: section 8B",
+      "content": "**Section 8B(1)** provides that a registered person **cannot adjust input tax exceeding 90% of the output tax** for a tax period.\n\n**Exceptions and features**\n\n- The restriction **does not apply** to input tax on **fixed assets or capital goods**.\n- The Board may **exclude** persons or classes of persons from the restriction (for example certain sectors or zero-rated suppliers).\n- Input tax disallowed under section 8B is **carried forward** to the next tax period (proviso to section 10(1)) and treated as input tax of that period, subject to the same restriction.\n- A refund of the carried-forward excess may be allowed at year end under conditions specified by the Board.\n\n**Old Spring 2024 Q7** applied this: input limited to the **lower of total input and 90% of output**, with machine input (capital goods) excluded from the restriction.\n\n**Method**\n\n1. Separate input on capital goods.\n2. Compute other admissible input.\n3. Allowable = lower of other input and 90% × output tax.\n4. Add capital goods input.\n5. Carry forward any restricted amount.\n\n**Example.** Output tax Rs. 1,000,000; input on raw materials Rs. 980,000; input on new machinery Rs. 200,000.\n\n- Restricted input = lower of Rs. 980,000 and 90% × Rs. 1,000,000 = Rs. 900,000.\n- Add capital goods input Rs. 200,000 → total input Rs. 1,100,000.\n- Net position = Rs. 1,000,000 − Rs. 1,100,000 = **(Rs. 100,000)** excess carried forward, plus **Rs. 80,000** restricted input carried forward.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Apportionment of input tax: section 8(2)",
+      "content": "**Section 8(2)** states that a registered person dealing in **taxable and non-taxable (exempt) supplies** can reclaim only the proportion of input tax **attributable to taxable supplies**, in the manner specified by the Board (Sales Tax Rules).\n\n**Method under the Rules**\n\n1. Input tax **wholly attributable** to taxable supplies (including zero-rated) – claim in full.\n2. Input tax **wholly attributable** to exempt supplies – disallow.\n3. **Residual input tax** (common inputs such as electricity, packing used for both) – apportion:\n\n> Residual input admissible = residual input × (value of taxable supplies, including zero-rated) ÷ (value of taxable + exempt supplies)\n\n4. Apportionment is done provisionally each period and **adjusted at year end** on annual figures (old Spring 2020 examiners noted the provisional/final requirement).\n\n**Autumn 2026 points.** Examiners expected inputs wholly for exempt and wholly for zero-rated supplies to be **excluded from the residual pool**, with zero-rated input claimed in full and refundable separately.\n\n**Example.** August 2026 supplies: taxable Rs. 6,000,000; zero-rated Rs. 2,000,000; exempt Rs. 2,000,000. Inputs: wholly taxable Rs. 500,000; wholly zero-rated Rs. 200,000; wholly exempt Rs. 150,000; residual Rs. 300,000.\n\n- Residual ratio = (Rs. 6,000,000 + Rs. 2,000,000) ÷ Rs. 10,000,000 = 80%.\n- Residual admissible = 80% × Rs. 300,000 = Rs. 240,000.\n- Total admissible = Rs. 500,000 + Rs. 200,000 + Rs. 240,000 = **Rs. 940,000**; Rs. 150,000 + Rs. 60,000 disallowed.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R17",
+        "R3"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Refunds and carry forward: section 10",
+      "content": "**Section 10(1)** – where input tax paid on purchases in a tax period **exceeds output tax** because of **zero-rated local supplies or exports**, the excess is **refunded** within **45 days** of filing the refund claim, in the manner and subject to conditions specified by the Board.\n\n**Excess input from other causes** (not zero rating) is **carried forward** to the next tax period, together with input restricted by section 8B, and treated as input of that period. The Board may allow refunds in specified circumstances.\n\n**Refund procedure (generally)**\n\n- claim filed electronically with the return and supporting documents;\n- verification through the FBR's system (supplier compliance, invoice validity);\n- payment to the registered person's bank account.\n\n**Autumn 2026.** Examiners expected the **refundable input for exports** to be computed separately from carried-forward input.\n\n**Comprehensive example (September 2026).** Output tax on local taxable supplies Rs. 700,000; exports Rs. 4,000,000 (0%). Admissible input: attributable to exports Rs. 600,000; attributable to local supplies Rs. 500,000.\n\n- Local position: Rs. 700,000 − Rs. 500,000 = Rs. 200,000 payable before using export input.\n- Export input Rs. 600,000 is first adjusted against the payable amount (as the return format generally requires), leaving Rs. 400,000 refundable under section 10.\n- Net: tax payable nil; refund claim **Rs. 400,000**.\n\n**Exam tip.** Present: output tax, input (by category), restriction, apportionment, net payable or refundable, and amounts carried forward.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R17"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Time of supply",
+      "definition": "For goods, earlier of delivery/availability and receipt of payment (s2(44))."
+    },
+    {
+      "term": "Tax period",
+      "definition": "Usually a calendar month for which a return is filed."
+    },
+    {
+      "term": "Input tax",
+      "definition": "Sales tax paid on purchases and imports, deductible subject to conditions."
+    },
+    {
+      "term": "Residual input tax",
+      "definition": "Input tax on common inputs used for both taxable and exempt supplies."
+    },
+    {
+      "term": "Apportionment",
+      "definition": "Allocation of residual input tax by ratio of taxable to total supplies."
+    },
+    {
+      "term": "90% restriction",
+      "definition": "Limit on input adjustment to 90% of output tax, excluding capital goods (s8B)."
+    },
+    {
+      "term": "Refund",
+      "definition": "Repayment of excess input attributable to zero-rated supplies or exports (s10)."
+    },
+    {
+      "term": "CREST",
+      "definition": "FBR system that matches invoices across the supply chain."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Tax payable",
+      "content": "Output tax − admissible input tax ± debit/credit note adjustments",
+      "when_to_use": "Every return computation."
+    },
+    {
+      "name": "Residual apportionment",
+      "content": "Residual input × taxable (incl. zero-rated) supplies ÷ total supplies",
+      "when_to_use": "Mixed supplies."
+    },
+    {
+      "name": "90% restriction",
+      "content": "Admissible non-capital input = lower of input and 90% of output; add capital goods input",
+      "when_to_use": "s8B."
+    },
+    {
+      "name": "Tax in tax-inclusive amount",
+      "content": "Amount × 18/118",
+      "when_to_use": "Advances and inclusive prices."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Determine the tax period: (a) goods delivered 28 July, invoice 2 August, payment 15 August; (b) advance received 20 June, delivery 5 July; (c) hire purchase agreement signed 30 September, delivery 3 October.",
+      "solution_steps": [
+        "(a) Earlier of delivery (28 July) and payment (15 August) = 28 July → July period.",
+        "(b) Payment (20 June) earlier than delivery → June period.",
+        "(c) Hire purchase: date of agreement 30 September → September period."
+      ],
+      "final_answer": "(a) July; (b) June; (c) September.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A registered manufacturer's October inputs: raw materials Rs. 800,000 (paid by bank); office furniture Rs. 60,000; delivery van Rs. 150,000; purchases from a supplier who has not deposited tax Rs. 40,000; paint for factory building Rs. 25,000; raw materials paid in cash to one supplier totalling Rs. 300,000 value with tax Rs. 54,000. Compute admissible input.",
+      "solution_steps": [
+        "Raw materials by bank: admissible Rs. 800,000.",
+        "Furniture and van (Chapter 87): inadmissible.",
+        "Supplier not depositing tax: inadmissible.",
+        "Paint for building: building material – inadmissible.",
+        "Cash payment above Rs. 50,000 to a single supplier: s73 – inadmissible Rs. 54,000.",
+        "Admissible input = Rs. 800,000."
+      ],
+      "final_answer": "Admissible input Rs. 800,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "November supplies: taxable Rs. 9,000,000; exempt Rs. 3,000,000. Inputs: wholly taxable Rs. 1,000,000; wholly exempt Rs. 200,000; residual Rs. 400,000. Output tax Rs. 1,620,000. Compute admissible input and tax payable, applying s8B.",
+      "solution_steps": [
+        "Residual ratio = Rs. 9,000,000 ÷ Rs. 12,000,000 = 75%; residual admissible = 75% × Rs. 400,000 = Rs. 300,000.",
+        "Total admissible before s8B = Rs. 1,000,000 + Rs. 300,000 = Rs. 1,300,000.",
+        "90% × output Rs. 1,620,000 = Rs. 1,458,000; input is lower, so no restriction.",
+        "Tax payable = Rs. 1,620,000 − Rs. 1,300,000 = Rs. 320,000.",
+        "Inadmissible: exempt Rs. 200,000 + residual Rs. 100,000 = Rs. 300,000."
+      ],
+      "final_answer": "Admissible input Rs. 1,300,000; tax payable Rs. 320,000.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Taxing advances only on delivery.",
+      "correct_way": "The earlier of payment and delivery is the time of supply."
+    },
+    {
+      "mistake": "Claiming input on vehicles, furniture or office equipment.",
+      "correct_way": "These are inadmissible unless acquired for resale."
+    },
+    {
+      "mistake": "Allowing input where payment exceeded Rs. 50,000 in cash or from a non-business account.",
+      "correct_way": "Section 73 requires banking channel from the business account."
+    },
+    {
+      "mistake": "Applying the 90% cap to capital goods input.",
+      "correct_way": "Capital goods are excluded from s8B."
+    },
+    {
+      "mistake": "Including wholly exempt or wholly zero-rated input in the residual pool.",
+      "correct_way": "Treat them separately; apportion only common input."
+    },
+    {
+      "mistake": "Forgetting the 180-day reversal.",
+      "correct_way": "Reverse input if the supplier is not paid within 180 days."
+    }
+  ],
+  "exam_tips": [
+    "Lay out input tax in categories: admissible, inadmissible (with reason), residual.",
+    "Compute the apportionment ratio clearly with values.",
+    "Check s73 for every purchase paid other than by business bank account.",
+    "Separate refundable export input from carried-forward input."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "For goods, time of supply is the earlier of delivery and:",
+      "options": [
+        "Receipt of payment",
+        "Issue of invoice",
+        "Filing of return",
+        "End of month"
+      ],
+      "answer": 0,
+      "explanation": "s2(44)(a).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Input tax on a car bought for office use is:",
+      "options": [
+        "Admissible",
+        "Inadmissible",
+        "Admissible at 50%",
+        "Refundable"
+      ],
+      "answer": 1,
+      "explanation": "s8(1)(i).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Input tax adjustment is generally limited to what share of output tax?",
+      "options": [
+        "80%",
+        "100%",
+        "90%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "s8B.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Excess input due to exports is refunded within:",
+      "options": [
+        "30 days",
+        "60 days",
+        "90 days",
+        "45 days of claim"
+      ],
+      "answer": 3,
+      "explanation": "s10.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "An input invoice missed in January may be claimed until the return for:",
+      "options": [
+        "July",
+        "March",
+        "December",
+        "June"
+      ],
+      "answer": 0,
+      "explanation": "Six succeeding periods.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Payment above Rs. 50,000 to one supplier from the accountant's personal account means input is:",
+      "options": [
+        "Admissible",
+        "Inadmissible under s73",
+        "Admissible at 90%",
+        "Refundable"
+      ],
+      "answer": 1,
+      "explanation": "Business account needed.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Taxable Rs. 6m, exempt Rs. 4m, residual input Rs. 500,000. Admissible residual is:",
+      "options": [
+        "Rs. 200,000",
+        "Rs. 500,000",
+        "Rs. 300,000",
+        "Rs. 450,000"
+      ],
+      "answer": 2,
+      "explanation": "60%.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "The 90% restriction does not apply to input on:",
+      "options": [
+        "Raw materials",
+        "Packing materials",
+        "Electricity",
+        "Capital goods"
+      ],
+      "answer": 3,
+      "explanation": "s8B proviso.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "An advance of Rs. 590,000 including tax gives output tax of:",
+      "options": [
+        "Rs. 90,000",
+        "Rs. 106,200",
+        "Rs. 59,000",
+        "Rs. 118,000"
+      ],
+      "answer": 0,
+      "explanation": "× 18/118.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Input claimed on an invoice unpaid after 180 days must be:",
+      "options": [
+        "Kept",
+        "Reversed",
+        "Doubled",
+        "Refunded"
+      ],
+      "answer": 1,
+      "explanation": "Reversal rule.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Excess input not caused by zero rating is:",
+      "options": [
+        "Refunded within 45 days",
+        "Lost",
+        "Carried forward",
+        "Paid in cash"
+      ],
+      "answer": 2,
+      "explanation": "s10 proviso.",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Output Rs. 500,000; non-capital input Rs. 480,000; capital input Rs. 100,000. Input adjusted is:",
+      "options": [
+        "Rs. 580,000",
+        "Rs. 480,000",
+        "Rs. 450,000",
+        "Rs. 550,000"
+      ],
+      "answer": 3,
+      "explanation": "Rs. 450,000 + Rs. 100,000.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain the time of supply under the Sales Tax Act.",
+      "model_answer": "1. Goods (not hire purchase): when delivered or made available, or when payment is received, whichever is earlier.\n2. Hire purchase: when the agreement is entered into.\n3. Services: when rendered or provided.\n4. Part payments are accounted for in the return of the period received.",
+      "marking_points": [
+        {
+          "point": "Goods",
+          "marks": 1
+        },
+        {
+          "point": "Hire purchase",
+          "marks": 1
+        },
+        {
+          "point": "Services",
+          "marks": 1
+        },
+        {
+          "point": "Part payments",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "List five categories of input tax that are not admissible under section 8.",
+      "model_answer": "1. Goods or services used for non-taxable purposes or personal consumption.\n2. Fake invoices or purchases with CREST discrepancies.\n3. Tax not deposited by the supplier.\n4. Building materials for immovable property (unless for resale/production).\n5. Vehicles, furniture, appliances and office equipment (unless for resale).",
+      "marking_points": [
+        {
+          "point": "Non-taxable/personal",
+          "marks": 1
+        },
+        {
+          "point": "Fake/CREST",
+          "marks": 1
+        },
+        {
+          "point": "Not deposited",
+          "marks": 1
+        },
+        {
+          "point": "Building materials",
+          "marks": 1
+        },
+        {
+          "point": "Vehicles etc.",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "December supplies: taxable Rs. 8,000,000; zero-rated Rs. 4,000,000; exempt Rs. 4,000,000. Inputs: wholly taxable Rs. 700,000; wholly zero-rated Rs. 500,000; wholly exempt Rs. 300,000; residual Rs. 800,000. Output tax Rs. 1,440,000. Compute admissible input and net position.",
+      "model_answer": "1. Residual ratio = (Rs. 8,000,000 + Rs. 4,000,000) ÷ Rs. 16,000,000 = **75%**.\n2. Residual admissible = 75% × Rs. 800,000 = **Rs. 600,000**.\n3. Admissible input = Rs. 700,000 + Rs. 500,000 + Rs. 600,000 = **Rs. 1,800,000**.\n4. Inadmissible = Rs. 300,000 + Rs. 200,000 = **Rs. 500,000**.\n5. Net = Rs. 1,440,000 − Rs. 1,800,000 = **(Rs. 360,000)** excess.\n6. Excess attributable to zero-rated supplies is refundable (up to Rs. 500,000 of zero-rated input); here Rs. 360,000 refund claim.",
+      "marking_points": [
+        {
+          "point": "Ratio",
+          "marks": 1
+        },
+        {
+          "point": "Residual",
+          "marks": 1
+        },
+        {
+          "point": "Admissible",
+          "marks": 1
+        },
+        {
+          "point": "Inadmissible",
+          "marks": 1
+        },
+        {
+          "point": "Net",
+          "marks": 1
+        },
+        {
+          "point": "Refund",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Is tax charged on an advance if the order is later cancelled?",
+    "Can I claim input on a mobile phone for business use?",
+    "How is the apportionment adjusted at year end?",
+    "Does the 90% rule apply to exporters?",
+    "What if my supplier files his return late?",
+    "Can input on electricity be claimed if the bill is in the landlord's name?",
+    "Is input on staff canteen food admissible?",
+    "How long does a refund take in practice?",
+    "What happens to input on goods destroyed in a fire?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Payments via accountant's account and cash deposit (s73), apportionment, cottage industry purchases, electricity bill timing, advance after exemption withdrawn, export refunds (Q8 pass rate 43%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 17,
+      "what_was_tested": "Office equipment input, 180-day reversal, unclaimed October input, apportionment, advance taxable (Q8 pass rate 49%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6",
+      "marks": 17,
+      "what_was_tested": "AJK purchases, cottage industry input, unclaimed March invoices, advance and personal use (Q6 pass rate 67%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6",
+      "marks": 15,
+      "what_was_tested": "CREST discrepancy, suspended supplier, building materials, time of supply (Q6 pass rate 73%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7(a)",
+      "marks": 6,
+      "what_was_tested": "Input tax entitlement depending on buyer status (Q7 pass rate 5%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6",
+      "marks": 20,
+      "what_was_tested": "ST return: exempt input, 180-day reversal (Q6 pass rate 42%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q7",
+      "marks": 16,
+      "what_was_tested": "Apportionment for three registered persons; input limited to 90% excluding machine (Q7 pass rate 70%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q6(a)",
+      "marks": null,
+      "what_was_tested": "Reasons for time of supply (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q7(a)(i)",
+      "marks": null,
+      "what_was_tested": "Short-paid tax with default surcharge (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q7(b)(iii)",
+      "marks": null,
+      "what_was_tested": "Residual input apportionment provisional and final (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Sales Tax Act, 1990 - amended up to 30 June 2026 (includes Finance Act 2026)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2023/CAF-2-TAX-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Payment and return due dates (15th and 18th) are from the Sales Tax Rules, which were not opened; use dates given in the paper.",
+    "The 180-day reversal rule is stated from examiners' comments; its statutory location (s73(4)) was not re-read.",
+    "The order of adjusting export input against local liability in S7 follows the general return format and was not checked against the Rules.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

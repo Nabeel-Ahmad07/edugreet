@@ -1,0 +1,772 @@
+{
+  "course_code": "CAF-04",
+  "topic_id": "CAF-04-T14",
+  "order": 14,
+  "section": "C",
+  "title": "Promissory notes, bills of exchange and cheques",
+  "standards": [
+    "Negotiable Instruments Act, 1881: sections 1 to 9, 13 and 14"
+  ],
+  "est_hours": 3,
+  "learning_outcomes": [
+    "C.4 (P1/T1): Explain fundamental concepts of the promissory note, bill of exchange and cheque"
+  ],
+  "summary": "This chapter covers sections 1 to 9, 13 and 14 of the Negotiable Instruments Act, 1881: the promissory note, bill of exchange and cheque and their essential elements, the parties to instruments, holder and holder in due course, the meaning of negotiable instrument and negotiation.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Scope of the Act and the three instruments",
+      "content": "The syllabus asks students to **explain fundamental concepts of the promissory note, bill of exchange and cheque** (C.4), using sections 1 to 9, 13 and 14 of the Negotiable Instruments Act, 1881.\n\n**Section 1** gives the short title and saves local usages relating to **hundis** (instruments in an oriental language), and section 1A deals with application. Section 3 is the interpretation section.\n\nThe Act regulates three written instruments:\n\n| Instrument | Core idea | Parties |\n|---|---|---|\n| **Promissory note** (section 4) | A **promise** to pay | Maker and payee |\n| **Bill of exchange** (section 5) | An **order** to pay | Drawer, drawee and payee |\n| **Cheque** (section 6) | A bill drawn on a **banker**, payable **on demand** | Drawer, drawee bank and payee |\n\nEach is a **negotiable instrument** if payable **to order or to bearer** (section 13), so it can pass from hand to hand by negotiation (section 14), and a **holder in due course** can obtain a good title (section 9).\n\n**Why it matters in business.** Traders use these instruments to defer payment (a bill payable 90 days after sight), to borrow (a promissory note) and to settle accounts (a cheque). Examiners test whether students can identify the instrument from a set of facts and say whether it is valid.\n\n**Autumn 2023 Q10** (10 marks, 50% pass for Q10) asked students to identify the type and validity of instruments and to distinguish a promissory note from a bill.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Promissory note (section 4)",
+      "content": "**Section 4.** A promissory note is an **instrument in writing** (not a bank-note or currency-note) containing an **unconditional undertaking**, **signed by the maker**, to pay **on demand or at a fixed or determinable future time** a **certain sum of money only** to, or to the order of, a **certain person**, or to the bearer.\n\n**Essential elements**\n\n1. In **writing**.\n2. An express **promise** or undertaking to pay; a mere acknowledgement of debt is not enough.\n3. The promise is **unconditional**.\n4. **Signed** by the maker.\n5. Payable **on demand** or at a fixed or determinable future time.\n6. A **certain sum** of **money only** (not goods or services).\n7. A **certain payee** (or bearer).\n\n**Applying the rules (own examples)**\n\n- \"I promise to pay Sara or order Rs. 250,000 on 30 June 2027\" – valid.\n- \"Sara, I owe you Rs. 250,000\" – an acknowledgement (IOU), not a promise: **not** a promissory note.\n- \"I promise to pay Sara Rs. 250,000 if my shop makes a profit\" – conditional: not valid.\n- \"I promise to pay Sara Rs. 250,000 and deliver my motorbike\" – not money only: not valid.\n\nThe statutory illustrations to section 4 make the same points.\n\n**Autumn 2025 Q10(c)** (4 marks, 19% pass for Q10) tested a promissory note: whether it was payable to order or bearer and whether it was an inland instrument.",
+      "source_ids": [
+        "R2",
+        "R17"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Bill of exchange (section 5)",
+      "content": "**Section 5.** A bill of exchange is an **instrument in writing** containing an **unconditional order**, **signed by the maker**, **directing a certain person to pay** on demand or at a fixed or determinable future time a certain sum of money only to, or to the order of, a certain person or to the bearer.\n\n**Explanations in section 5** (which also apply to section 4):\n\n- Payment on the lapse of a period after an event **certain to happen** (for example a person's death) is not conditional, even if the date is uncertain.\n- The sum is still **certain** although it includes **future interest**, is payable at a stated or current **rate of exchange**, or by **instalments** with an acceleration clause on default.\n- A sum subject to adjustment for the **profit or loss** of the maker's business is not uncertain.\n- A payee who is **misnamed or described** but reasonably ascertainable is a certain person.\n- An order to pay **out of a particular fund** is conditional, but an unqualified order with an indication of the fund for reimbursement, or the account to debit, or a statement of the transaction, is unconditional.\n- Where the payee is **fictitious or non-existing**, the bill may be treated as payable to bearer.\n\n**Example.** Tahir writes to Usman: \"Ninety days after date pay Waqar or order Rs. 1,200,000 and debit my account.\" This is an unconditional order: the reference to the account does not make it conditional.\n\n**Spring 2023 Q2(c)** (4 marks, 29% pass for Q2) asked for the essentials to check before accepting a bill of exchange.",
+      "source_ids": [
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Cheque (section 6) and comparisons",
+      "content": "**Section 6.** A cheque is a **bill of exchange drawn on a specified banker** and **not expressed to be payable otherwise than on demand**.\n\nSo every cheque is a bill, but a bill becomes a cheque only if (a) the drawee is a **banker** and (b) it is payable **on demand**.\n\n**Comparison table**\n\n| Point | Promissory note | Bill of exchange | Cheque |\n|---|---|---|---|\n| Nature | Promise | Order | Order |\n| Parties | Two | Three | Three (drawee is a bank) |\n| Drawee | None | Any person | A specified banker |\n| Acceptance | Not needed | Needed if payable after sight | Not needed |\n| Payable | Demand or future date | Demand or future date | Demand only |\n| Maker's liability | Primary | Drawer secondary once accepted | Drawer liable |\n\n**Example.** Faiza writes on a printed form of Metro Bank, where she holds an account: \"Pay Hamza or order Rs. 85,000.\" It is drawn on a specified banker and no time of payment is stated, so it is payable on demand and is a **cheque**. If instead she had written \"Pay Hamza Rs. 85,000 thirty days after date\", it would still be a bill of exchange but **not a cheque**, because it is not payable on demand.\n\n**Inland or foreign.** An instrument drawn in Pakistan and payable in Pakistan, or drawn on a person resident here, is inland; others are foreign (sections 11 and 12, outside this chapter's list but often mentioned in questions).\n\n**Autumn 2026 Q2(b)** (3 marks, 40% pass for Q2) asked for features distinguishing a cheque from a bill of exchange; the examiners wanted distinguishing features rather than generic ones.",
+      "source_ids": [
+        "R2",
+        "R21"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Parties to instruments (section 7)",
+      "content": "**Section 7** defines the parties:\n\n- **Drawer** – the maker of a bill or cheque.\n- **Drawee** – the person directed to pay.\n- **Drawee in case of need** – a person named in the bill, or in an indorsement, in addition to the drawee, to be resorted to in case of need.\n- **Acceptor** – the drawee who has signed his assent on the bill and delivered it, or given notice of signing to the holder.\n- **Acceptor for honour** – a person who, after the bill has been noted or protested for non-acceptance or better security, accepts it **supra protest** for the honour of the drawer or an indorser.\n- **Payee** – the person named to whom, or to whose order, the money is to be paid.\n\nFor a promissory note the person who promises is the **maker** (section 4).\n\n**Example.** Abid, a supplier in Karachi, draws a bill on his customer Baber, ordering Baber to pay Rs. 900,000 to Abid's bank, Clear Bank, 60 days after sight. Abid is the **drawer**, Baber the **drawee** (and **acceptor** once he signs his assent) and Clear Bank the **payee**.\n\n**Spring 2025 Q1(viii)** (1.5 marks) tested a bill drawn in one Pakistani city on a person in another.",
+      "source_ids": [
+        "R2",
+        "R15"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Holder and holder in due course (sections 8 and 9)",
+      "content": "**Section 8 – holder.** The payee or indorsee **in possession** of the instrument, or its **bearer**, but not a beneficial owner claiming through a **benamidar**. If the instrument is lost or destroyed, the person in possession at that time is deemed to remain the holder.\n\n**Section 9 – holder in due course.** Any person who:\n\n1. **for consideration**,\n2. becomes the **possessor** (if payable to bearer) or the **payee or indorsee** (if payable to order),\n3. **before it became overdue**,\n4. **without notice** that the title of the person from whom he derived his title was **defective**.\n\nThe Explanation links \"defective\" to section 58 (for example, title obtained by fraud or for an unlawful consideration).\n\n**Holder vs holder in due course**\n\n| Holder | Holder in due course |\n|---|---|\n| May hold without consideration | Must give consideration |\n| Takes subject to defects in transferor's title | Takes free of defects of which he had no notice |\n| Possession is enough | Must acquire before maturity and in good faith |\n\n**Example.** Dania steals a bearer cheque for Rs. 300,000 and gives it to a jeweller for a ring. The jeweller, unaware of the theft, takes the cheque before it is overdue: he is a holder in due course.\n\n**Spring 2023 Q2(d)** (3 marks) asked for the conditions to be a holder in due course.",
+      "source_ids": [
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Negotiable instruments and negotiation (sections 13 and 14)",
+      "content": "**Section 13(1).** A **negotiable instrument** means a promissory note, bill of exchange or cheque **payable either to order or to bearer**.\n\n- **Payable to order** – expressed to be so, or payable to a particular person **without words prohibiting transfer**.\n- **Payable to bearer** – expressed to be so, or where the **only or last indorsement is in blank**.\n- If payable \"to the order of\" a specified person, it is payable to him **or his order** at his option.\n\n**Section 13(2).** It may be payable to **two or more payees jointly**, or **in the alternative** to one of two or one or some of several payees.\n\n**Section 14 – negotiation.** When an instrument is transferred so as to make the transferee its **holder**, it is **negotiated**. Bearer instruments pass by delivery; order instruments by indorsement and delivery (the detail is outside this chapter's section list).\n\n**Example.** A cheque payable \"to Faisal only\" contains words prohibiting transfer, so it is not payable to order and cannot be negotiated.\n\n**Autumn 2024 Q5(c)** (5 marks, 27% pass for Q5) required students to draft a negotiable instrument to meet given terms.",
+      "source_ids": [
+        "R2",
+        "R13"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Promissory note",
+      "definition": "A written, signed, unconditional undertaking to pay a certain sum of money to a certain person or bearer."
+    },
+    {
+      "term": "Bill of exchange",
+      "definition": "A written, signed, unconditional order directing a person to pay a certain sum of money."
+    },
+    {
+      "term": "Cheque",
+      "definition": "A bill of exchange drawn on a specified banker payable on demand."
+    },
+    {
+      "term": "Drawer",
+      "definition": "The maker of a bill or cheque."
+    },
+    {
+      "term": "Drawee",
+      "definition": "The person directed to pay a bill or cheque."
+    },
+    {
+      "term": "Acceptor",
+      "definition": "The drawee who has signed his assent on the bill and delivered it or notified the holder."
+    },
+    {
+      "term": "Payee",
+      "definition": "The person to whom, or to whose order, the money is payable."
+    },
+    {
+      "term": "Holder",
+      "definition": "The payee or indorsee in possession, or the bearer."
+    },
+    {
+      "term": "Holder in due course",
+      "definition": "A holder for consideration, before maturity, without notice of a defect in title."
+    },
+    {
+      "term": "Negotiation",
+      "definition": "Transfer of an instrument so as to make the transferee its holder."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Promissory note essentials",
+      "content": "Writing + unconditional promise + signed by maker + certain sum of money only + certain payee/bearer + demand or determinable time",
+      "when_to_use": "Testing validity."
+    },
+    {
+      "name": "Cheque",
+      "content": "Cheque = Bill of exchange + drawn on specified banker + payable on demand",
+      "when_to_use": "Distinguishing cheque from bill."
+    },
+    {
+      "name": "Holder in due course",
+      "content": "Consideration + possession/payee/indorsee + before overdue + no notice of defect",
+      "when_to_use": "Title questions."
+    },
+    {
+      "name": "Negotiable instrument",
+      "content": "Note, bill or cheque payable to order or bearer",
+      "when_to_use": "Section 13."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Identify which of these, signed by Kamran, are promissory notes:\n(a) \"I promise to pay Laiba or order Rs. 400,000 on demand.\"\n(b) \"Laiba, I owe you Rs. 400,000.\"\n(c) \"I promise to pay Laiba Rs. 400,000 when I pass my CA exams.\"\n(d) \"I promise to pay Laiba Rs. 400,000 three months after my father's death.\" ",
+      "solution_steps": [
+        "(a) Written, signed, unconditional promise to pay a certain sum of money to a certain person on demand: a promissory note.",
+        "(b) Mere acknowledgement of debt with no promise to pay: not a promissory note.",
+        "(c) Passing exams is uncertain, so the promise is conditional: not a promissory note.",
+        "(d) Death is certain to happen though its date is uncertain, so the promise is unconditional: a promissory note (section 5 explanation)."
+      ],
+      "final_answer": "(a) and (d) are promissory notes; (b) and (c) are not.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Mahnoor gives Naveed a document: \"Pay Omar or order Rs. 750,000 sixty days after sight out of the proceeds of my wheat crop. Signed, Mahnoor.\" A second document reads: \"Sixty days after sight pay Omar or order Rs. 750,000 and debit it to my current account. Signed, Mahnoor.\" Naveed is a trader, not a bank.\nClassify each document.",
+      "solution_steps": [
+        "Both are written orders signed by the maker directing Naveed to pay a certain sum of money to a certain person.",
+        "The first orders payment out of a particular fund (the wheat proceeds), so it is conditional and not a bill of exchange (section 5).",
+        "The second is an unqualified order with only an indication of the account to be debited, so it is unconditional: a valid bill of exchange.",
+        "Neither is a cheque, because Naveed is not a banker and payment is due 60 days after sight, not on demand (section 6)."
+      ],
+      "final_answer": "The first is not a bill; the second is a valid bill of exchange of Rs. 750,000 but not a cheque.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Rehan draws a bearer cheque for Rs. 500,000 in favour of Saima for goods. Saima obtained it by fraud. She gives it to Tauseef as a gift. Tauseef then sells it to Usama for Rs. 480,000, Usama knowing nothing of the fraud, and before the cheque is overdue. Later Usama gives it to Vania, who knows about the fraud, for Rs. 450,000.\nDiscuss the position of Tauseef, Usama and Vania.",
+      "solution_steps": [
+        "Saima's title is defective because it was obtained by fraud.",
+        "Tauseef is a holder (section 8) but not a holder in due course: he gave no consideration, so he takes subject to the defect.",
+        "Usama paid Rs. 480,000, became the possessor of a bearer instrument before it was overdue and had no notice of the defect: he is a holder in due course (section 9) and takes a good title.",
+        "Vania knew of the fraud, so she is not herself a holder in due course.",
+        "However, she derives title from Usama, who had a good title; under the Act a holder claiming through a holder in due course generally has his rights (a rule in section 53, outside this chapter's list), so she should be able to recover the Rs. 500,000 provided she was not a party to the fraud."
+      ],
+      "final_answer": "Tauseef: holder only; Usama: holder in due course; Vania: not a holder in due course but likely protected by claiming through Usama.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Treating an IOU as a promissory note.",
+      "correct_way": "An acknowledgement of debt without a promise to pay is not a note."
+    },
+    {
+      "mistake": "Calling any order to pay a cheque.",
+      "correct_way": "A cheque must be drawn on a banker and payable on demand."
+    },
+    {
+      "mistake": "Saying a promise payable on a person's death is conditional.",
+      "correct_way": "An event certain to happen does not make it conditional."
+    },
+    {
+      "mistake": "Ignoring 'money only'.",
+      "correct_way": "A promise to deliver goods as well as money is not a note or bill."
+    },
+    {
+      "mistake": "Forgetting consideration for holder in due course.",
+      "correct_way": "A gift recipient cannot be a holder in due course."
+    },
+    {
+      "mistake": "Listing generic features when asked to distinguish instruments.",
+      "correct_way": "Give distinguishing features such as parties, drawee and acceptance."
+    }
+  ],
+  "exam_tips": [
+    "Test validity by going through each essential element in turn.",
+    "State whether an instrument is a note, bill or cheque before discussing negotiation.",
+    "For holder in due course, address all four conditions.",
+    "When drafting an instrument, include amount in words and figures, payee, date, signature and time of payment."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A promissory note contains:",
+      "options": [
+        "An unconditional order",
+        "An unconditional undertaking",
+        "A conditional promise",
+        "An order to a banker"
+      ],
+      "answer": 1,
+      "explanation": "Section 4.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A cheque is a bill of exchange drawn on:",
+      "options": [
+        "A specified banker",
+        "Any trader",
+        "The payee",
+        "A government office"
+      ],
+      "answer": 0,
+      "explanation": "Section 6.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "The person directed to pay a bill of exchange is the:",
+      "options": [
+        "Drawer",
+        "Payee",
+        "Drawee",
+        "Indorser"
+      ],
+      "answer": 2,
+      "explanation": "Section 7.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A negotiable instrument under section 13 must be payable:",
+      "options": [
+        "Only on demand",
+        "Only to bearer",
+        "Only in instalments",
+        "To order or to bearer"
+      ],
+      "answer": 3,
+      "explanation": "Section 13(1).",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Which is a valid promissory note?",
+      "options": [
+        "I owe Asad Rs. 50,000",
+        "I promise to pay Asad Rs. 50,000",
+        "I will pay Asad Rs. 50,000 if I win",
+        "I promise Asad my car"
+      ],
+      "answer": 1,
+      "explanation": "Only the second is an unconditional promise to pay money.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "An order to pay out of a particular fund is:",
+      "options": [
+        "Conditional",
+        "Unconditional",
+        "Valid as a cheque",
+        "Valid if stamped"
+      ],
+      "answer": 0,
+      "explanation": "Section 5 explanation.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A person who receives a bearer cheque as a gift is:",
+      "options": [
+        "A holder in due course",
+        "An acceptor",
+        "A holder but not in due course",
+        "A drawee in case of need"
+      ],
+      "answer": 2,
+      "explanation": "No consideration, so not a holder in due course.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Where the payee of a bill is fictitious, the bill may be treated as payable to:",
+      "options": [
+        "The drawer",
+        "The drawee",
+        "The bank",
+        "Bearer"
+      ],
+      "answer": 3,
+      "explanation": "Section 5.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A drawee who signs his assent on a bill and delivers it becomes the:",
+      "options": [
+        "Payee",
+        "Acceptor",
+        "Indorsee",
+        "Maker"
+      ],
+      "answer": 1,
+      "explanation": "Section 7.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A bill for Rs. 1 million plus future interest at 12% is:",
+      "options": [
+        "Uncertain and invalid",
+        "Payable only on demand",
+        "Certain in amount",
+        "Treated as a cheque"
+      ],
+      "answer": 2,
+      "explanation": "Section 5: future interest does not make the sum uncertain.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A cheque whose last indorsement is in blank is payable:",
+      "options": [
+        "To bearer",
+        "To the drawer only",
+        "To the last indorser only",
+        "To nobody until re-issued"
+      ],
+      "answer": 0,
+      "explanation": "Section 13 Explanation (ii).",
+      "section_id": "S7"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A buyer takes an order bill for value after its due date. He is:",
+      "options": [
+        "A holder in due course",
+        "The acceptor",
+        "Not a holder at all",
+        "Not a holder in due course"
+      ],
+      "answer": 3,
+      "explanation": "Section 9 requires acquisition before it became overdue.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 5,
+      "difficulty": "easy",
+      "question": "State the essential elements of a promissory note under section 4 of the Negotiable Instruments Act, 1881.",
+      "model_answer": "1. It must be in **writing** and not a bank-note or currency-note.\n2. It must contain an **unconditional undertaking (promise) to pay**.\n3. It must be **signed by the maker**.\n4. The sum must be **certain** and payable in **money only**, on demand or at a fixed or determinable future time.\n5. It must be payable to a **certain person**, his order, or bearer.",
+      "marking_points": [
+        {
+          "point": "Writing",
+          "marks": 1
+        },
+        {
+          "point": "Unconditional promise",
+          "marks": 1
+        },
+        {
+          "point": "Signed",
+          "marks": 1
+        },
+        {
+          "point": "Certain sum, money only, time",
+          "marks": 1
+        },
+        {
+          "point": "Certain payee",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Explain three features that distinguish a cheque from a bill of exchange, and three that distinguish a bill of exchange from a promissory note.",
+      "model_answer": "1. A cheque is always drawn on a **specified banker**; a bill may be drawn on any person.\n2. A cheque is payable **on demand** only; a bill may be payable at a future time.\n3. A cheque needs **no acceptance**; a bill payable after sight needs acceptance by the drawee.\n4. A bill contains an **order**; a note contains a **promise**.\n5. A bill has **three parties** (drawer, drawee, payee); a note has **two** (maker, payee).\n6. The maker of a note is **primarily liable**; the drawer of a bill is liable only if the acceptor fails to pay.",
+      "marking_points": [
+        {
+          "point": "Banker",
+          "marks": 1
+        },
+        {
+          "point": "On demand",
+          "marks": 1
+        },
+        {
+          "point": "Acceptance",
+          "marks": 1
+        },
+        {
+          "point": "Order vs promise",
+          "marks": 1
+        },
+        {
+          "point": "Parties",
+          "marks": 1
+        },
+        {
+          "point": "Liability",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Haris holds a bearer bill for Rs. 2,000,000. He bought it for Rs. 1,950,000 from Iqra two days before it matured, without knowing that Iqra had obtained it from the drawer by coercion. Javeria, Iqra's sister, received an earlier bill from Iqra as a birthday gift.\n(a) Is Haris a holder in due course? (b) Is Javeria? Explain.",
+      "model_answer": "1. A holder in due course must acquire the instrument **for consideration** (section 9).\n2. He must become the **possessor** (bearer instrument) or payee/indorsee (order instrument).\n3. He must acquire it **before it became overdue** and **without notice** of a defect in the transferor's title.\n4. (a) Haris paid Rs. 1,950,000, took possession of a bearer bill before maturity and had no notice of the coercion: he **is a holder in due course** and takes free of the defect.\n5. (b) Javeria gave **no consideration**, so she is a **holder** (section 8) but **not a holder in due course**.\n6. She therefore takes subject to the defects in Iqra's title.",
+      "marking_points": [
+        {
+          "point": "Consideration",
+          "marks": 1
+        },
+        {
+          "point": "Possession",
+          "marks": 1
+        },
+        {
+          "point": "Before overdue / no notice",
+          "marks": 1
+        },
+        {
+          "point": "Haris",
+          "marks": 1
+        },
+        {
+          "point": "Javeria",
+          "marks": 1
+        },
+        {
+          "point": "Effect",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "What's the difference between a promise and an order to pay?",
+    "Is an IOU a promissory note?",
+    "When does a bill of exchange become a cheque?",
+    "Who are the parties to a bill of exchange?",
+    "What makes someone a holder in due course?",
+    "Can a bill include interest and still be valid?",
+    "What does payable to bearer mean?",
+    "What does negotiation of an instrument mean?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q2(b)",
+      "marks": 3,
+      "what_was_tested": "Three features distinguishing a cheque from a bill of exchange (Q2 pass rate 40%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: fictitious payee and holder in due course statements",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1(ii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: bill of exchange drawn by a supplier",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q10(c)",
+      "marks": 4,
+      "what_was_tested": "Promissory note: payable to order or bearer; inland instrument (Q10 pass rate 19%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1(viii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: bill drawn in Lahore on a person in Faisalabad",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1(v)",
+      "marks": 1,
+      "what_was_tested": "MCQ: essential condition of a negotiable instrument",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q1(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: negotiable instruments issued",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q5(c)",
+      "marks": 5,
+      "what_was_tested": "Drafting a negotiable instrument (Q5 pass rate 27%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1(xii)",
+      "marks": 1.5,
+      "what_was_tested": "MCQ: promissory note for a personal loan",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q10(a)",
+      "marks": 3,
+      "what_was_tested": "Type and validity of instruments (Q10 pass rate 50%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q10(c)",
+      "marks": 4,
+      "what_was_tested": "Differences between a promissory note and a bill of exchange",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q2(c)",
+      "marks": 4,
+      "what_was_tested": "Essentials before accepting a bill of exchange (Q2 pass rate 29%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q2(d)",
+      "marks": 3,
+      "what_was_tested": "Conditions for a holder in due course",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Negotiable instruments (examiners: avoid listing essentials not asked)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q6(b)",
+      "marks": null,
+      "what_was_tested": "Identifying a bill of exchange",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Spring-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Drafting a promissory note (crossing part outside this chapter)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Autumn-2020.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 4 Business Law Dynamics, pages 15-18",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "The Negotiable Instruments Act, 1881 (Act XXVI of 1881), text on Pakistan Code (latest amendment cited: 1980)",
+      "publisher": "Ministry of Law and Justice, Pakistan Code",
+      "url": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-bpc%3D-sg-jjjjjjjjjjjjj",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2020/CAF-4-BLW-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2021/CAF-4-BLW-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2023/CAF-4-BLW-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-BLW-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2024/&file=CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2024/CAF-4-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-4/2025/&file=CAF-4-BLW-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-4 Business Law (previous scheme; listed on ICAP's past-paper and examiners'-comments pages for CAF-4 Business Law) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2025/CAF-4-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 4 Business Law Dynamics – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-4/2026/&file=CAF-4-COM-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF 4 Business Law Dynamics – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-4/2026/CAF-4-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Crossings, indorsement, presentment, dishonour, banker's duties and section 53 are outside the CAF 4 section list; old-course questions on them (e.g. Spring 2025 Q4(b), Autumn 2024 Q4(b)) are not listed.",
+    "E3's final point relies on section 53, which was not checked against the opened text and is outside the syllabus list.",
+    "Autumn 2022 Q3 (bill of exchange to settle transactions) is not listed because its marks were not recorded.",
+    "Explanations are written in my own words from the statute texts listed in sources. ICAP's CAF 4 study text, model paper, suggested answers and marking plans are behind the student login and were not opened, so ICAP's preferred wording and any case law it relies on were not compared.",
+    "Law versions: Contract Act 1872, Partnership Act 1932, Negotiable Instruments Act 1881, Arbitration Act 1940 and Anti-Money Laundering Act 2010 (updated till 2 September 2022) as published on Pakistan Code; Companies Act 2017 as consolidated by SECP up to 18 August 2022 (includes the Companies (Amendment) Act 2021). All were opened on 20 December 2026. Amendments after those versions, regulations, SROs and the specified forms/amounts referred to in the Companies Act were not checked. No tax year applies to this subject.",
+    "The CAF 4 Spring and Autumn 2026 examiners' comments were opened by direct URL; they were not found on ICAP's listing page. The 2026 references use the combined 100-mark Business Law Dynamics paper; ICAP also published separate 50-mark Business Law Section and Company Law Section papers containing the same questions.",
+    "Papers before 2026 are from the previous scheme's CAF-4 Business Law. The 2022-2025 papers cover contract, partnership, negotiable instruments, AML and arbitration only (no company law); topics no longer in the syllabus (Competition Act, Payment Systems Act, PECA, guarantee, bailment, pledge) are not listed. Linking CAF-4 Business Law to CAF 4 Business Law Dynamics is my own mapping based on the course number and content.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

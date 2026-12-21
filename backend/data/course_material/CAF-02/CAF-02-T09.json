@@ -1,0 +1,655 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T09",
+  "order": 9,
+  "section": "B",
+  "title": "Income from business II: depreciation, initial allowance, intangibles and disposal of assets",
+  "standards": [
+    "Syllabus B.b.1"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources"
+  ],
+  "summary": "This chapter covers depreciation of depreciable assets (rates, WDV, partial use, vehicle cap, exempt periods), initial allowance, disposal of depreciable assets, amortisation of intangibles, pre-commencement expenditure, scientific research expenditure and a full schedule.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Depreciable assets and the depreciation rule",
+      "content": "**Section 22** allows a deduction for **depreciation** of depreciable assets used in the business.\n\n**Depreciable asset** means tangible movable property, immovable property (other than unimproved land) or a structural improvement to immovable property that:\n\n- has a normal **useful life of more than one year**;\n- is likely to lose value through wear and tear or obsolescence; and\n- is **used wholly or partly** in deriving business income.\n\n**Method.** Depreciation = rate in Part I of the Third Schedule × **written down value (WDV)** at the **beginning** of the tax year (reducing balance).\n\n**Rates (Third Schedule, tax year 2027 text)**\n\n| Asset | Rate |\n|---|---|\n| Buildings (all types) | 10% |\n| Furniture, plant and machinery, motor vehicles, ships, technical books | 15% |\n| Computer hardware, IT equipment, aircraft | 30% |\n| Offshore platforms | 20% |\n| Ramps for disabled persons (cost up to Rs. 250,000 each) | 100% |\n\n**Written down value.** For an asset acquired in the year, WDV = cost **less initial allowance** (if any). Later, WDV = cost less total depreciation and initial allowance deducted.\n\n**Full year rule.** Depreciation is allowed for the **full year** in the year an asset is acquired (on cost less initial allowance) and **no depreciation** is allowed in the year of disposal. There is no time apportionment.\n\n**Land is never depreciable**, and the cost of immovable property for depreciation **excludes land**.\n\n**Assets acquired without withholding.** From the Finance Act 2025, no depreciation is allowed on capital asset additions where tax required under sections 152/153 was not deducted and deposited.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Partial business use, vehicles and exempt periods",
+      "content": "**Partial use.** If an asset is used partly for business, only the **business proportion** of depreciation is deductible. But the WDV is reduced by the **full** depreciation as if the asset were used wholly for business.\n\n**Passenger vehicles not plying for hire.** For depreciation, the cost of such a vehicle is capped at **Rs. 7,500,000**. On disposal, consideration is reduced by the same ratio: consideration × Rs. 7,500,000 ÷ actual cost. The old Autumn 2025 examiners noted students did not restrict cost or apportion the loss on sale by 7.5/10.\n\n**No initial allowance on road vehicles** not plying for hire (S3).\n\n**Exempt periods.** If business income was exempt for some years (for example under a tax holiday), the depreciation that **would have been** allowed in those years is still deemed to have been deducted, so WDV is reduced. Spring 2026 examiners expected WDV of machinery to be reduced by depreciation and initial allowance for the exempt years up to tax year 2025.\n\n**Payment by cash cheque.** Spring 2026 examiners noted that no depreciation was allowed on a delivery vehicle whose FMV exceeded Rs. 1 million where payment was made by a cash cheque, and that amount was not treated as cost for the gain.\n\n**Example.** A car costing Rs. 10,000,000, used 80% for business.\n\n- Depreciable cost = Rs. 7,500,000.\n- Depreciation = 15% × Rs. 7,500,000 = Rs. 1,125,000; deductible = 80% × Rs. 1,125,000 = **Rs. 900,000**.\n- WDV carried forward = Rs. 7,500,000 − Rs. 1,125,000 = Rs. 6,375,000.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R9",
+        "R11"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Initial allowance: section 23",
+      "content": "**Section 23** gives an **initial allowance (IA)** on an **eligible depreciable asset** placed into service in Pakistan **for the first time**, in the tax year it is first used or commercial production starts, whichever is later.\n\n**Rate:** **25%** of cost for plant and machinery (Part II, Third Schedule).\n\n**Not eligible**\n\n- road transport vehicles not plying for hire;\n- furniture and fittings;\n- plant or machinery **previously used in Pakistan**;\n- assets whose cost has been fully deducted in one year (for example ramps at 100%);\n- immovable property and structural improvements (buildings).\n\n**Imported second-hand machinery** never used in Pakistan **is** eligible – Autumn 2026 included imported used plant, with installation and import costs in its cost.\n\n**Cost of the asset** includes purchase price, import duties, freight, installation and other costs to bring it into use. Examiners of the old Spring 2025 paper noted that students mishandled duty and advance tax in the cost; Autumn 2026 examiners expected installation and advance-tax effects to be handled correctly. Refundable taxes (for example input sales tax claimed) are excluded from cost.\n\n**Interaction with depreciation.** In the first year:\n\n1. IA = 25% × cost.\n2. Depreciation = 15% × (cost − IA).\n\n**Example.** Machinery cost Rs. 8,000,000 placed in service in tax year 2027.\n\n- IA = 25% × Rs. 8,000,000 = Rs. 2,000,000.\n- Depreciation = 15% × (Rs. 8,000,000 − Rs. 2,000,000) = Rs. 900,000.\n- Total first-year deduction = **Rs. 2,900,000**; WDV c/f = Rs. 5,100,000.\n\nThe **first year allowance** under section 23B is excluded from the CAF 2 syllabus.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R7"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Disposal of depreciable assets",
+      "content": "On disposal of a depreciable asset (section 22(8)):\n\n- **No depreciation** in the year of disposal.\n- Consideration **greater than WDV** → the excess is **business income** (gain).\n- Consideration **less than WDV** → the shortfall is a **deduction** (loss).\n\n**Consideration and disposal (sections 75 to 77).** Disposal includes sale, exchange, transfer, loss, destruction, and **ceasing to use** an asset in business (S6 of T07). If an asset is lost or destroyed, insurance compensation is the consideration. If an asset is exported or transferred out of Pakistan, consideration is its **cost**, so the whole depreciation is recaptured.\n\n**Immovable property.** If consideration exceeds cost, the consideration is treated as being equal to **cost** – so the gain under business is limited to the depreciation previously allowed (no capital profit is taxed as business income).\n\n**Partly used assets.** WDV on disposal is computed as if the asset were used wholly for business, then increased by the depreciation **not allowed** for private use, and the gain or loss is apportioned.\n\n**Example.** A machine (WDV Rs. 2,600,000) is sold for Rs. 3,100,000. Gain = Rs. 3,100,000 − Rs. 2,600,000 = **Rs. 500,000** business income. If sold for Rs. 2,000,000: loss = **Rs. 600,000** deductible.\n\n**Exam references.** Spring 2026 tested disposal of machines of a company that was exempt until tax year 2025 and a vehicle bought partly by cash cheque; the old Autumn 2024 paper tested an export of a machine (consideration = cost) and insurance claims as consideration.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Intangibles: section 24",
+      "content": "**Section 24** allows **amortisation** of the cost of an **intangible** used in business with a useful life of more than one year. Intangibles include patents, inventions, designs, copyrights, trademarks, licences, franchises, software, and expenditure providing an advantage over more than one year.\n\n**Formula**\n\n> Amortisation = cost ÷ normal useful life (in whole years)\n\n- If the useful life is **not ascertainable**, it is treated as **15 years** (Finance Act 2025; previously 25).\n- If the intangible is used for only part of the year, amortisation is apportioned: **days used ÷ days in the year**. This differs from depreciation, which ignores time.\n- If used partly for business, only the business proportion is deductible.\n- Total amortisation cannot exceed cost.\n- On disposal, consideration over WDV is income; shortfall is a deduction.\n\n**Autumn 2026 example of the rule.** A research and development intangible with no determinable life, available for use from **May 2026**, had to be amortised over 15 years from the date it became available for use. Examiners noted students started from the payment date or used 25 years.\n\n**Example.** Software costing Rs. 3,650,000 with a 5-year life used from 1 January 2027 (181 days in tax year 2027 out of 365).\n\n- Annual amortisation = Rs. 3,650,000 ÷ 5 = Rs. 730,000.\n- Tax year 2027 = Rs. 730,000 × 181 ÷ 365 = **Rs. 362,000**.\n\n**Trademark with unknown life**, cost Rs. 4,500,000, used all year: Rs. 4,500,000 ÷ 15 = **Rs. 300,000** per year.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Pre-commencement expenditure and scientific research",
+      "content": "**Pre-commencement expenditure (section 25)** is expenditure incurred **before commencement** of a business wholly and exclusively to derive business income – for example feasibility studies, construction of prototypes, trial production and incorporation costs.\n\n- Deducted **straight-line at 20%** a year (Part III of the Third Schedule).\n- Excludes land and assets that are depreciable or amortisable (those use their own rules).\n\n**Example.** Feasibility and trial production costs of Rs. 2,500,000 before starting business in tax year 2027: deduction = 20% × Rs. 2,500,000 = **Rs. 500,000** a year for five years.\n\n**Scientific research expenditure (section 26).** Revenue expenditure on scientific research undertaken in Pakistan for the purposes of the business is **deductible in full** in the year incurred. It **excludes**:\n\n- cost of depreciable assets or intangibles (these get depreciation or amortisation);\n- immovable property;\n- exploration of natural deposits.\n\n**Autumn 2026.** Scientific research costs included equipment, part paid in cash; examiners expected the revenue part deducted, equipment treated as a depreciable asset, and the cash rule applied.\n\n**Summary of capital allowances**\n\n| Item | Method | Rate |\n|---|---|---|\n| Depreciable assets | Reducing balance on WDV | 10%/15%/30% etc. |\n| New P&M first year | Initial allowance on cost | 25% |\n| Intangibles | Straight-line over life | Life or 15 years; time-apportioned |\n| Pre-commencement | Straight-line | 20% |\n| Scientific research (revenue) | Full deduction | 100% |",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Comprehensive depreciation schedule",
+      "content": "**Facts (tax year 2027).** A sole proprietor has opening WDVs: building Rs. 9,000,000 (excluding land), machinery Rs. 4,000,000, furniture Rs. 600,000. During the year:\n\n- new machinery costing Rs. 2,000,000 put into use (never used in Pakistan);\n- old machinery with WDV Rs. 500,000 (included in Rs. 4,000,000) sold for Rs. 700,000;\n- computer bought for Rs. 400,000;\n- ramp for disabled visitors costing Rs. 200,000.\n\n**Schedule**\n\n| Asset | WDV / cost (Rs.) | IA (Rs.) | Depreciation (Rs.) |\n|---|---|---|---|\n| Building | 9,000,000 | – | 10% = 900,000 |\n| Machinery (old, excl. sold) | 3,500,000 | – | 15% = 525,000 |\n| Machinery (new) | 2,000,000 | 25% = 500,000 | 15% × 1,500,000 = 225,000 |\n| Furniture | 600,000 | – | 15% = 90,000 |\n| Computer | 400,000 | – | 30% = 120,000 |\n| Ramp | 200,000 | – | 100% = 200,000 |\n| **Total** | | **500,000** | **2,060,000** |\n\n**Disposal:** gain = Rs. 700,000 − Rs. 500,000 = **Rs. 200,000**, added to business income; no depreciation on the sold machine.\n\n**Total tax deduction** = Rs. 500,000 + Rs. 2,060,000 = **Rs. 2,560,000**, less the gain of Rs. 200,000 taxed.\n\nAccounting depreciation is added back and these tax figures deducted in the business income computation (T08).",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Depreciable asset",
+      "definition": "Tangible asset (not unimproved land) with life over one year, used in business, that wears out."
+    },
+    {
+      "term": "Written down value",
+      "definition": "Cost less initial allowance and total depreciation deducted."
+    },
+    {
+      "term": "Initial allowance",
+      "definition": "25% first-year allowance on cost of eligible plant and machinery first used in Pakistan (s23)."
+    },
+    {
+      "term": "Intangible",
+      "definition": "Non-physical asset such as patent, software or licence, amortised under s24."
+    },
+    {
+      "term": "Amortisation",
+      "definition": "Straight-line deduction of an intangible's cost over its useful life."
+    },
+    {
+      "term": "Pre-commencement expenditure",
+      "definition": "Expenditure before business starts, deductible at 20% a year (s25)."
+    },
+    {
+      "term": "Disposal",
+      "definition": "Sale, exchange, loss, destruction or cessation of business use of an asset."
+    },
+    {
+      "term": "Vehicle cost cap",
+      "definition": "Rs. 7,500,000 limit on cost of passenger vehicles not plying for hire."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Depreciation",
+      "content": "Rate × WDV at beginning (first year: cost − IA); none in disposal year",
+      "when_to_use": "Depreciable assets."
+    },
+    {
+      "name": "Initial allowance",
+      "content": "25% × cost of eligible new P&M",
+      "when_to_use": "First year of use."
+    },
+    {
+      "name": "Amortisation",
+      "content": "Cost ÷ useful life (15 years if not ascertainable) × days used/days in year",
+      "when_to_use": "Intangibles."
+    },
+    {
+      "name": "Disposal gain/(loss)",
+      "content": "Consideration − WDV (immovable property: consideration capped at cost)",
+      "when_to_use": "Asset disposals."
+    },
+    {
+      "name": "Vehicle disposal consideration",
+      "content": "Consideration × Rs. 7,500,000 ÷ actual cost",
+      "when_to_use": "Capped vehicles."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Compute tax depreciation for tax year 2027: furniture WDV Rs. 800,000; building (excluding land) WDV Rs. 5,000,000; computers WDV Rs. 600,000.",
+      "solution_steps": [
+        "Furniture 15% × Rs. 800,000 = Rs. 120,000.",
+        "Building 10% × Rs. 5,000,000 = Rs. 500,000.",
+        "Computers 30% × Rs. 600,000 = Rs. 180,000.",
+        "Total = Rs. 120,000 + Rs. 500,000 + Rs. 180,000 = Rs. 800,000."
+      ],
+      "final_answer": "Tax depreciation Rs. 800,000.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "In tax year 2027 a manufacturer imports used machinery (never used in Pakistan) for Rs. 6,000,000 plus customs duty Rs. 600,000 and installation Rs. 400,000. It also buys a delivery van (not plying for hire) for Rs. 3,000,000. Compute IA and depreciation.",
+      "solution_steps": [
+        "Machinery cost = Rs. 6,000,000 + Rs. 600,000 + Rs. 400,000 = Rs. 7,000,000.",
+        "IA = 25% × Rs. 7,000,000 = Rs. 1,750,000; depreciation = 15% × (Rs. 7,000,000 − Rs. 1,750,000) = Rs. 787,500.",
+        "Van: no IA (road vehicle); depreciation = 15% × Rs. 3,000,000 = Rs. 450,000.",
+        "Total deduction = Rs. 1,750,000 + Rs. 787,500 + Rs. 450,000 = Rs. 2,987,500."
+      ],
+      "final_answer": "IA Rs. 1,750,000; depreciation Rs. 1,237,500; total Rs. 2,987,500.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A car (cost Rs. 12,000,000, bought in tax year 2026, used 75% for business) is sold in tax year 2027 for Rs. 9,000,000. Compute the gain or loss and the amount deductible or taxable.",
+      "solution_steps": [
+        "Depreciable cost capped = Rs. 7,500,000; tax year 2026 depreciation = 15% × Rs. 7,500,000 = Rs. 1,125,000; WDV = Rs. 6,375,000.",
+        "Consideration restricted = Rs. 9,000,000 × Rs. 7,500,000 ÷ Rs. 12,000,000 = Rs. 5,625,000.",
+        "Loss = Rs. 6,375,000 − Rs. 5,625,000 = Rs. 750,000 (computed as if wholly business).",
+        "Business proportion: 75% × Rs. 750,000 = Rs. 562,500 deductible; no depreciation in year of disposal."
+      ],
+      "final_answer": "Deductible loss Rs. 562,500.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Time-apportioning depreciation for assets bought mid-year.",
+      "correct_way": "Depreciation is for a full year in the year of acquisition and nil in the year of disposal."
+    },
+    {
+      "mistake": "Giving initial allowance on cars, furniture or buildings.",
+      "correct_way": "IA is only for eligible plant and machinery first used in Pakistan."
+    },
+    {
+      "mistake": "Using full actual cost for expensive cars.",
+      "correct_way": "Cap cost at Rs. 7,500,000 and scale disposal proceeds."
+    },
+    {
+      "mistake": "Amortising intangibles for a full year regardless of use.",
+      "correct_way": "Amortisation is apportioned by days used."
+    },
+    {
+      "mistake": "Using 25 years for an intangible of unknown life.",
+      "correct_way": "Use 15 years under the Finance Act 2025 amendment."
+    },
+    {
+      "mistake": "Taxing the capital profit on a building sold above cost as business income.",
+      "correct_way": "Consideration is capped at cost for immovable property."
+    }
+  ],
+  "exam_tips": [
+    "Prepare a depreciation schedule with columns for WDV/cost, IA and depreciation.",
+    "Note business-use percentages separately from WDV calculations.",
+    "State 'no depreciation in year of disposal' when disposing.",
+    "Check whether machinery was previously used in Pakistan before giving IA."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The depreciation rate for buildings is:",
+      "options": [
+        "10%",
+        "15%",
+        "30%",
+        "20%"
+      ],
+      "answer": 0,
+      "explanation": "Third Schedule.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Initial allowance on new plant and machinery is:",
+      "options": [
+        "15% of cost",
+        "25% of cost",
+        "50% of cost",
+        "90% of cost"
+      ],
+      "answer": 1,
+      "explanation": "Part II Third Schedule.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Depreciation in the year an asset is disposed of is:",
+      "options": [
+        "Full year",
+        "Half year",
+        "Nil",
+        "Apportioned by days"
+      ],
+      "answer": 2,
+      "explanation": "s22.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "The useful life of an intangible with no ascertainable life is taken as:",
+      "options": [
+        "5 years",
+        "10 years",
+        "25 years",
+        "15 years"
+      ],
+      "answer": 3,
+      "explanation": "Finance Act 2025.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A car costing Rs. 9,000,000 used fully for business gives depreciation of:",
+      "options": [
+        "Rs. 1,125,000",
+        "Rs. 1,350,000",
+        "Rs. 900,000",
+        "Rs. 2,250,000"
+      ],
+      "answer": 0,
+      "explanation": "15% × Rs. 7,500,000.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Which asset is eligible for initial allowance?",
+      "options": [
+        "Office furniture set",
+        "New imported machinery",
+        "Factory building",
+        "Executive company car"
+      ],
+      "answer": 1,
+      "explanation": "Eligible P&M.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Software cost Rs. 1,000,000, life 4 years, used for half the year. Amortisation is:",
+      "options": [
+        "Rs. 250,000",
+        "Rs. 500,000",
+        "Rs. 125,000",
+        "Rs. 100,000"
+      ],
+      "answer": 2,
+      "explanation": "Rs. 250,000 × 1/2.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Pre-commencement expenditure is deducted at:",
+      "options": [
+        "10% reducing balance",
+        "15% reducing balance",
+        "100% in year one",
+        "20% straight-line"
+      ],
+      "answer": 3,
+      "explanation": "s25.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A machine with WDV Rs. 1,000,000 is exported to a group company. Consideration is:",
+      "options": [
+        "Its cost",
+        "Its WDV",
+        "Its market value",
+        "Nil"
+      ],
+      "answer": 0,
+      "explanation": "Transfer out of Pakistan.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Machinery cost Rs. 4,000,000 first used in tax year 2027. Total first-year deduction is:",
+      "options": [
+        "Rs. 1,600,000",
+        "Rs. 1,450,000",
+        "Rs. 1,000,000",
+        "Rs. 600,000"
+      ],
+      "answer": 1,
+      "explanation": "IA Rs. 1,000,000 + 15% × Rs. 3,000,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A building (cost Rs. 6m, WDV Rs. 4m) sold for Rs. 7m gives business gain of:",
+      "options": [
+        "Rs. 3,000,000",
+        "Rs. 1,000,000",
+        "Rs. 2,000,000",
+        "Nil"
+      ],
+      "answer": 2,
+      "explanation": "Consideration capped at cost Rs. 6m − WDV Rs. 4m.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "WDV of an asset during an exempt period is:",
+      "options": [
+        "Unchanged",
+        "Increased by IA",
+        "Written off fully",
+        "Reduced by deemed depreciation"
+      ],
+      "answer": 3,
+      "explanation": "Depreciation deemed allowed.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "State four types of asset that are not eligible for initial allowance.",
+      "model_answer": "1. Road transport vehicles not plying for hire.\n2. Furniture and fittings.\n3. Plant or machinery previously used in Pakistan.\n4. Immovable property and structural improvements, and assets fully deducted in one year.",
+      "marking_points": [
+        {
+          "point": "Vehicles",
+          "marks": 1
+        },
+        {
+          "point": "Furniture",
+          "marks": 1
+        },
+        {
+          "point": "Used in Pakistan",
+          "marks": 1
+        },
+        {
+          "point": "Buildings / fully deducted",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A business acquires a licence for Rs. 2,400,000 with a life of 6 years, available for use from 1 April 2027 (91 days of 365 in tax year 2027), and a trademark for Rs. 1,500,000 with no ascertainable life used all year. Compute amortisation for tax year 2027.",
+      "model_answer": "1. Licence annual amortisation = Rs. 2,400,000 ÷ 6 = **Rs. 400,000**.\n2. Time apportionment: Rs. 400,000 × 91 ÷ 365 = **Rs. 99,726**.\n3. Trademark life deemed 15 years.\n4. Trademark amortisation = Rs. 1,500,000 ÷ 15 = **Rs. 100,000**.\n5. Total = Rs. 99,726 + Rs. 100,000 = **Rs. 199,726**.",
+      "marking_points": [
+        {
+          "point": "Licence annual",
+          "marks": 1
+        },
+        {
+          "point": "Apportionment",
+          "marks": 1
+        },
+        {
+          "point": "15-year life",
+          "marks": 1
+        },
+        {
+          "point": "Trademark",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Opening WDV: machinery Rs. 5,000,000 (including a machine with WDV Rs. 800,000 sold for Rs. 600,000); vehicle Rs. 2,000,000. New machinery Rs. 3,000,000 bought (first use in Pakistan). Compute tax depreciation, IA and the disposal result for tax year 2027.",
+      "model_answer": "1. Remaining old machinery = Rs. 5,000,000 − Rs. 800,000 = Rs. 4,200,000; depreciation 15% = **Rs. 630,000**.\n2. New machinery IA = 25% × Rs. 3,000,000 = **Rs. 750,000**.\n3. New machinery depreciation = 15% × Rs. 2,250,000 = **Rs. 337,500**.\n4. Vehicle depreciation = 15% × Rs. 2,000,000 = **Rs. 300,000**.\n5. Disposal loss = Rs. 800,000 − Rs. 600,000 = **Rs. 200,000** deductible; no depreciation on sold machine.\n6. Total deduction = Rs. 630,000 + Rs. 750,000 + Rs. 337,500 + Rs. 300,000 + Rs. 200,000 = **Rs. 2,217,500**.",
+      "marking_points": [
+        {
+          "point": "Old machinery",
+          "marks": 1
+        },
+        {
+          "point": "IA",
+          "marks": 1
+        },
+        {
+          "point": "New depreciation",
+          "marks": 1
+        },
+        {
+          "point": "Vehicle",
+          "marks": 1
+        },
+        {
+          "point": "Disposal loss",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Is land under a factory depreciable?",
+    "Can I claim initial allowance on a generator bought second-hand locally?",
+    "Why is amortisation time-apportioned but depreciation is not?",
+    "What is the WDV of a vehicle that cost more than Rs. 7.5 million?",
+    "Is customs duty part of machinery cost if refundable?",
+    "What happens to WDV when an asset is destroyed and insured?",
+    "Can ramps get both initial allowance and 100% depreciation?",
+    "Is software bought with a computer an intangible?",
+    "How are trial production costs treated?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q4(ii)",
+      "marks": 4,
+      "what_was_tested": "R&D intangible with indeterminable life amortised over 15 years from availability (Q4 pass rate 51%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7",
+      "marks": 18,
+      "what_was_tested": "Imported second-hand plant with IA, scientific research equipment, vehicle 80% business sold (Q7 pass rate 58%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(ii)",
+      "marks": 3,
+      "what_was_tested": "Machines of a company exempt to tax year 2025 disposed: deemed depreciation and IA (Q4 pass rate 8%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q4(iii)",
+      "marks": 3,
+      "what_was_tested": "Vehicle part paid by cash cheque: depreciation and disposal (Q4 pass rate 8%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1",
+      "marks": 16,
+      "what_was_tested": "Vehicle cost restricted to Rs. 7.5m, no IA on vehicle, loss apportioned (Q1 pass rate 27%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q1",
+      "marks": 18,
+      "what_was_tested": "Imported used machine with duty and advance tax (IA), damaged machinery (Q1 pass rate 28%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q3",
+      "marks": 11,
+      "what_was_tested": "Disposals: machine exported, insurance claims as consideration (Q3 pass rate 22%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q3(c)",
+      "marks": null,
+      "what_was_tested": "Depreciation and exchange loss on asset loan (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Sections 75 to 77 (disposal and consideration) were not re-read in the 2026 text; the export rule and insurance compensation rule are stated from the examiners' comments and general understanding.",
+    "Treatment of 'payment by cash cheque' for the Spring 2026 vehicle is paraphrased from the examiners' comments.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

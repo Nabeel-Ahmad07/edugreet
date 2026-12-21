@@ -1,0 +1,660 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T16",
+  "order": 16,
+  "section": "C",
+  "title": "Working capital and cash flow: operating cycle, inventory and cash",
+  "standards": [
+    "Syllabus C.2"
+  ],
+  "est_hours": 6,
+  "learning_outcomes": [
+    "C.2 (P2/T2): Analyze an organization's cash flow and working capital requirements, including debtors and creditors management"
+  ],
+  "summary": "This chapter covers working capital management: objectives, policies, overtrading, the cash operating cycle, computing working capital requirements for expansion, inventory management including EOQ, cash budgets with timing lags, and financing working capital for growth.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Working capital and its management",
+      "content": "**Working capital** = current assets (inventories, receivables, cash) − current liabilities (payables, short-term borrowings). It funds day-to-day operations.\n\n**Objectives of working capital management**\n\n- **Liquidity** – enough cash to pay obligations on time.\n- **Profitability** – avoid excessive idle assets that earn little.\n\nThese conflict: high inventories and generous credit support sales and safety but tie up funds and raise costs; very low levels reduce cost but risk stock-outs, lost sales and payment difficulties.\n\n**Policies**\n\n| Policy | Current assets | Risk | Return |\n|---|---|---|---|\n| **Aggressive** | Low inventory, tight credit, stretched payables | High (stock-outs, liquidity stress) | High |\n| **Conservative** | High inventory, liberal credit, prompt payment | Low | Low |\n| **Moderate** | Balanced | Medium | Medium |\n\n**Financing policy** – permanent working capital (the core level always needed) should be financed long-term; fluctuating working capital may be financed short-term (matching).\n\n**Overtrading** – expanding sales too quickly without enough capital, leading to liquidity problems despite profits. Signs: rapid sales growth, rising receivables and inventory, increasing overdraft, falling liquidity ratios.\n\n**Over-capitalisation** – excessive working capital relative to sales, lowering returns.\n\n**Key ratios**\n\n- Current ratio = current assets ÷ current liabilities.\n- Quick ratio = (current assets − inventory) ÷ current liabilities.\n- Inventory, receivable and payable days (S2).",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "The cash operating cycle",
+      "content": "The **cash operating cycle (working capital cycle)** is the time between paying suppliers for materials and receiving cash from customers.\n\n> Cash operating cycle = inventory days (raw materials + WIP + finished goods) + receivable days − payable days\n\n**Formulas (365 or 360-day year as stated)**\n\n- Raw material days = average raw material inventory ÷ annual purchases (or usage) × 365.\n- WIP days = average WIP ÷ annual cost of production × 365.\n- Finished goods days = average finished goods ÷ annual cost of sales × 365.\n- Receivable days = average trade receivables ÷ annual **credit** sales × 365.\n- Payable days = average trade payables ÷ annual **credit** purchases × 365.\n\nOld Spring 2022 examiners noted wrong formulas for inventory days and payable days; old Autumn 2025 included a 2-mark MCQ on receivable days.\n\n**Worked example (own figures, 365 days).** Inventory Rs. 40 million, cost of sales Rs. 292 million; receivables Rs. 54 million, credit sales Rs. 438 million; payables Rs. 20 million, credit purchases Rs. 243.3 million.\n\n- Inventory days = 40 ÷ 292 × 365 = **50 days**.\n- Receivable days = 54 ÷ 438 × 365 = **45 days**.\n- Payable days = 20 ÷ 243.3 × 365 = **30 days**.\n- Cycle = 50 + 45 − 30 = **65 days**.\n\n**Reducing the cycle:** faster production, lower inventory (just-in-time), tighter credit control, discounts for early payment, negotiating longer supplier credit. Each action carries **risks** – lost sales, supplier relations, quality issues – which examiners expect students to discuss with substance.",
+      "source_ids": [
+        "R1",
+        "R3",
+        "R11"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Working capital requirement for a given activity level",
+      "content": "Many questions ask for the **working capital requirement** after an expansion or change. Compute each component and total current assets less current liabilities.\n\n**Component approach**\n\n| Component | Basis |\n|---|---|\n| Raw material inventory | Annual material usage × holding days ÷ days in year |\n| WIP | Production cost × WIP period, with **materials at 100%** and **conversion costs at the stage of completion** (e.g. 50%) |\n| Finished goods | Cost of production (or cost of sales) × holding days |\n| Receivables | **Credit sales** × credit days |\n| Cash | Minimum balance required |\n| Trade payables | **Credit purchases** (and credit expenses) × credit days |\n\n**Spring 2026 Q9 (pass rate 5%) lessons**\n\n- Receivables on **credit sales only** (25% of sales after expansion).\n- **Fixed overheads** remain fixed in total: pre-expansion total plus incremental amount; do not multiply the old rate per unit by the new volume.\n- **Import duty** paid immediately on arrival is **excluded** from trade payables.\n- Expenses with credit periods (for example sales promotion payable in 30 days) are **included** in payables.\n- **WIP** must be included, with conversion costs at **50%** where stated.\n\n**Worked fragment (own figures, 360-day year).** Annual sales Rs. 720 million, 40% on credit, 45 days: receivables = 720 × 40% × 45 ÷ 360 = **Rs. 36 million**. Materials Rs. 300 million (excluding duty of Rs. 30 million paid on arrival), 60 days' credit: payables = 300 × 60 ÷ 360 = **Rs. 50 million**.",
+      "source_ids": [
+        "R1",
+        "R13"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Inventory management",
+      "content": "Inventory management balances **holding costs** (storage, insurance, obsolescence, financing) against **ordering costs** and **stock-out costs**.\n\n**Economic order quantity (EOQ)**\n\n> EOQ = √(2 × Co × D ÷ Ch)\n\nwhere D is annual demand, Co the cost per order and Ch the holding cost per unit per year.\n\n**Worked example (own figures).** D = 24,000 units; Co = Rs. 3,000; Ch = Rs. 10 per unit per year.\n\n- EOQ = √(2 × 3,000 × 24,000 ÷ 10) = √14,400,000 = **3,795 units** (rounded).\n- Orders per year = 24,000 ÷ 3,795 ≈ 6.3 orders.\n- Annual ordering cost ≈ 6.324 × Rs. 3,000 = Rs. 18,972; holding cost = 3,795 ÷ 2 × Rs. 10 = Rs. 18,975 – equal at EOQ.\n\n**Reorder level** = maximum usage × maximum lead time (no stock-out), or average usage × lead time + safety (buffer) stock.\n\n**Other techniques**\n\n- **Just-in-time (JIT)** – minimal inventory, frequent deliveries; needs reliable suppliers.\n- **ABC analysis** – focus control on high-value items.\n- **Bulk discounts** – compare total cost at EOQ with cost at the discount quantity.\n- **Inventory systems** – perpetual records, barcodes, ERP.\n\n**Example of policy effect.** Reducing inventory days from 50 to 35 on cost of sales of Rs. 292 million releases 292 × 15 ÷ 365 = **Rs. 12 million** of cash.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Cash management and cash budgets",
+      "content": "**Cash budgets** forecast receipts and payments to identify surpluses and shortages.\n\n**Format (month-wise or cumulative as required)**\n\n| | Month 1 | Month 2 | Month 3 |\n|---|---|---|---|\n| Opening balance | X | X | X |\n| Receipts: cash sales, collections from receivables (with lags), other | X | X | X |\n| Payments: suppliers (with lags), wages, overheads (excluding depreciation), capital spending, taxes, dividends | (X) | (X) | (X) |\n| Closing balance | X | X | X |\n\n**Key adjustments**\n\n- **Timing lags** – collections and payments in the right months; old Autumn 2023 examiners noted September items wrongly taken in October.\n- **Different lags for different channels** – old Autumn 2025: cash-on-delivery and card sales had similar lags but high-value items differed; card receipts came five days after sale.\n- **Purchases from margins and inventory changes** – purchases = cost of sales + closing inventory − opening inventory.\n- **Non-cash items** (depreciation) excluded.\n- Old Autumn 2024 required a **cumulative nine-month** budget, not monthly; read the requirement.\n\n**Worked fragment (own figures).** Sales: April Rs. 10m, May Rs. 12m, June Rs. 15m; 30% cash, 70% collected next month. June receipts = 30% × Rs. 15m + 70% × Rs. 12m = Rs. 4.5m + Rs. 8.4m = **Rs. 12.9 million**.\n\n**Managing cash:** invest surpluses short-term; arrange overdrafts or running finance for deficits; use cash pooling and electronic collections.",
+      "source_ids": [
+        "R1",
+        "R11",
+        "R9",
+        "R7"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Financing growth and working capital decisions",
+      "content": "Growth increases working capital needs because inventories and receivables rise with sales.\n\n**Additional working capital finance (old Spring 2023 Q8)**\n\n1. Compute new levels of inventory, receivables and payables at the higher sales.\n2. Increase in net working capital = new level − current level.\n3. Less internally generated funds, such as **retained profit** for the year (examiners noted students ignored this).\n4. Remaining amount = external finance required.\n\n**Worked example (own figures).** Current sales Rs. 400 million with net working capital at 20% of sales (Rs. 80 million). Sales grow 25% to Rs. 500 million: required working capital = 20% × Rs. 500 million = Rs. 100 million; increase Rs. 20 million. Retained profit for the year Rs. 12 million → external finance **Rs. 8 million**.\n\n**Maximum sustainable growth without external finance** can be estimated by solving for the sales increase where extra working capital equals retained profit (old Spring 2023 Q8(b) required algebra).\n\n**Validating management views with numbers (old Spring 2022).** If management claims following industry average ratios would reduce working capital, compute the cycle under both policies and compare – a general discussion without figures earned little credit.\n\n**Risks of shortening the cycle**\n\n- Tight credit → lost customers.\n- Low inventory → stock-outs and production stoppages.\n- Delayed payments → loss of supplier goodwill, discounts and supply.\n\n**Example comparison.** Company cycle 70 days vs industry 55 days on cost of sales of Rs. 365 million: aligning saves 15 days × Rs. 1 million per day = **Rs. 15 million** of working capital.",
+      "source_ids": [
+        "R1",
+        "R5",
+        "R3"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Working capital",
+      "definition": "Current assets less current liabilities."
+    },
+    {
+      "term": "Cash operating cycle",
+      "definition": "Inventory days plus receivable days minus payable days."
+    },
+    {
+      "term": "Overtrading",
+      "definition": "Rapid expansion without sufficient working capital."
+    },
+    {
+      "term": "Aggressive policy",
+      "definition": "Low working capital levels for high return and high risk."
+    },
+    {
+      "term": "EOQ",
+      "definition": "Order quantity minimising total ordering and holding costs."
+    },
+    {
+      "term": "Reorder level",
+      "definition": "Inventory level triggering a new order."
+    },
+    {
+      "term": "Cash budget",
+      "definition": "Forecast of cash receipts, payments and balances."
+    },
+    {
+      "term": "Permanent working capital",
+      "definition": "Minimum level of working capital always required."
+    },
+    {
+      "term": "Just-in-time",
+      "definition": "Inventory system receiving goods only as needed."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Cash operating cycle",
+      "content": "Inventory days + receivable days − payable days",
+      "when_to_use": "Working capital cycle."
+    },
+    {
+      "name": "Receivable days",
+      "content": "Trade receivables ÷ credit sales × 365 (or 360)",
+      "when_to_use": "Credit management."
+    },
+    {
+      "name": "Payable days",
+      "content": "Trade payables ÷ credit purchases × 365 (or 360)",
+      "when_to_use": "Supplier credit."
+    },
+    {
+      "name": "EOQ",
+      "content": "√(2 × Co × D ÷ Ch)",
+      "when_to_use": "Inventory ordering."
+    },
+    {
+      "name": "Purchases",
+      "content": "Cost of sales + closing inventory − opening inventory",
+      "when_to_use": "Cash budgets."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Inventory days 55, receivable days 40, payable days 35. Compute the cash operating cycle and suggest one way to shorten it.",
+      "solution_steps": [
+        "Cycle = 55 + 40 − 35 = 60 days.",
+        "Shorten by reducing inventory through better demand forecasting (or tighter credit control)."
+      ],
+      "final_answer": "60 days.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "After expansion (360-day year): sales Rs. 900 million, 30% on credit with 60 days; raw materials Rs. 360 million held 30 days, bought on 45 days' credit (duty of Rs. 40 million included in materials and paid on arrival); finished goods cost Rs. 600 million held 15 days. Compute receivables, raw material inventory, finished goods and payables.",
+      "solution_steps": [
+        "Receivables = Rs. 900m × 30% × 60 ÷ 360 = Rs. 45 million.",
+        "Raw material inventory = Rs. 360m × 30 ÷ 360 = Rs. 30 million.",
+        "Finished goods = Rs. 600m × 15 ÷ 360 = Rs. 25 million.",
+        "Payables exclude duty: (Rs. 360m − Rs. 40m) × 45 ÷ 360 = Rs. 40 million.",
+        "Net of these items = Rs. 45m + Rs. 30m + Rs. 25m − Rs. 40m = Rs. 60 million."
+      ],
+      "final_answer": "Net working capital from these items Rs. 60 million.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Prepare June's cash receipts and payments: sales May Rs. 20m, June Rs. 24m (40% cash, 60% next month); purchases are 60% of next month's sales (July sales Rs. 25m), paid one month after purchase; wages Rs. 3m paid in month; depreciation Rs. 1m; opening cash Rs. 2m.",
+      "solution_steps": [
+        "Receipts June = 40% × Rs. 24m + 60% × Rs. 20m = Rs. 9.6m + Rs. 12m = Rs. 21.6m.",
+        "Purchases in May (for June sales) = 60% × Rs. 24m = Rs. 14.4m, paid in June.",
+        "Payments June = Rs. 14.4m + Rs. 3m wages = Rs. 17.4m (depreciation excluded).",
+        "Closing cash = Rs. 2m + Rs. 21.6m − Rs. 17.4m = Rs. 6.2m."
+      ],
+      "final_answer": "Closing cash Rs. 6.2 million.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Computing receivables on total sales.",
+      "correct_way": "Use credit sales only."
+    },
+    {
+      "mistake": "Multiplying a fixed overhead rate per unit by new volume.",
+      "correct_way": "Keep fixed overheads fixed; add only incremental fixed costs."
+    },
+    {
+      "mistake": "Including import duty paid on arrival in trade payables.",
+      "correct_way": "Exclude items without credit periods."
+    },
+    {
+      "mistake": "Ignoring WIP or valuing conversion costs at 100% when 50% complete.",
+      "correct_way": "Include WIP with the correct completion percentage."
+    },
+    {
+      "mistake": "Including depreciation in cash budgets.",
+      "correct_way": "Depreciation is non-cash."
+    },
+    {
+      "mistake": "Ignoring retained profit when computing additional finance.",
+      "correct_way": "Deduct internally generated funds."
+    }
+  ],
+  "exam_tips": [
+    "List each working capital component separately with its basis.",
+    "Use the day-count convention given (360 or 365).",
+    "Check timing lags carefully in cash budgets.",
+    "Support policy views with numbers and discuss risks."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "The cash operating cycle equals inventory days plus receivable days minus:",
+      "options": [
+        "Payable days",
+        "Cash days",
+        "WIP days",
+        "Sales days"
+      ],
+      "answer": 0,
+      "explanation": "Formula.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Rapid sales growth with an increasing overdraft may indicate:",
+      "options": [
+        "Over-capitalisation",
+        "Overtrading",
+        "Conservative policy",
+        "High liquidity"
+      ],
+      "answer": 1,
+      "explanation": "Overtrading.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which item is excluded from a cash budget?",
+      "options": [
+        "Wages paid",
+        "Capital expenditure",
+        "Depreciation",
+        "Tax paid"
+      ],
+      "answer": 2,
+      "explanation": "Non-cash.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "EOQ minimises the total of:",
+      "options": [
+        "Sales and purchases",
+        "Discounts and taxes",
+        "Stock-outs only",
+        "Ordering and holding costs"
+      ],
+      "answer": 3,
+      "explanation": "Definition.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Receivables Rs. 30m, credit sales Rs. 365m. Receivable days (365):",
+      "options": [
+        "30 days",
+        "36 days",
+        "12 days",
+        "45 days"
+      ],
+      "answer": 0,
+      "explanation": "30 ÷ 365 × 365.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "D 10,000; Co Rs. 200; Ch Rs. 4. EOQ is:",
+      "options": [
+        "500 units",
+        "1,000 units",
+        "2,000 units",
+        "707 units"
+      ],
+      "answer": 1,
+      "explanation": "√(2×200×10,000÷4).",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Import duty paid immediately on arrival should be:",
+      "options": [
+        "Included in payables",
+        "Added to receivables",
+        "Excluded from payables",
+        "Treated as WIP"
+      ],
+      "answer": 2,
+      "explanation": "Spring 2026 comment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "An aggressive working capital policy involves:",
+      "options": [
+        "High inventories",
+        "Liberal credit",
+        "Prompt supplier payment",
+        "Low current assets"
+      ],
+      "answer": 3,
+      "explanation": "Policy.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Purchases equal cost of sales plus closing inventory minus:",
+      "options": [
+        "Opening inventory",
+        "Payables",
+        "Depreciation",
+        "Receivables"
+      ],
+      "answer": 0,
+      "explanation": "Formula.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Fixed overhead Rs. 400m at 200,000 units; Rs. 50m added after expansion to 300,000 units. Total fixed overhead:",
+      "options": [
+        "Rs. 600m",
+        "Rs. 450m",
+        "Rs. 650m",
+        "Rs. 400m"
+      ],
+      "answer": 1,
+      "explanation": "400 + 50.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Working capital at 25% of sales; sales grow from Rs. 200m to Rs. 260m; retained profit Rs. 10m. External finance:",
+      "options": [
+        "Rs. 15m",
+        "Rs. 10m",
+        "Rs. 5m",
+        "Rs. 25m"
+      ],
+      "answer": 2,
+      "explanation": "Increase 15 − 10.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A risk of cutting receivable days sharply is:",
+      "options": [
+        "Higher inventory",
+        "Lower purchases",
+        "Better supplier terms",
+        "Loss of customers"
+      ],
+      "answer": 3,
+      "explanation": "Risk.",
+      "section_id": "S2"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain the conflict between liquidity and profitability in working capital management.",
+      "model_answer": "1. Liquidity requires adequate inventory, receivables and cash to meet obligations.\n2. Profitability requires minimising idle assets that earn little.\n3. High working capital is safe but costly; low working capital is cheaper but risky.\n4. Management chooses a policy (aggressive, moderate, conservative) balancing the two.",
+      "marking_points": [
+        {
+          "point": "Liquidity",
+          "marks": 1
+        },
+        {
+          "point": "Profitability",
+          "marks": 1
+        },
+        {
+          "point": "Trade-off",
+          "marks": 1
+        },
+        {
+          "point": "Policy",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Average inventory Rs. 60m, cost of sales Rs. 438m, receivables Rs. 72m, credit sales Rs. 584m, payables Rs. 30m, credit purchases Rs. 365m (365-day year). Compute the cycle and suggest two ways to reduce it with a risk for each.",
+      "model_answer": "1. Inventory days = 60 ÷ 438 × 365 = **50 days**.\n2. Receivable days = 72 ÷ 584 × 365 = **45 days**.\n3. Payable days = 30 ÷ 365 × 365 = **30 days**.\n4. Cycle = 50 + 45 − 30 = **65 days**.\n5. JIT purchasing reduces inventory; risk of stock-outs.\n6. Early payment discounts reduce receivables; risk of discount cost exceeding benefit.",
+      "marking_points": [
+        {
+          "point": "Inventory",
+          "marks": 1
+        },
+        {
+          "point": "Receivables",
+          "marks": 1
+        },
+        {
+          "point": "Payables",
+          "marks": 1
+        },
+        {
+          "point": "Cycle",
+          "marks": 1
+        },
+        {
+          "point": "Action 1",
+          "marks": 1
+        },
+        {
+          "point": "Action 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain how to compute the working capital requirement for an expansion and list four common errors.",
+      "model_answer": "1. Compute each current asset (inventories by stage, receivables, cash) and current liability (payables) at the new activity level.\n2. Value WIP with materials at 100% and conversion costs at the stage of completion.\n3. Error: receivables on total instead of credit sales.\n4. Error: scaling fixed overheads with volume.\n5. Error: including duty paid on arrival in payables.\n6. Error: omitting expenses with credit periods from payables.",
+      "marking_points": [
+        {
+          "point": "Components",
+          "marks": 1
+        },
+        {
+          "point": "WIP",
+          "marks": 1
+        },
+        {
+          "point": "Error 1",
+          "marks": 1
+        },
+        {
+          "point": "Error 2",
+          "marks": 1
+        },
+        {
+          "point": "Error 3",
+          "marks": 1
+        },
+        {
+          "point": "Error 4",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    }
+  ],
+  "student_questions": [
+    "Should I use 360 or 365 days?",
+    "Is cash included in working capital requirement?",
+    "How do I value WIP for working capital?",
+    "What is the difference between permanent and fluctuating working capital?",
+    "How does JIT affect the cash cycle?",
+    "Should depreciation be in the working capital calculation?",
+    "How do bulk discounts change EOQ decisions?",
+    "What signs show overtrading?",
+    "Is a negative cash cycle possible?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Spring 2026",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Revised working capital requirement after expansion (Q9 pass rate 5%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q5",
+      "marks": 15,
+      "what_was_tested": "Cash budget for an online retailer: different collection lags, margins and inventory (Q5 pass rate 2%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q1(x)",
+      "marks": 2,
+      "what_was_tested": "MCQ: receivable days calculation",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6",
+      "marks": 16,
+      "what_was_tested": "Cumulative nine-month net cash flows (Q6 pass rate 4%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q7",
+      "marks": 13,
+      "what_was_tested": "Month-wise cash budget for a quarter (Q7 pass rate 56%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q8(a)",
+      "marks": 3,
+      "what_was_tested": "Additional working capital finance for 25% sales growth (Q8 pass rate 16%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q8(b)",
+      "marks": 6,
+      "what_was_tested": "Maximum sales growth under independent assumptions (Q8 pass rate 16%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q8(a)",
+      "marks": 3,
+      "what_was_tested": "Cash operating cycle for next year (Q8 pass rate 54%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q8(b)",
+      "marks": 4,
+      "what_was_tested": "Validate CFO's view on working capital using ratios (Q8 pass rate 54%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q8(c)",
+      "marks": 3,
+      "what_was_tested": "Actions to reduce the cycle and related risks (Q8 pass rate 54%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "The Autumn 2025 Q1 MCQ numbering (x) for receivable days is inferred from the order of extracted marks; the exact serial was not confirmed.",
+    "Spring 2023 Q8(b) marks combine 2 + 4 marks for two sub-parts.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

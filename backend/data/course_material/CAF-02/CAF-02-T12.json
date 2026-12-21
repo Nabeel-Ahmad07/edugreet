@@ -1,0 +1,679 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T12",
+  "order": 12,
+  "section": "B",
+  "title": "Income from other sources, gifts and dividends",
+  "standards": [
+    "Syllabus B.b.1"
+  ],
+  "est_hours": 5,
+  "learning_outcomes": [
+    "B.b.1 (P2/T2): Compute income, taxable income and tax thereon under various heads of income for non-corporates i.e. salary, income from property, income from business, capital gains and income from other sources"
+  ],
+  "summary": "This chapter covers income from other sources: the residual head and listed items, deductions under section 40, dividends and deemed dividends, profit on debt and zakat, gifts and cash receipts, royalty, prizes, amenities and sub-lease rent, with a combined computation.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Income from other sources: the residual head",
+      "content": "**Section 39** charges income of every kind that is **not included under any other head** (except exempt income) under **Income from Other Sources**. It also specifically lists items, including:\n\n- **dividends**;\n- **royalties** (if not business income);\n- **profit on debt** (interest and similar returns) of a person not in a business of lending;\n- **ground rent**;\n- **rent from the sub-lease** of land or a building;\n- income from the lease of a building **together with plant or machinery**;\n- amounts for **amenities, utilities or services** connected with renting property (section 15(3A));\n- consideration for **vacating** premises;\n- annuities and pensions not under salary;\n- prizes and winnings;\n- certain **gifts** and unexplained receipts (S5).\n\n**Why it matters.** The head determines what deductions are allowed and whether income is taxed in the normal regime or separately at fixed rates.\n\n**Examples of classification**\n\n| Receipt | Head |\n|---|---|\n| Sub-lease rent of a shop | Other sources (Spring 2026 examiners) |\n| Rent of a generator | Other sources (old Autumn 2025 examiners) |\n| Interest on a savings certificate | Other sources |\n| Royalty from a book written as a hobby | Other sources |\n| Interest earned by a bank | Business |\n\nA sole proprietor's bank profit on idle business funds may still be other sources if lending is not the business; follow the question's facts.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Deductions against income from other sources: section 40",
+      "content": "**Section 40** allows deductions in computing income from other sources:\n\n- expenditure incurred **wholly and exclusively** to derive the income (other than capital expenditure);\n- **depreciation, initial allowance and amortisation** on assets used to earn the income (for example plant let with a building) as if they were business assets;\n- for profit on debt, expenses of collecting it in limited cases.\n\n**No deduction** is allowed against income taxed **separately** at fixed rates (for example dividends and profit on debt taxed under final or separate regimes), since tax is on the gross amount.\n\n**Restrictions similar to business:** section 21-type disallowances apply, such as personal expenditure and payments not through banking channels where specified.\n\n**Example.** Kashif lets a building with machinery for Rs. 2,400,000 a year. Machinery WDV is Rs. 3,000,000 (15%), building WDV Rs. 5,000,000 (10%), and he pays insurance Rs. 60,000.\n\n- Depreciation: 15% × Rs. 3,000,000 = Rs. 450,000; 10% × Rs. 5,000,000 = Rs. 500,000.\n- Income from other sources = Rs. 2,400,000 − Rs. 450,000 − Rs. 500,000 − Rs. 60,000 = **Rs. 1,390,000**.\n\nThe repairs allowance of one-fifth does **not** apply here, because this is not income from property.\n\n**Loan by bearer cheque.** The old Autumn 2024 examiners treated a loan received by bearer cheque as income from other sources (S5).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R8"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Dividends",
+      "content": "**Meaning of dividend (section 2).** Dividend includes any distribution by a company of accumulated profits to shareholders, and extends to:\n\n- distributions of assets on **liquidation** to the extent of accumulated profits;\n- distributions on **reduction of capital** to the extent of accumulated profits;\n- **loans or advances** by a private company to a shareholder (or for the shareholder's benefit) to the extent of accumulated profits, in specified cases;\n- payments by a company on behalf of, or for the individual benefit of, a shareholder.\n\nThe old Autumn 2025 paper asked whether various receipts (including liquidation distributions) were dividends; the old Spring 2019 examiners noted payments for a shareholder's benefit count as dividends.\n\n**Taxation.** Dividends are taxed **separately** at rates in Division III of Part I of the First Schedule, with the tax **withheld** by the paying company, generally as a **final tax**. The rates printed in the 2025 and 2026 papers were:\n\n- **15%** generally;\n- **25%** where the paying company has no tax payable because of exemption, losses or credits (old Spring 2025 rate page).\n\n**Gross-up.** If a question gives the **net** dividend received after withholding of 15%, gross dividend = net ÷ 85%.\n\n**Example.** Net dividend received Rs. 425,000 at 15% withholding: gross = Rs. 425,000 ÷ 85% = **Rs. 500,000**; tax deducted = Rs. 75,000, which is the final liability.\n\n**Dividend from an exempt company** taxed at the higher rate: old Spring 2025 examiners required gross-up at the correct rate.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R10",
+        "R12",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Profit on debt and zakat",
+      "content": "**Profit on debt** means interest, profit, mark-up or any return on a debt, deposit, certificate, bond or similar instrument. For individuals it is income from other sources unless the person carries on a lending business.\n\n**Taxation.** Banks and financial institutions **withhold** tax on profit on debt (section 151). For individuals the tax is taxed separately at the rate printed in the paper (Spring 2026 rate page showed 20%; Autumn 2026 showed 15%, reflecting the facts of each question). Examiners of Autumn 2026 noted that interest and gains in that question were under the **normal regime** rather than final tax, with withholding tax credited; always follow the regime stated in the paper.\n\n**Gross-up.** If interest is given net of withholding, gross it up: net ÷ (1 − rate). Autumn 2026 examiners: savings certificate interest received after 15% withholding had to be grossed up by dividing by 85%.\n\n**Zakat.** Zakat deducted at source by the bank on a profit on debt is a **deductible allowance** under section 60 against total income (T13). Spring 2026 examiners noted students did not deduct zakat correctly; zakat deducted from the principal amount is also deductible if paid under the Zakat and Ushr Ordinance.\n\n**Example.** Net profit on deposit received Rs. 680,000 after 15% withholding; zakat of Rs. 50,000 deducted by the bank.\n\n- Gross profit = Rs. 680,000 ÷ 85% = Rs. 800,000.\n- Tax withheld = Rs. 120,000.\n- Zakat Rs. 50,000 is a deductible allowance.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R16",
+        "R14"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Gifts, loans and unexplained receipts",
+      "content": "The ITO uses income from other sources to tax certain receipts that may represent undisclosed income.\n\n**Cash loans, advances, deposits and gifts.** Section 39(3) treats as income from other sources any amount received as a **loan, advance, deposit or gift** otherwise than through a crossed cheque or **banking channel**, from a person holding or not holding an NTN, subject to specified exceptions and thresholds. The purpose is to stop people explaining wealth by unverifiable cash receipts.\n\n**Gifts of property by non-relatives.** The fair market value of property received as a gift by an individual from a person who is **not a relative** is chargeable as income from other sources. A **relative** (section 85) includes a spouse, parents, grandparents, children, grandchildren, siblings and their lineal relatives, and certain in-laws, aunts and uncles as defined.\n\n**Old Autumn 2025 paper.** Students had to deal with a gift in kind from an uncle, a cash gift from a father and gifts in kind from friends. Examiners noted that students wrongly treated the uncle as outside the meaning of relative, and wrongly treated the father's **cash** gift as exempt without considering the manner of receipt.\n\n**Example.** Sana receives: a car worth Rs. 3,000,000 from a friend; a flat worth Rs. 15,000,000 from her mother; Rs. 500,000 cash in hand from a cousin's friend.\n\n- Car from a non-relative: Rs. 3,000,000 taxable.\n- Flat from mother (relative): not taxable.\n- Cash not through a banking channel: taxable under s39(3), Rs. 500,000.\n\nTotal income from other sources = **Rs. 3,500,000**.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R12"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Other items: royalty, prizes and amenities",
+      "content": "**Royalties.** Royalty from a literary, artistic or scientific work, when not part of a business, is income from other sources. Where a royalty or lump sum relates to work done over several years, a spreading or averaging option may be available (Autumn 2026 MCQ on royalty from a literary work; old Spring 2024 paper tested an alternative taxation option for royalty).\n\n**Prizes and winnings.** Prize bonds, lotteries, quiz prizes and crossword winnings are taxed by withholding at fixed rates, as a final tax.\n\n**Amenities and services charged to tenants** are income from other sources; expenses of providing them (electricity, security) are deductible under section 40.\n\n**Sub-lease rent.** If a tenant sub-lets, the sub-lease rent less rent paid for the same space is income from other sources (Spring 2026).\n\n**Consideration for vacating premises.** A lump sum received by a tenant for vacating property is income from other sources.\n\n**Support payments.** Payments under an agreement to live apart are **exempt** under section 48 (old Spring 2021 examiners).\n\n**Interest-free loans from employer** are salary, not other sources.\n\n**Example.** Ali rents a shop at Rs. 100,000 per month and sub-lets half of it at Rs. 80,000 per month for the whole year.\n\n- Sub-lease rent = Rs. 80,000 × 12 = Rs. 960,000.\n- Rent paid for half = Rs. 50,000 × 12 = Rs. 600,000.\n- Income from other sources = **Rs. 360,000** (if the remaining half is used in his business, the other Rs. 600,000 is a business expense).",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R6",
+        "R16"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Combined other sources computation",
+      "content": "**Facts (tax year 2027).** Javed, resident, receives:\n\n1. Gross rent of a warehouse let with forklifts Rs. 3,000,000; forklift WDV Rs. 2,000,000; building WDV Rs. 6,000,000.\n2. Security services charged to the warehouse tenant Rs. 240,000; cost to Javed Rs. 180,000.\n3. Dividend received net Rs. 850,000 (15% withheld, final).\n4. Profit on savings received net Rs. 425,000 (15% withheld, normal regime as stated in the question).\n5. A watch worth Rs. 400,000 gifted by a business associate.\n\n**Normal regime – income from other sources**\n\n| Item | Rs. |\n|---|---|\n| Warehouse rent with plant | 3,000,000 |\n| Less depreciation forklifts 15% × Rs. 2,000,000 | (300,000) |\n| Less depreciation building 10% × Rs. 6,000,000 | (600,000) |\n| Security services net: Rs. 240,000 − Rs. 180,000 | 60,000 |\n| Profit on savings gross: Rs. 425,000 ÷ 85% | 500,000 |\n| Gift from non-relative at FMV | 400,000 |\n| **Total (normal regime)** | **3,060,000** |\n\n**Separate block:** dividend gross = Rs. 850,000 ÷ 85% = **Rs. 1,000,000**, tax Rs. 150,000 withheld as final tax.\n\n**Tax credit:** withholding on savings of Rs. 75,000 (Rs. 500,000 − Rs. 425,000) is adjusted against Javed's total tax liability.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Income from other sources",
+      "definition": "Residual head for income not covered by other heads (s39)."
+    },
+    {
+      "term": "Dividend",
+      "definition": "Distribution of accumulated profits by a company, including deemed dividends."
+    },
+    {
+      "term": "Profit on debt",
+      "definition": "Interest, mark-up or other return on a debt or deposit."
+    },
+    {
+      "term": "Gross-up",
+      "definition": "Converting a net receipt to its gross amount: net ÷ (1 − withholding rate)."
+    },
+    {
+      "term": "Relative",
+      "definition": "Spouse, lineal ascendants/descendants, siblings and specified relations under s85."
+    },
+    {
+      "term": "Sub-lease rent",
+      "definition": "Rent received by a tenant from sub-letting; income from other sources."
+    },
+    {
+      "term": "Final tax",
+      "definition": "Tax withheld that discharges the liability on that income."
+    },
+    {
+      "term": "Zakat",
+      "definition": "Islamic levy deducted under the Zakat Ordinance; deductible allowance under s60."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Gross-up",
+      "content": "Gross = net ÷ (1 − rate), e.g. net ÷ 85% at 15%",
+      "when_to_use": "Dividends and profit on debt given net."
+    },
+    {
+      "name": "Plant-and-building letting",
+      "content": "Rent − depreciation on plant and building − expenses (no 1/5 repairs)",
+      "when_to_use": "s39/s40."
+    },
+    {
+      "name": "Sub-lease",
+      "content": "Sub-lease rent − rent paid for the sub-let portion",
+      "when_to_use": "Sub-letting."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "Classify: (a) interest on a bank deposit of a salaried person; (b) sub-lease rent of a shop; (c) rent of a house; (d) prize from a TV quiz; (e) dividend from a listed company.",
+      "solution_steps": [
+        "(a) Profit on debt – other sources.",
+        "(b) Sub-lease rent – other sources.",
+        "(c) Rent of a building – income from property.",
+        "(d) Prize – other sources (withholding at fixed rate).",
+        "(e) Dividend – other sources, taxed separately."
+      ],
+      "final_answer": "All except (c) fall under other sources.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "Hamid received a net dividend of Rs. 1,275,000 after 15% withholding and a net dividend of Rs. 300,000 after 25% withholding from a company with tax losses. Compute gross dividends and tax withheld.",
+      "solution_steps": [
+        "First: gross = Rs. 1,275,000 ÷ 85% = Rs. 1,500,000; tax = Rs. 225,000.",
+        "Second: gross = Rs. 300,000 ÷ 75% = Rs. 400,000; tax = Rs. 100,000.",
+        "Total gross = Rs. 1,900,000; total tax withheld = Rs. 325,000 (final)."
+      ],
+      "final_answer": "Gross dividends Rs. 1,900,000; tax Rs. 325,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Iqra received during tax year 2027: Rs. 2,000,000 from her brother by bank transfer; jewellery worth Rs. 1,200,000 from her uncle; a laptop worth Rs. 300,000 from a colleague; Rs. 800,000 cash in hand described as a loan from a friend. Compute income from other sources.",
+      "solution_steps": [
+        "Brother is a relative and the transfer is through a bank – not taxable.",
+        "Uncle is a relative – gift in kind not taxable.",
+        "Colleague is not a relative – laptop at FMV Rs. 300,000 taxable.",
+        "Cash loan not through a banking channel – taxable under s39(3): Rs. 800,000.",
+        "Income from other sources = Rs. 300,000 + Rs. 800,000 = Rs. 1,100,000."
+      ],
+      "final_answer": "Income from other sources Rs. 1,100,000.",
+      "section_id": "S5"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Applying the 1/5 repairs allowance to a building let with plant.",
+      "correct_way": "That rent is other sources; deduct depreciation and actual expenses instead."
+    },
+    {
+      "mistake": "Using net dividend or interest figures.",
+      "correct_way": "Gross up by dividing by (1 − withholding rate)."
+    },
+    {
+      "mistake": "Adding final-tax dividends to slab income.",
+      "correct_way": "Keep them as a separate block."
+    },
+    {
+      "mistake": "Treating an uncle as not a relative.",
+      "correct_way": "Uncles fall within the relative definition used for gifts."
+    },
+    {
+      "mistake": "Ignoring the manner of receipt of cash gifts and loans.",
+      "correct_way": "Cash receipts outside banking channels can be taxed under s39(3)."
+    }
+  ],
+  "exam_tips": [
+    "Check the tax regime of each item (normal, final, separate) as stated in the paper.",
+    "Show the gross-up arithmetic explicitly.",
+    "Use a relative/non-relative and banking/non-banking test for gifts.",
+    "Separate amenity income and its costs from rent."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Rent from sub-letting a shop is chargeable as:",
+      "options": [
+        "Income from other sources",
+        "Income from property",
+        "Business income",
+        "Capital gains"
+      ],
+      "answer": 0,
+      "explanation": "s39.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Net dividend Rs. 170,000 after 15% withholding. Gross dividend is:",
+      "options": [
+        "Rs. 195,500",
+        "Rs. 200,000",
+        "Rs. 170,000",
+        "Rs. 225,000"
+      ],
+      "answer": 1,
+      "explanation": "Rs. 170,000 ÷ 85%.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Against rent of a building let with plant, the 1/5 repairs allowance is:",
+      "options": [
+        "Fully allowed",
+        "Allowed at half",
+        "Not allowed",
+        "Allowed on plant only"
+      ],
+      "answer": 2,
+      "explanation": "Not property income.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Support payments under an agreement to live apart are:",
+      "options": [
+        "Taxable salary",
+        "Other sources",
+        "Capital gain",
+        "Exempt from tax"
+      ],
+      "answer": 3,
+      "explanation": "s48.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Zakat deducted by a bank on profit on debt is:",
+      "options": [
+        "A deductible allowance",
+        "A tax credit",
+        "Not deductible",
+        "Added to income"
+      ],
+      "answer": 0,
+      "explanation": "s60.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A car gifted by a friend is taxed at:",
+      "options": [
+        "Its original cost",
+        "Its fair market value",
+        "Nil",
+        "50% of value"
+      ],
+      "answer": 1,
+      "explanation": "Non-relative gift.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A loan by a private company to a shareholder out of accumulated profits may be:",
+      "options": [
+        "Always exempt",
+        "Salary income",
+        "A deemed dividend",
+        "Business income"
+      ],
+      "answer": 2,
+      "explanation": "Dividend definition.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "A lump sum received by a tenant for vacating premises is:",
+      "options": [
+        "Capital gain",
+        "Exempt",
+        "Income from property",
+        "Income from other sources"
+      ],
+      "answer": 3,
+      "explanation": "s39.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Net interest Rs. 340,000 after 15% withholding is grossed up to:",
+      "options": [
+        "Rs. 400,000",
+        "Rs. 391,000",
+        "Rs. 340,000",
+        "Rs. 425,000"
+      ],
+      "answer": 0,
+      "explanation": "÷ 85%.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Rs. 1,000,000 cash in hand received as a loan from a friend is:",
+      "options": [
+        "Exempt as a loan",
+        "Taxable under section 39(3)",
+        "Taxable only if not repaid",
+        "Business income"
+      ],
+      "answer": 1,
+      "explanation": "Non-banking receipt.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Depreciation on machinery let with a building is deductible under:",
+      "options": [
+        "Section 15A",
+        "Section 21",
+        "Section 40",
+        "Section 60"
+      ],
+      "answer": 2,
+      "explanation": "s40.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "Distribution on liquidation in excess of accumulated profits is:",
+      "options": [
+        "A dividend",
+        "Salary",
+        "Exempt income",
+        "Not a dividend"
+      ],
+      "answer": 3,
+      "explanation": "Dividend only to extent of accumulated profits.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "List four items chargeable under income from other sources.",
+      "model_answer": "1. Dividends.\n2. Profit on debt of a person not in a lending business.\n3. Rent from sub-lease of land or a building.\n4. Rent from a building let with plant and machinery.",
+      "marking_points": [
+        {
+          "point": "Dividends",
+          "marks": 1
+        },
+        {
+          "point": "Profit on debt",
+          "marks": 1
+        },
+        {
+          "point": "Sub-lease",
+          "marks": 1
+        },
+        {
+          "point": "Building with plant",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "Saad received: profit on deposit net Rs. 850,000 after 15% withholding (normal regime per question); zakat deducted Rs. 40,000; dividend net Rs. 510,000 after 15% (final). Compute amounts to include and explain treatment.",
+      "model_answer": "1. Gross profit on deposit = Rs. 850,000 ÷ 85% = **Rs. 1,000,000** included in other sources.\n2. Tax withheld Rs. 150,000 is credited against liability.\n3. Zakat Rs. 40,000 is a deductible allowance from total income.\n4. Gross dividend = Rs. 510,000 ÷ 85% = **Rs. 600,000**.\n5. Dividend tax Rs. 90,000 is final; the dividend is a separate block.",
+      "marking_points": [
+        {
+          "point": "Gross profit",
+          "marks": 1
+        },
+        {
+          "point": "Credit",
+          "marks": 1
+        },
+        {
+          "point": "Zakat",
+          "marks": 1
+        },
+        {
+          "point": "Gross dividend",
+          "marks": 1
+        },
+        {
+          "point": "Final tax",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Nadeem lets a factory with machinery for Rs. 4,000,000 a year (machinery WDV Rs. 5,000,000; building WDV Rs. 8,000,000; insurance Rs. 100,000) and receives a TV worth Rs. 250,000 from a supplier. Compute income from other sources.",
+      "model_answer": "1. Rent with plant Rs. 4,000,000 is other sources.\n2. Machinery depreciation 15% × Rs. 5,000,000 = **Rs. 750,000**.\n3. Building depreciation 10% × Rs. 8,000,000 = **Rs. 800,000**.\n4. Insurance Rs. 100,000 deductible; no 1/5 repairs allowance.\n5. Gift from a supplier (non-relative) at FMV **Rs. 250,000**.\n6. Income = Rs. 4,000,000 − Rs. 750,000 − Rs. 800,000 − Rs. 100,000 + Rs. 250,000 = **Rs. 2,600,000**.",
+      "marking_points": [
+        {
+          "point": "Head",
+          "marks": 1
+        },
+        {
+          "point": "Machinery depreciation",
+          "marks": 1
+        },
+        {
+          "point": "Building depreciation",
+          "marks": 1
+        },
+        {
+          "point": "Insurance/no repairs",
+          "marks": 1
+        },
+        {
+          "point": "Gift",
+          "marks": 1
+        },
+        {
+          "point": "Total",
+          "marks": 1
+        }
+      ],
+      "section_id": "S7"
+    }
+  ],
+  "student_questions": [
+    "Is interest from Pakistani savings certificates final tax?",
+    "How do I know if a gift is from a relative?",
+    "Are dividends from foreign companies taxed separately?",
+    "Can I deduct bank charges against profit on debt?",
+    "Is a prize bond prize included in taxable income?",
+    "What if a cash gift is below a small threshold?",
+    "Is royalty from a book always other sources?",
+    "Can expenses on amenities exceed the charges received?",
+    "Is zakat on a savings account deductible?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(b)",
+      "marks": 5,
+      "what_was_tested": "Interest after 15% withholding grossed up; ESS gain; normal vs final regime (Q6 pass rate 35%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(i)",
+      "marks": 1,
+      "what_was_tested": "MCQ: royalty on a literary work",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(b)",
+      "marks": 7,
+      "what_was_tested": "Members' profit on deposits with zakat, grossed up (Q6 pass rate 37%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q7",
+      "marks": 17,
+      "what_was_tested": "Sub-lease rent as income from other sources (Q7 pass rate 33%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q4(a)",
+      "marks": 5,
+      "what_was_tested": "Whether amounts (e.g. liquidation distributions) are dividends (Q4 pass rate 40%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q5(b)",
+      "marks": 3,
+      "what_was_tested": "Gifts from uncle in kind, father in cash and friends in kind (Q5 pass rate 49%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q2(a)",
+      "marks": 11,
+      "what_was_tested": "Generator rent as other sources (Q2 pass rate 39%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1(b)",
+      "marks": null,
+      "what_was_tested": "Alternative taxation option for royalty (from examiners' comments)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q4(a)",
+      "marks": null,
+      "what_was_tested": "Support payment exempt under other sources (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf"
+    },
+    {
+      "session": "Spring 2019",
+      "question_no": "Q5(b)",
+      "marks": null,
+      "what_was_tested": "Dividend definition includes payment for shareholder benefit (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Income Tax Ordinance, 2001 - amended up to 30 June 2026 (includes Finance Act 2026; applies from tax year 2027)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/2026724177725705IncomeTaxOrdinanace2001.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Spring-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Section 39(3) (loans, advances, deposits and gifts not through banking channels) and the rule on gifts of property by non-relatives were not re-read in the 2026 text; thresholds and exceptions are not stated.",
+    "The definition of relative in s85 is summarised; whether every 'uncle' relationship qualifies was taken from the old Autumn 2025 examiners' comments.",
+    "Dividend and profit on debt rates for tax year 2027 were not extracted; rates quoted are those printed in the 2025 and 2026 papers.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

@@ -1,0 +1,849 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T13",
+  "order": 13,
+  "section": "C",
+  "title": "Leases",
+  "standards": [
+    "IFRS 16"
+  ],
+  "est_hours": 10,
+  "learning_outcomes": [
+    "C.2 (P2/T2): Apply the principles and concepts for recognition, measurement, presentation and disclosure of leases (excluding modification, sale and leaseback and reassessment)"
+  ],
+  "summary": "This chapter covers IFRS 16 within the CAF 6 scope: identifying a lease and the lease term, lessee initial and subsequent measurement (including payments in advance, residual value guarantees, revaluation of ROU assets and current/non-current split), the short-term and low-value exemptions, lessor classification, finance leases, manufacturer or dealer lessors and operating leases. Modifications, sale and leaseback and reassessment are excluded. Leases are examined in nearly every session for 8-17 marks.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Identifying a lease and the lease term",
+      "content": "IFRS 16 *Leases* sets out recognition, measurement, presentation and disclosure for lessees and lessors. The syllabus **excludes lease modifications, sale and leaseback, and reassessment** (C.2).\n\n**A contract is, or contains, a lease** if it conveys the **right to control the use of an identified asset** for a period of time in exchange for consideration. Control exists when the customer has throughout the period:\n\n1. the right to obtain **substantially all the economic benefits** from use of the asset; and\n2. the right to **direct the use** of the asset (how and for what purpose it is used).\n\n**Identified asset**\n\n- Explicitly or implicitly specified in the contract. A capacity portion is identified only if it is physically distinct or represents substantially all the capacity.\n- **Not** identified if the supplier has a **substantive substitution right**: it can practically substitute alternative assets **and** would benefit economically from doing so.\n\n**Spring 2024 Q3 (8 marks):** students had to evaluate whether extra contract terms (for example supplier substitution rights, or restrictions on use) would stop a photocopier contract from being a lease. The examiners said terms (ii) and (iii) were often wrongly concluded and reasons were missing. **Spring 2022 Q9:** an arrangement that was **not** a lease was treated as one. **Autumn 2022 Q6(viii)** tested supplier substitution rights.\n\n**Lease term** = the non-cancellable period, plus periods covered by an **extension option** the lessee is **reasonably certain** to exercise, plus periods covered by a **termination option** the lessee is reasonably certain **not** to exercise.\n\n**Autumn 2024 Q5:** the lease could be extended to 5 years, but a **penalty on return** at the end of year 3 meant the term was **3 years**. Students used 5 years and so left the penalty out of the lease payments.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R16"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Lessee: initial measurement",
+      "content": "At the **commencement date**, a lessee recognises a **lease liability** and a **right-of-use (ROU) asset**.\n\n**Lease liability** = present value of the lease payments not yet paid, discounted at the **interest rate implicit in the lease** if it can be readily determined, otherwise at the lessee's **incremental borrowing rate (IBR)**.\n\n**Lease payments include**\n\n- **Fixed** payments, less lease incentives receivable.\n- **Variable payments that depend on an index or rate** (measured using the index at commencement).\n- Amounts expected to be payable under **residual value guarantees**: only the **expected shortfall**.\n- The **exercise price of a purchase option** if reasonably certain to be exercised.\n- **Termination penalties** if the lease term reflects termination.\n\n**ROU asset** = lease liability + lease payments made at or before commencement − lease incentives received + **initial direct costs** + estimated **dismantling and restoration** costs (recognised as a provision under IAS 37).\n\n**Examiners' comments**\n\n- **Autumn 2026 Q7:** students used the implicit rate of 4.5% per half-year, which was **not known to the lessee**. The **IBR of 5%** had to be used. Rentals were also treated as annual or in arrears, although they were **semi-annual in advance**.\n- **Spring 2026 Q2:** students included the whole guaranteed residual value of Rs. 4 million in the lessee's liability. The lessee expected the asset to be worth Rs. 3 million, so only the **expected shortfall of Rs. 1 million** belonged in the liability.\n- **Spring 2025 Q4:** a 16% rate had been used instead of the correct 11%. **Autumn 2025 Q8:** initial direct costs were left out of the ROU asset.\n- **Spring 2021 Q5:** a decommissioning cost was added to the ROU asset without the matching liability and its unwinding.\n\n**Payments in advance:** the first payment is made at commencement, so it is not discounted.",
+      "source_ids": [
+        "R2",
+        "R26",
+        "R24"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Lessee: subsequent measurement and presentation",
+      "content": "**Lease liability (amortised cost)**\n\n- Add **interest** (opening balance after any payment in advance × rate per period): Dr Finance cost; Cr Lease liability.\n- Deduct **payments**: Dr Lease liability; Cr Cash.\n\n**ROU asset (cost model)** = cost less accumulated depreciation and impairment.\n\n- Depreciate over the **shorter of the lease term and the useful life**.\n- If ownership transfers at the end, or a **purchase option** is reasonably certain to be exercised, depreciate over the **useful life** of the asset. **Spring 2025 Q4:** because of a purchase option, depreciation had to be over **7 years**, not the 4-year lease term.\n\n**Revaluation model.** If the lessee revalues the class of PPE that the ROU asset belongs to, it may revalue those ROU assets too. **Autumn 2026 Q7:** a downward revaluation was calculated **before** charging depreciation, or taken to OCI although there was no surplus; a later upward revaluation had to be split between **reversing the earlier loss** (profit or loss) and the **revaluation surplus** (OCI).\n\n**Current and non-current portions**\n\n- **Current portion** = the reduction in the liability over the next 12 months: next payments due within 12 months **less** the interest that will accrue in future (interest already accrued at the year end is part of the current portion).\n- **Non-current** = remainder.\n- **Autumn 2026 Q7:** the 2024 closing liability was understated because interest for July–December had not been accrued; the correct current portions were Rs. 52.72 million and Rs. 55.05 million.\n\n**Presentation:** ROU assets separately or within PPE (disclosed); lease liabilities separately or disclosed; interest in finance costs; depreciation in operating costs; cash paid for principal in **financing activities**.\n\n**Disclosure:** ROU depreciation by class, interest expense, expense for short-term and low-value leases, total cash outflow, additions to ROU assets, a **maturity analysis** of lease liabilities, and carrying amounts by class.",
+      "source_ids": [
+        "R2",
+        "R26",
+        "R20"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Recognition exemptions",
+      "content": "A lessee may choose **not** to apply the full model to:\n\n| Exemption | Election | Condition |\n|---|---|---|\n| **Short-term leases** | By **class** of underlying asset | Lease term of **12 months or less** at commencement, with **no purchase option** |\n| **Low-value assets** | **Lease by lease** | The underlying asset is of low value **when new** (for example laptops, phones, small office furniture), regardless of the lessee's size |\n\n**Accounting under an exemption:** lease payments are an **expense**, on a **straight-line** basis over the lease term (or another systematic basis that better reflects the pattern of benefit). No ROU asset or lease liability is recognised.\n\n**Points to remember**\n\n- A **car** or a **vehicle** is normally **not** low-value, because it is not low-value when new.\n- An asset is low-value only if the lessee can benefit from it on its own (or with readily available resources), and it is not highly dependent on other assets.\n- If a lessee **subleases** an asset, the head lease does not qualify as a low-value lease.\n- Using the short-term exemption requires disclosure of the expense.\n\n**Spring 2024 Q6(viii)** (one of the weakest MCQs) asked which assets IFRS 16 allows to be exempted from the ROU model. **Autumn 2024 Q6(ix)** (also weak) asked which items are lease payments for a lessee: fixed payments and index-linked payments are; usage-based variable payments are not (they are expensed when incurred).\n\n**Variable payments based on performance or usage** (for example a percentage of sales) are **not** included in the lease liability. They are expensed as incurred.",
+      "source_ids": [
+        "R2",
+        "R16"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Lessor: classification and finance leases",
+      "content": "A lessor classifies each lease at inception as a **finance lease** (transfers **substantially all the risks and rewards** incidental to ownership) or an **operating lease** (does not).\n\n**Indicators of a finance lease**\n\n1. **Ownership transfers** to the lessee by the end of the term.\n2. The lessee has a **purchase option** at a price expected to be well below fair value, so exercise is reasonably certain.\n3. The lease term is for the **major part of the economic life**.\n4. The **present value of the lease payments** is at least **substantially all** of the fair value.\n5. The asset is **specialised** so that only the lessee can use it without major modification.\n\n**Spring 2026 Q2:** students classified the lease as **operating** although it covered **five of six years** of the equipment's life. **Autumn 2025 Q8:** the terms were borderline, so both classifications were accepted if applied consistently. Students **mixed** them, for example derecognising the asset and still depreciating it.\n\n**Finance lease accounting (lessor)**\n\n- Derecognise the asset; recognise a **net investment in the lease** = PV of lease payments receivable + PV of the **unguaranteed residual value**, at the **implicit rate**. Guaranteed residual values are part of the lease payments.\n- **Finance income** = net investment × implicit rate, each period: Dr Net investment; Cr Finance income.\n- Receipts reduce the net investment.\n- **Gross investment** = undiscounted lease payments + unguaranteed residual value. The difference is unearned finance income.\n- Initial direct costs (other than for manufacturer or dealer lessors) are included in the net investment.\n\n**Spring 2026 Q2:** the residual value component was often wrong: students left out the guaranteed or unguaranteed residual value, or used the lessee's expected value. **Spring 2021 Q5(b):** the maturity analysis was missing, and the unguaranteed residual value was left out of gross investment.",
+      "source_ids": [
+        "R2",
+        "R24",
+        "R22"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Manufacturer or dealer lessors and operating leases",
+      "content": "**Manufacturer or dealer lessor (finance lease)** recognises, at commencement:\n\n| Item | Measurement |\n|---|---|\n| **Revenue** | **Lower of** the fair value of the asset and the PV of the lease payments at a **market rate** of interest |\n| **Cost of sales** | Cost (or carrying amount) of the asset **less** the PV of the unguaranteed residual value |\n| **Selling profit or loss** | Revenue − cost of sales, recognised at commencement |\n| Costs of obtaining the lease | **Expensed** at commencement |\n\nIf an artificially low interest rate is quoted, selling profit is limited to that which would arise using a market rate.\n\n**Examiners' comments**\n\n- **Spring 2023 Q7(a):** students ignored the **lower of fair value and PV** rule for revenue and used a residual value of Rs. 5 million or Rs. 3 million instead of Rs. 8 million.\n- **Autumn 2021 Q6:** lease rentals were set using one rate, but revenue (PV) had to use the market rate of **15%**; the PV of the residual value was not deducted from cost of sales; a lease in part (iii) was wrongly treated as finance instead of operating.\n\n**Operating leases (lessor)**\n\n- Keep the asset in the statement of financial position and **depreciate** it over its useful life.\n- Recognise **lease income on a straight-line basis** over the lease term, even if payments vary (for example rent-free periods). The difference is **accrued** or deferred income.\n- Add **initial direct costs** to the carrying amount of the asset and expense them over the lease term on the same basis as lease income.\n\n**Autumn 2025 Q8 (operating approach):** the machine was depreciated over 5 years instead of its **7-year** useful life; rental income for 2023 was missed and 2024 income was recorded at Rs. 44 million instead of **Rs. 40 million**.",
+      "source_ids": [
+        "R2",
+        "R12",
+        "R6"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Lease",
+      "definition": "A contract conveying the right to control the use of an identified asset for a period in exchange for consideration."
+    },
+    {
+      "term": "Lease term",
+      "definition": "The non-cancellable period plus option periods the lessee is reasonably certain to extend (or not to terminate)."
+    },
+    {
+      "term": "Incremental borrowing rate",
+      "definition": "The rate the lessee would pay to borrow, over a similar term and with similar security, the funds needed for a similar asset."
+    },
+    {
+      "term": "Right-of-use asset",
+      "definition": "The lessee's asset representing its right to use the underlying asset for the lease term."
+    },
+    {
+      "term": "Lease liability",
+      "definition": "The present value of lease payments not yet paid."
+    },
+    {
+      "term": "Residual value guarantee",
+      "definition": "A guarantee that the asset's value at the end of the lease will be at least a specified amount; the lessee includes only the expected shortfall."
+    },
+    {
+      "term": "Unguaranteed residual value",
+      "definition": "The part of the residual value whose realisation is not assured or is guaranteed only by a lessor-related party."
+    },
+    {
+      "term": "Net investment in the lease",
+      "definition": "The gross investment discounted at the interest rate implicit in the lease."
+    },
+    {
+      "term": "Finance lease",
+      "definition": "A lease that transfers substantially all the risks and rewards incidental to ownership."
+    },
+    {
+      "term": "Short-term lease",
+      "definition": "A lease with a term of 12 months or less at commencement and no purchase option."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Lessee initial measurement",
+      "content": "Lease liability = PV(fixed payments + index-linked payments + expected RVG shortfall + purchase option if reasonably certain + termination penalties) at implicit rate or IBR\nROU asset = Liability + payments at/before commencement − incentives + initial direct costs + restoration provision",
+      "when_to_use": "Initial recognition."
+    },
+    {
+      "name": "Lessee subsequent",
+      "content": "Interest = (opening liability − payment in advance) × rate per period\nDepreciation = ROU ÷ shorter of lease term and useful life (useful life if ownership transfers or purchase option reasonably certain)\nCurrent portion = payments in next 12 months − future interest within them",
+      "when_to_use": "Each year end."
+    },
+    {
+      "name": "Lessor finance lease",
+      "content": "Net investment = PV(lease payments incl. guaranteed RV) + PV(unguaranteed RV) at implicit rate\nFinance income = Net investment × rate\nGross investment = undiscounted payments + UGRV",
+      "when_to_use": "Finance lessor."
+    },
+    {
+      "name": "Manufacturer/dealer lessor",
+      "content": "Revenue = lower of fair value and PV of lease payments at market rate\nCost of sales = Cost − PV of UGRV\nSelling costs expensed",
+      "when_to_use": "Dealer leases."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "On 1 January 2026 Rashid Limited leased a machine for 5 years at Rs. 10 million a year, payable in arrears on 31 December. The implicit rate is not known; the IBR is 10%. Initial direct costs were Rs. 0.5 million. The machine's useful life is 8 years; there is no purchase option.\nCalculate the lease liability and ROU asset at commencement, the 2026 interest and depreciation, and the current and non-current liability at 31 December 2026, with journals.",
+      "solution_steps": [
+        "Lease liability = 10 × annuity factor (10%, 5 years) 3.7908 = Rs. 37.908 million.",
+        "ROU asset = 37.908 + 0.5 = Rs. 38.408 million. Journal: Dr ROU asset 38.408; Cr Lease liability 37.908; Cr Cash 0.5.",
+        "Interest 2026 = 37.908 × 10% = 3.791. Payment 10. Closing liability = 37.908 + 3.791 − 10 = 31.699.",
+        "Depreciation over the 5-year lease term (shorter than 8 years) = 38.408 ÷ 5 = 7.682.",
+        "Journals: Dr Finance cost 3.791; Cr Lease liability 3.791. Dr Lease liability 10; Cr Cash 10. Dr Depreciation 7.682; Cr Accumulated depreciation 7.682.",
+        "Current portion = 2027 payment 10 − 2027 interest (31.699 × 10% = 3.170) = 6.830; non-current = 31.699 − 6.830 = 24.869.",
+        "Second check: 31.699 = 10 × annuity factor (10%, 4 years) 3.1699 ✓."
+      ],
+      "final_answer": "Liability Rs. 37.91m and ROU Rs. 38.41m at commencement; 2026 interest Rs. 3.79m, depreciation Rs. 7.68m; liability at year end Rs. 31.70m (current Rs. 6.83m, non-current Rs. 24.87m).",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "On 1 January 2026 Shazia Limited leased a machine for 3 years with six semi-annual payments of Rs. 20 million in advance (1 January and 1 July). The implicit rate (4.5% per half-year) is not known to Shazia; its IBR is 5% per half-year. Shazia guarantees a residual value of Rs. 12 million at the end and expects the machine to be worth Rs. 8 million then. No initial direct costs.\nCalculate the lease liability and ROU asset, the 2026 finance cost and depreciation, and the current and non-current portions at 31 December 2026.",
+      "solution_steps": [
+        "Use the IBR (5%), because the implicit rate is not known to the lessee.",
+        "PV of payments (annuity due, 6 periods) = 20 × (1 + 4.3295) = 106.590. PV of expected RVG shortfall (12 − 8 = 4) = 4 ÷ 1.05⁶ = 2.985. Liability = 109.575 = ROU asset.",
+        "1 January: first payment 20 → liability 89.575. Interest Jan–Jun = 89.575 × 5% = 4.479 → 94.054. 1 July payment 20 → 74.054. Interest Jul–Dec = 3.703 → 77.756 at 31 December.",
+        "Finance cost 2026 = 4.479 + 3.703 = 8.181. Depreciation = 109.575 ÷ 3 = 36.525.",
+        "Next 12 months' payments: 1 January 2027 (20) and 1 July 2027 (20) = 40. Future interest within them (Jan–Jun 2027) = (77.756 − 20) × 5% = 2.888.",
+        "Current portion = 40 − 2.888 = 37.112; non-current = 77.756 − 37.112 = 40.644.",
+        "Second check: after the 1 July 2027 payment the liability would be 57.756 + 2.888 − 20 = 40.644 = non-current ✓."
+      ],
+      "final_answer": "Liability and ROU at commencement Rs. 109.58m; finance cost Rs. 8.18m; depreciation Rs. 36.52m; liability at 31 December 2026 Rs. 77.76m (current Rs. 37.11m, non-current Rs. 40.64m).",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Tariq Machines Limited manufactures and leases out machines. On 1 January 2026 it leased a machine to a customer for 4 years at Rs. 25 million a year in arrears. The machine cost Rs. 70 million to make and normally sells for Rs. 90 million. The market interest rate is 10%, which is also the rate implicit in the lease. The unguaranteed residual value at the end of the lease is Rs. 6 million. Costs of arranging the lease were Rs. 1 million. The lease is a finance lease.\nCalculate revenue, cost of sales, selling profit, the net investment and 2026 finance income, with journals.",
+      "solution_steps": [
+        "PV of lease payments at 10% = 25 × 3.1699 = 79.247. PV of UGRV = 6 ÷ 1.10⁴ = 4.098.",
+        "Revenue = lower of fair value (90) and PV of lease payments (79.247) = 79.247.",
+        "Cost of sales = 70 − 4.098 = 65.902. Selling profit = 79.247 − 65.902 = 13.345. Arrangement costs of 1 are expensed.",
+        "Net investment = 79.247 + 4.098 = 83.345.",
+        "Journals (1 January): Dr Net investment 79.247; Cr Revenue 79.247. Dr Cost of sales 65.902; Dr Net investment 4.098; Cr Inventory 70. Dr Selling expenses 1; Cr Cash 1.",
+        "Finance income 2026 = 83.345 × 10% = 8.334: Dr Net investment 8.334; Cr Finance income 8.334. Receipt: Dr Cash 25; Cr Net investment 25. Closing net investment = 66.679.",
+        "Second check: gross investment = 4 × 25 + 6 = 106; unearned finance income = 106 − 83.345 = 22.655 over 4 years ✓."
+      ],
+      "final_answer": "Revenue Rs. 79.25m; cost of sales Rs. 65.90m; selling profit Rs. 13.34m (arrangement cost Rs. 1m expensed); net investment Rs. 83.34m; 2026 finance income Rs. 8.33m; closing net investment Rs. 66.68m.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using the implicit rate when it is not known to the lessee.",
+      "correct_way": "Use the implicit rate only if readily determinable; otherwise the IBR."
+    },
+    {
+      "mistake": "Including the whole guaranteed residual value in the lessee's liability.",
+      "correct_way": "Include only the amount expected to be payable (the shortfall)."
+    },
+    {
+      "mistake": "Discounting all payments as if in arrears when they are in advance.",
+      "correct_way": "The first advance payment is not discounted; interest accrues on the balance after it."
+    },
+    {
+      "mistake": "Depreciating the ROU asset over the lease term when a purchase option is reasonably certain.",
+      "correct_way": "Use the asset's useful life when ownership transfers or a purchase option is reasonably certain."
+    },
+    {
+      "mistake": "Measuring the current portion as the next instalments in full.",
+      "correct_way": "Deduct the future interest included in those instalments; include interest already accrued."
+    },
+    {
+      "mistake": "For dealer lessors, recognising revenue at fair value regardless of PV.",
+      "correct_way": "Revenue is the lower of fair value and PV at a market rate; deduct PV of UGRV from cost of sales."
+    },
+    {
+      "mistake": "Mixing finance and operating lease treatment for a lessor.",
+      "correct_way": "Classify once and apply that model consistently."
+    }
+  ],
+  "exam_tips": [
+    "Draw a lease timeline marking payment dates, advance or arrears, and the year end.",
+    "Lay out the liability table: opening, payment in advance, balance, interest, payment in arrears, closing.",
+    "Check each item for the lease liability: fixed, index-linked, RVG shortfall, purchase option, penalties.",
+    "For the lessor, decide classification first and state the reasons."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A lessee measures its lease liability using:",
+      "options": [
+        "The incremental borrowing rate in all cases, even if the implicit rate is known",
+        "The implicit rate if readily determinable, otherwise the incremental borrowing rate",
+        "The risk-free rate for the lease term, adjusted for the lessee's credit rating",
+        "The lessor's weighted average cost of capital at the commencement date"
+      ],
+      "answer": 1,
+      "explanation": "IFRS 16 requires the implicit rate if readily determinable; otherwise the lessee's IBR.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A lessee may elect not to recognise an ROU asset for:",
+      "options": [
+        "A long-term lease contract involving a delivery van asset",
+        "A short-term manufacturing lease contract for a factory building",
+        "Leases of 12 months or less with no purchase option attached",
+        "Any operating lease agreement below Rs. 10 million in value"
+      ],
+      "answer": 2,
+      "explanation": "The short-term exemption applies to leases of 12 months or less without a purchase option.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Which is included in the cost of the right-of-use asset?",
+      "options": [
+        "Variable payments based on sales",
+        "Lease payments due after year 3 that are optional and not reasonably certain",
+        "General office overheads",
+        "Initial direct costs"
+      ],
+      "answer": 3,
+      "explanation": "Initial direct costs are added to the ROU asset.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A lease that transfers substantially all the risks and rewards of ownership is classified by the lessor as:",
+      "options": [
+        "A finance lease",
+        "An operating lease",
+        "A short-term lease",
+        "A service contract"
+      ],
+      "answer": 0,
+      "explanation": "That is the definition of a finance lease.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A lessee guarantees a residual value of Rs. 6 million and expects the asset to be worth Rs. 4.5 million at the end. The amount included in lease payments is:",
+      "options": [
+        "Rs. 6 million",
+        "Rs. 4.5 million",
+        "Rs. 1.5 million",
+        "Nil"
+      ],
+      "answer": 2,
+      "explanation": "Only the amount expected to be payable under the guarantee (6 − 4.5 = 1.5) is included.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "A lease has a non-cancellable term of 3 years and a 2-year extension option. A large penalty applies if the asset is returned after 3 years, making extension reasonably certain. The lease term is:",
+      "options": [
+        "3 years",
+        "2 years",
+        "1 year",
+        "5 years"
+      ],
+      "answer": 3,
+      "explanation": "Periods under an extension option the lessee is reasonably certain to exercise are included.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "An ROU asset of Rs. 60 million, lease term 4 years, asset useful life 10 years, with a purchase option reasonably certain to be exercised. Annual depreciation is:",
+      "options": [
+        "Rs. 6 million",
+        "Rs. 15 million",
+        "Rs. 10 million",
+        "Rs. 12 million"
+      ],
+      "answer": 0,
+      "explanation": "With a reasonably certain purchase option, depreciate over the useful life: 60 ÷ 10 = 6.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Variable lease payments of 2% of the lessee's sales are:",
+      "options": [
+        "Included in the lease liability at estimated amounts",
+        "Expensed when incurred",
+        "Added to the ROU asset",
+        "Ignored"
+      ],
+      "answer": 1,
+      "explanation": "Payments linked to usage or performance are not lease payments; they are expensed.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A lessor's net investment in a finance lease includes:",
+      "options": [
+        "Only fixed payments",
+        "The asset's carrying amount",
+        "The PV of lease payments receivable plus the PV of the unguaranteed residual value",
+        "The undiscounted payments"
+      ],
+      "answer": 2,
+      "explanation": "Net investment is the gross investment discounted at the implicit rate.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Four annual payments of Rs. 10 million in advance; rate 10%. The initial lease liability (before the first payment) is closest to:",
+      "options": [
+        "Rs. 31.7 million",
+        "Rs. 40.0 million",
+        "Rs. 38.7 million",
+        "Rs. 34.9 million"
+      ],
+      "answer": 3,
+      "explanation": "10 × (1 + 2.4869) = 34.87. Rs. 31.7 million treats the payments as in arrears.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "A dealer leases equipment with fair value Rs. 50 million. PV of lease payments at the market rate is Rs. 46 million. Cost Rs. 35 million; PV of unguaranteed residual Rs. 2 million. Selling profit is:",
+      "options": [
+        "Rs. 13 million",
+        "Rs. 11 million",
+        "Rs. 15 million",
+        "Rs. 9 million"
+      ],
+      "answer": 0,
+      "explanation": "Revenue = lower of 50 and 46 = 46; cost of sales = 35 − 2 = 33; profit = 46 − 33 = 13.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "An operating lease gives the lessee 6 months rent-free, then Rs. 2 million a month for the remaining 30 months of a 3-year lease. The lessor's annual lease income is:",
+      "options": [
+        "Rs. 24 million",
+        "Rs. 20 million",
+        "Rs. 18 million",
+        "Rs. 22 million"
+      ],
+      "answer": 1,
+      "explanation": "Total 30 × 2 = 60 over 3 years = 20 a year on a straight-line basis.",
+      "section_id": "S6"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain the conditions for a contract to contain a lease under IFRS 16, including the effect of a supplier's substitution right.",
+      "model_answer": "1. A lease conveys the **right to control the use of an identified asset** for a period in exchange for consideration.\n2. The asset must be **identified**, explicitly or implicitly; a capacity portion must be physically distinct or substantially all of the capacity.\n3. The customer must have the right to obtain **substantially all the economic benefits** from use throughout the period.\n4. The customer must have the right to **direct how and for what purpose** the asset is used.\n5. A supplier's **substitution right** prevents an identified asset if it is **substantive**: the supplier can practically substitute alternatives and would benefit economically.\n6. If substitution is only allowed for repairs or is not economically beneficial, it is not substantive and the asset remains identified.",
+      "marking_points": [
+        {
+          "point": "Definition",
+          "marks": 1
+        },
+        {
+          "point": "Identified asset",
+          "marks": 1
+        },
+        {
+          "point": "Economic benefits",
+          "marks": 1
+        },
+        {
+          "point": "Right to direct",
+          "marks": 1
+        },
+        {
+          "point": "Substantive substitution",
+          "marks": 1
+        },
+        {
+          "point": "Non-substantive cases",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 8,
+      "difficulty": "medium",
+      "question": "On 1 January 2026 Umair Limited leased equipment for 4 years at Rs. 12 million a year payable in advance on 1 January. IBR 8% (implicit rate unknown). Initial direct costs Rs. 0.4 million; lease incentive received Rs. 0.6 million. Useful life 6 years; no purchase option.\nPrepare the 2026 journal entries and the extracts (ROU asset, lease liability split, finance cost, depreciation) at 31 December 2026.",
+      "model_answer": "1. PV of payments (annuity due) = 12 × (1 + 2.5771) = **42.925**; after the first payment liability = **30.925**.\n2. ROU asset = 42.925 + 0.4 − 0.6 = **42.725**.\n3. Journals 1 January: Dr ROU 42.925; Cr Lease liability 30.925; Cr Cash 12. Dr ROU 0.4; Cr Cash 0.4. Dr Cash 0.6; Cr ROU 0.6.\n4. Interest 2026 = 30.925 × 8% = **2.474**: Dr Finance cost; Cr Lease liability. Closing liability = **33.399**.\n5. Depreciation = 42.725 ÷ 4 = **10.681** (lease term shorter than useful life).\n6. ROU carrying amount = 42.725 − 10.681 = **32.044**.\n7. Current portion = payment due 1 January 2027 of 12, all of it within 12 months and including accrued interest of 2.474 → **12.000**; non-current = 33.399 − 12 = **21.399**.\n8. Check: 21.399 = 12 × annuity factor (8%, 2 years) 1.7833 ✓.",
+      "marking_points": [
+        {
+          "point": "PV annuity due",
+          "marks": 1
+        },
+        {
+          "point": "ROU with IDC and incentive",
+          "marks": 1
+        },
+        {
+          "point": "Commencement journals",
+          "marks": 1
+        },
+        {
+          "point": "Interest",
+          "marks": 1
+        },
+        {
+          "point": "Depreciation",
+          "marks": 1
+        },
+        {
+          "point": "ROU carrying amount",
+          "marks": 1
+        },
+        {
+          "point": "Current/non-current split",
+          "marks": 1
+        },
+        {
+          "point": "Check",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "On 1 January 2026 Vali Leasing Limited bought equipment for Rs. 100 million and leased it to a customer for 5 years (useful life 6 years) at Rs. 24 million a year in arrears. The lessee guarantees a residual value of Rs. 8 million; Vali expects the equipment to be worth Rs. 10 million at the end. The implicit rate is 9.6%.\nClassify the lease, calculate the net investment and the 2026 finance income, and prepare the extracts for Vali at 31 December 2026.",
+      "model_answer": "1. **Classification:** the term covers 5 of 6 years (major part of life), so it is a **finance lease**; the PV test supports this.\n2. Lease payments include the **guaranteed** residual of 8; the **unguaranteed** residual is 10 − 8 = **2**.\n3. PV at 9.6%: rentals 24 × annuity factor 3.8298 = **91.916**; residual 10 ÷ 1.096⁵ = 10 × 0.6323 = **6.323**.\n4. Net investment = 91.916 + 6.323 = **98.240** (close to the cost of 100; the small difference reflects rounding of the given rate).\n5. Finance income 2026 = 98.240 × 9.6% = **9.431**.\n6. Closing net investment = 98.240 + 9.431 − 24 = **83.671**.\n7. Extracts: statement of profit or loss — finance income Rs. 9.43m; SOFP — net investment in finance lease Rs. 83.67m, split current and non-current.\n8. Current portion = 2027 receipt 24 − 2027 finance income (83.671 × 9.6% = 8.032) = **15.968**; non-current **67.703**.",
+      "marking_points": [
+        {
+          "point": "Classification with reason",
+          "marks": 1
+        },
+        {
+          "point": "GRV in payments / UGRV",
+          "marks": 1
+        },
+        {
+          "point": "PV of rentals",
+          "marks": 1
+        },
+        {
+          "point": "Net investment",
+          "marks": 1
+        },
+        {
+          "point": "Finance income",
+          "marks": 1
+        },
+        {
+          "point": "Closing net investment",
+          "marks": 1
+        },
+        {
+          "point": "Extracts",
+          "marks": 1
+        },
+        {
+          "point": "Current/non-current split",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    }
+  ],
+  "student_questions": [
+    "How do I know if a contract contains a lease?",
+    "Which discount rate should the lessee use?",
+    "How is a residual value guarantee treated by the lessee?",
+    "How do payments in advance change the calculation?",
+    "Over what period is the right-of-use asset depreciated?",
+    "How do I split the lease liability into current and non-current?",
+    "Which leases can be exempted?",
+    "How does a lessor decide between finance and operating leases?",
+    "How does a manufacturer lessor calculate revenue?",
+    "How is rent-free period income treated in an operating lease?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q7",
+      "marks": 14,
+      "what_was_tested": "Lessee: ROU note under revaluation model (8) and lease liability movement with current/non-current portions (6); IBR 5% per half-year, semi-annual payments in advance; 38% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q2",
+      "marks": 12,
+      "what_was_tested": "Lessor and lessee extracts: finance lease (5 of 6 years), net investment with guaranteed and unguaranteed residual values, lessee includes only the expected Rs. 1m shortfall; 73% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q8",
+      "marks": 15,
+      "what_was_tested": "Lessor (borderline finance or operating; net investment Rs. 183m at 14%) and lessee (initial direct costs in ROU) journals for 2023–2024; 67% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q4",
+      "marks": 10,
+      "what_was_tested": "Correcting journal entries for a lessee: rate 11% not 16%; purchase option means 7-year depreciation; 35% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q5",
+      "marks": 10,
+      "what_was_tested": "Lessee journals: lease term 3 years because of a return penalty, rate 14% throughout, payments in advance; 64% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q6(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: which items are lease payments for the lessee (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q3",
+      "marks": 8,
+      "what_was_tested": "Evaluate whether additional contract terms affect classification of a photocopier contract as a lease; 56% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(i)",
+      "marks": 2,
+      "what_was_tested": "MCQ: revenue a car dealer recognises when it leases out a car (dealer lessor)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: assets exempt from the right-of-use model (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Lessor finance lease extracts, including tax information; 49% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q7",
+      "marks": 17,
+      "what_was_tested": "Manufacturer/dealer lessor journals (lower of FV and PV; residual Rs. 8m) (7) and lessee extracts with 10% rate and mid-year current portion (10); 43% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q1",
+      "marks": 9,
+      "what_was_tested": "Lessor finance lease notes at the end of the first year; 46% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6(viii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: IFRS 16 statements including supplier substitution rights (one of the least well answered)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "Lessee extracts and notes (12) and unguaranteed residual value (3); one arrangement was not a lease; 25% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q6",
+      "marks": null,
+      "what_was_tested": "Manufacturer/dealer lessor (rentals at 10%, PV at 15%, PV of residual deducted from cost of sales), revenue limited to lower of FV and PV, an operating lease in part (iii)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q5",
+      "marks": null,
+      "what_was_tested": "Lessee (IBR, guaranteed residual value, decommissioning) and lessor (maturity analysis, UGRV in gross investment)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q5",
+      "marks": null,
+      "what_was_tested": "Lessor operating lease classification, accrued rental income, quarterly payments with rent-free period, ROU depreciation for 9 months",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q5",
+      "marks": null,
+      "what_was_tested": "Lease with a purchase option wrongly included in lease payments (within a correction of error question)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R24",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R25",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R26",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Annuity factors are rounded to four decimal places; small rounding differences may arise.",
+    "W3: the rate of 9.6% is rounded, so the net investment (Rs. 98.24m) is slightly below the asset's cost of Rs. 100m; in an exam question the implicit rate would equate the two.",
+    "Comment-only sessions (Spring 2020 to Autumn 2021, Autumn 2019): marks are null.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

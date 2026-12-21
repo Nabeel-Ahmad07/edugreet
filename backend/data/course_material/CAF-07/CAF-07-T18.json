@@ -1,0 +1,714 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T18",
+  "order": 18,
+  "section": "C",
+  "title": "Investment appraisal: NPV, IRR and payback",
+  "standards": [
+    "Syllabus C.3"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "C.3 (P2/T2): Compute NPV, IRR and Payback for a given project"
+  ],
+  "summary": "This chapter covers investment appraisal: relevant cash flows (sunk and opportunity costs, capacity caps, commitments), NPV with inflation and timing, tax and reducing balance allowances, a comprehensive NPV example, IRR by interpolation and payback, and evaluating mutually exclusive options.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Investment appraisal methods and relevant cash flows",
+      "content": "**Capital investment appraisal** evaluates long-term projects. CAF 7 requires **NPV**, **IRR** and **payback**.\n\n**Relevant cash flows** are **future**, **incremental** **cash** flows caused by the decision:\n\n- **Include**: initial investment, incremental revenues and costs, working capital investment and release, residual (scrap) value, tax effects, opportunity costs (for example lost rental income from using a building).\n- **Exclude**: **sunk costs** already incurred (feasibility studies, market research done, earlier years' results), **non-cash items** (depreciation, except through tax), **allocated fixed overheads** that do not change, and **finance costs** (interest), because financing is reflected in the discount rate.\n\n**Examiners' points**\n\n- Spring 2026: a **Rs. 15 million feasibility study** already spent was wrongly included as an outflow, distorting depreciation and disposal figures.\n- Old Spring 2024: two years had already passed; revenues and costs for those years were **sunk**.\n- Old Autumn 2022: due diligence cost (sunk) and loan interest should have been ignored.\n- Old Spring 2023: loss of rental income is an **opportunity cost** that affects cash flow, but it was wrongly treated in the tax calculation by some students.\n\n**Capacity limits.** If demand grows beyond capacity, sales are **capped** – Spring 2026 (9,000 units in Year 5) and Autumn 2026 (650,000 cartons, with excess outsourced) both tested this.\n\n**Contractual commitments.** A minimum purchase commitment must be paid even if demand is lower (Autumn 2026: minimum 700,000 cartons).",
+      "source_ids": [
+        "R1",
+        "R19",
+        "R11"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Net present value",
+      "content": "**NPV** discounts all relevant cash flows at the **cost of capital** and sums them.\n\n> NPV = Σ cash flow in year t ÷ (1 + r)^t − initial investment\n\n**Decision rule:** accept projects with **positive NPV**; for mutually exclusive projects choose the **highest NPV**.\n\n**Timing conventions**\n\n- Year 0 = today; cash flows usually assumed at **year ends** unless stated.\n- Working capital invested at the start of the year in which it is needed and released at the end of the project.\n- Growth rates apply from the year stated: Autumn 2026 examiners noted that growth in demand (10%), price (6%) and costs (5%) applied **from Year 2**, because Year 1 figures were given.\n\n**Inflation**\n\n- **Money (nominal) method**: inflate cash flows at their specific inflation rates and discount at the **money cost of capital**.\n- **Real method**: use uninflated cash flows and the **real rate**.\n- Fisher: (1 + money rate) = (1 + real rate) × (1 + inflation).\n- Compound inflation year by year – old Spring 2023 and Autumn 2022 examiners noted students applying inflation only once or from the wrong year.\n\n**Advantages of NPV:** considers time value, all cash flows, and measures wealth increase in absolute terms. **Limitations:** requires a discount rate; estimates are uncertain; less intuitive to non-financial managers.\n\n**Simple example.** Investment Rs. 10 million; inflows Rs. 4 million a year for 3 years; cost of capital 10% (annuity factor 2.487). NPV = Rs. 4m × 2.487 − Rs. 10m = Rs. 9.948m − Rs. 10m = **−Rs. 0.052 million** → reject (marginally).",
+      "source_ids": [
+        "R1",
+        "R21"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Taxation and capital allowances in NPV",
+      "content": "**Tax effects** usually included:\n\n1. **Tax on operating cash flows** – incremental profit before depreciation × tax rate (paid in the same year or one year later, as stated).\n2. **Tax savings on tax depreciation (capital allowances)** – allowance × tax rate.\n3. **Balancing allowance or charge** in the final year – difference between tax written-down value and disposal proceeds.\n4. Tax effects of **working capital** are normally nil, but scenarios may specify otherwise (old Spring 2025: loss on working capital release and gain on sale of equipment had tax effects).\n\n**Reducing balance tax depreciation (25% example)**\n\n| Year | WDV b/f (Rs. m) | Allowance (Rs. m) | Tax saving at 30% (Rs. m) |\n|---|---|---|---|\n| 1 | 50.000 | 12.500 | 3.750 |\n| 2 | 37.500 | 9.375 | 2.813 |\n| 3 | 28.125 | 7.031 | 2.109 |\n| 4 | 21.094 less sale proceeds 10.000 → balancing allowance 11.094 | 11.094 | 3.328 |\n\nTotal allowances = 50 − 10 = Rs. 40 million (cost less proceeds) ✓.\n\n**Old Autumn 2022 errors:** taking the whole remaining balance as the last year's depreciation without considering scrap value, and deducting scrap from cost before applying reducing balance rates.\n\n**Foreign currency projects (old Spring 2025)** – forecast foreign cash flows, convert at forecast exchange rates (or discount at a foreign rate and convert at spot), and allocate subsidies and additional investments to the **correct years**.",
+      "source_ids": [
+        "R1",
+        "R15",
+        "R5"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Comprehensive NPV example",
+      "content": "**Facts (own figures).** Machine cost Rs. 50 million; life 4 years; scrap Rs. 10 million at end of Year 4. Annual pre-tax net cash inflow Rs. 18 million. Working capital Rs. 5 million at start, released at end. Tax 30% paid in the same year; tax depreciation 25% reducing balance (S3). Cost of capital 12%.\n\n**Cash flows (Rs. million)**\n\n| Year | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| Machine | (50.000) | | | | 10.000 |\n| Working capital | (5.000) | | | | 5.000 |\n| Net inflow | | 18.000 | 18.000 | 18.000 | 18.000 |\n| Tax on inflow 30% | | (5.400) | (5.400) | (5.400) | (5.400) |\n| Tax saving on allowances | | 3.750 | 2.813 | 2.109 | 3.328 |\n| **Net cash flow** | **(55.000)** | **16.350** | **15.413** | **14.709** | **30.928** |\n| DF 12% | 1.000 | 0.893 | 0.797 | 0.712 | 0.636 |\n| PV | (55.000) | 14.601 | 12.284 | 10.473 | 19.670 |\n\n**NPV = Rs. 2.028 million (positive) → accept.**\n\n**IRR check at 14%** (DF 0.877, 0.769, 0.675, 0.592): PVs 14.339 + 11.853 + 9.929 + 18.309 = 54.430; NPV = **−Rs. 0.570 million**.\n\nIRR = 12% + 2.028 ÷ (2.028 + 0.570) × 2% = 12% + 1.56% = **13.56%**, above the 12% cost of capital.\n\n**Payback** (undiscounted cumulative): −55.000, −38.650, −23.237, −8.528, +22.400 → payback = 3 + 8.528 ÷ 30.928 = **3.28 years**.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Internal rate of return",
+      "content": "**IRR** is the discount rate at which NPV equals zero. It represents the project's return.\n\n**Linear interpolation**\n\n> IRR = L + NPV_L ÷ (NPV_L − NPV_H) × (H − L)\n\nwhere L is a lower rate giving positive NPV and H a higher rate giving negative NPV.\n\n**Decision rule:** accept if IRR exceeds the cost of capital.\n\n**Old papers.** Old Autumn 2023 Q10 (17 marks) required the IRR of a new product; old Autumn 2022 Q6 asked for the discount rate at which a launch would be financially feasible – effectively the IRR (break-even rate).\n\n**Advantages:** easy to understand as a percentage; no need for a precise cost of capital to rank against a hurdle.\n\n**Limitations:**\n\n- **Multiple IRRs** for non-conventional cash flows (sign changes).\n- **Conflicts with NPV** for mutually exclusive projects of different size or timing – choose by **NPV**, which measures absolute wealth.\n- Assumes reinvestment at the IRR.\n- Interpolation is an approximation.\n\n**Example.** At 10%, NPV = Rs. 3.6 million; at 16%, NPV = −Rs. 1.2 million.\n\nIRR = 10% + 3.6 ÷ (3.6 + 1.2) × 6% = 10% + 0.75 × 6% = **14.5%**.\n\nIf the cost of capital is 13%, accept.",
+      "source_ids": [
+        "R1",
+        "R9",
+        "R5"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Payback and evaluating projects",
+      "content": "**Payback period** – time for cumulative cash inflows to recover the initial investment.\n\n- Even cash flows: payback = investment ÷ annual inflow.\n- Uneven flows: cumulative method with interpolation in the final year.\n- **Discounted payback** uses discounted cash flows.\n\n**Advantages:** simple; emphasises liquidity and risk (quicker recovery). **Limitations:** ignores cash flows after payback and (simple payback) the time value of money; not a measure of profitability.\n\n**Evaluating mutually exclusive projects (old Autumn 2025; Autumn 2026)**\n\n- Compute NPV of each over the **full project life** – old Autumn 2025 examiners noted NPVs computed over four years instead of five.\n- Model volume growth, price and cost changes carefully for each option.\n- **Make vs outsource (Autumn 2026):** Option 1 (outsource) required paying for at least **700,000 cartons** even when demand was 600,000 or 660,000; Option 2 (new line) produced up to **650,000 cartons** and outsourced the excess.\n- Recommend the option with the **higher NPV**, then discuss qualitative factors: quality control, supplier reliability, flexibility, strategic fit.\n\n**Presentation checklist for NPV questions (15 to 17 marks)**\n\n1. Timeline table with all cash flows by year.\n2. Separate workings: volumes (with caps), prices, costs, tax, allowances, working capital.\n3. Discount factors and PVs.\n4. NPV and decision.\n5. Comment on key assumptions and risks.",
+      "source_ids": [
+        "R1",
+        "R17",
+        "R21"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Relevant cash flow",
+      "definition": "Future incremental cash flow caused by a decision."
+    },
+    {
+      "term": "Sunk cost",
+      "definition": "Cost already incurred that cannot be recovered; irrelevant to decisions."
+    },
+    {
+      "term": "Opportunity cost",
+      "definition": "Benefit forgone by choosing one alternative over another."
+    },
+    {
+      "term": "NPV",
+      "definition": "Sum of discounted cash flows minus investment."
+    },
+    {
+      "term": "IRR",
+      "definition": "Discount rate giving an NPV of zero."
+    },
+    {
+      "term": "Payback period",
+      "definition": "Time to recover the initial investment from cash inflows."
+    },
+    {
+      "term": "Balancing allowance",
+      "definition": "Tax relief for the excess of tax WDV over disposal proceeds."
+    },
+    {
+      "term": "Money cost of capital",
+      "definition": "Discount rate including inflation."
+    },
+    {
+      "term": "Capacity cap",
+      "definition": "Maximum output that limits sales regardless of demand."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "NPV",
+      "content": "Σ CF_t ÷ (1 + r)^t − I0",
+      "when_to_use": "Project appraisal."
+    },
+    {
+      "name": "IRR interpolation",
+      "content": "L + NPV_L ÷ (NPV_L − NPV_H) × (H − L)",
+      "when_to_use": "IRR."
+    },
+    {
+      "name": "Fisher equation",
+      "content": "(1 + money rate) = (1 + real rate) × (1 + inflation)",
+      "when_to_use": "Inflation."
+    },
+    {
+      "name": "Payback (uneven)",
+      "content": "Years before recovery + unrecovered amount ÷ cash flow in recovery year",
+      "when_to_use": "Payback."
+    },
+    {
+      "name": "Tax saving on allowance",
+      "content": "Tax depreciation × tax rate",
+      "when_to_use": "Tax effects."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A company spent Rs. 3 million on market research last year. A project would use a building currently let for Rs. 1.2 million a year and require an allocated head-office charge of Rs. 0.5 million (no change in total overheads). Which items are relevant?",
+      "solution_steps": [
+        "Market research Rs. 3 million – sunk, irrelevant.",
+        "Lost rent Rs. 1.2 million a year – opportunity cost, relevant.",
+        "Allocated overhead Rs. 0.5 million – no incremental change, irrelevant."
+      ],
+      "final_answer": "Only the lost rent of Rs. 1.2 million a year is relevant.",
+      "section_id": "S1"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A project's NPV is Rs. 4.2 million at 12% and −Rs. 2.8 million at 18%. Compute the IRR and advise if the cost of capital is 14%.",
+      "solution_steps": [
+        "IRR = 12% + 4.2 ÷ (4.2 + 2.8) × 6% = 12% + 0.6 × 6% = 15.6%.",
+        "15.6% exceeds 14% → accept."
+      ],
+      "final_answer": "IRR 15.6%; accept.",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Demand for a product is 7,500 units in Year 1, growing 12% a year; capacity is 9,000 units. Compute sales volumes for Years 1 to 4.",
+      "solution_steps": [
+        "Year 1: 7,500 units.",
+        "Year 2: 7,500 × 1.12 = 8,400 units.",
+        "Year 3: 8,400 × 1.12 = 9,408 units → capped at 9,000 units.",
+        "Year 4: demand 10,537 units → capped at 9,000 units."
+      ],
+      "final_answer": "7,500; 8,400; 9,000; 9,000 units.",
+      "section_id": "S1"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Including sunk costs such as feasibility studies.",
+      "correct_way": "Exclude costs already incurred."
+    },
+    {
+      "mistake": "Ignoring capacity limits or minimum purchase commitments.",
+      "correct_way": "Cap sales at capacity and pay minimum commitments."
+    },
+    {
+      "mistake": "Applying growth from Year 1 when Year 1 figures are given.",
+      "correct_way": "Apply growth from Year 2."
+    },
+    {
+      "mistake": "Applying inflation once or not compounding.",
+      "correct_way": "Compound inflation year by year."
+    },
+    {
+      "mistake": "Including interest costs in project cash flows.",
+      "correct_way": "Finance costs are reflected in the discount rate."
+    },
+    {
+      "mistake": "Mishandling reducing balance allowances and balancing allowance.",
+      "correct_way": "Apply rates to WDV and compute the balancing figure on disposal."
+    }
+  ],
+  "exam_tips": [
+    "Build a year-by-year timeline table.",
+    "Show volume workings with growth and caps separately.",
+    "Discount factors to three decimals as in tables.",
+    "End with decision and key risks."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Which cost is irrelevant to an investment decision?",
+      "options": [
+        "A feasibility study already completed",
+        "New machine cost",
+        "Extra working capital",
+        "Lost rental income"
+      ],
+      "answer": 0,
+      "explanation": "Sunk.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A project should be accepted if its NPV is:",
+      "options": [
+        "Negative",
+        "Positive",
+        "Equal to payback",
+        "Below IRR"
+      ],
+      "answer": 1,
+      "explanation": "Rule.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Investment Rs. 12m with inflows of Rs. 3m a year gives a payback of:",
+      "options": [
+        "3 years",
+        "5 years",
+        "4 years",
+        "6 years"
+      ],
+      "answer": 2,
+      "explanation": "12 ÷ 3.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "Interest on a loan used to finance a project is:",
+      "options": [
+        "Added to cash outflows",
+        "Deducted from tax savings",
+        "Included in revenue",
+        "Excluded from cash flows"
+      ],
+      "answer": 3,
+      "explanation": "Discount rate.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "NPV Rs. 5m at 10% and −Rs. 5m at 20%. IRR is:",
+      "options": [
+        "15%",
+        "12%",
+        "18%",
+        "10%"
+      ],
+      "answer": 0,
+      "explanation": "Midpoint.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Real rate 6%, inflation 5%. The money rate is about:",
+      "options": [
+        "11.0%",
+        "11.3%",
+        "1.0%",
+        "30.0%"
+      ],
+      "answer": 1,
+      "explanation": "1.06 × 1.05 = 1.113, so the money rate is about 11.3%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Tax WDV Rs. 8m; asset sold for Rs. 5m at the end. The balancing allowance is:",
+      "options": [
+        "Rs. 5m",
+        "Rs. 8m",
+        "Rs. 3m",
+        "Nil"
+      ],
+      "answer": 2,
+      "explanation": "8 − 5.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Demand exceeds capacity in a later year. Sales should be:",
+      "options": [
+        "Based on demand",
+        "Increased by inflation",
+        "Ignored",
+        "Capped at capacity"
+      ],
+      "answer": 3,
+      "explanation": "Spring 2026 comment.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "For mutually exclusive projects, when NPV and IRR conflict, choose by:",
+      "options": [
+        "NPV",
+        "IRR",
+        "Payback",
+        "Accounting rate of return"
+      ],
+      "answer": 0,
+      "explanation": "Wealth.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "Year 1 demand is given; growth of 10% applies:",
+      "options": [
+        "From Year 1",
+        "From Year 2",
+        "Only in Year 1",
+        "From Year 0"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Outsourcing contract requires paying for 700,000 units; demand is 600,000. Payment is based on:",
+      "options": [
+        "600,000 units",
+        "650,000 units",
+        "700,000 units",
+        "Average demand"
+      ],
+      "answer": 2,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A limitation of IRR is that it:",
+      "options": [
+        "Uses cash flows",
+        "Considers time value",
+        "Is a percentage",
+        "May give multiple answers"
+      ],
+      "answer": 3,
+      "explanation": "Non-conventional flows.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Explain four principles for identifying relevant cash flows.",
+      "model_answer": "1. Include only future cash flows.\n2. Include only incremental flows arising from the decision.\n3. Exclude sunk costs and non-cash items such as depreciation.\n4. Include opportunity costs and exclude finance costs.",
+      "marking_points": [
+        {
+          "point": "Future",
+          "marks": 1
+        },
+        {
+          "point": "Incremental",
+          "marks": 1
+        },
+        {
+          "point": "Sunk/non-cash",
+          "marks": 1
+        },
+        {
+          "point": "Opportunity/finance",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "Investment Rs. 20m; inflows Rs. 7m, Rs. 8m, Rs. 9m in Years 1-3; cost of capital 12% (DF 0.893, 0.797, 0.712). Compute NPV and payback.",
+      "model_answer": "1. PV Year 1 = 7 × 0.893 = **Rs. 6.251m**.\n2. PV Year 2 = 8 × 0.797 = **Rs. 6.376m**.\n3. PV Year 3 = 9 × 0.712 = **Rs. 6.408m**.\n4. NPV = 19.035 − 20 = **−Rs. 0.965m** → reject.\n5. Cumulative: −13, −5, +4 → payback = 2 + 5 ÷ 9 = **2.56 years**.\n6. Despite a payback under 3 years, the negative NPV shows the project does not earn the 12% required.",
+      "marking_points": [
+        {
+          "point": "PV1",
+          "marks": 1
+        },
+        {
+          "point": "PV2",
+          "marks": 1
+        },
+        {
+          "point": "PV3",
+          "marks": 1
+        },
+        {
+          "point": "NPV",
+          "marks": 1
+        },
+        {
+          "point": "Payback",
+          "marks": 1
+        },
+        {
+          "point": "Comment",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Using the cash flows in S4, explain the steps used to reach the NPV and why the IRR and payback support or qualify the decision.",
+      "model_answer": "1. Relevant flows identified: machine cost, scrap, working capital, net inflows.\n2. Tax on inflows at 30% and tax savings on reducing balance allowances including the balancing allowance.\n3. Discounted at 12% giving NPV of about Rs. 2.03m.\n4. IRR of about 13.56% exceeds the 12% cost of capital, consistent with positive NPV.\n5. Payback of 3.28 years in a 4-year life shows late recovery, relying on Year 4 scrap and working capital.\n6. Decision: accept, but monitor risks in final-year cash flows.",
+      "marking_points": [
+        {
+          "point": "Flows",
+          "marks": 1
+        },
+        {
+          "point": "Tax",
+          "marks": 1
+        },
+        {
+          "point": "NPV",
+          "marks": 1
+        },
+        {
+          "point": "IRR",
+          "marks": 1
+        },
+        {
+          "point": "Payback",
+          "marks": 1
+        },
+        {
+          "point": "Decision",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "Should working capital be discounted?",
+    "When is tax paid one year in arrears?",
+    "How do I treat a government subsidy in NPV?",
+    "What if a project has negative cash flows at the end?",
+    "Should I use real or money method?",
+    "How do I handle a capacity cap with outsourcing?",
+    "Why exclude interest from cash flows?",
+    "What is discounted payback?",
+    "How precise should discount factors be?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 15,
+      "what_was_tested": "NPV of outsourcing vs new production line: minimum commitment, capacity, growth from Year 2 (Q8 pass rate 32%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q8",
+      "marks": 15,
+      "what_was_tested": "NPV of a new battery product: sunk feasibility cost, capacity cap in Year 5 (Q8 pass rate 68%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q8",
+      "marks": 17,
+      "what_was_tested": "NPV of two mutually exclusive projects over five years (Q8 pass rate 23%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6",
+      "marks": 15,
+      "what_was_tested": "NPV of a foreign solar farm: subsidy timing, tax on WC release and gains (Q6 pass rate 69%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q9",
+      "marks": 15,
+      "what_was_tested": "NPV of two proposals (Q9 pass rate 62%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q9",
+      "marks": 16,
+      "what_was_tested": "NPV of options after two years elapsed (sunk), inflation (Q9 pass rate 34%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q10",
+      "marks": 17,
+      "what_was_tested": "IRR of a new beauty product (Q10 pass rate 59%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q7",
+      "marks": 15,
+      "what_was_tested": "NPV of a smart watch launch: inflation, loan flows, lost rental income (Q7 pass rate 75%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q6",
+      "marks": 12,
+      "what_was_tested": "Discount rate at which a launch is feasible (IRR); inflation and reducing balance depreciation",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q10",
+      "marks": 15,
+      "what_was_tested": "NPV of setting up retail kiosks (Q10 pass rate 56%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R21",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Discount factors are three-decimal table values; rounding causes small differences.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

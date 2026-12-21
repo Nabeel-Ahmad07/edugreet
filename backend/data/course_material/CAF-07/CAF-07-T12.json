@@ -1,0 +1,596 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T12",
+  "order": 12,
+  "section": "B",
+  "title": "Interest rate risk: forward rate agreements, futures and options",
+  "standards": [
+    "Syllabus B.4"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "B.4 (P2/T2): Apply risk management techniques including financial risk management on business entities"
+  ],
+  "summary": "This chapter covers interest rate risk and hedging: internal techniques, forward rate agreements and settlement, interest rate futures with ticks and contract numbers, borrower's and lender's options, caps, floors and collars, comparison of methods and exam technique.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Interest rate risk and hedging choices",
+      "content": "**Interest rate risk** affects:\n\n- **Borrowers** with variable-rate (KIBOR-linked) loans or future borrowing needs – they lose if rates **rise**.\n- **Depositors / lenders** with variable-rate deposits or future deposits – they lose if rates **fall**.\n- Holders of **fixed-rate** instruments – their market value falls when rates rise.\n\n**Internal techniques**\n\n- **Smoothing** – a balanced mix of fixed and variable debt.\n- **Matching** – variable-rate assets matched with variable-rate liabilities.\n- Refinancing at fixed rates when rates are expected to rise.\n\n**External (market) instruments in the syllabus**\n\n| Instrument | Nature | Locks in or protects? |\n|---|---|---|\n| **Forward rate agreement (FRA)** | OTC contract fixing a rate for a future period | Locks in rate (no upside) |\n| **Interest rate futures** | Exchange-traded standardised contracts | Locks in (approximately) |\n| **Interest rate options** (borrower's/lender's options, caps, floors) | Right but not obligation, premium paid | Protects downside, keeps upside |\n\nThe syllabus excludes **hedge efficiency** calculations; focus on setting up hedges and computing outcomes and effective rates.\n\n**Choosing the right side**\n\n- A **borrower** wants protection against rising rates: **buy an FRA**, **sell futures**, or **buy a borrower's option (cap)**.\n- A **depositor** wants protection against falling rates: **sell an FRA**, **buy futures**, or **buy a lender's option (floor)**.\n\nAutumn 2026 examiners noted students failing to recognise that a **lender's option** was unsuitable for a company with **borrowings**.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Forward rate agreements",
+      "content": "An **FRA** is an over-the-counter agreement with a bank that fixes the interest rate on a **notional principal** for a future period. No principal is exchanged; only the **difference** between the FRA rate and the reference rate (for example KIBOR) is settled.\n\n**Terminology.** A **'3 v 9' FRA** starts in 3 months and ends in 9 months – a **6-month** period beginning 3 months from now.\n\n**Settlement**\n\n- If the **reference rate > FRA rate**, the **seller** pays the buyer (a borrower who bought the FRA receives compensation).\n- If the **reference rate < FRA rate**, the buyer pays the seller.\n- Settlement amount = (reference rate − FRA rate) × notional principal × period ÷ 12, usually **discounted** at the reference rate for the period when settled at the start of the period.\n\n**Worked example (own figures).** A company will **borrow** Rs. 20 million for 6 months starting in 3 months and buys a 3 v 9 FRA at 11%. At the start, 6-month KIBOR is 12%.\n\n- Difference = 12% − 11% = 1%.\n- Undiscounted = 1% × Rs. 20,000,000 × 6/12 = **Rs. 100,000**, payable by the bank to the company.\n- Discounted settlement = Rs. 100,000 ÷ (1 + 12% × 6/12) = Rs. 100,000 ÷ 1.06 = **Rs. 94,340**.\n- The company borrows at 12% in the market, but the FRA receipt brings its effective cost back to 11%.\n\n**For depositors.** A company hedging **future deposits** sells an FRA (or the bank's quote is set so the company is compensated if rates fall). If rates rise above the FRA rate, the **company pays** the bank – the Spring 2026 MCQ tested this direction and discounting, and was among the weakest-answered.",
+      "source_ids": [
+        "R1",
+        "R9"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Interest rate futures",
+      "content": "**Interest rate futures** are exchange-traded contracts on a standard notional amount (for example a 3-month deposit), quoted as **price = 100 − interest rate**. When rates rise, futures prices fall.\n\n**Key features**\n\n- Standardised contract size and maturity dates; traded through brokers with margin deposits.\n- A **tick** is the minimum price movement, typically 0.01% (one basis point).\n- **Tick value** = contract size × tick size × contract period ÷ 12. For a Rs. 1,000,000 three-month contract: Rs. 1,000,000 × 0.01% × 3/12 = **Rs. 25** per tick.\n- Number of contracts = (exposure ÷ contract size) × (loan period ÷ contract period), rounded to whole contracts (futures do not allow fractions – old Autumn 2022 examiners noted students not rounding).\n\n**Hedging rules**\n\n- **Borrower** (fears rising rates): **sell** futures now, **buy** them back later. If rates rise, futures prices fall and the sale-repurchase produces a **gain** offsetting higher interest.\n- **Depositor** (fears falling rates): **buy** futures now, sell later.\n\n**Worked example (own figures).** A company will borrow Rs. 40 million for 3 months. Futures (Rs. 1,000,000 contracts, 3 months) are at 88.00 (implying 12%). Later, rates rise to 13% and futures fall to 87.00.\n\n- Contracts = 40.\n- Gain = 100 ticks (88.00 − 87.00) × Rs. 25 × 40 contracts = **Rs. 100,000**.\n- Extra interest from the 1% rise = 1% × Rs. 40,000,000 × 3/12 = **Rs. 100,000**.\n- The gain fully offsets the extra cost (perfect hedge assumed; basis risk ignored).",
+      "source_ids": [
+        "R1",
+        "R3"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Interest rate options",
+      "content": "**Interest rate options** give the right, but not the obligation, to borrow or deposit at a fixed rate (the strike rate) for a future period, in exchange for a **premium**.\n\n- **Borrower's option** (interest rate guarantee for borrowing; a series of them forms a **cap**) – exercised when the market rate **exceeds** the strike rate.\n- **Lender's option** (for deposits; a series forms a **floor**) – exercised when the market rate **falls below** the strike rate.\n- A **collar** combines buying a cap and selling a floor to reduce premium cost.\n\n**Decision rule at expiry.** Exercise only if beneficial; otherwise let the option lapse and use the market rate. The **premium** is paid upfront and is a **sunk cost** at the exercise decision – old Spring 2025 examiners noted students wrongly treated the premium as relevant to the exercise decision.\n\n**Worked example (own figures).** A company will borrow Rs. 50 million for 6 months in 3 months' time at **6-month KIBOR + 1%**. It buys a borrower's option at a strike of 12% for a premium of 0.25% of principal (payable now).\n\n*Case A – 6-month KIBOR 13%*: exercise (13% > 12%).\n- Interest rate = 12% + 1% = 13%; premium annualised = 0.25% × 12/6 = 0.5%.\n- **Net effective rate = 13% + 0.5% = 13.5%** (versus 14% unhedged).\n\n*Case B – KIBOR 10.5%*: do not exercise; borrow at 10.5% + 1% = 11.5%; net effective rate = 11.5% + 0.5% = **12%**.\n\n**Use the correct reference rate.** Old Spring 2024 examiners noted students used 1-month KIBOR for a **6-month** borrowing; the reference rate must match the borrowing period.",
+      "source_ids": [
+        "R1",
+        "R5",
+        "R7"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Comparing interest rate hedging methods",
+      "content": "| Feature | FRA | Futures | Options |\n|---|---|---|---|\n| Market | OTC with a bank | Exchange-traded | OTC or exchange |\n| Tailoring | Fully tailored amount and dates | Standard sizes and dates | Tailored (OTC) or standard |\n| Upfront cost | None | Margin deposits | **Premium** |\n| Outcome | Fixes rate – no gain from favourable moves | Fixes rate approximately (basis risk) | Protects against adverse moves, **keeps upside** |\n| Counterparty risk | With bank | Clearing house reduces it | Depends on market |\n| Complexity | Simple | Margin calls, rounding, basis risk | Exercise decisions |\n\n**Choosing a method**\n\n- **Strong view rates will rise / need certainty**: FRA or futures.\n- **Uncertain, want upside if rates fall**: borrower's option, accepting the premium.\n- **Cost-conscious but want some protection**: collar.\n\n**Worked comparison (borrower, Rs. 50 million, 6 months)**\n\n| Outcome KIBOR | Unhedged rate | FRA at 12% + 1% margin | Option (strike 12%, premium 0.5% p.a.) |\n|---|---|---|---|\n| 13% | 14.0% | 13.0% | 13.5% |\n| 10.5% | 11.5% | 13.0% | 12.0% |\n\nThe FRA gives certainty but loses when rates fall; the option costs a premium but benefits when rates fall. The best choice depends on expectations and risk appetite.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Exam technique for interest rate hedging",
+      "content": "**Checklist**\n\n1. **Identify the exposure**: borrowing or deposit, amount, start date, period, reference rate and margin.\n2. **Select the instrument side**: buy or sell FRA; sell or buy futures; borrower's or lender's option.\n3. **Use matching periods and rates** (6-month KIBOR for a 6-month loan).\n4. **Compute settlement or gain/loss**, including discounting for FRA settlements where required.\n5. **Compute the net effective rate or cost**, including margins and premiums (annualised).\n6. **Conclude**: exercise or not; which method is better.\n\n**Common traps**\n\n- Wrong direction of FRA settlement (who pays whom).\n- Forgetting to discount FRA settlement when settled at the start.\n- Not rounding futures contracts to whole numbers.\n- Using the wrong number of months to prorate annual rates – old Autumn 2024 examiners noted failure to prorate annual rates over three months (in money market hedges, a similar logic).\n- Including a sunk premium in the exercise decision.\n\n**Short drill.** A depositor will place Rs. 10 million for 6 months in 2 months and sells a 2 v 8 FRA at 10%. Reference rate at start: 9%.\n\n- Difference 1%: bank pays the depositor 1% × Rs. 10,000,000 × 6/12 = **Rs. 50,000** (undiscounted).\n- Depositor earns 9% in the market plus the settlement – an effective 10%.\n\nIf the rate were 11%, the depositor would **pay** Rs. 50,000 to the bank, still earning an effective 10%.",
+      "source_ids": [
+        "R1",
+        "R5",
+        "R9"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Interest rate risk",
+      "definition": "Risk that changes in interest rates affect costs, income or values."
+    },
+    {
+      "term": "Forward rate agreement",
+      "definition": "OTC contract fixing an interest rate on a notional amount for a future period."
+    },
+    {
+      "term": "3 v 9 FRA",
+      "definition": "FRA covering a 6-month period starting in 3 months."
+    },
+    {
+      "term": "Interest rate futures",
+      "definition": "Exchange-traded contracts priced as 100 minus the interest rate."
+    },
+    {
+      "term": "Tick",
+      "definition": "Minimum price movement in a futures contract, usually 0.01%."
+    },
+    {
+      "term": "Borrower's option",
+      "definition": "Right to borrow at a strike rate; protects against rising rates."
+    },
+    {
+      "term": "Lender's option",
+      "definition": "Right to deposit at a strike rate; protects against falling rates."
+    },
+    {
+      "term": "Cap",
+      "definition": "Series of borrower's options limiting the maximum borrowing rate."
+    },
+    {
+      "term": "Collar",
+      "definition": "Combination of buying a cap and selling a floor."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "FRA settlement",
+      "content": "(Reference rate − FRA rate) × notional × months/12; discounted ÷ (1 + reference rate × months/12)",
+      "when_to_use": "FRAs."
+    },
+    {
+      "name": "Futures price",
+      "content": "100 − annual interest rate",
+      "when_to_use": "Interest rate futures."
+    },
+    {
+      "name": "Tick value",
+      "content": "Contract size × 0.01% × contract months/12",
+      "when_to_use": "Futures gains/losses."
+    },
+    {
+      "name": "Number of contracts",
+      "content": "(Exposure ÷ contract size) × (exposure period ÷ contract period)",
+      "when_to_use": "Futures."
+    },
+    {
+      "name": "Net effective rate (option)",
+      "content": "Lower of market and strike rate (borrower) + margin + annualised premium",
+      "when_to_use": "Interest rate options."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A borrower buys a 6 v 12 FRA at 10% on Rs. 10 million. At the start, 6-month KIBOR is 11%. Compute the undiscounted settlement and who pays.",
+      "solution_steps": [
+        "Difference = 11% − 10% = 1%.",
+        "Settlement = 1% × Rs. 10,000,000 × 6/12 = Rs. 50,000.",
+        "Reference rate is above the FRA rate, so the bank pays the borrower."
+      ],
+      "final_answer": "Bank pays Rs. 50,000 (undiscounted).",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A company will borrow Rs. 30 million for 6 months. Three-month futures (Rs. 1,000,000 each) trade at 89.00. Compute the number of contracts and tick value, and state whether to buy or sell.",
+      "solution_steps": [
+        "Contracts = (Rs. 30,000,000 ÷ Rs. 1,000,000) × (6 ÷ 3) gives 60 contracts.",
+        "Tick value = Rs. 1,000,000 × 0.01% × 3/12 = Rs. 25.",
+        "Borrower fears rising rates: sell 60 futures now and buy them back later."
+      ],
+      "final_answer": "Sell 60 contracts; tick value Rs. 25.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A company will borrow Rs. 80 million for 3 months at 3-month KIBOR + 1.5%. It buys a borrower's option at a strike of 11% with a premium of Rs. 120,000. Compute the net effective rate if 3-month KIBOR turns out (a) 12.5% and (b) 10%.",
+      "solution_steps": [
+        "Premium as annual rate = Rs. 120,000 ÷ Rs. 80,000,000 × 12/3 = 0.6%.",
+        "(a) Exercise (12.5% > 11%): rate = 11% + 1.5% = 12.5%; net = 12.5% + 0.6% = 13.1%.",
+        "(b) Do not exercise: rate = 10% + 1.5% = 11.5%; net = 11.5% + 0.6% = 12.1%."
+      ],
+      "final_answer": "(a) 13.1%; (b) 12.1%.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Reversing FRA settlement direction.",
+      "correct_way": "If reference rate exceeds FRA rate, the FRA seller pays the buyer."
+    },
+    {
+      "mistake": "Not discounting FRA settlement paid at the start of the period.",
+      "correct_way": "Discount at the reference rate for the period."
+    },
+    {
+      "mistake": "Buying futures to hedge borrowing.",
+      "correct_way": "Borrowers sell futures; depositors buy."
+    },
+    {
+      "mistake": "Recommending a lender's option to a borrower.",
+      "correct_way": "Borrowers need borrower's options/caps."
+    },
+    {
+      "mistake": "Using a reference rate for a different period.",
+      "correct_way": "Match the KIBOR tenor to the borrowing period."
+    },
+    {
+      "mistake": "Treating the paid premium as relevant to exercise.",
+      "correct_way": "It is sunk; exercise if the strike is better than market."
+    }
+  ],
+  "exam_tips": [
+    "Write the hedge set-up in one line: instrument, side, amount, rate.",
+    "Show months/12 in every interest calculation.",
+    "Compare hedged and unhedged effective rates.",
+    "State the exercise decision explicitly for options."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A '3 v 9' FRA covers a period of:",
+      "options": [
+        "6 months starting in 3 months",
+        "9 months starting now",
+        "3 months starting in 9 months",
+        "12 months starting in 3 months"
+      ],
+      "answer": 0,
+      "explanation": "Terminology.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Interest rate futures prices are quoted as:",
+      "options": [
+        "Interest rate + 100",
+        "100 − interest rate",
+        "Interest rate × 100",
+        "100 ÷ interest rate"
+      ],
+      "answer": 1,
+      "explanation": "Quotation.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "A borrower's option is exercised when the market rate is:",
+      "options": [
+        "Below the strike",
+        "Equal to zero",
+        "Above the strike",
+        "Below the floor"
+      ],
+      "answer": 2,
+      "explanation": "Protection.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A depositor fears:",
+      "options": [
+        "Rising rates",
+        "Higher inflation",
+        "Currency gains",
+        "Falling rates"
+      ],
+      "answer": 3,
+      "explanation": "Lower income.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Tick value for a Rs. 2,000,000 three-month contract with a 0.01% tick is:",
+      "options": [
+        "Rs. 50",
+        "Rs. 25",
+        "Rs. 200",
+        "Rs. 100"
+      ],
+      "answer": 0,
+      "explanation": "2m × 0.0001 × 0.25.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "FRA at 10%, reference 9.5%, notional Rs. 8m, 6 months. Undiscounted settlement:",
+      "options": [
+        "Rs. 40,000 to the buyer",
+        "Rs. 20,000 paid by the buyer",
+        "Rs. 40,000 paid by the buyer",
+        "Rs. 20,000 to the buyer"
+      ],
+      "answer": 1,
+      "explanation": "0.5% × 8m × 0.5; buyer pays.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "To hedge future borrowing with futures, a company should:",
+      "options": [
+        "Buy futures now",
+        "Buy call options on shares",
+        "Sell futures now",
+        "Do nothing"
+      ],
+      "answer": 2,
+      "explanation": "Rule.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Which hedge keeps the benefit of favourable rate movements?",
+      "options": [
+        "FRA",
+        "Interest rate futures",
+        "Fixed-rate loan",
+        "Interest rate option"
+      ],
+      "answer": 3,
+      "explanation": "Upside.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A premium of Rs. 150,000 on Rs. 60m for 6 months equals an annual rate of:",
+      "options": [
+        "0.50%",
+        "0.25%",
+        "1.00%",
+        "0.125%"
+      ],
+      "answer": 0,
+      "explanation": "0.25% × 2.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A company hedging future deposits via FRA at 12.4% finds the reference rate at 13.2%. Settlement:",
+      "options": [
+        "Is paid by the bank",
+        "Is paid by the company",
+        "Is zero",
+        "Doubles the deposit"
+      ],
+      "answer": 1,
+      "explanation": "Spring 2026 MCQ theme.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Futures contracts needed for Rs. 25.5m when size is Rs. 1m (same period) are:",
+      "options": [
+        "25",
+        "25.5",
+        "26",
+        "24"
+      ],
+      "answer": 2,
+      "explanation": "Round up to whole contracts.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "For a 6-month borrowing, the reference rate used should be:",
+      "options": [
+        "1-month KIBOR",
+        "3-month KIBOR",
+        "12-month KIBOR",
+        "6-month KIBOR"
+      ],
+      "answer": 3,
+      "explanation": "Old Spring 2024 comment.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "Compare FRAs and interest rate options as hedging tools for a borrower.",
+      "model_answer": "1. An FRA fixes the rate; an option sets a maximum rate.\n2. An FRA has no premium; an option requires a premium.\n3. FRA gives no benefit if rates fall; an option allows benefit from lower rates.\n4. Both are tailored OTC products with bank counterparty risk.",
+      "marking_points": [
+        {
+          "point": "Fix vs cap",
+          "marks": 1
+        },
+        {
+          "point": "Premium",
+          "marks": 1
+        },
+        {
+          "point": "Upside",
+          "marks": 1
+        },
+        {
+          "point": "OTC",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "A company will borrow Rs. 40 million for 6 months starting in 2 months and buys a 2 v 8 FRA at 12%. At the start, 6-month KIBOR is 13%. Compute the discounted settlement and the effective borrowing rate.",
+      "model_answer": "1. Difference = 13% − 12% = 1%.\n2. Undiscounted = 1% × Rs. 40,000,000 × 6/12 = **Rs. 200,000**.\n3. Discounted = Rs. 200,000 ÷ (1 + 13% × 6/12) = Rs. 200,000 ÷ 1.065 = **Rs. 187,793**.\n4. The bank pays the company because KIBOR exceeds the FRA rate.\n5. Effective rate: 13% market cost less FRA gain ≈ **12%**.",
+      "marking_points": [
+        {
+          "point": "Difference",
+          "marks": 1
+        },
+        {
+          "point": "Undiscounted",
+          "marks": 1
+        },
+        {
+          "point": "Discounted",
+          "marks": 1
+        },
+        {
+          "point": "Direction",
+          "marks": 1
+        },
+        {
+          "point": "Effective rate",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "A company will borrow Rs. 100 million for 6 months at KIBOR + 1%. It holds a borrower's option at a strike of 12% bought for a premium of Rs. 300,000. Compute the net effective rate if KIBOR is 14% or 11%, and explain the treatment of the premium.",
+      "model_answer": "1. Premium annual rate = Rs. 300,000 ÷ Rs. 100,000,000 × 12/6 = **0.6%**.\n2. KIBOR 14%: exercise; rate = 12% + 1% = 13%.\n3. Net effective = 13% + 0.6% = **13.6%** (unhedged 15%).\n4. KIBOR 11%: lapse; rate = 11% + 1% = 12%; net = **12.6%**.\n5. The premium is sunk at the exercise decision and does not affect whether to exercise.\n6. It is included in the overall effective cost of borrowing.",
+      "marking_points": [
+        {
+          "point": "Premium rate",
+          "marks": 1
+        },
+        {
+          "point": "Exercise case",
+          "marks": 1
+        },
+        {
+          "point": "Net 14%",
+          "marks": 1
+        },
+        {
+          "point": "Lapse case",
+          "marks": 1
+        },
+        {
+          "point": "Sunk",
+          "marks": 1
+        },
+        {
+          "point": "Effective cost",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "Why is the FRA settlement discounted?",
+    "What is basis risk in futures?",
+    "Who usually sells FRAs to companies?",
+    "How is a cap different from a single borrower's option?",
+    "Can options be sold back before expiry?",
+    "Why are futures contracts rounded up?",
+    "What happens to margin deposits?",
+    "Does the syllabus require hedge efficiency?",
+    "When is a collar useful?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q6(a)",
+      "marks": 5,
+      "what_was_tested": "Unsuitability of a lender's option for a borrower; borrower's option recommended (Q6 pass rate 50%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q1(ix)",
+      "marks": 2,
+      "what_was_tested": "MCQ: 3 v 9 FRA settlement for hedging deposits (among weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q5(a)",
+      "marks": 5,
+      "what_was_tested": "Interest rate option for a fixed deposit: exercise decision and net effective rate (Q5 pass rate 5%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q8(a)",
+      "marks": 4,
+      "what_was_tested": "Interest rate option: exercise decision and net effective rate using 6-month KIBOR (Q8 pass rate 47%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Contract sizes and tick conventions in examples are illustrative; Pakistani exchange contract specifications were not checked.",
+    "Hedge efficiency and basis risk calculations are excluded by the syllabus.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

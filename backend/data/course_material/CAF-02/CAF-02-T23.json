@@ -1,0 +1,658 @@
+{
+  "course_code": "CAF-02",
+  "topic_id": "CAF-02-T23",
+  "order": 23,
+  "section": "D",
+  "title": "Sales tax: records, tax invoices, debit and credit notes, audit and destruction of goods",
+  "standards": [
+    "Syllabus D.c.1",
+    "Syllabus D.c.2",
+    "Syllabus D.c.3"
+  ],
+  "est_hours": 7,
+  "learning_outcomes": [
+    "D.c.1 (P2/T2): List the records to be kept by a registered person and explain the related retention requirements and procedures involved in the audit",
+    "D.c.2 (P1/T1): State the significance of tax invoice, debit and credit notes and their related requirements",
+    "D.c.3 (P2/T2): Explain the procedure for the destruction of goods"
+  ],
+  "summary": "This chapter covers sales tax records under section 22, tax invoices under section 23, debit and credit notes under section 9, retention of records under section 24, access to records and audit under section 25, the procedure for destruction of goods, and an integrated adjustment example.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Records to be kept: section 22",
+      "content": "**Section 22(1)** requires a registered person making taxable supplies to maintain and keep, at the **business premises or registered office**, in **English or Urdu**, records of goods **purchased, imported and supplied** (including **zero-rated and exempt** supplies), whether made by the person or by an agent, in a form that allows **ready ascertainment** of tax liability for each tax period.\n\n**Required records**\n\n- **(a) supplies:** description, quantity and value of goods, name and address of the recipient, and tax charged;\n- **(b) purchases:** description, quantity and value of goods, name, address and **registration number of the supplier**, and tax on purchases;\n- **imports:** goods declarations and details of tax paid;\n- **zero-rated and exempt supplies** separately;\n- **invoices, credit notes, debit notes**, bank statements, banking instruments, inventory records, utility bills and correspondence;\n- other records specified by the Board (for example production records for manufacturers, stock registers).\n\n**Electronic records.** Records may be kept electronically; integrated businesses (for example Tier-1 retailers) keep real-time records linked to the FBR.\n\n**Why it matters.** Records support input claims, refunds and the return. Missing records can lead to **inadmissible input**, assessments based on best judgment, and penalties.\n\n**Example.** A distributor must keep: purchase invoices from manufacturers showing their registration numbers; sales invoices to retailers with customer details; stock records; bank evidence of payments above Rs. 50,000 per supplier per period (section 73).",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Tax invoices: section 23",
+      "content": "**Section 23** requires a registered person making a taxable supply to issue a **serially numbered tax invoice** at the time of supply, containing:\n\n- name, address and **registration number of the supplier**;\n- name, address and **registration number of the recipient** (or CNIC/NTN for unregistered buyers where required);\n- **date of issue**;\n- **description and quantity** of goods;\n- **value exclusive of tax**;\n- **amount of sales tax**;\n- **value inclusive of tax**;\n- any other particulars prescribed (for example the FBR invoice number for integrated persons, and further tax where charged).\n\n**Electronic invoices.** The Board may require invoices to be issued electronically and transmitted to the FBR in real time (e-invoicing/integration).\n\n**Significance of the tax invoice**\n\n- It is the **key document** for the buyer's input tax claim (section 7(2)).\n- It evidences the supplier's output tax liability.\n- It enables CREST cross-matching.\n- An invoice without the buyer's registration number cannot support input tax.\n\n**Unregistered buyers.** Invoices to unregistered distributors must show CNIC/NTN; otherwise inputs attributable to those supplies are inadmissible pro rata (section 8(1)(m)).\n\n**Old Spring 2025 Q7(a)** linked input entitlement to buyer status and invoice requirements, with a threshold for supplies to unregistered persons (examiners mentioned Rs. 10 million in that question).\n\n**Fake invoices** – issued without actual supply – are a serious offence, leading to disallowance, suspension and prosecution.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R11"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Debit and credit notes: section 9",
+      "content": "**Section 9** allows a registered person who has issued a tax invoice to issue a **debit note or credit note**, and make a corresponding adjustment against **output tax** in the return, where the amount shown needs to change because of:\n\n- **cancellation** of the supply;\n- **return of goods**;\n- a change in the **nature** of the supply;\n- a change in the **value** of the supply; or\n- some similar event.\n\nAdjustments follow the conditions and mechanism (including electronic adjustment) prescribed by the Board in the Sales Tax Rules (Chapter III).\n\n**Effect for supplier and buyer**\n\n| Document | Supplier | Buyer |\n|---|---|---|\n| **Credit note** (value reduced) | Reduces output tax | Reduces input tax |\n| **Debit note** (value increased) | Increases output tax | Increases input tax |\n\n**Typical conditions in the Rules**\n\n- issued within a specified period of the original supply (commonly **180 days**); old Spring 2021 examiners noted the 180-day limit does not apply to an increase in output tax;\n- reference to the original invoice;\n- the buyer acknowledges and adjusts its input tax;\n- in some cases, the department's verification.\n\n**Examiners' points**\n\n- Autumn 2026: a credit note received to correct a **supplier's invoice error** reduces the buyer's **input tax**; a **sales return** requires a credit note reducing output tax.\n- Old Autumn 2024 Q7(b) asked for the procedure for debit and credit notes for returns and errors.\n\n**Example.** Goods sold for Rs. 1,000,000 (tax Rs. 180,000) – goods worth Rs. 200,000 are returned. Supplier issues a credit note: output tax reduced by **Rs. 36,000**; buyer reduces input tax by Rs. 36,000.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R15",
+        "R9"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Retention of records: section 24",
+      "content": "**Section 24** requires a person who must keep records under the Act to **retain them for six years** after the end of the **tax period** to which they relate, or until the **final decision** of any proceedings (assessment, appeal, revision, reference or petition) is made, whichever is later.\n\n**Practical meaning**\n\n- Records for the tax period **July 2026** must be kept until at least **31 July 2032**.\n- If an assessment for July 2026 is under appeal in 2032, records must be kept until the appeal is finally decided.\n\n**Comparison with income tax.** Income tax records are also retained for six years after the end of the tax year (section 174 ITO, T17). For a business, the longer of the two periods effectively applies to common records.\n\n**Form of records.** Records may be kept electronically, provided they can be produced in readable form when required. Damaged or lost records should be reported and reconstructed where possible.\n\n**Consequences of failure.** Failure to retain records may lead to:\n\n- penalties under the penalty provisions;\n- disallowance of input tax or refunds that cannot be supported;\n- assessment of tax based on available information.\n\n**Example.** A manufacturer destroys its 2022 purchase invoices in 2026 to save storage space. If the department audits the April 2022 tax period in 2027, the manufacturer cannot support its input claims; input may be disallowed and penalties imposed, since retention was required until 30 April 2028.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Access to records and audit: section 25",
+      "content": "**Section 25** lets an officer of Inland Revenue (authorised by the Commissioner) require a registered person to produce records and documents and to answer questions, and to **conduct an audit** of the person's records.\n\n**Main features**\n\n- The officer may, by notice, require production of records specified in section 22, and may access the business premises, records and computer systems.\n- The Commissioner may conduct an **audit** of a registered person; audit selection may also be made by the FBR through computer ballot or parametric criteria.\n- After audit, the officer gives the registered person an opportunity to explain discrepancies; tax found short-paid is recovered through **assessment (section 11)** with default surcharge and penalty.\n- **Special audit** by a panel (section 32A) may be ordered by the FBR.\n- Audit of a person in respect of a tax period is generally conducted once, unless new information justifies further audit.\n\n**Procedure in outline**\n\n1. Notice specifying records and the period.\n2. Examination of books, invoices, stock and bank records; cross-checking with CREST.\n3. Audit observations communicated to the registered person.\n4. Reply and hearing.\n5. Audit report; if needed, show-cause notice under section 11 and order.\n\n**Old Spring 2024** examiners noted that students confused audit procedures with blacklisting; audit is a review of compliance, not a penalty.\n\n**Example.** An audit of a distributor finds input claimed on invoices from a blacklisted supplier of Rs. 300,000. After a hearing, the officer disallows the input under section 11, with default surcharge and penalty.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R7"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Destruction of goods",
+      "content": "**Destruction of goods** (Sales Tax Rules, Chapter III) deals with goods that are damaged, expired, obsolete or unfit for sale and on which input tax has been claimed. The procedure is designed to prevent false claims that goods were destroyed when they were actually sold without tax.\n\n**Procedure (as generally prescribed)**\n\n1. The registered person applies to the **Commissioner** (or authorised officer) in writing, giving details of the goods, quantity, value, reasons and proposed method and place of destruction.\n2. The department may verify the goods and **depute an officer** to supervise.\n3. Goods are destroyed **in the presence of the officer** (and other authorities where relevant, for example health or environmental authorities for food or medicines).\n4. A **certificate of destruction** is issued and the records are updated.\n5. The registered person **reverses the input tax** claimed on the destroyed goods (or the inputs used in them), unless the Rules provide otherwise, because the goods will not be used in a taxable supply.\n\n**Old Autumn 2025** examiners required the reversal of input tax on goods destroyed after return; the old Autumn 2019 examiners asked about the authorities involved in destruction.\n\n**Supply versus destruction.** Goods sold as scrap are a **taxable supply** at the scrap value, not destruction.\n\n**Example.** A pharmaceutical distributor holds expired medicines costing Rs. 1,000,000 on which input tax of Rs. 180,000 was claimed. After applying and destroying them in the officer's presence, it reverses input of **Rs. 180,000** in the return for that period.",
+      "source_ids": [
+        "R1",
+        "R2",
+        "R13",
+        "R3"
+      ]
+    },
+    {
+      "id": "S7",
+      "heading": "Integrated record-keeping and adjustment example",
+      "content": "**Facts (October 2026).** Bright Traders (registered wholesaler):\n\n1. Sales invoices issued: Rs. 5,000,000 (tax Rs. 900,000).\n2. Goods worth Rs. 400,000 (tax Rs. 72,000) returned by a registered customer; credit note issued.\n3. Supplier issued a credit note correcting an overcharge on September purchases: tax Rs. 18,000.\n4. Price increase agreed with a customer on a September sale: debit note for Rs. 100,000 (tax Rs. 18,000).\n5. Purchases: Rs. 3,500,000 (tax Rs. 630,000), all through business bank account.\n6. Expired stock destroyed under supervision; input originally claimed Rs. 27,000.\n\n**Output tax**\n\n| Item | Rs. |\n|---|---|\n| Sales | 900,000 |\n| Less credit note for sales return | (72,000) |\n| Add debit note for price increase | 18,000 |\n| **Output tax** | **846,000** |\n\n**Input tax**\n\n| Item | Rs. |\n|---|---|\n| Purchases | 630,000 |\n| Less supplier's credit note | (18,000) |\n| Less reversal on destroyed goods | (27,000) |\n| **Input tax** | **585,000** |\n\nCheck s8B: 90% × Rs. 846,000 = Rs. 761,400; input is lower, so no restriction.\n\n**Tax payable** = Rs. 846,000 − Rs. 585,000 = **Rs. 261,000**.\n\n**Records to keep for six years (to October 2032):** invoices, credit/debit notes, destruction certificate, bank evidence and stock records.",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Tax invoice",
+      "definition": "Serially numbered document issued at the time of supply showing prescribed particulars (s23)."
+    },
+    {
+      "term": "Credit note",
+      "definition": "Document reducing the value or tax of an earlier invoice (s9)."
+    },
+    {
+      "term": "Debit note",
+      "definition": "Document increasing the value or tax of an earlier invoice (s9)."
+    },
+    {
+      "term": "Records",
+      "definition": "Books and documents of purchases, imports and supplies required by s22."
+    },
+    {
+      "term": "Retention period",
+      "definition": "Six years after end of the tax period, or until proceedings end (s24)."
+    },
+    {
+      "term": "Audit",
+      "definition": "Examination of a registered person's records by an officer (s25)."
+    },
+    {
+      "term": "Destruction of goods",
+      "definition": "Supervised destruction of unsaleable goods with reversal of input tax."
+    },
+    {
+      "term": "Special audit",
+      "definition": "Audit by a panel appointed by the FBR (s32A)."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Credit note effect",
+      "content": "Supplier: output tax − adjustment; buyer: input tax − adjustment",
+      "when_to_use": "Returns and price reductions."
+    },
+    {
+      "name": "Debit note effect",
+      "content": "Supplier: output tax + adjustment; buyer: input tax + adjustment",
+      "when_to_use": "Price increases."
+    },
+    {
+      "name": "Retention",
+      "content": "End of tax period + 6 years, or final decision if later",
+      "when_to_use": "Record retention."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "List the particulars a tax invoice must contain.",
+      "solution_steps": [
+        "Supplier's name, address and registration number.",
+        "Recipient's name, address and registration number.",
+        "Date and serial number.",
+        "Description and quantity of goods.",
+        "Value excluding tax, sales tax amount and value including tax."
+      ],
+      "final_answer": "These particulars, plus any additional ones prescribed (e.g. FBR invoice number).",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "A supplier invoiced goods for Rs. 2,000,000 plus tax in August. In September: (a) the buyer returns goods worth Rs. 300,000; (b) the parties agree a price reduction of Rs. 100,000 on the remaining goods. Show the adjustments for both parties.",
+      "solution_steps": [
+        "(a) Credit note for Rs. 300,000: tax Rs. 54,000 reduces the supplier's output tax and the buyer's input tax.",
+        "(b) Credit note for Rs. 100,000: tax Rs. 18,000 reduces output tax and input tax.",
+        "Total reduction = Rs. 54,000 + Rs. 18,000 = Rs. 72,000 for each party in the September return."
+      ],
+      "final_answer": "Output and input each reduced by Rs. 72,000.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "A food manufacturer has expired stock: finished goods with input embedded of Rs. 150,000. It sells part of other damaged stock as scrap for Rs. 200,000 and destroys the expired goods without informing the department. Advise.",
+      "solution_steps": [
+        "Scrap sale is a taxable supply: output tax = 18% × Rs. 200,000 = Rs. 36,000.",
+        "Destruction of expired goods must follow the Rules: application, supervision by an officer, certificate.",
+        "Destroying without following the procedure risks the department treating the goods as supplied without tax, assessing output tax and penalties.",
+        "Input of Rs. 150,000 on destroyed goods must be reversed.",
+        "The manufacturer should document the destruction and seek regularisation."
+      ],
+      "final_answer": "Output tax Rs. 36,000 on scrap; reverse Rs. 150,000 input; follow destruction procedure to avoid assessment.",
+      "section_id": "S6"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Adjusting the buyer's input but not the supplier's output for a credit note (or vice versa).",
+      "correct_way": "Both parties adjust in the same direction."
+    },
+    {
+      "mistake": "Keeping records only for five years.",
+      "correct_way": "Sales tax records are retained for six years after the tax period."
+    },
+    {
+      "mistake": "Treating scrap sales as destruction.",
+      "correct_way": "Scrap sales are taxable supplies."
+    },
+    {
+      "mistake": "Not reversing input on destroyed goods.",
+      "correct_way": "Input claimed on destroyed goods must be reversed."
+    },
+    {
+      "mistake": "Issuing invoices without the buyer's registration number.",
+      "correct_way": "The buyer cannot claim input without it."
+    }
+  ],
+  "exam_tips": [
+    "Learn the invoice particulars as a checklist.",
+    "Use a two-column table (supplier/buyer) for debit and credit notes.",
+    "State the six-year rule with the 'or until proceedings end' condition.",
+    "Describe destruction as a step-by-step procedure."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Sales tax records must be kept for:",
+      "options": [
+        "Six years after the tax period",
+        "Three years",
+        "Five years",
+        "Ten years"
+      ],
+      "answer": 0,
+      "explanation": "s24.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "A credit note for goods returned:",
+      "options": [
+        "Increases output tax",
+        "Reduces output tax",
+        "Has no effect",
+        "Is filed with customs"
+      ],
+      "answer": 1,
+      "explanation": "s9.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Records under section 22 must be kept in:",
+      "options": [
+        "English only",
+        "Urdu only",
+        "English or Urdu",
+        "Any language"
+      ],
+      "answer": 2,
+      "explanation": "s22(1).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A tax invoice must show the buyer's:",
+      "options": [
+        "Income",
+        "Bank balance",
+        "Father's name",
+        "Registration number"
+      ],
+      "answer": 3,
+      "explanation": "s23.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "A debit note for a price increase:",
+      "options": [
+        "Increases the buyer's input tax",
+        "Reduces output tax",
+        "Is not permitted",
+        "Is ignored"
+      ],
+      "answer": 0,
+      "explanation": "s9.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "Input tax on goods destroyed under supervision is:",
+      "options": [
+        "Refunded",
+        "Reversed",
+        "Doubled",
+        "Kept"
+      ],
+      "answer": 1,
+      "explanation": "Rules.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "Audit of a registered person's records is provided in section:",
+      "options": [
+        "22",
+        "23",
+        "25",
+        "73"
+      ],
+      "answer": 2,
+      "explanation": "s25.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Records of July 2026 under appeal in 2033 must be kept:",
+      "options": [
+        "Until July 2032",
+        "Until July 2031",
+        "Until June 2033",
+        "Until the appeal is decided"
+      ],
+      "answer": 3,
+      "explanation": "s24.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Damaged goods sold as scrap are:",
+      "options": [
+        "A taxable supply",
+        "Destruction",
+        "Exempt",
+        "Zero-rated"
+      ],
+      "answer": 0,
+      "explanation": "Supply.",
+      "section_id": "S6"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "A buyer receives a credit note correcting the supplier's overcharge. The buyer must:",
+      "options": [
+        "Increase output tax",
+        "Reduce input tax",
+        "Claim a refund",
+        "Ignore it"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Inputs for supplies to unregistered distributors whose invoices lack NIC/NTN are:",
+      "options": [
+        "Fully admissible",
+        "Refundable",
+        "Inadmissible pro rata",
+        "Admissible at 90%"
+      ],
+      "answer": 2,
+      "explanation": "s8(1)(m).",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "A special audit by a panel appointed by the FBR is provided in section:",
+      "options": [
+        "25",
+        "26",
+        "11",
+        "32A"
+      ],
+      "answer": 3,
+      "explanation": "s32A.",
+      "section_id": "S5"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "List the records a registered person must keep under section 22.",
+      "model_answer": "1. Records of supplies: description, quantity, value, recipient's name and address, tax charged.\n2. Records of purchases: description, quantity, value, supplier's name, address and registration number, tax paid.\n3. Records of imports and zero-rated and exempt supplies.\n4. Invoices, debit and credit notes, bank statements and inventory records.",
+      "marking_points": [
+        {
+          "point": "Supplies",
+          "marks": 1
+        },
+        {
+          "point": "Purchases",
+          "marks": 1
+        },
+        {
+          "point": "Imports/zero/exempt",
+          "marks": 1
+        },
+        {
+          "point": "Supporting documents",
+          "marks": 1
+        }
+      ],
+      "section_id": "S1"
+    },
+    {
+      "id": "W2",
+      "marks": 5,
+      "difficulty": "medium",
+      "question": "State the significance of tax invoices and debit/credit notes and their requirements.",
+      "model_answer": "1. Tax invoices are the basis for the buyer's input tax claim and evidence the supplier's output tax.\n2. They must show supplier and buyer registration numbers, date, serial number, description, quantity, value, tax and value inclusive of tax.\n3. Debit/credit notes adjust tax where supplies are cancelled, returned, or change in nature or value.\n4. Credit notes reduce output (supplier) and input (buyer); debit notes increase them.\n5. They must reference the original invoice and follow the Board's prescribed mechanism and time limits.",
+      "marking_points": [
+        {
+          "point": "Invoice significance",
+          "marks": 1
+        },
+        {
+          "point": "Invoice particulars",
+          "marks": 1
+        },
+        {
+          "point": "Notes – events",
+          "marks": 1
+        },
+        {
+          "point": "Effects",
+          "marks": 1
+        },
+        {
+          "point": "Conditions",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Explain the procedure for destruction of goods under the Sales Tax Rules and its tax consequences.",
+      "model_answer": "1. Apply in writing to the Commissioner with details of goods, quantity, value, reasons and method of destruction.\n2. The department verifies and deputes an officer.\n3. Destruction takes place in the officer's presence (and other authorities where relevant).\n4. A destruction certificate is issued and records updated.\n5. Input tax claimed on the destroyed goods is reversed.\n6. Without following the procedure, goods may be treated as supplied and tax assessed with penalties.",
+      "marking_points": [
+        {
+          "point": "Application",
+          "marks": 1
+        },
+        {
+          "point": "Verification",
+          "marks": 1
+        },
+        {
+          "point": "Supervised destruction",
+          "marks": 1
+        },
+        {
+          "point": "Certificate",
+          "marks": 1
+        },
+        {
+          "point": "Input reversal",
+          "marks": 1
+        },
+        {
+          "point": "Consequence of non-compliance",
+          "marks": 1
+        }
+      ],
+      "section_id": "S6"
+    }
+  ],
+  "student_questions": [
+    "Can I issue a credit note after a year?",
+    "Is an electronic invoice valid without a signature?",
+    "Do I need to keep records at each branch?",
+    "What if goods are destroyed by fire, not by choice?",
+    "Can the officer take away my computer during audit?",
+    "Is a delivery challan a tax invoice?",
+    "Do credit notes need the buyer's acknowledgment?",
+    "What happens if my invoice lacks the buyer's address?",
+    "How often can I be audited?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q8",
+      "marks": 18,
+      "what_was_tested": "Sales return debit/credit notes and credit note correcting supplier invoice error (Q8 pass rate 43%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q6",
+      "marks": 17,
+      "what_was_tested": "Returns and destruction of goods with input reversal; debit note (Q6 pass rate 67%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7(a)",
+      "marks": 6,
+      "what_was_tested": "Input entitlement and invoice requirements by buyer status (Q7 pass rate 5%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q7(b)",
+      "marks": 5,
+      "what_was_tested": "Debit and credit notes for returns and errors (Q7 pass rate 12%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q6(c)",
+      "marks": 4,
+      "what_was_tested": "Bases for Commissioner's satisfaction (Rules) (Q6 pass rate 27%)",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf"
+    },
+    {
+      "session": "Spring 2021",
+      "question_no": "Q7(b)",
+      "marks": null,
+      "what_was_tested": "180-day limit for notes not applicable to increase in output tax (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf"
+    },
+    {
+      "session": "Spring 2020",
+      "question_no": "Q7",
+      "marks": null,
+      "what_was_tested": "Sales returns in apportionment (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q6(b)",
+      "marks": null,
+      "what_was_tested": "Authorities involved in destruction of goods (from examiners' comments)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 2 Taxation Principles and Compliance, pages 7-11",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "Sales Tax Act, 1990 - amended up to 30 June 2026 (includes Finance Act 2026)",
+      "publisher": "Federal Board of Revenue",
+      "url": "https://download1.fbr.gov.pk/Docs/20267171373418951SalesTaxAct1990updatedupto30.06.2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2019/CAF-2-TAX-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2020/CAF-2-TAX-Spring-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2021/CAF-2-TAX-Spring-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-TAX-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2024/&file=CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2024/CAF-2-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-2/2025/&file=CAF-2-TAX-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-2 Tax Practices (previous scheme; listed on ICAP's past-paper page for CAF-2) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2025/CAF-2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-2/2026/CAF-2-TPC-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF 2 Taxation Principles and Compliance – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-2/2026/CAF-2-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "Sections 23, 25 and 32A and the Sales Tax Rules Chapter III (debit/credit note time limits and destruction procedure) were not opened; procedures and the 180-day period are described generally and from examiners' comments.",
+    "Invoice particulars are summarised from general knowledge of s23; the 2026 wording may add further particulars.",
+    "Explanations are my own words based on the FBR statute texts listed in sources and the CAF 2 syllabus. ICAP's study text, model paper, suggested answers and marking plans are behind the student login and were not opened.",
+    "Law version: Income Tax Ordinance 2001 and Sales Tax Act 1990 as amended up to 30 June 2026 (Finance Act 2026), i.e. tax year 2027 (1 July 2026 - 30 June 2027), opened 20 December 2026. ICAP's 2026 papers used tax year 2026 (Finance Act 2025) rates; ICAP has not been checked on which tax year the Spring 2027 paper will use. Income Tax Rules 2002, Sales Tax Rules 2006 and SROs were not opened; points from them are stated generally.",
+    "Exam answers to past MCQs and computations were not taken from ICAP; where a chapter says what a question tested, that comes from the question paper and the examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-2 Tax Practices; only topics still in the CAF 2 Taxation Principles and Compliance syllabus are listed. Rates in those papers belong to earlier tax years. Linking the two courses is my own mapping.",
+    "For sessions whose question papers were not found on ICAP's site (2019-2023), only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}

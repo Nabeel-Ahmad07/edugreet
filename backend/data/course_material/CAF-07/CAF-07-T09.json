@@ -1,0 +1,768 @@
+{
+  "course_code": "CAF-07",
+  "topic_id": "CAF-07-T09",
+  "order": 9,
+  "section": "B",
+  "title": "Cost of equity, cost of debt and WACC",
+  "standards": [
+    "Syllabus B.2"
+  ],
+  "est_hours": 9,
+  "learning_outcomes": [
+    "B.2 (P2/T2): Compute Cost of equity, cost of debt and the weighted average cost of capital"
+  ],
+  "summary": "This chapter covers the cost of capital: principles, cum and ex-dividend prices, the dividend growth model and growth estimation, cost of irredeemable, redeemable and convertible debt and preference shares, market-value WACC, the effect of new financing on WACC and dividend valuation of shareholder wealth.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Cost of capital: purpose and principles",
+      "content": "The **cost of capital** is the minimum return a company must earn on its investments to satisfy its providers of finance. It is used as the **discount rate** in investment appraisal (T18) and to compare financing options.\n\n**Key principles**\n\n- Each source has its own cost: **cost of equity (Ke)**, **cost of debt (Kd)**, **cost of preference shares (Kp)**.\n- Costs are based on **market values and market prices**, not book values, because they reflect investors' current required returns.\n- The **weighted average cost of capital (WACC)** combines the costs in proportion to the **market values** of each source.\n- Debt costs are taken **after tax** because interest is tax-deductible; equity and preference dividends are not.\n- Use **ex-dividend** and **ex-interest** prices. A **cum-dividend** price includes a dividend about to be paid and must be adjusted: ex-div price = cum-div price − dividend.\n\n**Why examiners stress cum-div adjustments.** In Spring 2026 the share price of Rs. 78 was cum-dividend; deducting the Rs. 8 dividend gave Rs. 70 ex-div. Students who used Rs. 78 overstated equity value and understated Ke. The same error was reported in the old Spring 2025 and Autumn 2025 papers.\n\n**When WACC is an appropriate discount rate**\n\n- The new project has the same business risk as existing operations.\n- The financing mix (gearing) does not change significantly.\n- The project is small relative to the company.\n\nIf these conditions fail, a project-specific rate (for example using CAPM with a suitable beta, T10) or a revised WACC is needed.",
+      "source_ids": [
+        "R1"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Cost of equity: dividend growth model",
+      "content": "The **dividend growth model (Gordon growth model)** assumes the share price equals the present value of future dividends growing at a constant rate:\n\n> P0 = D1 ÷ (Ke − g), so **Ke = D1 ÷ P0 + g**, where D1 = D0 × (1 + g)\n\n- **P0** – current **ex-dividend** market price.\n- **D0** – dividend just paid; **D1** – next year's dividend.\n- **g** – constant annual growth rate.\n\n**Estimating growth**\n\n1. **Historical growth**: g = (latest dividend ÷ earliest dividend)^(1 ÷ n) − 1, where n is the number of growth periods.\n2. **Gordon's growth (retention)**: g = b × r, where b is the retention ratio and r the return on reinvested funds.\n\n**Autumn 2026 points.** Students failed to determine the **current dividend Rs. 12.00** (next year's Rs. 12.60 implies growth of 5%), used the wrong share price (the **ex-rights price Rs. 93** was correct) and wrongly adjusted for tax – **tax is irrelevant** to the cost of equity under the dividend model.\n\n**Worked example.** Dividend just paid Rs. 8.00; expected growth 5%; ex-div price Rs. 84.\n\n- D1 = Rs. 8.00 × 1.05 = Rs. 8.40.\n- Ke = Rs. 8.40 ÷ Rs. 84 + 5% = 10% + 5% = **15%**.\n\n**Historical growth example.** Dividends grew from Rs. 5.00 to Rs. 7.32 over 4 years: g = (7.32 ÷ 5.00)^(1/4) − 1 = 1.464^(0.25) − 1 ≈ **10%**.\n\n**Limitations.** Assumes constant growth, g below Ke and dividends paid; sensitive to the growth estimate.",
+      "source_ids": [
+        "R1",
+        "R21",
+        "R9"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Cost of debt",
+      "content": "**Irredeemable (undated) debt**\n\n> Kd (after tax) = I × (1 − t) ÷ P0\n\nwhere I is annual interest per Rs. 100 nominal and P0 the ex-interest market price per Rs. 100.\n\n**Redeemable debt** – the after-tax cost is the **internal rate of return (IRR)** of:\n\n- market price paid today (outflow, from the investor-company perspective use: P0 as inflow at time 0 for the company);\n- after-tax interest each year;\n- redemption value at maturity.\n\n**Worked example.** 10% bonds, Rs. 100 nominal, market price Rs. 95 ex-interest, redeemable at par in 4 years; tax 30%.\n\n- After-tax interest = Rs. 10 × (1 − 30%) = Rs. 7.\n- At 8%: PV = Rs. 7 × 3.3121 + Rs. 100 × 0.7350 − Rs. 95 = Rs. 23.18 + Rs. 73.50 − Rs. 95 = **+Rs. 1.68**.\n- At 10%: PV = Rs. 7 × 3.1699 + Rs. 100 × 0.6830 − Rs. 95 = Rs. 22.19 + Rs. 68.30 − Rs. 95 = **−Rs. 4.51**.\n- IRR = 8% + 1.68 ÷ (1.68 + 4.51) × 2% = 8% + 0.54% = **8.54%**.\n\n**Bank loans** – Kd = interest rate × (1 − t), since market value equals book value.\n\n**Convertible debt** – compute the redemption alternative and the conversion value at maturity; use the **higher** as the terminal cash flow, then find the IRR. Old Spring 2024 examiners noted students failed to show that redemption value exceeded conversion value and used **pre-tax** interest in the IRR.\n\n**Preference shares**: Kp = D ÷ P0 (irredeemable), with no tax adjustment; redeemable preference shares use IRR without tax relief.",
+      "source_ids": [
+        "R1",
+        "R11"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Market values and WACC",
+      "content": "**WACC formula**\n\n> WACC = (Ve × Ke + Vp × Kp + Vd × Kd(after tax)) ÷ (Ve + Vp + Vd)\n\nwhere Ve, Vp and Vd are **market values** of equity, preference shares and debt.\n\n**Market values**\n\n- Equity: number of shares × **ex-dividend** price.\n- Debt: (nominal value ÷ 100) × **ex-interest** price.\n- Bank loans: book value.\n\nOld Autumn 2022 and old Autumn 2025 examiners noted students using **book values** or miscalculating market values.\n\n**Worked WACC** (using S2 and S3 figures):\n\n- Equity: 50 million shares × Rs. 84 = Rs. 4,200 million; Ke 15%.\n- Bonds: nominal Rs. 1,000 million at Rs. 95 = Rs. 950 million; Kd 8.54%.\n- Total = Rs. 5,150 million.\n\n| Source | Market value (Rs. m) | Cost | Weighted (Rs. m) |\n|---|---|---|---|\n| Equity | 4,200 | 15.00% | 630.00 |\n| Bonds | 950 | 8.54% | 81.13 |\n| **Total** | **5,150** | | **711.13** |\n\nWACC = Rs. 711.13 million ÷ Rs. 5,150 million = **13.81%**.\n\n**Book vs market weights.** Market weights reflect the current value investors place on each source and are preferred; book values may be used only if market values are unavailable.",
+      "source_ids": [
+        "R1",
+        "R17",
+        "R5"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Effect of new financing on WACC",
+      "content": "Many exam questions ask how a **new investment and its financing** change the WACC, and which option gives the **lower WACC** or **higher shareholder value**.\n\n**Typical steps**\n\n1. Compute **current WACC** using market values.\n2. For each financing option, determine the **revised** costs and values:\n   - **Equity (rights issue)**: new number of shares, new ex-rights share price (if given or using TERP), revised dividend and growth → revised Ke.\n   - **Debt**: new debt amount and its cost; existing equity may now have a **higher Ke** because of increased financial risk (if the question gives a revised Ke or beta).\n3. Recalculate **market values** after the investment.\n4. Compute **revised WACC** for each option and compare.\n5. **Recommend** the option with the lower WACC, also considering risk, control and flexibility.\n\n**Old Autumn 2024 lesson.** Students used the **current** instead of the **revised** cost of equity under one option and miscalculated market values.\n\n**Spring 2026 lesson.** Rights shares (1-for-4 on 80 million shares = 20 million) at an issue price of Rs. 50 (Rs. 10 nominal plus Rs. 40 premium) had to be computed correctly before revising WACC.\n\n**Simple illustration.** If debt finance adds Rs. 1,000 million at an after-tax cost of 9% but raises Ke from 15% to 16% on Rs. 4,200 million of equity, revised WACC = (4,200 × 16% + 950 × 8.54% + 1,000 × 9%) ÷ 6,150 = (672 + 81.13 + 90) ÷ 6,150 = 843.13 ÷ 6,150 = **13.71%** – slightly lower than 13.81%, so debt would be preferred on cost grounds, subject to risk considerations.",
+      "source_ids": [
+        "R1",
+        "R19",
+        "R13"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Dividend valuation and value of the firm",
+      "content": "Some questions ask whether a new investment **increases shareholder wealth**, using the dividend valuation model.\n\n**Approach (old Autumn 2023 Q8)**\n\n1. Value equity **without** the project: discount expected dividends (including any terminal value using the growth model) at Ke.\n2. Value equity **with** the project: include changed dividends (after financing such as a rights issue) and revised growth.\n3. Compare the change in **total market value of equity** with the cash raised from shareholders; accept if wealth increases.\n\nExaminers noted students took the **terminal value** as the market value without discounting, mishandled the **new shares** from the rights issue, and judged viability on the cost of capital alone instead of the change in market value.\n\n**CAPM as an alternative** (T10): Ke = Rf + β × (Rm − Rf). Old Spring 2023 and Spring 2022 examiners noted students did not use CAPM when required or recalculated a market risk premium that was already given.\n\n**Worked example.** Current dividend Rs. 10, growth 4%, Ke 12%: value per share = Rs. 10 × 1.04 ÷ (12% − 4%) = Rs. 10.40 ÷ 8% = **Rs. 130**. If a project raises growth to 6% without changing risk: value = Rs. 10 × 1.06 ÷ (12% − 6%) = Rs. 10.60 ÷ 6% = **Rs. 176.67** – an increase of Rs. 46.67 per share, before considering any cash required from shareholders.",
+      "source_ids": [
+        "R1",
+        "R9",
+        "R7"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Cost of capital",
+      "definition": "Minimum return required by providers of finance."
+    },
+    {
+      "term": "WACC",
+      "definition": "Weighted average of the costs of equity, preference shares and debt using market values."
+    },
+    {
+      "term": "Dividend growth model",
+      "definition": "Ke = D1 ÷ P0 + g."
+    },
+    {
+      "term": "Cum-dividend price",
+      "definition": "Share price including a dividend about to be paid."
+    },
+    {
+      "term": "Ex-dividend price",
+      "definition": "Share price excluding the imminent dividend."
+    },
+    {
+      "term": "Redeemable debt",
+      "definition": "Debt repayable on a fixed date; its cost is an IRR."
+    },
+    {
+      "term": "Tax shield",
+      "definition": "Reduction in tax from deductible interest."
+    },
+    {
+      "term": "Market value of debt",
+      "definition": "Nominal value × market price per Rs. 100."
+    },
+    {
+      "term": "TERP / ex-rights price",
+      "definition": "Share price after a rights issue."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Dividend growth model",
+      "content": "Ke = D0(1 + g) ÷ P0(ex-div) + g",
+      "when_to_use": "Cost of equity."
+    },
+    {
+      "name": "Historical growth",
+      "content": "g = (latest dividend ÷ earliest dividend)^(1/n) − 1",
+      "when_to_use": "Estimating g."
+    },
+    {
+      "name": "Retention growth",
+      "content": "g = b × r",
+      "when_to_use": "Estimating g."
+    },
+    {
+      "name": "Irredeemable debt",
+      "content": "Kd = I(1 − t) ÷ P0",
+      "when_to_use": "Undated debt."
+    },
+    {
+      "name": "Redeemable debt",
+      "content": "IRR of −P0, +I(1 − t) yearly, +redemption value",
+      "when_to_use": "Dated debt."
+    },
+    {
+      "name": "Preference shares",
+      "content": "Kp = D ÷ P0 (no tax adjustment)",
+      "when_to_use": "Irredeemable preference."
+    },
+    {
+      "name": "WACC",
+      "content": "Σ(market value × cost) ÷ total market value",
+      "when_to_use": "Combined cost."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "A share's cum-dividend price is Rs. 95 and a dividend of Rs. 5 is about to be paid. The dividend is expected to grow at 6% a year. Compute Ke.",
+      "solution_steps": [
+        "Ex-div price = Rs. 95 − Rs. 5 = Rs. 90.",
+        "D1 = Rs. 5 × 1.06 = Rs. 5.30.",
+        "Ke = Rs. 5.30 ÷ Rs. 90 + 6% = 5.89% + 6% = 11.89%."
+      ],
+      "final_answer": "Ke 11.89%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "12% irredeemable bonds trade at Rs. 110 ex-interest; tax 30%. Also, 9% irredeemable preference shares (Rs. 100 nominal) trade at Rs. 90. Compute Kd and Kp.",
+      "solution_steps": [
+        "Kd = Rs. 12 × (1 − 30%) ÷ Rs. 110 = Rs. 8.40 ÷ Rs. 110 = 7.64%.",
+        "Kp = Rs. 9 ÷ Rs. 90 = 10.00% (no tax relief on preference dividends)."
+      ],
+      "final_answer": "Kd 7.64%; Kp 10.00%.",
+      "section_id": "S3"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "Capital structure: 40 million shares at Rs. 75 ex-div (Ke 16%); 2 million preference shares of Rs. 100 at Rs. 90 (Kp 10%); bonds nominal Rs. 800 million at Rs. 96 (Kd 8.5% after tax); bank loan Rs. 400 million at 14% pre-tax; tax 30%. Compute WACC.",
+      "solution_steps": [
+        "Equity = 40 million × Rs. 75 = Rs. 3,000 million.",
+        "Preference = 2 million × Rs. 90 = Rs. 180 million.",
+        "Bonds = Rs. 800 million × 96% = Rs. 768 million.",
+        "Bank loan = Rs. 400 million; Kd = 14% × (1 − 30%) = 9.8%.",
+        "Weighted: 3,000 × 16% = Rs. 480m; 180 × 10% = Rs. 18m; 768 × 8.5% = Rs. 65.28m; 400 × 9.8% = Rs. 39.2m; total Rs. 602.48m.",
+        "Total value = Rs. 4,348 million; WACC = Rs. 602.48m ÷ Rs. 4,348m = 13.86%."
+      ],
+      "final_answer": "WACC 13.86%.",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Using a cum-dividend price in the dividend growth model.",
+      "correct_way": "Deduct the imminent dividend to get the ex-div price."
+    },
+    {
+      "mistake": "Using next year's dividend as D0.",
+      "correct_way": "Identify the dividend just paid; D1 = D0 × (1 + g)."
+    },
+    {
+      "mistake": "Adjusting the cost of equity for tax.",
+      "correct_way": "Tax affects only the cost of debt."
+    },
+    {
+      "mistake": "Using book values as weights.",
+      "correct_way": "Use market values of equity and debt."
+    },
+    {
+      "mistake": "Using pre-tax interest in the IRR for cost of debt.",
+      "correct_way": "Use after-tax interest for the company's cost."
+    },
+    {
+      "mistake": "Using the current Ke in a revised WACC after gearing changes.",
+      "correct_way": "Use the revised Ke given or computed."
+    }
+  ],
+  "exam_tips": [
+    "Write the formula, then substitute, then the answer with %.",
+    "Lay out WACC in a table of market values, costs and weighted costs.",
+    "Check whether prices are cum or ex dividend/interest.",
+    "State the recommendation with a qualitative comment on risk."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "Under the dividend growth model, Ke equals:",
+      "options": [
+        "D1 ÷ P0 + g",
+        "D0 ÷ P0 − g",
+        "P0 ÷ D1 + g",
+        "D1 × P0 + g"
+      ],
+      "answer": 0,
+      "explanation": "Formula.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "WACC weights should be based on:",
+      "options": [
+        "Nominal values",
+        "Market values",
+        "Book values",
+        "Authorised capital"
+      ],
+      "answer": 1,
+      "explanation": "Principle.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "After-tax cost of a 15% bank loan at 30% tax is:",
+      "options": [
+        "15.0%",
+        "4.5%",
+        "10.5%",
+        "19.5%"
+      ],
+      "answer": 2,
+      "explanation": "15% × 0.7.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "A cum-dividend price of Rs. 60 with a Rs. 4 dividend gives an ex-div price of:",
+      "options": [
+        "Rs. 64",
+        "Rs. 60",
+        "Rs. 15",
+        "Rs. 56"
+      ],
+      "answer": 3,
+      "explanation": "60 − 4.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "D0 Rs. 6, g 4%, ex-div price Rs. 78. Ke is:",
+      "options": [
+        "12.0%",
+        "11.7%",
+        "8.0%",
+        "10.0%"
+      ],
+      "answer": 0,
+      "explanation": "D1 = 6 × 1.04 = 6.24; Ke = 6.24 ÷ 78 + 4% = 8% + 4% = 12.0%.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "10% irredeemable debt at Rs. 80, tax 30%. Kd is:",
+      "options": [
+        "12.50%",
+        "8.75%",
+        "7.00%",
+        "10.00%"
+      ],
+      "answer": 1,
+      "explanation": "7 ÷ 80.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "The cost of irredeemable preference shares is computed:",
+      "options": [
+        "After tax relief",
+        "Using IRR always",
+        "Without tax adjustment",
+        "Using CAPM only"
+      ],
+      "answer": 2,
+      "explanation": "Dividends not deductible.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Equity Rs. 600m at 15%, debt Rs. 400m at 10% after tax. WACC is:",
+      "options": [
+        "12.5%",
+        "15.0%",
+        "10.0%",
+        "13.0%"
+      ],
+      "answer": 3,
+      "explanation": "(90 + 40) ÷ 1,000.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "Dividends grew from Rs. 4.00 to Rs. 5.86 over 4 years. Growth is about:",
+      "options": [
+        "10%",
+        "12%",
+        "8%",
+        "15%"
+      ],
+      "answer": 0,
+      "explanation": "(1.465)^0.25 ≈ 1.10.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "In the dividend growth model, corporate tax should be:",
+      "options": [
+        "Deducted from Ke",
+        "Ignored",
+        "Added to g",
+        "Applied to D1"
+      ],
+      "answer": 1,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "After a rights issue, the share price used for Ke should be the:",
+      "options": [
+        "Rights issue price",
+        "Pre-issue cum price",
+        "Ex-rights price",
+        "Nominal value"
+      ],
+      "answer": 2,
+      "explanation": "Autumn 2026 comment.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "For convertible debt, the terminal value in the IRR is:",
+      "options": [
+        "Always par value",
+        "Always conversion value",
+        "The lower of the two",
+        "The higher of redemption and conversion"
+      ],
+      "answer": 3,
+      "explanation": "Investor's choice.",
+      "section_id": "S3"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 4,
+      "difficulty": "easy",
+      "question": "A company paid a dividend of Rs. 10 yesterday. Dividends are expected to grow at 5%. The ex-div share price is Rs. 105. Compute Ke and state two assumptions of the model.",
+      "model_answer": "1. D1 = Rs. 10 × 1.05 = **Rs. 10.50**.\n2. Ke = Rs. 10.50 ÷ Rs. 105 + 5% = 10% + 5% = **15%**.\n3. Assumption: dividends grow at a constant rate indefinitely.\n4. Assumption: growth rate is below Ke and the share price reflects the present value of dividends.",
+      "marking_points": [
+        {
+          "point": "D1",
+          "marks": 1
+        },
+        {
+          "point": "Ke",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 1",
+          "marks": 1
+        },
+        {
+          "point": "Assumption 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "11% bonds (Rs. 100 nominal) trade at Rs. 98 ex-interest and are redeemable at par in 3 years; tax 30%. Compute the after-tax cost of debt (use 6% and 9%).",
+      "model_answer": "1. After-tax interest = Rs. 11 × 0.7 = **Rs. 7.70**.\n2. At 6%: 7.70 × 2.6730 + 100 × 0.8396 − 98 = 20.58 + 83.96 − 98 = **+Rs. 6.54**.\n3. At 9%: 7.70 × 2.5313 + 100 × 0.7722 − 98 = 19.49 + 77.22 − 98 = **−Rs. 1.29**.\n4. IRR = 6% + 6.54 ÷ (6.54 + 1.29) × 3%.\n5. = 6% + 0.835 × 3% = 6% + 2.51% = **8.51%**.\n6. After-tax cost of debt ≈ 8.51%.",
+      "marking_points": [
+        {
+          "point": "Interest",
+          "marks": 1
+        },
+        {
+          "point": "PV at 6%",
+          "marks": 1
+        },
+        {
+          "point": "PV at 9%",
+          "marks": 1
+        },
+        {
+          "point": "Formula",
+          "marks": 1
+        },
+        {
+          "point": "Calculation",
+          "marks": 1
+        },
+        {
+          "point": "Answer",
+          "marks": 1
+        }
+      ],
+      "section_id": "S3"
+    },
+    {
+      "id": "W3",
+      "marks": 6,
+      "difficulty": "hard",
+      "question": "Equity: 30 million shares at Rs. 50 ex-div, Ke 14%. Debt: Rs. 500 million nominal at Rs. 104 ex-interest, Kd 8% after tax. Compute WACC and explain why market values are used.",
+      "model_answer": "1. Equity value = 30 million × Rs. 50 = **Rs. 1,500 million**.\n2. Debt value = Rs. 500 million × 104% = **Rs. 520 million**.\n3. Weighted costs: 1,500 × 14% = Rs. 210m; 520 × 8% = Rs. 41.6m.\n4. WACC = Rs. 251.6m ÷ Rs. 2,020m = **12.46%**.\n5. Market values reflect investors' current valuation and required returns.\n6. Book values reflect historical amounts and can misstate the weights.",
+      "marking_points": [
+        {
+          "point": "Equity",
+          "marks": 1
+        },
+        {
+          "point": "Debt",
+          "marks": 1
+        },
+        {
+          "point": "Weighted",
+          "marks": 1
+        },
+        {
+          "point": "WACC",
+          "marks": 1
+        },
+        {
+          "point": "Reason 1",
+          "marks": 1
+        },
+        {
+          "point": "Reason 2",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "When should I use CAPM instead of the dividend growth model?",
+    "How do I find growth if only dividends for five years are given?",
+    "Why is the cost of debt lower than the cost of equity?",
+    "Do I include current liabilities in WACC?",
+    "How do I treat a bank loan in WACC?",
+    "What if the bond trades cum-interest?",
+    "How does a rights issue affect the share price?",
+    "Why does more debt increase the cost of equity?",
+    "Can WACC be used for every project?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q9",
+      "marks": 8,
+      "what_was_tested": "Dividend growth model: current dividend, ex-rights price, tax irrelevant (Q9 pass rate 63%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q1(ii)",
+      "marks": null,
+      "what_was_tested": "MCQ: cost of redeemable preference shares with cum-dividend price (individual MCQ marks not confirmed)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(a)",
+      "marks": 5,
+      "what_was_tested": "Current WACC with cum-dividend price adjustment (Q6 pass rate 77%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6(b)",
+      "marks": 8,
+      "what_was_tested": "Revised WACC and financing recommendation with rights issue (Q6 pass rate 77%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q7(a)",
+      "marks": 7,
+      "what_was_tested": "WACC with cum-dividend price (Q7 pass rate 69%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q7(b)",
+      "marks": 6,
+      "what_was_tested": "Preferred financing option (Q7 pass rate 69%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7(a)",
+      "marks": 7,
+      "what_was_tested": "WACC of existing business (Q7 pass rate 80%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q7(b)",
+      "marks": 7,
+      "what_was_tested": "Impact of new investment on WACC (Q7 pass rate 80%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q8",
+      "marks": 12,
+      "what_was_tested": "WACC-based choice of financing for a new plant (Q8 pass rate 63%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q7",
+      "marks": 12,
+      "what_was_tested": "Financing proposal with lower WACC: post-tax Kd, convertible IRR (Q7 pass rate 78%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q8",
+      "marks": 11,
+      "what_was_tested": "Dividend valuation model for a new investment with rights issue (Q8 pass rate 35%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q10(a)",
+      "marks": 7,
+      "what_was_tested": "WACC of existing business (Q10 pass rate 51%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q10(b)",
+      "marks": 5,
+      "what_was_tested": "Impact of new business on WACC and market value (Q10 pass rate 51%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q9(a)",
+      "marks": 5,
+      "what_was_tested": "Existing WACC using market values",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q9(b)",
+      "marks": 6,
+      "what_was_tested": "New shares vs convertible bonds",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6",
+      "marks": 10,
+      "what_was_tested": "Financing proposal with lower WACC, CAPM, preference shares, convertibles (Q6 pass rate 31%)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 7 Business Insights and Analysis, pages 27-29",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R2",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Spring-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2022/CAF-6-MFA-Autumn-2022.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Spring-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2023/CAF-6-MFA-Autumn-2023.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-MFA-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Spring-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2024/CAF-6-Autumn-2024.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Spring-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-6/2025/CAF-6-MFA-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-6 Managerial and Financial Analysis (previous scheme) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-6/2025/CAF-6-Autumn-2025.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R18",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R19",
+      "title": "CAF 7 Business Insights and Analysis – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Spring-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R20",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/question-papers/CAF-7/2026/CAF-7-BIA-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    },
+    {
+      "id": "R21",
+      "title": "CAF 7 Business Insights and Analysis – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-7/2026/CAF-7-Autumn-2026.pdf",
+      "accessed": "2026-12-21"
+    }
+  ],
+  "unverified": [
+    "Discount and annuity factors used in examples are standard four-decimal table values.",
+    "Explanations, examples and questions are my own, built on the CAF 7 syllabus and the ICAP 2026 papers and examiners' comments. ICAP's study text, model paper and suggested answers are behind the student login and were not opened.",
+    "Models named in the syllabus (SWOT, Porter, PLC, BCG, Tucker, AAA, ISO 31000, CAPM and hedging instruments) are described from general professional knowledge; the original publications (for example ISO 31000:2018 itself) were not opened.",
+    "Answers to ICAP's MCQs are not given; where a chapter says what a question tested, that comes from the question paper and examiners' comments only.",
+    "Papers before 2026 are from the previous scheme's CAF-6 Managerial and Financial Analysis; only topics still in the CAF 7 syllabus are listed. Linking the two courses is my own mapping."
+  ]
+}

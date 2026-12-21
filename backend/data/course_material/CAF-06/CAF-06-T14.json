@@ -1,0 +1,805 @@
+{
+  "course_code": "CAF-06",
+  "topic_id": "CAF-06-T14",
+  "order": 14,
+  "section": "C",
+  "title": "Financial instruments: recognition, classification, measurement and basic ECL",
+  "standards": [
+    "IFRS 9"
+  ],
+  "est_hours": 9,
+  "learning_outcomes": [
+    "C.3 (P2/T1): Apply the principles and concepts with respect to recognition, classification and measurement of financial instruments including preparation of journal entries including the basic concept of recognition of impairment using ECL model (excluding complexities of impairment, reclassification, derivatives, embedded derivatives, hedge accounting, de-recognition and modification)"
+  ],
+  "summary": "This chapter covers IFRS 9 within the CAF 6 scope: definitions and initial recognition, classification of financial assets (business model and SPPI; equity FVTPL or FVOCI election; fair value option), financial liabilities at amortised cost, the effective interest method, FVOCI and FVTPL measurement, and the basic three-stage expected credit loss model, with journal entries and extracts. Reclassification, derivatives, hedging, derecognition and modification are excluded.",
+  "sections": [
+    {
+      "id": "S1",
+      "heading": "Scope, definitions and initial recognition",
+      "content": "IFRS 9 *Financial Instruments* deals with recognition, classification and measurement of financial assets and liabilities, and impairment. The CAF 6 outcome covers **recognition, classification and measurement**, **journal entries**, and the **basic concept of impairment using the expected credit loss (ECL) model**. It **excludes** the complexities of impairment, reclassification, derivatives, embedded derivatives, hedge accounting, derecognition and modification (C.3).\n\n**Definitions**\n\n- **Financial instrument:** a contract that gives rise to a financial asset of one entity and a financial liability or equity instrument of another.\n- **Financial asset:** cash; an equity instrument of another entity; a contractual right to receive cash or another financial asset (for example receivables, loans, bonds held).\n- **Financial liability:** a contractual obligation to deliver cash or another financial asset (for example payables, loans, bonds issued, redeemable preference shares).\n\n**Recognition.** Recognise a financial asset or liability when the entity becomes a **party to the contractual provisions** of the instrument.\n\n**Initial measurement**\n\n| Category | Initial measurement |\n|---|---|\n| Financial assets and liabilities **not** at FVTPL | **Fair value ± transaction costs** (added to an asset, deducted from a liability) |\n| At **FVTPL** | **Fair value**; transaction costs are **expensed** |\n| Trade receivables without a significant financing component | Transaction price (IFRS 15) |\n\n**Examiners' comments**\n\n- **Autumn 2020 Q1:** the issuer charged transaction costs to profit or loss instead of **deducting them from the financial liability**; the investor recorded the instrument at par instead of **fair value**.\n- **Autumn 2019 Q3:** transaction costs were treated the wrong way round between amortised cost and FVTPL.\n- **Autumn 2023 Q6(iii):** debentures issued above par (a liability at amortised cost).",
+      "source_ids": [
+        "R1",
+        "R2"
+      ]
+    },
+    {
+      "id": "S2",
+      "heading": "Classification of financial assets",
+      "content": "**Debt instruments** are classified using two tests: the **business model** for managing the assets, and the **contractual cash flow characteristics** (whether the cash flows are **solely payments of principal and interest**, SPPI).\n\n| Business model | SPPI met? | Category |\n|---|---|---|\n| Hold to **collect** contractual cash flows | Yes | **Amortised cost** |\n| Hold to collect **and sell** | Yes | **FVOCI** (debt) |\n| Other (trading, managed on a fair value basis) | – | **FVTPL** |\n| Any | No | **FVTPL** |\n\n**Fair value option.** At initial recognition, an entity may irrevocably **designate** a financial asset at **FVTPL** if this **eliminates or significantly reduces an accounting mismatch**. Spring 2025 Q6(ix) asked for a valid reason for designating a bond at FVTPL instead of amortised cost.\n\n**Equity instruments** (shares)\n\n- Default: **FVTPL**.\n- At initial recognition, an entity may make an **irrevocable election**, share by share, to present fair value changes in **OCI (FVOCI)**, if the shares are **not held for trading**.\n- FVOCI equity: gains and losses stay in OCI and are **never reclassified** to profit or loss; **dividends** go to profit or loss.\n\n**Autumn 2025 Q2 (7 marks):** a 15% equity holding with no significant influence. Students gave only figures or journals without explaining the classification options, or explained the options without the figures. Both were needed.\n\n**Investment without significant influence.** A 20% holding where significant influence is clearly absent is an IFRS 9 equity investment, not an associate (Spring 2024 Q1; see T05).\n\n**Financial liabilities** are measured at **amortised cost**, unless held for trading or designated at FVTPL.",
+      "source_ids": [
+        "R2",
+        "R21",
+        "R18"
+      ]
+    },
+    {
+      "id": "S3",
+      "heading": "Amortised cost and the effective interest method",
+      "content": "**Amortised cost** = initial amount − principal repayments ± cumulative amortisation of any difference between the initial amount and the maturity amount, using the **effective interest method** − loss allowance (for assets).\n\n**Effective interest rate (EIR):** the rate that exactly discounts estimated future cash receipts or payments over the expected life to the gross carrying amount (asset) or amortised cost (liability). It includes transaction costs, premiums and discounts.\n\n**Amortised cost table**\n\n| Year | Opening | Interest at EIR | Cash (coupon) | Closing |\n|---|---|---|---|---|\n| 1 | Initial amount | Opening × EIR | (Coupon) | Opening + interest − cash |\n\n**Journal entries (asset at amortised cost)**\n\n- Purchase: Dr Financial asset (price + costs); Cr Cash.\n- Interest: Dr Financial asset; Cr Interest income (at EIR).\n- Coupon received: Dr Cash; Cr Financial asset.\n\n**Journal entries (liability at amortised cost)**\n\n- Issue: Dr Cash (net of costs); Cr Financial liability.\n- Interest: Dr Finance cost (at EIR); Cr Financial liability.\n- Coupon paid: Dr Financial liability; Cr Cash.\n\n**Bond bought at a premium or discount.** Interest income at the EIR differs from the coupon; the difference amortises the premium or discount over the bond's life.\n\n**Spring 2023 Q1:** when calculating the fair value adjustment on a bond, students did not include the interest effect, so the adjustment was wrong. For instruments measured at fair value, first update the carrying amount for interest and coupons, then compare with fair value.\n\n**Correcting entries (Autumn 2022 Q5, Spring 2024 Q1):** students gave the correct entries instead of correcting entries, and tried to combine everything into one entry. Work out what was recorded, what should have been recorded, and post the difference step by step.",
+      "source_ids": [
+        "R2",
+        "R11"
+      ]
+    },
+    {
+      "id": "S4",
+      "heading": "Fair value through OCI and fair value through profit or loss",
+      "content": "**FVTPL (debt or equity)**\n\n- Remeasure to **fair value** at each reporting date; all changes go to **profit or loss**.\n- Interest and dividends are in profit or loss.\n\n**FVOCI debt instruments**\n\n- Interest income at the **EIR**, and ECL, are recognised in **profit or loss**, exactly as if the asset were at amortised cost.\n- The asset is carried at **fair value**. The difference between fair value and amortised cost goes to **OCI** (fair value reserve).\n- The loss allowance does **not** reduce the carrying amount (which is fair value); it is recognised in **OCI** instead.\n- On derecognition, the cumulative OCI gain or loss is **reclassified** to profit or loss (derecognition is outside the CAF 6 outcome).\n\n**FVOCI equity instruments**\n\n- Carried at fair value; changes in **OCI**, never recycled.\n- Dividends in **profit or loss** (unless clearly a recovery of cost).\n- No impairment testing.\n\n**Order of entries for a debt instrument at FVOCI**\n\n1. Interest at EIR (Dr Asset; Cr Interest income) and coupon (Dr Cash; Cr Asset).\n2. Fair value adjustment: compare the updated carrying amount with fair value (Dr/Cr Asset; Cr/Dr OCI).\n3. ECL: Dr Impairment loss (P/L); Cr OCI.\n\n**Spring 2026 Q6 (8 marks):** the bond was shown at fair value, but the fair value adjustment was often not taken to **OCI** and the fair value **reserve** was missing from the statement of financial position. The impairment credit was also not reported in OCI.\n\n**Autumn 2024 Q3:** the fair value gain on shares was Rs. 2.1 million instead of **Rs. 1.8 million**, and dividend income was missing.",
+      "source_ids": [
+        "R2",
+        "R23",
+        "R17"
+      ]
+    },
+    {
+      "id": "S5",
+      "heading": "Impairment: the basic expected credit loss model",
+      "content": "The **expected credit loss (ECL)** model applies to debt instruments at **amortised cost** and at **FVOCI** (and to trade receivables, contract assets and lease receivables). Equity instruments are **not** tested for impairment.\n\n**General approach (three stages)**\n\n| Stage | Condition | Loss allowance | Interest revenue on |\n|---|---|---|---|\n| **1** | No significant increase in credit risk since initial recognition | **12-month ECL** | Gross carrying amount |\n| **2** | **Significant increase in credit risk** (SICR), not credit-impaired | **Lifetime ECL** | Gross carrying amount |\n| **3** | **Credit-impaired** (objective evidence of default) | Lifetime ECL | **Net** carrying amount (gross − allowance) |\n\n**12-month ECL** = lifetime cash shortfalls weighted by the probability of default occurring in the **next 12 months**. **Lifetime ECL** reflects defaults possible over the **whole life**.\n\n**Simplified approach.** For **trade receivables** without a significant financing component, the loss allowance is always **lifetime ECL** (often using a provision matrix).\n\n**Measuring the charge.** The impairment loss in profit or loss is the **change in the loss allowance**, not the closing allowance.\n\n**Examiners' comments**\n\n- **Autumn 2026 Q3 (6 marks):** students kept using **12-month ECL** in 2025, thinking lifetime ECL was needed only once the asset was credit-impaired. The **significant increase in credit risk** required a lifetime allowance of **Rs. 9.50 million**. Even when this was right, students charged the full Rs. 9.50 million instead of deducting the existing **Rs. 1.60 million**, which gives a charge of **Rs. 7.90 million**.\n- **Spring 2026 Q6:** students charged the full lifetime ECL of **Rs. 17.2 million** in 2025 instead of the increase from **Rs. 4.5 million** (Rs. 12.7 million).\n\n**Presentation.** For amortised cost assets, the loss allowance is deducted from the gross carrying amount. For FVOCI debt, it is in OCI.",
+      "source_ids": [
+        "R2",
+        "R25",
+        "R23"
+      ]
+    },
+    {
+      "id": "S6",
+      "heading": "Putting it together: exam-style approach",
+      "content": "Financial instruments are a **T1** topic (up to 8 marks per topic in an attempt), usually set as **journal entries** or **extracts** for one or two years.\n\n**Step-by-step**\n\n1. **Classify** each instrument (business model and SPPI for debt; FVTPL or FVOCI election for equity; liability at amortised cost).\n2. **Initial measurement**: fair value plus or minus transaction costs, or fair value only for FVTPL.\n3. **Amortised cost table** using the EIR (for amortised cost and FVOCI debt).\n4. **Fair value adjustment** (FVTPL to profit or loss; FVOCI to OCI) after updating for interest.\n5. **ECL**: decide the stage, calculate the allowance and charge the **increase**.\n6. **Present**: statement of profit or loss (interest income, fair value gains, dividends, impairment), OCI (fair value changes, ECL for FVOCI debt), statement of financial position (asset, FVOCI reserve, loss allowance) and comparatives.\n\n**Recent questions**\n\n| Session | Question | Marks | Pass rate | Theme |\n|---|---|---|---|---|\n| Autumn 2026 | Q3 | 6 | 65% | Amortised cost debt; SICR lifetime ECL |\n| Spring 2026 | Q6 | 8 | 27% | FVOCI bond with ECL; extracts with comparatives |\n| Autumn 2025 | Q2 | 7 | 34% | Classification options for a 15% equity holding |\n| Autumn 2024 | Q3 | 6 | 71% | Bonds and shares; extracts |\n| Spring 2023 | Q1 | 8 | 54% | Bond journals; FV adjustment |\n| Autumn 2022 | Q5 | 8 | 22% | Correcting entries |\n\n**Common weaknesses:** mixing up where gains go (P/L or OCI); charging the closing ECL instead of the movement; forgetting transaction costs; not applying the EIR; and giving numbers without the required explanation of classification.\n\n**Spring 2022 Q6(vi)** (one of the weakest MCQs) tested statements about equity investments; remember that the FVOCI election is irrevocable and is available only for equity not held for trading.",
+      "source_ids": [
+        "R2",
+        "R24",
+        "R7"
+      ]
+    }
+  ],
+  "key_terms": [
+    {
+      "term": "Financial asset",
+      "definition": "Cash, an equity instrument of another entity, or a contractual right to receive cash or another financial asset."
+    },
+    {
+      "term": "Financial liability",
+      "definition": "A contractual obligation to deliver cash or another financial asset."
+    },
+    {
+      "term": "Amortised cost",
+      "definition": "Initial amount adjusted for repayments, effective interest amortisation and (for assets) loss allowance."
+    },
+    {
+      "term": "Effective interest rate",
+      "definition": "The rate that discounts expected future cash flows to the initial carrying amount, including transaction costs."
+    },
+    {
+      "term": "SPPI",
+      "definition": "Contractual cash flows that are solely payments of principal and interest on the principal outstanding."
+    },
+    {
+      "term": "Business model",
+      "definition": "How an entity manages financial assets to generate cash flows: collect, collect and sell, or other."
+    },
+    {
+      "term": "FVOCI election",
+      "definition": "An irrevocable choice at initial recognition to present fair value changes of an equity investment (not held for trading) in OCI."
+    },
+    {
+      "term": "12-month ECL",
+      "definition": "Expected credit losses from default events possible within 12 months after the reporting date."
+    },
+    {
+      "term": "Lifetime ECL",
+      "definition": "Expected credit losses from all possible default events over the instrument's life."
+    },
+    {
+      "term": "Significant increase in credit risk",
+      "definition": "A substantial rise in the risk of default since initial recognition, which moves the allowance to lifetime ECL."
+    }
+  ],
+  "formulas_and_formats": [
+    {
+      "name": "Initial measurement",
+      "content": "Not FVTPL: Fair value + transaction costs (asset) / − transaction costs (liability)\nFVTPL: Fair value; costs expensed",
+      "when_to_use": "Recognition."
+    },
+    {
+      "name": "Amortised cost table",
+      "content": "Closing = Opening + Opening × EIR − Cash flow",
+      "when_to_use": "Amortised cost and FVOCI debt."
+    },
+    {
+      "name": "FVOCI debt",
+      "content": "P/L: interest at EIR; ECL movement\nOCI: (Fair value − amortised cost) movement; ECL credit\nReserve balance = Fair value − gross amortised cost + loss allowance",
+      "when_to_use": "FVOCI bonds."
+    },
+    {
+      "name": "ECL stages",
+      "content": "Stage 1: 12-month ECL\nStage 2 (SICR): lifetime ECL\nStage 3 (credit-impaired): lifetime ECL; interest on net\nCharge = closing allowance − opening allowance",
+      "when_to_use": "Impairment."
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "E1",
+      "difficulty": "easy",
+      "question": "On 1 March 2026 Wasim Limited bought 1 million shares of a listed company at Rs. 50 each, with transaction costs of Rs. 0.5 million. It does not hold them for trading. On 30 September it received a dividend of Rs. 3 per share. The share price at 31 December 2026 was Rs. 58.\nShow the accounting under (a) FVTPL and (b) the FVOCI election, with journals.",
+      "solution_steps": [
+        "(a) FVTPL: initial = 50m; transaction cost 0.5m expensed. Year end: 58m − 50m = 8m gain in P/L. Dividend 3m in P/L.",
+        "Journals (a): Dr Investment 50; Dr Expense 0.5; Cr Cash 50.5. Dr Cash 3; Cr Dividend income 3. Dr Investment 8; Cr Fair value gain (P/L) 8.",
+        "(b) FVOCI: initial = 50 + 0.5 = 50.5m. Year end: 58 − 50.5 = 7.5m gain in OCI (never recycled). Dividend 3m in P/L.",
+        "Journals (b): Dr Investment 50.5; Cr Cash 50.5. Dr Cash 3; Cr Dividend income 3. Dr Investment 7.5; Cr OCI (FV reserve) 7.5.",
+        "Profit effect: (a) 3 + 8 − 0.5 = 10.5; (b) 3. Carrying amount 58 in both cases ✓."
+      ],
+      "final_answer": "(a) FVTPL: profit Rs. 10.5m (gain 8, dividend 3, cost −0.5). (b) FVOCI: profit Rs. 3m (dividend), OCI gain Rs. 7.5m. Both carry the shares at Rs. 58m.",
+      "section_id": "S2"
+    },
+    {
+      "id": "E2",
+      "difficulty": "medium",
+      "question": "On 1 January 2025 Yasir Limited bought bonds with a face value of Rs. 100 million, 8% annual coupon, redeemable at par on 31 December 2028, for Rs. 92.86 million plus transaction costs of Rs. 0.80 million. The business model is hold to collect; the cash flows are SPPI; the EIR is 10%. At 31 December 2025, 12-month ECL was Rs. 0.8 million. At 31 December 2026 credit risk had increased significantly (not credit-impaired); lifetime ECL was Rs. 4.0 million.\nPrepare the amortised cost table and journals for 2025 and 2026, and the carrying amount at 31 December 2026.",
+      "solution_steps": [
+        "Classification: amortised cost. Initial amount = 92.86 + 0.80 = 93.66.",
+        "2025: interest 93.66 × 10% = 9.366; coupon 8; closing gross 95.026. 2026: interest 9.503; coupon 8; closing gross 96.529.",
+        "Journals 2025: Dr Bond 93.66; Cr Cash 93.66. Dr Bond 9.366; Cr Interest income 9.366. Dr Cash 8; Cr Bond 8. Dr Impairment loss 0.8; Cr Loss allowance 0.8.",
+        "2026: stage 2, so lifetime ECL; interest still on the gross amount. Dr Bond 9.503; Cr Interest income 9.503. Dr Cash 8; Cr Bond 8. Impairment charge = 4.0 − 0.8 = 3.2: Dr Impairment loss 3.2; Cr Loss allowance 3.2.",
+        "Carrying amount at 31 December 2026 = 96.529 − 4.0 = 92.529.",
+        "Second check: 96.529 = 8 × 1.7355 + 100 ÷ 1.21 (PV of remaining flows at 10%) = 13.884 + 82.645 ✓."
+      ],
+      "final_answer": "Gross amortised cost Rs. 96.53m less loss allowance Rs. 4.0m = Rs. 92.53m; 2026 interest income Rs. 9.50m and impairment charge Rs. 3.2m (not Rs. 4.0m).",
+      "section_id": "S5"
+    },
+    {
+      "id": "E3",
+      "difficulty": "hard",
+      "question": "On 1 January 2025 Zahid Limited bought bonds (face Rs. 100 million, 6% annual coupon, 5 years) for Rs. 92.015 million including transaction costs. The business model is hold to collect and sell; cash flows are SPPI; EIR 8%. Fair values: 31 December 2025 Rs. 94.0 million; 31 December 2026 Rs. 88.0 million. Loss allowance: 31 December 2025 Rs. 1.2 million (12-month ECL); 31 December 2026 Rs. 6.0 million (lifetime ECL after a significant increase in credit risk).\nPrepare journals for 2025 and 2026 and the extracts (P/L, OCI and SOFP) for 2026 with comparatives.",
+      "solution_steps": [
+        "Classification: FVOCI (debt). Amortised cost table: 2025 interest 92.015 × 8% = 7.361, coupon 6, closing 93.376; 2026 interest 7.470, coupon 6, closing 94.846.",
+        "2025 journals: Dr Bond 92.015; Cr Cash 92.015. Dr Bond 7.361; Cr Interest income 7.361. Dr Cash 6; Cr Bond 6. FV adjustment 94.0 − 93.376 = 0.624: Dr Bond 0.624; Cr OCI 0.624. ECL: Dr Impairment loss 1.2; Cr OCI 1.2.",
+        "2026 journals: Dr Bond 7.470; Cr Interest income 7.470. Dr Cash 6; Cr Bond 6. Carrying before FV = 94.0 + 1.470 = 95.470; FV 88.0 → Dr OCI 7.470; Cr Bond 7.470. ECL charge 6.0 − 1.2 = 4.8: Dr Impairment loss 4.8; Cr OCI 4.8.",
+        "P/L: interest income 7.470 (2025: 7.361); impairment loss 4.8 (2025: 1.2).",
+        "OCI: 2026 net (2.670) [−7.470 + 4.8]; 2025 +1.824 [0.624 + 1.2].",
+        "SOFP: bond at fair value 88.0 (2025: 94.0). FV reserve = FV − gross amortised cost + allowance: 2026 88.0 − 94.846 + 6.0 = (0.846) debit; 2025 94.0 − 93.376 + 1.2 = 1.824 credit.",
+        "Second check: 1.824 − 2.670 = −0.846 ✓."
+      ],
+      "final_answer": "2026: interest income Rs. 7.47m and impairment Rs. 4.8m in P/L; OCI loss Rs. 2.67m; bond Rs. 88.0m; FV reserve Rs. 0.846m debit (2025: Rs. 1.824m credit).",
+      "section_id": "S4"
+    }
+  ],
+  "common_mistakes": [
+    {
+      "mistake": "Adding transaction costs to an asset measured at FVTPL.",
+      "correct_way": "Expense them; add them only for amortised cost and FVOCI."
+    },
+    {
+      "mistake": "Charging the closing loss allowance to profit or loss.",
+      "correct_way": "Charge only the change in the allowance."
+    },
+    {
+      "mistake": "Keeping 12-month ECL after a significant increase in credit risk.",
+      "correct_way": "Move to lifetime ECL at stage 2, even before the asset is credit-impaired."
+    },
+    {
+      "mistake": "Taking FVOCI debt fair value changes to profit or loss, or reducing its carrying amount by the ECL.",
+      "correct_way": "FV changes go to OCI; the asset stays at fair value and the ECL credit goes to OCI."
+    },
+    {
+      "mistake": "Recycling FVOCI equity gains to profit or loss.",
+      "correct_way": "FVOCI equity gains are never reclassified; only dividends go to P/L."
+    },
+    {
+      "mistake": "Making the fair value adjustment before accounting for interest.",
+      "correct_way": "Update the carrying amount for interest and coupons first, then compare with fair value."
+    }
+  ],
+  "exam_tips": [
+    "Always start with a classification sentence for each instrument and the reason.",
+    "Draw an amortised cost table for every debt instrument, even at FVOCI.",
+    "For ECL, state the stage and compute the movement.",
+    "Show both P/L and OCI lines, and the reserve in the SOFP, when FVOCI is involved."
+  ],
+  "mcqs": [
+    {
+      "id": "Q1",
+      "difficulty": "easy",
+      "question": "A debt instrument held to collect contractual cash flows that are SPPI is measured at:",
+      "options": [
+        "FVTPL",
+        "Amortised cost",
+        "FVOCI",
+        "Cost less impairment"
+      ],
+      "answer": 1,
+      "explanation": "Hold to collect plus SPPI gives amortised cost.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q2",
+      "difficulty": "easy",
+      "question": "Equity investments are measured by default at:",
+      "options": [
+        "Amortised cost",
+        "Cost",
+        "FVOCI",
+        "FVTPL"
+      ],
+      "answer": 3,
+      "explanation": "FVTPL is the default; FVOCI is an irrevocable election for equity not held for trading.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q3",
+      "difficulty": "easy",
+      "question": "Transaction costs on a financial asset measured at FVTPL are:",
+      "options": [
+        "Expensed",
+        "Added to the asset",
+        "Deducted from the asset",
+        "Taken to OCI"
+      ],
+      "answer": 0,
+      "explanation": "For FVTPL, transaction costs go to profit or loss.",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q4",
+      "difficulty": "easy",
+      "question": "For a debt instrument with no significant increase in credit risk, the loss allowance is:",
+      "options": [
+        "Lifetime ECL",
+        "Nil",
+        "12-month ECL",
+        "The full principal"
+      ],
+      "answer": 2,
+      "explanation": "Stage 1 uses 12-month ECL.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q5",
+      "difficulty": "medium",
+      "question": "Fair value gains on an equity investment for which the FVOCI election was made are:",
+      "options": [
+        "Reclassified to profit or loss on disposal",
+        "Recognised in OCI and never reclassified",
+        "Recognised in profit or loss",
+        "Ignored"
+      ],
+      "answer": 1,
+      "explanation": "FVOCI equity gains stay in OCI; there is no recycling.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q6",
+      "difficulty": "medium",
+      "question": "The loss allowance on a bond was Rs. 2.2 million. After a significant increase in credit risk, lifetime ECL is Rs. 11.0 million. The impairment charge is:",
+      "options": [
+        "Rs. 11.0 million",
+        "Rs. 13.2 million",
+        "Rs. 2.2 million",
+        "Rs. 8.8 million"
+      ],
+      "answer": 3,
+      "explanation": "The charge is the increase in the allowance: 11.0 − 2.2 = 8.8.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q7",
+      "difficulty": "medium",
+      "question": "A bond is bought for Rs. 95 million including costs; EIR 9%; coupon Rs. 7 million received at year end. The year-end amortised cost (before ECL) is:",
+      "options": [
+        "Rs. 96.55 million",
+        "Rs. 95.00 million",
+        "Rs. 103.55 million",
+        "Rs. 88.00 million"
+      ],
+      "answer": 0,
+      "explanation": "95 + 95 × 9% − 7 = 95 + 8.55 − 7 = 96.55.",
+      "section_id": "S3"
+    },
+    {
+      "id": "Q8",
+      "difficulty": "medium",
+      "question": "Transaction costs of Rs. 2 million on issuing a bond (liability at amortised cost) for Rs. 100 million are:",
+      "options": [
+        "Expensed immediately through profit or loss as incurred",
+        "Added directly to the carrying amount of the bond",
+        "Deducted from the liability's initial carrying amount",
+        "Recognised directly in other comprehensive income"
+      ],
+      "answer": 2,
+      "explanation": "Costs reduce the liability's initial amount and are spread through the EIR (Autumn 2020 examiners).",
+      "section_id": "S1"
+    },
+    {
+      "id": "Q9",
+      "difficulty": "medium",
+      "question": "A valid reason for designating a bond at FVTPL instead of amortised cost is:",
+      "options": [
+        "To eliminate or significantly reduce an accounting mismatch",
+        "To avoid the work of impairment testing each year",
+        "To report a higher profit in the current year",
+        "Because the bond pays interest at a variable rate"
+      ],
+      "answer": 0,
+      "explanation": "The fair value option is allowed only to eliminate or significantly reduce an accounting mismatch.",
+      "section_id": "S2"
+    },
+    {
+      "id": "Q10",
+      "difficulty": "hard",
+      "question": "For a debt instrument at FVOCI, the loss allowance is:",
+      "options": [
+        "Deducted directly from the financial asset's carrying amount",
+        "Recognised in OCI, with the asset kept at fair value",
+        "Not recognised because the asset is measured at fair value",
+        "Recognised directly in retained earnings without profit impact"
+      ],
+      "answer": 1,
+      "explanation": "The asset is at fair value; the ECL charge in P/L is matched by a credit in OCI.",
+      "section_id": "S4"
+    },
+    {
+      "id": "Q11",
+      "difficulty": "hard",
+      "question": "Interest revenue on a credit-impaired (stage 3) financial asset is calculated on:",
+      "options": [
+        "The gross carrying amount before adjusting for any ECL",
+        "The face value specified in the original debt contract",
+        "The net carrying amount (gross less allowance)",
+        "Nil due to the severe credit-impaired classification"
+      ],
+      "answer": 2,
+      "explanation": "At stage 3 interest is based on amortised cost net of the loss allowance.",
+      "section_id": "S5"
+    },
+    {
+      "id": "Q12",
+      "difficulty": "hard",
+      "question": "An FVOCI bond has a gross carrying amount of Rs. 94.8 million (before any loss allowance), a fair value of Rs. 88.0 million and a loss allowance of Rs. 6.0 million. The fair value reserve balance is:",
+      "options": [
+        "Rs. 6.8 million debit",
+        "Rs. 6.0 million credit",
+        "Rs. 12.8 million debit",
+        "Rs. 0.8 million debit"
+      ],
+      "answer": 3,
+      "explanation": "Reserve = fair value − gross carrying amount + loss allowance = 88.0 − 94.8 + 6.0 = −0.8, a debit of 0.8.",
+      "section_id": "S4"
+    }
+  ],
+  "written_questions": [
+    {
+      "id": "W1",
+      "marks": 6,
+      "difficulty": "easy",
+      "question": "Explain how financial assets are classified under IFRS 9, including the options for equity investments.",
+      "model_answer": "1. Debt instruments are classified using the **business model** and the **SPPI** test.\n2. **Amortised cost:** business model to hold and collect contractual cash flows, and cash flows are SPPI.\n3. **FVOCI (debt):** business model to collect and sell, and cash flows are SPPI.\n4. **FVTPL:** all other debt instruments, or those designated at FVTPL to eliminate an accounting mismatch.\n5. **Equity:** FVTPL by default.\n6. An **irrevocable FVOCI election** is available at initial recognition for equity not held for trading; gains stay in OCI and dividends go to P/L.",
+      "marking_points": [
+        {
+          "point": "Two tests",
+          "marks": 1
+        },
+        {
+          "point": "Amortised cost",
+          "marks": 1
+        },
+        {
+          "point": "FVOCI debt",
+          "marks": 1
+        },
+        {
+          "point": "FVTPL and designation",
+          "marks": 1
+        },
+        {
+          "point": "Equity default",
+          "marks": 1
+        },
+        {
+          "point": "FVOCI election",
+          "marks": 1
+        }
+      ],
+      "section_id": "S2"
+    },
+    {
+      "id": "W2",
+      "marks": 6,
+      "difficulty": "medium",
+      "question": "On 1 January 2025 Abid Limited bought a debt instrument at its fair value of Rs. 186 million, with transaction costs of Rs. 1.6 million, classified at amortised cost (EIR 9%, annual coupon Rs. 14 million). At 31 December 2025 the 12-month ECL was Rs. 1.5 million. At 31 December 2026 credit risk had increased significantly; lifetime ECL was Rs. 9.0 million.\nPrepare journal entries for 2025 and 2026 (narrations not required).",
+      "model_answer": "1. Initial: Dr Financial asset **187.6**; Cr Cash 187.6.\n2. 2025 interest: 187.6 × 9% = **16.884**: Dr Financial asset; Cr Interest income. Coupon: Dr Cash 14; Cr Financial asset 14. Closing gross = **190.484**.\n3. 2025 ECL (stage 1): Dr Impairment loss **1.5**; Cr Loss allowance 1.5.\n4. 2026 interest (on gross, stage 2): 190.484 × 9% = **17.144**: Dr Financial asset; Cr Interest income. Coupon: Dr Cash 14; Cr Financial asset 14.\n5. 2026 ECL: lifetime, charge = 9.0 − 1.5 = **7.5**: Dr Impairment loss; Cr Loss allowance.\n6. Carrying amount 31 December 2026 = 193.628 − 9.0 = **184.628**.",
+      "marking_points": [
+        {
+          "point": "Initial measurement with costs",
+          "marks": 1
+        },
+        {
+          "point": "2025 interest and coupon",
+          "marks": 1
+        },
+        {
+          "point": "2025 ECL",
+          "marks": 1
+        },
+        {
+          "point": "2026 interest on gross",
+          "marks": 1
+        },
+        {
+          "point": "ECL movement 7.5",
+          "marks": 1
+        },
+        {
+          "point": "Carrying amount",
+          "marks": 1
+        }
+      ],
+      "section_id": "S5"
+    },
+    {
+      "id": "W3",
+      "marks": 8,
+      "difficulty": "hard",
+      "question": "On 1 March 2026 Bashir Limited bought 6 million shares (15%) of Chenab Limited at Rs. 20 each, with no significant influence. Transaction costs were Rs. 1.2 million. In August Chenab paid a dividend of Rs. 1.5 per share. At 31 December 2026 Chenab's share price was Rs. 24.\nDiscuss the classification options available to Bashir and show the amounts in its 2026 financial statements under each.",
+      "model_answer": "1. A 15% holding without significant influence is an **equity investment under IFRS 9**, not an associate.\n2. **Default: FVTPL.** Initial measurement 6m × 20 = **120**; transaction costs **1.2 expensed**.\n3. FVTPL year end: 6m × 24 = **144**; fair value gain **24** in P/L.\n4. FVTPL dividend income 6m × 1.5 = **9** in P/L; total profit effect 24 + 9 − 1.2 = **31.8**.\n5. **FVOCI election** (irrevocable, at initial recognition, if not held for trading): initial **121.2** including costs.\n6. FVOCI year end: carrying 144; gain 144 − 121.2 = **22.8** in **OCI**, never recycled.\n7. FVOCI dividend **9** in P/L.\n8. Choice affects profit volatility: FVTPL suits trading holdings; FVOCI suits strategic long-term holdings.",
+      "marking_points": [
+        {
+          "point": "Not an associate",
+          "marks": 1
+        },
+        {
+          "point": "FVTPL initial and costs",
+          "marks": 1
+        },
+        {
+          "point": "FVTPL gain",
+          "marks": 1
+        },
+        {
+          "point": "FVTPL dividend and total",
+          "marks": 1
+        },
+        {
+          "point": "FVOCI election and initial",
+          "marks": 1
+        },
+        {
+          "point": "FVOCI gain in OCI",
+          "marks": 1
+        },
+        {
+          "point": "FVOCI dividend",
+          "marks": 1
+        },
+        {
+          "point": "Comment on choice",
+          "marks": 1
+        }
+      ],
+      "section_id": "S4"
+    }
+  ],
+  "student_questions": [
+    "How do I decide whether a bond is at amortised cost or FVOCI?",
+    "What does SPPI mean?",
+    "Can I put equity investments at FVOCI?",
+    "Where do transaction costs go?",
+    "How does the effective interest method work?",
+    "What's the difference between 12-month and lifetime ECL?",
+    "Why is the impairment charge only the increase in the allowance?",
+    "How is ECL shown for an FVOCI bond?",
+    "Are FVOCI gains on shares ever moved to profit or loss?",
+    "How do I write correcting entries for a misclassified investment?"
+  ],
+  "past_paper_refs": [
+    {
+      "session": "Autumn 2026",
+      "question_no": "Q3",
+      "marks": 6,
+      "what_was_tested": "Journal entries for 2024 and 2025 for a debt instrument at amortised cost with transaction costs; significant increase in credit risk requiring lifetime ECL of Rs. 9.50m (charge Rs. 7.90m); 65% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf"
+    },
+    {
+      "session": "Spring 2026",
+      "question_no": "Q6",
+      "marks": 8,
+      "what_was_tested": "Extracts with comparatives for bonds at FVOCI: fair value adjustment in OCI and fair value reserve, ECL rising from Rs. 4.5m to Rs. 17.2m (charge the increase), impairment credit in OCI; 27% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf"
+    },
+    {
+      "session": "Autumn 2025",
+      "question_no": "Q2",
+      "marks": 7,
+      "what_was_tested": "Discuss classification options (FVTPL or FVOCI election) for a 15% equity investment with amounts; 34% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf"
+    },
+    {
+      "session": "Spring 2025",
+      "question_no": "Q6(ix)",
+      "marks": 1,
+      "what_was_tested": "MCQ: valid reason for designating a bond at FVTPL instead of amortised cost",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q3",
+      "marks": 6,
+      "what_was_tested": "Extracts for bonds at amortised cost and shares at fair value (gain Rs. 1.8m, dividend income); 71% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Autumn 2024",
+      "question_no": "Q4",
+      "marks": 4,
+      "what_was_tested": "Deferred tax on the Q3 financial assets and whether in P/L or outside P/L (see T07); 20% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf"
+    },
+    {
+      "session": "Spring 2024",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Correcting entries: equity-accounted investment without significant influence reclassified to IFRS 9; bonds issued; 26% pass",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(ii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: purchase of shares at fair value (classification and measurement; one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Autumn 2023",
+      "question_no": "Q6(iii)",
+      "marks": 1,
+      "what_was_tested": "MCQ: debentures issued at a premium (liability at amortised cost)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf"
+    },
+    {
+      "session": "Spring 2023",
+      "question_no": "Q1",
+      "marks": 8,
+      "what_was_tested": "Journal entries for bonds bought at a premium (fair value adjustment including interest effect) and a second instrument with FV adjustment partly in OCI; 54% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf"
+    },
+    {
+      "session": "Autumn 2022",
+      "question_no": "Q5",
+      "marks": 8,
+      "what_was_tested": "Correcting entries for investments in bonds and equity; 22% pass",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf"
+    },
+    {
+      "session": "Spring 2022",
+      "question_no": "Q6(vi)",
+      "marks": 1,
+      "what_was_tested": "MCQ: statements on equity investments (one of the two weakest MCQs)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf"
+    },
+    {
+      "session": "Autumn 2021",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Options for two investments under IFRS 9 (option (ii) commonly missed)",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf"
+    },
+    {
+      "session": "Autumn 2020",
+      "question_no": "Q1",
+      "marks": null,
+      "what_was_tested": "Issuer's and investor's entries: transaction cost netted against the financial liability; investment at fair value, not par",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf"
+    },
+    {
+      "session": "Autumn 2019",
+      "question_no": "Q3",
+      "marks": null,
+      "what_was_tested": "Transaction costs under amortised cost and FVTPL; interest income and fair value adjustment",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "CAF Syllabus (Education Scheme 2025, Spring 2027), CAF 6 Corporate Reporting, pages 23-26",
+      "publisher": "ICAP",
+      "url": "https://student.icap.org.pk/viewfile/?add=students/scheme2025/caf/&file=CAF-Syllabus.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R2",
+      "title": "IFRS Accounting Standards Navigator",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R3",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2019 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2019/CAF-5-FAR-II-Autumn-2019.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R4",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2020 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2020/CAF-5-FAR-II-Autumn-2020.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R5",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2021 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2021/CAF-5-FAR-II-Autumn-2021.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R6",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R7",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Spring-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R8",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2022/CAF-5-FAR2-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R9",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2022 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2022/CAF-5-FAR-II-Autumn-2022.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R10",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R11",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Spring-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R12",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/past-papers/CAF-5/2023/CAF-5-FAR2-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R13",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2023 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/files/per/students/exam/caf/examiner-comments/CAF-5/2023/CAF-5-FAR-II-Autumn-2023.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R14",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-FAR2-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R15",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Spring-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R16",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R17",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2024 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2024/&file=CAF-5-Autumn-2024.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R18",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R19",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Spring 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Spring-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R20",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/past-papers/CAF-5/2025/&file=CAF-5-FAR2-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R21",
+      "title": "CAF-5 Financial Accounting and Reporting-II (previous scheme; listed under ICAP's Education Scheme 2021 study resources) – Autumn 2025 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-5/2025/&file=CAF-5-Autumn-2025.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R22",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R23",
+      "title": "CAF 6 Corporate Reporting – Spring 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Spring-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R24",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 question paper",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/question-papers/CAF-6/2026/&file=CAF-6-CR-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    },
+    {
+      "id": "R25",
+      "title": "CAF 6 Corporate Reporting – Autumn 2026 examiners' comments",
+      "publisher": "ICAP",
+      "url": "https://icap.org.pk/view/?add=per/students/exam/caf/examiner-comments/CAF-6/2026/&file=CAF-6-Autumn-2026.pdf",
+      "accessed": "2026-12-20"
+    }
+  ],
+  "unverified": [
+    "IAS 32 (definitions and presentation of financial instruments) is not in the CAF 6 knowledge list; definitions are given only as needed.",
+    "In E2 and E3 the EIR is given and the purchase price was set to make it exact; actual exam questions may require you to use a given EIR in the same way.",
+    "Comment-only sessions (Autumn 2019 to Autumn 2021): marks are null.",
+    "Content is written from the IFRS Accounting Standards as generally applied and checked against the CAF 6 syllabus, the past papers and the examiners' comments listed in sources. Full standard texts on ifrs.org need a subscription and were not opened, so no paragraph numbers are given.",
+    "ICAP's CAF 6 Study Text, model paper, suggested answers, marking plans and the CAF Examinable Editions list are behind the student login and were not opened, so ICAP's own wording, emphasis and examinable editions were not compared.",
+    "Papers before 2026 are from the previous scheme's CAF-5 Financial Accounting and Reporting-II. Only questions on topics that are still in the CAF 6 syllabus are listed; that course is not formally named by ICAP as CAF 6's predecessor, this mapping is my own.",
+    "For sessions from Autumn 2019 to Autumn 2021 the question papers are not on ICAP's past-paper page; only the examiners' comments were opened, so marks are null and 'what was tested' is inferred from the comments."
+  ]
+}
