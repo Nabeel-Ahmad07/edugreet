@@ -12,14 +12,8 @@ You need Python 3.10+ and Node.js 18+ (both are already installed on this machin
 1. **Add the Gemini key (optional but recommended).** Open `backend/.env` and paste your key after
    `GEMINI_API_KEY=`. Get one at https://aistudio.google.com/apikey.
    Without a key the system runs in **offline mode**: simpler keyword search and short extracted answers.
-2. **If you just added the key,** rebuild the database so the search index uses Gemini embeddings:
-   run `reset-demo.ps1` (only needed once after adding or changing the key).
-3. **Start everything:** right-click `start-edugreet.ps1` → *Run with PowerShell*.
+2. **Start everything:** right-click `start-edugreet.ps1` → *Run with PowerShell*.
    Three windows open (mock IQSF API, backend, frontend) and the browser opens http://localhost:5173.
-
-To start from a clean state before a demo, close the windows, run `reset-demo.ps1`, then start again.
-With a Gemini key, the reset takes about 3 minutes: the free tier allows 100 embeddings per minute, so
-indexing waits between batches. Do it well before the demo, not at the last minute.
 
 ### Gemini notes
 - Up to 9 keys: `GEMINI_API_KEY`, then `GEMINI_API_KEY_2` to `GEMINI_API_KEY_9` in `backend/.env`. When one reaches its
@@ -45,7 +39,7 @@ indexing waits between batches. Do it well before the demo, not at the last minu
 | Staff | `support1` (Staff tab) | `Staff@12345` | Student Support department: student records, escalations |
 | Student | `IQSF-24-1001` | `Test@1001` | Enrolled in CAF-01 and CAF-08 |
 | Student | `IQSF-24-1002` | `Test@1002` | Enrolled in CAF-01 only |
-| Student | `IQSF-24-1003` | `Test@1003` | Enrolled in CAF-02 (no material yet) |
+| Student | `IQSF-24-1003` | `Test@1003` | Enrolled in CAF-02 |
 | Student | `IQSF-24-1004` | `Test@1004` | CAF-08 withdrawn (no access) |
 | Student | `IQSF-24-1005` | `Test@1005` | No courses |
 | Student | `IQSF-24-1006` | `Test@1006` | Enrolled in CAF-01 and CAF-08 |
@@ -58,7 +52,7 @@ EduGreet checks the password with IQSF and never stores it.
 
 | Module | Built now |
 |---|---|
-| 5. Exam Preparation | Exam Assistant with saved chats filed under each course, answers that stream as they are written, live progress steps, follow-up questions and 10-message memory; two answer modes (Quick answer, Explain simply); tables for comparisons and journal entries, numbered steps for calculations; answers that know the student ("what should I study today?" uses their plan, tests and practice, and weak chapters get a practice link); Mark my answer (105 written questions from the notes or the student's own question: score, marks per point, tips and a model answer); per-course knowledge stores (CAF-01, CAF-08), supervisor routing to the right course, hybrid search, query rewrite when retrieval is weak, answer check that removes unsupported sentences. My Study Path per course: chapter notes, practice (easy and medium questions from the bank plus new Gemini questions with fresh scenarios), a strict chapter mock exam (exam-standard and hard questions from its own pool, never shown in practice or repeated; shuffled questions and options; server-owned timer and marking; answers saved as given so a refresh resumes; one active attempt; full screen, integrity log, warning then flag then auto-submit; Assistant closed during the exam; staff Mock Exams page with the event log and per-chapter exam settings), redo/revise/move-on recommendations shared by the dashboard, study path and Assistant, and a weekly plan that never reaches exam day, stays within the student's hours and says which chapters it leaves out when time is short |
+| 5. Exam Preparation | Exam Assistant with saved chats filed under each course, answers that stream as they are written, live progress steps, follow-up questions and 10-message memory; two answer modes (Quick answer, Explain simply); tables for comparisons and journal entries, numbered steps for calculations; answers that know the student ("what should I study today?" uses their plan, tests and practice, and weak chapters get a practice link); Mark my answer (501 written questions from the notes or the student's own question: score, marks per point, tips and a model answer); per-course knowledge stores (all 8 CAF papers, CAF-01 to CAF-08), supervisor routing to the right course, hybrid search, query rewrite when retrieval is weak, answer check that removes unsupported sentences. My Study Path per course: chapter notes, practice (easy and medium questions from the bank plus new Gemini questions with fresh scenarios), a strict chapter mock exam (exam-standard and hard questions from its own pool, never shown in practice or repeated; shuffled questions and options; server-owned timer and marking; answers saved as given so a refresh resumes; one active attempt; full screen, integrity log, warning then flag then auto-submit; Assistant closed during the exam; staff Mock Exams page with the event log and per-chapter exam settings), redo/revise/move-on recommendations shared by the dashboard, study path and Assistant, and a weekly plan that never reaches exam day, stays within the student's hours and says which chapters it leaves out when time is short |
 | 4. Knowledge Base | 169 documents (about 50,000 words) from a crawl of iqsf.pk: course and bundle sheets, full page text, 96 FAQs and 19 blog posts. Where the page fee and the checkout fee differ, answers give both and ask the person to confirm on WhatsApp. Each document has its source page and "unconfirmed" status; each with source page and "unconfirmed" status; confidence score; low-confidence questions saved as knowledge gaps; gap report grouped by theme; staff approval adds answers to the knowledge base |
 | 6. Platform | Public EduGreet website (home, features, how it works, partners with IQSF and its 21 CA courses, EduGreet FAQs), login with Student/Staff toggle, student portal (dashboard, assistant, study path) |
 | Staff portal (M3-M11) | Conversation dashboard (voice + WhatsApp, search/filter, transcripts, department scoping); leads, applicants and students with lifecycle stages (a student's name, contact details, courses and enrolment status come from IQSF and are read-only; Enrolled is set only by the IQSF sync), interaction history, update and PDF/CSV export; escalation queue with WhatsApp reply and voice take-over, plus pending actions; knowledge-gap reports with propose-then-approve; a Knowledge Base page to browse and search every store, test a question, and add, edit or remove staff-approved answers (website data and study notes are read-only there); analytics (inquiry volume, admission funnel, channel usage, response performance); admissions, exam-prep and payment reports with PDF/CSV export and scheduled delivery to entitled roles; fee ledger, payment states, refunds, fee adjustments and Neem reconciliation (mock); audit log viewer with filters; users, roles, department access, editable permission matrix, system configuration and monitoring alerts. These screens start empty except for the 7 students synced from the mock IQSF API; `LOAD_DEMO_DATA=true` loads fictional data (`backend/app/demo_data.py`) for the automated tests only |
@@ -75,9 +69,9 @@ Not yet built (next phases): real voice calls and WhatsApp number (the Channel S
   `.venv\Scripts\python scripts\load_website_kb.py` from `backend` (add `--dry-run` to only preview), then restart the
   backend; staff-approved answers are kept. Everything is marked as unconfirmed until IQSF sends its own data.
   The old `website_kb.json` and `scripts/build_website_kb.py` are kept only for reference.
-- **Study material (CAF-01, CAF-08):** `backend/data/course_material/`, one file per chapter, following the
+- **Study material (all 8 CAF papers, CAF-01 to CAF-08):** `backend/data/course_material/`, one file per chapter, following the
   ICAP Spring 2027 syllabus. Labelled "Study note" until IQSF checks it. After editing a file, run
-  `.venv\Scripts\python -m scripts.load_material` from `backend` and restart the backend; students' work is
+  `.venv\Scripts\python -m scripts.load_material` (or `... load_material CAF-05` for one course) from `backend` and restart the backend; students' work is
   kept. `backend/data/pilot/` holds the first sample notes, still searchable for topics outside that syllabus.
 - **Courses:** `backend/data/courses.json` (27 courses and 5 bundles, rewritten by `load_website_kb.py`).
 
@@ -111,7 +105,7 @@ backend/
   data/                  courses, website data, pilot content, test students
   scripts/seed.py        builds the database
   scripts/load_website_kb.py   loads the website knowledge base
-  scripts/load_material.py     loads the CAF-01 and CAF-08 study material
+  scripts/load_material.py     loads the CAF study material (all courses, or the ones named)
   scripts/smoke_test.py  end-to-end test (run on a fresh database)
   scripts/staff_qa_test.py  staff portal checks (run after smoke_test.py, same test database)
   scripts/check_question_maths.py   recomputes the sums in every question and worked example

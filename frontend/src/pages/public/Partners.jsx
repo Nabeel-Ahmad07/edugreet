@@ -12,7 +12,7 @@ const STAGE_NAMES = {
 }
 
 const PILOT = [
-  { icon: 'grad', title: 'Exam assistant', text: 'CAF-01 Financial Accounting and Reporting and CAF-08 Audit and Assurance Essentials, with practice questions and study plans.' },
+  { icon: 'grad', title: 'Exam assistant', text: 'All eight CAF papers, from CAF-01 Financial Accounting and Reporting to CAF-08 Audit and Assurance Essentials, with practice questions and study plans.' },
   { icon: 'database', title: 'Knowledge base', text: 'Courses, fees, instructors and policies from IQSF, answering student and applicant questions.' },
   { icon: 'plug', title: 'Student sign-in', text: 'Students sign in with their IQSF ID, checked against IQSF\'s student system. Only enrolled courses unlock.' },
   { icon: 'support', title: 'Staff portal', text: 'IQSF staff review knowledge gaps, handle escalations and see how students use the assistant.' },
